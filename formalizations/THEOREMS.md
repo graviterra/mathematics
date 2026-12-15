@@ -2,9 +2,9 @@
 
 [Research highlights](../README.md) · [Questions and findings](../CONTENTS.md) · [Proof registers and build records](README.md) · [Offline checks](../verification/)
 
-**107 selected Lean declarations in 16 families.** Search this page for a name such as `forced_last`, `barrier_dichotomy` or `eleven_iff`. Each name opens the source at the recorded line. Read the hypotheses above the conclusion, including any variables inherited from the surrounding section.
+**146 selected Lean declarations in 18 families.** Search this page for a name such as `forced_last`, `barrier_dichotomy` or `eleven_iff`. Each name opens the source at the recorded line. Read the hypotheses above the conclusion, including any variables inherited from the surrounding section.
 
-The [selection](manifest.json) covers 56 local declarations and 51 at pinned Stereolib revisions. A family can also contain a written proof, a computation or an open problem beyond those declarations. Families [003](#family-003), [005](#family-005), [008](#family-008) and [020](#family-020) link directly to their evidence with no Lean claim here.
+The [selection](manifest.json) covers 95 local declarations and 51 at pinned Stereolib revisions. A family can also contain a written proof, a computation or an open problem beyond those declarations. Families [003](#family-003) and [005](#family-005) link directly to their evidence with no Lean claim here.
 
 ## Find a result
 
@@ -17,21 +17,21 @@ The [selection](manifest.json) covers 56 local declarations and 51 at pinned Ste
 | [005](#family-005) | [The distinguished parity obstruction](#family-005) | — |
 | [006](#family-006) | [Configuration spaces and stereochemical completeness](#family-006) | 2 |
 | [007](#family-007) | [Information loss in molecular representations](#family-007) | 2 |
-| [008](#family-008) | [Musical ambiguity and multiscale reconstruction](#family-008) | — |
+| [008](#family-008) | [Musical ambiguity and multiscale reconstruction](#family-008) | 3 |
 | [009](#family-009) | [Fixed-length polygons and admissible bend patterns](#family-009) | 1 |
 | [010](#family-010) | [Geometric constraints invisible to local measurements](#family-010) | 11 |
-| [011](#family-011) | [One geometry for every ring](#family-011) | 11 |
+| [011](#family-011) | [One geometry for every ring](#family-011) | 14 |
 | [012](#family-012) | [Which energy ceilings let a ring turn over?](#family-012) | 4 |
 | [013](#family-013) | [How far can every site move from one atom?](#family-013) | 4 |
 | [014](#family-014) | [A distant contact can block a reversal](#family-014) | 3 |
 | [015](#family-015) | [How many labels must agree at once?](#family-015) | 6 |
 | [016](#family-016) | [Three anchors and the distances still missing](#family-016) | 4 |
 | [017](#family-017) | [When every neighborhood fits but the ring fails](#family-017) | 4 |
-| [018](#family-018) | [What the number of best matches reveals](#family-018) | 3 |
+| [018](#family-018) | [What the number of best matches reveals](#family-018) | 8 |
 | [019](#family-019) | [A distance forced by three dimensions](#family-019) | 7 |
-| [020](#family-020) | [Arithmetic reconstruction under symmetry](#family-020) | — |
+| [020](#family-020) | [Arithmetic reconstruction under symmetry](#family-020) | 28 |
 
-The [local entry files](endpoints.csv) record 118 assertion checks. [Eight further entry files](README.md#eight-recorded-runs-in-stereolib) record 777. Those totals can include repeated checks. Each declaration in the index below appears once.
+The [local entry files](endpoints.csv) record 157 assertion checks, including [39 for arithmetic](arithmetic/). [Eight further entry files](README.md#eight-recorded-runs-in-stereolib) record 777. Those totals can include repeated checks. Each declaration in the index below appears once.
 
 ## Family 001
 
@@ -167,9 +167,15 @@ Forty configurations and two disjoint sets of twenty. Import and conversion beha
 
 **[Musical ambiguity and multiscale reconstruction](../families/008/)**
 
-Finite musical census and written molecular construction. No Lean coverage claimed for the music result.
+The Lean statements here concern pair measurements on a finite vector space. They recover the squared weight of one shifted stripe. The chord census, the three-stencil result and the general theorem about offsets have separate evidence.
 
-[Four-note measurement](../experiments/) · [Molecular construction](../preprints/fiber/) · [Rounding check](../verification/rounded_shape.py)
+[The 17-shift experiment](../families/008/ARITHMETIC.md) · [Four-note measurement](../experiments/) · [Molecular construction](../preprints/fiber/) · [Rounding check](../verification/rounded_shape.py)
+
+| Qualified name | Source |
+|---|---|
+| [`ArithmeticReconstruction.autocorrelation_transfer`](../formalizations/lean/TetraStereo/Combinatorics/ArithmeticCorrelation.lean#L60) | Local |
+| [`ArithmeticReconstruction.stripe_pair`](../formalizations/lean/TetraStereo/Combinatorics/ArithmeticCorrelation.lean#L85) | Local |
+| [`ArithmeticReconstruction.pair_reading`](../formalizations/lean/TetraStereo/Combinatorics/ArithmeticCorrelation.lean#L118) | Local |
 
 [Back to the index](#find-a-result)
 
@@ -213,9 +219,9 @@ Ideal straight unit bonds, exact tetrahedral geometry, indexed turns. Cover-base
 
 **[One geometry for every ring](../families/011/)**
 
-Rational polynomial constraints over the reals, with full input lists where required. The fourteen-site gap and inversion use the narrower diamond walk model.
+Rational polynomial constraints over the reals, with full input lists where required. The fourteen-site gap and inversion use the narrower diamond walk model. For the arithmetic supplement, Lean proves the three-coordinate separation result. The general optimal count is a written proof.
 
-[Decision theorem](../preprints/geometry/) · [Fourteen-carbon coordinates](../verification/data/cyclotetradecane.json)
+[Eleven readings for 31 products](../families/011/ARITHMETIC.md) · [Decision theorem](../preprints/geometry/) · [Fourteen-carbon coordinates](../verification/data/cyclotetradecane.json)
 
 | Qualified name | Source |
 |---|---|
@@ -230,6 +236,9 @@ Rational polynomial constraints over the reals, with full input lists where requ
 | [`TetraStereo.Combinatorics.Universal.Diamond.next_after_six`](../formalizations/lean/TetraStereo/Combinatorics/UniversalDiamond.lean#L110) | Local |
 | [`TetraStereo.Combinatorics.Universal.NoCover.ring14_minima`](../formalizations/lean/TetraStereo/Combinatorics/UniversalNoCoverGaps.lean#L35) | Local |
 | [`TetraStereo.Combinatorics.Universal.Diamond.Walk.completed_symmetry`](../formalizations/lean/TetraStereo/Combinatorics/UniversalSymmetry.lean#L128) | Local |
+| [`ArithmeticReconstruction.Sparse.swap_required`](../formalizations/lean/TetraStereo/Combinatorics/ArithmeticSparse.lean#L39) | Local |
+| [`ArithmeticReconstruction.Sparse.triple`](../formalizations/lean/TetraStereo/Combinatorics/ArithmeticSparse.lean#L99) | Local |
+| [`ArithmeticReconstruction.Sparse.all_tests`](../formalizations/lean/TetraStereo/Combinatorics/ArithmeticSparse.lean#L123) | Local |
 
 [Back to the index](#find-a-result)
 
@@ -340,7 +349,9 @@ Frames cover the labels and links connect each label’s occurrences. Distinctne
 
 **[What the number of best matches reveals](../families/018/)**
 
-A common assignment for supplied readings. Eleven-query recovery assumes the transfer law. The ideal 72-cycle derivation and sharp adaptive and fixed query counts have separate computational evidence.
+Eleven-query recovery and the pooled product theorem assume the original transfer law. The unique extension of a Boolean AND gate is checked locally. The ideal 72-cycle derivation, margin searches and circuit-to-ring argument have separate evidence.
+
+[Ring counts, directional products and Boolean circuits](../families/018/ARITHMETIC.md)
 
 [Study](https://github.com/graviterra/stereolib/blob/a03da418a67a4122d98554c581d9f0e74ff4c3f0/docs/research-notes/geometry/gauge/README.md) · [Entry file with 24 recorded checks](https://github.com/graviterra/stereolib/blob/a03da418a67a4122d98554c581d9f0e74ff4c3f0/TetraStereo/Combinatorics/UniversalGaugeResults.lean)
 
@@ -349,6 +360,11 @@ A common assignment for supplied readings. Eleven-query recovery assumes the tra
 | [`TetraStereo.Combinatorics.UniversalStereo.Gauge.solve_iff`](https://github.com/graviterra/stereolib/blob/a03da418a67a4122d98554c581d9f0e74ff4c3f0/TetraStereo/Combinatorics/UniversalGaugeMatrix.lean#L121) | Stereolib |
 | [`TetraStereo.Combinatorics.UniversalStereo.Gauge.Probe.eleven_iff`](https://github.com/graviterra/stereolib/blob/a03da418a67a4122d98554c581d9f0e74ff4c3f0/TetraStereo/Combinatorics/UniversalGaugeProbe.lean#L162) | Stereolib |
 | [`TetraStereo.Combinatorics.UniversalStereo.Gauge.Spectrum.twelve`](https://github.com/graviterra/stereolib/blob/a03da418a67a4122d98554c581d9f0e74ff4c3f0/TetraStereo/Combinatorics/UniversalGaugeHistogram.lean#L45) | Stereolib |
+| [`ArithmeticReconstruction.Gauge.normalized_eq`](../formalizations/lean/TetraStereo/Combinatorics/ArithmeticGauge.lean#L48) | Local |
+| [`ArithmeticReconstruction.Gauge.pooled_identity`](../formalizations/lean/TetraStereo/Combinatorics/ArithmeticGauge.lean#L74) | Local |
+| [`ArithmeticReconstruction.Gauge.histogram_test`](../formalizations/lean/TetraStereo/Combinatorics/ArithmeticGauge.lean#L83) | Local |
+| [`ArithmeticReconstruction.Gauge.pooled_iff`](../formalizations/lean/TetraStereo/Combinatorics/ArithmeticGauge.lean#L112) | Local |
+| [`ArithmeticReconstruction.Gate.unique_and`](../formalizations/lean/TetraStereo/Combinatorics/ArithmeticGate.lean#L32) | Local |
 
 [Back to the index](#find-a-result)
 
@@ -376,8 +392,39 @@ The error multiplier concerns twelve specified squared distances. Algebraic witn
 
 **[Arithmetic reconstruction under symmetry](../families/020/)**
 
-Written arithmetic arguments and finite experiments. No Lean statement is supplied for the factoring reductions or time bounds.
+Divisibility bits, decoding an odd divisor, existence of a successful row for distinct odd primes, directional products and their converse, logarithmic contrasts and a seven-prime example. The 9b query bound and running times remain written arguments. No efficient source of the readings is assumed.
 
-[Nine times the bit length in queries](../preprints/arithmetic/notes/02-linear-reduction.md) · [Directional averages](../preprints/arithmetic/notes/196-interval-masses.md) · [Average cost](../preprints/arithmetic/notes/293-mean-batches.md) · [All notes](../preprints/arithmetic/notes/NOTE_INDEX.md)
+[Lean proof guide](arithmetic/) · [Odd-divisor signatures](../preprints/arithmetic/notes/01-signatures.md) · [Nine times the bit length in queries](../preprints/arithmetic/notes/02-linear-reduction.md) · [Directional averages](../preprints/arithmetic/notes/196-interval-masses.md) · [Average cost](../preprints/arithmetic/notes/293-mean-batches.md) · [All notes](../preprints/arithmetic/notes/NOTE_INDEX.md)
+
+| Qualified name | Source |
+|---|---|
+| [`ArithmeticReconstruction.Signature.digit`](../formalizations/lean/TetraStereo/Combinatorics/ArithmeticSignature.lean#L22) | Local |
+| [`ArithmeticReconstruction.Signature.geometric`](../formalizations/lean/TetraStereo/Combinatorics/ArithmeticSignature.lean#L55) | Local |
+| [`ArithmeticReconstruction.Signature.exact_word`](../formalizations/lean/TetraStereo/Combinatorics/ArithmeticSignature.lean#L120) | Local |
+| [`ArithmeticReconstruction.Signature.injective`](../formalizations/lean/TetraStereo/Combinatorics/ArithmeticSignature.lean#L141) | Local |
+| [`ArithmeticReconstruction.Signature.divisibility`](../formalizations/lean/TetraStereo/Combinatorics/ArithmeticSignature.lean#L159) | Local |
+| [`ArithmeticReconstruction.Signature.read_prime`](../formalizations/lean/TetraStereo/Combinatorics/ArithmeticSignature.lean#L212) | Local |
+| [`ArithmeticReconstruction.Signature.exclusive_row`](../formalizations/lean/TetraStereo/Combinatorics/ArithmeticSignature.lean#L183) | Local |
+| [`ArithmeticReconstruction.Signature.one_row`](../formalizations/lean/TetraStereo/Combinatorics/ArithmeticSignature.lean#L240) | Local |
+| [`ArithmeticReconstruction.transverse`](../formalizations/lean/TetraStereo/Combinatorics/ArithmeticContrast.lean#L43) | Local |
+| [`ArithmeticReconstruction.plane_size`](../formalizations/lean/TetraStereo/Combinatorics/ArithmeticContrast.lean#L60) | Local |
+| [`ArithmeticReconstruction.sum_missing`](../formalizations/lean/TetraStereo/Combinatorics/ArithmeticContrast.lean#L107) | Local |
+| [`ArithmeticReconstruction.product_identity`](../formalizations/lean/TetraStereo/Combinatorics/ArithmeticContrast.lean#L172) | Local |
+| [`ArithmeticReconstruction.unique_target`](../formalizations/lean/TetraStereo/Combinatorics/ArithmeticContrast.lean#L183) | Local |
+| [`ArithmeticReconstruction.coordinate_identity`](../formalizations/lean/TetraStereo/Combinatorics/ArithmeticContrast.lean#L230) | Local |
+| [`ArithmeticReconstruction.normal_form`](../formalizations/lean/TetraStereo/Combinatorics/ArithmeticInverse.lean#L22) | Local |
+| [`ArithmeticReconstruction.reconstruct`](../formalizations/lean/TetraStereo/Combinatorics/ArithmeticInverse.lean#L65) | Local |
+| [`ArithmeticReconstruction.table_iff`](../formalizations/lean/TetraStereo/Combinatorics/ArithmeticInverse.lean#L75) | Local |
+| [`ArithmeticReconstruction.zero_counterexample`](../formalizations/lean/TetraStereo/Combinatorics/ArithmeticInverse.lean#L108) | Local |
+| [`ArithmeticReconstruction.weighted_identity`](../formalizations/lean/TetraStereo/Combinatorics/ArithmeticMeans.lean#L71) | Local |
+| [`ArithmeticReconstruction.log_contrast`](../formalizations/lean/TetraStereo/Combinatorics/ArithmeticMeans.lean#L114) | Local |
+| [`ArithmeticReconstruction.bit_contrast`](../formalizations/lean/TetraStereo/Combinatorics/ArithmeticMeans.lean#L121) | Local |
+| [`ArithmeticReconstruction.power_score`](../formalizations/lean/TetraStereo/Combinatorics/ArithmeticMeans.lean#L132) | Local |
+| [`ArithmeticReconstruction.third_test`](../formalizations/lean/TetraStereo/Combinatorics/ArithmeticMeans.lean#L153) | Local |
+| [`ArithmeticReconstruction.Seven.input`](../formalizations/lean/TetraStereo/Combinatorics/ArithmeticSeven.lean#L28) | Local |
+| [`ArithmeticReconstruction.Seven.labels`](../formalizations/lean/TetraStereo/Combinatorics/ArithmeticSeven.lean#L31) | Local |
+| [`ArithmeticReconstruction.Seven.readings`](../formalizations/lean/TetraStereo/Combinatorics/ArithmeticSeven.lean#L33) | Local |
+| [`ArithmeticReconstruction.Seven.all_targets`](../formalizations/lean/TetraStereo/Combinatorics/ArithmeticSeven.lean#L36) | Local |
+| [`ArithmeticReconstruction.Seven.recover_seventeen`](../formalizations/lean/TetraStereo/Combinatorics/ArithmeticSeven.lean#L40) | Local |
 
 [Back to the index](#find-a-result)

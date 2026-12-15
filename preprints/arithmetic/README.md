@@ -6,6 +6,8 @@
 
 The investigation began with a question about ring geometry. If each pair of conditions admits a solution, can one object satisfy all of them? In arithmetic the object can be a single prime that must account for several observations. [The starting example](notes/05-origins.md) and [the coordinate essay](notes/prime-axes.md) describe the connection.
 
+The [proof guide](../../formalizations/arithmetic/) connects the arithmetic to [musical shifts](../../families/008/ARITHMETIC.md), [a common prime witness](../../families/011/ARITHMETIC.md) and [counts of optimal ring assignments](../../families/018/ARITHMETIC.md). These additions are outside the archived notebook.
+
 ## Choose a question
 
 | Question | Start here | What to check |
@@ -22,7 +24,7 @@ The investigation began with a question about ring geometry. If each pair of con
 
 For the coordinate systems of [note 196](notes/196-interval-masses.md), the deterministic construction in note 203 gives a worst-case bound of $\widetilde O(N^{1/5})$. Note 293 derives a mean bound of $\widetilde O(N^{1/6})$ for a product of two distinct primes of equal bit length. Fix one prime and draw the other uniformly among the remaining primes of that width. The algorithm knows the width promise and has a slower fallback. It finds a split before calculating the means. Both displays suppress polynomial factors in the input bit length and coordinate parameters.
 
-Both bounds are exponential in the bit length of $N$. The notes leave the universal classical polynomial-time problem open. The [detailed research record](notes/README.md) includes earlier proposals, negative results and the hypotheses needed to interpret subsequent refinements. The collection makes no claim of peer review, Lean verification or historical priority for these arguments.
+Both bounds are exponential in the bit length of $N$. The notes leave the universal classical polynomial-time problem open. The [detailed research record](notes/README.md) includes earlier proposals, negative results and the hypotheses needed to interpret subsequent refinements. The collection makes no claim of peer review or historical priority. The [separate Lean development](../../formalizations/arithmetic/) checks selected arguments in notes 01, 194 and 196 and extends the decoder and converse. The time bounds and the 9b query count remain written arguments.
 
 ## Evidence and provenance
 

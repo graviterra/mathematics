@@ -1,0 +1,68 @@
+import TetraStereo.Combinatorics.ArithmeticSignature
+import TetraStereo.Combinatorics.ArithmeticContrast
+import TetraStereo.Combinatorics.ArithmeticInverse
+import TetraStereo.Combinatorics.ArithmeticMeans
+import TetraStereo.Combinatorics.ArithmeticSeven
+import TetraStereo.Combinatorics.ArithmeticCorrelation
+import TetraStereo.Combinatorics.ArithmeticSparse
+import TetraStereo.Combinatorics.ArithmeticGauge
+import TetraStereo.Combinatorics.ArithmeticGate
+
+/-! # Selected arithmetic reconstruction theorems -/
+
+-- Family 020 · Signature
+assert_kernel_only ArithmeticReconstruction.Signature.digit
+assert_kernel_only ArithmeticReconstruction.Signature.geometric
+assert_kernel_only ArithmeticReconstruction.Signature.exact_word
+assert_kernel_only ArithmeticReconstruction.Signature.injective
+assert_kernel_only ArithmeticReconstruction.Signature.divisibility
+assert_kernel_only ArithmeticReconstruction.Signature.read_prime
+assert_kernel_only ArithmeticReconstruction.Signature.exclusive_row
+assert_kernel_only ArithmeticReconstruction.Signature.one_row
+
+-- Family 020 · Contrast
+assert_kernel_only ArithmeticReconstruction.transverse
+assert_kernel_only ArithmeticReconstruction.plane_size
+assert_kernel_only ArithmeticReconstruction.sum_missing
+assert_kernel_only ArithmeticReconstruction.product_identity
+assert_kernel_only ArithmeticReconstruction.unique_target
+assert_kernel_only ArithmeticReconstruction.coordinate_identity
+
+-- Family 020 · Inverse
+assert_kernel_only ArithmeticReconstruction.normal_form
+assert_kernel_only ArithmeticReconstruction.reconstruct
+assert_kernel_only ArithmeticReconstruction.table_iff
+assert_kernel_only ArithmeticReconstruction.zero_counterexample
+
+-- Family 020 · Means
+assert_kernel_only ArithmeticReconstruction.weighted_identity
+assert_kernel_only ArithmeticReconstruction.log_contrast
+assert_kernel_only ArithmeticReconstruction.bit_contrast
+assert_kernel_only ArithmeticReconstruction.power_score
+assert_kernel_only ArithmeticReconstruction.third_test
+
+-- Family 020 · Seven
+assert_kernel_only ArithmeticReconstruction.Seven.input
+assert_kernel_only ArithmeticReconstruction.Seven.labels
+assert_kernel_only ArithmeticReconstruction.Seven.readings
+assert_kernel_only ArithmeticReconstruction.Seven.all_targets
+assert_kernel_only ArithmeticReconstruction.Seven.recover_seventeen
+
+-- Family 008 · Correlation
+assert_kernel_only ArithmeticReconstruction.autocorrelation_transfer
+assert_kernel_only ArithmeticReconstruction.stripe_pair
+assert_kernel_only ArithmeticReconstruction.pair_reading
+
+-- Family 011 · Sparse
+assert_kernel_only ArithmeticReconstruction.Sparse.swap_required
+assert_kernel_only ArithmeticReconstruction.Sparse.triple
+assert_kernel_only ArithmeticReconstruction.Sparse.all_tests
+
+-- Family 018 · Gauge
+assert_kernel_only ArithmeticReconstruction.Gauge.normalized_eq
+assert_kernel_only ArithmeticReconstruction.Gauge.pooled_identity
+assert_kernel_only ArithmeticReconstruction.Gauge.histogram_test
+assert_kernel_only ArithmeticReconstruction.Gauge.pooled_iff
+
+-- Family 018 · Gate
+assert_kernel_only ArithmeticReconstruction.Gate.unique_and

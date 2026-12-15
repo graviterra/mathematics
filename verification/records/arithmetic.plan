@@ -1,0 +1,30 @@
+bounded Lean build: exact topological plan contains 28 modules
+bounded Lean build: dependency selection contains 28 modules
+  TetraStereo.KernelOnly
+  TetraStereo.Combinatorics.ArithmeticContrast
+  TetraStereo.Combinatorics.ArithmeticMeans
+  TetraStereo.Combinatorics.ArithmeticCorrelation
+  TetraStereo.Combinatorics.ArithmeticGate
+  TetraStereo.Combinatorics.ArithmeticInverse
+  TetraStereo.Combinatorics.HexagonAlignment
+  TetraStereo.Combinatorics.HexagonStrip
+  TetraStereo.Combinatorics.HexagonCageAxis
+  TetraStereo.Combinatorics.HexagonCageCross
+  TetraStereo.Combinatorics.HexagonCageTest
+  TetraStereo.Combinatorics.UniversalCarbonSegment
+  TetraStereo.Combinatorics.UniversalSyntax
+  TetraStereo.Combinatorics.UniversalCarbonArithmetic
+  TetraStereo.Combinatorics.UniversalCarbon
+  TetraStereo.Combinatorics.HexagonNormal
+  TetraStereo.Combinatorics.UniversalStereoAlkene
+  TetraStereo.Combinatorics.UniversalStereoBands
+  TetraStereo.Combinatorics.UniversalStereoSegments
+  TetraStereo.Combinatorics.UniversalStereo
+  TetraStereo.Combinatorics.UniversalPlaneData
+  TetraStereo.Combinatorics.UniversalGaugeTransport
+  TetraStereo.Combinatorics.UniversalGaugeProbe
+  TetraStereo.Combinatorics.ArithmeticGauge
+  TetraStereo.Combinatorics.ArithmeticSeven
+  TetraStereo.Combinatorics.ArithmeticSignature
+  TetraStereo.Combinatorics.ArithmeticSparse
+  TetraStereo.Combinatorics.ArithmeticResults

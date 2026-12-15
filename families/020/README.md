@@ -39,6 +39,16 @@ The label of 17 is 111, so all four tests that keep it have even parity. For any
 
 In the [general calculation](../../preprints/arithmetic/notes/196-interval-masses.md), subtracting the overall average of the logarithms from a restricted average isolates all the prime powers whose nonzero labels lie on one line. A zero label belongs to every test and cancels. If two primes share a line they can remain tied. In [a recorded example](../../preprints/arithmetic/notes/202-period-parity.md), 281 and 283 agree on all 31 directions tested. A different measurement separates them.
 
+## Which parts are proved in Lean?
+
+[The proof guide](../../formalizations/arithmetic/) covers the binomial divisibility bits, the odd-divisor decoder, these seven fourth powers and the general reconstruction theorem. For positive integer weights, two complete tables coincide exactly when their totals and the products on every nonzero direction agree. A zero **weight** can defeat this converse. Zero **labels** are allowed.
+
+Three related studies vary which information is available.
+
+- [008](../008/ARITHMETIC.md) asks what survives if only correlations are observed. Pair measurements recover positive line weights. A shifted example needs four-point measurements to locate the shift.
+- [011](../011/ARITHMETIC.md) shows how 11 readings recover the 31 directional products of note 196 by grouping prime powers that answer every test alike.
+- [018](../018/ARITHMETIC.md) replaces the individual prime powers by equal weights. A table of products of ring counts then determines the multiplicity of each direction under a specified transfer rule.
+
 ## What would it take to start with the integer alone?
 
 The table supplies information about the factors. Even a single reading here already gives a proper divisor. The calculation explains how to isolate a particular prime **given these readings**. Producing enough informative readings cheaply from an arbitrary integer remains open.

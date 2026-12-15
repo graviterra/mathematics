@@ -1,8 +1,12 @@
 # What has a Lean statement?
 
-[107 named declarations](THEOREMS.md) · [Family guides](../CONTENTS.md) · [Machine-readable register](manifest.json) · [Assertions at the three local entry points](endpoints.csv) · [How to check](../verification/)
+[146 named declarations](THEOREMS.md) · [Family guides](../CONTENTS.md) · [Machine-readable register](manifest.json) · [Assertions at the four local entry points](endpoints.csv) · [How to check](../verification/)
 
 Each entry identifies the scope of the selected declarations. The register uses the original qualified names. The links point to either the exact Stereolib snapshot or a local source copy. A theorem about an input model leaves open the choice of that model. An empty list means no declaration is offered here for the principal claim.
+
+## Arithmetic reconstruction
+
+[ArithmeticResults](lean/TetraStereo/Combinatorics/ArithmeticResults.lean) checks 39 theorems in Families 008, 011, 018 and 020. The [proof guide](arithmetic/) explains the decoder, inverse, zero-weight counterexample, assumptions and replay. The [run](../verification/records/arithmetic.log) built all 28 project modules in the [plan](../verification/records/arithmetic.plan) using a trusted dependency cache.
 
 ## Empty lattice simplices
 
@@ -85,7 +89,7 @@ Forty configurations and two disjoint sets of twenty. Import and conversion beha
 
 ### [008 · Musical ambiguity and multiscale reconstruction](../families/008/README.md)
 
-Finite musical census and written molecular construction. No Lean coverage claimed for the music result.
+The musical census is finite and the molecular construction is written. The [three arithmetic statements](THEOREMS.md#family-008) prove the pair-correlation formula in the [shift study](../families/008/ARITHMETIC.md).
 
 [Companion reading](../preprints/fiber/)
 
@@ -112,7 +116,7 @@ Ideal straight unit bonds, exact tetrahedral geometry, indexed turns. Cover-base
 
 ### [011 · One geometry for every ring](../families/011/README.md)
 
-Rational polynomial constraints over the reals, with full input lists where required. The fourteen-site gap and inversion use the narrower diamond walk model.
+Rational polynomial constraints over the reals, with full input lists where required. The fourteen-site gap and inversion use the narrower diamond walk model. See also the [Lean proof for three-coordinate labels](THEOREMS.md#family-011) and the [general count](../families/011/ARITHMETIC.md).
 
 [Companion reading](../preprints/geometry/)
 
@@ -188,7 +192,7 @@ Frames cover the labels and links connect each label’s occurrences. Distinctne
 
 ### [018 · What the number of best matches reveals](../families/018/README.md)
 
-A common assignment for supplied readings. Eleven-query recovery assumes the transfer law. The ideal 72-cycle derivation and sharp adaptive and fixed query counts have separate computational evidence.
+A common assignment for supplied readings. Eleven-query recovery assumes the transfer law. The ideal 72-cycle derivation and sharp adaptive and fixed query counts have separate computational evidence. The [arithmetic extension](../families/018/ARITHMETIC.md) includes [five local theorems](THEOREMS.md#family-018) on pooled counts and a Boolean gate.
 
 [Companion reading](https://github.com/graviterra/stereolib/blob/a03da418a67a4122d98554c581d9f0e74ff4c3f0/docs/research-notes/geometry/gauge/README.md)
 
@@ -209,4 +213,4 @@ The error multiplier concerns twelve specified squared distances. Algebraic witn
 
 ### [020 · Arithmetic reconstruction under symmetry](../families/020/README.md)
 
-The [arithmetic notebook](../preprints/arithmetic/) contains written reductions, complexity arguments and finite calculations. No Lean declarations accompany this family. The [offline checks](../verification/#check-the-arithmetic-in-family-020) cover the numerical example, reference averages and file integrity.
+The [arithmetic notebook](../preprints/arithmetic/) contains written reductions, complexity arguments and finite calculations. The [28 selected declarations](THEOREMS.md#family-020) cover the divisor decoder, a successful row for distinct odd primes, directional reconstruction and the seven-prime example. The [proof guide](arithmetic/) separates these from the written query bound and time estimates. The [offline checks](../verification/#check-the-arithmetic-in-family-020) cover the numerical example, reference averages and file integrity.

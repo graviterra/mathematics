@@ -409,8 +409,30 @@
     {
       "id": "008",
       "guide": "families/008/README.md",
-      "scope": "Finite musical census and written molecular construction. No Lean coverage claimed for the music result.",
-      "declarations": []
+      "scope": "The Lean statements here concern pair measurements on a finite vector space. They recover the squared weight of one shifted stripe. The chord census, the three-stencil result and the general theorem about offsets have separate evidence.",
+      "declarations": [
+        {
+          "name": "ArithmeticReconstruction.autocorrelation_transfer",
+          "file": "formalizations/lean/TetraStereo/Combinatorics/ArithmeticCorrelation.lean",
+          "line": 60,
+          "edition": "local",
+          "sha256": "f02648775272ecfa0b20fb8228442eac54ae51af4da3033172f80e6a5fd48ef0"
+        },
+        {
+          "name": "ArithmeticReconstruction.stripe_pair",
+          "file": "formalizations/lean/TetraStereo/Combinatorics/ArithmeticCorrelation.lean",
+          "line": 85,
+          "edition": "local",
+          "sha256": "f02648775272ecfa0b20fb8228442eac54ae51af4da3033172f80e6a5fd48ef0"
+        },
+        {
+          "name": "ArithmeticReconstruction.pair_reading",
+          "file": "formalizations/lean/TetraStereo/Combinatorics/ArithmeticCorrelation.lean",
+          "line": 118,
+          "edition": "local",
+          "sha256": "f02648775272ecfa0b20fb8228442eac54ae51af4da3033172f80e6a5fd48ef0"
+        }
+      ]
     },
     {
       "id": "009",
@@ -513,7 +535,7 @@
     {
       "id": "011",
       "guide": "families/011/README.md",
-      "scope": "Rational polynomial constraints over the reals, with full input lists where required. The fourteen-site gap and inversion use the narrower diamond walk model.",
+      "scope": "Rational polynomial constraints over the reals, with full input lists where required. The fourteen-site gap and inversion use the narrower diamond walk model. For the arithmetic supplement, Lean proves the three-coordinate separation result. The general optimal count is a written proof.",
       "declarations": [
         {
           "name": "TetraStereo.Combinatorics.Universal.decideSat_iff",
@@ -591,6 +613,27 @@
           "line": 128,
           "edition": "local",
           "sha256": "08bb6bc956c8b8ce68b839539421c19adfce5872bec22338670be996ce00c0af"
+        },
+        {
+          "name": "ArithmeticReconstruction.Sparse.swap_required",
+          "file": "formalizations/lean/TetraStereo/Combinatorics/ArithmeticSparse.lean",
+          "line": 39,
+          "edition": "local",
+          "sha256": "9e97151be3be6beeae7dda9aeb0ffb861e898b83f41c91d7e13c365ae8a8ba39"
+        },
+        {
+          "name": "ArithmeticReconstruction.Sparse.triple",
+          "file": "formalizations/lean/TetraStereo/Combinatorics/ArithmeticSparse.lean",
+          "line": 99,
+          "edition": "local",
+          "sha256": "9e97151be3be6beeae7dda9aeb0ffb861e898b83f41c91d7e13c365ae8a8ba39"
+        },
+        {
+          "name": "ArithmeticReconstruction.Sparse.all_tests",
+          "file": "formalizations/lean/TetraStereo/Combinatorics/ArithmeticSparse.lean",
+          "line": 123,
+          "edition": "local",
+          "sha256": "9e97151be3be6beeae7dda9aeb0ffb861e898b83f41c91d7e13c365ae8a8ba39"
         }
       ]
     },
@@ -874,7 +917,7 @@
     {
       "id": "018",
       "guide": "families/018/README.md",
-      "scope": "A common assignment for supplied readings. Eleven-query recovery assumes the transfer law. The ideal 72-cycle derivation and sharp adaptive and fixed query counts have separate computational evidence.",
+      "scope": "Eleven-query recovery and the pooled product theorem assume the original transfer law. The unique extension of a Boolean AND gate is checked locally. The ideal 72-cycle derivation, margin searches and circuit-to-ring argument have separate evidence.",
       "stereolib_commit": "a03da418a67a4122d98554c581d9f0e74ff4c3f0",
       "study": "docs/research-notes/geometry/gauge/README.md",
       "package": "docs/research-notes/packages/universal-gauge.zip",
@@ -906,6 +949,41 @@
           "line": 45,
           "edition": "stereolib",
           "sha256": "be4c732fefb32a5cc0aca2b38d7ddf2674aa180f05e2dc6974c453388bc68be5"
+        },
+        {
+          "name": "ArithmeticReconstruction.Gauge.normalized_eq",
+          "file": "formalizations/lean/TetraStereo/Combinatorics/ArithmeticGauge.lean",
+          "line": 48,
+          "edition": "local",
+          "sha256": "995aa1a501920ee74239a00891395e4bb9687bd68884cc45a74eece5d22ff53b"
+        },
+        {
+          "name": "ArithmeticReconstruction.Gauge.pooled_identity",
+          "file": "formalizations/lean/TetraStereo/Combinatorics/ArithmeticGauge.lean",
+          "line": 74,
+          "edition": "local",
+          "sha256": "995aa1a501920ee74239a00891395e4bb9687bd68884cc45a74eece5d22ff53b"
+        },
+        {
+          "name": "ArithmeticReconstruction.Gauge.histogram_test",
+          "file": "formalizations/lean/TetraStereo/Combinatorics/ArithmeticGauge.lean",
+          "line": 83,
+          "edition": "local",
+          "sha256": "995aa1a501920ee74239a00891395e4bb9687bd68884cc45a74eece5d22ff53b"
+        },
+        {
+          "name": "ArithmeticReconstruction.Gauge.pooled_iff",
+          "file": "formalizations/lean/TetraStereo/Combinatorics/ArithmeticGauge.lean",
+          "line": 112,
+          "edition": "local",
+          "sha256": "995aa1a501920ee74239a00891395e4bb9687bd68884cc45a74eece5d22ff53b"
+        },
+        {
+          "name": "ArithmeticReconstruction.Gate.unique_and",
+          "file": "formalizations/lean/TetraStereo/Combinatorics/ArithmeticGate.lean",
+          "line": 32,
+          "edition": "local",
+          "sha256": "e50f708e8839755417e8f9e412c45fcfaf136b9cafd36ce913ab5be610fa63bc"
         }
       ]
     },
@@ -978,8 +1056,205 @@
     {
       "id": "020",
       "guide": "families/020/README.md",
-      "scope": "Written arithmetic arguments and finite experiments. No Lean statement is supplied for the factoring reductions or time bounds.",
-      "declarations": []
+      "scope": "Divisibility bits, decoding an odd divisor, existence of a successful row for distinct odd primes, directional products and their converse, logarithmic contrasts and a seven-prime example. The 9b query bound and running times remain written arguments. No efficient source of the readings is assumed.",
+      "declarations": [
+        {
+          "name": "ArithmeticReconstruction.Signature.digit",
+          "file": "formalizations/lean/TetraStereo/Combinatorics/ArithmeticSignature.lean",
+          "line": 22,
+          "edition": "local",
+          "sha256": "9e03199f80db8972ea8fa32065f96b05d67724a6add007dbf2a9d1b88a89a45d"
+        },
+        {
+          "name": "ArithmeticReconstruction.Signature.geometric",
+          "file": "formalizations/lean/TetraStereo/Combinatorics/ArithmeticSignature.lean",
+          "line": 55,
+          "edition": "local",
+          "sha256": "9e03199f80db8972ea8fa32065f96b05d67724a6add007dbf2a9d1b88a89a45d"
+        },
+        {
+          "name": "ArithmeticReconstruction.Signature.exact_word",
+          "file": "formalizations/lean/TetraStereo/Combinatorics/ArithmeticSignature.lean",
+          "line": 120,
+          "edition": "local",
+          "sha256": "9e03199f80db8972ea8fa32065f96b05d67724a6add007dbf2a9d1b88a89a45d"
+        },
+        {
+          "name": "ArithmeticReconstruction.Signature.injective",
+          "file": "formalizations/lean/TetraStereo/Combinatorics/ArithmeticSignature.lean",
+          "line": 141,
+          "edition": "local",
+          "sha256": "9e03199f80db8972ea8fa32065f96b05d67724a6add007dbf2a9d1b88a89a45d"
+        },
+        {
+          "name": "ArithmeticReconstruction.Signature.divisibility",
+          "file": "formalizations/lean/TetraStereo/Combinatorics/ArithmeticSignature.lean",
+          "line": 159,
+          "edition": "local",
+          "sha256": "9e03199f80db8972ea8fa32065f96b05d67724a6add007dbf2a9d1b88a89a45d"
+        },
+        {
+          "name": "ArithmeticReconstruction.Signature.read_prime",
+          "file": "formalizations/lean/TetraStereo/Combinatorics/ArithmeticSignature.lean",
+          "line": 212,
+          "edition": "local",
+          "sha256": "9e03199f80db8972ea8fa32065f96b05d67724a6add007dbf2a9d1b88a89a45d"
+        },
+        {
+          "name": "ArithmeticReconstruction.Signature.exclusive_row",
+          "file": "formalizations/lean/TetraStereo/Combinatorics/ArithmeticSignature.lean",
+          "line": 183,
+          "edition": "local",
+          "sha256": "9e03199f80db8972ea8fa32065f96b05d67724a6add007dbf2a9d1b88a89a45d"
+        },
+        {
+          "name": "ArithmeticReconstruction.Signature.one_row",
+          "file": "formalizations/lean/TetraStereo/Combinatorics/ArithmeticSignature.lean",
+          "line": 240,
+          "edition": "local",
+          "sha256": "9e03199f80db8972ea8fa32065f96b05d67724a6add007dbf2a9d1b88a89a45d"
+        },
+        {
+          "name": "ArithmeticReconstruction.transverse",
+          "file": "formalizations/lean/TetraStereo/Combinatorics/ArithmeticContrast.lean",
+          "line": 43,
+          "edition": "local",
+          "sha256": "491684da1a3ac87c5d378acba6524f6d843c6b84a0bfb9ed9a79519f0c8194ba"
+        },
+        {
+          "name": "ArithmeticReconstruction.plane_size",
+          "file": "formalizations/lean/TetraStereo/Combinatorics/ArithmeticContrast.lean",
+          "line": 60,
+          "edition": "local",
+          "sha256": "491684da1a3ac87c5d378acba6524f6d843c6b84a0bfb9ed9a79519f0c8194ba"
+        },
+        {
+          "name": "ArithmeticReconstruction.sum_missing",
+          "file": "formalizations/lean/TetraStereo/Combinatorics/ArithmeticContrast.lean",
+          "line": 107,
+          "edition": "local",
+          "sha256": "491684da1a3ac87c5d378acba6524f6d843c6b84a0bfb9ed9a79519f0c8194ba"
+        },
+        {
+          "name": "ArithmeticReconstruction.product_identity",
+          "file": "formalizations/lean/TetraStereo/Combinatorics/ArithmeticContrast.lean",
+          "line": 172,
+          "edition": "local",
+          "sha256": "491684da1a3ac87c5d378acba6524f6d843c6b84a0bfb9ed9a79519f0c8194ba"
+        },
+        {
+          "name": "ArithmeticReconstruction.unique_target",
+          "file": "formalizations/lean/TetraStereo/Combinatorics/ArithmeticContrast.lean",
+          "line": 183,
+          "edition": "local",
+          "sha256": "491684da1a3ac87c5d378acba6524f6d843c6b84a0bfb9ed9a79519f0c8194ba"
+        },
+        {
+          "name": "ArithmeticReconstruction.coordinate_identity",
+          "file": "formalizations/lean/TetraStereo/Combinatorics/ArithmeticContrast.lean",
+          "line": 230,
+          "edition": "local",
+          "sha256": "491684da1a3ac87c5d378acba6524f6d843c6b84a0bfb9ed9a79519f0c8194ba"
+        },
+        {
+          "name": "ArithmeticReconstruction.normal_form",
+          "file": "formalizations/lean/TetraStereo/Combinatorics/ArithmeticInverse.lean",
+          "line": 22,
+          "edition": "local",
+          "sha256": "cfbf84bf5ea5db938f37e6e14fd83fff522927c1130b3e3664173a50b10cf2d0"
+        },
+        {
+          "name": "ArithmeticReconstruction.reconstruct",
+          "file": "formalizations/lean/TetraStereo/Combinatorics/ArithmeticInverse.lean",
+          "line": 65,
+          "edition": "local",
+          "sha256": "cfbf84bf5ea5db938f37e6e14fd83fff522927c1130b3e3664173a50b10cf2d0"
+        },
+        {
+          "name": "ArithmeticReconstruction.table_iff",
+          "file": "formalizations/lean/TetraStereo/Combinatorics/ArithmeticInverse.lean",
+          "line": 75,
+          "edition": "local",
+          "sha256": "cfbf84bf5ea5db938f37e6e14fd83fff522927c1130b3e3664173a50b10cf2d0"
+        },
+        {
+          "name": "ArithmeticReconstruction.zero_counterexample",
+          "file": "formalizations/lean/TetraStereo/Combinatorics/ArithmeticInverse.lean",
+          "line": 108,
+          "edition": "local",
+          "sha256": "cfbf84bf5ea5db938f37e6e14fd83fff522927c1130b3e3664173a50b10cf2d0"
+        },
+        {
+          "name": "ArithmeticReconstruction.weighted_identity",
+          "file": "formalizations/lean/TetraStereo/Combinatorics/ArithmeticMeans.lean",
+          "line": 71,
+          "edition": "local",
+          "sha256": "12ef143282a20f6970b1d387ffb12e565aa64769f4eece99be739a5a4f29da72"
+        },
+        {
+          "name": "ArithmeticReconstruction.log_contrast",
+          "file": "formalizations/lean/TetraStereo/Combinatorics/ArithmeticMeans.lean",
+          "line": 114,
+          "edition": "local",
+          "sha256": "12ef143282a20f6970b1d387ffb12e565aa64769f4eece99be739a5a4f29da72"
+        },
+        {
+          "name": "ArithmeticReconstruction.bit_contrast",
+          "file": "formalizations/lean/TetraStereo/Combinatorics/ArithmeticMeans.lean",
+          "line": 121,
+          "edition": "local",
+          "sha256": "12ef143282a20f6970b1d387ffb12e565aa64769f4eece99be739a5a4f29da72"
+        },
+        {
+          "name": "ArithmeticReconstruction.power_score",
+          "file": "formalizations/lean/TetraStereo/Combinatorics/ArithmeticMeans.lean",
+          "line": 132,
+          "edition": "local",
+          "sha256": "12ef143282a20f6970b1d387ffb12e565aa64769f4eece99be739a5a4f29da72"
+        },
+        {
+          "name": "ArithmeticReconstruction.third_test",
+          "file": "formalizations/lean/TetraStereo/Combinatorics/ArithmeticMeans.lean",
+          "line": 153,
+          "edition": "local",
+          "sha256": "12ef143282a20f6970b1d387ffb12e565aa64769f4eece99be739a5a4f29da72"
+        },
+        {
+          "name": "ArithmeticReconstruction.Seven.input",
+          "file": "formalizations/lean/TetraStereo/Combinatorics/ArithmeticSeven.lean",
+          "line": 28,
+          "edition": "local",
+          "sha256": "e527eb295188c17a3d28d1bcbb0880f3ecaf91c55d2f9497ac75c6059cef5954"
+        },
+        {
+          "name": "ArithmeticReconstruction.Seven.labels",
+          "file": "formalizations/lean/TetraStereo/Combinatorics/ArithmeticSeven.lean",
+          "line": 31,
+          "edition": "local",
+          "sha256": "e527eb295188c17a3d28d1bcbb0880f3ecaf91c55d2f9497ac75c6059cef5954"
+        },
+        {
+          "name": "ArithmeticReconstruction.Seven.readings",
+          "file": "formalizations/lean/TetraStereo/Combinatorics/ArithmeticSeven.lean",
+          "line": 33,
+          "edition": "local",
+          "sha256": "e527eb295188c17a3d28d1bcbb0880f3ecaf91c55d2f9497ac75c6059cef5954"
+        },
+        {
+          "name": "ArithmeticReconstruction.Seven.all_targets",
+          "file": "formalizations/lean/TetraStereo/Combinatorics/ArithmeticSeven.lean",
+          "line": 36,
+          "edition": "local",
+          "sha256": "e527eb295188c17a3d28d1bcbb0880f3ecaf91c55d2f9497ac75c6059cef5954"
+        },
+        {
+          "name": "ArithmeticReconstruction.Seven.recover_seventeen",
+          "file": "formalizations/lean/TetraStereo/Combinatorics/ArithmeticSeven.lean",
+          "line": 40,
+          "edition": "local",
+          "sha256": "e527eb295188c17a3d28d1bcbb0880f3ecaf91c55d2f9497ac75c6059cef5954"
+        }
+      ]
     }
   ]
 }

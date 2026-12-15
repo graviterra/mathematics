@@ -14,7 +14,13 @@ The checker verifies [file digests](SHA256SUMS), the paper and question indexes,
 
 ## Check the arithmetic in family 020
 
-The same command checks the [notebook manifest](../preprints/arithmetic/notes/SHA256SUMS), compares each file with its [offline copy](packages/arithmetic.zip) and verifies the 293 links in the [numbered index](../preprints/arithmetic/notes/NOTE_INDEX.md). It reconstructs [the seven readings](../families/020/) using sets of squares modulo 3, 5 and 7 and verifies the fourth-power identity for every target.
+For the 39 Lean entry checks, follow the [bounded replay](../formalizations/arithmetic/#replay-the-39-entry-checks). The Python command checks the index against the assertions and declaration lines. It invokes no compiler.
+
+- For [008](../families/008/ARITHMETIC.md) it compares the 68 direct sums over 4,913 starts apiece with the permutation counts and confirms the 17 signatures.
+- For [011](../families/011/ARITHMETIC.md) it enumerates 4,368 candidate lists of ten or eleven tests. On 14 fixed examples trial division supplies the 11 readings, then the decoder uses only the integer and those readings. The checker compares each reconstructed list of 31 masses with the stored digest.
+- For [018](../families/018/ARITHMETIC.md#evidence-and-replay) run the separate replay at the end of the supplement. It checks the three margin ranges and 6,144 joint cases. The archived zero-margin lower bounds remain separate evidence.
+
+The offline checker also checks the [notebook manifest](../preprints/arithmetic/notes/SHA256SUMS), compares each file with its [offline copy](packages/arithmetic.zip) and verifies the 293 links in the [numbered index](../preprints/arithmetic/notes/NOTE_INDEX.md). It reconstructs [the seven readings](../families/020/) using sets of squares modulo 3, 5 and 7 and verifies the fourth-power identity for every target.
 
 For [the 140 recorded products](../preprints/arithmetic/notes/mean-batches.csv), the checker takes the two supplied factors, constructs all 125 grouped products per input and checks the 31 directions. It verifies the 4,340 integer identities and compares the 140 reference digests in the `averages` column. This tests the reference outputs. The search transcript in `digest`, the time bounds and the other trials require separate review.
 
@@ -68,7 +74,7 @@ The [cage report](data/cages.json) includes 96 relabelings and the counts 0, 2, 
 
 ## Read the Lean evidence
 
-[Source register](../formalizations/README.md) · [The 118 local entry assertions](../formalizations/endpoints.csv) · [Source inventory](records/origin.csv)
+[Source register](../formalizations/README.md) · [The 157 local entry assertions](../formalizations/endpoints.csv) · [Source inventory](records/origin.csv)
 
 The two archived geometry logs describe earlier focused runs on Lean 4.28.0 with cached dependencies, a 4 GiB aggregate memory limit and swap disabled for the build scope. Lake warned of local changes in dependency checkouts. Original filenames and module imports are preserved. Logs abbreviate the original project directory. Assertions count checks in two entry files. A correct axiom check still requires reading the statement to understand its assumptions.
 
@@ -80,7 +86,7 @@ python3 -B tools/build_lean_project_bounded.py --check --module TetraStereo.Comb
 python3 -B tools/build_lean_project_bounded.py --check --module TetraStereo.Combinatorics.UniversalResults
 ```
 
-The combined source extract contains 193 project modules. The earlier cage log counted a smaller source tree. The helper reads the Git index, so plan inspection requires a checkout. The original Lakefile refers to unrelated targets outside this extract. Never run an umbrella build. Any actual compilation requires the bounded helper, a single reviewed module and an enforced aggregate memory limit covering every descendant. See [Stereolib's build rules](https://github.com/graviterra/stereolib/blob/9419aa0a94fb25bc5a0f9aebdbd4688e7a628ec6/BUILDING.md). The two geometry logs are preserved records. The empty-simplex study above has a separate fresh run.
+The geometry extract contains 193 project modules. The ten new arithmetic files bring the local tree to 203. The arithmetic replay stages its separate 28-module plan from the local sources and the gauge archive. The earlier cage log counted a smaller source tree. The helper reads the Git index, so plan inspection requires a checkout. The original Lakefile refers to unrelated targets outside this extract. Never run an umbrella build. Any actual compilation requires the bounded helper, a single reviewed module and an enforced aggregate memory limit covering every descendant. See [Stereolib's build rules](https://github.com/graviterra/stereolib/blob/9419aa0a94fb25bc5a0f9aebdbd4688e7a628ec6/BUILDING.md). The two geometry logs are preserved records. The empty-simplex study above has a separate fresh run.
 
 ## Source boundaries
 

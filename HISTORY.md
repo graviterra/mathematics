@@ -1,5 +1,9 @@
 # Edition history
 
+## 15 December 2026 · Arithmetic proofs and three connections
+
+A [focused Lean replay](formalizations/arithmetic/) checks 39 selected results, including the odd-divisor decoder at arbitrary scale, the information preserved by positive product tables and a zero-weight counterexample. The [shift experiment](families/008/ARITHMETIC.md), [sparse measurements](families/011/ARITHMETIC.md) and [ring counts](families/018/ARITHMETIC.md) extend the arithmetic in three directions. Their guides distinguish written proofs from machine checks. The original notebook and its ZIP are unchanged.
+
 ## 15 December 2026 · Research highlights and named proofs
 
 The [homepage](README.md) groups all 20 families by subject and evidence. The [theorem index](formalizations/THEOREMS.md) links 107 selected declarations to their source lines and lists separate evidence for the four families without a Lean entry. The offline checker compares the names, links and family assignments with the register. This navigation update adds no new mathematical claims.

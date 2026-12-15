@@ -32,13 +32,19 @@ What if we change some of the eight settings? Starting from [the prescribed step
 
 Each of [seven supplied readings](families/020/) combines three prime factors of 1,611,580,399. Multiply the integer by the readings whose tests have an even number of ones, then divide by the other four readings. Six primes cancel, leaving **83,521 = 17⁴**. The [general identity](preprints/arithmetic/notes/196-interval-masses.md) explains when several primes stay tied. Obtaining enough information efficiently from an arbitrary integer remains open.
 
-[Work through the illustration](ARITHMETIC.pdf) · [Read 23 findings](preprints/arithmetic/notes/DISCOVERIES.md) · [Browse 293 notes](preprints/arithmetic/notes/NOTE_INDEX.md) · [Check the arithmetic](verification/#check-the-arithmetic-in-family-020)
+[Work through the illustration](ARITHMETIC.pdf) · [See the 39 Lean results](formalizations/arithmetic/) · [Read 23 findings](preprints/arithmetic/notes/DISCOVERIES.md) · [Browse 293 notes](preprints/arithmetic/notes/NOTE_INDEX.md) · [Check the arithmetic](verification/#check-the-arithmetic-in-family-020)
+
+### What must come from the same prime?
+
+Eleven exact measurements on pairs of coordinates recover all **31 directional products** in a three-coordinate experiment over the five-element field. The key is to keep track of which conditions hold for the same prime. Among 3,003 possible sets of ten such tests, none separates every label. Of 1,365 sets of eleven, twelve succeed.
+
+[See the sharp count and proof](families/011/ARITHMETIC.md) · [Inspect the Lean separation theorem](formalizations/THEOREMS.md#family-011) · [Replay the 14 tables](verification/#check-the-arithmetic-in-family-020)
 
 ## Theorems and proofs by subject
 
 [Arithmetic](#arithmetic-and-lattices) · [Ring geometry](#ring-geometry-and-shared-constraints) · [Motion](#motion-and-configuration-spaces) · [Measurement](#measurement-and-reconstruction)
 
-Each result links to a guide with examples and assumptions. The [Lean index](formalizations/THEOREMS.md) lists **107 selected declarations across 16 families**. The [proof register](formalizations/) records their scope and source versions. A finite calculation covers the cases tested.
+Each result links to a guide with examples and assumptions. The [Lean index](formalizations/THEOREMS.md) lists **146 selected declarations across 18 families**. The [proof register](formalizations/) records their scope and source versions. A finite calculation covers the cases tested.
 
 ### Arithmetic and lattices
 
@@ -47,6 +53,7 @@ Each result links to a guide with examples and assumptions. The [Lean index](for
 | [001 · Logarithmic cyclicity deficit](families/001/) | For empty lattice simplices in dimension *d*, the gap between *d* and the largest cyclicity rank grows logarithmically. The ratio to log(*d* + 1) has a positive limit with an [exact formula](preprints/empty-simplices/2026-12-15/#what-is-the-leading-constant). Its numerical value remains open. | Lean [`logarithmic`](preprints/empty-simplices/2026-12-15/lean/TetraStereo/Combinatorics/EmptySimplexOrdinary.lean#L100) and [`leading`](preprints/empty-simplices/2026-12-15/lean/TetraStereo/Combinatorics/EmptySimplexLimit.lean#L55) · [Proof scope](preprints/empty-simplices/2026-12-15/AUDIT.md) |
 | [004 · Sharp rank gap](families/004/) | In these bipartite systems, the number *h* of sites per side is a power of two at least four. The largest gap between the real rank of the sign rows and the binary rank of their half-differences is ⌊(2*h* − 3)/5⌋. | [Written proof](preprints/seam/) · [Supporting Lean lemmas](formalizations/THEOREMS.md#family-004) |
 | [005 · Distinguished parity obstruction](families/005/) | For locally valid sign tables in this model, joining along a tree preserves parity exactly when the class θ vanishes. With hidden signs, every proper connected subtree can pass while the tree fails. | [Written proof, Theorem 3](preprints/join/9419aa0.pdf#page=5) · [Examples](preprints/join/) |
+| [020 · Exact decoding](formalizations/arithmetic/) | An odd divisor greater than one can be recovered from any nonempty initial segment of the reciprocal OR formula at any integer scale above the input. A full table of positive products is equivalent to its total and one product per direction. | Lean [signature and inverse theorems](formalizations/THEOREMS.md#family-020) |
 | [020 · Linear-query reduction](families/020/) | For a *b*-bit product of two distinct odd primes, at most 9*b* answers to specified binomial divisibility questions recover a factor. The bound counts queries. | [Written proof and finite tests](preprints/arithmetic/notes/02-linear-reduction.md) · [Cost bounds](preprints/arithmetic/) |
 
 ### Ring geometry and shared constraints
@@ -76,10 +83,10 @@ The [16-page motion paper](manuscript/original/manuscript.pdf) reports 28 compon
 | Result and guide | What it establishes | Evidence |
 |---|---|---|
 | [007 · Disjoint cage completions](families/007/) | Two partial records each allow 20 of 40 graph configurations and share none. The tested InChI to SMILES conversion gives both the same string. | [Lean partition](formalizations/THEOREMS.md#family-007) · [Software experiment](families/007/#what-disappears) |
-| [008 · Two four-note stencils](families/008/) | In the 24-step census, directed counts through triples leave six ambiguous pairs up to rotation and reversal. Two stencils separate all six. No single stencil suffices. | [Finite census](families/008/#turn-each-chord-into-a-measuring-tool) · [Recording](experiments/) |
+| [008 · Two four-note stencils](families/008/) | In the 24-step census, directed counts through triples leave six ambiguous pairs up to rotation and reversal. Two stencils separate all six. No single stencil suffices. | [Finite census](families/008/#turn-each-chord-into-a-measuring-tool) · [Recording](experiments/) · [Three tests for 17 arithmetic shifts](families/008/ARITHMETIC.md) |
 | [015 · Sharp local thresholds](families/015/) | For complete distance tables in three dimensions, reflection-invariant tests need up to six labels. Adding handedness requests raises this to eight. Sharing all orientation signs lowers it to five. | [Six Lean statements including sharp examples](formalizations/THEOREMS.md#family-015) |
 | [016 · Three-anchor completion](families/016/) | Given full rows from three noncollinear anchors and a feasible placement of distinct sites, *c* components of unresolved side choices require exactly max(*c* − 1, 0) more pair distances to determine the full table. | Lean [`fixed_optimal`](https://github.com/graviterra/stereolib/blob/a03da418a67a4122d98554c581d9f0e74ff4c3f0/TetraStereo/Combinatorics/UniversalPlaneAdaptive.lean#L80) for rational anchor data |
-| [018 · Counting optimal matches](families/018/) | For 2,048 ideal ring classes, all distinct pairs tie on best squared-distance error through eight bonds. The number of optimal assignments takes 97 values. | [Finite search](families/018/#how-many-comparisons-identify-the-pattern) · [Lean recovery](formalizations/THEOREMS.md#family-018) assumes the transfer formula |
+| [018 · Counting optimal matches](families/018/) | For 2,048 ideal ring classes, all distinct pairs tie on best squared-distance error through eight bonds. The number of optimal assignments takes 97 values. | [Finite search](families/018/#how-many-comparisons-identify-the-pattern) · [Lean recovery](formalizations/THEOREMS.md#family-018) assumes the transfer formula · [Counting with an unknown margin](families/018/ARITHMETIC.md) |
 | [019 · Sharp error multiplier](families/019/) | Twelve squared distances force a thirteenth in three dimensions. In this six-site example, a uniform error multiplier works for sufficiently small errors exactly when it exceeds 11. | Lean [`works_iff`](https://github.com/graviterra/stereolib/blob/a03da418a67a4122d98554c581d9f0e74ff4c3f0/TetraStereo/Combinatorics/UniversalChoiceProbeSharp.lean#L15) |
 
 [Try the ring decoder](https://www.graviterra.org/stereolib#sl-counts) · [Check the rounded molecular distances](verification/#check-a-molecular-shape-after-rounding)

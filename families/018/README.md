@@ -23,6 +23,6 @@ These worst-case minima come from finite computations. Lean checks a separate el
 
 For ordinary length errors every distinct pair has exactly 4,096 optimal assignments at this radius. Rounding can also break ties. Whether an experiment can supply the ideal count remains open.
 
-**Next test.** Replace exact equality at the optimum with an allowed error margin. Check which reference panels still distinguish all the classes.
+**[Which comparisons survive an error margin?](ARITHMETIC.md)** All four query minima still hold for an unknown common margin through 4 Å². New panels identify the ring and the range containing the margin. The study also shows how one optimal count on a larger ring encodes an integer factorization.
 
 [All families](../../CONTENTS.md) · [How we work](../../METHODOLOGY.md)

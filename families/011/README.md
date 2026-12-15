@@ -24,4 +24,6 @@ Decidability gives no practical time guarantee. The inputs specify the physics a
 
 **Next test.** For a small ambiguous projection, vary the measurement intervals and compare the threshold for a common placement with the threshold when each measurement can have its own placement.
 
+**[Which readings came from the same prime?](ARITHMETIC.md)** Eleven measurements on pairs of coordinates recover 31 directional products. The proof gives the sharp count for fixed tests on at most two coordinates.
+
 [All families](../../CONTENTS.md) · [How we work](../../METHODOLOGY.md)

@@ -21,6 +21,8 @@ Make two four-hole stencils using the original chords’ step numbers. On this l
 
 **Finite result.** Among 699,252 binary patterns up to rotation, directed counts through triples leave six ambiguous pairs after identifying reversals. Together these two stencils separate all six. The [enumeration](https://github.com/graviterra/stereolib/blob/9419aa0a94fb25bc5a0f9aebdbd4688e7a628ec6/validation/ring-chronology/check_ring_music.py) checks all 256 four-hole stencils up to rotation and reversal. No single stencil separates more than four pairs. Combining directions before comparing triples leaves 68 pairs and raises the minimum to four stencils.
 
+[Try the same two stencils on prime labels](ARITHMETIC.md). In a 17-step example every triple agrees. Recovering an unknown shift takes exactly three four-point tests chosen in advance.
+
 ## Why this matters for rings
 
 The written construction places methyl groups around a common 72-carbon backbone. Two configurations have identical indexed R/S letters and identical inventories of element-labelled triangles, even including hydrogen. A different stencil, 0, 1, 4, 11, selects a shape of four outer methyl carbons that occurs three times in one configuration and twice in the other. These are exact model coordinates. Experimental resolution remains open. The stencil census is computational evidence, with no Lean certification claimed here.
