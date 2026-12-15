@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "Private research collection. Cite the selected family and commit, and consult CITATION.md for the individual paper and attribution."
+title: "Graviterra Mathematics"
+type: software
+authors:
+  - name: Graviterra
+version: "2026.12.15-private"
+abstract: >-
+  A private research collection directed by M. Reale, Ph.D., at Graviterra in
+  collaboration with ChatGPT Astra. It includes research notes, formal
+  statements, source code and computational checks for geometry, arithmetic
+  and information in molecular structures.
+repository-code: "https://github.com/graviterra/mathematics"

@@ -1,0 +1,138 @@
+# Papers and data
+
+[Table of 91 Stereolib entries](library.csv) · [Evidence and citations](../CITATION.md)
+
+Start with the [eleven family guides](../CONTENTS.md) for a short argument and its limits. This library preserves all **91 research PDFs** from the [Stereolib snapshot](https://github.com/graviterra/stereolib/blob/9419aa0a94fb25bc5a0f9aebdbd4688e7a628ec6/docs/research-notes/README.md). Some are short examples. Several use the same experiment. Each record links to the original data, a [package checksum](../verification/records/stereolib-packages.sha256) and citation details.
+
+## Geometry supplements · 15 December 2026
+
+- [One geometry for every ring](geometry/) gives the general decision theorem, a three-bridge calculation and exact coordinates for a fourteen-carbon ring.
+- [When every small set of ring orientations fits](cages/2026-12-15/) expands the six-ring results. The [Stereolib edition](cages/) stays available for comparison.
+
+## Stereolib library
+
+The headings below follow the source package index. Short labels aid browsing. Use the title in the PDF when citing the original work. The edition date here records inclusion in this collection. Each ZIP opens the matching public snapshot. The two isotope-transfer experiments share a paper.
+
+### Overlapping rings, sign equations and lattice geometry
+
+| Reading guide | PDF | Reproduction data |
+|---|---|---|
+| [When every small set of ring orientations fits](cages/) | [PDF](cages/9419aa0.pdf) | [ring-theorems](https://raw.githubusercontent.com/graviterra/stereolib/9419aa0a94fb25bc5a0f9aebdbd4688e7a628ec6/docs/research-notes/packages/ring-theorems.zip) |
+| [When every ring closes but the molecule cannot](overlap/) | [PDF](overlap/9419aa0.pdf) | [ring-overlap](https://raw.githubusercontent.com/graviterra/stereolib/9419aa0a94fb25bc5a0f9aebdbd4688e7a628ec6/docs/research-notes/packages/ring-overlap.zip) |
+| [One binary decoder, every rank gap](one-decoder/) | [PDF](one-decoder/9419aa0.pdf) | [one-decoder](https://raw.githubusercontent.com/graviterra/stereolib/9419aa0a94fb25bc5a0f9aebdbd4688e7a628ec6/docs/research-notes/packages/one-decoder.zip) |
+| [Missing lattice classes in ring sign systems](seam/) | [PDF](seam/9419aa0.pdf) | [seam](https://raw.githubusercontent.com/graviterra/stereolib/9419aa0a94fb25bc5a0f9aebdbd4688e7a628ec6/docs/research-notes/packages/seam.zip) |
+| [What the observed signs cannot determine](mate/) | [PDF](mate/9419aa0.pdf) | [mate](https://raw.githubusercontent.com/graviterra/stereolib/9419aa0a94fb25bc5a0f9aebdbd4688e7a628ec6/docs/research-notes/packages/mate.zip) |
+| [How many hidden signs does a parity test need?](centers/) | [PDF](centers/9419aa0.pdf) | [centers](https://raw.githubusercontent.com/graviterra/stereolib/9419aa0a94fb25bc5a0f9aebdbd4688e7a628ec6/docs/research-notes/packages/centers.zip) |
+| [When 64 sign words give 92 solutions](triples/) | [PDF](triples/9419aa0.pdf) | [triples](https://raw.githubusercontent.com/graviterra/stereolib/9419aa0a94fb25bc5a0f9aebdbd4688e7a628ec6/docs/research-notes/packages/triples.zip) |
+| [A graph test for minimal sign equations](lengths/) | [PDF](lengths/9419aa0.pdf) | [lengths](https://raw.githubusercontent.com/graviterra/stereolib/9419aa0a94fb25bc5a0f9aebdbd4688e7a628ec6/docs/research-notes/packages/lengths.zip) |
+| [What residues determine about integer points](reslift/) | [PDF](reslift/9419aa0.pdf) | [lengths](https://raw.githubusercontent.com/graviterra/stereolib/9419aa0a94fb25bc5a0f9aebdbd4688e7a628ec6/docs/research-notes/packages/lengths.zip) |
+| [What pairwise measurements can recover](joint/) | [PDF](joint/9419aa0.pdf) | [joint](https://raw.githubusercontent.com/graviterra/stereolib/9419aa0a94fb25bc5a0f9aebdbd4688e7a628ec6/docs/research-notes/packages/joint.zip) |
+| [Beyond three quarters of a binary cube](nonnested/) | [PDF](nonnested/9419aa0.pdf) | [nonnested](https://raw.githubusercontent.com/graviterra/stereolib/9419aa0a94fb25bc5a0f9aebdbd4688e7a628ec6/docs/research-notes/packages/nonnested.zip) |
+| [Ten sites and the ninth dimension](sixth/) | [PDF](sixth/9419aa0.pdf) | [sixth](https://raw.githubusercontent.com/graviterra/stereolib/9419aa0a94fb25bc5a0f9aebdbd4688e7a628ec6/docs/research-notes/packages/sixth.zip) |
+| [Which groups occur in empty simplices?](nine/) | [PDF](nine/9419aa0.pdf) | [nine](https://raw.githubusercontent.com/graviterra/stereolib/9419aa0a94fb25bc5a0f9aebdbd4688e7a628ec6/docs/research-notes/packages/nine.zip) |
+### Sign systems
+
+| Reading guide | PDF | Reproduction data |
+|---|---|---|
+| [Why six witnesses suffice](rankseven/) | [PDF](rankseven/9419aa0.pdf) | [rankseven](https://raw.githubusercontent.com/graviterra/stereolib/9419aa0a94fb25bc5a0f9aebdbd4688e7a628ec6/docs/research-notes/packages/rankseven.zip) |
+| [When a progression forces a binary counter](monophase/) | [PDF](monophase/9419aa0.pdf) | [monophase](https://raw.githubusercontent.com/graviterra/stereolib/9419aa0a94fb25bc5a0f9aebdbd4688e7a628ec6/docs/research-notes/packages/monophase.zip) |
+| [Why six failures need seven hidden bits](sixcircuit/) | [PDF](sixcircuit/9419aa0.pdf) | [sixcircuit](https://raw.githubusercontent.com/graviterra/stereolib/9419aa0a94fb25bc5a0f9aebdbd4688e7a628ec6/docs/research-notes/packages/sixcircuit.zip) |
+| [When two parity patterns need seven hidden bits](phasecover/) | [PDF](phasecover/9419aa0.pdf) | [phasecover](https://raw.githubusercontent.com/graviterra/stereolib/9419aa0a94fb25bc5a0f9aebdbd4688e7a628ec6/docs/research-notes/packages/phasecover.zip) |
+| [What half the readings determine](halfcover/) | [PDF](halfcover/9419aa0.pdf) | [halfcover](https://raw.githubusercontent.com/graviterra/stereolib/9419aa0a94fb25bc5a0f9aebdbd4688e7a628ec6/docs/research-notes/packages/halfcover.zip) |
+| [When half the readings suffice](tennext/) | [PDF](tennext/9419aa0.pdf) | [tennext](https://raw.githubusercontent.com/graviterra/stereolib/9419aa0a94fb25bc5a0f9aebdbd4688e7a628ec6/docs/research-notes/packages/tennext.zip) |
+| [A relation forced by real sign equations](fibers/) | [PDF](fibers/9419aa0.pdf) | [fibers](https://raw.githubusercontent.com/graviterra/stereolib/9419aa0a94fb25bc5a0f9aebdbd4688e7a628ec6/docs/research-notes/packages/fibers.zip) |
+| [When six solutions suffice](individual/) | [PDF](individual/9419aa0.pdf) | [individual](https://raw.githubusercontent.com/graviterra/stereolib/9419aa0a94fb25bc5a0f9aebdbd4688e7a628ec6/docs/research-notes/packages/individual.zip) |
+| [When every internal sign is free](collapse/) | [PDF](collapse/9419aa0.pdf) | [collapse](https://raw.githubusercontent.com/graviterra/stereolib/9419aa0a94fb25bc5a0f9aebdbd4688e7a628ec6/docs/research-notes/packages/collapse.zip) |
+| [A finite bound for the last internal sign](influence/) | [PDF](influence/9419aa0.pdf) | [influence](https://raw.githubusercontent.com/graviterra/stereolib/9419aa0a94fb25bc5a0f9aebdbd4688e7a628ec6/docs/research-notes/packages/influence.zip) |
+| [Reciprocity in ring signings](singleton/) | [PDF](singleton/9419aa0.pdf) | [reciprocity](https://raw.githubusercontent.com/graviterra/stereolib/9419aa0a94fb25bc5a0f9aebdbd4688e7a628ec6/docs/research-notes/packages/reciprocity.zip) |
+| [Which signs inside a path can matter?](spectrum/) | [PDF](spectrum/9419aa0.pdf) | [path-sign](https://raw.githubusercontent.com/graviterra/stereolib/9419aa0a94fb25bc5a0f9aebdbd4688e7a628ec6/docs/research-notes/packages/path-sign.zip) |
+### Geometry
+
+| Reading guide | PDF | Reproduction data |
+|---|---|---|
+| [One sign shared by three sites forces odd parity](port/) | [PDF](port/9419aa0.pdf) | [full-sign](https://raw.githubusercontent.com/graviterra/stereolib/9419aa0a94fb25bc5a0f9aebdbd4688e7a628ec6/docs/research-notes/packages/full-sign.zip) |
+| [When every proper piece preserves parity](join/) | [PDF](join/9419aa0.pdf) | [join-parity](https://raw.githubusercontent.com/graviterra/stereolib/9419aa0a94fb25bc5a0f9aebdbd4688e7a628ec6/docs/research-notes/packages/join-parity.zip) |
+| [Two bits across a ring cut](two-bit/) | [PDF](two-bit/9419aa0.pdf) | [mixed-closure](https://raw.githubusercontent.com/graviterra/stereolib/9419aa0a94fb25bc5a0f9aebdbd4688e7a628ec6/docs/research-notes/packages/mixed-closure.zip) |
+| [Which hidden signs must change together?](mixed/) | [PDF](mixed/9419aa0.pdf) | [mixed-closure](https://raw.githubusercontent.com/graviterra/stereolib/9419aa0a94fb25bc5a0f9aebdbd4688e7a628ec6/docs/research-notes/packages/mixed-closure.zip) |
+| [How a six-row failure spreads through a ring](paired/) | [PDF](paired/9419aa0.pdf) | [paired-sextet](https://raw.githubusercontent.com/graviterra/stereolib/9419aa0a94fb25bc5a0f9aebdbd4688e7a628ec6/docs/research-notes/packages/paired-sextet.zip) |
+| [The same ring readings without shared signs](seven/) | [PDF](seven/9419aa0.pdf) | [cut-compression](https://raw.githubusercontent.com/graviterra/stereolib/9419aa0a94fb25bc5a0f9aebdbd4688e7a628ec6/docs/research-notes/packages/cut-compression.zip) |
+| [Seven readings, fourteen signs and six witnesses](columns/) | [PDF](columns/9419aa0.pdf) | [seven-columns](https://raw.githubusercontent.com/graviterra/stereolib/9419aa0a94fb25bc5a0f9aebdbd4688e7a628ec6/docs/research-notes/packages/seven-columns.zip) |
+| [Replacing part of a ring by its exact covers](rigid/) | [PDF](rigid/9419aa0.pdf) | [rigid-signs](https://raw.githubusercontent.com/graviterra/stereolib/9419aa0a94fb25bc5a0f9aebdbd4688e7a628ec6/docs/research-notes/packages/rigid-signs.zip) |
+| [Four reports cancel. One site stands out.](quartets/) | [PDF](quartets/9419aa0.pdf) | [ring-quartets](https://raw.githubusercontent.com/graviterra/stereolib/9419aa0a94fb25bc5a0f9aebdbd4688e7a628ec6/docs/research-notes/packages/ring-quartets.zip) |
+| [The algebra of four-point sums and hidden signs in rings](algebra/) | [PDF](algebra/9419aa0.pdf) | [algebra-rings](https://raw.githubusercontent.com/graviterra/stereolib/9419aa0a94fb25bc5a0f9aebdbd4688e7a628ec6/docs/research-notes/packages/algebra-rings.zip) |
+| [Sharp four-point bounds and the hidden signs of rings](limit/) | [PDF](limit/9419aa0.pdf) | [dillon-limit](https://raw.githubusercontent.com/graviterra/stereolib/9419aa0a94fb25bc5a0f9aebdbd4688e7a628ec6/docs/research-notes/packages/dillon-limit.zip) |
+| [Four-point sums and the uniqueness of ring lifts](unique/) | [PDF](unique/9419aa0.pdf) | [unique-sections](https://raw.githubusercontent.com/graviterra/stereolib/9419aa0a94fb25bc5a0f9aebdbd4688e7a628ec6/docs/research-notes/packages/unique-sections.zip) |
+| [Eight questions for 161 depth assignments](readings/) | [PDF](readings/9419aa0.pdf) | [depth-readings](https://raw.githubusercontent.com/graviterra/stereolib/9419aa0a94fb25bc5a0f9aebdbd4688e7a628ec6/docs/research-notes/packages/depth-readings.zip) |
+| [Parity on the original ring](direct/) | [PDF](direct/9419aa0.pdf) | [direct-sections](https://raw.githubusercontent.com/graviterra/stereolib/9419aa0a94fb25bc5a0f9aebdbd4688e7a628ec6/docs/research-notes/packages/direct-sections.zip) |
+| [Which parity checks survive ring closure?](full/) | [PDF](full/9419aa0.pdf) | [full-shadow](https://raw.githubusercontent.com/graviterra/stereolib/9419aa0a94fb25bc5a0f9aebdbd4688e7a628ec6/docs/research-notes/packages/full-shadow.zip) |
+| [When parity forgets ring closure](entropy/) | [PDF](entropy/9419aa0.pdf) | [direct-entropy](https://raw.githubusercontent.com/graviterra/stereolib/9419aa0a94fb25bc5a0f9aebdbd4688e7a628ec6/docs/research-notes/packages/direct-entropy.zip) |
+| [One flexible choice saves six readings](last/) | [PDF](last/9419aa0.pdf) | [last-reading](https://raw.githubusercontent.com/graviterra/stereolib/9419aa0a94fb25bc5a0f9aebdbd4688e7a628ec6/docs/research-notes/packages/last-reading.zip) |
+| [How complex must the hidden signs be?](walsh/) | [PDF](walsh/9419aa0.pdf) | [two-sign-extension](https://raw.githubusercontent.com/graviterra/stereolib/9419aa0a94fb25bc5a0f9aebdbd4688e7a628ec6/docs/research-notes/packages/two-sign-extension.zip) |
+| [What a second sign can encode](sparse/) | [PDF](sparse/9419aa0.pdf) | [sparse-frontier](https://raw.githubusercontent.com/graviterra/stereolib/9419aa0a94fb25bc5a0f9aebdbd4688e7a628ec6/docs/research-notes/packages/sparse-frontier.zip) |
+| [When eight readings tell us more than 21](window/) | [PDF](window/9419aa0.pdf) | [ring-windows](https://raw.githubusercontent.com/graviterra/stereolib/9419aa0a94fb25bc5a0f9aebdbd4688e7a628ec6/docs/research-notes/packages/ring-windows.zip) |
+| [How many sites does a parity rule need?](span/) | [PDF](span/9419aa0.pdf) | [affine-span](https://raw.githubusercontent.com/graviterra/stereolib/9419aa0a94fb25bc5a0f9aebdbd4688e7a628ec6/docs/research-notes/packages/affine-span.zip) |
+| [Perfect codes on a single ring](flow/) | [PDF](flow/9419aa0.pdf) | [flow-closure](https://raw.githubusercontent.com/graviterra/stereolib/9419aa0a94fb25bc5a0f9aebdbd4688e7a628ec6/docs/research-notes/packages/flow-closure.zip) |
+| [What can one ring closure enforce?](code/) | [PDF](code/9419aa0.pdf) | [contact-code](https://raw.githubusercontent.com/graviterra/stereolib/9419aa0a94fb25bc5a0f9aebdbd4688e7a628ec6/docs/research-notes/packages/contact-code.zip) |
+| [What a distance says about stereochemistry](atom/) | [PDF](atom/9419aa0.pdf) | [atom-distances](https://raw.githubusercontent.com/graviterra/stereolib/9419aa0a94fb25bc5a0f9aebdbd4688e7a628ec6/docs/research-notes/packages/atom-distances.zip) |
+| [When should a measurement change the next question?](adaptive/) | [PDF](adaptive/9419aa0.pdf) | [atom-distances](https://raw.githubusercontent.com/graviterra/stereolib/9419aa0a94fb25bc5a0f9aebdbd4688e7a628ec6/docs/research-notes/packages/atom-distances.zip) |
+| [What can one view of a ring determine?](view/) | [PDF](view/9419aa0.pdf) | [all-views](https://raw.githubusercontent.com/graviterra/stereolib/9419aa0a94fb25bc5a0f9aebdbd4688e7a628ec6/docs/research-notes/packages/all-views.zip) |
+| [Three methylenes and the stereochemistry of a whole ring](mix/) | [PDF](mix/9419aa0.pdf) | [common-parity](https://raw.githubusercontent.com/graviterra/stereolib/9419aa0a94fb25bc5a0f9aebdbd4688e7a628ec6/docs/research-notes/packages/common-parity.zip) |
+| [One drawing, sixty-three E/Z words](lift/) | [PDF](lift/9419aa0.pdf) | [metric-lift](https://raw.githubusercontent.com/graviterra/stereolib/9419aa0a94fb25bc5a0f9aebdbd4688e7a628ec6/docs/research-notes/packages/metric-lift.zip) |
+| [Three notes, four configurations](orient/) | [PDF](orient/9419aa0.pdf) | [oriented-fiber](https://raw.githubusercontent.com/graviterra/stereolib/9419aa0a94fb25bc5a0f9aebdbd4688e7a628ec6/docs/research-notes/packages/oriented-fiber.zip) |
+| [How many ring shapes do 256 configurations need?](flex/) | [PDF](flex/9419aa0.pdf) | [ring-flex](https://raw.githubusercontent.com/graviterra/stereolib/9419aa0a94fb25bc5a0f9aebdbd4688e7a628ec6/docs/research-notes/packages/ring-flex.zip) |
+| [Exact staggering and the two missing configurations](diamond/) | [PDF](diamond/9419aa0.pdf) | [diamond-transport](https://raw.githubusercontent.com/graviterra/stereolib/9419aa0a94fb25bc5a0f9aebdbd4688e7a628ec6/docs/research-notes/packages/diamond-transport.zip) |
+| [When two rings have the same triangles](fiber/) | [PDF](fiber/9419aa0.pdf) | [shape-fiber](https://raw.githubusercontent.com/graviterra/stereolib/9419aa0a94fb25bc5a0f9aebdbd4688e7a628ec6/docs/research-notes/packages/shape-fiber.zip) |
+| [Signed bends and mirror motion](puckering/) | [PDF](puckering/9419aa0.pdf) | [puckering-evidence](https://raw.githubusercontent.com/graviterra/stereolib/9419aa0a94fb25bc5a0f9aebdbd4688e7a628ec6/docs/research-notes/packages/puckering-evidence.zip) |
+| [Shared ring junctions and configuration spaces](shared-junctions/) | [PDF](shared-junctions/9419aa0.pdf) | [shared-junctions](https://raw.githubusercontent.com/graviterra/stereolib/9419aa0a94fb25bc5a0f9aebdbd4688e7a628ec6/docs/research-notes/packages/shared-junctions.zip) |
+### Symmetry
+
+| Reading guide | PDF | Reproduction data |
+|---|---|---|
+| [Seven sites for a mirror, eight for a pair](intrinsic-signs/) | [PDF](intrinsic-signs/9419aa0.pdf) | [intrinsic-signs](https://raw.githubusercontent.com/graviterra/stereolib/9419aa0a94fb25bc5a0f9aebdbd4688e7a628ec6/docs/research-notes/packages/intrinsic-signs.zip) |
+| [The hardest pair of branched ligands](intrinsic-forks/) | [PDF](intrinsic-forks/9419aa0.pdf) | [intrinsic-signs](https://raw.githubusercontent.com/graviterra/stereolib/9419aa0a94fb25bc5a0f9aebdbd4688e7a628ec6/docs/research-notes/packages/intrinsic-signs.zip) |
+| [Counting exact covers with one atom map](twin-branches/) | [PDF](twin-branches/9419aa0.pdf) | [twin-branches](https://raw.githubusercontent.com/graviterra/stereolib/9419aa0a94fb25bc5a0f9aebdbd4688e7a628ec6/docs/research-notes/packages/twin-branches.zip) |
+| [Which atom maps matter in a population?](finite-actions/) | [PDF](finite-actions/9419aa0.pdf) | [finite-actions](https://raw.githubusercontent.com/graviterra/stereolib/9419aa0a94fb25bc5a0f9aebdbd4688e7a628ec6/docs/research-notes/packages/finite-actions.zip) |
+| [Joint orientation from a marked carbon ring](ternary-rings/) | [PDF](ternary-rings/9419aa0.pdf) | [ternary-rings](https://raw.githubusercontent.com/graviterra/stereolib/9419aa0a94fb25bc5a0f9aebdbd4688e7a628ec6/docs/research-notes/packages/ternary-rings.zip) |
+| [Exact cover in a carbon skeleton](composite-rings/) | [PDF](composite-rings/9419aa0.pdf) | [composite-rings](https://raw.githubusercontent.com/graviterra/stereolib/9419aa0a94fb25bc5a0f9aebdbd4688e7a628ec6/docs/research-notes/packages/composite-rings.zip) |
+| [Exact cover when every site can move](moving-sites/) | [PDF](moving-sites/9419aa0.pdf) | [moving-sites](https://raw.githubusercontent.com/graviterra/stereolib/9419aa0a94fb25bc5a0f9aebdbd4688e7a628ec6/docs/research-notes/packages/moving-sites.zip) |
+### Populations
+
+| Reading guide | PDF | Reproduction data |
+|---|---|---|
+| [How many observations must share one atom map?](dihedral-populations/) | [PDF](dihedral-populations/9419aa0.pdf) | [dihedral-populations](https://raw.githubusercontent.com/graviterra/stereolib/9419aa0a94fb25bc5a0f9aebdbd4688e7a628ec6/docs/research-notes/packages/dihedral-populations.zip) |
+| [Which E/Z assignments can one ring record encode?](tetrahedral-tethers/) | [PDF](tetrahedral-tethers/9419aa0.pdf) | [tetrahedral-tethers](https://raw.githubusercontent.com/graviterra/stereolib/9419aa0a94fb25bc5a0f9aebdbd4688e7a628ec6/docs/research-notes/packages/tetrahedral-tethers.zip) |
+| [Two binary tethers encode triene parity](triene-observation-design/) | [PDF](triene-observation-design/9419aa0.pdf) | [tetrahedral-tethers](https://raw.githubusercontent.com/graviterra/stereolib/9419aa0a94fb25bc5a0f9aebdbd4688e7a628ec6/docs/research-notes/packages/tetrahedral-tethers.zip) |
+| [Measuring distances on the same molecule](stereo-populations/) | [PDF](stereo-populations/9419aa0.pdf) | [stereo-population](https://raw.githubusercontent.com/graviterra/stereolib/9419aa0a94fb25bc5a0f9aebdbd4688e7a628ec6/docs/research-notes/packages/stereo-population.zip) |
+| [What a stereochemical observation preserves](coordination-observation/) | [PDF](coordination-observation/9419aa0.pdf) | [coordination-observations](https://raw.githubusercontent.com/graviterra/stereolib/9419aa0a94fb25bc5a0f9aebdbd4688e7a628ec6/docs/research-notes/packages/coordination-observations.zip) |
+| [Can a chemical record retain a joint E/Z constraint?](common-realization/) | [PDF](common-realization/9419aa0.pdf) | [triene-round-trip](https://raw.githubusercontent.com/graviterra/stereolib/9419aa0a94fb25bc5a0f9aebdbd4688e7a628ec6/docs/research-notes/packages/triene-round-trip.zip) |
+| [Reading alkene stereochemistry from ring closure](projected-alkene/) | [PDF](projected-alkene/9419aa0.pdf) | [projected-alkenes](https://raw.githubusercontent.com/graviterra/stereolib/9419aa0a94fb25bc5a0f9aebdbd4688e7a628ec6/docs/research-notes/packages/projected-alkenes.zip) |
+| [When one record describes every compatible ring](polyene-symmetry-depth/) | [PDF](polyene-symmetry-depth/9419aa0.pdf) | [polyene-symmetry-depth](https://raw.githubusercontent.com/graviterra/stereolib/9419aa0a94fb25bc5a0f9aebdbd4688e7a628ec6/docs/research-notes/packages/polyene-symmetry-depth.zip) |
+### Registration
+
+| Reading guide | PDF | Reproduction data |
+|---|---|---|
+| [Which features distinguish two cyclic records?](cyclic-registration/) | [PDF](cyclic-registration/9419aa0.pdf) | [ring-registration](https://raw.githubusercontent.com/graviterra/stereolib/9419aa0a94fb25bc5a0f9aebdbd4688e7a628ec6/docs/research-notes/packages/ring-registration.zip) |
+| [How far must a joint reading extend?](registration-distance/) | [PDF](registration-distance/9419aa0.pdf) | [registration-distance](https://raw.githubusercontent.com/graviterra/stereolib/9419aa0a94fb25bc5a0f9aebdbd4688e7a628ec6/docs/research-notes/packages/registration-distance.zip) |
+| [One atom correspondence for coupled stereogenic units](common-frame-transport/) | [PDF](common-frame-transport/9419aa0.pdf) | [common-frame-transport](https://raw.githubusercontent.com/graviterra/stereolib/9419aa0a94fb25bc5a0f9aebdbd4688e7a628ec6/docs/research-notes/packages/common-frame-transport.zip) |
+| [Which branched glycans match their mirror?](glycan-mirror/) | [PDF](glycan-mirror/9419aa0.pdf) | [glycan-mirror](https://raw.githubusercontent.com/graviterra/stereolib/9419aa0a94fb25bc5a0f9aebdbd4688e7a628ec6/docs/research-notes/packages/glycan-mirror.zip) |
+| [Naming cyclic sugars from their graphs](cyclic-glucan-names/) | [PDF](cyclic-glucan-names/9419aa0.pdf) | [cyclic-glucan-names](https://raw.githubusercontent.com/graviterra/stereolib/9419aa0a94fb25bc5a0f9aebdbd4688e7a628ec6/docs/research-notes/packages/cyclic-glucan-names.zip) |
+### Isotopes
+
+| Reading guide | PDF | Reproduction data |
+|---|---|---|
+| [How many isotope patterns make a cubane model chiral?](cubane-isotope-chirality/) | [PDF](cubane-isotope-chirality/9419aa0.pdf) | [cubane-chirality](https://raw.githubusercontent.com/graviterra/stereolib/9419aa0a94fb25bc5a0f9aebdbd4688e7a628ec6/docs/research-notes/packages/cubane-chirality.zip) |
+| [A cycle in isotope priority](isotope-priority/) | [PDF](isotope-priority/9419aa0.pdf) | [isotope-priority-cycle](https://raw.githubusercontent.com/graviterra/stereolib/9419aa0a94fb25bc5a0f9aebdbd4688e7a628ec6/docs/research-notes/packages/isotope-priority-cycle.zip) |
+| [Ligand priority in labelled carbon cages](isotope-cage/) | [PDF](isotope-cage/9419aa0.pdf) | [isotope-cages](https://raw.githubusercontent.com/graviterra/stereolib/9419aa0a94fb25bc5a0f9aebdbd4688e7a628ec6/docs/research-notes/packages/isotope-cages.zip) |
+| [One isotope reverses a pentaprismane descriptor](prism-mass/) | [PDF](prism-mass/9419aa0.pdf) | [prism-masses](https://raw.githubusercontent.com/graviterra/stereolib/9419aa0a94fb25bc5a0f9aebdbd4688e7a628ec6/docs/research-notes/packages/prism-masses.zip) |
+| [Carbon and hydrogen labels together](joint-isotope/) | [PDF](joint-isotope/9419aa0.pdf) | [joint-isotopes](https://raw.githubusercontent.com/graviterra/stereolib/9419aa0a94fb25bc5a0f9aebdbd4688e7a628ec6/docs/research-notes/packages/joint-isotopes.zip) |
+| [When isotope transfer reverses a descriptor](late-isotope/) | [PDF](late-isotope/9419aa0.pdf) | [late-isotope-transfer](https://raw.githubusercontent.com/graviterra/stereolib/9419aa0a94fb25bc5a0f9aebdbd4688e7a628ec6/docs/research-notes/packages/late-isotope-transfer.zip) · [endocyclic-rule4a](https://raw.githubusercontent.com/graviterra/stereolib/9419aa0a94fb25bc5a0f9aebdbd4688e7a628ec6/docs/research-notes/packages/endocyclic-rule4a.zip) |
+### Priority
+
+| Reading guide | PDF | Reproduction data |
+|---|---|---|
+| [Fresh comparisons at both alkene ends](first-return-correction/) | [PDF](first-return-correction/9419aa0.pdf) | [fresh-alkene-correction](https://raw.githubusercontent.com/graviterra/stereolib/9419aa0a94fb25bc5a0f9aebdbd4688e7a628ec6/docs/research-notes/packages/fresh-alkene-correction.zip) |
+| [When equivalent sites receive different letters](alkene-orbit/) | [PDF](alkene-orbit/9419aa0.pdf) | [alkene-orbit](https://raw.githubusercontent.com/graviterra/stereolib/9419aa0a94fb25bc5a0f9aebdbd4688e7a628ec6/docs/research-notes/packages/alkene-orbit.zip) |
+| [When symmetry rules out a reported E/Z assignment](programmable-ring-priorities/) | [PDF](programmable-ring-priorities/9419aa0.pdf) | [programmed-ring-returns](https://raw.githubusercontent.com/graviterra/stereolib/9419aa0a94fb25bc5a0f9aebdbd4688e7a628ec6/docs/research-notes/packages/programmed-ring-returns.zip) |
+| [How auxiliary order changes a ring alkene descriptor](unmarked-fork/) | [PDF](unmarked-fork/9419aa0.pdf) | [unmarked-rule4a](https://raw.githubusercontent.com/graviterra/stereolib/9419aa0a94fb25bc5a0f9aebdbd4688e7a628ec6/docs/research-notes/packages/unmarked-rule4a.zip) |
+| [Two ordinary chiral units against one](three-child-rule4a/) | [PDF](three-child-rule4a/9419aa0.pdf) | [three-child-rule4a](https://raw.githubusercontent.com/graviterra/stereolib/9419aa0a94fb25bc5a0f9aebdbd4688e7a628ec6/docs/research-notes/packages/three-child-rule4a.zip) |
+| [Identical child labels, opposite assignments](tied-child-rule4a/) | [PDF](tied-child-rule4a/9419aa0.pdf) | [tied-child-rule4a](https://raw.githubusercontent.com/graviterra/stereolib/9419aa0a94fb25bc5a0f9aebdbd4688e7a628ec6/docs/research-notes/packages/tied-child-rule4a.zip) |

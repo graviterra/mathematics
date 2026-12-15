@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 334" role="img" aria-labelledby="title desc">
+<title id="title">Three bridges, three different agreements</title>
+<desc id="desc">A has possible cap depths 0 and 5.12 angstroms. B has 0 and 5.20. C has 0.04, 5.12, 5.20 and 10.36. Each pair intersects exactly once. There is no depth shared by all three.</desc>
+<rect width="1000" height="334" rx="15" fill="#102b38"/>
+<g font-family="Arial,Helvetica,sans-serif">
+<text x="40" y="44" fill="#a4e5d4" font-weight="700" font-size="16" letter-spacing="2">ALL EIGHT ALKENES SET TO E</text>
+<text x="962" y="44" text-anchor="end" fill="#fbf8f0" font-size="18">Possible depth differences (Å)</text>
+<g fill="#fbf8f0" font-size="21" text-anchor="middle" font-weight="bold"><text x="238" y="91">0.00</text><text x="395" y="91">0.04</text><text x="552" y="91">5.12</text><text x="709" y="91">5.20</text><text x="866" y="91">10.36</text></g>
+<path stroke="#45616c" d="M165 130H940 M165 181H940 M165 232H940"/>
+<g fill="#fbf8f0" font-size="20"><text x="39" y="137">Bridge A</text><text x="39" y="188">Bridge B</text><text x="39" y="239">Bridge C</text></g>
+<path d="M238 130V181M552 130V232M709 181V232" stroke="#8edde0" stroke-width="4" stroke-dasharray="5,5"/>
+<g stroke-width="3" stroke="#102b38" fill="#a4e5d4"><circle cx="238" cy="130" r="13"/><circle cx="238" cy="181" r="13"/><circle cx="552" cy="130" r="13"/><circle cx="552" cy="232" r="13"/><circle cx="709" cy="181" r="13"/><circle cx="709" cy="232" r="13"/><circle cx="395" cy="232" r="13" fill="#ffc18d"/><circle cx="866" cy="232" r="13" fill="#ffc18d"/></g>
+<path stroke="#45616c" d="M40 265H960"/>
+<text x="40" y="307" fill="#fbf8f0" font-size="23" font-weight="bold">Every pair shares a depth. No column has three dots.</text>
+<text x="960" y="305" text-anchor="end" font-size="16" fill="#a4e5d4">FAMILY 002</text>
+</g></svg>

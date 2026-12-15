@@ -1,0 +1,374 @@
+{
+  "edition": "2026-12-15",
+  "stereolib_commit": "9419aa0a94fb25bc5a0f9aebdbd4688e7a628ec6",
+  "families": [
+    {
+      "id": "001",
+      "guide": "families/001/README.md",
+      "scope": "Supporting residue lemmas. The logarithmic bound and simplex lifting argument are written.",
+      "declarations": [
+        {
+          "name": "TetraStereo.Combinatorics.ContactResidueDescent.descent",
+          "file": "TetraStereo/Combinatorics/ContactResidueDescent.lean",
+          "line": 25,
+          "edition": "stereolib",
+          "sha256": "73a8ac91d95ce519f1fdc2051efdb90f71717b74e74e6f3e591b5fd962bb4bdd"
+        },
+        {
+          "name": "TetraStereo.Combinatorics.ContactResidueDescent.representative_law",
+          "file": "TetraStereo/Combinatorics/ContactResidueDescent.lean",
+          "line": 45,
+          "edition": "stereolib",
+          "sha256": "73a8ac91d95ce519f1fdc2051efdb90f71717b74e74e6f3e591b5fd962bb4bdd"
+        },
+        {
+          "name": "TetraStereo.Combinatorics.ContactResidueDescent.diagonal_iff",
+          "file": "TetraStereo/Combinatorics/ContactResidueDescent.lean",
+          "line": 63,
+          "edition": "stereolib",
+          "sha256": "73a8ac91d95ce519f1fdc2051efdb90f71717b74e74e6f3e591b5fd962bb4bdd"
+        },
+        {
+          "name": "TetraStereo.Combinatorics.ContactResidueDescent.box_closed",
+          "file": "TetraStereo/Combinatorics/ContactResidueDescent.lean",
+          "line": 95,
+          "edition": "stereolib",
+          "sha256": "73a8ac91d95ce519f1fdc2051efdb90f71717b74e74e6f3e591b5fd962bb4bdd"
+        }
+      ]
+    },
+    {
+      "id": "002",
+      "guide": "families/002/README.md",
+      "scope": "Exact signed-step answers on eight sites and the independent-error threshold. Input steps are prescribed. The general graph classification is written.",
+      "declarations": [
+        {
+          "name": "TetraStereo.Combinatorics.Universal.Overlap.word_law",
+          "file": "formalizations/lean/TetraStereo/Combinatorics/UniversalWordLaw.lean",
+          "line": 64,
+          "edition": "local",
+          "sha256": "2ac26bd3b787a3313b224cc91b1a0cc5617985560b3ca2ea141c2bde5ff3d09b"
+        },
+        {
+          "name": "TetraStereo.Combinatorics.Universal.Overlap.forced_last",
+          "file": "formalizations/lean/TetraStereo/Combinatorics/UniversalWordLaw.lean",
+          "line": 70,
+          "edition": "local",
+          "sha256": "2ac26bd3b787a3313b224cc91b1a0cc5617985560b3ca2ea141c2bde5ff3d09b"
+        },
+        {
+          "name": "TetraStereo.Combinatorics.Universal.Overlap.allE_iff",
+          "file": "formalizations/lean/TetraStereo/Combinatorics/UniversalShoulders.lean",
+          "line": 38,
+          "edition": "local",
+          "sha256": "942697ae0f21750f812b9845b4cffbea90472c0f39968a27e2f0977e0338684e"
+        },
+        {
+          "name": "TetraStereo.Combinatorics.Universal.Overlap.threshold",
+          "file": "formalizations/lean/TetraStereo/Combinatorics/UniversalShoulders.lean",
+          "line": 63,
+          "edition": "local",
+          "sha256": "942697ae0f21750f812b9845b4cffbea90472c0f39968a27e2f0977e0338684e"
+        }
+      ]
+    },
+    {
+      "id": "003",
+      "guide": "families/003/README.md",
+      "scope": "The six-vertex classification uses a written proof and a finite comparison. No Lean certificate for that classification is claimed.",
+      "declarations": []
+    },
+    {
+      "id": "004",
+      "guide": "families/004/README.md",
+      "scope": "Supporting additive lemmas. The extremal rank gap and its realization in the stated family use written arguments.",
+      "declarations": [
+        {
+          "name": "TetraStereo.Combinatorics.ContactFactorSeam.collision",
+          "file": "TetraStereo/Combinatorics/ContactFactorSeam.lean",
+          "line": 28,
+          "edition": "stereolib",
+          "sha256": "7c3f42a018773a72000aaf036e8006dd2a6356320fbc25d7fc247c9732e84b32"
+        },
+        {
+          "name": "TetraStereo.Combinatorics.ContactFactorSeam.injective_iff_pairs",
+          "file": "TetraStereo/Combinatorics/ContactFactorSeam.lean",
+          "line": 34,
+          "edition": "stereolib",
+          "sha256": "7c3f42a018773a72000aaf036e8006dd2a6356320fbc25d7fc247c9732e84b32"
+        },
+        {
+          "name": "TetraStereo.Combinatorics.ContactFactorSeam.injective_iff",
+          "file": "TetraStereo/Combinatorics/ContactFactorSeam.lean",
+          "line": 46,
+          "edition": "stereolib",
+          "sha256": "7c3f42a018773a72000aaf036e8006dd2a6356320fbc25d7fc247c9732e84b32"
+        },
+        {
+          "name": "TetraStereo.Combinatorics.ContactFactorSeam.bijective_iff",
+          "file": "TetraStereo/Combinatorics/ContactFactorSeam.lean",
+          "line": 65,
+          "edition": "stereolib",
+          "sha256": "7c3f42a018773a72000aaf036e8006dd2a6356320fbc25d7fc247c9732e84b32"
+        },
+        {
+          "name": "TetraStereo.Combinatorics.ContactFactorSeam.replace_right",
+          "file": "TetraStereo/Combinatorics/ContactFactorSeam.lean",
+          "line": 86,
+          "edition": "stereolib",
+          "sha256": "7c3f42a018773a72000aaf036e8006dd2a6356320fbc25d7fc247c9732e84b32"
+        },
+        {
+          "name": "TetraStereo.Combinatorics.ContactFactorSeam.all_fibers",
+          "file": "TetraStereo/Combinatorics/ContactFactorSeam.lean",
+          "line": 102,
+          "edition": "stereolib",
+          "sha256": "7c3f42a018773a72000aaf036e8006dd2a6356320fbc25d7fc247c9732e84b32"
+        },
+        {
+          "name": "TetraStereo.Combinatorics.ContactFactorSeam.constant_sizes",
+          "file": "TetraStereo/Combinatorics/ContactFactorSeam.lean",
+          "line": 123,
+          "edition": "stereolib",
+          "sha256": "7c3f42a018773a72000aaf036e8006dd2a6356320fbc25d7fc247c9732e84b32"
+        }
+      ]
+    },
+    {
+      "id": "005",
+      "guide": "families/005/README.md",
+      "scope": "The obstruction and the tree construction use written arguments and computational examples.",
+      "declarations": []
+    },
+    {
+      "id": "006",
+      "guide": "families/006/README.md",
+      "scope": "Connected components given an appropriate decomposition, plus relabeling under local path connectedness. Computing a general decomposition is separate.",
+      "declarations": [
+        {
+          "name": "TetraStereo.Combinatorics.ConfigurationSpaceCells.component_iff_reach",
+          "file": "TetraStereo/Combinatorics/ConfigurationSpaceCells.lean",
+          "line": 86,
+          "edition": "stereolib",
+          "sha256": "c25b535d5e1ee0c31062c82e15eb9d8c2b6ce78d16bfdec5a682039cf2603e96"
+        },
+        {
+          "name": "TetraStereo.Combinatorics.ConfigurationSpaceCells.motion_mod_relabelling_iff",
+          "file": "TetraStereo/Combinatorics/ConfigurationSpaceCells.lean",
+          "line": 112,
+          "edition": "stereolib",
+          "sha256": "c25b535d5e1ee0c31062c82e15eb9d8c2b6ce78d16bfdec5a682039cf2603e96"
+        }
+      ]
+    },
+    {
+      "id": "007",
+      "guide": "families/007/README.md",
+      "scope": "Forty configurations and two disjoint sets of twenty. Import and conversion behavior is an experiment on specified software.",
+      "declarations": [
+        {
+          "name": "AlkeneNetworkSwitching.theta_configurations",
+          "file": "validation/ring-chronology/AlkeneNetworkSwitching.lean",
+          "line": 140,
+          "edition": "stereolib",
+          "sha256": "3e9f83cef9ddea875800806de6d2504b047a565d061031e146cedce170f06f48"
+        },
+        {
+          "name": "AlkeneNetworkSwitching.partial_observations_partition_cage",
+          "file": "validation/ring-chronology/AlkeneNetworkSwitching.lean",
+          "line": 153,
+          "edition": "stereolib",
+          "sha256": "3e9f83cef9ddea875800806de6d2504b047a565d061031e146cedce170f06f48"
+        }
+      ]
+    },
+    {
+      "id": "008",
+      "guide": "families/008/README.md",
+      "scope": "Finite musical census and written molecular construction. No Lean coverage claimed for the music result.",
+      "declarations": []
+    },
+    {
+      "id": "009",
+      "guide": "families/009/README.md",
+      "scope": "Mirror avoidance assumes the specified equivariant chart. Realizing bends with prescribed lengths is a separate written argument.",
+      "declarations": [
+        {
+          "name": "TetraStereo.Combinatorics.MirrorMotionChart.chart_joined_mirror_iff",
+          "file": "TetraStereo/Combinatorics/MirrorMotionChart.lean",
+          "line": 107,
+          "edition": "stereolib",
+          "sha256": "db715d18ff387d3ff13bcc7f958a3a11883b6dec9ec5788e350f8e161754bba3"
+        }
+      ]
+    },
+    {
+      "id": "010",
+      "guide": "families/010/README.md",
+      "scope": "Ideal straight unit bonds, exact tetrahedral geometry, indexed turns. Cover-based counting assumes a covering component.",
+      "declarations": [
+        {
+          "name": "TetraStereo.Combinatorics.HexagonStrip.five_impossible",
+          "file": "formalizations/lean/TetraStereo/Combinatorics/HexagonStripThreshold.lean",
+          "line": 47,
+          "edition": "local",
+          "sha256": "e411cf1f5ea606800c4695c46c51a0285fdf94e52abaab4ed910ca071dbc44bd"
+        },
+        {
+          "name": "TetraStereo.Combinatorics.HexagonStrip.five_releases",
+          "file": "formalizations/lean/TetraStereo/Combinatorics/HexagonStripThreshold.lean",
+          "line": 119,
+          "edition": "local",
+          "sha256": "e411cf1f5ea606800c4695c46c51a0285fdf94e52abaab4ed910ca071dbc44bd"
+        },
+        {
+          "name": "TetraStereo.Combinatorics.HexagonStrip.release_threshold",
+          "file": "formalizations/lean/TetraStereo/Combinatorics/HexagonStripThreshold.lean",
+          "line": 90,
+          "edition": "local",
+          "sha256": "e411cf1f5ea606800c4695c46c51a0285fdf94e52abaab4ed910ca071dbc44bd"
+        },
+        {
+          "name": "TetraStereo.Combinatorics.HexagonStrip.unbounded_embedded",
+          "file": "formalizations/lean/TetraStereo/Combinatorics/HexagonEmbedded.lean",
+          "line": 24,
+          "edition": "local",
+          "sha256": "57c633b8e7294ac8975d45d7f4c87c3bdf7c0c92469c0c2397f65dfbfb080fac"
+        },
+        {
+          "name": "TetraStereo.Combinatorics.HexagonStrip.floor_iff",
+          "file": "formalizations/lean/TetraStereo/Combinatorics/HexagonClearance.lean",
+          "line": 56,
+          "edition": "local",
+          "sha256": "f0a9bcea61e517f94f062aacf35b0206b9c8e39ff8da86ce696c6fcb4026e53a"
+        },
+        {
+          "name": "TetraStereo.Combinatorics.HexagonStrip.floor_eight",
+          "file": "formalizations/lean/TetraStereo/Combinatorics/HexagonClearance.lean",
+          "line": 86,
+          "edition": "local",
+          "sha256": "f0a9bcea61e517f94f062aacf35b0206b9c8e39ff8da86ce696c6fcb4026e53a"
+        },
+        {
+          "name": "TetraStereo.Combinatorics.HexagonStrip.below_floor",
+          "file": "formalizations/lean/TetraStereo/Combinatorics/HexagonClearance.lean",
+          "line": 92,
+          "edition": "local",
+          "sha256": "f0a9bcea61e517f94f062aacf35b0206b9c8e39ff8da86ce696c6fcb4026e53a"
+        },
+        {
+          "name": "TetraStereo.Combinatorics.HexagonOrbit.eighty_eight",
+          "file": "formalizations/lean/TetraStereo/Combinatorics/HexagonOrbit.lean",
+          "line": 98,
+          "edition": "local",
+          "sha256": "12a2351715b735e87d190f4ff54db038f55b1020ffa99cf140c4a82ae50415d0"
+        },
+        {
+          "name": "TetraStereo.Combinatorics.HexagonOrbit.release_counts",
+          "file": "formalizations/lean/TetraStereo/Combinatorics/HexagonOrbit.lean",
+          "line": 103,
+          "edition": "local",
+          "sha256": "12a2351715b735e87d190f4ff54db038f55b1020ffa99cf140c4a82ae50415d0"
+        },
+        {
+          "name": "TetraStereo.Combinatorics.HexagonCage.inventory_count",
+          "file": "formalizations/lean/TetraStereo/Combinatorics/HexagonCageCount.lean",
+          "line": 112,
+          "edition": "local",
+          "sha256": "c6508b2cdea90c75447daafa84b0e839c1548bd211ac9eab52e92964c423cb8c"
+        },
+        {
+          "name": "TetraStereo.Combinatorics.HexagonCage.run_component",
+          "file": "formalizations/lean/TetraStereo/Combinatorics/HexagonCageComponent.lean",
+          "line": 51,
+          "edition": "local",
+          "sha256": "aeb05b1a91ee955751268929622b0855c33bad09abd1b88af333757888f3e3e9"
+        }
+      ]
+    },
+    {
+      "id": "011",
+      "guide": "families/011/README.md",
+      "scope": "Rational polynomial constraints over the reals, with full input lists where required. The fourteen-site gap and inversion use the narrower diamond walk model.",
+      "declarations": [
+        {
+          "name": "TetraStereo.Combinatorics.Universal.decideSat_iff",
+          "file": "formalizations/lean/TetraStereo/Combinatorics/UniversalDecide.lean",
+          "line": 86,
+          "edition": "local",
+          "sha256": "eab527f453accd4f5d60599a7359dc20bb31bed072bacc05b40cca2103d2a30c"
+        },
+        {
+          "name": "TetraStereo.Combinatorics.Universal.Join.decideJoin_iff",
+          "file": "formalizations/lean/TetraStereo/Combinatorics/UniversalJoin.lean",
+          "line": 351,
+          "edition": "local",
+          "sha256": "eab33fe7ce7928cc211c6fb0d4d291d315a68e60fe9cbf4e0652cca2dc759976"
+        },
+        {
+          "name": "TetraStereo.Combinatorics.Universal.graph_decision",
+          "file": "formalizations/lean/TetraStereo/Combinatorics/UniversalResults.lean",
+          "line": 30,
+          "edition": "local",
+          "sha256": "7db82d515a88f597494abea1be467627a7c78dce939e7cd30a27e271e027b906"
+        },
+        {
+          "name": "TetraStereo.Combinatorics.UniversalStereo.solve_iff",
+          "file": "formalizations/lean/TetraStereo/Combinatorics/UniversalStereoDecide.lean",
+          "line": 22,
+          "edition": "local",
+          "sha256": "9a235693c24ec2c4b973b7a24e7867c55c12bbe33254a1b9fad95553e5558415"
+        },
+        {
+          "name": "TetraStereo.Combinatorics.Universal.Quantified.robust_run_iff",
+          "file": "formalizations/lean/TetraStereo/Combinatorics/UniversalQuantified.lean",
+          "line": 247,
+          "edition": "local",
+          "sha256": "61c193a4f9b36edae3f5d4ba3729c013f409cb13005c83491cf6801f097b7174"
+        },
+        {
+          "name": "TetraStereo.Combinatorics.Universal.Quantified.fixed_run_iff",
+          "file": "formalizations/lean/TetraStereo/Combinatorics/UniversalQuantified.lean",
+          "line": 252,
+          "edition": "local",
+          "sha256": "61c193a4f9b36edae3f5d4ba3729c013f409cb13005c83491cf6801f097b7174"
+        },
+        {
+          "name": "TetraStereo.Combinatorics.Universal.Identification.identifiable_iff",
+          "file": "formalizations/lean/TetraStereo/Combinatorics/UniversalIdentifiability.lean",
+          "line": 74,
+          "edition": "local",
+          "sha256": "7e0d2e5435461a215de5c89b5ad92faa57d3b23415904f079cb3b7608334fcba"
+        },
+        {
+          "name": "TetraStereo.Combinatorics.Universal.Identification.disagreement_iff",
+          "file": "formalizations/lean/TetraStereo/Combinatorics/UniversalIdentifiability.lean",
+          "line": 60,
+          "edition": "local",
+          "sha256": "7e0d2e5435461a215de5c89b5ad92faa57d3b23415904f079cb3b7608334fcba"
+        },
+        {
+          "name": "TetraStereo.Combinatorics.Universal.Diamond.next_after_six",
+          "file": "formalizations/lean/TetraStereo/Combinatorics/UniversalDiamond.lean",
+          "line": 110,
+          "edition": "local",
+          "sha256": "5d139b2d09a84f44facf498e379a4d91904c33ab8cb30c540c07c9d742575d83"
+        },
+        {
+          "name": "TetraStereo.Combinatorics.Universal.NoCover.ring14_minima",
+          "file": "formalizations/lean/TetraStereo/Combinatorics/UniversalNoCoverGaps.lean",
+          "line": 35,
+          "edition": "local",
+          "sha256": "c67c80f003f9ef4bf7f688efc67e657329a1b5291af478d1fbea8a05a733ee9b"
+        },
+        {
+          "name": "TetraStereo.Combinatorics.Universal.Diamond.Walk.completed_symmetry",
+          "file": "formalizations/lean/TetraStereo/Combinatorics/UniversalSymmetry.lean",
+          "line": 128,
+          "edition": "local",
+          "sha256": "08bb6bc956c8b8ce68b839539421c19adfce5872bec22338670be996ce00c0af"
+        }
+      ]
+    }
+  ]
+}

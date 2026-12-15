@@ -1,0 +1,10 @@
+.lake/
+__pycache__/
+*.pyc
+.venv/
+.DS_Store
+.env
+.env.*
+tmp/
+output/
+.ruff_cache/

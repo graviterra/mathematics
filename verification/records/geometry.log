@@ -1,0 +1,163 @@
+Running as unit: run-p881112-i886424.scope; invocation ID: 16f601bc0a3543bab68ee233c56b80e2
+/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/app.slice/run-p881112-i886424.scope
+4294967296
+0
+bounded Lean build: exact topological plan contains 193 modules
+bounded Lean build: dependency selection contains 134 modules
+bounded Lean build: [1/193] cached TetraStereo/KernelOnly.lean
+bounded Lean build: [2/193] cached TetraStereo/Combinatorics/DiamondContact.lean
+bounded Lean build: [3/193] cached TetraStereo/Combinatorics/DiamondConvex.lean
+bounded Lean build: [4/193] cached TetraStereo/Combinatorics/DiamondShuffle.lean
+bounded Lean build: [5/193] cached TetraStereo/Combinatorics/DiamondClearance.lean
+bounded Lean build: [6/193] cached TetraStereo/Combinatorics/HexagonAlignment.lean
+bounded Lean build: [7/193] cached TetraStereo/Combinatorics/HexagonStrip.lean
+bounded Lean build: [8/193] cached TetraStereo/Combinatorics/HexagonNormal.lean
+bounded Lean build: [9/193] cached TetraStereo/Combinatorics/HexagonStripTransfer.lean
+bounded Lean build: [10/193] cached TetraStereo/Combinatorics/HexagonCageAxis.lean
+bounded Lean build: [11/193] cached TetraStereo/Combinatorics/HexagonCageCross.lean
+bounded Lean build: [12/193] cached TetraStereo/Combinatorics/HexagonCageTest.lean
+bounded Lean build: [13/193] cached TetraStereo/Combinatorics/HexagonFrame.lean
+bounded Lean build: [14/193] cached TetraStereo/Combinatorics/HexagonFrameBasis.lean
+bounded Lean build: [15/193] cached TetraStereo/Combinatorics/HexagonFrameThree.lean
+bounded Lean build: [16/193] cached TetraStereo/Combinatorics/HexagonFrameTwo.lean
+bounded Lean build: [17/193] cached TetraStereo/Combinatorics/HexagonCageLink.lean
+bounded Lean build: [18/193] cached TetraStereo/Combinatorics/HexagonCageLocal.lean
+bounded Lean build: [19/193] cached TetraStereo/Combinatorics/HexagonCageWrite.lean
+bounded Lean build: [20/193] cached TetraStereo/Combinatorics/HexagonCageCover.lean
+bounded Lean build: [21/193] cached TetraStereo/Combinatorics/HexagonFrameDecide.lean
+bounded Lean build: [22/193] cached TetraStereo/Combinatorics/HexagonHydrogenModel.lean
+bounded Lean build: [23/193] cached TetraStereo/Combinatorics/HexagonHydrogenChart.lean
+bounded Lean build: [24/193] cached TetraStereo/Combinatorics/HexagonHydrogenForce.lean
+bounded Lean build: [25/193] cached TetraStereo/Combinatorics/HexagonHydrogenRows.lean
+bounded Lean build: [26/193] cached TetraStereo/Combinatorics/HexagonHydrogenArms.lean
+bounded Lean build: [27/193] cached TetraStereo/Combinatorics/HexagonCageBoat.lean
+bounded Lean build: [28/193] cached TetraStereo/Combinatorics/HexagonCageCap.lean
+bounded Lean build: [29/193] cached TetraStereo/Combinatorics/HexagonCageRays.lean
+bounded Lean build: [30/193] cached TetraStereo/Combinatorics/HexagonFrameGirth.lean
+bounded Lean build: [31/193] cached TetraStereo/Combinatorics/HexagonFrameLinks.lean
+bounded Lean build: [32/193] cached TetraStereo/Combinatorics/HexagonFramePin.lean
+bounded Lean build: [33/193] cached TetraStereo/Combinatorics/HexagonCageSearch.lean
+bounded Lean build: [34/193] cached TetraStereo/Combinatorics/HexagonCageScreen.lean
+bounded Lean build: [35/193] cached TetraStereo/Combinatorics/HexagonFrameFindGrow.lean
+bounded Lean build: [36/193] cached TetraStereo/Combinatorics/HexagonFrameFindLinks.lean
+bounded Lean build: [37/193] cached TetraStereo/Combinatorics/HexagonFrameFind.lean
+bounded Lean build: [38/193] cached TetraStereo/Combinatorics/HexagonCageAlgorithm.lean
+bounded Lean build: [39/193] cached TetraStereo/Combinatorics/HexagonOrbitFrame.lean
+bounded Lean build: [40/193] cached TetraStereo/Combinatorics/HexagonCageMotion.lean
+bounded Lean build: [41/193] cached TetraStereo/Combinatorics/HexagonHydrogenGraph.lean
+bounded Lean build: [42/193] cached TetraStereo/Combinatorics/HexagonHydrogenShells.lean
+bounded Lean build: [43/193] cached TetraStereo/Combinatorics/HexagonCageShell.lean
+bounded Lean build: [44/193] cached TetraStereo/Combinatorics/HexagonCageCount.lean
+bounded Lean build: [45/193] cached TetraStereo/Combinatorics/HexagonRuntimeMeter.lean
+bounded Lean build: [46/193] cached TetraStereo/Combinatorics/HexagonRuntimeWalk.lean
+bounded Lean build: [47/193] cached TetraStereo/Combinatorics/HexagonRuntimeDiscovery.lean
+bounded Lean build: [48/193] cached TetraStereo/Combinatorics/HexagonRuntimeQueries.lean
+bounded Lean build: [49/193] cached TetraStereo/Combinatorics/HexagonRuntimeWords.lean
+bounded Lean build: [50/193] cached TetraStereo/Combinatorics/HexagonRuntimePlace.lean
+bounded Lean build: [51/193] cached TetraStereo/Combinatorics/HexagonRuntimeScreen.lean
+bounded Lean build: [52/193] cached TetraStereo/Combinatorics/HexagonRuntimeSolve.lean
+bounded Lean build: [53/193] cached TetraStereo/Combinatorics/HexagonRuntimeRun.lean
+bounded Lean build: [54/193] cached TetraStereo/Combinatorics/HexagonRuntimePolynomial.lean
+bounded Lean build: [55/193] cached TetraStereo/Combinatorics/HexagonRuntimeTrie.lean
+bounded Lean build: [56/193] cached TetraStereo/Combinatorics/HexagonRuntimeInventory.lean
+bounded Lean build: [57/193] cached TetraStereo/Combinatorics/HexagonRuntimeDegree.lean
+bounded Lean build: [58/193] cached TetraStereo/Combinatorics/UniversalSign.lean
+bounded Lean build: [59/193] cached TetraStereo/Combinatorics/UniversalSyntax.lean
+bounded Lean build: [60/193] cached TetraStereo/Combinatorics/UniversalBranch.lean
+bounded Lean build: [61/193] cached TetraStereo/Combinatorics/UniversalCarbonSegment.lean
+bounded Lean build: [62/193] cached TetraStereo/Combinatorics/UniversalCarbonArithmetic.lean
+bounded Lean build: [63/193] cached TetraStereo/Combinatorics/UniversalCarbon.lean
+bounded Lean build: [64/193] cached TetraStereo/Combinatorics/UniversalIndexSide.lean
+bounded Lean build: [65/193] cached TetraStereo/Combinatorics/UniversalIndexLocal.lean
+bounded Lean build: [66/193] cached TetraStereo/Combinatorics/UniversalInfinity.lean
+bounded Lean build: [67/193] cached TetraStereo/Combinatorics/UniversalIndexSum.lean
+bounded Lean build: [68/193] cached TetraStereo/Combinatorics/UniversalIndex.lean
+bounded Lean build: [69/193] cached TetraStereo/Combinatorics/UniversalPoly.lean
+bounded Lean build: [70/193] cached TetraStereo/Combinatorics/UniversalPolyDegree.lean
+bounded Lean build: [71/193] cached TetraStereo/Combinatorics/UniversalPolyRem.lean
+bounded Lean build: [72/193] cached TetraStereo/Combinatorics/UniversalSample.lean
+bounded Lean build: [73/193] cached TetraStereo/Combinatorics/UniversalConst.lean
+bounded Lean build: [74/193] cached TetraStereo/Combinatorics/UniversalEnds.lean
+bounded Lean build: [75/193] cached TetraStereo/Combinatorics/UniversalTally.lean
+bounded Lean build: [76/193] cached TetraStereo/Combinatorics/UniversalQuery.lean
+bounded Lean build: [77/193] cached TetraStereo/Combinatorics/UniversalPivot.lean
+bounded Lean build: [78/193] cached TetraStereo/Combinatorics/UniversalRows.lean
+bounded Lean build: [79/193] cached TetraStereo/Combinatorics/UniversalDecide.lean
+bounded Lean build: [80/193] cached TetraStereo/Combinatorics/UniversalMeterBasic.lean
+bounded Lean build: [81/193] cached TetraStereo/Combinatorics/UniversalMeterRows.lean
+bounded Lean build: [82/193] cached TetraStereo/Combinatorics/UniversalMeterBranch.lean
+bounded Lean build: [83/193] cached TetraStereo/Combinatorics/UniversalMeterPoly.lean
+bounded Lean build: [84/193] cached TetraStereo/Combinatorics/UniversalMeterQuery.lean
+bounded Lean build: [85/193] cached TetraStereo/Combinatorics/UniversalMeterTally.lean
+bounded Lean build: [86/193] cached TetraStereo/Combinatorics/UniversalPivotMeter.lean
+bounded Lean build: [87/193] cached TetraStereo/Combinatorics/UniversalMeterDecide.lean
+bounded Lean build: [88/193] cached TetraStereo/Combinatorics/UniversalOverlap.lean
+bounded Lean build: [89/193] cached TetraStereo/Combinatorics/UniversalReplay.lean
+bounded Lean build: [90/193] cached TetraStereo/Combinatorics/UniversalOverlapReplay.lean
+bounded Lean build: [91/193] cached TetraStereo/Combinatorics/UniversalCensus.lean
+bounded Lean build: [92/193] cached TetraStereo/Combinatorics/UniversalShellModel.lean
+bounded Lean build: [93/193] cached TetraStereo/Combinatorics/UniversalShellArithmetic.lean
+bounded Lean build: [94/193] cached TetraStereo/Combinatorics/UniversalShellCompile.lean
+bounded Lean build: [95/193] cached TetraStereo/Combinatorics/UniversalGraph.lean
+bounded Lean build: [96/193] cached TetraStereo/Combinatorics/UniversalDegree.lean
+bounded Lean build: [97/193] cached TetraStereo/Combinatorics/UniversalDiamondSearch.lean
+bounded Lean build: [98/193] cached TetraStereo/Combinatorics/UniversalHybrid.lean
+bounded Lean build: [99/193] cached TetraStereo/Combinatorics/UniversalNoCover.lean
+bounded Lean build: [100/193] cached TetraStereo/Combinatorics/UniversalDiamondLocal.lean
+bounded Lean build: [101/193] cached TetraStereo/Combinatorics/UniversalNoCoverCaps.lean
+bounded Lean build: [102/193] cached TetraStereo/Combinatorics/UniversalDiamond.lean
+bounded Lean build: [103/193] cached TetraStereo/Combinatorics/UniversalDiamondSupport.lean
+bounded Lean build: [104/193] cached TetraStereo/Combinatorics/UniversalDiamondBalance.lean
+bounded Lean build: [105/193] cached TetraStereo/Combinatorics/UniversalDiamondInversion.lean
+bounded Lean build: [106/193] cached TetraStereo/Combinatorics/UniversalOrbit.lean
+bounded Lean build: [107/193] cached TetraStereo/Combinatorics/UniversalOrbitCounts.lean
+bounded Lean build: [108/193] cached TetraStereo/Combinatorics/UniversalOrbitLaw.lean
+bounded Lean build: [109/193] cached TetraStereo/Combinatorics/UniversalDistinct.lean
+bounded Lean build: [110/193] cached TetraStereo/Combinatorics/UniversalQuantified.lean
+bounded Lean build: [111/193] cached TetraStereo/Combinatorics/UniversalJumps.lean
+bounded Lean build: [112/193] cached TetraStereo/Combinatorics/UniversalShoulders.lean
+bounded Lean build: [113/193] TetraStereo/Combinatorics/UniversalIdentifiability.lean
+warning: mathlib: repository '<project>/.lake/packages/mathlib' has local changes
+warning: plausible: repository '<project>/.lake/packages/plausible' has local changes
+warning: LeanSearchClient: repository '<project>/.lake/packages/LeanSearchClient' has local changes
+warning: importGraph: repository '<project>/.lake/packages/importGraph' has local changes
+warning: proofwidgets: repository '<project>/.lake/packages/proofwidgets' has local changes
+warning: aesop: repository '<project>/.lake/packages/aesop' has local changes
+warning: Qq: repository '<project>/.lake/packages/Qq' has local changes
+warning: batteries: repository '<project>/.lake/packages/batteries' has local changes
+warning: Cli: repository '<project>/.lake/packages/Cli' has local changes
+✔ [2492/2492] Built TetraStereo.Combinatorics.UniversalIdentifiability (3.9s)
+Build completed successfully (2492 jobs).
+bounded Lean build: [114/193] cached TetraStereo/Combinatorics/UniversalJoin.lean
+bounded Lean build: [115/193] cached TetraStereo/Combinatorics/UniversalMeterCarbon.lean
+bounded Lean build: [116/193] cached TetraStereo/Combinatorics/UniversalMeterGraph.lean
+bounded Lean build: [117/193] cached TetraStereo/Combinatorics/UniversalMeterHybrid.lean
+bounded Lean build: [118/193] cached TetraStereo/Combinatorics/UniversalMeterJoinSyntax.lean
+bounded Lean build: [119/193] cached TetraStereo/Combinatorics/UniversalMeterJoinBucket.lean
+bounded Lean build: [120/193] cached TetraStereo/Combinatorics/UniversalMeterJoinStep.lean
+bounded Lean build: [121/193] cached TetraStereo/Combinatorics/UniversalMeterJoin.lean
+bounded Lean build: [122/193] cached TetraStereo/Combinatorics/UniversalStereoAlkene.lean
+bounded Lean build: [123/193] cached TetraStereo/Combinatorics/UniversalStereoBands.lean
+bounded Lean build: [124/193] cached TetraStereo/Combinatorics/UniversalStereoSegments.lean
+bounded Lean build: [125/193] cached TetraStereo/Combinatorics/UniversalStereo.lean
+bounded Lean build: [126/193] cached TetraStereo/Combinatorics/UniversalStereoDecide.lean
+bounded Lean build: [127/193] cached TetraStereo/Combinatorics/UniversalMeterStereo.lean
+bounded Lean build: [128/193] cached TetraStereo/Combinatorics/UniversalNoCoverGaps.lean
+bounded Lean build: [129/193] cached TetraStereo/Combinatorics/UniversalQuadratic.lean
+bounded Lean build: [130/193] cached TetraStereo/Combinatorics/UniversalStereoExample.lean
+bounded Lean build: [131/193] cached TetraStereo/Combinatorics/UniversalSymmetry.lean
+bounded Lean build: [132/193] cached TetraStereo/Combinatorics/UniversalVacancy.lean
+bounded Lean build: [133/193] cached TetraStereo/Combinatorics/UniversalWordLaw.lean
+bounded Lean build: [134/193] TetraStereo/Combinatorics/UniversalResults.lean
+warning: mathlib: repository '<project>/.lake/packages/mathlib' has local changes
+warning: plausible: repository '<project>/.lake/packages/plausible' has local changes
+warning: LeanSearchClient: repository '<project>/.lake/packages/LeanSearchClient' has local changes
+warning: importGraph: repository '<project>/.lake/packages/importGraph' has local changes
+warning: proofwidgets: repository '<project>/.lake/packages/proofwidgets' has local changes
+warning: aesop: repository '<project>/.lake/packages/aesop' has local changes
+warning: Qq: repository '<project>/.lake/packages/Qq' has local changes
+warning: batteries: repository '<project>/.lake/packages/batteries' has local changes
+warning: Cli: repository '<project>/.lake/packages/Cli' has local changes
+✔ [2590/2590] Built TetraStereo.Combinatorics.UniversalResults (15s)
+Build completed successfully (2590 jobs).
+bounded Lean build: completed [134/193] modules
