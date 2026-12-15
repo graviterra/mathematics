@@ -94,11 +94,21 @@ def verify_register() -> None:
     catalogue = json.loads(data("formalizations/manifest.json"))
     families = catalogue["families"]
     require(
-        [x["id"] for x in families] == [f"{i:03}" for i in range(1, 12)],
+        [x["id"] for x in families] == [f"{i:03}" for i in range(1, 20)],
         "Family coverage",
     )
+    references = 0
     for family in families:
-        require(data(family["guide"]).startswith("# " + family["id"]), family["id"])
+        guide = data(family["guide"])
+        require(guide.startswith("# " + family["id"]), family["id"])
+        if int(family["id"]) >= 12:
+            entry = family["entry"]
+            revision = family["stereolib_commit"]
+            require(re.fullmatch(r"[0-9a-f]{40}", revision) is not None, revision)
+            for path in (family["study"], family["package"], entry["file"]):
+                require(f"/{revision}/{path})" in guide, path)
+            require(re.fullmatch(r"[0-9a-f]{64}", entry["sha256"]) is not None, entry)
+            references += entry["assertions"]
         for decl in family["declarations"]:
             if decl["edition"] == "local":
                 require(digest(ROOT / decl["file"]) == decl["sha256"], decl["file"])
@@ -118,7 +128,8 @@ def verify_register() -> None:
             ]
             require(line == "assert_kernel_only " + entry["name_as_written"], line)
     print(
-        "11 guides and 38 + 50 recorded axiom checks located in source. No compiler invoked."
+        f"{len(families)} guides, 38 + 50 local axiom checks and "
+        f"{references} checks indexed from remote entry files. No compiler invoked."
     )
 
 

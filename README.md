@@ -6,9 +6,17 @@ Three bridges join two benzene rings in a fixed projection. Each ring lies at on
 
 [![Three rows of possible cap depths. A and B share zero, A and C share 5.12, and B and C share 5.20 angstroms. No column contains three dots.](assets/bridges.svg)](families/002/)
 
-[**Read the illustrated overview**](OVERVIEW.pdf) · [Explore 11 families](CONTENTS.md) · [Find a paper](preprints/) · [Check a result](verification/)
+[**Explore all 19 families**](CONTENTS.md) · [Illustrated overview of 001–011](OVERVIEW.pdf) · [Motion and measurement, 012–019](GEOMETRY.pdf) · [Find a paper](preprints/) · [Check a result](verification/)
 
-## Four starting points
+## When a tie is the answer
+
+An ideal 72-carbon ring has **2,048 shapes up to reflection** in a family with twelve independent height choices. Compare any two different classes using squared distances through eight bonds. The best possible error is always the same. But the number of hydrogen assignments that tie for best takes **97 distinct values**.
+
+For one pattern, three reference comparisons leave 226, then 29, then nine possible classes. A fourth reference separates the last nine. [Try the decoder](https://www.graviterra.org/stereolib#sl-counts) or [read how the count works](families/018/). This is an exact mathematical model. Experimental access to the counts remains open.
+
+[**Read the four-page illustrated supplement**](GEOMETRY.pdf) · [When local matches conflict](families/017/) · [What three dimensions force](families/019/) · [How a contact blocks motion](families/014/)
+
+## Four more starting points
 
 | If you have a minute | What you can check |
 |---|---|
@@ -31,4 +39,4 @@ M. Reale, Ph.D., directed this work at Graviterra in collaboration with **ChatGP
 - [**Formal proofs**](formalizations/) · Named Lean theorems, input assumptions and the limits of each proof.
 - [**Edition history**](HISTORY.md) · Source versions, corrections and work still under investigation.
 
-**Private review edition · 15 December 2026.** The [Stereolib source project](https://github.com/graviterra/stereolib/tree/9419aa0a94fb25bc5a0f9aebdbd4688e7a628ec6) is public. This research collection is private. [Citation and distribution](CITATION.md)
+**Private review edition · 15 December 2026.** The [Stereolib source project](https://github.com/graviterra/stereolib/tree/a03da418a67a4122d98554c581d9f0e74ff4c3f0) is public. This research collection is private. [Citation and distribution](CITATION.md)

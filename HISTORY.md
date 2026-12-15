@@ -1,5 +1,16 @@
 # Edition history
 
+## 15 December 2026 · Motion, measurement and reconstruction
+
+The [illustrated supplement](GEOMETRY.pdf) shows four worked examples. Eight [family guides](CONTENTS.md) extend the first edition from eleven to nineteen questions. The original paper inventory and literature catalogue retain their earlier snapshot. The additions link to a [separate Stereolib revision](https://github.com/graviterra/stereolib/commit/a03da418a67a4122d98554c581d9f0e74ff4c3f0) with the articles, archives and Lean sources. No assessment of historical priority accompanies this supplement.
+
+- [012](families/012/) treats energy ceilings and attainment. [013](families/013/) gives simultaneous radial maxima with one contact center. [014](families/014/) shows how a remote distance can block motion.
+- [015](families/015/) distinguishes three local tests by the information shared across them. [016](families/016/) counts the missing measurements when three anchor rows are complete.
+- [017](families/017/) tests compatibility of local frames and includes the hydrogen exchange study. [018](families/018/) counts optimal assignments when the minimum error alone leaves a ring unidentified.
+- [019](families/019/) gives dimension-dependent distance ranges, the unattained multiplier eleven and exact geometric witnesses.
+
+The [proof register](formalizations/) lists 35 selected declarations for the supplement. Its eight entry files contain 777 axiom checks, separate from the two locally preserved runs. Source comparisons and recorded focused build logs support the inventory. No Lean compilation was performed for this update.
+
 ## 15 December 2026 · First private edition
 
 Graviterra Mathematics brings together eleven result families. The [overview](OVERVIEW.pdf) is an illustrated guide. The [Stereolib catalogue](catalogue/) covers many additional questions, including ones that remain unsolved.
@@ -19,9 +30,9 @@ Graviterra Mathematics brings together eleven result families. The [overview](OV
 - **009.** The full projection replay includes degenerate controls. Its 37,422 cases and 11,622 witnesses supersede the narrower subtotal for this comparison. The exact length-preserving argument remains written.
 - **011.** The asymmetric order of choices in interval questions matters. The fourteen-site gap uses a specified alternating tetrahedral frame. The earlier construction by Dale is cited in the note.
 
-### Work in progress
+### Scope at the first snapshot
 
-The active research tree also contains work on polynomial energies, motion through energy sublevels and compactness conditions. Individual development records exist, but the source set was changing during this review. Those working files are excluded. No conclusion on physical energy barriers or lifetimes is inferred from the geometric decision results.
+The first snapshot excluded the changing working files on polynomial energies and motion through energy sublevels. [Family 012](families/012/) now covers the completed study. Its model-dependent barriers give no physical calibration or lifetime estimate.
 
 ### Review policy
 

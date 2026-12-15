@@ -1,10 +1,10 @@
 # What has a Lean statement?
 
-[Family guides](../CONTENTS.md) · [Machine-readable register](manifest.json) · [All assertions at both entry points](endpoints.csv) · [How to check](../verification/)
+[Family guides](../CONTENTS.md) · [Machine-readable register](manifest.json) · [Assertions at the two local entry points](endpoints.csv) · [How to check](../verification/)
 
 Each entry identifies the scope of the selected declarations. The register uses the original qualified names. The links point to either the exact Stereolib snapshot or a local source copy. A theorem about an input model leaves open the choice of that model. An empty list means no declaration is offered here for the principal claim.
 
-## Two recorded proof runs
+## Two recorded proof runs with local sources
 
 | Entry point | Project modules selected | Axiom checks at entry | Original run |
 |---|---:|---:|---|
@@ -12,6 +12,23 @@ Each entry identifies the scope of the selected declarations. The register uses 
 | [UniversalResults](lean/TetraStereo/Combinatorics/UniversalResults.lean) | 134 | 50 | [Plan](../verification/records/geometry.plan) · [Log](../verification/records/geometry.log) |
 
 The entries count checks at these two files. The modules overlap. The build logs show cache reuse and local dependency changes. The assertion command checks the transitive axioms against the [project allowlist](lean/TetraStereo/KernelOnly.lean). These records do not certify a fresh rebuild or peer review.
+
+## Eight recorded runs in Stereolib
+
+The [register](manifest.json) uses its top-level revision for families 001–011. Each family from 012 onward specifies its own revision, article, package, entry file and selected declarations. The development archive digest identifies the original source. Separate [download checksums](../verification/records/geometry-packages.sha256) cover the distributed ZIP files.
+
+| Entry point | Project modules selected | Axiom checks at entry | Source package |
+|---|---:|---:|---|
+| [UniversalEnergyResults](https://github.com/graviterra/stereolib/blob/a03da418a67a4122d98554c581d9f0e74ff4c3f0/TetraStereo/Combinatorics/UniversalEnergyResults.lean) | 239 | 62 | [Archive](https://raw.githubusercontent.com/graviterra/stereolib/a03da418a67a4122d98554c581d9f0e74ff4c3f0/docs/research-notes/packages/universal-energy.zip) |
+| [UniversalFlipResults](https://github.com/graviterra/stereolib/blob/a03da418a67a4122d98554c581d9f0e74ff4c3f0/TetraStereo/Combinatorics/UniversalFlipResults.lean) | 173 | 103 | [Archive](https://raw.githubusercontent.com/graviterra/stereolib/a03da418a67a4122d98554c581d9f0e74ff4c3f0/docs/research-notes/packages/universal-flip.zip) |
+| [UniversalContactResults](https://github.com/graviterra/stereolib/blob/a03da418a67a4122d98554c581d9f0e74ff4c3f0/TetraStereo/Combinatorics/UniversalContactResults.lean) | 147 | 77 | [Archive](https://raw.githubusercontent.com/graviterra/stereolib/a03da418a67a4122d98554c581d9f0e74ff4c3f0/docs/research-notes/packages/universal-contacts.zip) |
+| [UniversalAtlasResults](https://github.com/graviterra/stereolib/blob/a03da418a67a4122d98554c581d9f0e74ff4c3f0/TetraStereo/Combinatorics/UniversalAtlasResults.lean) | 209 | 93 | [Archive](https://raw.githubusercontent.com/graviterra/stereolib/a03da418a67a4122d98554c581d9f0e74ff4c3f0/docs/research-notes/packages/universal-atlas.zip) |
+| [UniversalPlaneResults](https://github.com/graviterra/stereolib/blob/a03da418a67a4122d98554c581d9f0e74ff4c3f0/TetraStereo/Combinatorics/UniversalPlaneResults.lean) | 246 | 141 | [Archive](https://raw.githubusercontent.com/graviterra/stereolib/a03da418a67a4122d98554c581d9f0e74ff4c3f0/docs/research-notes/packages/universal-plane.zip) |
+| [UniversalPathResults](https://github.com/graviterra/stereolib/blob/a03da418a67a4122d98554c581d9f0e74ff4c3f0/TetraStereo/Combinatorics/UniversalPathResults.lean) | 267 | 264 | [Archive](https://raw.githubusercontent.com/graviterra/stereolib/a03da418a67a4122d98554c581d9f0e74ff4c3f0/docs/research-notes/packages/universal-path.zip) |
+| [UniversalGaugeResults](https://github.com/graviterra/stereolib/blob/a03da418a67a4122d98554c581d9f0e74ff4c3f0/TetraStereo/Combinatorics/UniversalGaugeResults.lean) | 108 | 24 | [Archive](https://raw.githubusercontent.com/graviterra/stereolib/a03da418a67a4122d98554c581d9f0e74ff4c3f0/docs/research-notes/packages/universal-gauge.zip) |
+| [UniversalChoiceResults](https://github.com/graviterra/stereolib/blob/a03da418a67a4122d98554c581d9f0e74ff4c3f0/TetraStereo/Combinatorics/UniversalChoiceResults.lean) | 281 | 13 | [Archive](https://raw.githubusercontent.com/graviterra/stereolib/a03da418a67a4122d98554c581d9f0e74ff4c3f0/docs/research-notes/packages/universal-choice.zip) |
+
+The eight entry files contain 777 `assert_kernel_only` lines in total. Counts include repeated checks where present and omit checks in imported files. The packages preserve focused build records with local dependency warnings. Numerical replays, written extensions and the scope of each formal statement are distinguished below.
 
 ## Selected statements by family
 
@@ -104,3 +121,84 @@ Rational polynomial constraints over the reals, with full input lists where requ
 - UniversalDiamond · [`next_after_six`](lean/TetraStereo/Combinatorics/UniversalDiamond.lean#L110)
 - UniversalNoCoverGaps · [`ring14_minima`](lean/TetraStereo/Combinatorics/UniversalNoCoverGaps.lean#L35)
 - UniversalSymmetry · [`Walk.completed_symmetry`](lean/TetraStereo/Combinatorics/UniversalSymmetry.lean#L128)
+
+### [012 · Which energy ceilings let a ring turn over?](../families/012/README.md)
+
+Boolean combinations of rational polynomial tests and the supported potential operations. A path must exist under some ceiling for the barrier dichotomy. A separate compact solver has stronger hypotheses.
+
+[Companion reading](https://github.com/graviterra/stereolib/blob/a03da418a67a4122d98554c581d9f0e74ff4c3f0/docs/research-notes/geometry/energy/README.md)
+
+- UniversalCellLandscape · [`finite_landscape`](https://github.com/graviterra/stereolib/blob/a03da418a67a4122d98554c581d9f0e74ff4c3f0/TetraStereo/Combinatorics/UniversalCellLandscape.lean#L54) · [`heights_iff`](https://github.com/graviterra/stereolib/blob/a03da418a67a4122d98554c581d9f0e74ff4c3f0/TetraStereo/Combinatorics/UniversalCellLandscape.lean#L49) · [`barrier_dichotomy`](https://github.com/graviterra/stereolib/blob/a03da418a67a4122d98554c581d9f0e74ff4c3f0/TetraStereo/Combinatorics/UniversalCellLandscape.lean#L65)
+- UniversalCellHinge · [`trichotomy`](https://github.com/graviterra/stereolib/blob/a03da418a67a4122d98554c581d9f0e74ff4c3f0/TetraStereo/Combinatorics/UniversalCellHinge.lean#L101)
+
+### [013 · How far can every site move from one atom?](../families/013/README.md)
+
+Positive ordinary side lengths in closed bands with radial lower bounds. The two-diagonal tradeoff assumes four chains of equal total length.
+
+[Companion reading](https://github.com/graviterra/stereolib/blob/a03da418a67a4122d98554c581d9f0e74ff4c3f0/docs/research-notes/geometry/flip/README.md)
+
+- UniversalFlipRadial · [`radial_iff`](https://github.com/graviterra/stereolib/blob/a03da418a67a4122d98554c581d9f0e74ff4c3f0/TetraStereo/Combinatorics/UniversalFlipRadial.lean#L77) · [`radial_connected`](https://github.com/graviterra/stereolib/blob/a03da418a67a4122d98554c581d9f0e74ff4c3f0/TetraStereo/Combinatorics/UniversalFlipRadial.lean#L87)
+- UniversalFlipChords · [`two_contacts`](https://github.com/graviterra/stereolib/blob/a03da418a67a4122d98554c581d9f0e74ff4c3f0/TetraStereo/Combinatorics/UniversalFlipChords.lean#L74) · [`incompatible`](https://github.com/graviterra/stereolib/blob/a03da418a67a4122d98554c581d9f0e74ff4c3f0/TetraStereo/Combinatorics/UniversalFlipChords.lean#L96)
+
+### [014 · A distant contact can block a reversal](../families/014/README.md)
+
+The spatial results use one normalized fan. The separate finite criterion uses closed bands reading individual coordinates below four and assumes no spatial gluing.
+
+[Companion reading](https://github.com/graviterra/stereolib/blob/a03da418a67a4122d98554c581d9f0e74ff4c3f0/docs/research-notes/geometry/contacts/README.md)
+
+- UniversalContactSafeReplay · [`full_classification`](https://github.com/graviterra/stereolib/blob/a03da418a67a4122d98554c581d9f0e74ff4c3f0/TetraStereo/Combinatorics/UniversalContactSafeReplay.lean#L79)
+- UniversalContactComponents · [`spatial_count`](https://github.com/graviterra/stereolib/blob/a03da418a67a4122d98554c581d9f0e74ff4c3f0/TetraStereo/Combinatorics/UniversalContactComponents.lean#L51)
+- UniversalContactFinite · [`finite_criterion`](https://github.com/graviterra/stereolib/blob/a03da418a67a4122d98554c581d9f0e74ff4c3f0/TetraStereo/Combinatorics/UniversalContactFinite.lean#L82)
+
+### [015 · How many labels must agree at once?](../families/015/README.md)
+
+Complete squared-distance tables in three dimensions. The five-label result also needs one common positivity bit for every ordered quadruple. Partial data require a common completion.
+
+[Companion reading](https://github.com/graviterra/stereolib/blob/a03da418a67a4122d98554c581d9f0e74ff4c3f0/docs/research-notes/geometry/atlas/README.md)
+
+- UniversalAtlasLocal · [`six_iff`](https://github.com/graviterra/stereolib/blob/a03da418a67a4122d98554c581d9f0e74ff4c3f0/TetraStereo/Combinatorics/UniversalAtlasLocal.lean#L85) · [`eight_iff`](https://github.com/graviterra/stereolib/blob/a03da418a67a4122d98554c581d9f0e74ff4c3f0/TetraStereo/Combinatorics/UniversalAtlasLocal.lean#L82)
+- UniversalAtlasFive · [`five_iff`](https://github.com/graviterra/stereolib/blob/a03da418a67a4122d98554c581d9f0e74ff4c3f0/TetraStereo/Combinatorics/UniversalAtlasFive.lean#L43)
+- UniversalAtlasSix · [`sharp`](https://github.com/graviterra/stereolib/blob/a03da418a67a4122d98554c581d9f0e74ff4c3f0/TetraStereo/Combinatorics/UniversalAtlasSix.lean#L117)
+- UniversalAtlasSharp · [`sharp`](https://github.com/graviterra/stereolib/blob/a03da418a67a4122d98554c581d9f0e74ff4c3f0/TetraStereo/Combinatorics/UniversalAtlasSharp.lean#L77)
+- UniversalAtlasFiveSharp · [`sharp`](https://github.com/graviterra/stereolib/blob/a03da418a67a4122d98554c581d9f0e74ff4c3f0/TetraStereo/Combinatorics/UniversalAtlasFiveSharp.lean#L72)
+
+### [016 · Three anchors and the distances still missing](../families/016/README.md)
+
+Three full rows at noncollinear anchors, distinct labelled sites and an existing realization. The formal frame uses rational anchor data. Additional pairs fix relative signs.
+
+[Companion reading](https://github.com/graviterra/stereolib/blob/a03da418a67a4122d98554c581d9f0e74ff4c3f0/docs/research-notes/geometry/plane/README.md)
+
+- UniversalPlaneComponents · [`remaining_count`](https://github.com/graviterra/stereolib/blob/a03da418a67a4122d98554c581d9f0e74ff4c3f0/TetraStereo/Combinatorics/UniversalPlaneComponents.lean#L91)
+- UniversalPlaneRecovery · [`completion_count`](https://github.com/graviterra/stereolib/blob/a03da418a67a4122d98554c581d9f0e74ff4c3f0/TetraStereo/Combinatorics/UniversalPlaneRecovery.lean#L68)
+- UniversalPlaneAdaptive · [`adaptive_lower`](https://github.com/graviterra/stereolib/blob/a03da418a67a4122d98554c581d9f0e74ff4c3f0/TetraStereo/Combinatorics/UniversalPlaneAdaptive.lean#L62) · [`fixed_optimal`](https://github.com/graviterra/stereolib/blob/a03da418a67a4122d98554c581d9f0e74ff4c3f0/TetraStereo/Combinatorics/UniversalPlaneAdaptive.lean#L80)
+
+### [017 · When every neighborhood fits but the ring fails](../families/017/README.md)
+
+Frames cover the labels and links connect each label’s occurrences. Distinctness needs a global check. The sharp witness size for the larger tetrahedral family has a written proof.
+
+[Companion reading](https://github.com/graviterra/stereolib/blob/a03da418a67a4122d98554c581d9f0e74ff4c3f0/docs/research-notes/geometry/path/README.md)
+
+- UniversalPathGluing · [`gluing_iff`](https://github.com/graviterra/stereolib/blob/a03da418a67a4122d98554c581d9f0e74ff4c3f0/TetraStereo/Combinatorics/UniversalPathGluing.lean#L62)
+- UniversalPathExchangeRing · [`patches`](https://github.com/graviterra/stereolib/blob/a03da418a67a4122d98554c581d9f0e74ff4c3f0/TetraStereo/Combinatorics/UniversalPathExchangeRing.lean#L43) · [`incompatible`](https://github.com/graviterra/stereolib/blob/a03da418a67a4122d98554c581d9f0e74ff4c3f0/TetraStereo/Combinatorics/UniversalPathExchangeRing.lean#L61)
+- UniversalPathExchangeChain · [`minimal`](https://github.com/graviterra/stereolib/blob/a03da418a67a4122d98554c581d9f0e74ff4c3f0/TetraStereo/Combinatorics/UniversalPathExchangeChain.lean#L79)
+
+### [018 · What the number of best matches reveals](../families/018/README.md)
+
+A common assignment for supplied readings. Eleven-query recovery assumes the transfer law. The ideal 72-cycle derivation and sharp adaptive and fixed query counts have separate computational evidence.
+
+[Companion reading](https://github.com/graviterra/stereolib/blob/a03da418a67a4122d98554c581d9f0e74ff4c3f0/docs/research-notes/geometry/gauge/README.md)
+
+- UniversalGaugeMatrix · [`solve_iff`](https://github.com/graviterra/stereolib/blob/a03da418a67a4122d98554c581d9f0e74ff4c3f0/TetraStereo/Combinatorics/UniversalGaugeMatrix.lean#L121)
+- UniversalGaugeProbe · [`eleven_iff`](https://github.com/graviterra/stereolib/blob/a03da418a67a4122d98554c581d9f0e74ff4c3f0/TetraStereo/Combinatorics/UniversalGaugeProbe.lean#L162)
+- UniversalGaugeHistogram · [`twelve`](https://github.com/graviterra/stereolib/blob/a03da418a67a4122d98554c581d9f0e74ff4c3f0/TetraStereo/Combinatorics/UniversalGaugeHistogram.lean#L45)
+
+### [019 · A distance forced by three dimensions](../families/019/README.md)
+
+The error multiplier concerns twelve specified squared distances. Algebraic witnesses require a complete variable list. Shape counts in the mixed model distinguish labelled shapes up to proper motions.
+
+[Companion reading](https://github.com/graviterra/stereolib/blob/a03da418a67a4122d98554c581d9f0e74ff4c3f0/docs/research-notes/geometry/choice/README.md)
+
+- UniversalChoiceDimension · [`physical_range`](https://github.com/graviterra/stereolib/blob/a03da418a67a4122d98554c581d9f0e74ff4c3f0/TetraStereo/Combinatorics/UniversalChoiceDimension.lean#L114) · [`lifted_range`](https://github.com/graviterra/stereolib/blob/a03da418a67a4122d98554c581d9f0e74ff4c3f0/TetraStereo/Combinatorics/UniversalChoiceDimension.lean#L121)
+- UniversalChoiceProbeSharp · [`works_iff`](https://github.com/graviterra/stereolib/blob/a03da418a67a4122d98554c581d9f0e74ff4c3f0/TetraStereo/Combinatorics/UniversalChoiceProbeSharp.lean#L15) · [`result`](https://github.com/graviterra/stereolib/blob/a03da418a67a4122d98554c581d9f0e74ff4c3f0/TetraStereo/Combinatorics/UniversalChoiceProbeSharp.lean#L35)
+- UniversalChoiceResults · [`mixed_result`](https://github.com/graviterra/stereolib/blob/a03da418a67a4122d98554c581d9f0e74ff4c3f0/TetraStereo/Combinatorics/UniversalChoiceResults.lean#L26) · [`graph_result`](https://github.com/graviterra/stereolib/blob/a03da418a67a4122d98554c581d9f0e74ff4c3f0/TetraStereo/Combinatorics/UniversalChoiceResults.lean#L38)
+- UniversalChoiceCostSurvey · [`countShapesM_spec`](https://github.com/graviterra/stereolib/blob/a03da418a67a4122d98554c581d9f0e74ff4c3f0/TetraStereo/Combinatorics/UniversalChoiceCostSurvey.lean#L92)

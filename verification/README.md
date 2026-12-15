@@ -1,6 +1,6 @@
 # How to check a claim
 
-The 15 December 2026 edition contains two kinds of records. [Stereolib snapshot](../preprints/library.csv) papers and public downloads are pinned to revision `9419aa0`. The [geometry supplements](../formalizations/) come from two 14 December development archives. The integrated manuscript is outside this collection.
+The original [Stereolib library](../preprints/library.csv) is pinned to revision `9419aa0`. Two 14 December development archives supply the local geometry extracts. The [eight additional studies](../preprints/) use a [second Stereolib revision](https://github.com/graviterra/stereolib/commit/a03da418a67a4122d98554c581d9f0e74ff4c3f0). The integrated manuscript is outside this collection.
 
 ## Start with the offline checks
 
@@ -10,7 +10,14 @@ From the collection root, use Python 3.11 or newer with the standard library. In
 python3 -B verification/check.py
 ```
 
-The checker verifies [file digests](SHA256SUMS), the paper and question indexes, local declaration lines and both listening files. It independently enumerates 256 projected words and counts the matches of the four-note stencils. It reads the 87 package references without downloading them. To verify a downloaded public ZIP separately, match its digest to [the original checksums](records/stereolib-packages.sha256).
+The checker verifies [file digests](SHA256SUMS), the paper and question indexes, local declaration lines and both listening files. It independently enumerates 256 projected words and counts the matches of the four-note stencils. For the original library it reads 87 package references. Match a downloaded ZIP to [the original checksums](records/stereolib-packages.sha256). For families 012–019 it checks the versioned paths in each guide against the [register](../formalizations/manifest.json) and totals the recorded assertion counts. The offline checker downloads nothing and does not verify remote files.
+
+## Check a study from families 012–019
+
+1. Choose a family in the [proof register](../formalizations/). The family’s own `stereolib_commit` pins the study, the distributed ZIP, the entry point and the selected declaration files.
+2. Open the entry file in that revision and match it to `entry.sha256`. Count only lines beginning with `assert_kernel_only ` when comparing with `entry.assertions`. These counts exclude imported files. A selected declaration can be checked in a dependency.
+3. Compare the downloaded ZIP with [the eight distribution checksums](records/geometry-packages.sha256). Inspect `verification/focused-build.log` and `verification/focused-build.plan` in the package. The entry files contain 777 assertion lines across eight runs. Shared modules can appear in several runs. The original logs include warnings about locally changed dependency checkouts.
+4. Use `development_archive_sha256` only with the original development ZIP. The distributed archives have been prepared separately. Family 017 uses the version that includes the hydrogen exchange replay.
 
 ## Check a molecular shape after rounding
 
@@ -43,9 +50,9 @@ The [cage report](data/cages.json) includes 96 relabelings and the counts 0, 2, 
 
 ## Read the Lean evidence
 
-[Source register](../formalizations/README.md) · [All 88 assertion lines](../formalizations/endpoints.csv) · [Source inventory](records/origin.csv)
+[Source register](../formalizations/README.md) · [The 88 local assertion lines](../formalizations/endpoints.csv) · [Source inventory](records/origin.csv)
 
-The two logs describe earlier focused runs on Lean 4.28.0 with cached dependencies, a 4 GiB aggregate memory limit and swap disabled for the build scope. Lake warned of local changes in dependency checkouts. Original filenames and module imports are preserved. Logs abbreviate the original project directory. Assertions count checks in two entry files. A correct axiom check still requires reading the statement to understand its assumptions.
+The two local logs describe earlier focused runs on Lean 4.28.0 with cached dependencies, a 4 GiB aggregate memory limit and swap disabled for the build scope. Lake warned of local changes in dependency checkouts. Original filenames and module imports are preserved. Logs abbreviate the original project directory. Assertions count checks in two entry files. A correct axiom check still requires reading the statement to understand its assumptions.
 
 For a tracked Git checkout, inspect each plan separately from the collection root. The following commands only print plans. They should select 98 and 134 project modules respectively.
 

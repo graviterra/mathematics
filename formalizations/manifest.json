@@ -369,6 +369,387 @@
           "sha256": "08bb6bc956c8b8ce68b839539421c19adfce5872bec22338670be996ce00c0af"
         }
       ]
+    },
+    {
+      "id": "012",
+      "guide": "families/012/README.md",
+      "scope": "Boolean combinations of rational polynomial tests and the supported potential operations. A path must exist under some ceiling for the barrier dichotomy. A separate compact solver has stronger hypotheses.",
+      "stereolib_commit": "a03da418a67a4122d98554c581d9f0e74ff4c3f0",
+      "study": "docs/research-notes/geometry/energy/README.md",
+      "package": "docs/research-notes/packages/universal-energy.zip",
+      "development_archive_sha256": "f9aeee8b8f3334eb78d63c15f865042332d669afa5bf582e15a5a51af682c363",
+      "entry": {
+        "file": "TetraStereo/Combinatorics/UniversalEnergyResults.lean",
+        "sha256": "f54cc1619220ef35d2d2ab158637bac593c06fb804356cf335fd31c2fe772a9e",
+        "assertions": 62,
+        "selected_modules": 239
+      },
+      "declarations": [
+        {
+          "name": "TetraStereo.Combinatorics.Universal.Cell.finite_landscape",
+          "file": "TetraStereo/Combinatorics/UniversalCellLandscape.lean",
+          "line": 54,
+          "edition": "stereolib",
+          "sha256": "09c927a4907a515f4f4bc959efa96699d566e68ddcd7c8339712afad8b28d258"
+        },
+        {
+          "name": "TetraStereo.Combinatorics.Universal.Cell.heights_iff",
+          "file": "TetraStereo/Combinatorics/UniversalCellLandscape.lean",
+          "line": 49,
+          "edition": "stereolib",
+          "sha256": "09c927a4907a515f4f4bc959efa96699d566e68ddcd7c8339712afad8b28d258"
+        },
+        {
+          "name": "TetraStereo.Combinatorics.Universal.Cell.barrier_dichotomy",
+          "file": "TetraStereo/Combinatorics/UniversalCellLandscape.lean",
+          "line": 65,
+          "edition": "stereolib",
+          "sha256": "09c927a4907a515f4f4bc959efa96699d566e68ddcd7c8339712afad8b28d258"
+        },
+        {
+          "name": "TetraStereo.Combinatorics.Universal.Cell.Obstacle.trichotomy",
+          "file": "TetraStereo/Combinatorics/UniversalCellHinge.lean",
+          "line": 101,
+          "edition": "stereolib",
+          "sha256": "2007b962d19165e2275372c86eb12bc02c6adefeab972f83bd32a40f935defaf"
+        }
+      ]
+    },
+    {
+      "id": "013",
+      "guide": "families/013/README.md",
+      "scope": "Positive ordinary side lengths in closed bands with radial lower bounds. The two-diagonal tradeoff assumes four chains of equal total length.",
+      "stereolib_commit": "a03da418a67a4122d98554c581d9f0e74ff4c3f0",
+      "study": "docs/research-notes/geometry/flip/README.md",
+      "package": "docs/research-notes/packages/universal-flip.zip",
+      "development_archive_sha256": "4561b78666c1d86a960f77e1072eaa48834405a80abe4cb503fb63091aacbd8a",
+      "entry": {
+        "file": "TetraStereo/Combinatorics/UniversalFlipResults.lean",
+        "sha256": "dfb790fa667a8efc75fb9903a1490926d3f155f5a35aa90793617f082c6bbf36",
+        "assertions": 103,
+        "selected_modules": 173
+      },
+      "declarations": [
+        {
+          "name": "TetraStereo.Combinatorics.Universal.Flip.Cone.radial_iff",
+          "file": "TetraStereo/Combinatorics/UniversalFlipRadial.lean",
+          "line": 77,
+          "edition": "stereolib",
+          "sha256": "23f796a8d7cfb2d5dc6e3cbd1340f33f8556cf380df33e312d5a39c2cd2651b5"
+        },
+        {
+          "name": "TetraStereo.Combinatorics.Universal.Flip.Cone.radial_connected",
+          "file": "TetraStereo/Combinatorics/UniversalFlipRadial.lean",
+          "line": 87,
+          "edition": "stereolib",
+          "sha256": "23f796a8d7cfb2d5dc6e3cbd1340f33f8556cf380df33e312d5a39c2cd2651b5"
+        },
+        {
+          "name": "TetraStereo.Combinatorics.Universal.Flip.Chords.two_contacts",
+          "file": "TetraStereo/Combinatorics/UniversalFlipChords.lean",
+          "line": 74,
+          "edition": "stereolib",
+          "sha256": "4510e9eddfb29221898423b395d4960eb184a9c543cf00c4c622815163ae44b4"
+        },
+        {
+          "name": "TetraStereo.Combinatorics.Universal.Flip.Chords.incompatible",
+          "file": "TetraStereo/Combinatorics/UniversalFlipChords.lean",
+          "line": 96,
+          "edition": "stereolib",
+          "sha256": "4510e9eddfb29221898423b395d4960eb184a9c543cf00c4c622815163ae44b4"
+        }
+      ]
+    },
+    {
+      "id": "014",
+      "guide": "families/014/README.md",
+      "scope": "The spatial results use one normalized fan. The separate finite criterion uses closed bands reading individual coordinates below four and assumes no spatial gluing.",
+      "stereolib_commit": "a03da418a67a4122d98554c581d9f0e74ff4c3f0",
+      "study": "docs/research-notes/geometry/contacts/README.md",
+      "package": "docs/research-notes/packages/universal-contacts.zip",
+      "development_archive_sha256": "2819c8acee255a90fcb94b7a3596b239cd6e50e0b9eba9b181ba8368dcc4579b",
+      "entry": {
+        "file": "TetraStereo/Combinatorics/UniversalContactResults.lean",
+        "sha256": "56611aed1aea26318d1ed0d64d129251044e4823720c4610dfa62362296a34ee",
+        "assertions": 77,
+        "selected_modules": 147
+      },
+      "declarations": [
+        {
+          "name": "TetraStereo.Combinatorics.Universal.Flip.Fan.RationalRemote.full_classification",
+          "file": "TetraStereo/Combinatorics/UniversalContactSafeReplay.lean",
+          "line": 79,
+          "edition": "stereolib",
+          "sha256": "301569190274a5fc056393116ff4f1610645deeea68764a38115cdad52edb0f8"
+        },
+        {
+          "name": "TetraStereo.Combinatorics.Universal.Flip.Fan.spatial_count",
+          "file": "TetraStereo/Combinatorics/UniversalContactComponents.lean",
+          "line": 51,
+          "edition": "stereolib",
+          "sha256": "30bfa15c52c6ea0b6bc1f502185ff4630818aef10d7bb5c219c41d367e071cf7"
+        },
+        {
+          "name": "TetraStereo.Combinatorics.Universal.Flip.Fan.Coupled.finite_criterion",
+          "file": "TetraStereo/Combinatorics/UniversalContactFinite.lean",
+          "line": 82,
+          "edition": "stereolib",
+          "sha256": "7c8a183a027cc54f93211530757526d3e3ce9d17af8afd7d9c496cfe60bbddf5"
+        }
+      ]
+    },
+    {
+      "id": "015",
+      "guide": "families/015/README.md",
+      "scope": "Complete squared-distance tables in three dimensions. The five-label result also needs one common positivity bit for every ordered quadruple. Partial data require a common completion.",
+      "stereolib_commit": "a03da418a67a4122d98554c581d9f0e74ff4c3f0",
+      "study": "docs/research-notes/geometry/atlas/README.md",
+      "package": "docs/research-notes/packages/universal-atlas.zip",
+      "development_archive_sha256": "1e73f59f70af092d1cacf4d7344d1fe2b1a8a88c09025cdcfb7ce953ed116ac0",
+      "entry": {
+        "file": "TetraStereo/Combinatorics/UniversalAtlasResults.lean",
+        "sha256": "f3fe7f600587002b1ec8cff32c952a662e55caaa456c9f373f9493ad53739a35",
+        "assertions": 93,
+        "selected_modules": 209
+      },
+      "declarations": [
+        {
+          "name": "TetraStereo.Combinatorics.UniversalStereo.Atlas.six_iff",
+          "file": "TetraStereo/Combinatorics/UniversalAtlasLocal.lean",
+          "line": 85,
+          "edition": "stereolib",
+          "sha256": "02bd951032e55152d1a8d2f2360b8c1d92481607c8440552fe7a57176137031c"
+        },
+        {
+          "name": "TetraStereo.Combinatorics.UniversalStereo.Atlas.eight_iff",
+          "file": "TetraStereo/Combinatorics/UniversalAtlasLocal.lean",
+          "line": 82,
+          "edition": "stereolib",
+          "sha256": "02bd951032e55152d1a8d2f2360b8c1d92481607c8440552fe7a57176137031c"
+        },
+        {
+          "name": "TetraStereo.Combinatorics.UniversalStereo.Atlas.five_iff",
+          "file": "TetraStereo/Combinatorics/UniversalAtlasFive.lean",
+          "line": 43,
+          "edition": "stereolib",
+          "sha256": "3810566b122e826da7f26ecf29fd7be330cb351ff0d610a58c500eaba0fe51ed"
+        },
+        {
+          "name": "TetraStereo.Combinatorics.UniversalStereo.Atlas.Six.sharp",
+          "file": "TetraStereo/Combinatorics/UniversalAtlasSix.lean",
+          "line": 117,
+          "edition": "stereolib",
+          "sha256": "371300f49ef19cb9469288115373955db4151572691a1d562d07cda692700f56"
+        },
+        {
+          "name": "TetraStereo.Combinatorics.UniversalStereo.Atlas.Sharp.sharp",
+          "file": "TetraStereo/Combinatorics/UniversalAtlasSharp.lean",
+          "line": 77,
+          "edition": "stereolib",
+          "sha256": "6ea8fe2c32493abc053baee6b8d99aff9799a5d32e0f897cd87cb35e9284d728"
+        },
+        {
+          "name": "TetraStereo.Combinatorics.UniversalStereo.Atlas.FiveSharp.sharp",
+          "file": "TetraStereo/Combinatorics/UniversalAtlasFiveSharp.lean",
+          "line": 72,
+          "edition": "stereolib",
+          "sha256": "d7310259f3978f423882ae20050add761a84ea11f6ba28ef1b095f56e53fd61c"
+        }
+      ]
+    },
+    {
+      "id": "016",
+      "guide": "families/016/README.md",
+      "scope": "Three full rows at noncollinear anchors, distinct labelled sites and an existing realization. The formal frame uses rational anchor data. Additional pairs fix relative signs.",
+      "stereolib_commit": "a03da418a67a4122d98554c581d9f0e74ff4c3f0",
+      "study": "docs/research-notes/geometry/plane/README.md",
+      "package": "docs/research-notes/packages/universal-plane.zip",
+      "development_archive_sha256": "33c76a8d72de99d73175c2cedb190b85f8ea2eef0732ab4f3972c477fc34045f",
+      "entry": {
+        "file": "TetraStereo/Combinatorics/UniversalPlaneResults.lean",
+        "sha256": "050ab9ed4784de254971d8f52817d7f80158ad840ee724c3115ef59039929027",
+        "assertions": 141,
+        "selected_modules": 246
+      },
+      "declarations": [
+        {
+          "name": "TetraStereo.Combinatorics.UniversalStereo.Plane.Frame.remaining_count",
+          "file": "TetraStereo/Combinatorics/UniversalPlaneComponents.lean",
+          "line": 91,
+          "edition": "stereolib",
+          "sha256": "7dc009caae1cff51ec3b8d66cd97d1039179ae60fa40b7c46cc1fa47e571ea7a"
+        },
+        {
+          "name": "TetraStereo.Combinatorics.UniversalStereo.Plane.Frame.completion_count",
+          "file": "TetraStereo/Combinatorics/UniversalPlaneRecovery.lean",
+          "line": 68,
+          "edition": "stereolib",
+          "sha256": "295d372d00d477e8b63dd8d1bbb87d6bea6e2ee7f2349876ac3a3914abd10f6e"
+        },
+        {
+          "name": "TetraStereo.Combinatorics.UniversalStereo.Plane.Frame.adaptive_lower",
+          "file": "TetraStereo/Combinatorics/UniversalPlaneAdaptive.lean",
+          "line": 62,
+          "edition": "stereolib",
+          "sha256": "07d85449bf98b5f339a9e6e44b0ed313d08641c953510a44e1c31e57debf380d"
+        },
+        {
+          "name": "TetraStereo.Combinatorics.UniversalStereo.Plane.Frame.fixed_optimal",
+          "file": "TetraStereo/Combinatorics/UniversalPlaneAdaptive.lean",
+          "line": 80,
+          "edition": "stereolib",
+          "sha256": "07d85449bf98b5f339a9e6e44b0ed313d08641c953510a44e1c31e57debf380d"
+        }
+      ]
+    },
+    {
+      "id": "017",
+      "guide": "families/017/README.md",
+      "scope": "Frames cover the labels and links connect each label’s occurrences. Distinctness needs a global check. The sharp witness size for the larger tetrahedral family has a written proof.",
+      "stereolib_commit": "a03da418a67a4122d98554c581d9f0e74ff4c3f0",
+      "study": "docs/research-notes/geometry/path/README.md",
+      "package": "docs/research-notes/packages/universal-path.zip",
+      "development_archive_sha256": "db870f6747c0e1dc283678b66c3b565fd66c8da4f56d70dee9c7a463c1038033",
+      "entry": {
+        "file": "TetraStereo/Combinatorics/UniversalPathResults.lean",
+        "sha256": "2ee3460a0de3c657d2faad85809a8b3f5e908529fd2d3a6749450aefc2c752f8",
+        "assertions": 264,
+        "selected_modules": 267
+      },
+      "declarations": [
+        {
+          "name": "TetraStereo.Combinatorics.UniversalStereo.Path.Gluing.gluing_iff",
+          "file": "TetraStereo/Combinatorics/UniversalPathGluing.lean",
+          "line": 62,
+          "edition": "stereolib",
+          "sha256": "ae0bb94bbdf49b19619951182ea27905ee50f423833b526b5263e2019b32a171"
+        },
+        {
+          "name": "TetraStereo.Combinatorics.UniversalStereo.Path.Exchange.patches",
+          "file": "TetraStereo/Combinatorics/UniversalPathExchangeRing.lean",
+          "line": 43,
+          "edition": "stereolib",
+          "sha256": "3536db961104e9eeff5d0c16b29d2eb05f7e7a08635c1b7ce7bed86458231b05"
+        },
+        {
+          "name": "TetraStereo.Combinatorics.UniversalStereo.Path.Exchange.incompatible",
+          "file": "TetraStereo/Combinatorics/UniversalPathExchangeRing.lean",
+          "line": 61,
+          "edition": "stereolib",
+          "sha256": "3536db961104e9eeff5d0c16b29d2eb05f7e7a08635c1b7ce7bed86458231b05"
+        },
+        {
+          "name": "TetraStereo.Combinatorics.UniversalStereo.Path.Exchange.minimal",
+          "file": "TetraStereo/Combinatorics/UniversalPathExchangeChain.lean",
+          "line": 79,
+          "edition": "stereolib",
+          "sha256": "619a82e1d710cc2e00bc39b2d4a99d85716f20a2424bd6ca44702624c00e7a87"
+        }
+      ]
+    },
+    {
+      "id": "018",
+      "guide": "families/018/README.md",
+      "scope": "A common assignment for supplied readings. Eleven-query recovery assumes the transfer law. The ideal 72-cycle derivation and sharp adaptive and fixed query counts have separate computational evidence.",
+      "stereolib_commit": "a03da418a67a4122d98554c581d9f0e74ff4c3f0",
+      "study": "docs/research-notes/geometry/gauge/README.md",
+      "package": "docs/research-notes/packages/universal-gauge.zip",
+      "development_archive_sha256": "c8eca0461781d3c321976580228fb86892cb44845e1eebaac5a97e8a23d31995",
+      "entry": {
+        "file": "TetraStereo/Combinatorics/UniversalGaugeResults.lean",
+        "sha256": "813a9e64309bce88d73b75c042c709abd2bd6187e3ec58ae42feea645a13d4bb",
+        "assertions": 24,
+        "selected_modules": 108
+      },
+      "declarations": [
+        {
+          "name": "TetraStereo.Combinatorics.UniversalStereo.Gauge.solve_iff",
+          "file": "TetraStereo/Combinatorics/UniversalGaugeMatrix.lean",
+          "line": 121,
+          "edition": "stereolib",
+          "sha256": "13b9750dd574979a8a4a607150990f68f6c9b747d57b510e7e4cc06b7e37addb"
+        },
+        {
+          "name": "TetraStereo.Combinatorics.UniversalStereo.Gauge.Probe.eleven_iff",
+          "file": "TetraStereo/Combinatorics/UniversalGaugeProbe.lean",
+          "line": 162,
+          "edition": "stereolib",
+          "sha256": "3f78c30fbe5354f9f4df05ff6851e681f0a7c9456e4f70d5319fb074df0907c7"
+        },
+        {
+          "name": "TetraStereo.Combinatorics.UniversalStereo.Gauge.Spectrum.twelve",
+          "file": "TetraStereo/Combinatorics/UniversalGaugeHistogram.lean",
+          "line": 45,
+          "edition": "stereolib",
+          "sha256": "be4c732fefb32a5cc0aca2b38d7ddf2674aa180f05e2dc6974c453388bc68be5"
+        }
+      ]
+    },
+    {
+      "id": "019",
+      "guide": "families/019/README.md",
+      "scope": "The error multiplier concerns twelve specified squared distances. Algebraic witnesses require a complete variable list. Shape counts in the mixed model distinguish labelled shapes up to proper motions.",
+      "stereolib_commit": "a03da418a67a4122d98554c581d9f0e74ff4c3f0",
+      "study": "docs/research-notes/geometry/choice/README.md",
+      "package": "docs/research-notes/packages/universal-choice.zip",
+      "development_archive_sha256": "199475f85336790aed05b0d7f561a6c90229149488c774e16076ed872b6406cf",
+      "entry": {
+        "file": "TetraStereo/Combinatorics/UniversalChoiceResults.lean",
+        "sha256": "3c715102e13ce19a7562e961ed1cd31f4b3a7aadfacdb31a970d65a0cc1799f6",
+        "assertions": 13,
+        "selected_modules": 281
+      },
+      "declarations": [
+        {
+          "name": "TetraStereo.Combinatorics.Universal.Choice.Dimension.physical_range",
+          "file": "TetraStereo/Combinatorics/UniversalChoiceDimension.lean",
+          "line": 114,
+          "edition": "stereolib",
+          "sha256": "04eae95ecd327f46abbe2003139aa2ca6744e3e925d012c4352b7a1deb619408"
+        },
+        {
+          "name": "TetraStereo.Combinatorics.Universal.Choice.Dimension.lifted_range",
+          "file": "TetraStereo/Combinatorics/UniversalChoiceDimension.lean",
+          "line": 121,
+          "edition": "stereolib",
+          "sha256": "04eae95ecd327f46abbe2003139aa2ca6744e3e925d012c4352b7a1deb619408"
+        },
+        {
+          "name": "TetraStereo.Combinatorics.Universal.Choice.Probe.works_iff",
+          "file": "TetraStereo/Combinatorics/UniversalChoiceProbeSharp.lean",
+          "line": 15,
+          "edition": "stereolib",
+          "sha256": "80a52c82082bc325f3f8d6b53e3812bea1dabc48d09cb3ad13ebf89393f89d28"
+        },
+        {
+          "name": "TetraStereo.Combinatorics.Universal.Choice.Probe.result",
+          "file": "TetraStereo/Combinatorics/UniversalChoiceProbeSharp.lean",
+          "line": 35,
+          "edition": "stereolib",
+          "sha256": "80a52c82082bc325f3f8d6b53e3812bea1dabc48d09cb3ad13ebf89393f89d28"
+        },
+        {
+          "name": "TetraStereo.Combinatorics.Universal.Choice.mixed_result",
+          "file": "TetraStereo/Combinatorics/UniversalChoiceResults.lean",
+          "line": 26,
+          "edition": "stereolib",
+          "sha256": "3c715102e13ce19a7562e961ed1cd31f4b3a7aadfacdb31a970d65a0cc1799f6"
+        },
+        {
+          "name": "TetraStereo.Combinatorics.Universal.Choice.graph_result",
+          "file": "TetraStereo/Combinatorics/UniversalChoiceResults.lean",
+          "line": 38,
+          "edition": "stereolib",
+          "sha256": "3c715102e13ce19a7562e961ed1cd31f4b3a7aadfacdb31a970d65a0cc1799f6"
+        },
+        {
+          "name": "TetraStereo.Combinatorics.Universal.Choice.countShapesM_spec",
+          "file": "TetraStereo/Combinatorics/UniversalChoiceCostSurvey.lean",
+          "line": 92,
+          "edition": "stereolib",
+          "sha256": "858ea99eda0b0e953cfdfdef2d786093becefed87614031afcf77ab6a9681076"
+        }
+      ]
     }
   ]
 }

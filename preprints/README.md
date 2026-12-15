@@ -2,12 +2,27 @@
 
 [Table of 91 Stereolib entries](library.csv) · [Evidence and citations](../CITATION.md)
 
-Start with the [eleven family guides](../CONTENTS.md) for a short argument and its limits. This library preserves all **91 research PDFs** from the [Stereolib snapshot](https://github.com/graviterra/stereolib/blob/9419aa0a94fb25bc5a0f9aebdbd4688e7a628ec6/docs/research-notes/README.md). Some are short examples. Several use the same experiment. Each record links to the original data, a [package checksum](../verification/records/stereolib-packages.sha256) and citation details.
+Start with the [nineteen family guides](../CONTENTS.md) for a short argument and its limits. This library preserves all **91 research PDFs** from the [Stereolib snapshot](https://github.com/graviterra/stereolib/blob/9419aa0a94fb25bc5a0f9aebdbd4688e7a628ec6/docs/research-notes/README.md). Some are short examples. Several use the same experiment. Each record links to the original data, a [package checksum](../verification/records/stereolib-packages.sha256) and citation details.
 
 ## Geometry supplements · 15 December 2026
 
 - [One geometry for every ring](geometry/) gives the general decision theorem, a three-bridge calculation and exact coordinates for a fourteen-carbon ring.
 - [When every small set of ring orientations fits](cages/2026-12-15/) expands the six-ring results. The [Stereolib edition](cages/) stays available for comparison.
+
+## Motion, measurement and reconstruction · 15 December 2026
+
+These eight studies have versioned links to their articles, source packages, [package checksums](../verification/records/geometry-packages.sha256) and [proof register](../formalizations/). The 91-PDF inventory below retains its original revision.
+
+| Reading guide | Article | Reproduction data |
+|---|---|---|
+| [012 · Which energy ceilings let a ring turn over?](../families/012/) | [Study](https://github.com/graviterra/stereolib/blob/a03da418a67a4122d98554c581d9f0e74ff4c3f0/docs/research-notes/geometry/energy/README.md) | [universal-energy](https://raw.githubusercontent.com/graviterra/stereolib/a03da418a67a4122d98554c581d9f0e74ff4c3f0/docs/research-notes/packages/universal-energy.zip) |
+| [013 · How far can every site move from one atom?](../families/013/) | [Study](https://github.com/graviterra/stereolib/blob/a03da418a67a4122d98554c581d9f0e74ff4c3f0/docs/research-notes/geometry/flip/README.md) | [universal-flip](https://raw.githubusercontent.com/graviterra/stereolib/a03da418a67a4122d98554c581d9f0e74ff4c3f0/docs/research-notes/packages/universal-flip.zip) |
+| [014 · A distant contact can block a reversal](../families/014/) | [Study](https://github.com/graviterra/stereolib/blob/a03da418a67a4122d98554c581d9f0e74ff4c3f0/docs/research-notes/geometry/contacts/README.md) | [universal-contacts](https://raw.githubusercontent.com/graviterra/stereolib/a03da418a67a4122d98554c581d9f0e74ff4c3f0/docs/research-notes/packages/universal-contacts.zip) |
+| [015 · How many labels must agree at once?](../families/015/) | [Study](https://github.com/graviterra/stereolib/blob/a03da418a67a4122d98554c581d9f0e74ff4c3f0/docs/research-notes/geometry/atlas/README.md) | [universal-atlas](https://raw.githubusercontent.com/graviterra/stereolib/a03da418a67a4122d98554c581d9f0e74ff4c3f0/docs/research-notes/packages/universal-atlas.zip) |
+| [016 · Three anchors and the distances still missing](../families/016/) | [Study](https://github.com/graviterra/stereolib/blob/a03da418a67a4122d98554c581d9f0e74ff4c3f0/docs/research-notes/geometry/plane/README.md) | [universal-plane](https://raw.githubusercontent.com/graviterra/stereolib/a03da418a67a4122d98554c581d9f0e74ff4c3f0/docs/research-notes/packages/universal-plane.zip) |
+| [017 · When every neighborhood fits but the ring fails](../families/017/) | [Study](https://github.com/graviterra/stereolib/blob/a03da418a67a4122d98554c581d9f0e74ff4c3f0/docs/research-notes/geometry/path/README.md) | [universal-path](https://raw.githubusercontent.com/graviterra/stereolib/a03da418a67a4122d98554c581d9f0e74ff4c3f0/docs/research-notes/packages/universal-path.zip) |
+| [018 · What the number of best matches reveals](../families/018/) | [Study](https://github.com/graviterra/stereolib/blob/a03da418a67a4122d98554c581d9f0e74ff4c3f0/docs/research-notes/geometry/gauge/README.md) | [universal-gauge](https://raw.githubusercontent.com/graviterra/stereolib/a03da418a67a4122d98554c581d9f0e74ff4c3f0/docs/research-notes/packages/universal-gauge.zip) |
+| [019 · A distance forced by three dimensions](../families/019/) | [Study](https://github.com/graviterra/stereolib/blob/a03da418a67a4122d98554c581d9f0e74ff4c3f0/docs/research-notes/geometry/choice/README.md) | [universal-choice](https://raw.githubusercontent.com/graviterra/stereolib/a03da418a67a4122d98554c581d9f0e74ff4c3f0/docs/research-notes/packages/universal-choice.zip) |
 
 ## Stereolib library
 

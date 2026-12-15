@@ -1,8 +1,21 @@
-# Eleven questions from the geometry of rings
+# Nineteen questions from the geometry of rings
 
-[Illustrated overview](OVERVIEW.pdf) · [Papers and data](preprints/) · [Index by subject](catalogue/) · [Proof register](formalizations/)
+[Families 001–011](OVERVIEW.pdf) · [Families 012–019](GEOMETRY.pdf) · [Papers and data](preprints/) · [Index by subject](catalogue/) · [Proof register](formalizations/)
 
 A family brings together arguments, examples and checks that address the same question. The numbering stays fixed across editions. The evidence in the last column applies only to the result named there.
+
+## How can a ring move, and which measurements settle its shape?
+
+| Family | Central question | Evidence |
+|---|---|---|
+| [012 · Energy barriers](families/012/) | Is there a finite list of barrier heights for every pair of poses? | Lean dichotomy for a fixed polynomial model. The force-field comparison is numerical. |
+| [013 · One contact center](families/013/) | When can all distances from one site reach their maxima together? | Lean construction and path theorem allowing coincident sites and crossings. |
+| [014 · Remote constraints](families/014/) | Can a distant contact prevent a local reversal? | Lean threshold and component count for a shared triangular frame. |
+| [015 · Shared orientations](families/015/) | When do five-site tests settle a global question? | Lean thresholds of six, eight and five under different shared data. |
+| [016 · Three anchors](families/016/) | How many more distances determine the entire table? | Lean completion count and optimal fixed measurements. |
+| [017 · Joining frames](families/017/) | Can unique local assignments contradict one another? | Lean alignment theorem and eight-carbon example. The 72-window case has a separate replay. |
+| [018 · Counting best matches](families/018/) | Can the number of optimal assignments reveal a hidden shape? | Conditional Lean recovery theorem and finite searches on 2,048 classes. |
+| [019 · A missing distance](families/019/) | What does dimension force, and how much error can it tolerate? | Lean ranges for six sites and a sharp unattained multiplier of eleven. |
 
 ## Which arrangements can exist?
 
