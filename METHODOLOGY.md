@@ -31,4 +31,4 @@ For an individual result, use the credits and sources in its paper together with
 
 Record the family, file, edition, hypotheses and smallest input that exposes the problem. Distinguish an error in an example, a proof gap and a counterexample to a statement. Check dependent claims, including the overview, and preserve earlier versions. Place a withdrawal notice on the affected guide when an argument fails. Record the correction, its date and its scope in [the history](HISTORY.md).
 
-The [versioned sources](CITATION.md) let a reader identify exactly which edition was checked. No release of this private collection is authorized without the owner's explicit approval.
+The [versioned sources](CITATION.md) let a reader identify exactly which edition was checked.

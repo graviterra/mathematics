@@ -1,6 +1,6 @@
 # When every small set of ring orientations fits
 
-**Private research edition · 15 December 2026** · [Read the expanded PDF](paper.pdf) · [Stereolib study](../) · [Family 010](../../../families/010/)
+**Research edition · 15 December 2026** · [Read the expanded PDF](paper.pdf) · [Stereolib study](../) · [Family 010](../../../families/010/)
 
 For the 21-carbon example, how many spatial realizations survive each repair? Identify two labelled embeddings if one is a translation and proper rotation of the other. There are 88 unrestricted classes. Prescribing the five turns leaves none. Removing just one prescription leaves **2, 4, 4, 4 or 2** classes, in order.
 

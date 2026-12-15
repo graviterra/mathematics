@@ -12,7 +12,7 @@ Three bridges join two benzene rings in a fixed projection. Each ring lies at on
 
 [**Six-vertex motion · 16 pages**](manuscript/original/manuscript.pdf) · [Integrated draft](manuscript/integrated/manuscript.pdf) · [Sources, verification data and controls](manuscript/) · [97 offline study packages](verification/packages/)
 
-The manuscript and its evidence are also distributed by Stereolib. This Mathematics repository, its editorial guides and independent review materials remain private.
+The manuscript and its evidence are also available in [Stereolib](https://github.com/graviterra/stereolib). Some archived PDFs retain their original private review labels. See the [edition history](HISTORY.md) for release details.
 
 ## When a tie is the answer
 
@@ -45,4 +45,4 @@ M. Reale, Ph.D., directed this work at Graviterra in collaboration with **ChatGP
 - [**Formal proofs**](formalizations/) · Named Lean theorems, input assumptions and the limits of each proof.
 - [**Edition history**](HISTORY.md) · Source versions, corrections and work still under investigation.
 
-**Private review edition · 15 December 2026.** The [Stereolib source project](https://github.com/graviterra/stereolib/tree/a03da418a67a4122d98554c581d9f0e74ff4c3f0) is public. This research collection is private. [Citation and distribution](CITATION.md)
+**Public edition · 15 December 2026** · [Stereolib source snapshot](https://github.com/graviterra/stereolib/tree/a03da418a67a4122d98554c581d9f0e74ff4c3f0) · [Citation and permitted use](CITATION.md)

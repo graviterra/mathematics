@@ -1,12 +1,12 @@
 # Credit and permitted use
 
-**Private review edition.** Keep the Mathematics repository and its private additions private. Public release requires explicit approval from the repository owner. A link to public Stereolib material does not grant permission to share a private addition.
+**Public edition · 15 December 2026.** Some archived documents carry their original private review labels. The [edition history](HISTORY.md) records their public release.
 
-The project manuscripts and verification packages under [manuscript](manuscript/) are also available through [Stereolib](https://github.com/graviterra/stereolib/tree/e26dacd78c63db9d5d91294f733585c41bdde597/docs/manuscript). Share those public copies when citing these materials. This permission does not extend to private editorial content.
+The project manuscripts and verification packages under [manuscript](manuscript/) are also available through [Stereolib](https://github.com/graviterra/stereolib/tree/e26dacd78c63db9d5d91294f733585c41bdde597/docs/manuscript).
 
-For an internal reference to this collection, use the following form and include the commit actually consulted.
+To cite this collection, include the commit you consulted.
 
-> Graviterra. *Graviterra Mathematics*. Directed by M. Reale, Ph.D., in collaboration with ChatGPT Astra. Private review edition, 15 December 2026. Family number and title, file path and commit.
+> Graviterra. *Graviterra Mathematics*. Directed by M. Reale, Ph.D., in collaboration with ChatGPT Astra. Public edition, 15 December 2026. Family number and title, file path and commit.
 
 For an individual paper, use the title and attribution printed in that paper. Record the exact revision, page or theorem number and, for a replay, the package digest. The [paper library](preprints/) supplies versioned citations. Its short catalogue labels can differ from the title page.
 

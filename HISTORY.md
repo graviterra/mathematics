@@ -1,8 +1,12 @@
 # Edition history
 
+## 15 December 2026 · Public release
+
+Graviterra made the collection public with 19 research families and 97 offline study packages. The archived papers, review PDFs and verification records are unchanged from [the preceding snapshot](https://github.com/graviterra/mathematics/commit/810df1cb9dca767982c3c5ac9dfe207b5e27086e). Private review labels in those files identify the edition in which they were prepared.
+
 ## 15 December 2026 · Manuscript and archived evidence
 
-The [manuscript guide](manuscript/) associates the short and integrated project drafts with their own LaTeX sources and the original, cumulative and supplementary evidence. All [97 standalone study packages](verification/packages/) are now available locally. The draft material is also published in Stereolib. This Mathematics edition remains private.
+The [manuscript guide](manuscript/) associates the short and integrated project drafts with their own LaTeX sources and the original, cumulative and supplementary evidence. All [97 standalone study packages](verification/packages/) are now available locally. The draft material is also published in Stereolib. This snapshot preceded the public release.
 
 ## 15 December 2026 · Motion, measurement and reconstruction
 
@@ -40,4 +44,4 @@ The first snapshot excluded the changing working files on polynomial energies an
 
 ### Review policy
 
-Preserve a dated copy of any later substantive revision, link it to the earlier edition, and list affected claims here. A withdrawal should specify the failed step, retain the source for inspection and flag dependent results. This repository remains private pending express approval from its owner.
+Preserve a dated copy of any later substantive revision, link it to the earlier edition, and list affected claims here. A withdrawal should specify the failed step, retain the source for inspection and flag dependent results.
