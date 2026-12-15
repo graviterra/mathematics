@@ -1,6 +1,8 @@
 # How to check a claim
 
-The original [Stereolib library](../preprints/library.csv) is pinned to revision `9419aa0`. Two 14 December development archives supply the local geometry extracts. The [eight additional studies](../preprints/) use a [second Stereolib revision](https://github.com/graviterra/stereolib/commit/a03da418a67a4122d98554c581d9f0e74ff4c3f0). The [manuscript archive](../manuscript/) includes the drafts and verification data. All [98 study packages](packages/) are available offline and covered by the edition manifest. Use the package checksums to verify each ZIP. Where the register describes remote sources it still refers to the historical pinned revision.
+The original [Stereolib library](../preprints/library.csv) is pinned to revision `9419aa0`. Two 14 December development archives supply the local geometry extracts. The [studies in families 012–019](../preprints/) use a [second Stereolib revision](https://github.com/graviterra/stereolib/commit/a03da418a67a4122d98554c581d9f0e74ff4c3f0). The [manuscript archive](../manuscript/) includes the drafts and verification data. All [106 study packages](packages/) are available offline and covered by the edition manifest. Use the package checksums to verify each ZIP. Where the register describes remote sources it still refers to the historical pinned revision.
+
+The [eight further geometry studies](../preprints/geometry/2026-12-15/) have a [separate assertion register](../preprints/geometry/2026-12-15/ASSERTIONS.md) and [distribution checksums](records/geometry-supplement.sha256). The [supplementary checks](../preprints/geometry/2026-12-15/#how-to-check-a-result) explain how to compare the source and assertion lines with the portable packages. The offline edition checker covers file integrity for these additions.
 
 ## Start with the offline checks
 

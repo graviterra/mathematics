@@ -6,6 +6,8 @@
 
 A family brings together arguments, examples and checks that address the same question. The numbering stays fixed across editions. The evidence in the last column applies only to the result named there.
 
+**Beyond the numbered families** · [Eight further studies in ring geometry](preprints/geometry/2026-12-15/) cover chirality, measurement error, clearance in cages and inverse design. The [supplementary register](preprints/geometry/2026-12-15/ASSERTIONS.md) connects 223 entry checks to their Lean statements.
+
 ## How can a ring move, and which measurements settle its shape?
 
 | Family | Central question | Evidence |

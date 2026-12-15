@@ -1,5 +1,11 @@
 # Edition history
 
+## 15 December 2026 · Eight further studies in ring geometry
+
+The [supplement](preprints/geometry/2026-12-15/) adds examples of chirality hidden by triangle counts, the inverse problem for three opposite chords, two distinct clearance thresholds for a cage and an isolated failure of closure at an irrational length. The optimum when all 27 cage bends count remains open.
+
+The [assertion register](preprints/geometry/2026-12-15/ASSERTIONS.md) traces 223 lines in eight entry files at a [fixed Stereolib revision](https://github.com/graviterra/stereolib/commit/f57b2fd082bc11f8f980dc4f891fac629e883245). The [portable copies](verification/records/geometry-supplement.sha256) bring the offline package count to 106. The 20 family numbers, earlier selection of 146 declarations and original 91-paper inventory remain unchanged.
+
 ## 15 December 2026 · Arithmetic proofs and three connections
 
 A [focused Lean replay](formalizations/arithmetic/) checks 39 selected results, including the odd-divisor decoder at arbitrary scale, the information preserved by positive product tables and a zero-weight counterexample. The [shift experiment](families/008/ARITHMETIC.md), [sparse measurements](families/011/ARITHMETIC.md) and [ring counts](families/018/ARITHMETIC.md) extend the arithmetic in three directions. Their guides distinguish written proofs from machine checks. The original notebook and its ZIP are unchanged.

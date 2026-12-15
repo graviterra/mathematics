@@ -4,6 +4,12 @@
 
 Start with the [twenty family guides](../CONTENTS.md) for a short argument and its limits. This library preserves all **91 research PDFs** from the [Stereolib snapshot](https://github.com/graviterra/stereolib/blob/9419aa0a94fb25bc5a0f9aebdbd4688e7a628ec6/docs/research-notes/README.md). Some are short examples. Several use the same experiment. Each record links to the original data, a [package checksum](../verification/records/stereolib-packages.sha256) and citation details.
 
+## Further studies in ring geometry · 15 December 2026
+
+[Eight questions and their evidence](geometry/2026-12-15/) · [223 Lean entry checks](geometry/2026-12-15/ASSERTIONS.md) · [Register as CSV](geometry/2026-12-15/assertions.csv) · [ZIP checksums](../verification/records/geometry-supplement.sha256)
+
+These studies extend the numbered families with examples in handedness, reconstruction, measurement error and inverse design. Each has its own article and portable verification package.
+
 ## Arithmetic reconstruction · 15 December 2026
 
 [Family 020](../families/020/) asks how a measurement can isolate a prime when several factors contribute to each reading. The [arithmetic notebook](arithmetic/) contains 293 numbered notes, [an experiment register](arithmetic/notes/evidence.csv) and [replay instructions](arithmetic/notes/REPLAY.md). This collection of written arguments and finite checks has its own index, separate from the 91 Stereolib PDFs.

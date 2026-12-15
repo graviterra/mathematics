@@ -4,6 +4,10 @@
 
 [**Results by subject**](#theorems-and-proofs-by-subject) · [**Lean proofs by name**](formalizations/THEOREMS.md) · [All 20 guides](CONTENTS.md) · [Papers and data](preprints/) · [Reproduce a result](verification/)
 
+**[Six results at the interface of chemistry and mathematics](FINDINGS.md)** · Why a partial molecular record can lose information in conversion, how to choose a decisive distance, and when five sites can settle a handedness check. Each example pairs its mathematical assumptions with the consequence for a chemist.
+
+**[Eight further studies in ring geometry](preprints/geometry/2026-12-15/)** · Two rings share every triangle, yet only one is chiral. In an eight-site cube, a strict angle condition excludes one irrational bond length. When two measurements can vary, the first exact decimal hits in [two specified windows](preprints/geometry/2026-12-15/#guard) require **340 and 1,494 places**. [Browse the 223 Lean entry checks](preprints/geometry/2026-12-15/ASSERTIONS.md).
+
 ## Research highlights
 
 ### One count determines an infinite sequence
@@ -95,7 +99,7 @@ The [16-page motion paper](manuscript/original/manuscript.pdf) reports 28 compon
 
 - **Illustrated guides** · [Families 001–011](OVERVIEW.pdf) · [Motion and measurement, 012–019](GEOMETRY.pdf) · [Arithmetic, 020](ARITHMETIC.pdf)
 - **Research library** · [91 archived Stereolib PDFs](preprints/) · [277 results, examples and questions in 23 subjects](catalogue/) with comparisons to earlier work
-- **Verification** · [98 offline study packages](verification/packages/) · [Separate empty-simplex archive](preprints/empty-simplices/2026-12-15/reproduction.zip) · [Check a claim](verification/)
+- **Verification** · [106 offline study packages](verification/packages/) · [Separate empty-simplex archive](preprints/empty-simplices/2026-12-15/reproduction.zip) · [Check a claim](verification/)
 
 M. Reale, Ph.D., directed this research at Graviterra in collaboration with **ChatGPT Astra**. The [methods and credits](METHODOLOGY.md) explain how to assess each kind of evidence. The geometric results apply to the stated models. Experimental validation, independent peer review and historical priority are separate questions.
 

@@ -4,6 +4,8 @@ The original 97 ZIPs match the [Stereolib distribution at a03da41](https://githu
 
 [Arithmetic reconstruction](../../families/020/) adds one [independent package](arithmetic.zip). It contains the 293 notes, supporting documents, tables and their own manifest. Extract it and start with `arithmetic/NOTE_INDEX.md`. Inside `arithmetic/`, run `sha256sum --quiet -c SHA256SUMS` to verify the contents.
 
+The [ring geometry supplement](../../preprints/geometry/2026-12-15/) adds eight portable ZIPs. Their [separate checksum list](../records/geometry-supplement.sha256) identifies the copies used by the [assertion register](../../preprints/geometry/2026-12-15/ASSERTIONS.md). The 106 downloads below count each standalone package once, even where a ZIP also carries an earlier study for context.
+
 Run the following from this directory to verify the downloads. Extract each study separately. Read its local guide before attempting any computation.
 
 ~~~sh
@@ -101,12 +103,20 @@ sha256sum --quiet -c SHA256SUMS
 | [two-sign-extension.zip](two-sign-extension.zip) | 3.20 |
 | [unique-sections.zip](unique-sections.zip) | 0.34 |
 | [universal-atlas.zip](universal-atlas.zip) | 0.47 |
+| [universal-binary.zip](universal-binary.zip) | 1.32 |
 | [universal-choice.zip](universal-choice.zip) | 0.53 |
 | [universal-contacts.zip](universal-contacts.zip) | 0.28 |
+| [universal-design.zip](universal-design.zip) | 1.94 |
 | [universal-energy.zip](universal-energy.zip) | 0.77 |
 | [universal-flip.zip](universal-flip.zip) | 0.32 |
 | [universal-gauge.zip](universal-gauge.zip) | 0.30 |
 | [universal-geometry.zip](universal-geometry.zip) | 0.28 |
+| [universal-guard.zip](universal-guard.zip) | 2.55 |
+| [universal-hinges.zip](universal-hinges.zip) | 0.35 |
+| [universal-modes.zip](universal-modes.zip) | 0.38 |
+| [universal-noise.zip](universal-noise.zip) | 0.47 |
+| [universal-orbits.zip](universal-orbits.zip) | 0.65 |
+| [universal-packing.zip](universal-packing.zip) | 0.68 |
 | [universal-path.zip](universal-path.zip) | 0.57 |
 | [universal-plane.zip](universal-plane.zip) | 0.48 |
 | [unmarked-rule4a.zip](unmarked-rule4a.zip) | 0.99 |
