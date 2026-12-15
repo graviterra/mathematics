@@ -1,0 +1,24 @@
+Effective cgroup cap: 4294967296, swap 0
+bounded Lean build: exact topological plan contains 207 modules
+bounded Lean build: dependency selection contains 5 modules
+bounded Lean build: [1/207] TetraStereo/KernelOnly.lean
+✔ [2/2] Built TetraStereo.KernelOnly (340ms)
+Build completed successfully (2 jobs).
+bounded Lean build: [2/207] TetraStereo/Combinatorics/UniversalModeLiftClasses.lean
+✔ [3/3] Built TetraStereo.Combinatorics.UniversalModeLiftClasses (50s)
+Build completed successfully (3 jobs).
+bounded Lean build: [3/207] TetraStereo/Combinatorics/UniversalModeLiftBit.lean
+✔ [4/4] Built TetraStereo.Combinatorics.UniversalModeLiftBit (33s)
+Build completed successfully (4 jobs).
+bounded Lean build: [4/207] TetraStereo/Combinatorics/UniversalModeLiftWindow.lean
+✔ [5/5] Built TetraStereo.Combinatorics.UniversalModeLiftWindow (23s)
+Build completed successfully (5 jobs).
+bounded Lean build: [5/207] TetraStereo/Combinatorics/UniversalModeLiftAdaptive.lean
+✔ [6/6] Built TetraStereo.Combinatorics.UniversalModeLiftAdaptive (23s)
+Build completed successfully (6 jobs).
+bounded Lean build: completed [5/207] modules
+
+real	2m14.966s
+user	2m12.296s
+sys	0m3.165s
+Peak: 2632552448

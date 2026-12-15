@@ -1,5 +1,9 @@
 # Edition history
 
+## 15 December 2026 · One bit for twelve binary cells
+
+The [four lift modules](formalizations/twelve-cell/) extend the geometry work with 18 checked results on finite reconstruction. The files match the [fourth Stereolib revision in this sequence](https://github.com/graviterra/stereolib/commit/31c77b94d28dc0ba9cea38fab72fc8b611b32b1c). The original eight packages, 223-check register and 146-declaration selection remain unchanged. The molecular interpretation uses the accompanying exact calculation.
+
 ## 15 December 2026 · Eight further studies in ring geometry
 
 The [supplement](preprints/geometry/2026-12-15/) adds examples of chirality hidden by triangle counts, the inverse problem for three opposite chords, two distinct clearance thresholds for a cage and an isolated failure of closure at an irrational length. The optimum when all 27 cage bends count remains open.

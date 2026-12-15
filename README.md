@@ -4,6 +4,8 @@
 
 [**Results by subject**](#theorems-and-proofs-by-subject) · [**Lean proofs by name**](formalizations/THEOREMS.md) · [All 20 guides](CONTENTS.md) · [Papers and data](preprints/) · [Reproduce a result](verification/)
 
+**[A first measurement saves one position on a ring](formalizations/twelve-cell/)** · One fixed pattern needs five positions. Let the count of opposite-cell disagreements choose the pattern and four suffice. The [18 named results](formalizations/twelve-cell/#proof-register) cover all 4,096 binary inputs in the twelve-cell model.
+
 **[Six results at the interface of chemistry and mathematics](FINDINGS.md)** · Why a partial molecular record can lose information in conversion, how to choose a decisive distance, and when five sites can settle a handedness check. Each example pairs its mathematical assumptions with the consequence for a chemist.
 
 **[Eight further studies in ring geometry](preprints/geometry/2026-12-15/)** · Two rings share every triangle, yet only one is chiral. In an eight-site cube, a strict angle condition excludes one irrational bond length. When two measurements can vary, the first exact decimal hits in [two specified windows](preprints/geometry/2026-12-15/#guard) require **340 and 1,494 places**. [Browse the 223 Lean entry checks](preprints/geometry/2026-12-15/ASSERTIONS.md).

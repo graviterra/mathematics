@@ -4,6 +4,10 @@
 
 Each entry identifies the scope of the selected declarations. The register uses the original qualified names. The links point to either the exact Stereolib snapshot or a local source copy. A theorem about an input model leaves open the choice of that model. An empty list means no declaration is offered here for the principal claim.
 
+## Twelve-cell reconstruction
+
+The [four proofs and eighteen checks](twelve-cell/) give the full ambiguity of six disagreement counts on twelve cells. Every fixed four-position pattern leaves a tie. Choosing between two patterns using the antipodal count resolves all 122 classes. This is a separate extension of the [ring measurements study](../preprints/geometry/2026-12-15/#modes).
+
 ## Arithmetic reconstruction
 
 [ArithmeticResults](lean/TetraStereo/Combinatorics/ArithmeticResults.lean) checks 39 theorems in Families 008, 011, 018 and 020. The [proof guide](arithmetic/) explains the decoder, inverse, zero-weight counterexample, assumptions and replay. The [run](../verification/records/arithmetic.log) built all 28 project modules in the [plan](../verification/records/arithmetic.plan) using a trusted dependency cache.

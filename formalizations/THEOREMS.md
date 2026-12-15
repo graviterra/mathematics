@@ -2,6 +2,8 @@
 
 [Research highlights](../README.md) · [Questions and findings](../CONTENTS.md) · [Proof registers and build records](README.md) · [Offline checks](../verification/)
 
+**[Twelve-cell reconstruction · 18 additional named results](twelve-cell/#proof-register)** includes `all_ties`, `edge_bit_resolves`, `four_fail`, `five_resolves` and `adaptive_resolves`. The historical selection below retains its own count.
+
 **146 selected Lean declarations in 18 families.** Search this page for a name such as `forced_last`, `barrier_dichotomy` or `eleven_iff`. Each name opens the source at the recorded line. Read the hypotheses above the conclusion, including any variables inherited from the surrounding section.
 
 The [selection](manifest.json) covers 95 local declarations and 51 at pinned Stereolib revisions. A family can also contain a written proof, a computation or an open problem beyond those declarations. Families [003](#family-003) and [005](#family-005) link directly to their evidence with no Lean claim here.
