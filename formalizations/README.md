@@ -1,6 +1,6 @@
 # What has a Lean statement?
 
-[Family guides](../CONTENTS.md) · [Machine-readable register](manifest.json) · [Assertions at the three local entry points](endpoints.csv) · [How to check](../verification/)
+[107 named declarations](THEOREMS.md) · [Family guides](../CONTENTS.md) · [Machine-readable register](manifest.json) · [Assertions at the three local entry points](endpoints.csv) · [How to check](../verification/)
 
 Each entry identifies the scope of the selected declarations. The register uses the original qualified names. The links point to either the exact Stereolib snapshot or a local source copy. A theorem about an input model leaves open the choice of that model. An empty list means no declaration is offered here for the principal claim.
 

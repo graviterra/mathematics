@@ -1,0 +1,383 @@
+# Named theorems and proof sources
+
+[Research highlights](../README.md) · [Questions and findings](../CONTENTS.md) · [Proof registers and build records](README.md) · [Offline checks](../verification/)
+
+**107 selected Lean declarations in 16 families.** Search this page for a name such as `forced_last`, `barrier_dichotomy` or `eleven_iff`. Each name opens the source at the recorded line. Read the hypotheses above the conclusion, including any variables inherited from the surrounding section.
+
+The [selection](manifest.json) covers 56 local declarations and 51 at pinned Stereolib revisions. A family can also contain a written proof, a computation or an open problem beyond those declarations. Families [003](#family-003), [005](#family-005), [008](#family-008) and [020](#family-020) link directly to their evidence with no Lean claim here.
+
+## Find a result
+
+| Family | Question or subject | Selected Lean declarations |
+|---|---|---:|
+| [001](#family-001) | [Empty lattice simplices and the logarithmic cyclicity deficit](#family-001) | 34 |
+| [002](#family-002) | [Simultaneous closure of molecular rings](#family-002) | 4 |
+| [003](#family-003) | [Straight-edge motion of spatial graphs](#family-003) | — |
+| [004](#family-004) | [Binary coverage and integer lattice obstructions](#family-004) | 7 |
+| [005](#family-005) | [The distinguished parity obstruction](#family-005) | — |
+| [006](#family-006) | [Configuration spaces and stereochemical completeness](#family-006) | 2 |
+| [007](#family-007) | [Information loss in molecular representations](#family-007) | 2 |
+| [008](#family-008) | [Musical ambiguity and multiscale reconstruction](#family-008) | — |
+| [009](#family-009) | [Fixed-length polygons and admissible bend patterns](#family-009) | 1 |
+| [010](#family-010) | [Geometric constraints invisible to local measurements](#family-010) | 11 |
+| [011](#family-011) | [One geometry for every ring](#family-011) | 11 |
+| [012](#family-012) | [Which energy ceilings let a ring turn over?](#family-012) | 4 |
+| [013](#family-013) | [How far can every site move from one atom?](#family-013) | 4 |
+| [014](#family-014) | [A distant contact can block a reversal](#family-014) | 3 |
+| [015](#family-015) | [How many labels must agree at once?](#family-015) | 6 |
+| [016](#family-016) | [Three anchors and the distances still missing](#family-016) | 4 |
+| [017](#family-017) | [When every neighborhood fits but the ring fails](#family-017) | 4 |
+| [018](#family-018) | [What the number of best matches reveals](#family-018) | 3 |
+| [019](#family-019) | [A distance forced by three dimensions](#family-019) | 7 |
+| [020](#family-020) | [Arithmetic reconstruction under symmetry](#family-020) | — |
+
+The [local entry files](endpoints.csv) record 118 assertion checks. [Eight further entry files](README.md#eight-recorded-runs-in-stereolib) record 777. Those totals can include repeated checks. Each declaration in the index below appears once.
+
+## Family 001
+
+**[Empty lattice simplices and the logarithmic cyclicity deficit](../families/001/)**
+
+Logarithmic deficit, leading coefficient formula, uniform integer bounds, sharp high-dilation maximum and classification of the two series over F₅ in homogeneous lattice coordinates. Cap arithmetic has explicit input hypotheses. See the study audit for written proofs and external inputs.
+
+[Paper](../preprints/empty-simplices/2026-12-15/manuscript.pdf) · [Evidence by claim](../preprints/empty-simplices/2026-12-15/AUDIT.md) · [Reproduction](../preprints/empty-simplices/2026-12-15/REPLAY.md)
+
+| Qualified name | Source |
+|---|---|
+| [`TetraStereo.Combinatorics.ContactResidueDescent.descent`](https://github.com/graviterra/stereolib/blob/9419aa0a94fb25bc5a0f9aebdbd4688e7a628ec6/TetraStereo/Combinatorics/ContactResidueDescent.lean#L25) | Stereolib |
+| [`TetraStereo.Combinatorics.ContactResidueDescent.representative_law`](https://github.com/graviterra/stereolib/blob/9419aa0a94fb25bc5a0f9aebdbd4688e7a628ec6/TetraStereo/Combinatorics/ContactResidueDescent.lean#L45) | Stereolib |
+| [`TetraStereo.Combinatorics.ContactResidueDescent.diagonal_iff`](https://github.com/graviterra/stereolib/blob/9419aa0a94fb25bc5a0f9aebdbd4688e7a628ec6/TetraStereo/Combinatorics/ContactResidueDescent.lean#L63) | Stereolib |
+| [`TetraStereo.Combinatorics.ContactResidueDescent.box_closed`](https://github.com/graviterra/stereolib/blob/9419aa0a94fb25bc5a0f9aebdbd4688e7a628ec6/TetraStereo/Combinatorics/ContactResidueDescent.lean#L95) | Stereolib |
+| [`EmptySimplex.edge_quotient`](../preprints/empty-simplices/2026-12-15/lean/TetraStereo/Combinatorics/EmptySimplexLattice.lean#L90) | Local |
+| [`EmptySimplex.clear_iff`](../preprints/empty-simplices/2026-12-15/lean/TetraStereo/Combinatorics/EmptySimplexGeometry.lean#L66) | Local |
+| [`EmptySimplex.point_count`](../preprints/empty-simplices/2026-12-15/lean/TetraStereo/Combinatorics/EmptySimplexLowerCount.lean#L103) | Local |
+| [`EmptySimplexGenerators.generators_iff`](../preprints/empty-simplices/2026-12-15/lean/TetraStereo/Combinatorics/EmptySimplexGenerators.lean#L229) | Local |
+| [`EmptySimplex.maximum_iff`](../preprints/empty-simplices/2026-12-15/lean/TetraStereo/Combinatorics/EmptySimplexCyclicity.lean#L25) | Local |
+| [`EmptySimplex.exists_maximum`](../preprints/empty-simplices/2026-12-15/lean/TetraStereo/Combinatorics/EmptySimplexDilations.lean#L32) | Local |
+| [`EmptySimplexPacking.layers_iff`](../preprints/empty-simplices/2026-12-15/lean/TetraStereo/Combinatorics/EmptySimplexPacking.lean#L225) | Local |
+| [`EmptySimplex.rank_iff_safe`](../preprints/empty-simplices/2026-12-15/lean/TetraStereo/Combinatorics/EmptySimplexDuality.lean#L167) | Local |
+| [`EmptySimplex.Contraction.weak_bound`](../preprints/empty-simplices/2026-12-15/lean/TetraStereo/Combinatorics/EmptySimplexContraction.lean#L227) | Local |
+| [`EmptySimplex.ordinary`](../preprints/empty-simplices/2026-12-15/lean/TetraStereo/Combinatorics/EmptySimplexCyclicity.lean#L49) | Local |
+| [`EmptySimplex.logarithmic`](../preprints/empty-simplices/2026-12-15/lean/TetraStereo/Combinatorics/EmptySimplexOrdinary.lean#L100) | Local |
+| [`EmptySimplex.leading`](../preprints/empty-simplices/2026-12-15/lean/TetraStereo/Combinatorics/EmptySimplexLimit.lean#L55) | Local |
+| [`EmptySimplex.strict_upper`](../preprints/empty-simplices/2026-12-15/lean/TetraStereo/Combinatorics/EmptySimplexNine.lean#L42) | Local |
+| [`EmptySimplex.uniform`](../preprints/empty-simplices/2026-12-15/lean/TetraStereo/Combinatorics/EmptySimplexDilations.lean#L49) | Local |
+| [`EmptySimplex.short`](../preprints/empty-simplices/2026-12-15/lean/TetraStereo/Combinatorics/EmptySimplexCyclicity.lean#L140) | Local |
+| [`EmptySimplex.high_dilations`](../preprints/empty-simplices/2026-12-15/lean/TetraStereo/Combinatorics/EmptySimplexCyclicity.lean#L132) | Local |
+| [`EmptySimplex.sharp_even`](../preprints/empty-simplices/2026-12-15/lean/TetraStereo/Combinatorics/EmptySimplexCyclicity.lean#L52) | Local |
+| [`EmptySimplex.sharp_odd`](../preprints/empty-simplices/2026-12-15/lean/TetraStereo/Combinatorics/EmptySimplexCyclicity.lean#L57) | Local |
+| [`EmptySimplex.two_factors_even`](../preprints/empty-simplices/2026-12-15/lean/TetraStereo/Combinatorics/EmptySimplexDilations.lean#L10) | Local |
+| [`EmptySimplex.two_factors_odd`](../preprints/empty-simplices/2026-12-15/lean/TetraStereo/Combinatorics/EmptySimplexDilations.lean#L21) | Local |
+| [`EmptySimplexArc.even`](../preprints/empty-simplices/2026-12-15/lean/TetraStereo/Combinatorics/EmptySimplexArc.lean#L178) | Local |
+| [`EmptySimplexArc.odd`](../preprints/empty-simplices/2026-12-15/lean/TetraStereo/Combinatorics/EmptySimplexArc.lean#L185) | Local |
+| [`EmptySimplexRigidity.even_rigidity`](../preprints/empty-simplices/2026-12-15/lean/TetraStereo/Combinatorics/EmptySimplexRigidity.lean#L15) | Local |
+| [`EmptySimplexRigidity.ordinary_form`](../preprints/empty-simplices/2026-12-15/lean/TetraStereo/Combinatorics/EmptySimplexEquality.lean#L51) | Local |
+| [`EmptySimplexRigidity.five_rigidity`](../preprints/empty-simplices/2026-12-15/lean/TetraStereo/Combinatorics/EmptySimplexEquality.lean#L48) | Local |
+| [`EmptySimplexFive.two_numerators`](../preprints/empty-simplices/2026-12-15/lean/TetraStereo/Combinatorics/EmptySimplexClassification.lean#L19) | Local |
+| [`EmptySimplexFive.classification`](../preprints/empty-simplices/2026-12-15/lean/TetraStereo/Combinatorics/EmptySimplexClassification.lean#L41) | Local |
+| [`EmptySimplexFive.sixth_test`](../preprints/empty-simplices/2026-12-15/lean/TetraStereo/Combinatorics/EmptySimplexClassification.lean#L56) | Local |
+| [`EmptySimplexCapArithmetic.exists_mixed`](../preprints/empty-simplices/2026-12-15/lean/TetraStereo/Combinatorics/EmptySimplexCapArithmetic.lean#L186) | Local |
+| [`EmptySimplexCapArithmetic.cyclic_arithmetic`](../preprints/empty-simplices/2026-12-15/lean/TetraStereo/Combinatorics/EmptySimplexResults.lean#L16) | Local |
+
+[Back to the index](#find-a-result)
+
+## Family 002
+
+**[Simultaneous closure of molecular rings](../families/002/)**
+
+Exact signed-step answers on eight sites and the independent-error threshold. Input steps are prescribed. The general graph classification is written.
+
+[Graph classification](../preprints/overlap/) · [Eight-site calculation](../verification/check.py)
+
+| Qualified name | Source |
+|---|---|
+| [`TetraStereo.Combinatorics.Universal.Overlap.word_law`](../formalizations/lean/TetraStereo/Combinatorics/UniversalWordLaw.lean#L64) | Local |
+| [`TetraStereo.Combinatorics.Universal.Overlap.forced_last`](../formalizations/lean/TetraStereo/Combinatorics/UniversalWordLaw.lean#L70) | Local |
+| [`TetraStereo.Combinatorics.Universal.Overlap.allE_iff`](../formalizations/lean/TetraStereo/Combinatorics/UniversalShoulders.lean#L38) | Local |
+| [`TetraStereo.Combinatorics.Universal.Overlap.threshold`](../formalizations/lean/TetraStereo/Combinatorics/UniversalShoulders.lean#L63) | Local |
+
+[Back to the index](#find-a-result)
+
+## Family 003
+
+**[Straight-edge motion of spatial graphs](../families/003/)**
+
+The six-vertex classification uses a written proof and a finite comparison. No Lean certificate for that classification is claimed.
+
+[Six-vertex classification](../manuscript/original/manuscript.pdf) · [Editions and finite comparisons](../manuscript/)
+
+[Back to the index](#find-a-result)
+
+## Family 004
+
+**[Binary coverage and integer lattice obstructions](../families/004/)**
+
+Supporting additive lemmas. The extremal rank gap and its realization in the stated family use written arguments.
+
+[Extremal gap argument](../preprints/seam/) · [Decoder examples](../preprints/one-decoder/)
+
+| Qualified name | Source |
+|---|---|
+| [`TetraStereo.Combinatorics.ContactFactorSeam.collision`](https://github.com/graviterra/stereolib/blob/9419aa0a94fb25bc5a0f9aebdbd4688e7a628ec6/TetraStereo/Combinatorics/ContactFactorSeam.lean#L28) | Stereolib |
+| [`TetraStereo.Combinatorics.ContactFactorSeam.injective_iff_pairs`](https://github.com/graviterra/stereolib/blob/9419aa0a94fb25bc5a0f9aebdbd4688e7a628ec6/TetraStereo/Combinatorics/ContactFactorSeam.lean#L34) | Stereolib |
+| [`TetraStereo.Combinatorics.ContactFactorSeam.injective_iff`](https://github.com/graviterra/stereolib/blob/9419aa0a94fb25bc5a0f9aebdbd4688e7a628ec6/TetraStereo/Combinatorics/ContactFactorSeam.lean#L46) | Stereolib |
+| [`TetraStereo.Combinatorics.ContactFactorSeam.bijective_iff`](https://github.com/graviterra/stereolib/blob/9419aa0a94fb25bc5a0f9aebdbd4688e7a628ec6/TetraStereo/Combinatorics/ContactFactorSeam.lean#L65) | Stereolib |
+| [`TetraStereo.Combinatorics.ContactFactorSeam.replace_right`](https://github.com/graviterra/stereolib/blob/9419aa0a94fb25bc5a0f9aebdbd4688e7a628ec6/TetraStereo/Combinatorics/ContactFactorSeam.lean#L86) | Stereolib |
+| [`TetraStereo.Combinatorics.ContactFactorSeam.all_fibers`](https://github.com/graviterra/stereolib/blob/9419aa0a94fb25bc5a0f9aebdbd4688e7a628ec6/TetraStereo/Combinatorics/ContactFactorSeam.lean#L102) | Stereolib |
+| [`TetraStereo.Combinatorics.ContactFactorSeam.constant_sizes`](https://github.com/graviterra/stereolib/blob/9419aa0a94fb25bc5a0f9aebdbd4688e7a628ec6/TetraStereo/Combinatorics/ContactFactorSeam.lean#L123) | Stereolib |
+
+[Back to the index](#find-a-result)
+
+## Family 005
+
+**[The distinguished parity obstruction](../families/005/)**
+
+The obstruction and the tree construction use written arguments and computational examples.
+
+[Parity under joining](../preprints/join/) · [Offline examples](../verification/packages/join-parity.zip)
+
+[Back to the index](#find-a-result)
+
+## Family 006
+
+**[Configuration spaces and stereochemical completeness](../families/006/)**
+
+Connected components given an appropriate decomposition, plus relabeling under local path connectedness. Computing a general decomposition is separate.
+
+| Qualified name | Source |
+|---|---|
+| [`TetraStereo.Combinatorics.ConfigurationSpaceCells.component_iff_reach`](https://github.com/graviterra/stereolib/blob/9419aa0a94fb25bc5a0f9aebdbd4688e7a628ec6/TetraStereo/Combinatorics/ConfigurationSpaceCells.lean#L86) | Stereolib |
+| [`TetraStereo.Combinatorics.ConfigurationSpaceCells.motion_mod_relabelling_iff`](https://github.com/graviterra/stereolib/blob/9419aa0a94fb25bc5a0f9aebdbd4688e7a628ec6/TetraStereo/Combinatorics/ConfigurationSpaceCells.lean#L112) | Stereolib |
+
+[Back to the index](#find-a-result)
+
+## Family 007
+
+**[Information loss in molecular representations](../families/007/)**
+
+Forty configurations and two disjoint sets of twenty. Import and conversion behavior is an experiment on specified software.
+
+| Qualified name | Source |
+|---|---|
+| [`AlkeneNetworkSwitching.theta_configurations`](https://github.com/graviterra/stereolib/blob/9419aa0a94fb25bc5a0f9aebdbd4688e7a628ec6/validation/ring-chronology/AlkeneNetworkSwitching.lean#L140) | Stereolib |
+| [`AlkeneNetworkSwitching.partial_observations_partition_cage`](https://github.com/graviterra/stereolib/blob/9419aa0a94fb25bc5a0f9aebdbd4688e7a628ec6/validation/ring-chronology/AlkeneNetworkSwitching.lean#L153) | Stereolib |
+
+[Back to the index](#find-a-result)
+
+## Family 008
+
+**[Musical ambiguity and multiscale reconstruction](../families/008/)**
+
+Finite musical census and written molecular construction. No Lean coverage claimed for the music result.
+
+[Four-note measurement](../experiments/) · [Molecular construction](../preprints/fiber/) · [Rounding check](../verification/rounded_shape.py)
+
+[Back to the index](#find-a-result)
+
+## Family 009
+
+**[Fixed-length polygons and admissible bend patterns](../families/009/)**
+
+Mirror avoidance assumes the specified equivariant chart. Realizing bends with prescribed lengths is a separate written argument.
+
+| Qualified name | Source |
+|---|---|
+| [`TetraStereo.Combinatorics.MirrorMotionChart.chart_joined_mirror_iff`](https://github.com/graviterra/stereolib/blob/9419aa0a94fb25bc5a0f9aebdbd4688e7a628ec6/TetraStereo/Combinatorics/MirrorMotionChart.lean#L107) | Stereolib |
+
+[Back to the index](#find-a-result)
+
+## Family 010
+
+**[Geometric constraints invisible to local measurements](../families/010/)**
+
+Ideal straight unit bonds, exact tetrahedral geometry, indexed turns. Cover-based counting assumes a covering component.
+
+[Research paper and controls](../preprints/cages/2026-12-15/)
+
+| Qualified name | Source |
+|---|---|
+| [`TetraStereo.Combinatorics.HexagonStrip.five_impossible`](../formalizations/lean/TetraStereo/Combinatorics/HexagonStripThreshold.lean#L47) | Local |
+| [`TetraStereo.Combinatorics.HexagonStrip.five_releases`](../formalizations/lean/TetraStereo/Combinatorics/HexagonStripThreshold.lean#L119) | Local |
+| [`TetraStereo.Combinatorics.HexagonStrip.release_threshold`](../formalizations/lean/TetraStereo/Combinatorics/HexagonStripThreshold.lean#L90) | Local |
+| [`TetraStereo.Combinatorics.HexagonStrip.unbounded_embedded`](../formalizations/lean/TetraStereo/Combinatorics/HexagonEmbedded.lean#L24) | Local |
+| [`TetraStereo.Combinatorics.HexagonStrip.floor_iff`](../formalizations/lean/TetraStereo/Combinatorics/HexagonClearance.lean#L56) | Local |
+| [`TetraStereo.Combinatorics.HexagonStrip.floor_eight`](../formalizations/lean/TetraStereo/Combinatorics/HexagonClearance.lean#L86) | Local |
+| [`TetraStereo.Combinatorics.HexagonStrip.below_floor`](../formalizations/lean/TetraStereo/Combinatorics/HexagonClearance.lean#L92) | Local |
+| [`TetraStereo.Combinatorics.HexagonOrbit.eighty_eight`](../formalizations/lean/TetraStereo/Combinatorics/HexagonOrbit.lean#L98) | Local |
+| [`TetraStereo.Combinatorics.HexagonOrbit.release_counts`](../formalizations/lean/TetraStereo/Combinatorics/HexagonOrbit.lean#L103) | Local |
+| [`TetraStereo.Combinatorics.HexagonCage.inventory_count`](../formalizations/lean/TetraStereo/Combinatorics/HexagonCageCount.lean#L112) | Local |
+| [`TetraStereo.Combinatorics.HexagonCage.run_component`](../formalizations/lean/TetraStereo/Combinatorics/HexagonCageComponent.lean#L51) | Local |
+
+[Back to the index](#find-a-result)
+
+## Family 011
+
+**[One geometry for every ring](../families/011/)**
+
+Rational polynomial constraints over the reals, with full input lists where required. The fourteen-site gap and inversion use the narrower diamond walk model.
+
+[Decision theorem](../preprints/geometry/) · [Fourteen-carbon coordinates](../verification/data/cyclotetradecane.json)
+
+| Qualified name | Source |
+|---|---|
+| [`TetraStereo.Combinatorics.Universal.decideSat_iff`](../formalizations/lean/TetraStereo/Combinatorics/UniversalDecide.lean#L86) | Local |
+| [`TetraStereo.Combinatorics.Universal.Join.decideJoin_iff`](../formalizations/lean/TetraStereo/Combinatorics/UniversalJoin.lean#L351) | Local |
+| [`TetraStereo.Combinatorics.Universal.graph_decision`](../formalizations/lean/TetraStereo/Combinatorics/UniversalResults.lean#L30) | Local |
+| [`TetraStereo.Combinatorics.UniversalStereo.solve_iff`](../formalizations/lean/TetraStereo/Combinatorics/UniversalStereoDecide.lean#L22) | Local |
+| [`TetraStereo.Combinatorics.Universal.Quantified.robust_run_iff`](../formalizations/lean/TetraStereo/Combinatorics/UniversalQuantified.lean#L247) | Local |
+| [`TetraStereo.Combinatorics.Universal.Quantified.fixed_run_iff`](../formalizations/lean/TetraStereo/Combinatorics/UniversalQuantified.lean#L252) | Local |
+| [`TetraStereo.Combinatorics.Universal.Identification.identifiable_iff`](../formalizations/lean/TetraStereo/Combinatorics/UniversalIdentifiability.lean#L74) | Local |
+| [`TetraStereo.Combinatorics.Universal.Identification.disagreement_iff`](../formalizations/lean/TetraStereo/Combinatorics/UniversalIdentifiability.lean#L60) | Local |
+| [`TetraStereo.Combinatorics.Universal.Diamond.next_after_six`](../formalizations/lean/TetraStereo/Combinatorics/UniversalDiamond.lean#L110) | Local |
+| [`TetraStereo.Combinatorics.Universal.NoCover.ring14_minima`](../formalizations/lean/TetraStereo/Combinatorics/UniversalNoCoverGaps.lean#L35) | Local |
+| [`TetraStereo.Combinatorics.Universal.Diamond.Walk.completed_symmetry`](../formalizations/lean/TetraStereo/Combinatorics/UniversalSymmetry.lean#L128) | Local |
+
+[Back to the index](#find-a-result)
+
+## Family 012
+
+**[Which energy ceilings let a ring turn over?](../families/012/)**
+
+Boolean combinations of rational polynomial tests and the supported potential operations. A path must exist under some ceiling for the barrier dichotomy. A separate compact solver has stronger hypotheses.
+
+[Study](https://github.com/graviterra/stereolib/blob/a03da418a67a4122d98554c581d9f0e74ff4c3f0/docs/research-notes/geometry/energy/README.md) · [Entry file with 62 recorded checks](https://github.com/graviterra/stereolib/blob/a03da418a67a4122d98554c581d9f0e74ff4c3f0/TetraStereo/Combinatorics/UniversalEnergyResults.lean)
+
+| Qualified name | Source |
+|---|---|
+| [`TetraStereo.Combinatorics.Universal.Cell.finite_landscape`](https://github.com/graviterra/stereolib/blob/a03da418a67a4122d98554c581d9f0e74ff4c3f0/TetraStereo/Combinatorics/UniversalCellLandscape.lean#L54) | Stereolib |
+| [`TetraStereo.Combinatorics.Universal.Cell.heights_iff`](https://github.com/graviterra/stereolib/blob/a03da418a67a4122d98554c581d9f0e74ff4c3f0/TetraStereo/Combinatorics/UniversalCellLandscape.lean#L49) | Stereolib |
+| [`TetraStereo.Combinatorics.Universal.Cell.barrier_dichotomy`](https://github.com/graviterra/stereolib/blob/a03da418a67a4122d98554c581d9f0e74ff4c3f0/TetraStereo/Combinatorics/UniversalCellLandscape.lean#L65) | Stereolib |
+| [`TetraStereo.Combinatorics.Universal.Cell.Obstacle.trichotomy`](https://github.com/graviterra/stereolib/blob/a03da418a67a4122d98554c581d9f0e74ff4c3f0/TetraStereo/Combinatorics/UniversalCellHinge.lean#L101) | Stereolib |
+
+[Back to the index](#find-a-result)
+
+## Family 013
+
+**[How far can every site move from one atom?](../families/013/)**
+
+Positive ordinary side lengths in closed bands with radial lower bounds. The two-diagonal tradeoff assumes four chains of equal total length.
+
+[Study](https://github.com/graviterra/stereolib/blob/a03da418a67a4122d98554c581d9f0e74ff4c3f0/docs/research-notes/geometry/flip/README.md) · [Entry file with 103 recorded checks](https://github.com/graviterra/stereolib/blob/a03da418a67a4122d98554c581d9f0e74ff4c3f0/TetraStereo/Combinatorics/UniversalFlipResults.lean)
+
+| Qualified name | Source |
+|---|---|
+| [`TetraStereo.Combinatorics.Universal.Flip.Cone.radial_iff`](https://github.com/graviterra/stereolib/blob/a03da418a67a4122d98554c581d9f0e74ff4c3f0/TetraStereo/Combinatorics/UniversalFlipRadial.lean#L77) | Stereolib |
+| [`TetraStereo.Combinatorics.Universal.Flip.Cone.radial_connected`](https://github.com/graviterra/stereolib/blob/a03da418a67a4122d98554c581d9f0e74ff4c3f0/TetraStereo/Combinatorics/UniversalFlipRadial.lean#L87) | Stereolib |
+| [`TetraStereo.Combinatorics.Universal.Flip.Chords.two_contacts`](https://github.com/graviterra/stereolib/blob/a03da418a67a4122d98554c581d9f0e74ff4c3f0/TetraStereo/Combinatorics/UniversalFlipChords.lean#L74) | Stereolib |
+| [`TetraStereo.Combinatorics.Universal.Flip.Chords.incompatible`](https://github.com/graviterra/stereolib/blob/a03da418a67a4122d98554c581d9f0e74ff4c3f0/TetraStereo/Combinatorics/UniversalFlipChords.lean#L96) | Stereolib |
+
+[Back to the index](#find-a-result)
+
+## Family 014
+
+**[A distant contact can block a reversal](../families/014/)**
+
+The spatial results use one normalized fan. The separate finite criterion uses closed bands reading individual coordinates below four and assumes no spatial gluing.
+
+[Study](https://github.com/graviterra/stereolib/blob/a03da418a67a4122d98554c581d9f0e74ff4c3f0/docs/research-notes/geometry/contacts/README.md) · [Entry file with 77 recorded checks](https://github.com/graviterra/stereolib/blob/a03da418a67a4122d98554c581d9f0e74ff4c3f0/TetraStereo/Combinatorics/UniversalContactResults.lean)
+
+| Qualified name | Source |
+|---|---|
+| [`TetraStereo.Combinatorics.Universal.Flip.Fan.RationalRemote.full_classification`](https://github.com/graviterra/stereolib/blob/a03da418a67a4122d98554c581d9f0e74ff4c3f0/TetraStereo/Combinatorics/UniversalContactSafeReplay.lean#L79) | Stereolib |
+| [`TetraStereo.Combinatorics.Universal.Flip.Fan.spatial_count`](https://github.com/graviterra/stereolib/blob/a03da418a67a4122d98554c581d9f0e74ff4c3f0/TetraStereo/Combinatorics/UniversalContactComponents.lean#L51) | Stereolib |
+| [`TetraStereo.Combinatorics.Universal.Flip.Fan.Coupled.finite_criterion`](https://github.com/graviterra/stereolib/blob/a03da418a67a4122d98554c581d9f0e74ff4c3f0/TetraStereo/Combinatorics/UniversalContactFinite.lean#L82) | Stereolib |
+
+[Back to the index](#find-a-result)
+
+## Family 015
+
+**[How many labels must agree at once?](../families/015/)**
+
+Complete squared-distance tables in three dimensions. The five-label result also needs one common positivity bit for every ordered quadruple. Partial data require a common completion.
+
+[Study](https://github.com/graviterra/stereolib/blob/a03da418a67a4122d98554c581d9f0e74ff4c3f0/docs/research-notes/geometry/atlas/README.md) · [Entry file with 93 recorded checks](https://github.com/graviterra/stereolib/blob/a03da418a67a4122d98554c581d9f0e74ff4c3f0/TetraStereo/Combinatorics/UniversalAtlasResults.lean)
+
+| Qualified name | Source |
+|---|---|
+| [`TetraStereo.Combinatorics.UniversalStereo.Atlas.six_iff`](https://github.com/graviterra/stereolib/blob/a03da418a67a4122d98554c581d9f0e74ff4c3f0/TetraStereo/Combinatorics/UniversalAtlasLocal.lean#L85) | Stereolib |
+| [`TetraStereo.Combinatorics.UniversalStereo.Atlas.eight_iff`](https://github.com/graviterra/stereolib/blob/a03da418a67a4122d98554c581d9f0e74ff4c3f0/TetraStereo/Combinatorics/UniversalAtlasLocal.lean#L82) | Stereolib |
+| [`TetraStereo.Combinatorics.UniversalStereo.Atlas.five_iff`](https://github.com/graviterra/stereolib/blob/a03da418a67a4122d98554c581d9f0e74ff4c3f0/TetraStereo/Combinatorics/UniversalAtlasFive.lean#L43) | Stereolib |
+| [`TetraStereo.Combinatorics.UniversalStereo.Atlas.Six.sharp`](https://github.com/graviterra/stereolib/blob/a03da418a67a4122d98554c581d9f0e74ff4c3f0/TetraStereo/Combinatorics/UniversalAtlasSix.lean#L117) | Stereolib |
+| [`TetraStereo.Combinatorics.UniversalStereo.Atlas.Sharp.sharp`](https://github.com/graviterra/stereolib/blob/a03da418a67a4122d98554c581d9f0e74ff4c3f0/TetraStereo/Combinatorics/UniversalAtlasSharp.lean#L77) | Stereolib |
+| [`TetraStereo.Combinatorics.UniversalStereo.Atlas.FiveSharp.sharp`](https://github.com/graviterra/stereolib/blob/a03da418a67a4122d98554c581d9f0e74ff4c3f0/TetraStereo/Combinatorics/UniversalAtlasFiveSharp.lean#L72) | Stereolib |
+
+[Back to the index](#find-a-result)
+
+## Family 016
+
+**[Three anchors and the distances still missing](../families/016/)**
+
+Three full rows at noncollinear anchors, distinct labelled sites and an existing realization. The formal frame uses rational anchor data. Additional pairs fix relative signs.
+
+[Study](https://github.com/graviterra/stereolib/blob/a03da418a67a4122d98554c581d9f0e74ff4c3f0/docs/research-notes/geometry/plane/README.md) · [Entry file with 141 recorded checks](https://github.com/graviterra/stereolib/blob/a03da418a67a4122d98554c581d9f0e74ff4c3f0/TetraStereo/Combinatorics/UniversalPlaneResults.lean)
+
+| Qualified name | Source |
+|---|---|
+| [`TetraStereo.Combinatorics.UniversalStereo.Plane.Frame.remaining_count`](https://github.com/graviterra/stereolib/blob/a03da418a67a4122d98554c581d9f0e74ff4c3f0/TetraStereo/Combinatorics/UniversalPlaneComponents.lean#L91) | Stereolib |
+| [`TetraStereo.Combinatorics.UniversalStereo.Plane.Frame.completion_count`](https://github.com/graviterra/stereolib/blob/a03da418a67a4122d98554c581d9f0e74ff4c3f0/TetraStereo/Combinatorics/UniversalPlaneRecovery.lean#L68) | Stereolib |
+| [`TetraStereo.Combinatorics.UniversalStereo.Plane.Frame.adaptive_lower`](https://github.com/graviterra/stereolib/blob/a03da418a67a4122d98554c581d9f0e74ff4c3f0/TetraStereo/Combinatorics/UniversalPlaneAdaptive.lean#L62) | Stereolib |
+| [`TetraStereo.Combinatorics.UniversalStereo.Plane.Frame.fixed_optimal`](https://github.com/graviterra/stereolib/blob/a03da418a67a4122d98554c581d9f0e74ff4c3f0/TetraStereo/Combinatorics/UniversalPlaneAdaptive.lean#L80) | Stereolib |
+
+[Back to the index](#find-a-result)
+
+## Family 017
+
+**[When every neighborhood fits but the ring fails](../families/017/)**
+
+Frames cover the labels and links connect each label’s occurrences. Distinctness needs a global check. The sharp witness size for the larger tetrahedral family has a written proof.
+
+[Study](https://github.com/graviterra/stereolib/blob/a03da418a67a4122d98554c581d9f0e74ff4c3f0/docs/research-notes/geometry/path/README.md) · [Entry file with 264 recorded checks](https://github.com/graviterra/stereolib/blob/a03da418a67a4122d98554c581d9f0e74ff4c3f0/TetraStereo/Combinatorics/UniversalPathResults.lean)
+
+| Qualified name | Source |
+|---|---|
+| [`TetraStereo.Combinatorics.UniversalStereo.Path.Gluing.gluing_iff`](https://github.com/graviterra/stereolib/blob/a03da418a67a4122d98554c581d9f0e74ff4c3f0/TetraStereo/Combinatorics/UniversalPathGluing.lean#L62) | Stereolib |
+| [`TetraStereo.Combinatorics.UniversalStereo.Path.Exchange.patches`](https://github.com/graviterra/stereolib/blob/a03da418a67a4122d98554c581d9f0e74ff4c3f0/TetraStereo/Combinatorics/UniversalPathExchangeRing.lean#L43) | Stereolib |
+| [`TetraStereo.Combinatorics.UniversalStereo.Path.Exchange.incompatible`](https://github.com/graviterra/stereolib/blob/a03da418a67a4122d98554c581d9f0e74ff4c3f0/TetraStereo/Combinatorics/UniversalPathExchangeRing.lean#L61) | Stereolib |
+| [`TetraStereo.Combinatorics.UniversalStereo.Path.Exchange.minimal`](https://github.com/graviterra/stereolib/blob/a03da418a67a4122d98554c581d9f0e74ff4c3f0/TetraStereo/Combinatorics/UniversalPathExchangeChain.lean#L79) | Stereolib |
+
+[Back to the index](#find-a-result)
+
+## Family 018
+
+**[What the number of best matches reveals](../families/018/)**
+
+A common assignment for supplied readings. Eleven-query recovery assumes the transfer law. The ideal 72-cycle derivation and sharp adaptive and fixed query counts have separate computational evidence.
+
+[Study](https://github.com/graviterra/stereolib/blob/a03da418a67a4122d98554c581d9f0e74ff4c3f0/docs/research-notes/geometry/gauge/README.md) · [Entry file with 24 recorded checks](https://github.com/graviterra/stereolib/blob/a03da418a67a4122d98554c581d9f0e74ff4c3f0/TetraStereo/Combinatorics/UniversalGaugeResults.lean)
+
+| Qualified name | Source |
+|---|---|
+| [`TetraStereo.Combinatorics.UniversalStereo.Gauge.solve_iff`](https://github.com/graviterra/stereolib/blob/a03da418a67a4122d98554c581d9f0e74ff4c3f0/TetraStereo/Combinatorics/UniversalGaugeMatrix.lean#L121) | Stereolib |
+| [`TetraStereo.Combinatorics.UniversalStereo.Gauge.Probe.eleven_iff`](https://github.com/graviterra/stereolib/blob/a03da418a67a4122d98554c581d9f0e74ff4c3f0/TetraStereo/Combinatorics/UniversalGaugeProbe.lean#L162) | Stereolib |
+| [`TetraStereo.Combinatorics.UniversalStereo.Gauge.Spectrum.twelve`](https://github.com/graviterra/stereolib/blob/a03da418a67a4122d98554c581d9f0e74ff4c3f0/TetraStereo/Combinatorics/UniversalGaugeHistogram.lean#L45) | Stereolib |
+
+[Back to the index](#find-a-result)
+
+## Family 019
+
+**[A distance forced by three dimensions](../families/019/)**
+
+The error multiplier concerns twelve specified squared distances. Algebraic witnesses require a complete variable list. Shape counts in the mixed model distinguish labelled shapes up to proper motions.
+
+[Study](https://github.com/graviterra/stereolib/blob/a03da418a67a4122d98554c581d9f0e74ff4c3f0/docs/research-notes/geometry/choice/README.md) · [Entry file with 13 recorded checks](https://github.com/graviterra/stereolib/blob/a03da418a67a4122d98554c581d9f0e74ff4c3f0/TetraStereo/Combinatorics/UniversalChoiceResults.lean)
+
+| Qualified name | Source |
+|---|---|
+| [`TetraStereo.Combinatorics.Universal.Choice.Dimension.physical_range`](https://github.com/graviterra/stereolib/blob/a03da418a67a4122d98554c581d9f0e74ff4c3f0/TetraStereo/Combinatorics/UniversalChoiceDimension.lean#L114) | Stereolib |
+| [`TetraStereo.Combinatorics.Universal.Choice.Dimension.lifted_range`](https://github.com/graviterra/stereolib/blob/a03da418a67a4122d98554c581d9f0e74ff4c3f0/TetraStereo/Combinatorics/UniversalChoiceDimension.lean#L121) | Stereolib |
+| [`TetraStereo.Combinatorics.Universal.Choice.Probe.works_iff`](https://github.com/graviterra/stereolib/blob/a03da418a67a4122d98554c581d9f0e74ff4c3f0/TetraStereo/Combinatorics/UniversalChoiceProbeSharp.lean#L15) | Stereolib |
+| [`TetraStereo.Combinatorics.Universal.Choice.Probe.result`](https://github.com/graviterra/stereolib/blob/a03da418a67a4122d98554c581d9f0e74ff4c3f0/TetraStereo/Combinatorics/UniversalChoiceProbeSharp.lean#L35) | Stereolib |
+| [`TetraStereo.Combinatorics.Universal.Choice.mixed_result`](https://github.com/graviterra/stereolib/blob/a03da418a67a4122d98554c581d9f0e74ff4c3f0/TetraStereo/Combinatorics/UniversalChoiceResults.lean#L26) | Stereolib |
+| [`TetraStereo.Combinatorics.Universal.Choice.graph_result`](https://github.com/graviterra/stereolib/blob/a03da418a67a4122d98554c581d9f0e74ff4c3f0/TetraStereo/Combinatorics/UniversalChoiceResults.lean#L38) | Stereolib |
+| [`TetraStereo.Combinatorics.Universal.Choice.countShapesM_spec`](https://github.com/graviterra/stereolib/blob/a03da418a67a4122d98554c581d9f0e74ff4c3f0/TetraStereo/Combinatorics/UniversalChoiceCostSurvey.lean#L92) | Stereolib |
+
+[Back to the index](#find-a-result)
+
+## Family 020
+
+**[Arithmetic reconstruction under symmetry](../families/020/)**
+
+Written arithmetic arguments and finite experiments. No Lean statement is supplied for the factoring reductions or time bounds.
+
+[Nine times the bit length in queries](../preprints/arithmetic/notes/02-linear-reduction.md) · [Directional averages](../preprints/arithmetic/notes/196-interval-masses.md) · [Average cost](../preprints/arithmetic/notes/293-mean-batches.md) · [All notes](../preprints/arithmetic/notes/NOTE_INDEX.md)
+
+[Back to the index](#find-a-result)

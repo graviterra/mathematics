@@ -51,6 +51,7 @@ def verify_manifest() -> None:
         "catalogue/questions.csv",
         "preprints/library.csv",
         "formalizations/manifest.json",
+        "formalizations/THEOREMS.md",
         "experiments/listen.zip",
     }
     require(needed <= seen, "Incomplete edition manifest")
@@ -108,14 +109,29 @@ def verify_catalogue() -> None:
 def verify_register() -> None:
     catalogue = json.loads(data("formalizations/manifest.json"))
     families = catalogue["families"]
+    index = data("formalizations/THEOREMS.md")
+    sections = re.split(r"^## Family (\d{3})$", index, flags=re.MULTILINE)
+    require(sections[1::2] == [f["id"] for f in families], "Theorem index sections")
     require(
         [x["id"] for x in families] == [f"{i:03}" for i in range(1, 21)],
         "Family coverage",
     )
     references = 0
-    for family in families:
+    for family, section in zip(families, sections[2::2], strict=True):
         guide = data(family["guide"])
         require(guide.startswith("# " + family["id"]), family["id"])
+        require(
+            f"(../{family['guide'].removesuffix('README.md')})" in section,
+            f"Missing guide in theorem index for {family['id']}",
+        )
+        revision = family.get("stereolib_commit", catalogue["stereolib_commit"])
+        remote = f"https://github.com/graviterra/stereolib/blob/{revision}/"
+        expected = []
+        for d in family["declarations"]:
+            prefix = "../" if d["edition"] == "local" else remote
+            expected.append((d["name"], f"{prefix}{d['file']}#L{d['line']}"))
+        listed = re.findall(r"^\| \[`([^`]+)`\]\(([^)]+)\)", section, re.MULTILINE)
+        require(listed == expected, f"Theorem index for {family['id']}")
         if family["id"] == "020":
             require(family["declarations"] == [], "No Lean claims for family 020")
         elif int(family["id"]) >= 12:

@@ -1,62 +1,95 @@
 # Graviterra Mathematics
 
-**Can every ring close on its own while the whole structure fails to close?**
+**How much can you learn about a whole structure from a few measurements?** A question about the shapes of molecular rings led to 20 studies spanning geometry, music, lattice points and prime numbers.
 
-Three bridges join two benzene rings in a fixed projection. Each ring lies at one depth. Try E at all eight alkene sites. Each pair of bridges agrees on a depth difference between the rings, but each pair requires a *different* value. In every joint solution the eighth alkene must be Z.
+[**Results by subject**](#theorems-and-proofs-by-subject) · [**Lean proofs by name**](formalizations/THEOREMS.md) · [All 20 guides](CONTENTS.md) · [Papers and data](preprints/) · [Reproduce a result](verification/)
 
-[![Three rows of possible cap depths. A and B share zero, A and C share 5.12, and B and C share 5.20 angstroms. No column contains three dots.](assets/bridges.svg)](families/002/)
+## Research highlights
 
-[**Explore all 20 families**](CONTENTS.md) · [Illustrated overview of 001–011](OVERVIEW.pdf) · [Motion and measurement, 012–019](GEOMETRY.pdf) · [Arithmetic, 020](ARITHMETIC.pdf) · [Find a paper](preprints/) · [Check a result](verification/)
+### One count determines an infinite sequence
 
-## The sixth count determines every count
+Take a 14-dimensional simplex, the higher-dimensional analogue of a triangle. Enlarge it by factors of 1, 2, 3 and so on, counting points with integer coordinates at each step. [Two examples](preprints/empty-simplices/2026-12-15/data/coordinates.json) agree through the first five steps. At the sixth, one contains **38,778** points and the other **38,781**.
 
-Two 14-dimensional lattice simplices have the same volume, the same group of lattice classes and the same lattice-point counts at the first five dilations. Enlarge each by a factor of six. One contains **38,778** integer points and the other **38,781**. Under the [precise group and emptiness assumptions](preprints/empty-simplices/2026-12-15/), those are the only two possibilities. Lean verifies that this one count determines the counts at every integer dilation.
+That difference of three determines which of [two possible sequences](preprints/empty-simplices/2026-12-15/) follows. The [classification](preprints/empty-simplices/2026-12-15/lean/TetraStereo/Combinatorics/EmptySimplexClassification.lean#L41) assumes the edge quotient is (ℤ/5ℤ)² and every integer point at step *j* is a sum of *j* vertices for *j* from 1 to 5, allowing repetitions. Lean proves [`EmptySimplexFive.sixth_test`](preprints/empty-simplices/2026-12-15/lean/TetraStereo/Combinatorics/EmptySimplexClassification.lean#L56) in homogeneous coordinates.
 
-[**Read the 16-page empty-simplex draft**](preprints/empty-simplices/2026-12-15/manuscript.pdf) · [See the classification proof](preprints/empty-simplices/2026-12-15/lean/TetraStereo/Combinatorics/EmptySimplexClassification.lean) · [Reproduce the results](preprints/empty-simplices/2026-12-15/REPLAY.md)
+[Read the 16-page draft](preprints/empty-simplices/2026-12-15/manuscript.pdf) · [See the answer to Abend and Schymura’s growth question](families/001/) · [Replay the proof](preprints/empty-simplices/2026-12-15/REPLAY.md)
 
-## Straight-edge motion of ring skeletons
+### Three bridges agree in pairs
 
-[**Six-vertex motion · 16 pages**](manuscript/original/manuscript.pdf) · [Integrated draft](manuscript/integrated/manuscript.pdf) · [Sources, verification data and controls](manuscript/) · [98 offline study packages](verification/packages/)
+Three bridges join the same two benzene rings in a fixed projection. Each of eight double bonds has two possible settings, E and Z. Set all eight to E. Each pair of bridges agrees on how far apart the rings must sit in depth. **Each pair gives a different answer.**
 
-The manuscript and its evidence are also available in [Stereolib](https://github.com/graviterra/stereolib). Some archived PDFs retain their original private review labels. See the [edition history](HISTORY.md) for release details.
+[![Bridges A and B agree at 0, A and C at 5.12, and B and C at 5.20 angstroms. No column contains three dots.](assets/bridges.svg)](families/002/)
 
-## When a tie is the answer
+What if we change some of the eight settings? Starting from [the prescribed steps](families/002/#a-projection-with-a-forced-letter), the Lean proof of [`word_law`](formalizations/lean/TetraStereo/Combinatorics/UniversalWordLaw.lean#L64) checks all 256 choices. Sixteen fit together. In every one, [the eighth site must be Z](formalizations/lean/TetraStereo/Combinatorics/UniversalWordLaw.lean#L70).
 
-An ideal 72-carbon ring has **2,048 shapes up to reflection** in a family with twelve independent height choices. Compare any two different classes using squared distances through eight bonds. The best possible error is always the same. But the number of hydrogen assignments that tie for best takes **97 distinct values**.
+### Two chords reveal a difference that every three-note test misses
 
-For one pattern, three reference comparisons leave 226, then 29, then nine possible classes. A fourth reference separates the last nine. [Try the decoder](https://www.graviterra.org/stereolib#sl-counts) or [read how the count works](families/018/). This is an exact mathematical model. Experimental access to the counts remains open.
+[Listen to the two chords](experiments/). Each contains every interval from one to six semitones exactly once. Now use their shapes as stencils on a 24-step octave. Two patterns in the recording agree on all 253 three-note counts. Slide the second stencil around the clock in both directions. It fits **once** in one pattern and **twice** in the other.
 
-[**Read the four-page illustrated supplement**](GEOMETRY.pdf) · [When local matches conflict](families/017/) · [What three dimensions force](families/019/) · [How a contact blocks motion](families/014/)
+[See the finite census and musical sources](families/008/) · [Try the four-carbon version after rounding](families/008/#does-the-difference-survive-rounding)
 
-## Can seven mixed readings isolate one prime?
+### Seven mixed readings isolate a prime
 
-Each reading combines three prime factors of 1,611,580,399. Group the readings by the parity of a three-bit test. In the ratio of two products, six primes cancel and **17 survives four times**. [Try the calculation](families/020/).
+Each of [seven supplied readings](families/020/) combines three prime factors of 1,611,580,399. Multiply the integer by the readings whose tests have an even number of ones, then divide by the other four readings. Six primes cancel, leaving **83,521 = 17⁴**. The [general identity](preprints/arithmetic/notes/196-interval-masses.md) explains when several primes stay tied. Obtaining enough information efficiently from an arbitrary integer remains open.
 
-[Family 020](preprints/arithmetic/) follows the question from shared witnesses in ring geometry to integer factorization. The calculation uses supplied readings. Obtaining enough of them efficiently from every integer remains open.
+[Work through the illustration](ARITHMETIC.pdf) · [Read 23 findings](preprints/arithmetic/notes/DISCOVERIES.md) · [Browse 293 notes](preprints/arithmetic/notes/NOTE_INDEX.md) · [Check the arithmetic](verification/#check-the-arithmetic-in-family-020)
 
-[Illustrated example](ARITHMETIC.pdf) · [23 findings](preprints/arithmetic/notes/DISCOVERIES.md) · [293 research notes](preprints/arithmetic/notes/NOTE_INDEX.md) · [Reproduce the checks](verification/#check-the-arithmetic-in-family-020)
+## Theorems and proofs by subject
 
-## Four more starting points
+[Arithmetic](#arithmetic-and-lattices) · [Ring geometry](#ring-geometry-and-shared-constraints) · [Motion](#motion-and-configuration-spaces) · [Measurement](#measurement-and-reconstruction)
 
-| If you have a minute | What you can check |
-|---|---|
-| [**Hear two chords**](families/008/) | Two different chords contain every interval once. On a larger scale one of them becomes a detector for a difference that every three-note test misses. [Open the listening experiment](experiments/) |
-| [**Release one turn**](families/010/) | Five choices force two atoms to coincide. Remove just one and either two or four spatial arrangements survive, depending on which choice you release. |
-| [**Follow two incompatible records**](families/007/) | A conversion gives the same text for two observations that each allow 20 configurations and have none in common. |
-| [**Count the missing dimensions**](families/001/) | The largest cyclicity rank of an empty simplex falls short of its dimension by a logarithmic term. What determines the coefficient? |
+Each result links to a guide with examples and assumptions. The [Lean index](formalizations/THEOREMS.md) lists **107 selected declarations across 16 families**. The [proof register](formalizations/) records their scope and source versions. A finite calculation covers the cases tested.
 
-**How much precision does the musical example need?** In the two molecular models, a four-carbon shape occurs three times in one and twice in the other. [The distinction survives rounding distances to whole picometres](families/008/#does-the-difference-survive-rounding).
+### Arithmetic and lattices
 
-## One atom, one position
+| Result and guide | What it establishes | Evidence |
+|---|---|---|
+| [001 · Logarithmic cyclicity deficit](families/001/) | For empty lattice simplices in dimension *d*, the gap between *d* and the largest cyclicity rank grows logarithmically. The ratio to log(*d* + 1) has a positive limit with an [exact formula](preprints/empty-simplices/2026-12-15/#what-is-the-leading-constant). Its numerical value remains open. | Lean [`logarithmic`](preprints/empty-simplices/2026-12-15/lean/TetraStereo/Combinatorics/EmptySimplexOrdinary.lean#L100) and [`leading`](preprints/empty-simplices/2026-12-15/lean/TetraStereo/Combinatorics/EmptySimplexLimit.lean#L55) · [Proof scope](preprints/empty-simplices/2026-12-15/AUDIT.md) |
+| [004 · Sharp rank gap](families/004/) | In these bipartite systems, the number *h* of sites per side is a power of two at least four. The largest gap between the real rank of the sign rows and the binary rank of their half-differences is ⌊(2*h* − 3)/5⌋. | [Written proof](preprints/seam/) · [Supporting Lean lemmas](formalizations/THEOREMS.md#family-004) |
+| [005 · Distinguished parity obstruction](families/005/) | For locally valid sign tables in this model, joining along a tree preserves parity exactly when the class θ vanishes. With hidden signs, every proper connected subtree can pass while the tree fails. | [Written proof, Theorem 3](preprints/join/9419aa0.pdf#page=5) · [Examples](preprints/join/) |
+| [020 · Linear-query reduction](families/020/) | For a *b*-bit product of two distinct odd primes, at most 9*b* answers to specified binomial divisibility questions recover a factor. The bound counts queries. | [Written proof and finite tests](preprints/arithmetic/notes/02-linear-reduction.md) · [Cost bounds](preprints/arithmetic/) |
 
-When two rings share an atom, both must use the same coordinates. [Family 011](families/011/) turns that simple requirement into an exact decision procedure for finite systems of polynomial constraints. Its [fourteen-carbon example](verification/data/cyclotetradecane.json) comes with coordinates for every hydrogen. The procedure takes the geometric rules and ligand order as inputs. Choosing a chemically adequate model remains a separate problem.
+### Ring geometry and shared constraints
 
-## How this research was made
+| Result and guide | What it establishes | Evidence |
+|---|---|---|
+| [002 · Simultaneous cycle closure](families/002/) | With integer edge differences from 0 to 2, cycle tests guarantee common heights for every labelling exactly on finite simple graphs with no K₄ minor. For ranges 0 to *m* with *m* ≥ 3, the criterion is cyclic orientability. | [Written proof, Theorem 4](preprints/overlap/9419aa0.pdf) |
+| [009 · Four sign changes](families/009/) | Near a strictly convex planar polygon with fixed side lengths, a bend pattern is possible exactly when all bends are flat or the nonzero signs change at least four times around the ring. | [Written proof, Theorem 1](preprints/puckering/9419aa0.pdf) |
+| [010 · Five turns force a collision](families/010/) | On the ideal tetrahedral strip, the pattern − + + + − forces two sites to coincide. Releasing one sign gives 2, 4, 4, 4 or 2 embeddings in order, up to proper motions. | Lean [`five_impossible`](formalizations/lean/TetraStereo/Combinatorics/HexagonStripThreshold.lean#L47) and [`release_counts`](formalizations/lean/TetraStereo/Combinatorics/HexagonOrbit.lean#L103) |
+| [011 · Common realization](families/011/) | An exact decision procedure checks whether one real assignment satisfies every constraint in a finite system of Boolean combinations of rational polynomial tests. | Lean [`decideJoin_iff`](formalizations/lean/TetraStereo/Combinatorics/UniversalJoin.lean#L351) · [14-carbon example](verification/data/cyclotetradecane.json) |
+| [017 · Gluing local frames](families/017/) | Suppose the frames cover all labels and each label’s occurrences stay connected. Local distances fit together exactly when one choice of rigid alignments composes to the identity around every loop. Distinctness needs a separate check. | Lean [`gluing_iff`](https://github.com/graviterra/stereolib/blob/a03da418a67a4122d98554c581d9f0e74ff4c3f0/TetraStereo/Combinatorics/UniversalPathGluing.lean#L62) |
 
-M. Reale, Ph.D., directed this work at Graviterra in collaboration with **ChatGPT Astra**. The project began with stereochemical nomenclature and led to questions about motion, arithmetic and how much can be inferred from partial observations. [Research process and attribution](METHODOLOGY.md)
+### Motion and configuration spaces
 
-- [**Catalogue**](catalogue/) · 277 results, examples and questions in 23 subjects, each linked to a comparison with earlier work.
-- [**Formal proofs**](formalizations/) · Named Lean theorems, input assumptions and the limits of each proof.
-- [**Edition history**](HISTORY.md) · Source versions, corrections and work still under investigation.
+| Result and guide | What it establishes | Evidence |
+|---|---|---|
+| [003 · Six-vertex motion classification](families/003/) | For labelled simple graphs on six vertices, spatial-graph homology and ordered hexagon types decide collision-free motion with straight edges of variable length. | [Written draft](manuscript/original/manuscript.pdf) · [486,720 finite comparisons](families/003/#evidence-and-boundary) |
+| [006 · Motion under relabelling](families/006/) | Given a finite partition into connected cells and local path connectedness, graph reachability tests motion up to one permitted permutation of all labels. | Lean [`motion_mod_relabelling_iff`](https://github.com/graviterra/stereolib/blob/9419aa0a94fb25bc5a0f9aebdbd4688e7a628ec6/TetraStereo/Combinatorics/ConfigurationSpaceCells.lean#L112) |
+| [012 · Energy barrier dichotomy](families/012/) | For the specified polynomial model, one finite computable list covers every finite barrier strictly above both endpoint energies. A path at the limiting energy may fail to exist. | Lean [`barrier_dichotomy`](https://github.com/graviterra/stereolib/blob/a03da418a67a4122d98554c581d9f0e74ff4c3f0/TetraStereo/Combinatorics/UniversalCellLandscape.lean#L65) |
+| [013 · Simultaneous radial maxima](families/013/) | With side lengths in positive closed intervals and lower bounds from one vertex, a feasible ring can maximize all distances from that vertex at once. Crossings and coincidences are allowed. | Lean [`radial_iff`](https://github.com/graviterra/stereolib/blob/a03da418a67a4122d98554c581d9f0e74ff4c3f0/TetraStereo/Combinatorics/UniversalFlipRadial.lean#L77) |
+| [014 · Remote contact threshold](families/014/) | In the six-site example, raising a remote minimum squared distance from 48/25 to 2 blocks reversal while both endpoints remain feasible. | Lean [`full_classification`](https://github.com/graviterra/stereolib/blob/a03da418a67a4122d98554c581d9f0e74ff4c3f0/TetraStereo/Combinatorics/UniversalContactSafeReplay.lean#L79) |
 
-**Public edition · 15 December 2026** · [Stereolib source snapshot](https://github.com/graviterra/stereolib/tree/a03da418a67a4122d98554c581d9f0e74ff4c3f0) · [Citation and permitted use](CITATION.md)
+The [16-page motion paper](manuscript/original/manuscript.pdf) reports 28 components where a published lower bound gives 30. The [manuscript archive](manuscript/) includes a motion certificate for review and the [integrated draft](manuscript/integrated/manuscript.pdf).
+
+### Measurement and reconstruction
+
+| Result and guide | What it establishes | Evidence |
+|---|---|---|
+| [007 · Disjoint cage completions](families/007/) | Two partial records each allow 20 of 40 graph configurations and share none. The tested InChI to SMILES conversion gives both the same string. | [Lean partition](formalizations/THEOREMS.md#family-007) · [Software experiment](families/007/#what-disappears) |
+| [008 · Two four-note stencils](families/008/) | In the 24-step census, directed counts through triples leave six ambiguous pairs up to rotation and reversal. Two stencils separate all six. No single stencil suffices. | [Finite census](families/008/#turn-each-chord-into-a-measuring-tool) · [Recording](experiments/) |
+| [015 · Sharp local thresholds](families/015/) | For complete distance tables in three dimensions, reflection-invariant tests need up to six labels. Adding handedness requests raises this to eight. Sharing all orientation signs lowers it to five. | [Six Lean statements including sharp examples](formalizations/THEOREMS.md#family-015) |
+| [016 · Three-anchor completion](families/016/) | Given full rows from three noncollinear anchors and a feasible placement of distinct sites, *c* components of unresolved side choices require exactly max(*c* − 1, 0) more pair distances to determine the full table. | Lean [`fixed_optimal`](https://github.com/graviterra/stereolib/blob/a03da418a67a4122d98554c581d9f0e74ff4c3f0/TetraStereo/Combinatorics/UniversalPlaneAdaptive.lean#L80) for rational anchor data |
+| [018 · Counting optimal matches](families/018/) | For 2,048 ideal ring classes, all distinct pairs tie on best squared-distance error through eight bonds. The number of optimal assignments takes 97 values. | [Finite search](families/018/#how-many-comparisons-identify-the-pattern) · [Lean recovery](formalizations/THEOREMS.md#family-018) assumes the transfer formula |
+| [019 · Sharp error multiplier](families/019/) | Twelve squared distances force a thirteenth in three dimensions. In this six-site example, a uniform error multiplier works for sufficiently small errors exactly when it exceeds 11. | Lean [`works_iff`](https://github.com/graviterra/stereolib/blob/a03da418a67a4122d98554c581d9f0e74ff4c3f0/TetraStereo/Combinatorics/UniversalChoiceProbeSharp.lean#L15) |
+
+[Try the ring decoder](https://www.graviterra.org/stereolib#sl-counts) · [Check the rounded molecular distances](verification/#check-a-molecular-shape-after-rounding)
+
+## Reading and reproducing the studies
+
+- **Illustrated guides** · [Families 001–011](OVERVIEW.pdf) · [Motion and measurement, 012–019](GEOMETRY.pdf) · [Arithmetic, 020](ARITHMETIC.pdf)
+- **Research library** · [91 archived Stereolib PDFs](preprints/) · [277 results, examples and questions in 23 subjects](catalogue/) with comparisons to earlier work
+- **Verification** · [98 offline study packages](verification/packages/) · [Separate empty-simplex archive](preprints/empty-simplices/2026-12-15/reproduction.zip) · [Check a claim](verification/)
+
+M. Reale, Ph.D., directed this research at Graviterra in collaboration with **ChatGPT Astra**. The [methods and credits](METHODOLOGY.md) explain how to assess each kind of evidence. The geometric results apply to the stated models. Experimental validation, independent peer review and historical priority are separate questions.
+
+**Public edition · 15 December 2026** · [Edition history and corrections](HISTORY.md) · [Stereolib source snapshot](https://github.com/graviterra/stereolib/tree/a03da418a67a4122d98554c581d9f0e74ff4c3f0) · [Citation and permitted use](CITATION.md)

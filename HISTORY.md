@@ -1,5 +1,9 @@
 # Edition history
 
+## 15 December 2026 · Research highlights and named proofs
+
+The [homepage](README.md) groups all 20 families by subject and evidence. The [theorem index](formalizations/THEOREMS.md) links 107 selected declarations to their source lines and lists separate evidence for the four families without a Lean entry. The offline checker compares the names, links and family assignments with the register. This navigation update adds no new mathematical claims.
+
 ## 15 December 2026 · Arithmetic reconstruction under symmetry
 
 [Family 020](families/020/) adds an [illustrated example](ARITHMETIC.pdf), a [research notebook](preprints/arithmetic/) and a [separate offline package](verification/packages/arithmetic.zip) to the [first public edition](https://github.com/graviterra/mathematics/commit/71ca2fe8e232cf4b6da2a2abc4e7b2f3e5893347). The notebook contains 293 numbered notes, five supporting documents and 458 tables. Note 05 links to published copies of earlier studies. Note 118 omits workstation locations. The public checksums reflect these edits.
