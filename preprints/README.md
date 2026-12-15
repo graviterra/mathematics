@@ -4,6 +4,12 @@
 
 Start with the [nineteen family guides](../CONTENTS.md) for a short argument and its limits. This library preserves all **91 research PDFs** from the [Stereolib snapshot](https://github.com/graviterra/stereolib/blob/9419aa0a94fb25bc5a0f9aebdbd4688e7a628ec6/docs/research-notes/README.md). Some are short examples. Several use the same experiment. Each record links to the original data, a [package checksum](../verification/records/stereolib-packages.sha256) and citation details.
 
+## Manuscript editions and evidence
+
+[Original 16-page draft](../manuscript/original/manuscript.pdf) · [Integrated draft](../manuscript/integrated/manuscript.pdf) · [Sources and verification packages](../manuscript/) · [Offline study library](../verification/packages/)
+
+The manuscript snapshots sit outside the original catalogue of 91 standalone PDFs.
+
 ## Geometry supplements · 15 December 2026
 
 - [One geometry for every ring](geometry/) gives the general decision theorem, a three-bridge calculation and exact coordinates for a fourteen-carbon ring.

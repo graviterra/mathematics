@@ -1,6 +1,6 @@
 # How to check a claim
 
-The original [Stereolib library](../preprints/library.csv) is pinned to revision `9419aa0`. Two 14 December development archives supply the local geometry extracts. The [eight additional studies](../preprints/) use a [second Stereolib revision](https://github.com/graviterra/stereolib/commit/a03da418a67a4122d98554c581d9f0e74ff4c3f0). The integrated manuscript is outside this collection.
+The original [Stereolib library](../preprints/library.csv) is pinned to revision `9419aa0`. Two 14 December development archives supply the local geometry extracts. The [eight additional studies](../preprints/) use a [second Stereolib revision](https://github.com/graviterra/stereolib/commit/a03da418a67a4122d98554c581d9f0e74ff4c3f0). The [manuscript archive](../manuscript/) includes the drafts and verification data. All [97 study packages](packages/) are available offline and covered by the edition manifest. Use the package checksums to verify each ZIP. Where the register describes remote sources it still refers to the historical pinned revision.
 
 ## Start with the offline checks
 

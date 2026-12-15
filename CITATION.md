@@ -1,6 +1,8 @@
 # Credit and permitted use
 
-**Private review edition.** Keep this collection, its drafts and the supplemental source extracts private. Public release requires explicit approval from the repository owner. A link to public Stereolib material does not grant permission to share a private addition.
+**Private review edition.** Keep the Mathematics repository and its private additions private. Public release requires explicit approval from the repository owner. A link to public Stereolib material does not grant permission to share a private addition.
+
+The project manuscripts and verification packages under [manuscript](manuscript/) are also available through [Stereolib](https://github.com/graviterra/stereolib/tree/e26dacd78c63db9d5d91294f733585c41bdde597/docs/manuscript). Share those public copies when citing these materials. This permission does not extend to private editorial content.
 
 For an internal reference to this collection, use the following form and include the commit actually consulted.
 

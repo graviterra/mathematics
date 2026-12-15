@@ -2,6 +2,8 @@
 
 [Families 001–011](OVERVIEW.pdf) · [Families 012–019](GEOMETRY.pdf) · [Papers and data](preprints/) · [Index by subject](catalogue/) · [Proof register](formalizations/)
 
+[**Draft manuscripts, source and evidence**](manuscript/) · [Offline study packages](verification/packages/)
+
 A family brings together arguments, examples and checks that address the same question. The numbering stays fixed across editions. The evidence in the last column applies only to the result named there.
 
 ## How can a ring move, and which measurements settle its shape?

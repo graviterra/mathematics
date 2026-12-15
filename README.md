@@ -8,6 +8,12 @@ Three bridges join two benzene rings in a fixed projection. Each ring lies at on
 
 [**Explore all 19 families**](CONTENTS.md) · [Illustrated overview of 001–011](OVERVIEW.pdf) · [Motion and measurement, 012–019](GEOMETRY.pdf) · [Find a paper](preprints/) · [Check a result](verification/)
 
+## Read the paper and inspect the evidence
+
+[**Six-vertex motion · 16 pages**](manuscript/original/manuscript.pdf) · [Integrated draft](manuscript/integrated/manuscript.pdf) · [Sources, verification data and controls](manuscript/) · [97 offline study packages](verification/packages/)
+
+The manuscript and its evidence are also distributed by Stereolib. This Mathematics repository, its editorial guides and independent review materials remain private.
+
 ## When a tie is the answer
 
 An ideal 72-carbon ring has **2,048 shapes up to reflection** in a family with twelve independent height choices. Compare any two different classes using squared distances through eight bonds. The best possible error is always the same. But the number of hydrogen assignments that tie for best takes **97 distinct values**.

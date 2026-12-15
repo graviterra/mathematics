@@ -1,5 +1,9 @@
 # Edition history
 
+## 15 December 2026 · Manuscript and archived evidence
+
+The [manuscript guide](manuscript/) associates the short and integrated project drafts with their own LaTeX sources and the original, cumulative and supplementary evidence. All [97 standalone study packages](verification/packages/) are now available locally. The draft material is also published in Stereolib. This Mathematics edition remains private.
+
 ## 15 December 2026 · Motion, measurement and reconstruction
 
 The [illustrated supplement](GEOMETRY.pdf) shows four worked examples. Eight [family guides](CONTENTS.md) extend the first edition from eleven to nineteen questions. The original paper inventory and literature catalogue retain their earlier snapshot. The additions link to a [separate Stereolib revision](https://github.com/graviterra/stereolib/commit/a03da418a67a4122d98554c581d9f0e74ff4c3f0) with the articles, archives and Lean sources. No assessment of historical priority accompanies this supplement.
