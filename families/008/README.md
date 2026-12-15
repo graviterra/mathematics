@@ -23,6 +23,12 @@ Make two four-hole stencils using the original chords’ step numbers. On this l
 
 [Try the same two stencils on prime labels](ARITHMETIC.md). In a 17-step example every triple agrees. Recovering an unknown shift takes exactly three four-point tests chosen in advance.
 
+## How far can the two questions go?
+
+[Two four-note counts](MUSIC-MATH.md) distinguish the recorded patterns and their mirror images. On the 24-step clock, 172 patterns up to rotation choose exactly one note from every opposite pair. Given their interval counts, **four fixed tests or two adaptive tests** recover any of those patterns. Both bounds are sharp. The same study recovers the 17 arithmetic shifts in two adaptive measurements by rescaling a single stencil.
+
+[Reconstructing a pitch pattern when some harmonics vanish](ANCHORED.md) explains why keeping two stencil holes one step apart suffices on whole families of clocks. The proof covers 18, 24, 30, 36, 42 and 72 steps. It uses the full collection of such counts. The two-test bound above is specific to the 24-step family.
+
 ## Why this matters for rings
 
 The written construction places methyl groups around a common 72-carbon backbone. Two configurations have identical indexed R/S letters and identical inventories of element-labelled triangles, even including hydrogen. A different stencil, 0, 1, 4, 11, selects a shape of four outer methyl carbons that occurs three times in one configuration and twice in the other. These are exact model coordinates. Experimental resolution remains open. The stencil census is computational evidence, with no Lean certification claimed here.
