@@ -1,0 +1,527 @@
+test,range,unit,count,failures,comparator,scope
+signature_separation,"odd 3..100000 with at least two distinct prime divisors",moduli,40315,0,explicit binomials and trial factorization,"first floor(log2 N) digits separate and order the prime divisors in this census"
+powered_product_decoder,"odd composite 3..100000",moduli,40408,0,explicit modular residues versus trial factors,largest prime decoder
+powered_product_queries,"odd composite 3..100000",boolean queries,635652,0,explicit modular residues,query count for powered_product_decoder
+powered_repeated_largest,"odd composite 3..100000",moduli,706,0,trial factors,subset of powered_product_decoder
+pair_graph,"odd distinct semiprime 3..100000",moduli,18181,0,explicit residues,11471 containment and 6710 nonempty bipartite graphs
+pair_linear_exact,"odd distinct semiprime 3..100000",moduli,18181,0,explicit residues and digit oracle cross-check,adaptive short-circuit
+pair_linear_simulated,"odd distinct semiprime 3..1000000",moduli,168330,0,digit oracle with known factors,adaptive short-circuit
+interval,"odd 3..65535 and i<b and absolute delta<=129",pairs,9584,0,explicit coefficients,includes primes as controls
+interval_missing,"same interval test",missed prime-power levels,4242,0,trial factorization,interval witness and upper bound
+submask_scan,"odd 3..1023 all masks w=1 and w=b",queries,699048,0,exact coefficient products,trial prime-power test
+two_list,"odd 3..511 all masks w=1 and w=b",queries,174760,0,exact coefficient products,ordinary polynomial evaluation checks arithmetic only
+large_masks,"N=(2^1279-1)(2^769-1) and 12 omissions",masks,2,0,submask certificates and Lucas-Lehmer,large coefficients never expanded
+trace_identity,"odd primes below 2000 and all u with u and 1+u^2 nonzero",local inputs,276452,0,prime field exponentiation,earlier experiment
+trace_safe_pair,"N=9128809 m=7049",square inputs,2280529,0,Jacobi of 1+x,earlier direct composite trial
+coherence_examples,"239 2143 2971 26731",prime fields,4,0,local power image and Euler criterion,rechecked
+trace_images,"1907 4787",prime fields,2,0,exhaustive local square labels,rechecked
+singular_lift,"composite 4..180",moduli,138,0,explicit polynomial expansion and known primary components,does not test singular extraction without factors
+support_reconstruction,"composite 4..3000",moduli,2569,0,support supplied by known primary components,integer polynomial reconstruction
+both_intervals,"odd 3..65535 and i<b, each endpoint with absolute delta<=129",cases,14801,0,direct coefficient products,"includes original 9584 difference cases"
+offset_elimination,"both intervals through 65535 as above",eligible offsets,440189,0,trial factors and gcds,one simultaneous relation per interval
+signed_exception,"same intervals with width below 2^i",exact signed relations,1178,0,odd gcd and exact powers,"168 prime occurrences with p>P and 101 with p>PK"
+lattice_structured,"16 selected semiprimes of 96..257 bits",certificates,16,0,integer checks and known factors,"six no-hit yes and six hit yes and four hit no"
+lattice_controls,"64,72,80 bit selected semiprimes",certificates,3,0,integer checks and trial factors,root exclusion modulo 2 or 17
+lattice_primality,"recursive certificates above trial threshold",proved primes,176,0,625 modular witness rows,structured examples
+middle_window,"p<q<2p and 8..20 bits",semiprimes,8407,0,61049 explicit binomial decisions,small final intervals scanned
+padding_direct,"j=3..12 and every j-bit modulus and 1<=i<=j",comparisons,269816,0,explicit coefficient products,24448 constructions across padding sizes
+padding_large,"192..256 bits before padding",examples,4,0,known divisibility and small prime valuations,large-coefficient identity follows by proof
+parity_masks,"2..6 bits all odd cube pairs and r=1,2,4,8",vectors,265716,0,4473920 enumerated assignment pairs,141846 vectors identically zero
+parity_long_controls,"14 families at 10..12 bits",vectors,42,0,complete enumeration and two polynomial coordinates,smaller counterparts to period table
+parity_periods,"14 families at 64/256/2048 bits",calculated periods,42,0,period minimality and formula,large cases not enumerated
+parity_factorization,"odd 3..1023",inputs,511,0,trial factors,340 composite inputs with repetitions allowed
+parity_decisions,"same 511 odd inputs",rectangle queries,14676,0,explicit integer equation,includes recursive calls
+parity_binomials,"same 511 odd inputs",unordered pairs,23551,0,direct binomial products versus valuations,includes diagonals
+precision_small,"same 265716 parity-mask comparisons",small-gap rectangles below twice the modulus,698,0,maximum product and precision formula,smaller side below 16
+precision_factors,"odd composite below 8192 with least prime above 15 excluding perfect powers",rectangles containing an exact product,534,0,direct factor-pair checks,528 eligible moduli
+precision_squares,"h=3..2048",target pairs,2046,0,integer square roots,period obstruction for fixed answer combinations
+deep_eighths,"H=8, L powers of two from 8 through 512",cells across odd targets,260096,0,direct modular inverse enumeration,root formula alone
+deep_sixteenths,"H=16, L=16 32 64 128",cells across odd targets,491520,0,enumeration versus roots plus orbit corrections,99328 disagreements with roots alone
+deep_thirtyseconds,"H=32, L=32 64 128",cells across odd targets,3670016,0,enumeration versus roots plus orbit corrections,1234432 disagreements with roots alone
+deep_one_bit,"H=16 and L powers of two from 16 through 256 for n=1 or 7 mod 8",targets,1984,0,all four residue classes and matrix comparison,816 corrections equal one
+unordered_one,"h=3..12",odd targets,8184,0,direct unordered product counts,one extra bit
+unordered_two,"h=3..12",odd targets,16368,0,direct unordered product counts,recurrence
+unordered_closed,"h=4..12",odd targets,16352,0,direct unordered product counts,closed formula for two extra bits
+unordered_three_partial,"h=4..12 and n=7 mod 8",targets,8176,0,direct unordered product counts,one residue class only
+inverse_carries,"H=16 and L powers of two from 16 through 256",target and class combinations,31744,0,explicit inverse sums,first moment only
+carry_formula,"H from 2 through 64 by doubling and L/H from 1 through 16 by doubling",class and target combinations,486830,0,direct inverse sums,closed first moment
+carry_count,"same with L at least 4",class and target combinations,486828,0,integer counts of odd carries at two scales,nonlinear correction
+translated_halves,"B=8 through 256 by doubling",prefix rectangles and targets,19349112,0,direct modular product prefixes,second bit plus known bottom bit
+auxiliary_uniformity,"odd inputs below 65536",projected classes,151685,0,cyclic parity arrays,6611 repeated components in 6203 inputs
+powered_refinement,"odd composites below 2048",proper factors recovered,715,0,simulated divisor counts,117 splits on enlarged targets
+half_factor_search,"odd composites below 128",divisor class calls,185,0,actual inverse scans vs division,1616 translated counts
+half_decisions,"odd composites below 128",dyadic binomial decisions,786,0,explicit binomial products,33 inputs with splits from translated counts
+translated_general,"random general endpoints including wraparound",rectangle comparisons,4096,0,direct product counts vs four half counts,seed 287381
+translated_rank,"B=8 through 128 by doubling",full matrices,248,0,mixed differences and binary matrix squaring,full rank at all tested targets
+moving_lines,"B=8 through 512 by doubling",signed line positions,5590528,0,independent boundary updates,full direct enumeration through B=32
+moving_correction,"L=16 through 1024 by doubling",targets 1 modulo 8,4064,0,progression comparison vs fixed half and roots,remaining fixed half enumerated
+interpolation_pointwise,"D=2 through 32 by doubling",odd slopes and positions across blocks,4737088,0,cyclic convolution vs residue indicator,mask from formal interpolation
+interpolation_intervals,"D=2 through 32 by doubling and L=H",target and interval and block,1116,0,shifted inverses vs direct block,18 interval target combinations per D
+interpolation_long,"D=2 through 16 by doubling and h=64 256 1024 2048",singleton tests,120,0,direct modular inversions,seed 845062
+divisor_moment_decode,"odd 3 through 511 and 14 extra inputs through 65535",complete recoveries,269,0,trial division and endpoint products,26202 of 32361 moments truncated
+divisor_rationals,"same 269 inputs",exact rational evaluation points,4369,0,independent direct prime power expressions,all residues reconstructed
+divisor_polynomial,"odd 3 through 511",dyadic decisions,9471,0,explicit binomial products,initial marked polynomial enumerated
+prime_filter,"odd 3 through 65535",candidate integers,32767,0,trial division vs square chain and ordered pair parity,exact integer witnesses
+prime_trace_decode,"odd 3 through 511",complete recoveries,255,0,trial division,5340 decoded orbit elements
+prime_trace_decisions,"odd 3 through 511",dyadic decisions,9471,0,explicit binomial products,same inputs as divisor polynomial
+prime_trace_selectors,"odd 3 through 63 and k=1 through 63",field power tests,1953,0,direct field powers,2327022 selector tuples
+weighted_controls,"30-bit and 67-bit all-negative tables",factorizations,4,0,trial division vs both decoders,larger original sum generated using known primes
+weighted_control_moments,"same two inputs",low-bit moment residues,1301,0,differentiated binomial sums vs modular powers,divisors independently generated by trial division
+residue_counts,"odd 3 through 511 and 14 larger",factorizations,269,0,trial division,sufficient modulus batch rule
+residue_projections,"same 269 inputs",finite field fractions,14129,0,direct scaled and unscaled label multisets,13963 retained
+residue_decisions,"odd 3 through 511",dyadic decisions,9471,0,explicit coefficient products,same census as earlier weighted decoders
+residue_controls,"16 shortened batches across four inputs",finite field fractions,978,0,known prime products and trial division,936 retained
+noise_polynomials,"six synthetic noise runs",direct certificate norms,6,0,hit modulus product and scaled polynomial norm,tighter certificate scale in folded runs
+noise_targets,"same six runs",integer polynomial targets,14,0,exact substitution,simulated predictions
+variance_fields,"18181 odd semiprimes and 24 candidate fields",second moments,432784,0,explicit squared label difference,skip auxiliary divisors of input
+variance_recovery,"odd distinct semiprimes through 100000",factorizations,18181,0,known primes and integer roots,counts use trial or known divisors
+public_guesses,"four public candidates across 18181 inputs",agreement products,72724,0,divisibility and height test,all candidate matches combined by input
+mixed_certificates,"7 designed semiprimes of 177 through 782 bits",splits,7,0,primality and polynomial evaluations plus determinant inequality,"N alone supplied to solver"
+mixed_decisions,"all unordered queries on the 7 designed inputs",queries,657649,0,quotient parity and doubling carries,171389 positive
+mixed_middle,"middle windows on the same 7 inputs",queries,42365,0,direct pairs and inclusion-exclusion,24621 positive
+frequency_population,"14 through 42 bits repeated and adjacent fixed indices",pair_index_combinations,2784573556,0,ordered versus unordered residue counting,"aggregated histograms over 58 populations"
+frequency_explicit,"14 through 20 bits in same sample",queries,2932,0,expanded central binomial products,small subset
+derived_digits,"14 through 30 bits in same sample",pair_index_combinations,1358702,0,integer histogram at reported pair and independent input bit scores,34 rows
+product_fibers,"11 small prime batches",ordered_unit_pairs,1846016,0,complete product histograms and mask second moments,each unit product checked separately
+cyclotomic_local,"six semiprimes and ten known nonmonic dependencies",comparisons,10,0,independent polynomial arithmetic and height bounds,known factors supplied for design
+cyclotomic_global,"six semiprimes with six polynomials each",comparisons,36,0,independent coefficients gcds hashes and corrected orientation bounds,includes six planted collisions
+cyclotomic_sizes,"degrees 1 and 4 for seven designed semiprimes",bounds,14,0,orders lattice determinants and image counts,no large ring arrays allocated
+divisor_shift,"264 inputs of 2 through 188 bits",field_comparisons,1753,0,subset expansion and two cyclic polynomial methods,124 fields with prime residue collisions
+public_dictionary,"all balanced pairs of primes from 7 through 59",splits,48,0,divisibility and exact box overlaps,exhaustive lookup on chosen public exponents
+primitive_index,"14 known-factor inputs at r=65537",bounds,14,0,alternative relation bases plus power-of-two valuations,upper bounds on failure probability for a single random odd-order base
+primitive_parity_streams,"14 inputs of 177 through 782 bits",bit_positions,207519744,0,direct signed shifts and SHA-256 stream hashes,simulated from known factors with 18942 ones
+primitive_parity_lookup,"46 products in the stated r=7 population",splits,46,0,independent quotient arithmetic and signed words,38 wide plus 8 narrower with 188519 table entries on successful paths
+primitive_periods,"all eight wide-box failures",universal_periods,8,0,all Frobenius orbits over both primes,odd-order bases only
+primitive_rank,"14 finite parameter sets at B=2",bounds,14,0,exact rounded integer inequalities,one trivial row and thirteen positive log-rank bounds
+ordinary_slope_splits,"16 balanced semiprimes of 12 through 42 bits",splits,16,0,known factors and triangular comparison ordering,exact calibration with exponential digit words
+ordinary_slope_signs,"all bisection queries on same sample",comparisons,162,0,direct digit weights versus packed masks,initial calibration slopes verified as well
+digit_overlap,"seven moduli at three scales with 128 masks each",mask_and_extension_pairs,802816,0,direct quotient and bit vectors versus prefix sums,three distances per pair with every allowed length offset
+digit_overlap_hashes,"21 digit test populations",digests,21,0,SHA-256 of packed bits plus ideal dither counts,orders known only for experimental design and verification
+distance_periods,"75 inputs in each of two modes",returned_orders,150,0,independent powers and recurrences compared with search hashes,65 first-base proper splits per mode and empirical thresholds
+paired_parity,"all units of odd moduli 3 through 127",orders,3326,0,long division versus remainder cycle and first return,95388 parity answers
+binary_power_parity,"odd moduli 3 through 511",orders,255,0,four fractions at each of two strides compared with direct returns,34808 prefix parity answers
+quadratic_counts,"all targets of odd moduli 3 through 257",progressions,83200,0,packed quotient weight versus modular square enumeration,6435743 tested positions
+binary_decisions,"all inputs 2 through 2047",unordered_index_pairs,114686,0,recursive prefix bisection versus Pascal and independent binomials,11374 explicit quotient calls and 32317 positive answers
+square_digits,"14 widths from 2 through 256",prefix_counts,67689,0,Euclidean floor sum versus direct division and block replay,14 additional long-prefix tests verified after correcting period reference
+subset_digits,"ten lists and all original targets",targets,508,0,CRT interval masks versus original subset masks,short descriptions with 5570 matching subsets and no long quotients
+stride_roots,"same ten lists with two extra weights",subset_positions,2504320,0,square identity versus independent prime-power residue construction,508 targets of which 284 odd and no long quotients
+target_roots,"ten lists at unit step with a supplied square",signed_positions,2504320,0,CRT reconstruction versus signed subset positions,626080 in the prefixes with 284 odd target counts
+salie_comparison,"all units on 133 odd inputs through 5005",comparisons,22076,0,binary Jacobi sums versus root cosines and Euler plus inverse FFT,19195616 summands and 13410 loud responses
+dyadic_spectrum,"13 odd moduli through 6678671",primary_decompositions,13,0,root indicator FFT versus product and direct spectra,7962624 comparisons with two searches dropping some designated frequencies
+linked_grids,"13 inputs in each of two response modes",simulated_decompositions,26,0,independent frequency lists and Euclidean reconstruction,46141674 entries generated from known factors and 1992279 erasures
+grid_margins,"one scan of each grid for both modes",positions,23070837,0,Taylor formula with binary64 error bound versus simulated cosine labels,all three threshold comparisons checked per entry
+short_sums,"three moduli and nine scales each",grid_positions,247839,0,modular angles and direct cutoff updates versus sorted sums,8 and 32 and 128 original positions with thresholds optimized using true labels
+square_identities,"nine identities and even bases through 64",exact_products,288,0,integer binomial valuations versus floor bits,572 required prime powers
+square_classification,"odd d from 3 through 4194303",parameters_d,2097151,0,quotient masks versus modular lifts with Jacobi cleanup,6291398 square witnesses and five further witnesses
+square_halves,"d equal to 3 modulo 4 from 7 through 16383",parameters_d,4095,0,sign identity versus permitted cofactor lift,all have explicit misses
+square_gaps,"both signs and odd d through 255",parameter_choices,3062,0,classification versus actual divisor levels,18983 positive divisor checks and 3024 first prime misses
+square_offsets,"nine rows and 18 binary scales and odd offsets through 127",legal_inputs,6676,0,bounded prime test versus factorial valuations,5754 yes and 922 no
+square_large,"two modes and six scales and two exponents",constructed_inputs,24,0,gcd recovery versus known product and prescribed 3-adic exponent,87 to 65592 bits
+lucas_blocks,"odd primes below 20000 with eligible K and n",prime_levels,2778960,0,submask rule versus floor bits and valuation sums,576489 general even-base examples and 61671 extra bits
+lucas_dyadic,"eight pairs of exponents and g from 2 through 36",inputs,280,0,local formulas versus factorial valuations at primes of G,720 prime occurrences with 220 complete and 50 block applications
+gauss_direct,"116 distinct odd semiprimes through 600",literal_parity_queries,673,0,odd position scan versus four floor sums,3610043 positions with 332 scaled queries
+gauss_census,"18181 distinct odd semiprimes through 100000",simulated_queries,269129,0,bit lifting versus known factors,13236 symmetric rounds skipped and 146203 scaled queries
+flip_direct,"116 distinct odd semiprimes through 600",literal_second_bit_queries,813,0,full lower half scan versus four flip counts,8463680 positions with 347 scaled queries
+flip_census,"18181 distinct odd semiprimes through 100000",simulated_queries,338906,0,second bit lifting versus known factors,13340 symmetric rounds skipped
+gauss_rank,"511 odd moduli times seven powers of two",rotation_profiles,3577,0,cyclic differencing versus prime valuation formula,259588 entries with 2520 literal checks
+gauss_prime,"13 inputs and four powers of two",prime_extensions,390,0,three direct parity sums,2598602 positions with maximum prime 821
+jump_recovery,"all modulus and index pairs through 1023",binomial_decisions,47102,0,parity split and valuation test versus integer products,340 composite splits with 23376 literal parity scans
+jump_grid,"all odd moduli through 511",weighted_counts,286052,0,direct sums versus bilinear Jacobi expression,53186 additional unweighted identities
+jump_prefix,"18181 distinct odd semiprimes through 100000",paired_queries,144894,0,two known-prime denominator counts versus cutoff bit,6934 intermediate gcd exits
+jump_local,"122 odd composites through 401",corrections,15175,0,short residue correction versus literal slope sum,1293 adjacent dyadic pairs checked separately
+small_grid_kernels,54 odd primes through 257,folded_rows,17448,0,base versus doubled kernel plus both ranks,largest proof denominator not instantiated as a matrix
+small_grid_recovery,38 filters on 13 inputs,prime_tables,459,0,literal parity sums and target rows versus known divisor lists,16858 parity answers and 38 successful integer lists
+quarter_grid,odd R from 3 through 129,flip_comparisons,6820,0,transposed floor sum versus flips modulo four,3496 plus and 3456 minus special evaluations
+order_windows,40 parameters through n 272,required_floor_bits,783,0,all prime-power bits and full valuations,13 genuine failures outside the guaranteed window
+order_decisions,22 parameters with small residuals,complete_gcd_tests,10800,0,small factor formula versus full factorization,10774 positive and 26 negative
+super_catalan,all splits through width 32,exact_products,48304,0,integer factorials and binomial divisibility,6722 separate witnesses for necessity of prime powers
+super_catalan_large,11 indices through 4096,constructed_pairs,11,0,window lcm and independent valuation at three,explicit coefficient gcd only through index 16
+prime_filter,16 inputs from 9 to 385,auxiliary_pairs,63,0,literal prime-gcd parity sums versus known group products,3676 parity values with 18 rejected pairs and all 16 lists recovered
+prime_spectrum,22 inputs and 88 primes,frequency_tests,1881,0,supplied group products and order predictions,1661 accepted with all labels matched and 220 rejected as predicted
+prime_many,9 products through 999 bits,simulations,9,0,group product updates and spectrum decoder,up to 128 distinct primes supplied for simulation
+cycle_residue,34 inputs through 105,exact_rational_entries,34,0,folded matrix determinants versus primary residues,full moment reconstruction checked
+cycle_moments,all inputs from 2 through 8191,moduli,8190,0,supplied CRT residues versus independent powers and factorizations,3209 inputs with repeated factors
+cycle_threshold,28 odd moduli through 135,determinants,396,0,exact determinant and cofactor versus local formulas,636 local tests with 144 yes and 252 no decisions
+babbage_window,2046 shifts and 133191 modulus pairs,congruences,1220276,0,integer binomial recurrence versus crossing sums and gcd quotients,7233 simultaneous crossings
+babbage_powers,prime powers dividing shifts through 2047,divisors,6114,0,valuation at equality versus exponent difference,582774 positions in full local windows
+babbage_classes,indices 2 through 192,local_candidates,350494,0,local CRT test and direct multiple scan,86 possible indices with 12 seen in 145035 bounded pairs
+babbage_binary,indices 2 through 255,local_periods,254,0,full binary tables versus zero-bit formula,2396744 classes and 8 unrestricted periods
+dyadic_bands,21 test inputs through 144 bits,nonunit_bits,554262,0,exact binomial or modular falling product versus residue labels,88 recovered first-interval primes with 101 collisions among 1418 projections
+babbage_moments,22 test inputs through 34 bits,integer_moments,249,0,3119 precomputed samples versus sums over crossed primes,33 intervals including 17 with multiple primes
+prefix_cells,all odd inputs 3 through 2047,positive_positions,395004,0,exact binomial coefficients versus first prime positions,5068 central gcds and 6138 scalar tests
+prefix_labels,all odd inputs 3 through 2047,grouped_coefficients,155496,0,modular grouping after truncation versus product of labeled primes,69 colliding classes
+prefix_rank,14 pairs of primes,systems,726,0,linear rank and coefficient recoverability versus root counts,also 7965 single probes with none of the 4715 below threshold recovering the target
+prefix_all,odd composites through 1023,moduli,340,0,upper witnesses and explicit invisible differences,361 primary positions including 10 prime square inputs
+prefix_certificate,340 odd composites through 1023,nonempty_subsets,382,0,least cost witness and simultaneous subtraction from real row,21 certificate costs strictly below worst case
+valuation_scan,all 2 through 4095,unordered_pairs,274430,0,normalized valuation grouping versus integer binomials,911 partial groups and 77401 yes decisions
+valuation_depth,20 moduli through exponent eight,local_terms,533,0,rational evaluation versus integer valuation,318 positions and 57 full rational endpoints
+endpoint_degree,19 grids through 125,positions,655,0,integer valuation and carry recursion versus primitive rational pair,730 disks and 485 singular denominators
+quadratic_prefix,all odd 3 through 4095,rows,22528,0,scaled sum versus 39896 odd bits and 330 first even crossings,255 small moduli checked by exact rational sums
+quadratic_recovery,all 2 through 4095,inputs,4094,0,recursive split and reciprocal decoding versus trial factors,including perfect squares and repeated primes
+quadratic_approximation,16 through 2048 bit inputs,examples,36,0,finite differences versus exact modular errors and real bound,15 direct rational sums and 21 local proofs
+complete_kernel,all 2 through 1023,integer_moments,7474,0,complete sums versus trial-factor moments,1022 recoveries and 6628 second-stage moments
+small_degrees,all 2 through 2047,local_valuations,7992,0,scaled numerator gcd versus formula at admissible primes,507 exact rational controls and 28 qualifying repeated inputs split
+quadratic_interpolation,eligible squarefree inputs through 2047,inputs,354,0,6042 samples versus local Laurent values and trial factors,2844 integer moments
+degree_depth,20 local cases through exponent 180,primary_residues,20,0,block differences versus first nonzero digit,known prime and 9 full direct comparisons
+quadratic_rough,four products of three or four primes,samples,52,0,complete samples and interpolation versus prime cofactor residues,24 integer moments and 4 factorizations
+quadratic_lift,503 squarefree inputs through five primes,moments,1159,0,674 direct modular samples versus local correction and trial factors,485 changes and 503 factor lists
+window_envelope,2 through 1023,windows,42363,0,integer binomial gcd and window lcm versus polynomial and product,11518589 individual positions and 9198 shift lists
+window_zeros,10 residuals through 768337,zero_bits,4184,0,full product scans versus modular root sets,10 complete prime lists from 163534868 positions
+window_zeros_simulated,4 supplied factorizations through 433 bits,zero_bits,12243648,0,polynomial values versus local labels,decoder only
+hankel_small,odd 3 through 1023,recoveries_per_function,1533,0,rounded gcd and divisor moments versus trial division,7474 moments per function with three rounding modes
+hankel_large,6 inputs through 65 bits,recoveries_per_function,12,0,simulated observations versus primary factors,284 moments per function with two rounding modes
+bilinear_counts,odd 3 through 101,convolutions,698,0,product and difference of squares counts versus direct gcd power sums,448 in the decoding range
+hankel_original,all 2 through 4095,unordered_pairs,274430,0,direct gcd moments and recovered prime valuations versus integer binomials,35122 moment scans and 34 raw divisor sums on small powers
+log_powers,517 inputs through 65 bits,factor_lists,1545,0,rounded abundancy ratios and integer logarithm versus full prime powers,8275 input powers and 4020 decimal logarithms
+abundance_bit,6 simulated inputs through 40 bits,decisions,118470,0,directed ratio intervals with supplied true power abundancy,226 powers and 6 recovered lists in each decoder
+ratio_powers,517 inputs through 65 bits,factor_lists,1545,0,rounded rational ratios versus full prime powers,35988 exact ratio comparisons
+sphere_direct,8 small shell instances,factor_lists,8,0,exact theta coefficients versus normalized divisor moments,6 satisfy sufficient error threshold and 2 recover outside it
+sphere_simulated,11 inputs with exponent 16,factor_lists,11,0,rounded divisor prediction using supplied factors versus recovered primes,large lattice coefficients were not enumerated
+binary_Q,odd 3..32767,factor_lists,16383,0,full primary blocks compared to simulated Q recovery,237509 threshold bits
+binary_L,odd 3..32767,factor_lists,16383,0,full primary blocks compared to simulated L recovery,5956020 threshold bits
+binary_direct,odd 3..1023,extra_counts,63146,0,scanned idempotent chains versus both primary products,also 3891 and 20652 distinct counts in Q and L decoders
+binary_gcds,odd 3..1023,ordered_pairs,42494,0,direct chains then recovered prime powers versus explicit binomial gcds,13188 positive
+lift_path,distinct odd semiprimes through 100000,inputs,18181,0,recorded prime residues versus count decoder,46211 tests with 647 weighted and 76 full root scans
+lift_certificates,64..161 bits,certificates,12,0,exact polynomial identities and norm tests,translated centers use reference factors
+gap_guarantee,distinct odd semiprimes through 100000,guaranteed_inputs,854,0,known factors versus direct search from product,1019 total splits and 17162 misses outside guarantee
+gap_large,64..2047 bits,constructed_inputs,11,0,direct search versus proven prime factors,shared unit residue
+gap_dense,124..1021 bits,constructed_inputs,7,0,direct search versus proven prime factors,dense shared binary endings
+gap_middle,57..121 bits,constructed_inputs,18,0,product only search versus known prime factors,74 lattice reductions and 18 saved certificates
+gap_roots,depth 1..16,residue_targets,131070,0,square buckets versus expanded residue families,87388 classes at the prescribed precisions
+block_carries,distinct odd semiprimes through 100000,inputs,18181,0,simulated carry pairs versus sum or difference and short residues,92159 short and 266329 full observations
+signed_recursive,11..17 bit census plus four equal-width slices,guaranteed_inputs,569,0,verified recursive pairs versus prime factors,1744 total hits out of 50752
+signed_direct,11..17 bit census plus four equal-width slices,centered_guaranteed,7449,0,product only gcd search versus prime factors,7459 hits including all 1744 recursive hits and 43293 misses
+signed_converse,distinct odd semiprimes through 4095,cutoffs,8802,0,all signed representatives versus all successful trials,12176 successful trials
+signed_chains,5 constructed chains,nonbase_inputs,15,0,recursive and direct search versus prime references,246..462 top lengths
+signed_prime_proofs,all chain dependencies,certified_primes_above_two,320,0,complete predecessor factors plus modular order checks,1110 certificate rows
+signed_decisions,successful direct records,ordered_pairs,3868208,0,reciprocal signatures versus doubling in prime bases,1249613 positive and 2618595 negative over 7474 records
+carry_lift,distinct odd semiprimes through 100000,inputs,18181,0,simulated one-bit answers versus both normalized residues,27433 short and 111146 long queries
+carry_direct,distinct odd semiprimes through 4095,odd_multipliers,84736,0,direct gcd prefixes versus product carries,798 full splits with 2974 adaptive queries
+carry_spectrum,powers of two through 8192,nonexceptional_ratios,8140,0,normalized numerical transform versus magnitude lower bound,full grid
+carry_spectrum_odd,powers of two through 16384,nonexceptional_ratios,16280,0,normalized numerical transform versus magnitude lower bound,odd grid
+prefix_order,odd composites through 1023,filtered_signs,57260,0,additive order enumeration versus single wave,33338 other ordinary two-prime signs checked
+prefix_order_noise,odd composites through 1023,grids,2514,0,Fourier list versus least prime residue,10191 deterministic flips
+prefix_weighted,21..45 bit constructed inputs,simulations,12,0,integer roots versus supplied factors,8 sufficient norm checks and 4 roots verified without that inequality
+prefix_local,odd primes through 31,product_pattern_pairs,1501316,0,exact maxima of dot products versus square and sign symmetries,compressed by reflection and global sign
+square_sieve,5 products with 7 branch choices,stages,137,0,modular square scans versus exact CRT decomposition,38 failures of extending the positive quotient bound to the full interval
+tree_orders,363 finite residue trees,steps,4719,0,greedy valuations versus direct candidate minima,energy bounds and monotonicity
+tree_polynomials,5 constructed products through 637 bits,rows,11,0,numerator conditions and translated norms and roots,8 strict norm certificates and 6 rows returning a divisor across all 5 inputs
+index_ranks,336 prime exponent and unit tuples,degree_checks,7708,0,finite field elimination versus predicted nullity,662 overlap with determinant index checks
+index_public,2..10,degree_checks,63,0,full congruence domain versus first failure formula,3233010 solution pairs before local projection
+index_flow,5 primes and exponents 0..7,small_instances,1640,0,scaled flow versus full count minimization,5 further large examples include one closed form comparison
+index_carries,2..63,ordered_pairs,1724,0,public determinant ratios versus base prime carries,4688 determinant valuations and 534 local dyadic comparisons and 668 positive pairs
+shift_squares,26 constructed inputs 33..258 bits,inputs,26,0,mode and product search versus certified prime divisors,1067 candidate tests
+shift_primes,recursive predecessors of 52 primes,certified_above_two,359,0,complete predecessor products and modular order witnesses,1259 certificate rows
+shift_decisions,26 shifted square inputs,ordered_pairs,479607,0,reciprocal signatures versus independent doubling in prime bases,155180 positive
+index_large_certificates,5 degrees from 128 through 1024 bits,unit_transfers,130,0,independent cost formula and all directed exchanges,24 occupancy counts and 20 zero cost ties
+row_census,odd squarefree composites through 500000,inputs,161102,0,quotient signatures versus independent base-prime carries,161092 full-row hits and 10 decoder failures with no small-prime removal
+row_sample,24 to 80 bits,draws,4096,0,recursive simulated rows versus generated factor lists,1727 squarefree composite residuals split in 2001 nodes with 2618871 simulated decisions and one repeated residual excluded
+lifted_census,odd input through 500000 with at least two distinct prime factors,inputs,208293,0,first qualifying row by quotient valuations versus base-prime carries,730 first witnesses above the first power and 142 needing a longer modulus
+lifted_products,ten prior failures,ordered_pairs,175,0,streamed modular binomials versus independent base-prime valuations,all ten factors recovered
+order_lattice,supplied exponent and input shifts,polynomials,23,0,recursive monic remainder tests and translated norms versus recorded coefficients,21 strict bounds and 22 hits on 11 products
+order_quadratic,12 constructed products,generators,120,0,local order checks and full or lowered power gcds,100 immediate splits and 20 splits after lowering with 590 subset products checked per local orientation
+profile_blocks,odd inputs through 500000 at ten cutoffs,input_cutoff_pairs,1253428,0,gcd refinement versus order lists and Euler signs,exponent from reference factors and 58045 untouched plus 93901 partial plus 1101482 finished
+period_powers,13 selected progression products,ordered_pairs,23881,0,quotient parity versus digit carry after proper period gcd,6052 yes and 13 full orbit checks using reference-selected subgroups
+period_classes,11 progression products at three character orders,kernels,330,0,coefficient gcd versus local character membership and exclusion,94 splits and 32 joint kernels with both characters nonzero at the target
+matrix_perturbations,12 constructed rows including 11 with matrix constraints,hasse_identities,94,0,integer shape and class sums plus modular derivatives and monic polynomial remainders,all 12 squared-center decisions changed in the relaxed model
+pair_bands,odd 3 through 99999,inputs,49999,0,weighted pair reconstruction versus trial factoring,1409419 enumerated measurements and 39904 band splits plus 487 lag splits plus 17 reversal cases and 9591 primes
+rational_models,denominators 2 to 127 and gaps 1 to 7,unit_product_classes,706654,0,covered residue products versus constant classification,9808 forms and 430 positive plus 3 negative classes
+rational_misses,constructed semiprimes through 120 bits,inputs,27,0,prime certificates and base-prime doubling versus sufficient condition,both entries covered the same one prime
+rational_bands,odd prime pairs with 101 through 10000 and ratio below two,input_gap_pairs,4024,0,signed interval calculation versus individual carries,286 positive decisions and 3738 unresolved
+rational_tight,overlapping subset with Rq below (R+1)p,input_gap_pairs,1697,0,signed interval calculation versus individual carries,259 positive and 94 negative decisions with 1344 unresolved
+consecutive_runs,positive odd integers below 200000,inputs,100000,0,run enumeration versus geometric divisor count,326339 runs and 75503 checks where the second middle-divisor bit suffices
+divisor_arcs,odd nonsquares with multiple distinct primes below 200000,odd_exponent_primes,194255,0,union of clipped projected integer intervals versus both target arcs,81770 inputs including 6285 with even proper lower count
+consecutive_prefix,25 inputs with all proper cutoffs,cutoffs,6302,0,endpoint extraction and halving versus enumerated divisor prefixes,12604 bits supplied using known divisors
+consecutive_first,14 products through twice their least prime,cutoffs,3242,0,deterministic endpoint correction versus proper divisor prefix,6484 bits with 57 changed answers
+divisor_hull,16 inputs with 2 through 12 factors,windows,183624,0,two enumerated run counts versus true divisor layer and log bounds,186 refinements and 16 actual primes recovered with multiplicity allowed
+paired_cubic,"a=9..21 and selected t",parameter and prime pairs,27291,0,base-prime doubling and cubic split,443 agreements and 5704 total splits
+paired_primes,"constructed with a=60..120",prime pairs,25,0,recursive prime certificates and exact quotients,16 splits and nine valid negative decisions without a split
+paired_outside,"factor bounds removed",counterexamples,11,0,true quotient bits compared with absence of an eligible sum,all eleven refute the relaxed statement
+carry_curve,"v=4..32 selected scales",short certificates,10,0,integer norm congruence and elimination checks,eight constructed integer pairs and two certified prime pairs
+opposite_ends,"K=2..5",eligible decisions,2783,0,base-prime doubling,count promise enforced and 93 positive cases outside
+grid_classification,"a=9..21",matches,27291,0,exact cubic compared to grid rule,21483 distance misses and 104 additional misses
+grid_holdout,"a=22..32",matches,5280,0,actual cubic searches at three scales,441 then 783 then 1417 splits
+scaled_thirds,"selected mode 2 failures",direct splits,9,0,scaled cubic and prime labels,constructed thirds
+scaled_controls,"odd scales through 15",initial misses,4839,0,scaled verification by division,81 further splits and 4758 remaining
+private_triples,"m=8..14",nonisolating triples,406,0,bitset intersection and decoder with primality checks,includes 235 at fourteen bits
+private_holdout,"m=15",nonisolating triples,501,0,bitset intersection and decoder with primality checks,399 full decoder misses and two needing four edits
+loss_deficit,"2 through 4095",ordered queries,503804,0,explicit active sets versus base-prime doubling,250324 unit deficits and 105822 larger
+loss_pair,"2 through 63",ordered queries,1724,0,701632 individual label products versus base-prime doubling,no hardware or large-state simulation
+tuned_product,"k=2 r=12",constructed products,16,0,integer certificates and exact roots,one outside the simpler bound and all inside the effective inequalities
+tuned_prime,"k=2 r=12",semiprimes,5,0,recursive primality certificates and integer checks,selected near the tuned grid
+gram_recovery,"907 nonisolating triples and 17 odd prime products",simulated recoveries,924,0,required exponent divisibility and verified gcd,known labels used to simulate Gram entries
+loss_control,"odd 3 through 127",signed patterns,27993,0,local overlaps versus independent carry counts,invalid labels grouped
+gram_control,"odd squarefree 3 through 127",ordered Gram entries,1962,0,25460 finite differences from direct small coefficients versus carry counts,indices at most seven
+loss_prefix,"odd composite below 65536",reconstructed multisets,26226,0,threshold multiset and factor validation,300 inputs used three losses
+signed_readout,"odd composites below 65536 plus triples and prime products",verified factorizations,27139,0,reference factors and signature decoding,1854022 existence queries simulated
+mixed_span,"odd mixed below 50000 plus exponent families",input and cutoff pairs,9635,0,exact rational membership of every target vector,includes rank deficient matrices
+mixed_graph,"nine mixed inputs up to 140 bits",exponent reconstructions,9,0,denominator divisibility and proper gcd,public column choice and simulated matrix entries
+blind_public,"63 to 2400 bits",synthetic products,23,0,public powers and pairwise coprimality plus generator commitments,probable primes plus RSA round trip
+blind_splits,"four public groups",verified splits,12,0,prior SHA-256 and multiplication,ten structured and two small random by separate additional search
+blind_relation,"six constructed products",zero residual row splits,6,0,coordinates and exact discriminant,three larger combined carries
+blind_decisions,"equal-width groups A and B",declared bits,39,0,independent carry checks,318 abstentions among 357 queries
+blind_unfiltered,"eleven remaining random products",scale trials,66,0,checked candidate factors,no additional splits
+gap_cost,"23 prior public products",classifications at half width,23,0,independent aggregate labels plus twelve directly recomputed,selected after observing the structured results
+tangent_small,"112 newly constructed products",numerical recovery trials,112,15,verified splits by individual and prefix and translated span tests,15 misses and zero erroneous splits
+tangent_bound,"five inputs at ell=208+33t",threshold cases,5,0,product checks and exact Jacobian rank,all five recovered by the first row
+grid_open,"68 constructed products selected for the phase",split trials,68,22,21 first pass plus 25 additional verified factors,22 numerical misses and four covered by the full bounds
+grid_displaced,"odd U with center at least U/4 off grid",split trials,26,8,18 verified splits,one input inside full guarantee
+grid_singular,"six singular points",elimination tests,6,0,degree five conditions on factor sums,all individual row checks missed
+grid_critical,"the same six singular examples",two equation tests with multipliers,6,0,unique integer root of each cubic,positive dimensional before adding derivative conditions
+width_public,"11 hidden A products with equal-width promise",queries,3499392,2616970,interval test with last row shortcut,failures are abstentions and answers were not independently unblinded
+width_census,"all equal widths 3 through 11",definite answers,1214463,0,prime-base carries,1811271 abstentions outside count
+width_binomial,"all equal widths 3 through 7",carry comparisons,9807,0,explicit integer binomials,includes abstentions
+width_bits,"all equal widths 3 through 13",products,153159,5076,any two bits compared to initial interval rule,failures count inputs with some additional certificate
+odd_endpoints,"203 continuous interval configurations",boundary and interior comparisons,48983,0,open interval product enumeration,includes noninteger inputs
+odd_bits,"all equal widths 3 through 13",products,153159,2855,any two bits compared to exact continuous rule,failures count inputs with some additional certificate and zero wrong answers
+odd_prefix,"all equal widths 3 through 13",products,153159,40632,any two bits versus two leading digits after length,failures count inputs with some additional certificate
+odd_public,"11 hidden A products with equal-width promise",queries,3499392,2616970,exact continuous decision,failures are abstentions and counts match first test
+blocks_cubics,"20 constructed systems through 1536 bits",systems,20,2,exact gcd at resultant solutions,both misses outside cubic bound
+blocks_curves,"six parabolas and six product curves",conics,12,0,exact gcd after kernel compression or projection,controlled shared curve stage
+blocks_quartics,"14 systems through 1536 bits",systems,14,0,exact lattice identity and verified gcd at resultant solution,twelve outside the older cubic bound
+width_windows,"all equal widths 8 through 12 outside three windows",added answers,51509,0,prime-base carries,endpoint-only decisions with window membership by known factors
+cofactor_screen,"all equal widths 4 through 10 and at most four surviving candidates",mixed queries,9023,0,divisibility versus independent prime-base carries,enumerated tiny lists within 436152 mixed queries
+cofactor_tiles,"24 generated inputs at widths 8 through 64",candidate occurrences,16039,0,exact rational projection bounds,occupied tiles only and sampling with replacement above width 11
+phase_control,"17118 accepted intervals with one-integer cutoff",intervals with an integer witness,4307,0,integer phase test,small-coordinate recursion only
+phase_branches,"same 17118 accepted intervals with 24-integer cutoff",intervals with an integer witness,4307,0,integer phase test,6942 complete-cell stops verified by explicit intersections
+cofactor_dense,"all equal widths 6 through 13 in the dense band",products,6969,0,first-level parity versus factor and sum thresholds,six opposite-answer pairs differing only in the second lowest bit
+projected_boxes,"22 systems outside the previous quartic bound",systems,22,0,first two cubic row intersections with exact gcd,constructed affine forms
+projected_curves,"four smooth and four singular cubics",curves,8,0,exact lifted row and verified divisor,forced curve at degree six and multiplicity one
+projected_screen,"all equal widths 4 through 11 between first two limits",added mixed queries,5549,0,cofactor divisibility versus prime-base carries,bare count thresholds without polynomial padding
+threshold_blocks,"dense comparison with two-block structure",constructed products,28,0,first pair of cubic rows with verified gcd,threshold and spacing computed from input
+threshold_control,"dense comparison without two-block design",control products,14,14,first pair of cubic rows,all failures were abstentions
+double_curve,"three smooth cubics and three singular cubics and three quartics",curves,9,0,exact projected lattice and verified divisor,degree seven and multiplicity two
+quintic_boxes,"ten affine systems through 2048 bits",systems,10,0,first two quintic rows and verified gcd,constructed instances outside note 152 bound
+curve_budgets,"all curve branches in note 153",rational comparisons of paired inequalities,12,0,independent exact exponent and constant arithmetic,checks proof arithmetic only
+curve_powers,"eight composites including prime powers",polynomial pairs,19200,0,integer coefficient convolution,initial orders zero and one
+powered_screen,"all equal widths 4 through 11 between second and third limits",added mixed queries,5725,0,cofactor divisibility versus prime-base carries,same input census as projected_screen
+line_directions,"forced sextics at order two",curves,12,0,coprime matrix derivative and verified gcd,ordinary first partial failed the norm test on all twelve
+line_symmetry,"degrees three through seven",controls,15,0,constant derivative coprime after eigenvalue subtraction,algebra only
+line_seventh,"degree seven at order two through 1280 bits",systems,8,0,two ordinary rows and verified divisor,constructed systems beyond previous bare count exponent
+line_budgets,"degree two through seven",leading margins,20,0,exact rational calculations,including two zero margins
+line_padding,"arbitrary modular lines",polynomial comparisons,20,0,independent monomial counts and finite differences,cost at the seven forty-eighths exponent
+line_screen,"widths four through eleven",added mixed queries,5344,0,cofactor divisibility versus prime-base carries,bare count thresholds
+slope_identity,"eleven odd composite moduli",coefficient tuples,25380,0,cleared polynomial identity and height checks,71 exact zeros
+slope_padding,"arbitrary lines with a separate smooth cubic requirement",polynomial comparisons,37,0,independent monomial counts and finite differences,conditional smooth cubic row
+kernel_padding,"small integer line at degrees two through ten",polynomial comparisons,35,0,independent monomial counts and finite differences,cost at one sixth
+kernel_cubics,"twelve smooth cubics with a known point",curves,12,0,exact plane determinant and divisibility and norms,all derivatives exceeded the shortcut norm bound
+kernel_screen,"widths four through eleven",added mixed queries,9271,0,cofactor divisibility versus prime-base carries,bare count thresholds
+line_volume,"180 generated polynomials plus 15 powers of a linear factor",Gram determinants,195,0,exact integer determinant and Mahler coefficient bound,11 controls fail the stronger conjecture without correction
+kernel_tenth,"ten constructed affine systems through 384 bits",systems,10,0,first two rows and exact verified divisor,one pair met both sufficient norm tests without subdivision
+period_pairs,"two individual characters and all combinations at eleven indices",power tests,2266,0,small-prime membership by direct character values,124 splits including 92 paired hits after both single misses
+period_high,"prime indices 131 and 137 and 149",targeted trials,18,0,known-residue scalar versus alternative scalar,nine splits and nine control misses
+period_dense,"six widths and both sides farther than fourth-root distance",constructed products,12,0,coefficient gcd and independent carries,designed patterns through order eleven
+period_near,"six widths and both sides of the threshold",constructed products,12,0,coefficient gcd and independent carries,separate initial near-threshold sample
+period_labels,"1600 label primes against 1600 elements",evaluations,2560000,0,independent modular inverses and power checks,only diagonal zeros
+period_certified,"ten widths and two signs",constructed products,20,0,finite lower bound and direct cyclic power replay,small public power from a structured input family
+period_controls,"three negative arms at twenty points",negative controls,60,0,direct cyclic powers versus period computation,zero proper splits on first test
+period_primes,"five input tables",tables,5,0,recursive prime factorization certificates,cumulative count includes recursive dependencies
+period_excess,"two primes at each of 55 products and 14 orders",order excesses,1540,0,gcd and product divisibility,121 values exceed one
+period_faults,"five products with intentionally ambiguous unshifted tests",planted false passes,11,0,first successful shift by direct cyclic calculation,eleven false passes repaired at shifts one to three
+period_single,"one simple period at conductor 263 with two exponents",powers,40,0,real trace basis and independent carries,twenty distinct products each used twice with 40 verified proper divisors
+period_orbits,"four composite indices with two or three Frobenius orbits",powers,8,0,real trace basis and independent carries,eight successful divisions and four independent finite field rank checks
+scalar_inputs,"progression products with t dividing lcm of 1 through 256",inputs,12,0,certified reference primes and original base-2 control,twelve products under the short residue theorem with the base-2 control already successful
+scalar_readings,"orders 2 3 5 7 on seven conductors",power tests,526,0,direct character values and independent minimal polynomials,168 whole gcds and 358 unit gcds with zero proper splits
+scalar_roots,"shared parameter of order 210 on twelve inputs",reconstructions,12,0,direct division and two modular Taylor certificates per lattice hit,six direct recoveries and six dimension-eight polynomial certificates
+scalar_decisions,"all ordered pairs for the twelve products",queries,162540,0,base-prime carries at both reference primes,50678 divisible and 111862 nondivisible products
+odd_cubics,"nine auxiliary equations linear in x and cubic in the divisor",projected rows,9,0,independent membership and polynomial substitution checks,seven recoveries with strict bounds and two recorded misses
+quartic_margins,"degrees 2 through 10 and orders 0 through min of 3 and degree",comparisons,35,0,exact projected volumes and leading margins,two critical rows with replacement height cutoffs
+quartic_poles,"five partitions of four and two marked lines",fibers,10,0,three chart smoothness tests and lexicographic fiber with derivative,ten singleton unramified fibers for the constructed cases
+square_probes,"sixteen constructed progressions of 149 through 277 bits",recoveries,16,0,continued fractions and integer square root with cubic bisection,base two already splits every case
+square_scan,"3 through 1023 with 2 through P+1 and d through 32",eligible pairs,137337,0,integer square root and direct recovery,523773 total integer pairs
+shifted_measurements,"composite divisors of twelve products of 165 through 316 bits",certificates,12,0,independent modular Taylor checks and exact norm and zero,qualifying scale and public parameters on each constructed case
+shifted_census,"distinct equal-width prime pairs of 6 through 12 bits",pairs,45731,0,nearest positive multiple and independent small multiplier scan,519 exact certificates in either orientation
+joint_cells,"seven widths times seven moduli from 2 to 15",boxes,49,0,histogram by factor and ceiling division by strip,optimal coarse local and joint counts for integer pairs
+order_probes,"six progressions at 144 to 201 bits with 66 conductors",powers,196,0,period polynomials and orbit multiplication plus prime orders,111 identity and 85 nonidentity readings with zero proper gcds
+order_roots,"six dimension-12 joint searches",polynomials,6,0,modular Taylor tests at every residue and exact integer zero,all six recovered with positive norm margins and ordinary base two split all six
+order_controls,"66 individual conductors and six pruned systems",runs,72,0,leading score and selected row evaluated separately,no exact hits at the designated factor
+order_moments,"eight order lists and two state sets and four moment orders",moments,64,0,ordered tuple recurrence and uniform enumeration,common guess attained the bound in every row
+order_covers,"sixteen experiments with 32 moment lower bounds each",conditional searches,16,0,divisor averages and exact histograms,all 512 lower bounds respected by the corresponding constructions
+effective_powers,"40 pairs over prime and prime-square conductors",gcd evaluations,287,0,long division and certified local least multipliers,"32 initially masked pairs split on exponent descent and eight on the full test"
+effective_controls,"2047 and 47081",integers,2,0,base-two descent with exact integer gcds,"equal prime orders and a repeated-prime split"
+two_sided_roots,"eight constructed products from 164 to 331 bits",polynomials,8,0,Taylor divisibility and exact strict norm bound with recursive Lucas primality,"given g for recovery and separate base-two descent control"
+calibrated_layers,"82 levels over 18 pairs with both calibrations at each prime",local gcd decisions,328,0,direct cyclic convolution after Frobenius sign check,"two selected pairs had different final decisions without splitting on the ladder"
+quadratic_shifts,"eight constructed products from 164 to 331 bits",polynomials,8,0,expansions at both quadratic roots and two linear tests with recursive Lucas primality,"given g and J for recovery and both roots used on each row"
+joint_denominators,"odd composites through 200000",inputs,82016,0,local base-two orders and prime-power lifting versus direct descent,"all 210613 prime incidences included in the gcd calculation"
+one_sided_score,"shifted s supported through 13 and no logarithmic slack",qualifying prime incidences,4751,0,integer score inequality and exact second gcd,"2320 incidences with composite cofactor including 637 with t outside the cutoff"
+ratio_recovery,"two seeded profiles and 374 to 728 bits",input-only recoveries,12,0,convergent regeneration and exact Taylor conditions and norm certificates,"all 24 shifted quotients retained a prime above the input bit length squared"
+ratio_controls,"twelve denominator and twelve numerator controls",single-reading reductions,24,0,exact evaluation at target and signed score comparison,"no hit at the tested dimensions and radii"
+product_squares,"three profiles of four products each from 112 to 493 bits",input-only recoveries,12,0,integer sums and cubic equations and linear lattice certificates,"four direct scans and four cubic recoveries and four lattice recoveries"
+perturbed_products,"four products from 304 to 605 bits",lattice certificates,8,0,independent linear Taylor expansions and strict norm checks,"two stages per input with direct modular sums also recovering all four"
+rational_lists,"integers 2 through 512 with tolerances 1,3,8",fraction sets,1533,0,reduced planar lattice against direct denominator enumeration,"3793 and 11478 and 31053 reduced fractions counted with their instances"
+tangent_ties,"three trace primes and nine composite inputs",ordinary zero ties,9,0,PARI point orders and derivative gcd,"both orders equal p in each case"
+tangent_lifts,"five discriminants six primes each and powers one through four",slot probes,1680,0,trace and Legendre and exact prime power divisibility,"1260 repeated-prime evaluations with strong valuation check on the good slot"
+tangent_eigenpoints,"30 local extension fields with auxiliary torsion 5 or 17 or 41",nonsquare witnesses,30,0,scalar multiplication and Frobenius and Euler criterion,"local fields constructed with known prime for this test"
+tangent_mixed,"p=1213 N=1473795",conjugate pairs,1,0,point addition and squared first-order readings,"distinct mixed points agree with base point and anti-rational summand maps to zero"
+trace_groups,"auxiliary primes 5 through 61",cyclic subgroups,1732,0,exhaustive signed trace-one line intersection,"all multiplicative Sidon bounds"
+trace_orbits,"204 distinct-eigenvalue cases with three moving-orbit assignments each",rank decodings,612,0,group action and residue containment,"12 repeated-eigenvalue cases checked separately; no global algebra implementation"
+three_poles,"three modulus pairs and two degrees through five",lattice determinants,1200,0,exact integer matrices,"24300 normalized generator checks also passed"
+ball_multiplicity,"five primes and all degrees through 35",local minimum comparisons,6300,0,two progressions and exact factorial valuations,"tests polynomial ball bound separately from allowed residues"
+operator_moments,"six order triples both state sets five matrix assignments five powers",rational trace comparisons,300,0,ordered matrix powers and common scalar guesses,"also reproduced the unbalanced rank counterexample"
+cubic_ties,"six constructed products from 76 to 321 bits",public recoveries,6,0,modular cubic norm gcd and independent trace-based generation,"all 60 scalar probes tied for both gcds; first norm split four and second split six"
+width_controls,"five ordinary synthetic products at 258 to 1024 bits",fixed elliptic probe inputs,5,5,proper gcd check,"all five were misses; separate standard baseline on smallest two"
+width_standard,"two ordinary synthetic products at 258 and 268 bits",PARI factorint flag 14,2,0,product and primality checks,"separate conventional calculation"
+width_special,"one special prime of 257 or 320 or 512 bits",scalar splits,3,0,product and primality checks,"second prime from independent unconditioned stream"
+width_cubic,"two special primes each of 257 or 321 or 513 bits",cubic splits,3,0,product and primality checks,"selected for ten scalar ties and cubic congruences"
+cm_directions,"four split primes and six auxiliary prime pairs",local kernel tests,168,0,direct local elliptic eigenvalues,"38 yes and 130 no using three translates; five forms had colliding unshifted labels"
+plane_incidence,"2140 groups on ten primes",curve and group pairs,12840,0,exact ratio counts,"8560 non-binomial cases plus 4280 binomial controls"
+plane_recovery,"four progression products supplied with cyclic groups",lattice and fresh-prime recoveries,4,0,all first-block evaluations with strict norm and integer test,"groups generated with known primes; stronger readings than general theorem guarantees"
+inert_controls,"41500 primes between 163 and 500000",all-inert progression products,70,0,first small-base gcd test,"512 sign vectors observed; 60 split at 2 and 10 at 3 on the selected cofactors"
+local_support,"4095 inputs and six exponent rules",support and multiplicity comparisons,24570,0,reference prime power formula,"8310 empty and 2170 partial and 14090 full supports including oracle controls"
+return_grid,"15 selected products",grid positions checked against simultaneous bound,24688,0,exact local orders by stripping,"28 exceptional positions within bound and 26 missed target multiples in 55904 supplied checks"
+polynomial_misses,"eleven saved products at 258 through 1025 bits",certified misses,11,0,base two modular power gcd,"all gcds were one and no prime was reached by this exponent"
+higher_plus,"positive shifts at powers 1 and 2 and 8",cyclotomic splits,12,0,independent polynomial reduction and PARI prime proofs,"selected exponent N+1 and known construction"
+pairwise_halving,"binary right ranks 1 through 4",spanning bases,84199,0,closure under binary sums,"1877 missed by individual tests and none missed with pairs"
+sparse_returns,"unshifted and shifted targets",simulated affine score tables,3,0,exact rational variance bounds,"known hits used to simulate answers with deterministic errors"
+cyclotomic_growth,"indices 3 through 60 at seventeen selected values",selected products,17,0,proper gcd and known prime pair,"construction ensures a cyclotomic divisor of N+1 and rules out lower indices"
+cyclotomic_controls,"five ordinary U products of 258 through 1024 bits",attempted splits,85,85,same seventeen first-generator probes,"all gcds one for this short probe set"
+kernel_decoder,"four multiblock and five ordinary examples",reconstructions,9,0,known maximal prime powers,"1719949 supplied answers across 534 fields including a 1024 bit product"
+gap_periods,"six pairs from four known primes",local gap decisions,6,0,exact periods by stripping and independent sign class,"global replacement fails on all four mixed examples"
+external_reference,"one linked progression and one quadratic reference",lattice recoveries,2,0,rational roots and strict norm checks,"related products generated with known data and quadratic coefficient explicitly supplied"
+reference_bias,"two through five prime-power rows at order seven",coefficient vectors,19600,0,conditional count by finite Fourier inversion,"four bases selected with known rows and public correlation only"
+direction_contrast,"five systems of two through six rows",candidate directions,82575,0,known rows compared with thresholded directions,"injected responses and known anchors in 65 frames with 3730649 observations and 64314 positive false scores before thresholding"
+affine_mass,"six earlier products with order 23 and degree 47",full modular sums,6,0,reference hit product and local polynomial degrees,"public polynomial construction and enumeration, log error below 0.1 bit"
+affine_periods,"six earlier products",global period ranges,6,0,local degree lists and rational product bounds,"known primes used for period audit only, all four previous mixed failures corrected"
+interval_masses,"14 products through 49 bits and 31 directions each",exact mass and contrast comparisons,434,0,independent maximal prime powers,"six consecutive windows and public products without reference factors supplied"
+linear_masses,"same 14 products",comparisons after matching lengths,434,0,direct mass digests and reference power lists,"scalar product comparator can itself split the modulus"
+short_masses,"quadratic bit-length budget on 14 products",certification attempts,14,4,primality of residual or empty residual,"ten certified and four unresolved without issuing guesses"
+power_probes,"five ordinary products from 258 through 1024 bits",individual norm hits attempted,59520,59520,1920 block gcds all one,"targets present in every full reference profile, no proposed probe detected them"
+period_coefficients,"31 degree five period polynomials",independent finite field coefficient reconstructions,31,0,direct product of linear factors over check fields,"79 field checks with a CRT bound beyond the full coefficient range"
+period_roots,"300 primes below 2000 excluding the three conductors",root existence decisions,9300,0,all residue values against log kernels,"1825 positive checks with no reference to the interval product calculation"
+unitary_moments,"14 public products with 31 queries each",directional products,434,0,reference prime powers and earlier profile digests,"522 ordered triples, enumeration through square roots"
+log_blocks,"14 widths from 2 to 1024",odd arguments,4454,0,bit lifting and expanded logarithm,"82854 explicit terms only at widths through 64"
+mixed_floor_parities,"11 tables at prime and two-prime conductors",hit decisions,23,0,independent prime labels,"912 scanned floor readings, eight positive decisions"
+unitary_parity,"same 14 public products",directional products,434,0,earlier profile digests and reference prime powers,"254 unordered triples and 472 auxiliary tables"
+unitary_census,"odd 3 through 32767 coprime to 11 times 31 times 41",inputs,14061,0,reference products in all 125 labels,"170 of 209519 auxiliary tables rejected for collisions"
+avoidance_grid,"eight small inputs",directional products,248,0,independent local products,"589 positive-index counts, 72 queries had a collision"
+avoidance_shifts,"eight inputs without sufficient trial-division threshold",shift certification attempts,248,36,resultant coprimality and local counts,"653 counts on 212 certified directions, 36 abstentions"
+avoidance_loss,"six selected examples with a lost prime in first count",gcd reconstructions,6,0,successive removal versus derivative and common gcd,"each first density lost at least one hit"
+period_parity,"16 products, 31 directions",hit decisions,496,0,independent prime labels,"83 false negatives before correction, 108 discriminant hits and 87 additional parity hits"
+fixed_discriminants,"five U products under 31 fixed probes",proper splits attempted,155,155,gcd with public discriminants,"all probes smaller than every hidden prime, no long sums evaluated"
+square_gcd_parity,"odd 3 to 4095",inputs,2047,0,parity of reference multiplicity sum,"2096128 positions, 1067 odd outcomes"
+aligned_masses,"14 prior inputs and 31 normalized directions",mass comparisons,434,0,independent prime labels and prior profiles,"7696 giant points, six mixed rows"
+aligned_large,"four structured and six deterministic two-prime inputs",mass comparisons,310,0,prime-base labels after public evaluation,"up to 72 bits, 440746 giant points"
+lifted_positions,"28 constructed position tests",position entries,114,0,independent local power test,"six tests included repeated positions at a local prime, 28 lattice rounds"
+period_digits,"375 composites and up to four bases",radix digits,59552,0,independent local orders,"2536 binary or ternary streams, 2247 had a disagreement, 272 direct scans"
+period_shifts,"seven constructed pairs with local exponents",target decisions,3226,0,planted local positions,"442 equal, 2784 split, 11009 window calls, five direct scans"
+period_splits,"21 selected composite inputs",first splits,21,0,divisibility and properness,"270 full-count queries using explicit cycles"
+period_full,"full sums for 85 and 79523",count comparisons,5,0,cycle evaluation,"two complete calculations for 79523 contain a total of 477138 terms"
+gaussian_digits,"3030 odd composites with at least two prime factors",central zero comparisons,10491,0,prime orders and carry test,"9368 bases, 5885 preliminary identity results, 3373 carry splits, 110 common orders"
+gaussian_controls,"12 specified base and modulus pairs",local order checks,12,0,reference prime orders,"includes prime powers and common orders, product length through 2048"
+first_return,"3030 original census moduli",support positions,10491,0,full coefficient doubling,"9368 base cases, 3161 partial first intervals, 322 complete, 45 shared blocks"
+first_return_large,"24 previous controls and six gap-four cases",transcripts,30,0,local orders,"largest input 73 bits, latest differing index 69, support only"
+regularized_raw,"same input and base list as gaussian_digits",coefficient residues,10491,0,full coefficient doubling,"382 after first occupied interval, five original digests reproduced"
+regularized_lifts,"24 constructed prime power products",component coefficients,412,0,complete polynomial doubling,"228 full-length tests, 108 nonzero lifts on odd quotients, largest input 172 bits"
+alternating_masses,"nine recurring and two additional controls",directional masses,341,0,prime labels,"148 endpoint states from 9336144 index visits, 149 proper masses"
+majority_crossing,"3030 odd inputs through 8191 including 737 with repeated primes",endpoint states,12780446,0,prime power square waves,"3030 proper splits, 29729 bisection queries, simple halving missed 10 inputs"
+coarse_frequencies,"four direct scans and six simulated inputs",directional masses,310,0,prime labels,"176 grids, 41 incorrect local sets, signed amplitude and restart"
+power_frequencies,"four direct scans and six simulated inputs",directional masses,310,0,prime labels,"148 grids, 48 incorrect local sets, unsigned binary mask and rational correction"
+independent_units,"11 input and degree configurations, degrees 2,4,8",common polynomials,82,0,both exact remainders and finite field factorizations,"independent unit directions only, no nonzero ideal valuation"
+valuation_search,"24 recurring controls, cap min(503,b^2)",split attempts,24,10,verified modular powers and proper gcds,"14 successes, ten inputs with no target at final bound"
+valuation_certificates,"three certificates over 79523 and 4912686799",signed integer weights,212,0,exact rational and algebraic row sums,"base two gives no split on 79523 despite a verified relation"
+square_kernel,"24 recurring controls",directional masses,744,0,previous mass digests and prime power blocks,"142046 distinct rows, 1518 independent square dependencies"
+square_kernel_stress,"nine fresh pairs of 32 through 64 bit primes",complete partitions,9,7,generated prime powers and independent ranks,"fixed 12 intervals per pair, first two succeeded, seven zero kernels"
+square_kernel_ranks,"33 final grids",matrix dimensions,33,0,independent signed prime parity elimination,"1172186 distinct values checked after the searches"
+private_marks,"22 inputs over 25 bits",primitive marks per family,145844,0,large prime support test,"34 real and 3560 imaginary marks escaped the exclusion, no claim that these suffice"
+convergent_search,"18 scheduled runs over nine previous stress inputs",input partitions,18,5,generated primes and mass digests,"six of nine on the initial schedule, all nine across schedules through 127 bits"
+convergent_witnesses,"16 first dependencies and 13 first splits",direct witnesses,29,0,independent integer recurrence and gcd,"step and multiplier lists, repeated schedules included"
+convergent_identities,"first dependency of each nonempty kernel",triples,16,0,both integer coefficients,"all force one common sign, repeated triples included"
+external_character,"two reference primes per stress input",basis character predictions,8078,0,"actual gcd and independent orientation audit","1888 negative predictions, 3496 actual splits, four empty kernels"
+reference_matrix,"two reference sets on ten small composites",projected labels,10262,0,actual gcd labels,"7883 raw errors before correction, 13 of 20 runs completely separated by independent labels"
+reference_nullspace,"eight extra zero-label combinations per reference set and input",partitions,20,3,generated prime powers,"11 of 160 extra gcds proper, joint refinement recovered all 310 distinct masses"
+reference_uniformity,"15 odd inputs, all 31301 proposals",distributions,15,0,local Legendre symbols from known prime powers,"6874 accepted, exact equality of counts per admissible pattern"
+composite_references,"five Jacobi references per input",basis signatures,11404,0,actual gcd signatures,"6026 errors before correction, 4580 nonzero predictions, 4721 splits, nine complete partitions"
+detached_references,"eleven recorded single-field witnesses",individual labels,55,0,stored gcd characters,"six mixed decompositions, one required saturation"
+detached_controls,"1645 constructed identities, eight seeds each",individual labels,13160,0,known integer gcd,"195 mixed decompositions and 26 requiring saturation, constructed tests only"
+saturation_box,"1485 prime pairs in two quadratic fields",input partitions,2970,1309,known construction primes and separate norm rank audit,"two imaginary gains, no real gain, fixed short lists"
+rational_targets,"756 pairs, twelve odd split primes",accessible coordinate queries,9023,0,modular square or proper gcd,"6121 splits and 2902 square roots, 4849 local nonsquares all forced a split"
+rational_targets_wide,"104 width trials with 103 distinct products",input partitions by coordinate,104,91,known prime pairs,"156 accessible directions, no admissible smooth rows from prime width 17"
+saturation_prefix,"104 width trials and nine older stress cases",real search partitions,113,5,known primes and mass checks,"eight earlier split steps, no extra completed partition"
+saturation_disjoint,"104 distinct products disjoint from both earlier sets",directional masses,3224,0,known prime pairs,"103 ordinary real successes, five earlier via halves, one imaginary recovery"
+saturation_multiple,"286 three through five prime products",partitions,286,103,known primes and Hermite recalculation,"180 initially complete, 183 after halving, rank bound holds throughout"
+saturation_chain,"constructed examples at depths zero through twelve then 16 20 24 32",first useful pass,17,0,exact depth and independent Hermite recalculation,"fixed known product 15, depth check only"
+class_filter,"104 distinct products and three stress products, four seeds and two methods",seed root or split queries,856,8,PARI powers and modular checks,"all eight failures on 111-bit product, 571 split digests agree with earlier masses"
+class_unfiltered,"104 distinct products, first odd seed and two schedules",seed root or split queries,208,132,PARI powers and modular checks,"34 adaptive and 42 fixed dependencies, all useful"
+class_reuse,"104 products and three stress products, two generic and two learned exponents where available",splitting runs,426,173,PARI terminal classes and earlier mass digests,"both learned methods split all 104, no learned exponent on 111-bit case"
+class_strides,"one known 111-bit product, five strides and two budgets",useful relations,10,5,PARI powers and earlier masses,"no hit at 8b squared, all five split at 9b squared"
+class_certificate,"first stride at 110889 rows",signed terms,737,0,explicit signed prime valuations and modular ranks,"one order certificate, 965 to 966 augmented rank at original step 102469"
+class_residual,"104 products plus three stress products, two bounds",seed root or split queries,214,77,PARI powers and modular checks,"eight misses among 104 at larger bound, larger bound handled all three stress inputs"
+class_reference,"nine stress products and twelve auxiliary primes",seed root or split queries,108,90,Jacobi normalization and modular checks,"13 splits and five roots including three after a raw auxiliary return"
+class_reference_small,"1453 odd nonsquare composites below 4096, up to three references",seed root or split queries,4298,0,construction factors and modular checks,"3916 final splits and 382 roots, 113 roots also passed a proper intermediate gcd"
+pooled_leading,"90 failed order tables over nine earlier stress inputs",input partitions,9,2,congruences of squares and earlier mass digests,"1866946 table positions, no parity relation at 120 and 127 bits"
+pooled_companions,"same two largest stress inputs, two or three values per form",input and point-count cases,3,1,congruences of squares and earlier mass digests,"120 bits succeeded at two values, 127 at three"
+pooled_ranks,"five largest inputs with the first successful point sets",basis sign comparisons,9804,0,actual prime valuations and local characters,"4900 splits, minimum numbers of contributing tables 2 4 9 7 10"
+pooled_certificates,"all nine existing stress inputs",directional masses,279,0,independent earlier continued fraction results,"same controls, different witnesses"
+pooled_terms,"nine saved split witnesses",individual square congruences,3880,0,modular arithmetic and exact square products,"selected tables minimized in number, terms not minimized"
+pooled_public,"same nine inputs, no use of known factors to find the supports",support minima,9,0,one-table witnesses or independent local audit,"character test optional, public root comparison complete"
+norm_two_cycles,"constructed pairs on 65, cycle sizes three through ten and 12 16 24 32 64 128",predicted kernels and outcomes,28,0,PARI powers and full incidence kernel,"14 twisted and 14 untwisted controls"
+norm_two_syndromes,"4664 binary syndrome instances compiled to norm-two powers",subset membership comparisons,112384,0,direct binary syndrome equation,"7244 productive subsets, constructed lists on the fixed modulus 65"
+quartic_carry,"104-bit product, modular root of minus one from 205 convergents",basis sign comparisons,2572,0,proper gcd and local fourth powers,"1277 splits correctly detected, no Jacobi signal, subset of pooled ranks"
+pooled_fresh_three,"three fresh products, fixed three values per form",input partitions,3,2,known construction primes and verified masses,"120-bit success, 128-bit sign failure and 136-bit empty kernel"
+pooled_fresh_four,"two misses of the three-value test, follow-up with fourth point",input partitions,2,1,known construction primes and verified masses,"128-bit recovered, 136-bit empty kernel"
+square_span_capacity,"all 29212 subspaces on seven primes, four cutoffs",capacity comparisons,116848,0,prime support enumeration,"coordinate compression and extremal formula checked together"
+form_gcd_check,"17784 reduced forms at 831 discriminants, six points",pairs of values,266760,0,discriminant identity and class counts,"50352 nontrivial common reductions, 167 distinct-solution comparisons"
+pooled_concentrated,"one 136-bit product, single discriminant at one through three points",input and point-count cases,3,2,known construction primes and verified masses,"three-point run resolved, adaptive schedule choice"
+pooled_fresh_terms,"three successful schedules at 120 128 and 136 bits",individual square congruences,4627,0,PARI class powers and modular checks,"93 masses including two follow-up schedules"
+walk_controls,"136-bit input, six choices of multiplier and schedule at three point counts",input and point-count cases,18,14,proper divisor and 31 masses per split,"all four multiplier-101 runs split at three points including separate hashed exponents"
+walk_triples,"136-bit input, one-value and two-value lists",exact signed and exponent identities,14,0,oriented gcd coordinates and binary nullity,"six triples repeated in the eight of the second list"
+powered_saturation,"104 earlier products at two discriminants each",lists,208,154,initial signs and known product primes,"48 ordinary successes and six additional splits, 34 distinct products"
+powered_sign_match,"all binary dependencies in the tested bases",basis vectors,499,0,modular roots versus projected half-ideal images,"124 splitting vectors"
+powered_singletons,"265 uniform-sign fourth-power addresses in 756 small products",singleton relations,265,83,known construction primes,"128 successes on the second division and 54 on the third across 114 products"
+weighted_families,"constructed weighted prime pairs through 660 bits",generated products,11,0,planted relation and first hit,"first square already succeeds at the planted exponent on every case"
+weighted_decode,"four constructed products with 56 to 205 bit multipliers",midpoint searches,4,0,hidden multiplier and exponent versus decoded pair,"37 probes combined plus four center checks, 124 mass comparisons"
+weighted_grid,"188 products congruent to 23 modulo 24",exponent addresses,82908,0,independent enumeration of centers,"16434 hits, 7526 productive, 1918 correcting both exponents"
+weighted_grid_inputs,"188 products, original two axes",inputs,188,2,proper divisor and masses,"two misses later resolved using a third axis"
+weighted_subgroups,"all elements of the original subgroups on 188 inputs",class comparisons,40055,0,short ideal translates and quotient criterion,"3295 productive classes, two whole subgroups unproductive"
+weighted_extended,"next split prime for two unproductive subgroups",inputs,2,0,proper divisors and 62 verified masses,"first new addresses of length four and five"
+decoded_averages,"192 previously tested products starting with only N",exact directional identities,5952,0,integer plane products and earlier mass digests,"5101 probes, four large planted cases and 188 small controls with two three-axis follow-ups"
+paired_axes,"824 products and two discriminants per input",generator lists,1648,0,full class order and exact-divisor involutions,"100410 classes in the enumerated groups, full label rank by prime 27"
+hidden_twists,"two starts per field, every hidden involution pair",twists,23872,0,forced block and independent sign formulas,"3196 nonsplits and 19565 complete separations"
+projected_walks,"104 products, one or eight starts",lists,208,61,selected signs and constructed primes,"44 and 103 splits with the restricted tests"
+projected_stress,"twelve previous products through 136 bits",budget attempts,23,11,projected rank and verified masses,"all twelve resolved after budget increases, 372 mass comparisons"
+full_walks,"same 104 products, one or eight starts",lists,208,1,full binary kernel and constructed primes,"103 and 104 splits, 6417 mass comparisons"
+short_branches,"1648 visible forms, complete local signs",lattices,11960,0,exact ellipsoid boxes and pairwise polar identity,"8354 single rays, 2866 pairs, 740 triples"
+lattice_rigidity,"1582 squarefree fields, reflection moduli",transformed bases,11504,0,determinant and extracted sign roots,"9922 nontrivial contents and 1989 residual scales divisible by every discriminant prime"
+branch_coordinates,"1648 visible square forms with both orientations",root classes,5980,0,full solution boxes and independently generated local signs,"8153 rays per choice of one orientation per class and 6632 under the sharper bound"
+content_law,"1648 roots and primitive parameter box of radius 12",primitive points,303232,0,derivative gcd and sign lattice quotient order,"56957 proper contents and 18481 proper divisors of the original input"
+complement_bases,"all unitary divisors on 1648 fields",oriented bases,11960,0,composition and sign and complement identities,"1256 first columns with nontrivial ambient content"
+ternary_census,"2 to 8192 excluding multiples of 3 11 31 41",masses,145328,0,reference factorization after divisor scan,"4688 inputs and 3984 with at least one root collision"
+ternary_pairs,"44 controls up to 411 bits with supplied pair measurements",masses,1364,0,constructed prime powers and prime labels,"48 digits of overlap and up to 12 blocks"
+one_contrast,"4688 direct enumerations at order five",masses,145328,0,independent prime formulas for count integer and mass,"714293 divisor visits and 45078 counts divisible by three"
+contrast_controls,"38 supplied factorizations through 142 bits",masses,1178,0,independent paired moment mass digest,"cyclic convolution of local power tables"
+cyclic_filter,"33 small inputs with last auxiliary prime at most 13",scalar measurements,113,0,reference signature products and exact final blocks,"4929 direct divisor visits"
+cyclic_profiles,"orders 2 to 80 and four single-prime exponents",local measurements,12956,0,weighted counts and first moments,"all labels separated apart from zero and order two"
+paired_powers,"255 odd inputs through 511 and eleven auxiliary primes",local prime readings,2851,0,known squared prime plus its reciprocal modulo the auxiliary prime,"three dependent mark lists excluded and 1782 complete fields retained"
+cube_labels,"all log residues and exponents 1 to 16 at eligible primes below 200",active labels,16024,0,known single or paired reciprocal residues,"8190 odd and 7834 even exponents with 56 tied profile groups"
+original_parity,"878 odd inputs through 2047 excluding three conductors",masses,27218,0,reference prime labels and all individual local outputs,"13397 local readings across 7536 usable auxiliary primes and six earlier dependent trials"
+parity_controls,"35 supplied divisor lists through 191 bits",masses,1085,0,reference primes and reconstructed outputs,"115 prime entries and 3109 local readings on 1000 usable fields"
+projection_bits,"255 odd inputs through 511 and four auxiliary primes",projected bits,54900,0,direct selected divisor parities and full covariance matrices,"21538 complete lists compared to the reverse convolution"
+projection_blocks,"twelve supplied products with 14 through 48 primes",local prime columns,356,0,individual geometric quotients at the original and cubed labels,"one successful modulus per product and 24 projected coefficient matrices"
+layer_widths,"42 odd primes through 191",certified widths,42,0,elimination of paired binary coefficient columns with attached output bits,"19 width-four successes and 23 previous-width obstructions"
+residue_layers,"1758 odd inputs through 4095",masses,54498,0,scanned ordinary divisors then reference factorization and prime powers,"50398 local tables and 3488 integer entries including 270 extra powers"
+affine_census,"same 1758 inputs with a direct affine gcd scan",reduced arrays,33744,0,squarefree convolution after recovery,"49245762 gcd calls and 54498 mass comparisons with short trial batches"
+prefix_conversion,"21 integers through 786433 on 140 configurations",arrays,140,0,two ordinary nonunit prefixes versus literal affine cycle and squarefree convolution,"47 positive precision losses and 39 split component cases"
+certified_prefixes,"same 1758 inputs with proper nonunit prefixes and public empty certificates",masses,54498,0,verified prime removal then factorization and layer comparison,"1843 empty levels certified before advancing and 26477044 gcd tests"
+signed_coefficients,"4095 odd inputs from 3 through 8191",coefficients,16777215,0,signed product versus shifted subset product and exact gcd level,"775 nonsquarefree inputs and 131070 explicit sign assignments through 33"
+signed_prefixes,"same 1758 certified inputs with a signed subset product as supplier",local decisions,37294,0,shifted squarefree distribution and ordinary unshifted label lists,"3493 changed arrays and 54498 matching mass products"
+reflection_units,"all units at ell and width pairs 3x4 3x8 and 5x4",units,110784,0,paired derivative versus reflection product having only even powers,"36864 explicit product checks in the smallest ring"
+reflection_ranks,"80 rings from odd primes through 73 and four dyadic widths",generators,20700,0,component trace checks and binary span dimension,"10190 aggregate rank in 10350 ambient coordinates"
+shifted_cover,"234 odd inputs through 767 with multiple distinct prime divisors",unit trials,69592,0,power tree versus direct evaluation and local order counts,"49576 unequal levels all split plus 18356 equal-level splits and 1660 ties"
+quadratic_inputs,"eight generated relations with prime proofs and nonsquare coefficient product",inputs,8,0,PARI primality and two local tests,"known factors used for construction"
+quadratic_search,"eight designed products through 515 bits at K from 64 through 8192",inputs,8,0,N and K only versus generated factors and exact means,"89477120 pairs represented and eight proper row gcds"
+full_agreement,"16 recurrence products through 122 bits",inputs,16,0,recovered pairs versus recurrence and exact means,"15 tied leaves resolved by the integer relation and one early row split"
+rational_agreement,"87 products selected for both local relations at H=8 and K=16",inputs,87,0,recovered pair versus construction,"four tied leaves solved with reduced denominators 2 to 8"
+quadratic_comparison,"1036 independently seeded draws with no quadratic condition",draws,1036,0,observed collisions versus direct local power tables,"234 splits one tie and 801 misses including all 396 draws with prime width at least 32"
+extension_hits,"seven defining polynomials and primes from 17 through 251",field tests,46368,0,power versus order and resultant necessity,"992 hits including 67 in higher degree and 189 false positives for sufficiency"
+square_remainders,"eight designed products through 518 bits",inputs,8,0,recovered pair versus construction and power tests,"all eight floor searches split at 32 and all sixteen ordinary comparisons missed at 8192"
+collision_averages,"32 selected products and 31 normalized directions",mean pairs,992,0,exponents from perpendicularity versus full integer products,"ordinary and restricted means stored by exact prime exponents with contrast integers"
+short_prefixes,"67 constructed integers at powers of two 8 through 4096",configurations,484,0,two short numerators versus full signed table,"338 two-prefix runs and 146 single-prefix runs including 154 composite moduli overall"
+prefix_guesses,"67 constructed integers with E withheld and no prime-square shortcut",inputs,67,2,verified factors versus complete factorization,"two unfinished prime squares and 1519 successful mean pairs"
+prefix_recovery,"same inputs with explicit prime-square check",inputs,67,0,verified factors versus complete factorization,"15437304 gcd tests and 1550 mean pairs on 50 inputs coprime to the conductors"
+prefix_basis,"300 configurations on the entire even-sum space",basis columns,20470,0,direct geometric columns versus two-endpoint rank,"full rank for 201 separate second endpoint matrices and 84 odd plus even controls"
+prefix_ranks,"odd q from 3 to 601 and twelve further moduli",moduli,312,0,binary elimination versus the two sufficient conditions,"every one of 203 composite moduli had both full ranks including 91 covered by the family"
+prefix_single,"338 offered configurations with 143 declined on rank",accepted configurations,195,0,sole second endpoint versus signed divisor reference,"8253643 gcd tests and 101 configurations within the proved family"
+prefix_dyadic,"69 input-depth pairs and five binary widths",arrays,345,0,binary marginal from first cutoff versus squarefree enumeration,"8211 independent binary columns and 7036660 scanned positions"
+prefix_collisions,"twelve pairs with equal input residue and equal shortest-prefix parity",pairs,12,0,nonunit parity and signed and folded distributions,"152 differing signed entries and no differences after folding opposite odd residues"
+prefix_projection,"odd primes through 103 and dyadic exponents 2 through 12",configurations,286,0,linear target loss on all dependencies at final width,"86 losses at width 8 without binary component and three retaining it then none after widening to at most 32"
+mean_batches,"140 same-width prime pairs through 72 product bits",mean pairs,4340,0,integer-only search versus reference prime labels,"364 batch trials including five inputs finished by fallback"

@@ -1,0 +1,6 @@
+D,H,smallest_mask,largest_mask,total_mask_terms,pointwise_tests,interval_tests,wide_tests,failures
+2,8,4,6,10,64,36,8,0
+4,32,26,30,110,2048,72,16,0
+8,64,54,138,766,16384,144,32,0
+16,256,362,1042,11294,524288,288,64,0
+32,512,1490,4242,91934,4194304,576,0,0

@@ -6,7 +6,7 @@ Three bridges join two benzene rings in a fixed projection. Each ring lies at on
 
 [![Three rows of possible cap depths. A and B share zero, A and C share 5.12, and B and C share 5.20 angstroms. No column contains three dots.](assets/bridges.svg)](families/002/)
 
-[**Explore all 19 families**](CONTENTS.md) · [Illustrated overview of 001–011](OVERVIEW.pdf) · [Motion and measurement, 012–019](GEOMETRY.pdf) · [Find a paper](preprints/) · [Check a result](verification/)
+[**Explore all 20 families**](CONTENTS.md) · [Illustrated overview of 001–011](OVERVIEW.pdf) · [Motion and measurement, 012–019](GEOMETRY.pdf) · [Arithmetic, 020](ARITHMETIC.pdf) · [Find a paper](preprints/) · [Check a result](verification/)
 
 ## The sixth count determines every count
 
@@ -16,7 +16,7 @@ Two 14-dimensional lattice simplices have the same volume, the same group of lat
 
 ## Straight-edge motion of ring skeletons
 
-[**Six-vertex motion · 16 pages**](manuscript/original/manuscript.pdf) · [Integrated draft](manuscript/integrated/manuscript.pdf) · [Sources, verification data and controls](manuscript/) · [97 offline study packages](verification/packages/)
+[**Six-vertex motion · 16 pages**](manuscript/original/manuscript.pdf) · [Integrated draft](manuscript/integrated/manuscript.pdf) · [Sources, verification data and controls](manuscript/) · [98 offline study packages](verification/packages/)
 
 The manuscript and its evidence are also available in [Stereolib](https://github.com/graviterra/stereolib). Some archived PDFs retain their original private review labels. See the [edition history](HISTORY.md) for release details.
 
@@ -27,6 +27,14 @@ An ideal 72-carbon ring has **2,048 shapes up to reflection** in a family with t
 For one pattern, three reference comparisons leave 226, then 29, then nine possible classes. A fourth reference separates the last nine. [Try the decoder](https://www.graviterra.org/stereolib#sl-counts) or [read how the count works](families/018/). This is an exact mathematical model. Experimental access to the counts remains open.
 
 [**Read the four-page illustrated supplement**](GEOMETRY.pdf) · [When local matches conflict](families/017/) · [What three dimensions force](families/019/) · [How a contact blocks motion](families/014/)
+
+## Can seven mixed readings isolate one prime?
+
+Each reading combines three prime factors of 1,611,580,399. Group the readings by the parity of a three-bit test. In the ratio of two products, six primes cancel and **17 survives four times**. [Try the calculation](families/020/).
+
+[Family 020](preprints/arithmetic/) follows the question from shared witnesses in ring geometry to integer factorization. The calculation uses supplied readings. Obtaining enough of them efficiently from every integer remains open.
+
+[Illustrated example](ARITHMETIC.pdf) · [23 findings](preprints/arithmetic/notes/DISCOVERIES.md) · [293 research notes](preprints/arithmetic/notes/NOTE_INDEX.md) · [Reproduce the checks](verification/#check-the-arithmetic-in-family-020)
 
 ## Four more starting points
 

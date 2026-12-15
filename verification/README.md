@@ -1,6 +1,6 @@
 # How to check a claim
 
-The original [Stereolib library](../preprints/library.csv) is pinned to revision `9419aa0`. Two 14 December development archives supply the local geometry extracts. The [eight additional studies](../preprints/) use a [second Stereolib revision](https://github.com/graviterra/stereolib/commit/a03da418a67a4122d98554c581d9f0e74ff4c3f0). The [manuscript archive](../manuscript/) includes the drafts and verification data. All [97 study packages](packages/) are available offline and covered by the edition manifest. Use the package checksums to verify each ZIP. Where the register describes remote sources it still refers to the historical pinned revision.
+The original [Stereolib library](../preprints/library.csv) is pinned to revision `9419aa0`. Two 14 December development archives supply the local geometry extracts. The [eight additional studies](../preprints/) use a [second Stereolib revision](https://github.com/graviterra/stereolib/commit/a03da418a67a4122d98554c581d9f0e74ff4c3f0). The [manuscript archive](../manuscript/) includes the drafts and verification data. All [98 study packages](packages/) are available offline and covered by the edition manifest. Use the package checksums to verify each ZIP. Where the register describes remote sources it still refers to the historical pinned revision.
 
 ## Start with the offline checks
 
@@ -11,6 +11,14 @@ python3 -B verification/check.py
 ```
 
 The checker verifies [file digests](SHA256SUMS), the paper and question indexes, local declaration lines and both listening files. It independently enumerates 256 projected words and counts the matches of the four-note stencils. For the original library it reads 87 package references. Match a downloaded ZIP to [the original checksums](records/stereolib-packages.sha256). For families 012–019 it checks the versioned paths in each guide against the [register](../formalizations/manifest.json) and totals the recorded assertion counts. The offline checker downloads nothing and does not verify remote files.
+
+## Check the arithmetic in family 020
+
+The same command checks the [notebook manifest](../preprints/arithmetic/notes/SHA256SUMS), compares each file with its [offline copy](packages/arithmetic.zip) and verifies the 293 links in the [numbered index](../preprints/arithmetic/notes/NOTE_INDEX.md). It reconstructs [the seven readings](../families/020/) using sets of squares modulo 3, 5 and 7 and verifies the fourth-power identity for every target.
+
+For [the 140 recorded products](../preprints/arithmetic/notes/mean-batches.csv), the checker takes the two supplied factors, constructs all 125 grouped products per input and checks the 31 directions. It verifies the 4,340 integer identities and compares the 140 reference digests in the `averages` column. This tests the reference outputs. The search transcript in `digest`, the time bounds and the other trials require separate review.
+
+[Replay instructions](../preprints/arithmetic/notes/REPLAY.md) give the sampling, search and hashing conventions. The [experiment register](../preprints/arithmetic/notes/evidence.csv) records the populations, comparators and limitations. Some checks require additional mathematical software.
 
 ## Empty lattice simplices
 

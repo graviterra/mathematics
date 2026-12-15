@@ -1,0 +1,7 @@
+curve,prime_count,subgroups,subgroup_points,retained,max_retained,max_ratio_fiber,all_in_subgroup
+linear,10,2140,87404,3074,5,1,10
+quadratic,10,2140,87404,3700,6,6,20
+cubic,10,2140,87404,3205,5,3,10
+product,10,2140,87404,4634,8,6,20
+ratio,10,2140,87404,6546,96,96,84
+norm,10,2140,87404,6546,96,96,84

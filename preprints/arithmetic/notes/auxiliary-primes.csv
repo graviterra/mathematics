@@ -1,0 +1,6 @@
+b,first_certified_X,Y,prime_count,product_bitlength,threshold_exponent
+4,256,6,19,120,84
+8,1024,10,61,507,440
+12,2048,12,117,1095,936
+16,8192,20,396,4464,3360
+20,8192,20,391,4427,4200

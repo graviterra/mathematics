@@ -19,7 +19,7 @@ The entries count checks at these two files. The modules overlap. The build logs
 
 ## Eight recorded runs in Stereolib
 
-The [register](manifest.json) uses its top-level revision for Stereolib declarations in families 001–011. Local declarations have their own file paths and digests. Each family from 012 onward specifies its own revision, article, package, entry file and selected declarations. The development archive digest identifies the original source. Separate [download checksums](../verification/records/geometry-packages.sha256) cover the distributed ZIP files.
+The [register](manifest.json) uses its top-level revision for Stereolib declarations in families 001–011. Local declarations have their own file paths and digests. Each family from 012 through 019 specifies its own revision, article, package, entry file and selected declarations. The development archive digest identifies the original source. Separate [download checksums](../verification/records/geometry-packages.sha256) cover the distributed ZIP files.
 
 | Entry point | Project modules selected | Axiom checks at entry | Source package |
 |---|---:|---:|---|
@@ -206,3 +206,7 @@ The error multiplier concerns twelve specified squared distances. Algebraic witn
 - UniversalChoiceProbeSharp · [`works_iff`](https://github.com/graviterra/stereolib/blob/a03da418a67a4122d98554c581d9f0e74ff4c3f0/TetraStereo/Combinatorics/UniversalChoiceProbeSharp.lean#L15) · [`result`](https://github.com/graviterra/stereolib/blob/a03da418a67a4122d98554c581d9f0e74ff4c3f0/TetraStereo/Combinatorics/UniversalChoiceProbeSharp.lean#L35)
 - UniversalChoiceResults · [`mixed_result`](https://github.com/graviterra/stereolib/blob/a03da418a67a4122d98554c581d9f0e74ff4c3f0/TetraStereo/Combinatorics/UniversalChoiceResults.lean#L26) · [`graph_result`](https://github.com/graviterra/stereolib/blob/a03da418a67a4122d98554c581d9f0e74ff4c3f0/TetraStereo/Combinatorics/UniversalChoiceResults.lean#L38)
 - UniversalChoiceCostSurvey · [`countShapesM_spec`](https://github.com/graviterra/stereolib/blob/a03da418a67a4122d98554c581d9f0e74ff4c3f0/TetraStereo/Combinatorics/UniversalChoiceCostSurvey.lean#L92)
+
+### [020 · Arithmetic reconstruction under symmetry](../families/020/README.md)
+
+The [arithmetic notebook](../preprints/arithmetic/) contains written reductions, complexity arguments and finite calculations. No Lean declarations accompany this family. The [offline checks](../verification/#check-the-arithmetic-in-family-020) cover the numerical example, reference averages and file integrity.

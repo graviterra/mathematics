@@ -1,0 +1,88 @@
+# Recovering a divisor from overlapping prime-power clues
+
+Research derivation • 14 December 2026
+
+A collection of allowed endings for a divisor can be more useful than a flat list suggests. Two endings that agree through ten digits already supply ten certain digits even if deciding between their last digits is impossible. The following construction accounts for all such overlaps, without forming the Cartesian product of the choices at different primes.
+
+Let $N\ge2$, $b$ its bit length, $1\le X\le N$ an integer and $x\mid N$ with $X\le x\le 2X$. For a specified finite set of primes $\ell\nmid N$, suppose $x$ must lie in a nonempty union of unit classes $a\bmod\ell^h$, with possibly different depths. Provide the classes explicitly with polynomial total bit length in $b$, including the moduli. Delete redundant classes. Draw their tree of low digits, starting at the root and reading least significant digits first. Every leaf allows all further digits.
+
+Define a number $R_\ell$ at the root by assigning $1/(\ell-1)$ at leaves and using
+$$
+             R=\left(\sum_i \frac{1}{1+R_i}\right)^{-1}          \tag{1}
+$$
+at a node with allowed children $i$. Write
+$$
+       A=\sum_{\ell\ \mathrm{listed}} R_\ell\log_2\ell,\qquad
+       T=\frac{\log_2 X\log_2(N/X)}{\log_2 N}.
+$$
+**Theorem.** For any fixed $C\ge0$, if $T\le A+C\log_2 b$, deterministic polynomial-time arithmetic lists all such divisors. One polynomial on the entire interval suffices. Its construction needs no factorization of $N$. The corresponding necessity result for locally integral auxiliary functions is in [note 105](105-local-converse.md).
+
+Here $T\le(\log_2 N)/4$, with equality at $X=\sqrt N$. All size ranges can be tried. An empty answer is meaningful under the stated bound. A claim of universal recovery would need an efficient source of adequate clues covering a proper factor on each residual composite. That source remains missing.
+
+## 1. The local calculation
+
+The recursion (1) is effective resistance for unit-length edges to an infinite regular continuation. Greedy orderings and factorials of trees are established constructions. See [Omid Amini, Logarithmic tree factorials](https://www.math.ens.psl.eu/~amini/Publications/TreeFactorials.pdf), including the connection to Bhargava's orderings. The proofs below give finite estimates used in the divisor lattice.
+
+At one prime let $a_t$ minimize the valuation of $P_t(z)=\prod_{i<t}(z-a_i)$ on the allowed set and let $e_t$ be this minimum. Start with $P_0=1$. The minimum can be found from one trial per leaf. On a leaf $a\bmod\ell^h$ previously used $k$ times, choose $z=a+k\ell^h$ with $0\le a<\ell^h$. The earlier choices on this leaf correspond to the integers $0,\ldots,k-1$. Their contribution is at least $hk+\nu_\ell(k!)$, attained at $k$, since the product of $k$ consecutive integers is divisible by $k!$. All other leaves give fixed valuations there. Use the smallest minimizing candidate on ties. This also proves the minimum for arguments with denominator coprime to $\ell$ by reduction modulo a sufficiently high power. The sequence $e_t$ is nondecreasing.
+
+Two bounds are useful. If $R^0$ uses zero at the explicit leaves and $h_*$ is the largest explicit depth, then
+$$
+       e_t\le tR,\qquad
+       2\sum_{t<d} e_t\ \ge\ d^2 R^0-dh_*,\qquad
+       0\le R-R^0\le 1/(\ell-1).                                \tag{2}
+$$
+For the first bound send a random path down the tree using probabilities $R/(1+R_i)$ at each node and uniform further digits at a leaf. For any fixed allowed point the expected common prefix length is $R$, by (1) and the geometric series at a leaf. The expected total overlap with $t$ earlier points is $tR$, bounding the minimum. No sampling is needed.
+
+For the second, let $n_v$ count the $d$ points under nonroot node $v$. Every pair pays once for each common digit. Thus $2\sum e_t$ is at least $\sum_v n_v(n_v-1)$ on the finite tree. We have $\sum_v n_v\le dh_*$. The minimum of $\sum_v n_v^2$ for real flows of mass $d$ is $d^2 R^0$ by minimizing $\sum_i (1+R_i^0)n_i^2$ with fixed sum at every branching. Adding the leaf tails to the minimizing flow costs at most $d^2/(\ell-1)$ because the leaf masses sum to $d$. This proves (2).
+
+In fact $E(d)=\sum_{t<d} e_t$ is the minimum pair valuation among all choices of $d$ points. At a full leaf, consecutive integers minimize the number of coincident pairs at each distance simultaneously by balancing occupancies modulo every power. At each internal node the minimum is the minimum over $\sum n_i=d$ of $\sum_i(\binom{n_i}{2}+E_i(n_i))$. Its successive costs are the sorted merge of the nondecreasing child costs $k+e_{i,k}$. This is exactly the greedy choice at that node.
+
+## 2. A triangular lattice with denominators
+
+Take a dimension $d$, with $0\le m\le d$, to be fixed below. In addition to the listed primes use the unrestricted units at every prime $\ell\le d$ with $\ell\nmid N$ that was not listed. These auxiliary trees can be generated by trial division through $d$. For $0\le t<d$ set
+$$
+ D_t=\prod_\ell\ell^{e_{\ell,t}},\qquad B_t=N^{\max(m-t,0)}.
+$$
+Construct the row $H_t(X')/D_t$ of degree $t$, with leading numerator coefficient $B_t$. For each lower index $i$ choose its numerator coefficient divisible by $N^{\max(m-i,0)}$ and matching the corresponding coefficient of $B_tP_{\ell,t}$ modulo $\ell^{e_{\ell,t}}$ for each auxiliary or listed prime. The moduli are coprime, so this is ordinary coefficientwise Chinese remaindering.
+
+For every candidate divisor $x$, **each row evaluated at $x$ is an integer multiple of $x^m$**. The numerator has the requisite divisor powers term by term, and is divisible by every prime power of $D_t$ by the local construction. The denominator is coprime to $x$. More generally the Laurent function $H_t(z)/(D_t z^m)$ is integral at each prime throughout the local domains specified in note 105. At a prime dividing $N$, the lower-index terms use $(N/z)^{m-i}$ and the others use $z^{i-m}$.
+
+Scale column $i$ by $(2X)^i$. The determinant is
+$$
+                  (2X)^{d(d-1)/2}N^{m(m+1)/2}
+                                \bigg/\prod_{t<d}D_t.              \tag{3}
+$$
+Clear denominators by $D_{d-1}$ for integer lattice reduction and divide the result back. A reduced row with weighted coefficient norm below $X^m$ vanishes at every candidate. In fact its Laurent function has absolute value below one on the entire real interval. Factor the nonzero row polynomial over the rationals, check candidate roots by division and check their residue classes. The norm bound and polynomial factorization used here are from [Lenstra, Lenstra and Lovász](https://pub.math.leidenuniv.nl/~lenstrahw/PUBLICATIONS/1982f/art.pdf).
+
+## 3. Getting the logarithmic margin on one interval
+
+All logarithms in the remainder are base two. Let $L=\log N$, $a=\log X$ and $m=\lfloor da/L\rfloor$. To avoid real rounding compute $m$ by comparing $N^m$ with $X^d$. Put $B$ equal to the bit length of $N\prod_{\ell\ \mathrm{listed}}\ell$, and $U=\sum_{\ell\ \mathrm{listed}}h_{*,\ell}\log\ell$. Write $\lambda=\sum_{\ell\mid N\prod_{\mathrm{listed}}\ell}\log\ell/(\ell-1)$. We have $\lambda\le4\log B+2$. Indeed primes at most $B$ contribute at most $4\log(B!)/B$ by $\lfloor B/\ell\rfloor\ge B/(2\ell)$, and larger ones contribute at most $B/B$.
+
+The listed trees contribute at least $(d^2(A-\lambda)-dU)/2$ to $\sum_{t<d}\log D_t$ by (2). The extra unit trees contribute at least $\log(t!)-t\lambda$ at row $t$, by the universal consecutive-integer valuation or the unit ordering formula in note 105. More explicitly, a product of $t$ consecutive differences is divisible by $t!$ on all integers. The greedy leading-denominator bound of note 105 gives $e_{\ell,t}\ge\nu_\ell(t!)$ on units. Summing, and using $\sum_{t<d}\log(t!)\ge(d^2/2)(\log d-6)$, gives
+$$
+             \sum_{t<d}\log D_t\ge
+          \frac{d^2}{2}(A+\log d-6-2\lambda)-dU/2 .                \tag{4}
+$$
+For the factorial estimate use $\log(t!)\ge t\log t-2t$, $t\log(d/t)\le d$, and $\log d\le d$.
+
+By (3), the logarithm of the LLL upper bound for the norm divided by $X^m$ is at most
+$$
+   \tfrac12\log d+\tfrac{d-1}4+\tfrac{d-1}2(a+1)
+       +\frac{Lm(m+1)}{2d}-ma-\frac1d\sum_{t<d}\log D_t .
+$$
+Completing the square in $m$ bounds this above by $dT/2+2d+b-\sum_{t<d}\log D_t/d$. Use (4). It is strictly negative for example with
+$$
+           d=2^{20}(b+B+\lceil U\rceil+2)^{12+\lceil C\rceil}.
+$$
+One may replace $\lceil U\rceil$ by the sum of the depths times prime bit lengths. This large choice is for a uniform proof. Every depth, coefficient, common denominator and scaled matrix entry has polynomial bit length. The running time is polynomial for fixed $C$. All scoring inequalities are hypotheses for the guarantee. The solver may run and verify any proper factor even without testing a real inequality.
+
+## 4. Finite checks
+
+[The ordering checks](tree-orders.csv) tested 363 trees and 4,719 greedy choices. Every valuation minimum agreed with the separate search and every energy inequality held. [Divisor experiments](tree-polynomials.csv) used the first $k$ odd primes and the three balls at each prime
+$$
+                1\bmod\ell^h,\qquad -1\bmod\ell^{2h},\qquad
+                         \ell^{2h-1}-1\bmod\ell^{2h}.
+$$
+The last two alternatives share $2h-1$ digits. Even at 14 primes there is no iteration over the $3^{14}$ ways of choosing branches. The solver received $N,k,h$ and the experimental dimension. It had no per-prime branch information. The inputs were constructed for this condition. The result used here is proper integer divisibility, so the large reference integers need no unproved primality assumption.
+
+Of the five products, the initial origin-centered computation found four correct divisors. The 352-, 419- and 637-bit cases also had strict norm certificates. The 130-bit input gave a root without this sufficient bound. The 218-bit input gave no root in the chosen row. [Recentring](tree-centered.csv) certified the 130-bit case. [The subdivided calculation](tree-intervals.csv) handles the remaining case. These small-dimension experiments use the interval between $\lfloor\sqrt{N/2}\rfloor$ and $\lfloor\sqrt N\rfloor$, and are separate from the large sufficient choice in section 3. The construction and verification are specified in [the replay guide](REPLAY.md).

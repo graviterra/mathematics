@@ -974,6 +974,12 @@
           "sha256": "858ea99eda0b0e953cfdfdef2d786093becefed87614031afcf77ab6a9681076"
         }
       ]
+    },
+    {
+      "id": "020",
+      "guide": "families/020/README.md",
+      "scope": "Written arithmetic arguments and finite experiments. No Lean statement is supplied for the factoring reductions or time bounds.",
+      "declarations": []
     }
   ]
 }

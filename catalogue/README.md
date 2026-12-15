@@ -1,5 +1,7 @@
 # Questions by subject
 
+[Family 020 · Arithmetic reconstruction](../preprints/arithmetic/) has a [separate index of 293 notes in 18 topics](../preprints/arithmetic/notes/NOTE_INDEX.md). It includes preliminary arguments, calculations and open questions. The original Stereolib counts below remain fixed.
+
 The [catalogue at 9419aa0](https://github.com/graviterra/stereolib/blob/9419aa0a94fb25bc5a0f9aebdbd4688e7a628ec6/docs/research-notes/mathematics.md) includes 277 entries in 23 subjects. A single theorem can appear in several entries. Some entries are observations or open problems. Use the subject codes when comparing statements across papers.
 
 [Family guides](../CONTENTS.md) · [Download the index](questions.csv) · [Read the literature review](https://github.com/graviterra/stereolib/blob/9419aa0a94fb25bc5a0f9aebdbd4688e7a628ec6/docs/research-notes/novelty/brief.md) · [Corrections and scope](https://github.com/graviterra/stereolib/blob/9419aa0a94fb25bc5a0f9aebdbd4688e7a628ec6/docs/research-notes/novelty/brief.md#6-qualifications-for-reading-the-catalogue)

@@ -1,0 +1,6 @@
+table,records,unique_primes,min_width,max_width,prime_certs,wrong
+period-powers,13,26,5,42,57,0
+period-dense,12,24,29,48,132,0
+period-near,12,24,29,48,183,0
+period-certified,20,40,36,63,308,0
+period-controls,80,140,36,63,685,0

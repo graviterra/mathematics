@@ -1,6 +1,6 @@
-# Nineteen questions from the geometry of rings
+# Twenty questions from ring geometry to arithmetic
 
-[Families 001–011](OVERVIEW.pdf) · [Families 012–019](GEOMETRY.pdf) · [Papers and data](preprints/) · [Index by subject](catalogue/) · [Proof register](formalizations/)
+[Families 001–011](OVERVIEW.pdf) · [Families 012–019](GEOMETRY.pdf) · [Family 020](ARITHMETIC.pdf) · [Papers and data](preprints/) · [Index by subject](catalogue/) · [Proof register](formalizations/)
 
 [**Draft manuscripts, source and evidence**](manuscript/) · [Offline study packages](verification/packages/)
 
@@ -44,5 +44,6 @@ A family brings together arguments, examples and checks that address the same qu
 | [001 · Empty simplices](families/001/) | How many independent generators can a lattice quotient require? | [Lean proofs and manuscript](preprints/empty-simplices/2026-12-15/) for the logarithmic deficit, its leading term and a two-series classification. The exact coefficient remains open. |
 | [004 · Binary coverage](families/004/) | Can the same decoder coexist with a different number of missing lattice classes? | [Written sharp bound](preprints/seam/), supporting Lean lemmas and [explicit examples](preprints/one-decoder/). |
 | [005 · Parity under joining](families/005/) | Can every proper connected part pass a test while the whole tree fails? | [Written tree construction](preprints/join/) with hidden coordinates and finite checks. |
+| [020 · Arithmetic reconstruction](families/020/) | Can a difference between two averages isolate a hidden prime? | [Written reductions](preprints/arithmetic/), [finite checks](verification/#check-the-arithmetic-in-family-020) and an open question about obtaining the measurements. |
 
 [How to interpret evidence](METHODOLOGY.md) · [Latest changes](HISTORY.md) · [Home](README.md)

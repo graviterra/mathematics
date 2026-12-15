@@ -1,0 +1,8 @@
+bits,inputs,sets,tests_covered,cheaper_certificates,vanishing_alternatives
+4,2,2,2,0,2
+5,3,3,3,0,3
+6,9,11,11,1,11
+7,19,19,19,0,19
+8,41,47,47,3,47
+9,85,97,97,6,97
+10,181,203,203,11,203

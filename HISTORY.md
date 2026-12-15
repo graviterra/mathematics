@@ -1,5 +1,11 @@
 # Edition history
 
+## 15 December 2026 · Arithmetic reconstruction under symmetry
+
+[Family 020](families/020/) adds an [illustrated example](ARITHMETIC.pdf), a [research notebook](preprints/arithmetic/) and a [separate offline package](verification/packages/arithmetic.zip) to the [first public edition](https://github.com/graviterra/mathematics/commit/71ca2fe8e232cf4b6da2a2abc4e7b2f3e5893347). The notebook contains 293 numbered notes, five supporting documents and 458 tables. Note 05 links to published copies of earlier studies. Note 118 omits workstation locations. The public checksums reflect these edits.
+
+The checker reconstructs the worked example and verifies mean identities from supplied factors. The arithmetic register entry has no Lean declarations. The original Stereolib catalogue, its 91 PDFs and all 97 earlier study packages retain their previous contents.
+
 ## 15 December 2026 · Empty lattice simplices
 
 [Family 001](families/001/) now includes a [16-page draft](preprints/empty-simplices/2026-12-15/manuscript.pdf), [Lean proofs](preprints/empty-simplices/2026-12-15/lean/TetraStereo/Combinatorics/EmptySimplexResults.lean), four sets of coordinates and a separate [reproduction archive](preprints/empty-simplices/2026-12-15/reproduction.zip). The formalization identifies the limit of the ordinary deficit divided by log n. The [numerical interval](preprints/empty-simplices/2026-12-15/) uses an external bound. The exact value of the limit remains open. The [internal review](preprints/empty-simplices/2026-12-15/AUDIT.md) records the proof boundaries. This study is separate from the 97 archived packages.

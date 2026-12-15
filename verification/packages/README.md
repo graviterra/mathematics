@@ -1,6 +1,8 @@
 # Offline study packages
 
-All 97 ZIPs match the [Stereolib distribution at a03da41](https://github.com/graviterra/stereolib/tree/a03da418a67a4122d98554c581d9f0e74ff4c3f0/docs/research-notes/packages). For titles and the original collection, see the [paper index](../../preprints/library.csv). For the geometry studies see the [family guides](../../CONTENTS.md). The [manuscript and its supplementary packages](../../manuscript/) have a separate index.
+The original 97 ZIPs match the [Stereolib distribution at a03da41](https://github.com/graviterra/stereolib/tree/a03da418a67a4122d98554c581d9f0e74ff4c3f0/docs/research-notes/packages). For titles and the original collection, see the [paper index](../../preprints/library.csv). For the geometry studies see the [family guides](../../CONTENTS.md). The [manuscript and its supplementary packages](../../manuscript/) have a separate index.
+
+[Arithmetic reconstruction](../../families/020/) adds one [independent package](arithmetic.zip). It contains the 293 notes, supporting documents, tables and their own manifest. Extract it and start with `arithmetic/NOTE_INDEX.md`. Inside `arithmetic/`, run `sha256sum --quiet -c SHA256SUMS` to verify the contents.
 
 Run the following from this directory to verify the downloads. Extract each study separately. Read its local guide before attempting any computation.
 
@@ -14,6 +16,7 @@ sha256sum --quiet -c SHA256SUMS
 | [algebra-rings.zip](algebra-rings.zip) | 1.37 |
 | [alkene-orbit.zip](alkene-orbit.zip) | 2.64 |
 | [all-views.zip](all-views.zip) | 0.46 |
+| [arithmetic.zip](arithmetic.zip) | 3.54 |
 | [atom-distances.zip](atom-distances.zip) | 1.08 |
 | [cage-proofs.zip](cage-proofs.zip) | 0.39 |
 | [centers.zip](centers.zip) | 0.25 |

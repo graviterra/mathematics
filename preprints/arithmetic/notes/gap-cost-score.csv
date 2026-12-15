@@ -1,0 +1,5 @@
+group,inputs,half_width,minimum_fraction,maximum_fraction,square_mod_8
+A,13,0,0.6875,0.990234375,4
+B,4,4,0.390625,0.43359375,4
+C,3,3,0.325,0.341667,2
+D,3,3,0.373333,0.379167,1

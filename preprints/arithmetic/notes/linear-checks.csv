@@ -1,0 +1,11 @@
+range,answer_source,early_exit,moduli,distinct_queries_in_category
+100000,direct_and_digits,common_word,11482,168609
+100000,direct_and_digits,two_exclusive_endpoints,3889,130287
+100000,direct_and_digits,first_common_position,2485,113496
+100000,direct_and_digits,location_lemma_one_row,298,14410
+100000,direct_and_digits,location_lemma_two_rows,27,included_in_preceding_row
+1000000,digits,common_word,103563,1852960
+1000000,digits,two_exclusive_endpoints,32034,1326945
+1000000,digits,first_common_position,29535,1727778
+1000000,digits,location_lemma_one_row,2987,169317
+1000000,digits,location_lemma_two_rows,211,included_in_preceding_row

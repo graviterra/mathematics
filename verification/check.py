@@ -9,6 +9,7 @@ import re
 import sys
 import wave
 from itertools import combinations, product
+from math import prod
 from pathlib import Path
 from zipfile import ZipFile
 
@@ -44,6 +45,8 @@ def verify_manifest() -> None:
     needed = {
         "README.md",
         "OVERVIEW.pdf",
+        "ARITHMETIC.pdf",
+        "preprints/arithmetic/README.md",
         "verification/check.py",
         "catalogue/questions.csv",
         "preprints/library.csv",
@@ -56,11 +59,23 @@ def verify_manifest() -> None:
         dirs[:] = [
             d
             for d in dirs
-            if d not in {".git", ".ruff_cache", ".lake", ".venv", "__pycache__", "tmp", "output"}
+            if d
+            not in {
+                ".git",
+                ".ruff_cache",
+                ".lake",
+                ".venv",
+                "__pycache__",
+                "tmp",
+                "output",
+            }
         ]
         for filename in files:
             rel = (Path(directory) / filename).relative_to(ROOT).as_posix()
-            if rel != "verification/SHA256SUMS" and filename != ".DS_Store":
+            if (
+                rel not in {".git", "verification/SHA256SUMS"}
+                and filename != ".DS_Store"
+            ):
                 present.add(rel)
     require(
         seen == present, f"Unexpected or unlisted files: {sorted(seen ^ present)[:8]}"
@@ -94,14 +109,16 @@ def verify_register() -> None:
     catalogue = json.loads(data("formalizations/manifest.json"))
     families = catalogue["families"]
     require(
-        [x["id"] for x in families] == [f"{i:03}" for i in range(1, 20)],
+        [x["id"] for x in families] == [f"{i:03}" for i in range(1, 21)],
         "Family coverage",
     )
     references = 0
     for family in families:
         guide = data(family["guide"])
         require(guide.startswith("# " + family["id"]), family["id"])
-        if int(family["id"]) >= 12:
+        if family["id"] == "020":
+            require(family["declarations"] == [], "No Lean claims for family 020")
+        elif int(family["id"]) >= 12:
             entry = family["entry"]
             revision = family["stereolib_commit"]
             require(re.fullmatch(r"[0-9a-f]{40}", revision) is not None, revision)
@@ -131,6 +148,104 @@ def verify_register() -> None:
         f"{len(families)} guides, 38 + 50 + 30 local entry checks and "
         f"{references} checks indexed from remote entry files. No compiler invoked."
     )
+
+
+def check_arithmetic_package() -> None:
+    notes = ROOT / "preprints/arithmetic/notes"
+    files = {f.name for f in notes.iterdir() if f.is_file() and f.name != ".DS_Store"}
+    numbered = {name for name in files if re.fullmatch(r"\d+-.*\.md", name)}
+    index = data("preprints/arithmetic/notes/NOTE_INDEX.md")
+    links = re.findall(r"\]\((\d+-[^)]+\.md)\)", index)
+    require(set(links) == numbered, "Arithmetic note links")
+    require(
+        [int(name.split("-")[0]) for name in links] == list(range(1, 294)),
+        "Arithmetic note sequence",
+    )
+    manifest = data("preprints/arithmetic/notes/SHA256SUMS").splitlines()
+    require(len(manifest) == 756 and len(files) == 757, "Arithmetic inventory")
+    seen = {"SHA256SUMS"}
+    for row in manifest:
+        checksum, name = row.split("  ", 1)
+        require(name in files and name not in seen, name)
+        require(digest(notes / name) == checksum, name)
+        seen.add(name)
+    package = ROOT / "verification/packages/arithmetic.zip"
+    require(
+        f"{digest(package)}  {package.name}"
+        in data("verification/packages/SHA256SUMS").splitlines(),
+        package.name,
+    )
+    with ZipFile(package) as z:
+        paths = {f"arithmetic/{name}" for name in files}
+        require(sorted(z.namelist()) == sorted(paths), "Arithmetic ZIP inventory")
+        for name in files:
+            require(z.read(f"arithmetic/{name}") == (notes / name).read_bytes(), name)
+    print("293 numbered arithmetic notes, 756 inner digests and 757 matching ZIP files")
+
+
+def orthogonal(a: tuple[int, ...], b: tuple[int, ...], modulus: int) -> bool:
+    return sum(x * y for x, y in zip(a, b, strict=True)) % modulus == 0
+
+
+def check_seven_readings() -> None:
+    labels = {}
+    for p in (11, 13, 17, 19, 23, 37, 41):
+        labels[p] = tuple(
+            int(p % m not in {x * x % m for x in range(m)}) for m in (3, 5, 7)
+        )
+    readings = {
+        z: prod(p for p, label in labels.items() if orthogonal(z, label, 2))
+        for z in product(range(2), repeat=3)
+    }
+    require(readings[0, 0, 0] == 1611580399, "Family 020 product")
+    guide = data("families/020/README.md")
+    for z, value in readings.items():
+        if any(z):
+            side = "Denominator" if sum(z) % 2 else "Numerator"
+            require(f"| {''.join(map(str, z))} | {value:,} | {side} |" in guide, z)
+    for p, label in labels.items():
+        top = prod(v for z, v in readings.items() if orthogonal(z, label, 2))
+        bottom = prod(v for z, v in readings.items() if not orthogonal(z, label, 2))
+        require(top == bottom * p**4, p)
+    print("All seven readings and all seven fourth-power identities match")
+
+
+def check_mean_references() -> None:
+    # Use the recorded prime inputs, independently of the integer-only search.
+    logs = [
+        {pow(g, j, m): j % 5 for j in range(m - 1)}
+        for m, g in ((11, 2), (31, 3), (41, 6))
+    ]
+    vectors = list(product(range(5), repeat=3))
+    directions = [v for v in vectors if next((x for x in v if x), 0) == 1]
+    planes = {w: [z for z in vectors if orthogonal(z, w, 5)] for w in directions}
+    rows = records("preprints/arithmetic/notes/mean-batches.csv")
+    require(len({r["N"] for r in rows}) == len(rows) == 140, "Mean trials")
+    require(len(directions) == 31, "Projective directions")
+    for r in rows:
+        p, q = int(r["p"]), int(r["q"])
+        require(p * q == int(r["N"]) and p < q, r["N"])
+        labels = {
+            prime: tuple(
+                log[prime % m] for log, m in zip(logs, (11, 31, 41), strict=True)
+            )
+            for prime in (p, q)
+        }
+        masses = {
+            z: prod(a for a, label in labels.items() if orthogonal(z, label, 5))
+            for z in vectors
+        }
+        total = prod(masses.values())
+        answers = []
+        for w, plane in planes.items():
+            restricted = prod(masses[z] for z in plane)
+            line = {tuple(k * x % 5 for x in w) for k in range(1, 5)}
+            target = prod(a for a, label in labels.items() if label in line)
+            require(restricted**5 == total * target**100, (r["N"], w))
+            answers.append((w, restricted, target))
+        encoded = str((total, answers)).encode("utf-8")
+        require(hashlib.sha256(encoded).hexdigest() == r["averages"], r["N"])
+    print("4,340 reference mean pairs from supplied primes. Search not rerun.")
 
 
 def depths(sizes: tuple[int, ...], word: tuple[int, ...]) -> set[int]:
@@ -194,3 +309,6 @@ if __name__ == "__main__":
     verify_register()
     check_bridges()
     check_music()
+    check_arithmetic_package()
+    check_seven_readings()
+    check_mean_references()

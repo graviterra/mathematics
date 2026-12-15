@@ -20,12 +20,16 @@ For an individual result, use the credits and sources in its paper together with
 
 **Example.** In [family 002](families/002/) the proof for eight sites starts with a list of permitted steps. That proof can be correct even if the mapping from a chemical drawing to those steps needs revision. The [graph classification](preprints/overlap/) is a different assertion with different evidence.
 
+## How to interpret an arithmetic experiment
+
+[Family 020](families/020/) separates three operations. A reduction reconstructs factors from supplied observations. A reference calculation uses known factors to check the proposed observations. A search starts from an integer and the stated public inputs. The [experiment register](preprints/arithmetic/notes/evidence.csv) records the comparison and scope of each trial. Some rows describe overlapping groups. The [blind trials](preprints/arithmetic/notes/138-blind-trials.md) used disposable examples generated for the study.
+
 ## How to read a family
 
 1. Try the smallest example. Decide which quantities can change and which must stay fixed.
 2. Find the exact statement in the cited paper. Check all restrictions, particularly whether hidden signs, reflection, relabeling or flexible angles are allowed.
 3. Use the [proof register](formalizations/) for a theorem and the [verification guide](verification/) for computational checks. A source link alone carries no assertion of fresh compilation.
-4. Follow the [subject index](catalogue/) to the prior-work comparisons, including the [qualifications on the earlier snapshot](https://github.com/graviterra/stereolib/blob/9419aa0a94fb25bc5a0f9aebdbd4688e7a628ec6/docs/research-notes/novelty/brief.md#6-qualifications-for-reading-the-catalogue).
+4. For the Stereolib studies, follow the [subject index](catalogue/) to the prior-work comparisons, including the [qualifications on the earlier snapshot](https://github.com/graviterra/stereolib/blob/9419aa0a94fb25bc5a0f9aebdbd4688e7a628ec6/docs/research-notes/novelty/brief.md#6-qualifications-for-reading-the-catalogue).
 
 ## How to correct a claim
 

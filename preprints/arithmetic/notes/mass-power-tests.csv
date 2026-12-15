@@ -1,0 +1,6 @@
+key,bits,period_tests,blocks,nonunit_blocks,proper_blocks,nontrivial_directions,hit_incidence
+U129,258,11904,384,0,0,10,12
+U134,268,11904,384,0,0,10,12
+U257,514,11904,384,0,0,10,12
+U320,640,11904,384,0,0,10,12
+U512,1024,11904,384,0,0,10,12
