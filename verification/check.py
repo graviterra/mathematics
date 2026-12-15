@@ -119,7 +119,7 @@ def verify_register() -> None:
                     line,
                 )
     entries = records("formalizations/endpoints.csv")
-    for part, expected in (("cages", 38), ("geometry", 50)):
+    for part, expected in (("cages", 38), ("geometry", 50), ("empty-simplices", 30)):
         items = [r for r in entries if r["record"] == part]
         require(len({r["line"] for r in items}) == len(items) == expected, part)
         for entry in items:
@@ -128,7 +128,7 @@ def verify_register() -> None:
             ]
             require(line == "assert_kernel_only " + entry["name_as_written"], line)
     print(
-        f"{len(families)} guides, 38 + 50 local axiom checks and "
+        f"{len(families)} guides, 38 + 50 + 30 local entry checks and "
         f"{references} checks indexed from remote entry files. No compiler invoked."
     )
 

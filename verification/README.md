@@ -12,6 +12,16 @@ python3 -B verification/check.py
 
 The checker verifies [file digests](SHA256SUMS), the paper and question indexes, local declaration lines and both listening files. It independently enumerates 256 projected words and counts the matches of the four-note stencils. For the original library it reads 87 package references. Match a downloaded ZIP to [the original checksums](records/stereolib-packages.sha256). For families 012–019 it checks the versioned paths in each guide against the [register](../formalizations/manifest.json) and totals the recorded assertion counts. The offline checker downloads nothing and does not verify remote files.
 
+## Empty lattice simplices
+
+The [reproduction guide](../preprints/empty-simplices/2026-12-15/REPLAY.md) covers the two counting functions, the capacity experiments and a fresh 51-module Lean replay. Verify the [standalone archive](../preprints/empty-simplices/2026-12-15/reproduction.zip) with the following command from the repository root.
+
+```sh
+sha256sum -c verification/records/empty-simplices.sha256
+```
+
+The [audit](../preprints/empty-simplices/2026-12-15/AUDIT.md) distinguishes unconditional results, formal arithmetic under explicit hypotheses and written arguments.
+
 ## Check a study from families 012–019
 
 1. Choose a family in the [proof register](../formalizations/). The family’s own `stereolib_commit` pins the study, the distributed ZIP, the entry point and the selected declaration files.
@@ -50,9 +60,9 @@ The [cage report](data/cages.json) includes 96 relabelings and the counts 0, 2, 
 
 ## Read the Lean evidence
 
-[Source register](../formalizations/README.md) · [The 88 local assertion lines](../formalizations/endpoints.csv) · [Source inventory](records/origin.csv)
+[Source register](../formalizations/README.md) · [The 118 local entry assertions](../formalizations/endpoints.csv) · [Source inventory](records/origin.csv)
 
-The two local logs describe earlier focused runs on Lean 4.28.0 with cached dependencies, a 4 GiB aggregate memory limit and swap disabled for the build scope. Lake warned of local changes in dependency checkouts. Original filenames and module imports are preserved. Logs abbreviate the original project directory. Assertions count checks in two entry files. A correct axiom check still requires reading the statement to understand its assumptions.
+The two archived geometry logs describe earlier focused runs on Lean 4.28.0 with cached dependencies, a 4 GiB aggregate memory limit and swap disabled for the build scope. Lake warned of local changes in dependency checkouts. Original filenames and module imports are preserved. Logs abbreviate the original project directory. Assertions count checks in two entry files. A correct axiom check still requires reading the statement to understand its assumptions.
 
 For a tracked Git checkout, inspect each plan separately from the collection root. The following commands only print plans. They should select 98 and 134 project modules respectively.
 
@@ -62,7 +72,7 @@ python3 -B tools/build_lean_project_bounded.py --check --module TetraStereo.Comb
 python3 -B tools/build_lean_project_bounded.py --check --module TetraStereo.Combinatorics.UniversalResults
 ```
 
-The combined source extract contains 193 project modules. The earlier cage log counted a smaller source tree. The helper reads the Git index, so plan inspection requires a checkout. The original Lakefile refers to unrelated targets outside this extract. Never run an umbrella build. Any actual compilation requires the bounded helper, a single reviewed module and an enforced aggregate memory limit covering every descendant. See [Stereolib's build rules](https://github.com/graviterra/stereolib/blob/9419aa0a94fb25bc5a0f9aebdbd4688e7a628ec6/BUILDING.md). There was no new Lean compilation for this edition.
+The combined source extract contains 193 project modules. The earlier cage log counted a smaller source tree. The helper reads the Git index, so plan inspection requires a checkout. The original Lakefile refers to unrelated targets outside this extract. Never run an umbrella build. Any actual compilation requires the bounded helper, a single reviewed module and an enforced aggregate memory limit covering every descendant. See [Stereolib's build rules](https://github.com/graviterra/stereolib/blob/9419aa0a94fb25bc5a0f9aebdbd4688e7a628ec6/BUILDING.md). The two geometry logs are preserved records. The empty-simplex study above has a separate fresh run.
 
 ## Source boundaries
 

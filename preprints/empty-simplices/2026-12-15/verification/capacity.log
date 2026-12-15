@@ -1,0 +1,9 @@
+1/log(4) is in (721347520444/10^12, 721347520445/10^12)
+1/log(2.229671139787) is in (1247109661780/10^12, 1247109661781/10^12)
+1/log(2.2297163382) is in (1247078135242/10^12, 1247078135243/10^12)
+1/log(2.2204097937929) is in (1253617044573/10^12, 1253617044574/10^12)
+1/log(2.2203999452) is in (1253624015238/10^12, 1253624015239/10^12)
+708 dimensions, input {7: 42, 8: 1280424, 9: 28}, base > 22203999452/10^10
+708 dimensions, input {8: 1270863}, base > 22203761872/10^10
+Marker witnesses verified for every cutoff and multiplicity at odd primes below 500
+External row and letter tests omitted. Supply --artifact to run them.

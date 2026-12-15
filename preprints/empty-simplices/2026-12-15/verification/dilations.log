@@ -1,0 +1,17 @@
+Planar labels through layer two, (modulus, first failure or 3) [((2, 2), 1), ((3, 1), 70), ((4, 1), 407), ((4, 2), 48), ((5, 1), 1304), ((5, 2), 720)] and two binary third-layer controls
+Prime 211, ranks 3, 424 and 427 vertices, projective messages with both extensions 44733 distribution [((0, 0), 1), ((0, 1), 22154), ((1, 1), 212), ((2, 1), 22366)]
+Scalar label multisets 189 successive layer comparisons 189
+Six-coordinate incidence decompositions 72029
+Sharp rank-two codes through prime 97, words including zero 131592
+Odd overlength profile boundary tests through prime 293 131817
+Prime 5 class size 2 min nonzero cost 120/20 det -10
+Prime 5 class size 3 min nonzero cost 240/20 det -10
+Prime 7 class size 2 min nonzero cost 336/42 det 196
+Prime 7 class size 3 min nonzero cost 336/42 det 196
+Prime 11 class size 2 min nonzero cost 1320/110 det -234256
+Prime 11 class size 3 min nonzero cost 528/110 det -234256
+standard_15 h* {0: 1, 6: 18, 7: 6} first excess 6 lattice points there 38778
+exceptional_15 h* {0: 1, 6: 21, 7: 1, 8: 1, 9: 1} first excess 6 lattice points there 38781
+odd_31 h* {0: 1, 14: 102, 15: 66} first excess 14 lattice points there 114955808630
+even_30 h* {0: 1, 14: 240, 15: 48} first excess 14 lattice points there 78378960600
+Mixed and prime-power group elements checked 45028

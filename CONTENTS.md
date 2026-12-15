@@ -41,7 +41,7 @@ A family brings together arguments, examples and checks that address the same qu
 
 | Family | Central question | Evidence |
 |---|---|---|
-| [001 · Empty simplices](families/001/) | How many independent generators can a lattice quotient require? | [Written argument](preprints/reslift/) for the logarithmic deficit, with earlier zero-sum estimates. |
+| [001 · Empty simplices](families/001/) | How many independent generators can a lattice quotient require? | [Lean proofs and manuscript](preprints/empty-simplices/2026-12-15/) for the logarithmic deficit, its leading term and a two-series classification. The exact coefficient remains open. |
 | [004 · Binary coverage](families/004/) | Can the same decoder coexist with a different number of missing lattice classes? | [Written sharp bound](preprints/seam/), supporting Lean lemmas and [explicit examples](preprints/one-decoder/). |
 | [005 · Parity under joining](families/005/) | Can every proper connected part pass a test while the whole tree fails? | [Written tree construction](preprints/join/) with hidden coordinates and finite checks. |
 

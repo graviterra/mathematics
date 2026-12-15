@@ -8,7 +8,13 @@ Three bridges join two benzene rings in a fixed projection. Each ring lies at on
 
 [**Explore all 19 families**](CONTENTS.md) · [Illustrated overview of 001–011](OVERVIEW.pdf) · [Motion and measurement, 012–019](GEOMETRY.pdf) · [Find a paper](preprints/) · [Check a result](verification/)
 
-## Read the paper and inspect the evidence
+## The sixth count determines every count
+
+Two 14-dimensional lattice simplices have the same volume, the same group of lattice classes and the same lattice-point counts at the first five dilations. Enlarge each by a factor of six. One contains **38,778** integer points and the other **38,781**. Under the [precise group and emptiness assumptions](preprints/empty-simplices/2026-12-15/), those are the only two possibilities. Lean verifies that this one count determines the counts at every integer dilation.
+
+[**Read the 16-page empty-simplex draft**](preprints/empty-simplices/2026-12-15/manuscript.pdf) · [See the classification proof](preprints/empty-simplices/2026-12-15/lean/TetraStereo/Combinatorics/EmptySimplexClassification.lean) · [Reproduce the results](preprints/empty-simplices/2026-12-15/REPLAY.md)
+
+## Straight-edge motion of ring skeletons
 
 [**Six-vertex motion · 16 pages**](manuscript/original/manuscript.pdf) · [Integrated draft](manuscript/integrated/manuscript.pdf) · [Sources, verification data and controls](manuscript/) · [97 offline study packages](verification/packages/)
 
@@ -29,7 +35,7 @@ For one pattern, three reference comparisons leave 226, then 29, then nine possi
 | [**Hear two chords**](families/008/) | Two different chords contain every interval once. On a larger scale one of them becomes a detector for a difference that every three-note test misses. [Open the listening experiment](experiments/) |
 | [**Release one turn**](families/010/) | Five choices force two atoms to coincide. Remove just one and either two or four spatial arrangements survive, depending on which choice you release. |
 | [**Follow two incompatible records**](families/007/) | A conversion gives the same text for two observations that each allow 20 configurations and have none in common. |
-| [**Count the missing dimensions**](families/001/) | An argument about integer points proposes an answer to a published question on empty simplices. Follow the construction both ways and see which estimate was already known. |
+| [**Count the missing dimensions**](families/001/) | The largest cyclicity rank of an empty simplex falls short of its dimension by a logarithmic term. What determines the coefficient? |
 
 **How much precision does the musical example need?** In the two molecular models, a four-carbon shape occurs three times in one and twice in the other. [The distinction survives rounding distances to whole picometres](families/008/#does-the-difference-survive-rounding).
 

@@ -1,10 +1,14 @@
 # What has a Lean statement?
 
-[Family guides](../CONTENTS.md) · [Machine-readable register](manifest.json) · [Assertions at the two local entry points](endpoints.csv) · [How to check](../verification/)
+[Family guides](../CONTENTS.md) · [Machine-readable register](manifest.json) · [Assertions at the three local entry points](endpoints.csv) · [How to check](../verification/)
 
 Each entry identifies the scope of the selected declarations. The register uses the original qualified names. The links point to either the exact Stereolib snapshot or a local source copy. A theorem about an input model leaves open the choice of that model. An empty list means no declaration is offered here for the principal claim.
 
-## Two recorded proof runs with local sources
+## Empty lattice simplices
+
+[EmptySimplexResults](../preprints/empty-simplices/2026-12-15/lean/TetraStereo/Combinatorics/EmptySimplexResults.lean) selects 51 project modules. Its 30 entry assertions form part of the 198 assertion lines across those files. Some check the same theorem. The [plan](../preprints/empty-simplices/2026-12-15/lean/plan.log) and [recorded run](../preprints/empty-simplices/2026-12-15/verification/lean-build.log) use fresh local modules and cached Mathlib dependencies. See [proof coverage](../preprints/empty-simplices/2026-12-15/AUDIT.md) and the [bounded replay instructions](../preprints/empty-simplices/2026-12-15/REPLAY.md).
+
+## Two archived geometry runs with local sources
 
 | Entry point | Project modules selected | Axiom checks at entry | Original run |
 |---|---:|---:|---|
@@ -15,7 +19,7 @@ The entries count checks at these two files. The modules overlap. The build logs
 
 ## Eight recorded runs in Stereolib
 
-The [register](manifest.json) uses its top-level revision for families 001–011. Each family from 012 onward specifies its own revision, article, package, entry file and selected declarations. The development archive digest identifies the original source. Separate [download checksums](../verification/records/geometry-packages.sha256) cover the distributed ZIP files.
+The [register](manifest.json) uses its top-level revision for Stereolib declarations in families 001–011. Local declarations have their own file paths and digests. Each family from 012 onward specifies its own revision, article, package, entry file and selected declarations. The development archive digest identifies the original source. Separate [download checksums](../verification/records/geometry-packages.sha256) cover the distributed ZIP files.
 
 | Entry point | Project modules selected | Axiom checks at entry | Source package |
 |---|---:|---:|---|
@@ -34,7 +38,7 @@ The eight entry files contain 777 `assert_kernel_only` lines in total. Counts in
 
 ### [001 · Empty lattice simplices and the logarithmic cyclicity deficit](../families/001/README.md)
 
-Supporting residue lemmas. The logarithmic bound and simplex lifting argument are written.
+The [standalone study](../preprints/empty-simplices/2026-12-15/) proves the logarithmic deficit, the leading coefficient formula and the two counting functions at prime five in homogeneous coordinates. The projection argument in higher rank and most of the numerical analysis are written. The four earlier supporting lemmas below remain pinned to Stereolib.
 
 [Companion reading](../preprints/reslift/)
 

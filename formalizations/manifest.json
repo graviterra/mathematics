@@ -5,7 +5,7 @@
     {
       "id": "001",
       "guide": "families/001/README.md",
-      "scope": "Supporting residue lemmas. The logarithmic bound and simplex lifting argument are written.",
+      "scope": "Logarithmic deficit, leading coefficient formula, uniform integer bounds, sharp high-dilation maximum and classification of the two series over F₅ in homogeneous lattice coordinates. Cap arithmetic has explicit input hypotheses. See the study audit for written proofs and external inputs.",
       "declarations": [
         {
           "name": "TetraStereo.Combinatorics.ContactResidueDescent.descent",
@@ -34,8 +34,232 @@
           "line": 95,
           "edition": "stereolib",
           "sha256": "73a8ac91d95ce519f1fdc2051efdb90f71717b74e74e6f3e591b5fd962bb4bdd"
+        },
+        {
+          "name": "EmptySimplex.edge_quotient",
+          "file": "preprints/empty-simplices/2026-12-15/lean/TetraStereo/Combinatorics/EmptySimplexLattice.lean",
+          "line": 90,
+          "edition": "local",
+          "sha256": "e317091d960ec1ba7c09c2c30dd815dcc86ec5db30bb75a7c6864666e4138e41"
+        },
+        {
+          "name": "EmptySimplex.clear_iff",
+          "file": "preprints/empty-simplices/2026-12-15/lean/TetraStereo/Combinatorics/EmptySimplexGeometry.lean",
+          "line": 66,
+          "edition": "local",
+          "sha256": "99bde73efb9173f2561d976482d775b4cc025cca28e64fbabda1aad6367867e4"
+        },
+        {
+          "name": "EmptySimplex.point_count",
+          "file": "preprints/empty-simplices/2026-12-15/lean/TetraStereo/Combinatorics/EmptySimplexLowerCount.lean",
+          "line": 103,
+          "edition": "local",
+          "sha256": "f2cbb435f669bb62105b87b0477959bc687d187b69889ed80e63a9de480c3992"
+        },
+        {
+          "name": "EmptySimplexGenerators.generators_iff",
+          "file": "preprints/empty-simplices/2026-12-15/lean/TetraStereo/Combinatorics/EmptySimplexGenerators.lean",
+          "line": 229,
+          "edition": "local",
+          "sha256": "9482d461ef356a84e7e4e8403f3b12565c45ae16517cf1582d6822160b2729d0"
+        },
+        {
+          "name": "EmptySimplex.maximum_iff",
+          "file": "preprints/empty-simplices/2026-12-15/lean/TetraStereo/Combinatorics/EmptySimplexCyclicity.lean",
+          "line": 25,
+          "edition": "local",
+          "sha256": "fefd80b5843c0c71a8b8bcaed833a220c4cdfcbcc6201bee9428eaba5e2a9e02"
+        },
+        {
+          "name": "EmptySimplex.exists_maximum",
+          "file": "preprints/empty-simplices/2026-12-15/lean/TetraStereo/Combinatorics/EmptySimplexDilations.lean",
+          "line": 32,
+          "edition": "local",
+          "sha256": "f27476800a1716535a100ad8b683d77bdeccb003c901e56bea54b3a568fab807"
+        },
+        {
+          "name": "EmptySimplexPacking.layers_iff",
+          "file": "preprints/empty-simplices/2026-12-15/lean/TetraStereo/Combinatorics/EmptySimplexPacking.lean",
+          "line": 225,
+          "edition": "local",
+          "sha256": "f365ebe4b067e21229656da793e01fceed4880ea690ea94a4c5a1a9e3a131a41"
+        },
+        {
+          "name": "EmptySimplex.rank_iff_safe",
+          "file": "preprints/empty-simplices/2026-12-15/lean/TetraStereo/Combinatorics/EmptySimplexDuality.lean",
+          "line": 167,
+          "edition": "local",
+          "sha256": "13cfb7654466317adcfc6ff8c7afdc9a958db6169a2caef864267a1b7616705b"
+        },
+        {
+          "name": "EmptySimplex.Contraction.weak_bound",
+          "file": "preprints/empty-simplices/2026-12-15/lean/TetraStereo/Combinatorics/EmptySimplexContraction.lean",
+          "line": 227,
+          "edition": "local",
+          "sha256": "c7215956cfb98aae005688f172e3b0905e7a446eff0ff8d6aaa95f8307f4e4ce"
+        },
+        {
+          "name": "EmptySimplex.ordinary",
+          "file": "preprints/empty-simplices/2026-12-15/lean/TetraStereo/Combinatorics/EmptySimplexCyclicity.lean",
+          "line": 49,
+          "edition": "local",
+          "sha256": "fefd80b5843c0c71a8b8bcaed833a220c4cdfcbcc6201bee9428eaba5e2a9e02"
+        },
+        {
+          "name": "EmptySimplex.logarithmic",
+          "file": "preprints/empty-simplices/2026-12-15/lean/TetraStereo/Combinatorics/EmptySimplexOrdinary.lean",
+          "line": 100,
+          "edition": "local",
+          "sha256": "b0ae47867e7889bc778b2bc9c82f6c1e26f0cf599479a31f064afc46b3e29f97"
+        },
+        {
+          "name": "EmptySimplex.leading",
+          "file": "preprints/empty-simplices/2026-12-15/lean/TetraStereo/Combinatorics/EmptySimplexLimit.lean",
+          "line": 55,
+          "edition": "local",
+          "sha256": "878172d7325d240e7714c2826ac9272af4b838d96dc46c0e58f51433688ea5d8"
+        },
+        {
+          "name": "EmptySimplex.strict_upper",
+          "file": "preprints/empty-simplices/2026-12-15/lean/TetraStereo/Combinatorics/EmptySimplexNine.lean",
+          "line": 42,
+          "edition": "local",
+          "sha256": "7f5b9afc71b8be0cdf11a775820c57bf64e4af32412c405e391bc61b3d8cf16a"
+        },
+        {
+          "name": "EmptySimplex.uniform",
+          "file": "preprints/empty-simplices/2026-12-15/lean/TetraStereo/Combinatorics/EmptySimplexDilations.lean",
+          "line": 49,
+          "edition": "local",
+          "sha256": "f27476800a1716535a100ad8b683d77bdeccb003c901e56bea54b3a568fab807"
+        },
+        {
+          "name": "EmptySimplex.short",
+          "file": "preprints/empty-simplices/2026-12-15/lean/TetraStereo/Combinatorics/EmptySimplexCyclicity.lean",
+          "line": 140,
+          "edition": "local",
+          "sha256": "fefd80b5843c0c71a8b8bcaed833a220c4cdfcbcc6201bee9428eaba5e2a9e02"
+        },
+        {
+          "name": "EmptySimplex.high_dilations",
+          "file": "preprints/empty-simplices/2026-12-15/lean/TetraStereo/Combinatorics/EmptySimplexCyclicity.lean",
+          "line": 132,
+          "edition": "local",
+          "sha256": "fefd80b5843c0c71a8b8bcaed833a220c4cdfcbcc6201bee9428eaba5e2a9e02"
+        },
+        {
+          "name": "EmptySimplex.sharp_even",
+          "file": "preprints/empty-simplices/2026-12-15/lean/TetraStereo/Combinatorics/EmptySimplexCyclicity.lean",
+          "line": 52,
+          "edition": "local",
+          "sha256": "fefd80b5843c0c71a8b8bcaed833a220c4cdfcbcc6201bee9428eaba5e2a9e02"
+        },
+        {
+          "name": "EmptySimplex.sharp_odd",
+          "file": "preprints/empty-simplices/2026-12-15/lean/TetraStereo/Combinatorics/EmptySimplexCyclicity.lean",
+          "line": 57,
+          "edition": "local",
+          "sha256": "fefd80b5843c0c71a8b8bcaed833a220c4cdfcbcc6201bee9428eaba5e2a9e02"
+        },
+        {
+          "name": "EmptySimplex.two_factors_even",
+          "file": "preprints/empty-simplices/2026-12-15/lean/TetraStereo/Combinatorics/EmptySimplexDilations.lean",
+          "line": 10,
+          "edition": "local",
+          "sha256": "f27476800a1716535a100ad8b683d77bdeccb003c901e56bea54b3a568fab807"
+        },
+        {
+          "name": "EmptySimplex.two_factors_odd",
+          "file": "preprints/empty-simplices/2026-12-15/lean/TetraStereo/Combinatorics/EmptySimplexDilations.lean",
+          "line": 21,
+          "edition": "local",
+          "sha256": "f27476800a1716535a100ad8b683d77bdeccb003c901e56bea54b3a568fab807"
+        },
+        {
+          "name": "EmptySimplexArc.even",
+          "file": "preprints/empty-simplices/2026-12-15/lean/TetraStereo/Combinatorics/EmptySimplexArc.lean",
+          "line": 178,
+          "edition": "local",
+          "sha256": "3bad7e51aaefb8356a7069ce4db5605147a11bd73f3bd06988f4081743e1861d"
+        },
+        {
+          "name": "EmptySimplexArc.odd",
+          "file": "preprints/empty-simplices/2026-12-15/lean/TetraStereo/Combinatorics/EmptySimplexArc.lean",
+          "line": 185,
+          "edition": "local",
+          "sha256": "3bad7e51aaefb8356a7069ce4db5605147a11bd73f3bd06988f4081743e1861d"
+        },
+        {
+          "name": "EmptySimplexRigidity.even_rigidity",
+          "file": "preprints/empty-simplices/2026-12-15/lean/TetraStereo/Combinatorics/EmptySimplexRigidity.lean",
+          "line": 15,
+          "edition": "local",
+          "sha256": "44b2cd371fba9635175ef10dc44a6e087135f6c23405788146d2e08d40b26d73"
+        },
+        {
+          "name": "EmptySimplexRigidity.ordinary_form",
+          "file": "preprints/empty-simplices/2026-12-15/lean/TetraStereo/Combinatorics/EmptySimplexEquality.lean",
+          "line": 51,
+          "edition": "local",
+          "sha256": "d821074ba2ba576c3307ecfddd41e8ab93a8e88b6d17593d1702bd08d547f9e9"
+        },
+        {
+          "name": "EmptySimplexRigidity.five_rigidity",
+          "file": "preprints/empty-simplices/2026-12-15/lean/TetraStereo/Combinatorics/EmptySimplexEquality.lean",
+          "line": 48,
+          "edition": "local",
+          "sha256": "d821074ba2ba576c3307ecfddd41e8ab93a8e88b6d17593d1702bd08d547f9e9"
+        },
+        {
+          "name": "EmptySimplexFive.two_numerators",
+          "file": "preprints/empty-simplices/2026-12-15/lean/TetraStereo/Combinatorics/EmptySimplexClassification.lean",
+          "line": 19,
+          "edition": "local",
+          "sha256": "6af6ac536eae59afd793e879844bfc0e82ad80b008fd8eda9eb4cad851143610"
+        },
+        {
+          "name": "EmptySimplexFive.classification",
+          "file": "preprints/empty-simplices/2026-12-15/lean/TetraStereo/Combinatorics/EmptySimplexClassification.lean",
+          "line": 41,
+          "edition": "local",
+          "sha256": "6af6ac536eae59afd793e879844bfc0e82ad80b008fd8eda9eb4cad851143610"
+        },
+        {
+          "name": "EmptySimplexFive.sixth_test",
+          "file": "preprints/empty-simplices/2026-12-15/lean/TetraStereo/Combinatorics/EmptySimplexClassification.lean",
+          "line": 56,
+          "edition": "local",
+          "sha256": "6af6ac536eae59afd793e879844bfc0e82ad80b008fd8eda9eb4cad851143610"
+        },
+        {
+          "name": "EmptySimplexCapArithmetic.exists_mixed",
+          "file": "preprints/empty-simplices/2026-12-15/lean/TetraStereo/Combinatorics/EmptySimplexCapArithmetic.lean",
+          "line": 186,
+          "edition": "local",
+          "sha256": "90d059385d86b17f4ff9863c85a27087b9f9d5617a31dd382d710b70c856539c"
+        },
+        {
+          "name": "EmptySimplexCapArithmetic.cyclic_arithmetic",
+          "file": "preprints/empty-simplices/2026-12-15/lean/TetraStereo/Combinatorics/EmptySimplexResults.lean",
+          "line": 16,
+          "edition": "local",
+          "sha256": "6385eada84e88fe3b08b909086fe35cbe30e6c951a2df9481bd6d224766f1dad"
         }
-      ]
+      ],
+      "supplement": {
+        "paper": "preprints/empty-simplices/2026-12-15/manuscript.pdf",
+        "review": "preprints/empty-simplices/2026-12-15/AUDIT.md",
+        "package": "preprints/empty-simplices/2026-12-15/reproduction.zip",
+        "package_sha256": "d375e9161df1a9a777916514aff35e7bb9011dfe57ceac76d0702c23a7f146d2",
+        "plan": "preprints/empty-simplices/2026-12-15/lean/plan.log",
+        "log": "preprints/empty-simplices/2026-12-15/verification/lean-build.log",
+        "entry": {
+          "file": "preprints/empty-simplices/2026-12-15/lean/TetraStereo/Combinatorics/EmptySimplexResults.lean",
+          "sha256": "6385eada84e88fe3b08b909086fe35cbe30e6c951a2df9481bd6d224766f1dad",
+          "assertions": 30,
+          "selected_modules": 51
+        }
+      }
     },
     {
       "id": "002",

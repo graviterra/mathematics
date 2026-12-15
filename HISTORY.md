@@ -1,5 +1,9 @@
 # Edition history
 
+## 15 December 2026 · Empty lattice simplices
+
+[Family 001](families/001/) now includes a [16-page draft](preprints/empty-simplices/2026-12-15/manuscript.pdf), [Lean proofs](preprints/empty-simplices/2026-12-15/lean/TetraStereo/Combinatorics/EmptySimplexResults.lean), four sets of coordinates and a separate [reproduction archive](preprints/empty-simplices/2026-12-15/reproduction.zip). The formalization identifies the limit of the ordinary deficit divided by log n. The [numerical interval](preprints/empty-simplices/2026-12-15/) uses an external bound. The exact value of the limit remains open. The [internal review](preprints/empty-simplices/2026-12-15/AUDIT.md) records the proof boundaries. This study is separate from the 97 archived packages.
+
 ## 15 December 2026 · Public release
 
 Graviterra made the collection public with 19 research families and 97 offline study packages. The archived papers, review PDFs and verification records are unchanged from [the preceding snapshot](https://github.com/graviterra/mathematics/commit/810df1cb9dca767982c3c5ac9dfe207b5e27086e). Private review labels in those files identify the edition in which they were prepared.
