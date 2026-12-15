@@ -1,0 +1,17 @@
+bounded Lean build: exact topological plan contains 217 modules
+bounded Lean build: dependency selection contains 15 modules
+  TetraStereo.KernelOnly
+  TetraStereo.Combinatorics.UniversalModeLiftClasses
+  TetraStereo.Combinatorics.UniversalModeLiftBit
+  TetraStereo.Combinatorics.UniversalModeLiftWindow
+  TetraStereo.Combinatorics.UniversalModeLiftAdaptive
+  TetraStereo.Combinatorics.UniversalModeLiftRadicals
+  TetraStereo.Combinatorics.UniversalModeLiftCoordinates
+  TetraStereo.Combinatorics.UniversalModeLiftDistances
+  TetraStereo.Combinatorics.UniversalModeLiftTemplates
+  TetraStereo.Combinatorics.UniversalModeLiftMasks
+  TetraStereo.Combinatorics.UniversalModeLiftProfile
+  TetraStereo.Combinatorics.UniversalModeLiftDegrees
+  TetraStereo.Combinatorics.UniversalModeLiftGraph
+  TetraStereo.Combinatorics.UniversalModeLiftDecoder
+  TetraStereo.Combinatorics.UniversalModeLiftReadout

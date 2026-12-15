@@ -1,0 +1,54 @@
+Effective cgroup cap: 5368709120, swap 0
+bounded Lean build: exact topological plan contains 217 modules
+bounded Lean build: dependency selection contains 15 modules
+bounded Lean build: [1/217] TetraStereo/KernelOnly.lean
+✔ [2/2] Built TetraStereo.KernelOnly (450ms)
+Build completed successfully (2 jobs).
+bounded Lean build: [2/217] TetraStereo/Combinatorics/UniversalModeLiftClasses.lean
+✔ [3/3] Built TetraStereo.Combinatorics.UniversalModeLiftClasses (56s)
+Build completed successfully (3 jobs).
+bounded Lean build: [3/217] TetraStereo/Combinatorics/UniversalModeLiftBit.lean
+✔ [4/4] Built TetraStereo.Combinatorics.UniversalModeLiftBit (33s)
+Build completed successfully (4 jobs).
+bounded Lean build: [4/217] TetraStereo/Combinatorics/UniversalModeLiftWindow.lean
+✔ [5/5] Built TetraStereo.Combinatorics.UniversalModeLiftWindow (25s)
+Build completed successfully (5 jobs).
+bounded Lean build: [5/217] TetraStereo/Combinatorics/UniversalModeLiftAdaptive.lean
+✔ [6/6] Built TetraStereo.Combinatorics.UniversalModeLiftAdaptive (25s)
+Build completed successfully (6 jobs).
+bounded Lean build: [6/217] TetraStereo/Combinatorics/UniversalModeLiftRadicals.lean
+✔ [1464/1464] Built TetraStereo.Combinatorics.UniversalModeLiftRadicals (9.6s)
+Build completed successfully (1464 jobs).
+bounded Lean build: [7/217] TetraStereo/Combinatorics/UniversalModeLiftCoordinates.lean
+✔ [1465/1465] Built TetraStereo.Combinatorics.UniversalModeLiftCoordinates (3.0s)
+Build completed successfully (1465 jobs).
+bounded Lean build: [8/217] TetraStereo/Combinatorics/UniversalModeLiftDistances.lean
+✔ [1470/1470] Built TetraStereo.Combinatorics.UniversalModeLiftDistances (1.9s)
+Build completed successfully (1470 jobs).
+bounded Lean build: [9/217] TetraStereo/Combinatorics/UniversalModeLiftTemplates.lean
+✔ [1471/1471] Built TetraStereo.Combinatorics.UniversalModeLiftTemplates (19s)
+Build completed successfully (1471 jobs).
+bounded Lean build: [10/217] TetraStereo/Combinatorics/UniversalModeLiftMasks.lean
+✔ [1472/1472] Built TetraStereo.Combinatorics.UniversalModeLiftMasks (8.9s)
+Build completed successfully (1472 jobs).
+bounded Lean build: [11/217] TetraStereo/Combinatorics/UniversalModeLiftProfile.lean
+✔ [1473/1473] Built TetraStereo.Combinatorics.UniversalModeLiftProfile (1.0s)
+Build completed successfully (1473 jobs).
+bounded Lean build: [12/217] TetraStereo/Combinatorics/UniversalModeLiftDegrees.lean
+✔ [1474/1474] Built TetraStereo.Combinatorics.UniversalModeLiftDegrees (7.9s)
+Build completed successfully (1474 jobs).
+bounded Lean build: [13/217] TetraStereo/Combinatorics/UniversalModeLiftGraph.lean
+✔ [1475/1475] Built TetraStereo.Combinatorics.UniversalModeLiftGraph (2.2s)
+Build completed successfully (1475 jobs).
+bounded Lean build: [14/217] TetraStereo/Combinatorics/UniversalModeLiftDecoder.lean
+✔ [1476/1476] Built TetraStereo.Combinatorics.UniversalModeLiftDecoder (1.8s)
+Build completed successfully (1476 jobs).
+bounded Lean build: [15/217] TetraStereo/Combinatorics/UniversalModeLiftReadout.lean
+✔ [1477/1477] Built TetraStereo.Combinatorics.UniversalModeLiftReadout (2.0s)
+Build completed successfully (1477 jobs).
+bounded Lean build: completed [15/217] modules
+
+real	3m34.202s
+user	3m20.858s
+sys	0m13.495s
+Peak: 2617757696

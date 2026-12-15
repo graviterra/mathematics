@@ -4,6 +4,8 @@
 
 **A pattern chosen in advance needs five positions. A pattern chosen after looking at a single disagreement count needs four.** This comparison holds on twelve binary cells arranged in a circle. The output is the pattern up to rotation, reversal and simultaneous sign change. Both procedures need only one additional bit beyond the initial six counts.
 
+**[From 216 atomic coordinates to the ring class](coordinates.md)** · A second way to obtain the deciding bit uses an edge count in a proximity graph. Lean proves that this readout works in any atom order under the stated error bound. [26 named results](coordinates.md#proof-register) · [Build record](coordinates-build.log)
+
 ## What the observer knows
 
 Let $w_i$ be the bit at cell $i$ with indices modulo twelve. Its integer encoding is $\sum_i 2^i w_i$. For $d=1,\ldots,6$ record
@@ -39,7 +41,7 @@ If $H_6=10$, use {0, 1, 2, 6}. Otherwise use {0, 1, 2, 3}. Report whether the co
 
 In the ideal 72-carbon example each cell contains six carbons and twelve hydrogens. A cell sign is a model choice. The earlier molecular replay supplies actual coordinates and an exact distance histogram. Six distinguishable length bins in that construction recover the profile. A different solution counts edges between vertices of degrees 183 and 192 in a proximity graph with threshold 27.67463 Å, then keeps the second least significant bit. The [graph replay](https://github.com/graviterra/stereolib/blob/31c77b94d28dc0ba9cea38fab72fc8b611b32b1c/docs/research-notes/geometry/modes/README.md#one-extra-bit-is-both-necessary-and-sufficient) checks the arithmetic formula against the graph for all 4,096 words.
 
-The Lean proofs cover the binary model and the arithmetic expression. The transfer to atomic coordinates is a separate exact calculation. The size bound concerns one fixed or profile-selected set of offsets. A statistic combining several different quartets is outside that comparison. The bit count does not measure experimental work. The model identifies mirror partners and supplies no claim of chemical stability.
+The [coordinate proof](coordinates.md) now derives the six counts and the full edge count directly from the supplied real geometry. It permits independent errors of at most 0.000100 Å per Cartesian component. The size bound concerns one fixed or profile-selected set of offsets. A statistic combining several different quartets is outside that comparison. The bit count does not measure experimental work. The model identifies mirror partners and supplies no claim of chemical stability.
 
 ## Proof register
 

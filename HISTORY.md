@@ -1,5 +1,9 @@
 # Edition history
 
+## 15 December 2026 · From atomic coordinates to a single ring class
+
+The [coordinate proof](formalizations/twelve-cell/coordinates.md) adds ten modules and 26 named checks matching [Stereolib](https://github.com/graviterra/stereolib/commit/5170d33f0048bde4eb7ae638bf2070e3eb0d2e5a). It proves the proximity edge count under bounded coordinate errors and removes the need to supply the decoder with a cell assignment. A [fresh focused build](formalizations/twelve-cell/coordinates-build.log) covers the complete 15-module chain. The original ideal calculation remains an independent check.
+
 ## 15 December 2026 · One bit for twelve binary cells
 
 The [four lift modules](formalizations/twelve-cell/) extend the geometry work with 18 checked results on finite reconstruction. The files match the [fourth Stereolib revision in this sequence](https://github.com/graviterra/stereolib/commit/31c77b94d28dc0ba9cea38fab72fc8b611b32b1c). The original eight packages, 223-check register and 146-declaration selection remain unchanged. The molecular interpretation uses the accompanying exact calculation.

@@ -4,6 +4,8 @@
 
 [**Results by subject**](#theorems-and-proofs-by-subject) · [**Lean proofs by name**](formalizations/THEOREMS.md) · [All 20 guides](CONTENTS.md) · [Papers and data](preprints/) · [Reproduce a result](verification/)
 
+**[Which distances meet at the same atom?](formalizations/twelve-cell/coordinates.md)** · Six counts leave four pairs of ring patterns tied. One bit from a proximity graph separates them all. [Lean proves](formalizations/twelve-cell/coordinates.md#proof-register) that the 216 points may arrive in any order, with errors up to 0.000100 Å per coordinate in the twelve-cell model.
+
 **[A first measurement saves one position on a ring](formalizations/twelve-cell/)** · One fixed pattern needs five positions. Let the count of opposite-cell disagreements choose the pattern and four suffice. The [18 named results](formalizations/twelve-cell/#proof-register) cover all 4,096 binary inputs in the twelve-cell model.
 
 **[Six results at the interface of chemistry and mathematics](FINDINGS.md)** · Why a partial molecular record can lose information in conversion, how to choose a decisive distance, and when five sites can settle a handedness check. Each example pairs its mathematical assumptions with the consequence for a chemist.

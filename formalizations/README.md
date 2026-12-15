@@ -6,6 +6,8 @@ Each entry identifies the scope of the selected declarations. The register uses 
 
 ## Twelve-cell reconstruction
 
+The [coordinate proof and 26 named checks](twelve-cell/coordinates.md) derive the graph statistic from the 216 measured points and recover a unique representative in any atom order. [Replay all 15 modules](twelve-cell/coordinates.md#replay).
+
 The [four proofs and eighteen checks](twelve-cell/) give the full ambiguity of six disagreement counts on twelve cells. Every fixed four-position pattern leaves a tie. Choosing between two patterns using the antipodal count resolves all 122 classes. This is a separate extension of the [ring measurements study](../preprints/geometry/2026-12-15/#modes).
 
 ## Arithmetic reconstruction

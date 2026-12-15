@@ -1,5 +1,7 @@
 # Twenty questions from ring geometry to arithmetic
 
+[Ring class from 216 points](formalizations/twelve-cell/coordinates.md) · How shared endpoints resolve four ties even after permuting the atoms.
+
 [Twelve-cell reconstruction](formalizations/twelve-cell/) · A one-bit test, four ambiguous pairs and a sharp difference between a fixed and an adaptive measurement.
 
 [Families 001–011](OVERVIEW.pdf) · [Families 012–019](GEOMETRY.pdf) · [Family 020](ARITHMETIC.pdf) · [Papers and data](preprints/) · [Index by subject](catalogue/) · [Theorems by name](formalizations/THEOREMS.md) · [Proof register](formalizations/)
