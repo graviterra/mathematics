@@ -1,0 +1,15 @@
+Aggregate MemoryMax 5368709120, MemorySwapMax 0, scope /sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/app.slice/run-p620325-i656174.scope
+bounded Lean build: exact topological plan contains 183 modules
+bounded Lean build: dependency selection contains 9 modules
+bounded Lean build: [1/183] cached TetraStereo/KernelOnly.lean
+bounded Lean build: [2/183] cached TetraStereo/Combinatorics/HexagonAlignment.lean
+bounded Lean build: [3/183] cached TetraStereo/Combinatorics/HexagonStrip.lean
+bounded Lean build: [4/183] cached TetraStereo/Combinatorics/HexagonNormal.lean
+bounded Lean build: [5/183] cached TetraStereo/Combinatorics/LeapGermGrid.lean
+bounded Lean build: [6/183] cached TetraStereo/Combinatorics/LeapGermPose.lean
+bounded Lean build: [7/183] cached TetraStereo/Combinatorics/LeapGermArc.lean
+bounded Lean build: [8/183] cached TetraStereo/Combinatorics/LeapGermScalar.lean
+bounded Lean build: [9/183] TetraStereo/Combinatorics/LeapGermRays.lean
+✔ [2396/2396] Built TetraStereo.Combinatorics.LeapGermRays (5.1s)
+Build completed successfully (2396 jobs).
+bounded Lean build: completed [9/183] modules

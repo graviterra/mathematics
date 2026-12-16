@@ -6,6 +6,8 @@
 
 [**Results by subject**](#theorems-and-proofs-by-subject) · [**Lean proofs by name**](formalizations/THEOREMS.md) · [All 20 guides](CONTENTS.md) · [Papers and data](preprints/) · [Reproduce a result](verification/)
 
+**[Removing one direction can restore a common orientation](preprints/essential-carriers/2026-12-15/)** · For every <i>N</i> ≥ 3 a connected chain of <i>N</i> + 1 rings fails a common orientation test. At each of <i>N</i> rings, deleting one designated carrier comparison restores feasibility with all other tests and coordinates unchanged. [Lean proof](preprints/essential-carriers/2026-12-15/lean/TetraStereo/Combinatorics/LeapGermEmbedded.lean)
+
 **[One circuit for every order of contact](preprints/triene-jets/2026-12-15/)** · Choose the ring layout once. Around its reference field, each input expansion through any finite order lifts uniquely to the geometric equations. Its outputs agree with the arithmetic circuit to that order. [Lean proof](preprints/triene-jets/2026-12-15/lean/TetraStereo/Combinatorics/LeapJetResults.lean)
 
 **[A test for proposed recovery exponents](preprints/uncertainty-exponents/2026-12-15/)** · For formulas built from sums, minimum, maximum and a common rational scale, one identity characterizes which rates can occur. Linear observations of a compact set realize every passing formula. [Lean proof](preprints/uncertainty-exponents/2026-12-15/lean/TetraStereo/Combinatorics/LeapInverseClassification.lean)

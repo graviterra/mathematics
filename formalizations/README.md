@@ -2,6 +2,8 @@
 
 [146 named declarations](THEOREMS.md) · [Family guides](../CONTENTS.md) · [Machine-readable register](manifest.json) · [Assertions at the four local entry points](endpoints.csv) · [How to check](../verification/)
 
+[**Removing one direction can restore a common orientation**](../preprints/essential-carriers/2026-12-15/lean/TetraStereo/Combinatorics/LeapGermEmbedded.lean) · 14 new Lean modules. [Full theorem and assumptions](../preprints/essential-carriers/2026-12-15/)
+
 [**One circuit for every order of contact**](../preprints/triene-jets/2026-12-15/lean/TetraStereo/Combinatorics/LeapJetResults.lean) · 10 new Lean modules. [Full theorem and assumptions](../preprints/triene-jets/2026-12-15/)
 
 [**A test for proposed recovery exponents**](../preprints/uncertainty-exponents/2026-12-15/lean/TetraStereo/Combinatorics/LeapInverseClassification.lean) · 6 new Lean modules. [Full theorem and assumptions](../preprints/uncertainty-exponents/2026-12-15/)

@@ -1,5 +1,9 @@
 # Edition history
 
+## 15 December 2026 · Removing one direction can restore a common orientation
+
+Proved the strict-carrier obstruction for every length, with distinct rational sites, nonintersecting nonincident bonds and an explicit minimal subsystem. [Proof and replay package](preprints/essential-carriers/2026-12-15/)
+
 ## 15 December 2026 · One circuit for every order of contact
 
 Proved exact local lifts and compatibility across truncations for rational circuits on triene chains. [Proof and replay package](preprints/triene-jets/2026-12-15/)

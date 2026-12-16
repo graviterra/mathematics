@@ -2,6 +2,12 @@
 
 [Research highlights](../README.md) · [Questions and findings](../CONTENTS.md) · [Proof registers and build records](README.md) · [Offline checks](../verification/)
 
+## Removing one direction can restore a common orientation
+
+Proved the strict-carrier obstruction for every length, with distinct rational sites, nonintersecting nonincident bonds and an explicit minimal subsystem. [Scope and definitions](../preprints/essential-carriers/2026-12-15/)
+
+[`TetraStereo.Combinatorics.Universal.LeapGerm.embedded`](../preprints/essential-carriers/2026-12-15/lean/TetraStereo/Combinatorics/LeapGermEmbedded.lean#L44) · [`TetraStereo.Combinatorics.Universal.LeapGerm.positions_injective`](../preprints/essential-carriers/2026-12-15/lean/TetraStereo/Combinatorics/LeapGermEmbedded.lean#L20) · [`TetraStereo.Combinatorics.Universal.LeapGerm.clear`](../preprints/essential-carriers/2026-12-15/lean/TetraStereo/Combinatorics/LeapGermEmbedded.lean#L38)
+
 ## One circuit for every order of contact
 
 Proved exact local lifts and compatibility across truncations for rational circuits on triene chains. [Scope and definitions](../preprints/triene-jets/2026-12-15/)
