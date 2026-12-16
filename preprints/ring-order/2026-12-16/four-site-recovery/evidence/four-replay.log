@@ -1,0 +1,35 @@
+Aggregate MemoryMax 5368709120, MemorySwapMax 0
+replaying TetraStereo.Combinatorics.FourSmoke
+replaying TetraStereo.Combinatorics.FourResults
+replaying TetraStereo.Combinatorics.FourDecoder
+replaying TetraStereo.Combinatorics.FourCounter
+replaying TetraStereo.Combinatorics.FourExamples
+replaying TetraStereo.Combinatorics.FourUniversal
+replaying TetraStereo.Combinatorics.FourSparse
+replaying TetraStereo.Combinatorics.FourLayers
+replaying TetraStereo.Combinatorics.FourLocal
+replaying TetraStereo.Combinatorics.FourExtremal
+replaying TetraStereo.Combinatorics.FourParity
+replaying TetraStereo.Combinatorics.FourReconstruct
+replaying TetraStereo.Combinatorics.FourThreshold
+replaying TetraStereo.Combinatorics.FourOrbit
+replaying TetraStereo.Combinatorics.FourFamily
+replaying TetraStereo.Combinatorics.FourCycle
+replaying TetraStereo.Combinatorics.FourSymmetry
+replaying TetraStereo.Combinatorics.FourSharp
+replaying TetraStereo.Combinatorics.FourSeparation
+replaying TetraStereo.Combinatorics.FourSmall
+replaying TetraStereo.Combinatorics.FourEnergy
+replaying TetraStereo.Combinatorics.FourPulse
+replaying TetraStereo.Combinatorics.FourMargin
+replaying TetraStereo.Combinatorics.FourPopulation
+replaying TetraStereo.Combinatorics.FourSupport
+replaying TetraStereo.Combinatorics.FourAverage
+replaying TetraStereo.Combinatorics.FourScan
+replaying TetraStereo.Combinatorics.FourSpin
+replaying TetraStereo.Combinatorics.FourPanel
+replaying TetraStereo.Combinatorics.FourOrder
+replaying TetraStereo.Combinatorics.FourReadout
+replaying TetraStereo.Combinatorics.FourSieve
+replaying TetraStereo.Combinatorics.FourBase
+Exit status 0

@@ -2,6 +2,8 @@
 
 The original [Stereolib library](../preprints/library.csv) is pinned to revision `9419aa0`. Two 14 December development archives supply the local geometry extracts. The [studies in families 012–019](../preprints/) use a [second Stereolib revision](https://github.com/graviterra/stereolib/commit/a03da418a67a4122d98554c581d9f0e74ff4c3f0). The [manuscript archive](../manuscript/) includes the drafts and verification data. All [106 study packages](packages/) are available offline and covered by the edition manifest. Use the package checksums to verify each ZIP. Where the register describes remote sources it still refers to the historical pinned revision.
 
+[Exact order of binary ring measurements](../preprints/ring-order/2026-12-16/REPLAY.md) · [Three archive checksums](records/ring-order.sha256). The newest package contains 294 Lean modules, a separate replay for the 15 additions, an integer census through length 21 and a direct check through length 13.
+
 [Ring observations and motion](../preprints/ring-observations/2026-12-16/) · 15 source packages with [SHA-256 checksums](records/ring-observations.sha256). Run `sha256sum --check verification/records/ring-observations.sha256` from the repository root, then verify the enclosed manifests after extracting each ZIP separately. The [1,470-site verification](../preprints/ring-observations/2026-12-16/four-counts/) includes an exact calculation with a saved output.
 
 [Three counts recover the prime period of a damaged ring](../preprints/ring-witnesses/2026-12-16/REPLAY.md) · Separate kernel replay of 371 modules, 104 fixed-pair witnesses, a partial adaptive obstruction and six registered-site strategies. [Archive checksum](records/ring-witnesses.sha256)

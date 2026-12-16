@@ -1,0 +1,8 @@
+Aggregate MemoryMax 5368709120, MemorySwapMax 0
+replaying TetraStereo.Combinatorics.FourFrontier
+replaying TetraStereo.Combinatorics.FourTransport
+replaying TetraStereo.Combinatorics.FourEmbed
+replaying TetraStereo.Combinatorics.FourSix
+replaying TetraStereo.Combinatorics.FourEleven
+replaying TetraStereo.Combinatorics.FourDifference
+Exit status 0

@@ -1,0 +1,13 @@
+n= 1 orbits= 1 order=0 unresolved=- PASS
+n= 2 orbits= 2 order=2 unresolved=0 PASS
+n= 3 orbits= 2 order=2 unresolved=0 PASS
+n= 4 orbits= 4 order=2 unresolved=0 PASS
+n= 5 orbits= 3 order=2 unresolved=0 PASS
+n= 6 orbits= 8 order=2 unresolved=0 PASS
+n= 7 orbits= 5 order=4 unresolved=1,0 PASS
+n= 8 orbits=14 order=4 unresolved=1,0 PASS
+n= 9 orbits=11 order=4 unresolved=1,0 PASS
+n=10 orbits=26 order=4 unresolved=6,0 PASS
+n=11 orbits=15 order=6 unresolved=22,1,0 PASS
+n=12 orbits=88 order=4 unresolved=8,0 PASS
+n=13 orbits=37 order=4 unresolved=160,0 PASS

@@ -1,0 +1,17 @@
+Aggregate MemoryMax 5368709120, MemorySwapMax 0
+replaying TetraStereo.Combinatorics.FourLawResults
+replaying TetraStereo.Combinatorics.FourLawRank
+replaying TetraStereo.Combinatorics.FourLawPrimitive
+replaying TetraStereo.Combinatorics.FourLawRepeat
+replaying TetraStereo.Combinatorics.FourLawPrimes
+replaying TetraStereo.Combinatorics.FourLawPolynomial
+replaying TetraStereo.Combinatorics.FourLawEuler
+replaying TetraStereo.Combinatorics.FourLawDiagonal
+replaying TetraStereo.Combinatorics.FourLawComposition
+replaying TetraStereo.Combinatorics.FourLawFeatures
+replaying TetraStereo.Combinatorics.FourLawCutoff
+replaying TetraStereo.Combinatorics.FourLawMoment
+replaying TetraStereo.Combinatorics.FourLawRow
+replaying TetraStereo.Combinatorics.FourLawZero
+replaying TetraStereo.Combinatorics.FourLawEnergy
+Exit status 0

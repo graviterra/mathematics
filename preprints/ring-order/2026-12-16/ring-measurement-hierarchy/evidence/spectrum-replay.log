@@ -1,0 +1,5 @@
+Aggregate MemoryMax 5368709120, MemorySwapMax 0
+replaying TetraStereo.Combinatorics.FourRiseSpectrum
+replaying TetraStereo.Combinatorics.FourRiseIsometry
+replaying TetraStereo.Combinatorics.FourRiseScaled
+Exit status 0

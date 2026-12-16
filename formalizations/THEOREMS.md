@@ -2,6 +2,23 @@
 
 [Research highlights](../README.md) · [Questions and findings](../CONTENTS.md) · [Proof registers and build records](README.md) · [Offline checks](../verification/)
 
+## How many sites determine a ring?
+
+[Measurement model and paper](../preprints/ring-order/2026-12-16/) · Names here belong to `TetraStereo.Four`. The last item has two explicit hypotheses.
+
+- [`Law.max_contact`](../preprints/ring-order/2026-12-16/lean/TetraStereo/Combinatorics/FourLawPolynomial.lean#L69) Maximum root multiplicity gives the exact order at a length.
+- [`Law.depth_law`](../preprints/ring-order/2026-12-16/lean/TetraStereo/Combinatorics/FourLawPolynomial.lean#L59) First separation of two inequivalent words.
+- [`Law.moment_law`](../preprints/ring-order/2026-12-16/lean/TetraStereo/Combinatorics/FourLawMoment.lean#L36) One integer comparison decides equality through order k.
+- [`Law.omega_fails`](../preprints/ring-order/2026-12-16/lean/TetraStereo/Combinatorics/FourLawPrimes.lean#L41) The distinct-prime count alone cannot predict the exact answer.
+- [`Law.omega_bound`](../preprints/ring-order/2026-12-16/lean/TetraStereo/Combinatorics/FourLawRank.lean#L47) Distinct prime divisors give a lower bound.
+- [`Law.divides`](../preprints/ring-order/2026-12-16/lean/TetraStereo/Combinatorics/FourLawRepeat.lean#L84) Order is monotone under divisibility.
+- [`Law.primitive_law`](../preprints/ring-order/2026-12-16/lean/TetraStereo/Combinatorics/FourLawResults.lean#L19) Testing primitive pairs on divisors suffices.
+- [`Rise.spectrum`](../preprints/ring-order/2026-12-16/lean/TetraStereo/Combinatorics/FourRiseSpectrum.lean#L30) Multiple first separation orders at one length.
+- [`Rise.every_even_order`](../preprints/ring-order/2026-12-16/lean/TetraStereo/Combinatorics/FourRiseResults.lean#L26) Every even order from four onward occurs.
+- [`Eleven.exact_six`](../preprints/ring-order/2026-12-16/lean/TetraStereo/Combinatorics/FourSix.lean#L33) Length eleven needs six sites.
+- [`complete`](../preprints/ring-order/2026-12-16/lean/TetraStereo/Combinatorics/FourResults.lean#L16) Four-site recovery of the original period under the stated promises.
+- [`Law.rank_bridge`](../preprints/ring-order/2026-12-16/lean/TetraStereo/Combinatorics/FourLawResults.lean#L50) The growth bound, conditional on two reconstruction premises.
+
 ## Joint motion and pooled observations
 
 [15 studies and their entry points](../preprints/ring-observations/2026-12-16/) · Names below are relative to `TetraStereo.Combinatorics.Universal`. The linked modules are excerpts. Each study includes its own complete local dependency set in the ZIP.

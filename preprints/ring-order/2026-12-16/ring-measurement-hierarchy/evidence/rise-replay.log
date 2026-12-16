@@ -1,0 +1,14 @@
+Aggregate MemoryMax 5368709120, MemorySwapMax 0
+replaying TetraStereo.Combinatorics.FourRiseResults
+replaying TetraStereo.Combinatorics.FourRiseDistance
+replaying TetraStereo.Combinatorics.FourRiseExample
+replaying TetraStereo.Combinatorics.FourRiseHierarchy
+replaying TetraStereo.Combinatorics.FourRiseWitness
+replaying TetraStereo.Combinatorics.FourRiseTwist
+replaying TetraStereo.Combinatorics.FourRiseTranslate
+replaying TetraStereo.Combinatorics.FourRiseSwitch
+replaying TetraStereo.Combinatorics.FourRiseEdges
+replaying TetraStereo.Combinatorics.FourRiseCycle
+replaying TetraStereo.Combinatorics.FourRiseChart
+replaying TetraStereo.Combinatorics.FourRiseMobile
+Exit status 0

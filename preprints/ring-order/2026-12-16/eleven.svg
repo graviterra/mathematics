@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 830 304" role="img" aria-labelledby="title desc">
+<title id="title">One mark moves. Every order-four count stays the same.</title>
+<desc id="desc">Two rings marked at sites zero, one, two, three and either six or seven agree through order five. At offsets zero, one, two, three, five and six their parity counts are 52 and 68.</desc>
+<rect width="830" height="304" rx="16" fill="#0c2931"/>
+<g font-family="system-ui,sans-serif" fill="#f5f5e9">
+<text x="31" y="39" font-size="16" font-weight="600" letter-spacing="2.1" fill="#a6e9cf">ELEVEN SITES</text>
+<text x="491" y="39" font-size="16" font-weight="600" letter-spacing="2.1" fill="#a6e9cf">PARITY READINGS</text>
+<path d="M460 23 V281" stroke="#39545b"/>
+<circle cx="125" cy="152" r="77" stroke="#74a99c" stroke-width="2" fill="none"/>
+<circle cx="125.00" cy="75.00" r="11.5" fill="#a6e9cf" stroke="#a6e9cf" stroke-width="2"/>
+<circle cx="166.63" cy="87.22" r="11.5" fill="#a6e9cf" stroke="#a6e9cf" stroke-width="2"/>
+<circle cx="195.04" cy="120.01" r="11.5" fill="#a6e9cf" stroke="#a6e9cf" stroke-width="2"/>
+<circle cx="201.22" cy="162.96" r="11.5" fill="#a6e9cf" stroke="#a6e9cf" stroke-width="2"/>
+<circle cx="183.19" cy="202.42" r="11.5" fill="#0c2931" stroke="#a6e9cf" stroke-width="2"/>
+<circle cx="146.69" cy="225.88" r="11.5" fill="#0c2931" stroke="#a6e9cf" stroke-width="2"/>
+<circle cx="103.31" cy="225.88" r="11.5" fill="#ffb17f" stroke="#ffb17f" stroke-width="2"/>
+<text x="103.31" y="230.88" text-anchor="middle" fill="#0c2931" font-size="14" font-weight="700">6</text>
+<circle cx="66.81" cy="202.42" r="11.5" fill="#0c2931" stroke="#a6e9cf" stroke-width="2"/>
+<circle cx="48.78" cy="162.96" r="11.5" fill="#0c2931" stroke="#a6e9cf" stroke-width="2"/>
+<circle cx="54.96" cy="120.01" r="11.5" fill="#0c2931" stroke="#a6e9cf" stroke-width="2"/>
+<circle cx="83.37" cy="87.22" r="11.5" fill="#0c2931" stroke="#a6e9cf" stroke-width="2"/>
+<text x="125" y="164" font-size="35" text-anchor="middle" font-weight="600">A</text>
+<circle cx="338" cy="152" r="77" stroke="#74a99c" stroke-width="2" fill="none"/>
+<circle cx="338.00" cy="75.00" r="11.5" fill="#a6e9cf" stroke="#a6e9cf" stroke-width="2"/>
+<circle cx="379.63" cy="87.22" r="11.5" fill="#a6e9cf" stroke="#a6e9cf" stroke-width="2"/>
+<circle cx="408.04" cy="120.01" r="11.5" fill="#a6e9cf" stroke="#a6e9cf" stroke-width="2"/>
+<circle cx="414.22" cy="162.96" r="11.5" fill="#a6e9cf" stroke="#a6e9cf" stroke-width="2"/>
+<circle cx="396.19" cy="202.42" r="11.5" fill="#0c2931" stroke="#a6e9cf" stroke-width="2"/>
+<circle cx="359.69" cy="225.88" r="11.5" fill="#0c2931" stroke="#a6e9cf" stroke-width="2"/>
+<circle cx="316.31" cy="225.88" r="11.5" fill="#0c2931" stroke="#a6e9cf" stroke-width="2"/>
+<circle cx="279.81" cy="202.42" r="11.5" fill="#ffb17f" stroke="#ffb17f" stroke-width="2"/>
+<text x="279.81" y="207.42" text-anchor="middle" fill="#0c2931" font-size="14" font-weight="700">7</text>
+<circle cx="261.78" cy="162.96" r="11.5" fill="#0c2931" stroke="#a6e9cf" stroke-width="2"/>
+<circle cx="267.96" cy="120.01" r="11.5" fill="#0c2931" stroke="#a6e9cf" stroke-width="2"/>
+<circle cx="296.37" cy="87.22" r="11.5" fill="#0c2931" stroke="#a6e9cf" stroke-width="2"/>
+<text x="338" y="164" font-size="35" text-anchor="middle" font-weight="600">B</text>
+<text x="230" y="279" text-anchor="middle" font-size="18">One mark moves from 6 to 7.</text>
+<g font-size="19"><text x="491" y="91">Two sites</text><text x="790" y="91" text-anchor="end" fill="#a6e9cf">All agree</text>
+<text x="491" y="136">Four sites</text><text x="790" y="136" text-anchor="end" fill="#a6e9cf">All agree</text>
+<path d="M491 159 H790" stroke="#39545b"/>
+<text x="491" y="195">Six sites</text><text x="790" y="195" text-anchor="end" fill="#ffb17f">A ≠ B</text></g>
+<text x="490" y="242" font-size="36" font-weight="700" fill="#ffb17f">52 vs 68</text>
+<text x="491" y="279" font-size="16" fill="#e4e7db">Offsets 0, 1, 2, 3, 5, 6</text></g></svg>

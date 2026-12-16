@@ -1,0 +1,346 @@
+\documentclass[11pt,letterpaper]{article}
+\usepackage[letterpaper,left=0.94in,right=0.94in,top=0.9in,bottom=0.92in,headheight=15pt,headsep=13pt]{geometry}
+\usepackage{amsmath,amssymb,booktabs,xcolor,hyperref}
+\definecolor{ink}{HTML}{14314A}\definecolor{sea}{HTML}{006F68}
+\definecolor{soft}{HTML}{EDF6F4}\definecolor{slate}{HTML}{45586B}
+\hypersetup{colorlinks=true,linkcolor=sea,urlcolor=sea,pdftitle={How many sites determine a binary ring?},pdfauthor={Graviterra research draft}}
+\makeatletter
+\def\@oddhead{\normalfont\small\sffamily\color{slate}GRAVITERRA\quad / \quad MATHEMATICS\hfill BINARY RINGS \quad / \quad DRAFT\qquad \thepage}
+\let\@evenhead\@oddhead
+\def\@oddfoot{}\def\@evenfoot{}
+\makeatother
+\setlength{\parindent}{0pt}\setlength{\parskip}{5.2pt}
+\setlength{\abovedisplayskip}{6pt}\setlength{\belowdisplayskip}{6pt}
+\linespread{1.055}
+\setlength{\emergencystretch}{1.3em}
+\newcommand{\head}[2]{\clearpage{\sffamily\bfseries\color{sea}\small #1\par}\vspace{3pt}{\sffamily\bfseries\LARGE\color{ink}#2\par}\vspace{4pt}}
+\newcommand{\sub}[1]{\par\vspace{4pt}{\sffamily\bfseries\color{sea}#1}\par\nobreak}
+\newcommand{\boxnote}[1]{\par\begingroup\setlength{\fboxsep}{9pt}\noindent\colorbox{soft}{\parbox{\dimexpr\linewidth-18pt\relax}{\color{ink}#1}}\par\endgroup}
+\font\leanfont="DejaVu Sans Mono" at 8.5pt
+\newcommand{\lean}[1]{{\leanfont\color{sea}#1}}
+\newcommand{\sq}{\hfill\(\square\)}
+\newcommand{\Zn}{\mathbb Z/n\mathbb Z}
+\newcommand{\ord}{\operatorname{ord}}
+\newcommand{\wt}{\operatorname{wt}}
+\newcommand{\F}{\mathcal F}
+\newcommand{\U}{U_n}
+\newcommand{\G}{G_n}
+\newcommand{\W}{W(n)}
+\newcommand{\D}{\mathcal D}
+\newcommand{\N}{\mathbb N}
+\newcommand{\Z}{\mathbb Z}
+\newcommand{\Q}{\mathbb Q}
+\begin{document}
+\thispagestyle{plain}
+{\sffamily\bfseries\small\color{sea} GRAVITERRA \quad / \quad RESEARCH MANUSCRIPT \qquad DRAFT 01}\par
+\vspace{12pt}
+{\sffamily\bfseries\fontsize{27}{31}\selectfont\color{ink}How many sites determine\\a binary ring?\par}
+{\large\color{slate}An exact polynomial criterion and the role of prime divisors\par}
+\vspace{4pt}
+\textbf{Abstract.}
+A binary ring is observed without a preferred origin, invertible step or color convention. How many sites must participate jointly in a measurement to determine every ring of a given length? We reduce the entire order-$k$ comparison of two words to a single integer equality. Its inputs are frequencies of agreements under affine alignments. The first separating order is the multiplicity of the root $z=1$ in an integer polynomial. Maximizing that multiplicity gives the exact order $W(n)$ for length $n$.
+
+The number $\omega(n)$ of distinct prime divisors does not specify $W(n)$. Three prime lengths already require three different orders. It does, however, govern growth up to absolute constants. We give an arithmetic lower bound, a division into primitive periods and a separate Fourier argument for an upper bound. These results concern the entire noiseless collection of indexed measurements.
+
+\boxnote{\textbf{The two answers.}\quad For inequivalent words let $F_{xy}$ denote the difference between the two self-alignment histograms and the two cross-alignment histograms, written as a polynomial. Then
+\[
+ W(n)=\max_{x\not\sim y}\ord_{z=1}F_{xy}(z),\qquad W(1)=0 .
+\]
+For $n\ge2$ the arguments below give
+\[
+ \max\{2,\omega(n)-2\}\le W(n)\le18\bigl(\omega(n)+3\bigr).
+\]
+The exact identity and prime-factor lower bound are verified in Lean. The right-hand bound uses an additional paper proof in Sections 6 and 7.}
+
+\sub{A distinction visible at prime lengths}
+\begin{center}
+\begin{tabular}{@{}lccc@{}}
+\toprule
+Length $n$ & 3 & 7 & 11\\
+\midrule
+Distinct prime divisors & 1 & 1 & 1\\
+Least sufficient order, Lean verified & 2 & 4 & 6\\
+\bottomrule
+\end{tabular}
+\end{center}
+Each entry is a worst case over all words of that length. Most pairs can separate earlier. The arithmetic bounds apply to every length and make no prediction that any one multiple must increase the order.
+
+\vfill
+{\footnotesize\color{slate}TetraStereo measurement research \quad$\cdot$\quad Draft for review. Author attribution and historical priority remain to be established. The proofs apply to a specified combinatorial experiment.}
+
+\head{01 \quad THE OBSERVATION MODEL}{What is measured and what is lost}
+Write $R_n=\Zn$ with $n>0$, $U_n=R_n^\times$, and $x:R_n\to\{0,1\}$. An allowed alignment acts by
+\[
+ (g x)(i)=x(a+di)\mathbin{\oplus} b,\qquad
+ (a,d,b)\in R_n\times U_n\times\{0,1\}.
+\]
+Here $\oplus$ is addition modulo two. Write $G_n$ for this group of alignments, $M=2n\varphi(n)$ for its size, and $x\sim y$ if $x=gy$ for some $g$. We count group elements with multiplicity even when many give the same image.
+
+\sub{The scanner}
+Choose $k$ offsets $t_1=0,t_2,\ldots,t_k$ in $R_n$, allowing repeats. Report
+\[
+ B_t(x)=\#\big\{(a,d)\in R_n^2:\ \sum_{j=1}^k x(a+dt_j)\ \text{is odd}\big\}.
+\]
+All steps contribute, including zero and every nonunit. At even $k$, a global color reversal leaves the parity unchanged. Repeating an offset twice pads shorter even readings. A change of initial point absorbs a common shift of the offsets.
+
+Let $x\equiv_k y$ mean that every real polynomial in the bits, of total degree at most $k$ and invariant under $G_n$, agrees on the two words. Define $W(n)$ as the least $k\ge0$ at which this relation coincides with $\sim$. At $k=0$ all words agree. At every positive even $k$, equality of the full indexed collection of $B_t$ is equivalent to $\equiv_k$.
+
+\sub{Why the two descriptions agree}
+Let $\sigma_i(x)=2x(i)-1$. Each even product of $j$ spins, summed over all starts and steps, equals $n^2-2B_t(x)$ after padding and shifting. For fixed offsets, write $A(d)$ for its sum over starts. Scaling all offsets by a divisor $e\mid n$ gives $e\sum_{e\mid d}A(d)$. Inclusion and exclusion over primes dividing $n$ thus isolate the sum over unit steps. Odd spin products vanish on averaging over both colors.
+
+Conversely the measured sums are invariant polynomials. Expand an arbitrary invariant in spin products and average termwise over $G_n$. This shows that the measured sums recover all the invariant values through that order. It also proves that going from even $k$ to $k+1$ adds no distinguishing power. The earlier Lean modules \lean{FourAverage}, \lean{FourParity} and \lean{FourThreshold} supply this equivalence.
+
+\boxnote{\textbf{Scope.} An invertible step may skip neighbors. This action is larger than the symmetry group of a polygon in general. An order counts the sites participating in one joint reading. A complete order can include many different readings.}
+
+\head{02 \quad THE EXACT LAW}{One integer equality for a whole order}
+For an aligned pair let $a(x,y)=\#\{i:x(i)=y(i)\}$. Set $0^0=1$ in the zeroth moment. Define
+\[
+ A_k(x,y)=\sum_{g\in G_n}a(x,gy)^k,\qquad
+ D_k=A_k(x,x)+A_k(y,y)-A_k(x,y)-A_k(y,x).
+\]
+Changing $g$ to its inverse gives $A_k(x,y)=A_k(y,x)$.
+\boxnote{\textbf{Theorem 1 (moment criterion).} For every pair and every $k\ge0$,
+\[
+ D_k\ge0,\qquad D_k=0\quad\Longleftrightarrow\quad x\equiv_k y .
+\]
+In the equality case all four terms coincide.}
+
+\textbf{Proof.} For a function $f$, set $\Delta f=\sum_g f(gx)-\sum_g f(gy)$. Apply this operation in both variables of
+\[
+ K_k(u,v)=\biggl(n+\sum_{i\in R_n}\sigma_i(u)\sigma_i(v)\biggr)^k
+         =2^k a(u,v)^k .
+\]
+Simultaneous alignment of $u$ and $v$ preserves $K_k$. Each relative alignment occurs $M$ times in the double sum. Hence
+\[
+ \Delta_u\Delta_v K_k(u,v)=M\,2^k D_k.
+\]
+Expanding the left side by the binomial theorem gives
+\[
+ \sum_{j=0}^k {k\choose j} n^{k-j}
+ \sum_{(i_1,\ldots,i_j)\in R_n^j}
+ \bigl(\Delta(\sigma_{i_1}\cdots\sigma_{i_j})\bigr)^2 .
+\]
+All coefficients are positive. Vanishing means agreement of every averaged spin monomial through degree $k$. Such averages are invariant and span the invariant functions of this degree by the averaging argument in Section 1. This proves the equivalence. For fixed $u$, $a(u,v)^k$ has degree at most $k$ in $v$. Its group sum is invariant. Taking $u=x,y$ gives equality of all four terms.\sq
+
+\sub{What the reduction buys}
+A single pass over $M$ alignments, comparing $n$ sites for each, builds one histogram. Thus a given pair takes $O(n^2\varphi(n))$ site comparisons with the direct implementation. Thereafter a moment uses only $n+1$ bins. Arithmetic on large integers still costs time. This test takes the two candidate words as inputs. The scalar tests compatibility of two supplied candidates. The search over candidates for the worst length-$n$ case can still be large.
+
+\vfill
+{\small Lean proof map \quad \lean{criterion} \quad \lean{double\_sum} \quad \lean{moment\_law} \quad \lean{bucket} \quad \lean{templates}}
+
+\head{03 \quad THE POLYNOMIAL}{The first distinction is a root multiplicity}
+Encode each histogram as $H_{xy}(z)=\sum_{g\in G_n}z^{a(x,gy)}$. Define the integer polynomial
+\[
+ F_{xy}=H_{xx}+H_{yy}-H_{xy}-H_{yx}.
+\]
+Equivalent words have $F_{xy}=0$. In the other direction, an inequivalent pair has no cross-alignment with $n$ agreements. Its coefficient of $z^n$ is the sum of the two stabilizer sizes, which is positive.
+
+\boxnote{\textbf{Theorem 2 (exact order).} For $x\not\sim y$, let $s(x,y)$ be the largest integer $s$ such that $(z-1)^s$ divides $F_{xy}$. Set $s(x,y)=0$ for equivalent words. Then
+\[
+ x\not\sim y\quad\Longrightarrow\quad
+ (x\equiv_k y\ \Longleftrightarrow\ k<s(x,y)),\qquad
+ W(n)=\max_{x,y} s(x,y).
+\]}
+
+\textbf{Proof.} Let $E=z\,d/dz$. Since $E(z^j)=jz^j$, we have $(E^kF_{xy})(1)=D_k$. If $F$ has a root of multiplicity $s>0$ at one, differentiation reduces this multiplicity by one and multiplication by $z$ preserves it. The first nonzero evaluation therefore occurs at $s$. Theorem 1 and nesting of the measurement orders prove the assertion. The zero-polynomial convention keeps a one-orbit space at order zero.\sq
+
+\sub{Two computations that expose the cancellation}
+Take the marked sets listed below and leave every other site unmarked. Enumerating their affine alignments gives the following factorizations.
+\begin{center}
+\begin{tabular}{@{}cll@{}}
+\toprule
+$n$ & Marked sets, in site indices & $F_{xy}(z)$\\
+\midrule
+7 & $\{0,1,2\},\ \{0,1,3\}$ & $5(z-1)^4(z+1)^3$\\
+11 & $\{0,1,2,3,6\},\ \{0,1,2,3,7\}$ & $3(z-1)^6(z+1)^5$\\
+\bottomrule
+\end{tabular}
+\end{center}
+The first nonzero contrasts are $4!\cdot5\cdot2^3=960$ and $6!\cdot3\cdot2^5=69\,120$. The script \lean{examples.py} checks both factorizations coefficient by coefficient. Lean establishes the corresponding worst-case orders separately: orient to the minority color, of size at most $\lfloor n/2\rfloor$, and use the least even order covering that size. On an unbalanced layer, a linear weight factor removes the other color at the following, redundant odd degree. On a balanced layer an all-marked occurrence can identify either orientation. The earlier \lean{minority} theorem formalizes this upper bound.
+
+\vfill
+{\small Lean proof map \quad \lean{zero\_test} \quad \lean{contact} \quad \lean{gap\_zero} \quad \lean{depth\_law} \quad \lean{max\_contact}}
+
+\head{04 \quad LENGTH AND PERIOD}{Where a new obstruction can first appear}
+Suppose $m\mid n$, write $n=tm$, and let $\pi:R_n\to R_m$ be reduction modulo $m$. Repeating a word $x$ means forming $x\circ\pi$. Call a word primitive when it is no such repetition from a proper divisor. Primitivity refers only to translations.
+
+\boxnote{\textbf{Theorem 3 (divisor law).} Repeating both words preserves their comparison at every order. Consequently $W(m)\le W(n)$. For $k\ge2$,
+\[
+ W(n)\le k\quad\Longleftrightarrow\quad
+ s(x,y)\le k\ \text{for all primitive pairs at every }m\mid n .
+\]}
+
+\textbf{Proof.} Let $S_\ell$ denote the signed scan on a list of offsets $\ell$, summing the product of spins. Each start and each step has exactly $t$ lifts. Thus
+\[
+ S_\ell(x\circ\pi)=t^2 S_{\pi\ell}(x).
+\]
+Every offset list downstairs lifts without changing its length or parity. This proves both directions of comparison at each order. Complete agreement at all orders is equivalent to orbit membership by Theorem 2. Hence separation persists under repetition.
+
+For the converse reduction, suppose $x=u\circ\pi$ and $x\equiv_2 y$. For $i,j$ with $\pi i=\pi j$ consider the invariant quadratic
+\[
+ T_{ij}(w)=\sum_{g\in G_n}\bigl((gw)(i)-(gw)(j)\bigr)^2 .
+\]
+Every alignment preserves the congruence, so $T_{ij}(x)=0$. The identity summand of $T_{ij}(y)$ forces $y(i)=y(j)$. Therefore $y$ descends to the same quotient. Descent preserves both the collision and inequivalence. Iterating over strictly smaller divisors ends in a primitive pair. Reversing the argument gives the stated equivalence.\sq
+
+\sub{How this changes the search}
+For a chosen order $k\ge2$, any length that fails has a divisor-minimal failing length. At that length each collision between distinct orbits is primitive. Multiples of a known failing length can be removed from a search for new minimal examples. A fixed threshold may have several incomparable minimal lengths. The argument does not imply that their number is finite.
+
+The word length alone need not predict difficulty monotonically in ordinary numerical order. The census in Section 8 has $W(11)=6$ and $W(12)=W(13)=4$. Neither 12 nor 13 is a multiple of 11.
+
+\vfill
+{\small Lean proof map \quad \lean{repeat\_scan} \quad \lean{repeat\_iff} \quad \lean{divides} \quad \lean{same\_block} \quad \lean{primitive\_law}}
+
+\head{05 \quad INDEPENDENT FACTORS}{A cycle that cannot be aligned consistently}
+\textbf{Theorem 4 (arithmetic lower bound).} If $r\ge3$ pairwise coprime integers $p_i\ge5$ have product dividing $n$, then $W(n)\ge 2\lceil r/2\rceil$. In particular $\omega(n)\le W(n)+2$.
+
+\textbf{Construction.} Work first at $N=\prod_i p_i$ and identify $R_N$ with the product of the $R_{p_i}$ by the Chinese remainder theorem. Write $e_i$ for the coordinate vectors and number them modulo $r$. In the first word mark the $2r$ points
+\[
+ \pm(e_i-e_{i+1}),\qquad 0\le i<r .
+\]
+In the second word replace only the closing pair by $\pm(e_{r-1}+e_0)$. A sign change in any subset of the coordinates is an allowed unit multiplier. This realizes signed-graph switching [10].
+
+\sub{Why every smaller interaction misses the change}
+The two sites on each edge have their own pair of nonzero coordinate indices. All unit multipliers preserve these pairs. A monomial using fewer than $r$ sites misses at least one edge type. Flipping signs on a consecutive set of coordinates moves the exceptional relation to the missed edge. This gives equality on the monomial after averaging over units. Since invariant polynomials are unchanged by that averaging, all orders below $r$ agree. The aligning multiplier can depend on the monomial.
+
+\sub{Why one interaction succeeds}
+Use the $r$ positive differences as a shape. They occur among marks of the first word. If a translated unit multiple occurred in the second, each coordinate would put $a,a+d,a-d$ inside $\{0,1,-1\}$ with $d$ a unit. For modulus at least five this forces $a=0$ and $d=\pm1$: an endpoint cannot be the midpoint of the other two. The coordinate signs must agree across every ordinary edge and disagree at the closing edge, an impossibility. The shape count over unit steps therefore differs.
+
+The two weights are $2r<N/2$. Multiplying the count by $\wt(x)-(N-2r)$ eliminates the complementary weight before averaging over both colors. For even $r$, the degree $r+1$ test reduces to degree $r$ by parity. For odd $r$ the next even order is $r+1$. This gives the claimed exact threshold for the pair. Apply Theorem 3 to extend the lower bound to $n$.
+
+Among the prime divisors of $n$ at most two, 2 and 3, are below five. If fewer than three large primes remain, $W(n)\ge2$ for $n>1$ suffices: a constant and a singleton already need degree two. For $n=1$, $\omega(n)=0$.\sq
+
+\vfill
+{\small Lean proof map \quad \lean{Rise.Chart.threshold} \quad \lean{cycle\_bound} \quad \lean{primes\_lower} \quad \lean{omega\_bound}}
+
+\head{06 \quad ANALYTIC UPPER BOUND \quad / \quad PAPER PROOF}{Short relations determine the phases}
+The following coarse bound suffices. Pebody's work on abelian reconstruction [1] treats the underlying classical problem. We give the argument for rational arrays with multiple channels to specify the exact data needed here.
+
+\textbf{Lemma 5.} Let a finite abelian group $A$ be generated by at most $d\ge1$ elements. For $f:A\to\Q^I$, $I$ finite, all correlations
+\[
+ \sum_{a\in A}\prod_{j=1}^{l} f_{i_j}(a+t_j),
+ \qquad l\le 3(d+1),\quad i_j\in I,\quad t_j\in A
+\]
+determine $f$ up to a common translation.
+
+\textbf{Proof.} Compare two arrays $f,g$. Use additive notation for $\widehat A$, and set $\widehat f_i(s)=\sum_a f_i(a)\overline{s(a)}$. Transforming independently in the $t_j$ gives $|A|\prod_j\widehat f_{i_j}(s_j)$ when $\sum_j s_j=0$, and zero otherwise. The two-point data thus give identical matrices $\widehat f(s)\widehat f(s)^*$ and $\widehat g(s)\widehat g(s)^*$. On their common nonzero support $S$, we have $\widehat g(s)=\theta(s)\widehat f(s)$ for a unit complex number $\theta(s)$. Every zero-sum list of supported frequencies of allowed length has phase product one: choose one nonzero coordinate at each frequency. In particular $\theta(-s)=\theta(s)^{-1}$.
+
+\textbf{One cyclic subgroup.} For $s$ of order $m$, all $us$ with $u$ a unit modulo $m$ are in $S$. Indeed rationality lets the automorphism $\zeta_m\mapsto\zeta_m^u$ act directly on the Fourier coefficient [6]. For $m=1$, the first moments fix the phase. Otherwise every residue modulo $m$ is a sum of at most three units. For odd $m$ use two, choosing the first summand modulo each prime to avoid zero and the target. For even $m$ use two for an even target, and remove one unit first for an odd target. Combine the choices by the Chinese remainder theorem.
+
+Define the phase of $js$ by multiplying the phases in such a representation. Two choices agree by a relation of length at most six. Adding $s$ multiplies this phase by $\theta(s)$: comparing the two representations and $s$ costs at most five terms for odd $m$, or $2+1+3=6$ for even $m$ since parity switches. Thus the extension is a character on $\langle s\rangle$, and agrees with every supported multiple by a relation of length at most four.
+
+\textbf{Gluing.} Set $H=\langle S\rangle$. For each prime $p\mid |H|$ project onto its primary component $H_p$. Choose at most $d$ projected support elements generating $H_p$. Indeed $H_p[p]$ lies in the $p$-torsion of $\widehat A$ of size at most $p^d$, and $|H_p/pH_p|=|H_p[p]|$. A basis chosen from the projections lifts to generators by iterating $H_p=L+pH_p$ until the last term vanishes.
+
+\head{07 \quad ANALYTIC UPPER BOUND \quad / \quad PAPER PROOF}{Two stages of reconstruction}
+\textbf{Conclusion of Lemma 5.} A primary projection of a supported $s$ is an integer multiple of $s$, by the Chinese remainder theorem. Assign it the phase given by the preceding cyclic extension. Every relation among the chosen generators of $H_p$ uses at most $d$ grouped multiples, each representable by at most three supported frequencies. Hence all such relations have trivial phase. This defines a character on $H_p$. Comparing one more projected support element with an expression in the generators costs at most $3(d+1)$ terms, so that character gives its assigned phase too.
+
+Multiplying the primary characters gives $\theta$ on $S$, since the primary parts of each $s$ sum to $s$ within its cyclic subgroup. Extend the character from $H$ to $\widehat A$ and use finite duality [5]. It is evaluation at an element of $A$, so the phase multiplication is a translation of the original array. Fourier inversion finishes the proof. Empty support gives two zero arrays.\sq
+
+\sub{Application to the ring}
+\textbf{Theorem 6.} $W(n)\le18(\omega(n)+3)$ for $n\ge1$.
+
+\textbf{Proof.} First apply Lemma 5 to the spin word on $R_n$. Since the translation group is cyclic, degree six suffices with the colors and generator registered. For every offset list $u$ of length at most six form the integer channel
+\[
+ f_{x,u}(d,b)=\sum_{a\in R_n}\prod_{i\in u}(-1)^b\sigma_{a+di}(x),
+ \qquad (d,b)\in A=U_n\times C_2 .
+\]
+An offset may occur more than once in the product. This array transforms by a common translation in $A$ under an affine change and color swap of the original word. Each correlation of $l$ such channels is therefore an invariant polynomial of degree at most $6l$.
+
+For odd prime powers the unit group is cyclic. For powers of two it requires at most two generators [7]. The Chinese remainder theorem and the color bit give $d\le\omega(n)+2$ generators for $A$. At degree $18(\omega(n)+3)$ the ring record supplies all outer correlations required by Lemma 5. With the inner degree fixed at six, we recover the array up to one shared $(d,b)$. Evaluating at its aligned identity gives the translation data needed in the first stage. This proves orbit equivalence.\sq
+
+\boxnote{\textbf{Proof status.} Lean proves the composition step \lean{compose\_bounds} and the implication \lean{rank\_bridge}. They take the two reconstruction bounds as hypotheses. Lemma 5 supplies these hypotheses on paper. The Fourier argument still needs formalization and independent mathematical review.}
+
+For $n>1$, Theorems 4 and 6 imply $\tfrac12\omega(n)\le W(n)\le72\omega(n)$. Thus on any family of lengths, orders are bounded if and only if the number of distinct prime divisors is bounded. The constants are not expected to be sharp.
+
+\head{08 \quad FINITE COMPUTATIONS}{A census through twenty-one sites}
+One representative per affine and color orbit suffices. At each even order, partition the remaining groups of representatives by the diagonal $A_k(x,x)$. Within a part of common diagonal $c$, Theorem 1 says $x\equiv_k y$ precisely when $A_k(x,y)=c$. Equality is transitive, so one representative suffices for each new group. Stop when no two distinct representatives remain equivalent.
+
+\begin{center}
+\small
+\begin{tabular}{@{}rrrrrr@{}}\toprule
+$n$ & Orbits & After 2 & After 4 & After 6 & $W(n)$\\ \midrule
+1 & 1 & 0 & 0 & 0 & 0\\
+2 & 2 & 0 & 0 & 0 & 2\\
+3 & 2 & 0 & 0 & 0 & 2\\
+4 & 4 & 0 & 0 & 0 & 2\\
+5 & 3 & 0 & 0 & 0 & 2\\
+6 & 8 & 0 & 0 & 0 & 2\\
+7 & 5 & 1 & 0 & 0 & 4\\
+8 & 14 & 1 & 0 & 0 & 4\\
+9 & 11 & 1 & 0 & 0 & 4\\
+10 & 26 & 6 & 0 & 0 & 4\\
+11 & 15 & 22 & 1 & 0 & 6\\
+12 & 88 & 8 & 0 & 0 & 4\\
+13 & 37 & 160 & 0 & 0 & 4\\
+14 & 130 & 280 & 0 & 0 & 4\\
+15 & 184 & 347 & 0 & 0 & 4\\
+16 & 357 & 849 & 3 & 0 & 6\\
+17 & 261 & 8\,774 & 1 & 0 & 6\\
+18 & 1\,346 & 4\,632 & 0 & 0 & 4\\
+19 & 805 & 81\,101 & 0 & 0 & 4\\
+20 & 3\,760 & 22\,351 & 3 & 0 & 6\\
+21 & 4\,434 & 164\,356 & 4 & 0 & 6\\ \bottomrule
+\end{tabular}
+\end{center}
+{\small\color{slate}Counts in the middle columns are unordered pairs of distinct orbits remaining indistinguishable. Zeros after an earlier zero follow by nesting. The row for $n=1$ needs no comparisons.}
+
+\sub{What has been checked}
+The integer computation \lean{census.py} visits every binary word through length 21. A separate implementation \lean{direct.py} constructs orbits on strings, scans every start and every step, and checks the counts through length 13. It sorts the remaining offsets because parity is symmetric in those offsets. Both methods agree. The separate Lean results for $3,7,11$ do not depend on either program.
+
+At length 19 the quadratic data leave $81\,101$ candidate pairs, all resolved by order four. At length 17 only $8\,774$ pairs remain after order two, yet one requires order six. Neither the number of initial collisions nor the size of the group alone supplies the simple monotone explanation suggested by those counts.
+
+\head{09 \quad INTERPRETATION}{What arithmetic predicts}
+\sub{A uniform bound for prime lengths}
+The paper argument sharpens for odd $n$. An invariant quadratic determines $\wt(x)(n-\wt(x))$. Orient to the minority color so that the two weights agree and differ from their complements. Any affine-invariant $f$ of degree at most even $k$ can be recovered on that layer. For common minority weight $m$, sum
+\[
+ f(x)\bigl(\wt(x)-(n-m)\bigr)
+\]
+over both colors. Only the desired orientation survives, with nonzero multiplier $2m-n$. This is a color-invariant test of degree at most $k+1$, hence available at $k$ by Section 1. The quotient in Section 7 can therefore be reduced to $U_n$ alone, with at most $\omega(n)$ generators for odd $n$. This gives $W(n)\le18(\omega(n)+1)$ for odd $n>1$.
+
+For a prime $p$, a nonconstant rational word has all nonzero frequencies in its Fourier support. Otherwise the cyclotomic automorphisms force every nonzero frequency to vanish. For a binary indicator with at least one mark the constant coefficient is also nonzero. With full support the three-term relations $s+t-(s+t)=0$ in Lemma 5 already make $\theta$ a character. Constants are recognized by weight. Thus degree three suffices for the translation stage, using indicators or equivalently spin polynomials. The unit group is cyclic, so degree six suffices for the second stage. See [4] for cyclic triple correlations. In particular $W(p)\le18$ for odd primes. This is a paper corollary. The largest prime-length order in the census is six.
+
+\sub{Relation to earlier results}
+Cyclic reconstruction up to translation has a six-point bound [1,2]. The pooled experiment also forgets the generator. Applying a translation theorem alone would miss that loss. The feature and subgroup techniques of Radcliffe and Scott [3] explain why a product of orders occurs. The missed-edge argument in Section 5 is closely related to Pebody's deletion method [2]. The polynomial moment identity is a finite instance of group-averaged kernels [8] and squared differences of kernel means [9]. Here its role is to identify the exact vanishing order of the specific scanner's comparison polynomial.
+
+\sub{Limits and next tests}
+The finite maximum is exact, but evaluating it by the stated procedure has exponential worst-case search in $n$. It remains to determine the smallest length forcing eight, whether six suffices for every prime, and which primitive obstructions occur at new divisor-minimal lengths. The verified pair at $6\,126\,120$ sites requires eight. That supplies a lower bound on the order there. No chemical realizability or physical instrument is assumed. Historical novelty of the combined results remains unverified.
+
+\head{10 \quad VERIFICATION AND SOURCES}{Evidence and reading guide}
+\sub{Machine-checked statements}
+The focused Lean 4.28.0 build selected 294 local modules. The 15 new modules contain 76 theorem declarations including helpers. They passed separate Lean kernel replay. The entry point runs 23 kernel-authority checks. The printed dependencies of the main statements are \lean{propext}, \lean{Classical.choice} and \lean{Quot.sound}. These checks concern the formal statements and do not constitute peer review.
+
+\begin{center}
+\small
+\begin{tabular}{@{}ll@{}}\toprule
+Result & In \lean{TetraStereo.Four.Law}\\\midrule
+Exact minimum and scanner & \lean{exact\_order}, \lean{exact\_parity}\\
+Single comparison and polynomial & \lean{moment\_law}, \lean{max\_contact}\\
+Divisibility and primitive reduction & \lean{divides}, \lean{primitive\_law}\\
+Arithmetic lower bound and examples & \lean{omega\_bound}, \lean{omega\_fails}, \lean{eight}\\
+Composition with explicit premises & \lean{compose\_bounds}, \lean{rank\_bridge}\\\bottomrule
+\end{tabular}
+\end{center}
+For a replay begin with \lean{README.md} in the archive. The main module ends in \lean{FourLawResults.lean}. The paper's Fourier proof and Python census remain outside the checked theorem set.
+
+\sub{References and mathematical background}
+{\small
+[1] L. Pebody. \href{https://www.cambridge.org/core/journals/combinatorics-probability-and-computing/article/abs/reconstructibility-of-finite-abelian-groups/AC34CE37E4EADC905C023A24E93C9951}{The Reconstructibility of Finite Abelian Groups}. Combinatorics, Probability and Computing (2004). Abelian multiset reconstruction.
+
+[2] L. Pebody. \href{https://arxiv.org/abs/1607.05675}{Set Reconstruction on the Hypercube}. See especially Theorem 2 and Corollary 3 for the missed-piece construction.
+
+[3] A. J. Radcliffe and A. D. Scott. \href{https://people.maths.ox.ac.uk/scott/Papers/actions.pdf}{Reconstructing under group actions}. Theorems 1 and 4 give the feature and normal-subgroup approaches.
+
+[4] T. Keleti and M. N. Kolountzakis. \href{https://arxiv.org/abs/math/0603415}{On the determination of sets by their triple correlation in finite cyclic groups}. Cyclic three-point determination.
+
+[5] K. Conrad. \href{https://kconrad.math.uconn.edu/blurbs/grouptheory/charthyshort.pdf}{Characters of finite abelian groups}. Character extension, duality and inversion.
+
+[6] B. Conrad. \href{https://math.stanford.edu/~conrad/121Page/handouts/cyclotomic.pdf}{Galois group of cyclotomic fields over the rationals}. Lecture notes on the Galois action on roots of unity.
+
+[7] University of Waterloo, PMATH 340. \href{https://www.math.uwaterloo.ca/~snew/PMATH340/Chap3UnitsModuloN.pdf}{The Group of Units Modulo N}, Chapter 3, Theorems 3.42 and 3.45.
+
+[8] B. Haasdonk, A. Vossen and H. Burkhardt. \href{https://pnp.mathematik.uni-stuttgart.de/ians/haasdonk/publications/HVB05.pdf}{Invariance in Kernel Methods by Haar-Integration Kernels} (2005), Definition 1.
+
+[9] A. Gretton, K. M. Borgwardt, M. J. Rasch, B. Schölkopf and A. Smola. \href{https://jmlr.csail.mit.edu/papers/v13/gretton12a.html}{A Kernel Two-Sample Test}. JMLR 13 (2012), 723--773.
+
+[10] T. Zaslavsky. \href{https://people.math.binghamton.edu/zaslav/Tpapers/petersen.pdf}{Petersen Signed Graphs}, Proposition 4.1, with attribution to Soza\'nski and Zaslavsky. Switching and cycle signs.
+}
+\end{document}

@@ -6,6 +6,16 @@
 
 [**Results by subject**](#theorems-and-proofs-by-subject) · [**Lean proofs by name**](formalizations/THEOREMS.md) · [All 20 guides](CONTENTS.md) · [Papers and data](preprints/) · [Reproduce a result](verification/)
 
+## How many sites determine a ring?
+
+**Three prime lengths give three different answers.** A binary ring of length 3 needs order 2, length 7 needs order 4, and length 11 needs order 6. For any pair of rings, count matching sites under each allowed alignment. Lean proves that the multiplicity of a single polynomial root gives the first order at which the two arrangements can be told apart.
+
+[![Two eleven-site rings agree at order four, then give counts of 52 and 68 at order six.](preprints/ring-order/2026-12-16/eleven.svg)](preprints/ring-order/2026-12-16/four-site-recovery/ELEVEN.md)
+
+[**Read the paper**](preprints/ring-order/2026-12-16/ring-order-law.pdf) · [Explore the three studies](preprints/ring-order/2026-12-16/) · [Check the exact law in Lean](preprints/ring-order/2026-12-16/lean/TetraStereo/Combinatorics/FourLawPolynomial.lean#L69) · [Download the proof package](preprints/ring-order/2026-12-16/reproduction.zip)
+
+The measurements pool starts and steps and allow a global color exchange. The growth bound in the manuscript uses a Fourier argument that is still under formalization.
+
 ## When every tick tells the same story · 16 December 2026
 
 **[Two different prime periods can produce identical counts forever.](preprints/ring-observations/2026-12-16/four-counts/)** On a ring of 1,470 sites, change 204 signs in each of two patterns. One originally repeated every five sites, the other every seven. Every pooled count agrees. One four-site measurement separates the pair, giving **4,518 and 4,590**. [Lean statement](preprints/ring-observations/2026-12-16/lean/TetraStereo/Combinatorics/UniversalRecoverFourSites.lean#L29) · [Paper](preprints/ring-observations/2026-12-16/four-counts/four-counts.pdf)

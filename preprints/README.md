@@ -2,6 +2,10 @@
 
 [Table of 91 Stereolib entries](library.csv) · [Evidence and citations](../CITATION.md)
 
+## How many sites determine a ring? · 16 December 2026
+
+[Three related studies](ring-order/2026-12-16/) connect [four-site recovery](ring-order/2026-12-16/four-site-recovery/), [unbounded order](ring-order/2026-12-16/ring-measurement-hierarchy/) and an [exact polynomial law](ring-order/2026-12-16/ring-order-law.pdf). [Checksums](../verification/records/ring-order.sha256)
+
 ## What a ring measurement preserves · 16 December 2026
 
 [15 studies](ring-observations/2026-12-16/) connect common orientations, joint motion and the limits of pooled readings. [Larger rings](ring-observations/2026-12-16/four-counts/) · [Hinged chains](ring-observations/2026-12-16/moving-rates/) · [Checksums](../verification/records/ring-observations.sha256)
