@@ -2,6 +2,12 @@
 
 [Research highlights](../README.md) · [Questions and findings](../CONTENTS.md) · [Proof registers and build records](README.md) · [Offline checks](../verification/)
 
+## A small angular tolerance can demand arbitrarily many tests
+
+Proved an explicit interval of squared tolerances supporting arbitrarily large deletion-minimal families of rational probes. [Scope and definitions](../preprints/small-tolerances/2026-12-15/)
+
+[`TetraStereo.Combinatorics.Universal.LeapPose.all_small`](../preprints/small-tolerances/2026-12-15/lean/TetraStereo/Combinatorics/LeapPoseResults.lean#L57) · [`TetraStereo.Combinatorics.Universal.LeapPose.fixed_pair`](../preprints/small-tolerances/2026-12-15/lean/TetraStereo/Combinatorics/LeapPoseResults.lean#L52) · [`TetraStereo.Combinatorics.Universal.LeapPose.minimal`](../preprints/small-tolerances/2026-12-15/lean/TetraStereo/Combinatorics/LeapPoseResults.lean#L28)
+
 ## An invisible tilt can hide a real difference
 
 Proved the local dichotomy for affine measurements of independent unit projectors and its signed triene specialization. [Scope and definitions](../preprints/projector-collisions/2026-12-15/)

@@ -2,6 +2,8 @@
 
 [**Stabilization in dimension five**](preprints/zakharov/2026-12-15/) · A geometric maximum governs zero sums over every sufficiently large prime field. [Proof and scope](preprints/zakharov/2026-12-15/zakharov/)
 
+[**A small angular tolerance can demand arbitrarily many tests**](preprints/small-tolerances/2026-12-15/) · Proved an explicit interval of squared tolerances supporting arbitrarily large deletion-minimal families of rational probes.
+
 [**An invisible tilt can hide a real difference**](preprints/projector-collisions/2026-12-15/) · Proved the local dichotomy for affine measurements of independent unit projectors and its signed triene specialization.
 
 [**Removing one direction can restore a common orientation**](preprints/essential-carriers/2026-12-15/) · Proved the strict-carrier obstruction for every length, with distinct rational sites, nonintersecting nonincident bonds and an explicit minimal subsystem.

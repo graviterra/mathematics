@@ -6,6 +6,8 @@
 
 [**Results by subject**](#theorems-and-proofs-by-subject) · [**Lean proofs by name**](formalizations/THEOREMS.md) · [All 20 guides](CONTENTS.md) · [Papers and data](preprints/) · [Reproduce a result](verification/)
 
+**[A small angular tolerance can demand arbitrarily many tests](preprints/small-tolerances/2026-12-15/)** · With sufficiently small positive axial tolerance and a fixed carrier threshold, any prescribed number of tests can be individually essential to an infeasible system. The input directions are rational. [Lean proof](preprints/small-tolerances/2026-12-15/lean/TetraStereo/Combinatorics/LeapPoseResults.lean)
+
 **[An invisible tilt can hide a real difference](preprints/projector-collisions/2026-12-15/)** · For freely varying unit directions observed through affine combinations of projectors, local uniqueness is equivalent to a two-sided distance bound. A missed tangent direction produces distinct configurations with exactly the same report. [Lean proof](preprints/projector-collisions/2026-12-15/lean/TetraStereo/Combinatorics/LeapCollisionResults.lean)
 
 **[Removing one direction can restore a common orientation](preprints/essential-carriers/2026-12-15/)** · For every <i>N</i> ≥ 3 a connected chain of <i>N</i> + 1 rings fails a common orientation test. At each of <i>N</i> rings, deleting one designated carrier comparison restores feasibility with all other tests and coordinates unchanged. [Lean proof](preprints/essential-carriers/2026-12-15/lean/TetraStereo/Combinatorics/LeapGermEmbedded.lean)

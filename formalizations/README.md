@@ -2,6 +2,8 @@
 
 [146 named declarations](THEOREMS.md) · [Family guides](../CONTENTS.md) · [Machine-readable register](manifest.json) · [Assertions at the four local entry points](endpoints.csv) · [How to check](../verification/)
 
+[**A small angular tolerance can demand arbitrarily many tests**](../preprints/small-tolerances/2026-12-15/lean/TetraStereo/Combinatorics/LeapPoseResults.lean) · 12 new Lean modules. [Full theorem and assumptions](../preprints/small-tolerances/2026-12-15/)
+
 [**An invisible tilt can hide a real difference**](../preprints/projector-collisions/2026-12-15/lean/TetraStereo/Combinatorics/LeapCollisionResults.lean) · 6 new Lean modules. [Full theorem and assumptions](../preprints/projector-collisions/2026-12-15/)
 
 [**Removing one direction can restore a common orientation**](../preprints/essential-carriers/2026-12-15/lean/TetraStereo/Combinatorics/LeapGermEmbedded.lean) · 14 new Lean modules. [Full theorem and assumptions](../preprints/essential-carriers/2026-12-15/)

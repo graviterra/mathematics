@@ -1,0 +1,66 @@
+Aggregate MemoryMax 5368709120, MemorySwapMax 0, scope /sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/app.slice/run-p664858-i699051.scope
+bounded Lean build: exact topological plan contains 237 modules
+bounded Lean build: dependency selection contains 54 modules
+bounded Lean build: [1/237] cached TetraStereo/KernelOnly.lean
+bounded Lean build: [2/237] cached TetraStereo/Combinatorics/HexagonAlignment.lean
+bounded Lean build: [3/237] cached TetraStereo/Combinatorics/HexagonStrip.lean
+bounded Lean build: [4/237] cached TetraStereo/Combinatorics/HexagonCageAxis.lean
+bounded Lean build: [5/237] cached TetraStereo/Combinatorics/HexagonCageCross.lean
+bounded Lean build: [6/237] cached TetraStereo/Combinatorics/HexagonCageTest.lean
+bounded Lean build: [7/237] cached TetraStereo/Combinatorics/HexagonNormal.lean
+bounded Lean build: [8/237] cached TetraStereo/Combinatorics/HexagonStripTransfer.lean
+bounded Lean build: [9/237] cached TetraStereo/Combinatorics/HexagonOrbitFrame.lean
+bounded Lean build: [10/237] cached TetraStereo/Combinatorics/UniversalHingeSpatial.lean
+bounded Lean build: [11/237] cached TetraStereo/Combinatorics/UniversalCarbonSegment.lean
+bounded Lean build: [12/237] cached TetraStereo/Combinatorics/UniversalSyntax.lean
+bounded Lean build: [13/237] cached TetraStereo/Combinatorics/UniversalCarbonArithmetic.lean
+bounded Lean build: [14/237] cached TetraStereo/Combinatorics/UniversalCarbon.lean
+bounded Lean build: [15/237] cached TetraStereo/Combinatorics/UniversalStereoAlkene.lean
+bounded Lean build: [16/237] cached TetraStereo/Combinatorics/UniversalStereoBands.lean
+bounded Lean build: [17/237] cached TetraStereo/Combinatorics/UniversalStereoSegments.lean
+bounded Lean build: [18/237] cached TetraStereo/Combinatorics/UniversalStereo.lean
+bounded Lean build: [19/237] cached TetraStereo/Combinatorics/UniversalTwistCone.lean
+bounded Lean build: [20/237] cached TetraStereo/Combinatorics/UniversalTwistSupport.lean
+bounded Lean build: [21/237] cached TetraStereo/Combinatorics/UniversalTwistMargin.lean
+bounded Lean build: [22/237] cached TetraStereo/Combinatorics/UniversalTwistSharp.lean
+bounded Lean build: [23/237] cached TetraStereo/Combinatorics/UniversalTwistRaw.lean
+bounded Lean build: [24/237] cached TetraStereo/Combinatorics/UniversalTwistMeanAxis.lean
+bounded Lean build: [25/237] cached TetraStereo/Combinatorics/UniversalTwistMeanPair.lean
+bounded Lean build: [26/237] cached TetraStereo/Combinatorics/UniversalTwistMeanOrder.lean
+bounded Lean build: [27/237] cached TetraStereo/Combinatorics/UniversalTwistMeanSign.lean
+bounded Lean build: [28/237] cached TetraStereo/Combinatorics/UniversalTwistMean.lean
+bounded Lean build: [29/237] cached TetraStereo/Combinatorics/UniversalTwistMeanProject.lean
+bounded Lean build: [30/237] cached TetraStereo/Combinatorics/UniversalTwistTriple.lean
+bounded Lean build: [31/237] cached TetraStereo/Combinatorics/UniversalTwistSigned.lean
+bounded Lean build: [32/237] cached TetraStereo/Combinatorics/UniversalTwistCenter.lean
+bounded Lean build: [33/237] cached TetraStereo/Combinatorics/UniversalTwistCompile.lean
+bounded Lean build: [34/237] cached TetraStereo/Combinatorics/UniversalPoseBasic.lean
+bounded Lean build: [35/237] cached TetraStereo/Combinatorics/UniversalPoseParallel.lean
+bounded Lean build: [36/237] cached TetraStereo/Combinatorics/UniversalPoseSkewAxis.lean
+bounded Lean build: [37/237] cached TetraStereo/Combinatorics/UniversalPoseSkew.lean
+bounded Lean build: [38/237] cached TetraStereo/Combinatorics/UniversalPoseCandidate.lean
+bounded Lean build: [39/237] cached TetraStereo/Combinatorics/UniversalPoseCompile.lean
+bounded Lean build: [40/237] cached TetraStereo/Combinatorics/UniversalChordCompact.lean
+bounded Lean build: [41/237] cached TetraStereo/Combinatorics/UniversalPoseClosure.lean
+bounded Lean build: [42/237] cached TetraStereo/Combinatorics/UniversalPoseHelly.lean
+bounded Lean build: [43/237] cached TetraStereo/Combinatorics/UniversalPoseQuery.lean
+bounded Lean build: [44/237] cached TetraStereo/Combinatorics/UniversalPoseRelaxRead.lean
+bounded Lean build: [45/237] cached TetraStereo/Combinatorics/LeapPoseWindow.lean
+bounded Lean build: [46/237] cached TetraStereo/Combinatorics/LeapPoseGrid.lean
+bounded Lean build: [47/237] cached TetraStereo/Combinatorics/LeapPoseArc.lean
+bounded Lean build: [48/237] cached TetraStereo/Combinatorics/LeapPoseSeparation.lean
+bounded Lean build: [49/237] cached TetraStereo/Combinatorics/LeapPoseScalar.lean
+bounded Lean build: [50/237] cached TetraStereo/Combinatorics/LeapPoseScale.lean
+bounded Lean build: [51/237] TetraStereo/Combinatorics/UniversalPoseGridDefs.lean
+✔ [2432/2432] Built TetraStereo.Combinatorics.UniversalPoseGridDefs (1.5s)
+Build completed successfully (2432 jobs).
+bounded Lean build: [52/237] TetraStereo/Combinatorics/UniversalPoseCap.lean
+✔ [2433/2433] Built TetraStereo.Combinatorics.UniversalPoseCap (3.5s)
+Build completed successfully (2433 jobs).
+bounded Lean build: [53/237] TetraStereo/Combinatorics/UniversalPoseGridRational.lean
+✔ [2434/2434] Built TetraStereo.Combinatorics.UniversalPoseGridRational (2.9s)
+Build completed successfully (2434 jobs).
+bounded Lean build: [54/237] TetraStereo/Combinatorics/LeapPoseFrame.lean
+✔ [2441/2441] Built TetraStereo.Combinatorics.LeapPoseFrame (2.5s)
+Build completed successfully (2441 jobs).
+bounded Lean build: completed [54/237] modules

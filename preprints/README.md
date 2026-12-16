@@ -2,6 +2,10 @@
 
 [Table of 91 Stereolib entries](library.csv) · [Evidence and citations](../CITATION.md)
 
+## Small axial uncertainty still permits large minimal obstructions · 15 December 2026
+
+With sufficiently small positive axial tolerance and a fixed carrier threshold, any prescribed number of tests can be individually essential to an infeasible system. The input directions are rational. [Result and scope](small-tolerances/2026-12-15/) · [Replay](small-tolerances/2026-12-15/REPLAY.md) · [Download](small-tolerances/2026-12-15/reproduction.zip)
+
 ## When a lost first derivative forces an exact collision · 15 December 2026
 
 For freely varying unit directions observed through affine combinations of projectors, local uniqueness is equivalent to a two-sided distance bound. A missed tangent direction produces distinct configurations with exactly the same report. [Result and scope](projector-collisions/2026-12-15/) · [Replay](projector-collisions/2026-12-15/REPLAY.md) · [Download](projector-collisions/2026-12-15/reproduction.zip)
