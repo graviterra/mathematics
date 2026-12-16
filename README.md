@@ -34,6 +34,8 @@ On seven states, two systems can give identical return counts for every individu
 
 [**Read the paper**](preprints/ring-order/2026-12-16/ring-order-law.pdf) · [Explore the three studies](preprints/ring-order/2026-12-16/) · [Check the exact law in Lean](preprints/ring-order/2026-12-16/lean/TetraStereo/Combinatorics/FourLawPolynomial.lean#L69) · [Download the proof package](preprints/ring-order/2026-12-16/reproduction.zip)
 
+**[Eight sites can identify a 31-site ring](preprints/ring-order/2026-12-16/prime/)**. Lean verifies one reference word against every binary rival. A pair-correlation test locates two candidate steps. Their triple correlations identify the ring. The same proof package gives a guarantee of at most 18 sites for every prime length and finds the [exact cost of the two independent stages](preprints/ring-order/2026-12-16/lean/TetraStereo/Combinatorics/FourLawPBudget.lean#L43). [Integer example](preprints/ring-order/2026-12-16/lean/TetraStereo/Combinatorics/FourLawPExample.lean) · [350-module proof package](preprints/ring-order/2026-12-16/prime/reproduction.zip)
+
 The measurements pool starts and steps and allow a global color exchange. **Which families of rings admit a fixed bound on the number of sites per reading?** Exactly those with a bounded number of distinct prime divisors. The [Fourier supplement](preprints/ring-order/2026-12-16/fourier/) proves the unrestricted upper bound for every positive length. [Family theorem](preprints/ring-order/2026-12-16/lean/TetraStereo/Combinatorics/FourLawFUpper.lean#L25) · [Download the full proof](preprints/ring-order/2026-12-16/fourier/reproduction.zip)
 
 ## When every tick tells the same story · 16 December 2026

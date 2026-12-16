@@ -36,6 +36,12 @@ The names below are relative to `TetraStereo.Combinatorics.UniversalStereo.MolMi
 
 [Measurement model and paper](../preprints/ring-order/2026-12-16/) · Names here belong to `TetraStereo.Four`. The [Fourier supplement](../preprints/ring-order/2026-12-16/fourier/) discharges both reconstruction hypotheses.
 
+- [`Law.separation_31`](../preprints/ring-order/2026-12-16/lean/TetraStereo/Combinatorics/FourLawPResults.lean#L16) A specific 31-site word is identifiable at order eight while the independent budget starts at 18. [Example](../preprints/ring-order/2026-12-16/lean/TetraStereo/Combinatorics/FourLawPExample.lean)
+- [`Law.Spectral.Select.prime_eight`](../preprints/ring-order/2026-12-16/lean/TetraStereo/Combinatorics/FourLawPEight.lean#L40) Two steps isolated by an affine combination of pair correlations suffice for order-eight identification at odd primes.
+- [`Law.Spectral.cyclic_threshold`](../preprints/ring-order/2026-12-16/lean/TetraStereo/Combinatorics/FourLawPExact.lean#L66) Exact common-shift threshold for rational channels at even cyclic order at least four.
+- [`Law.Spectral.independent_iff`](../preprints/ring-order/2026-12-16/lean/TetraStereo/Combinatorics/FourLawPBudget.lean#L43) Independent stages cost 12, 16 or 18 after parity rounding. [Prime scanner](../preprints/ring-order/2026-12-16/lean/TetraStereo/Combinatorics/FourLawPBudget.lean#L69)
+- [`Law.prime_bound`](../preprints/ring-order/2026-12-16/lean/TetraStereo/Combinatorics/FourLawPGlobal.lean#L15) Every prime satisfies W(p) ≤ 18. [Prime proof guide](../preprints/ring-order/2026-12-16/prime/)
+- [`Law.uniform_growth`](../preprints/ring-order/2026-12-16/lean/TetraStereo/Combinatorics/FourLawPGlobal.lean#L25) For n > 1, ω(n)/2 ≤ W(n) ≤ 45ω(n). [Odd and binary power bounds](../preprints/ring-order/2026-12-16/lean/TetraStereo/Combinatorics/FourLawPBounds.lean#L41)
 - [`Law.fourier_upper`](../preprints/ring-order/2026-12-16/lean/TetraStereo/Combinatorics/FourLawFUpper.lean#L15) Every positive length satisfies W(n) ≤ 18(ω(n) + 3).
 - [`Law.bounded_iff`](../preprints/ring-order/2026-12-16/lean/TetraStereo/Combinatorics/FourLawFUpper.lean#L25) Bounded order on a family is equivalent to bounded distinct-prime counts.
 - [`Law.parity_upper`](../preprints/ring-order/2026-12-16/lean/TetraStereo/Combinatorics/FourLawFUpper.lean#L36) Equality of the full parity table at the stated order is equivalent to orbit membership.
