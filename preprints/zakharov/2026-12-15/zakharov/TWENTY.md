@@ -8,15 +8,21 @@ The twenty-label case has two possible source models after the earlier filters. 
 
 The caps force the entire [upper population](../lean/TetraStereo/Combinatorics/LiftZUpper.lean). The apex has weight two. The three middle corners have weight one apiece and their three midpoints have weight two apiece. All three ground edge midpoints are empty.
 
-For any of the ground barycentric coordinates, let the five level populations be $a,b,c,d,e$. They sum to nine. The zero level has at most two labels. A third would give nine on the whole side plane, with vertical coordinate sum eight. The line cap gives $b≤4$ and the empty midpoints give $c≤2$. Consequently
+For any of the ground barycentric coordinates, let the five level populations be $a,b,c,d,e$. They sum to nine. The zero level has at most two labels. A third would give nine on the whole side plane, with vertical coordinate sum eight. The line cap gives $b≤4$ and the empty midpoints give $c≤2$. Write the first moment as
 
 $$
-b+2c+3d+4e=27-3a-2b-c+e ≥ 11.
+S=b+2c+3d+4e.
+$$
+
+Substituting $d=9-a-b-c-e$ gives
+
+$$
+S=27-3a-2b-c+e \ge 11.
 $$
 
 The moment is divisible by three. Each of the three moments is thus at least twelve, and together they sum to thirty-six. Equality leaves only [two marginal populations](../lean/TetraStereo/Combinatorics/LiftZMarginal.lean), $(2,4,1,2,0)$ and $(2,4,2,0,1)$.
 
-Four occupied sites determine each affine coordinate. Each value on those sites belongs to $\{0,1,2,3\}$. The [extremal-site tests](../lean/TetraStereo/Combinatorics/LiftZAxis.lean) require an occupied ground point at level zero and another at level three or four, for each of the three ground coordinates. Along with the upper sites this leaves [sixteen scalar possibilities](../lean/TetraStereo/Combinatorics/LiftZTrial.lean). Requiring three nonconstant coordinates summing to three forces the projection, up to order, to be one base coordinate, the height and the residual to three. The base coordinate cannot reach four. [Reading the populations](../lean/TetraStereo/Combinatorics/LiftZRead.lean) then gives a single row $(2,1,0,0,1,4,2,4,4,2)$ up to the [six triangle symmetries](../lean/TetraStereo/Combinatorics/LiftZTen.lean).
+Four occupied sites determine each affine coordinate. Each value on those sites belongs to {0, 1, 2, 3}. The [extremal-site tests](../lean/TetraStereo/Combinatorics/LiftZAxis.lean) require an occupied ground point at level zero and another at level three or four, for each of the three ground coordinates. Along with the upper sites this leaves [sixteen scalar possibilities](../lean/TetraStereo/Combinatorics/LiftZTrial.lean). Requiring three nonconstant coordinates summing to three forces the projection, up to order, to be one base coordinate, the height and the residual to three. The base coordinate cannot reach four. [Reading the populations](../lean/TetraStereo/Combinatorics/LiftZRead.lean) then gives a single row $(2,1,0,0,1,4,2,4,4,2)$ up to the [six triangle symmetries](../lean/TetraStereo/Combinatorics/LiftZTen.lean).
 
 ## The tetrahedron
 

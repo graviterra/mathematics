@@ -4,22 +4,35 @@
 
 ## Zakharov’s conjecture in dimension five
 
-Pick $p$ vectors from a set in $\mathbb{F}_p^5$, allowing repetitions. Require that a zero sum forces all $p$ picks to be equal. For every sufficiently large prime $p$, the maximum set size equals the maximum vertex count of a [hollow rational polytope](../preprints/zakharov/2026-12-15/) in dimension at most five.
+Pick *p* vectors from a set in 𝔽<sub><i>p</i></sub><sup>5</sup>, allowing repetitions. Require that a zero sum forces all *p* picks to be equal. For every sufficiently large prime *p*, the maximum set size equals the maximum vertex count of a [hollow rational polytope](../preprints/zakharov/2026-12-15/) in dimension at most five.
 
-| Lean declaration | What it proves |
-|---|---|
-| [`Zakharov.conjecture_1_6_five`](../preprints/zakharov/2026-12-15/lean/TetraStereo/Combinatorics/FiveStable.lean#L39) | There exists a threshold beyond which $w(\mathbb F_p^5) = L(5)$ for every prime $p$. |
-| [`Zakharov.through_five`](../preprints/zakharov/2026-12-15/lean/TetraStereo/Combinatorics/FiveStable.lean#L34) | Stabilization for each fixed dimension at most five. |
-| [`Zakharov.stable_five`](../preprints/zakharov/2026-12-15/lean/TetraStereo/Combinatorics/FiveStable.lean#L31) | The dimension-five statement in the integer formulation. |
-| [`Zakharov.table_complete`](../preprints/zakharov/2026-12-15/lean/TetraStereo/Combinatorics/FiveStable.lean#L19) | All the remaining geometric models satisfy the final table conditions. |
-| [`Zakharov.Family.Pit.overlap`](../preprints/zakharov/2026-12-15/lean/TetraStereo/Combinatorics/PitJoint.lean#L9) | Under the pyramid cut rules, three projection profiles obey joint constraints in each cyclic order. |
-| [`Zakharov.Geometric.polytope_sizes`](../preprints/zakharov/2026-12-15/lean/TetraStereo/Combinatorics/FaceVertices.lean#L50) | The two formulations admit the same vertex counts in every dimension. |
-| [`Zakharov.three_exact`](../preprints/zakharov/2026-12-15/lean/TetraStereo/Combinatorics/FiveGrid.lean#L9) | $L(3)=9$. |
-| [`Zakharov.edel`](../preprints/zakharov/2026-12-15/lean/TetraStereo/ZakharovEdel.lean#L252) | $L(5)\ge 42$. |
+[`Zakharov.conjecture_1_6_five`](../preprints/zakharov/2026-12-15/lean/TetraStereo/Combinatorics/FiveStable.lean#L39)<br>
+There exists a threshold beyond which <i>w</i>(𝔽<sub><i>p</i></sub><sup>5</sup>) = <i>L</i>(5) for every prime *p*.
 
-**Why three directions help.** The ground sites have three nonnegative integer coordinates summing to four. Count a site once for each coordinate at least two. Every site contributes once except the three permutations of $(2,2,0)$, which contribute twice. [Line bounds at these midpoints](../preprints/zakharov/2026-12-15/zakharov/CLOSURE.md#the-constraint-that-removes-the-last-spurious-profiles) limit the combined counts and eliminate profiles that pass each test separately.
+[`Zakharov.through_five`](../preprints/zakharov/2026-12-15/lean/TetraStereo/Combinatorics/FiveStable.lean#L34)<br>
+Stabilization for each fixed dimension at most five.
 
-This release leaves the exact value of $L(5)$ and the numerical threshold unspecified. [Proof guide](../preprints/zakharov/2026-12-15/zakharov/) · [Replay and axioms](../preprints/zakharov/2026-12-15/REPLAY.md) · [Cite the theorem](../CITATION.md#zakharovs-stabilization-conjecture-in-dimension-five)
+[`Zakharov.stable_five`](../preprints/zakharov/2026-12-15/lean/TetraStereo/Combinatorics/FiveStable.lean#L31)<br>
+The dimension-five statement in the integer formulation.
+
+[`Zakharov.table_complete`](../preprints/zakharov/2026-12-15/lean/TetraStereo/Combinatorics/FiveStable.lean#L19)<br>
+All the remaining geometric models satisfy the final table conditions.
+
+[`Zakharov.Family.Pit.overlap`](../preprints/zakharov/2026-12-15/lean/TetraStereo/Combinatorics/PitJoint.lean#L9)<br>
+Under the pyramid cut rules, three projection profiles obey joint constraints in each cyclic order.
+
+[`Zakharov.Geometric.polytope_sizes`](../preprints/zakharov/2026-12-15/lean/TetraStereo/Combinatorics/FaceVertices.lean#L50)<br>
+The two formulations admit the same vertex counts in every dimension.
+
+[`Zakharov.three_exact`](../preprints/zakharov/2026-12-15/lean/TetraStereo/Combinatorics/FiveGrid.lean#L9)<br>
+*L*(3) = 9.
+
+[`Zakharov.edel`](../preprints/zakharov/2026-12-15/lean/TetraStereo/ZakharovEdel.lean#L252)<br>
+*L*(5) ≥ 42.
+
+**Why three directions help.** The ground sites have three nonnegative integer coordinates summing to four. Count a site once for each coordinate at least two. Every site contributes once except the three permutations of (2, 2, 0), which contribute twice. [Line bounds at these midpoints](../preprints/zakharov/2026-12-15/zakharov/CLOSURE.md#the-constraint-that-removes-the-last-spurious-profiles) limit the combined counts and eliminate profiles that pass each test separately.
+
+This release leaves the exact value of *L*(5) and the numerical threshold unspecified. [Proof guide](../preprints/zakharov/2026-12-15/zakharov/) · [Replay and axioms](../preprints/zakharov/2026-12-15/REPLAY.md) · [Cite the theorem](../CITATION.md#zakharovs-stabilization-conjecture-in-dimension-five)
 
 ## Ring reconstruction
 

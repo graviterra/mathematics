@@ -11,7 +11,7 @@ This works in every ambient dimension. The [finite-box theorem](../lean/TetraSte
 
 ## Why a small frequency must exist
 
-Let $H$ consist of the vectors $a$ over $\mathbb F_p$ such that $\sum_i a_i=0$ and $\sum_i a_i X_i=0$. Write $\chi_i(a)=\exp(2\pi\mathrm i\, a_i/p)$ using the standard nonnegative representative, and $z_i=\exp(2\pi\mathrm i\,\theta_i)$. No $\chi(a)$ can come arbitrarily close to $z$, uniformly in $p$ and $X$. Indeed, sufficiently close phases require all representatives to be positive and their sum divided by $p$ to be close to one. This quotient is an integer. The representatives would therefore be the multiplicities of a forbidden zero sum. [Uniform avoidance](../lean/TetraStereo/Combinatorics/PhaseLift.lean)
+Let $H$ consist of the vectors $a$ over $\mathbb F_p$ such that $\sum_i a_i=0$ and $\sum_i a_i X_i=0$. Write $\chi_i(a)=\exp(2\pi\mathrm i\cdot a_i/p)$ using the standard nonnegative representative, and $z_i=\exp(2\pi\mathrm i\cdot\theta_i)$. No $\chi(a)$ can come arbitrarily close to $z$, uniformly in $p$ and $X$. Indeed, sufficiently close phases require all representatives to be positive and their sum divided by $p$ to be close to one. This quotient is an integer. The representatives would therefore be the multiplicities of a forbidden zero sum. [Uniform avoidance](../lean/TetraStereo/Combinatorics/PhaseLift.lean)
 
 For unit complex coordinates $x_i$, write $D_m(x)=\sum_{0\le j<m}x^j$. Take $k=s+1$ and form
 

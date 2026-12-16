@@ -8,7 +8,7 @@ Start with the [twenty family guides](../CONTENTS.md) for a short argument and i
 
 [Result and definitions](zakharov/2026-12-15/) · [Spatial and projection arguments](zakharov/2026-12-15/zakharov/CLOSURE.md) · [Lean proof](zakharov/2026-12-15/lean/TetraStereo/Combinatorics/FiveStable.lean) · [Reproduction archive](zakharov/2026-12-15/reproduction.zip)
 
-The largest size of a set with only constant zero sums of length $p$ in five dimensions eventually equals the vertex maximum for hollow rational polytopes. The proof supplies no explicit threshold or numerical value of the maximum.
+The largest size of a set with only constant zero sums of length *p* in five dimensions eventually equals the vertex maximum for hollow rational polytopes. The proof supplies no explicit threshold or numerical value of the maximum.
 
 ## Further studies in ring geometry · 15 December 2026
 

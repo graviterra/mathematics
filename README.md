@@ -6,7 +6,17 @@
 
 [**Results by subject**](#theorems-and-proofs-by-subject) · [**Lean proofs by name**](formalizations/THEOREMS.md) · [All 20 guides](CONTENTS.md) · [Papers and data](preprints/) · [Reproduce a result](verification/)
 
-**[Zakharov’s Conjecture 1.6 in dimension five](preprints/zakharov/2026-12-15/)** · How large can a set of vectors be if the only way to sum $p$ of them to zero is to pick the same vector every time? For every sufficiently large prime $p$, the answer in five dimensions equals a single geometric maximum, the largest vertex count of a hollow rational polytope in dimension at most five. [Lean proves the equality](preprints/zakharov/2026-12-15/lean/TetraStereo/Combinatorics/FiveStable.lean#L39) without needing to know that number. [Proof guide](preprints/zakharov/2026-12-15/zakharov/) · [Eight named results](formalizations/THEOREMS.md#zakharovs-conjecture-in-dimension-five) · [Verification](preprints/zakharov/2026-12-15/REPLAY.md) · [Cite the proof](CITATION.md#zakharovs-stabilization-conjecture-in-dimension-five)
+**[Zakharov’s Conjecture 1.6 in dimension five](preprints/zakharov/2026-12-15/)**
+
+Pick *p* vectors from a set of five-coordinate vectors modulo a prime *p*, allowing repetitions. How large can the set be if the only way to sum to zero is to pick the same vector every time?
+
+For every sufficiently large prime *p*, [Lean proves the equality](preprints/zakharov/2026-12-15/lean/TetraStereo/Combinatorics/FiveStable.lean#L39)
+
+> <i>w</i>(𝔽<sub><i>p</i></sub><sup>5</sup>) = <i>L</i>(5)
+
+The left side is the largest possible set size. The right side is the largest vertex count of a hollow rational polytope in dimension at most five. The proof establishes equality without computing that number.
+
+[Proof guide](preprints/zakharov/2026-12-15/zakharov/) · [Eight named results](formalizations/THEOREMS.md#zakharovs-conjecture-in-dimension-five) · [Verification](preprints/zakharov/2026-12-15/REPLAY.md) · [Cite the proof](CITATION.md#zakharovs-stabilization-conjecture-in-dimension-five)
 
 **[Which distances meet at the same atom?](formalizations/twelve-cell/coordinates.md)** · Six counts leave four pairs of ring patterns tied. One bit from a proximity graph separates them all. [Lean proves](formalizations/twelve-cell/coordinates.md#proof-register) that the 216 points may arrive in any order, with errors up to 0.000100 Å per coordinate in the twelve-cell model.
 
@@ -56,50 +66,101 @@ Eleven exact measurements on pairs of coordinates recover all **31 directional p
 
 [Arithmetic](#arithmetic-and-lattices) · [Ring geometry](#ring-geometry-and-shared-constraints) · [Motion](#motion-and-configuration-spaces) · [Measurement](#measurement-and-reconstruction)
 
-Each result links to a guide with examples and assumptions. The [Lean index](formalizations/THEOREMS.md) lists **146 selected declarations across 18 families**. The [proof register](formalizations/) records their scope and source versions. A finite calculation covers the cases tested.
+Each result links to a guide with examples and assumptions. The [Lean index](formalizations/THEOREMS.md) lists **eight Zakharov results** and **146 selected declarations across 18 families**. The [proof register](formalizations/) records their scope and source versions. A finite calculation covers the cases tested.
 
 ### Arithmetic and lattices
 
-| Result and guide | What it establishes | Evidence |
-|---|---|---|
-| [001 · Logarithmic cyclicity deficit](families/001/) | For empty lattice simplices in dimension *d*, the gap between *d* and the largest cyclicity rank grows logarithmically. The ratio to log(*d* + 1) has a positive limit with an [exact formula](preprints/empty-simplices/2026-12-15/#what-is-the-leading-constant). Its numerical value remains open. | Lean [`logarithmic`](preprints/empty-simplices/2026-12-15/lean/TetraStereo/Combinatorics/EmptySimplexOrdinary.lean#L100) and [`leading`](preprints/empty-simplices/2026-12-15/lean/TetraStereo/Combinatorics/EmptySimplexLimit.lean#L55) · [Proof scope](preprints/empty-simplices/2026-12-15/AUDIT.md) |
-| [004 · Sharp rank gap](families/004/) | In these bipartite systems, the number *h* of sites per side is a power of two at least four. The largest gap between the real rank of the sign rows and the binary rank of their half-differences is ⌊(2*h* − 3)/5⌋. | [Written proof](preprints/seam/) · [Supporting Lean lemmas](formalizations/THEOREMS.md#family-004) |
-| [005 · Distinguished parity obstruction](families/005/) | For locally valid sign tables in this model, joining along a tree preserves parity exactly when the class θ vanishes. With hidden signs, every proper connected subtree can pass while the tree fails. | [Written proof, Theorem 3](preprints/join/9419aa0.pdf#page=5) · [Examples](preprints/join/) |
-| [020 · Exact decoding](formalizations/arithmetic/) | An odd divisor greater than one can be recovered from any nonempty initial segment of the reciprocal OR formula at any integer scale above the input. A full table of positive products is equivalent to its total and one product per direction. | Lean [signature and inverse theorems](formalizations/THEOREMS.md#family-020) |
-| [020 · Linear-query reduction](families/020/) | For a *b*-bit product of two distinct odd primes, at most 9*b* answers to specified binomial divisibility questions recover a factor. The bound counts queries. | [Written proof and finite tests](preprints/arithmetic/notes/02-linear-reduction.md) · [Cost bounds](preprints/arithmetic/) |
+**[001 · Logarithmic cyclicity deficit](families/001/)**<br>
+For empty lattice simplices in dimension *d*, the gap between *d* and the largest cyclicity rank grows logarithmically. The ratio to log(*d* + 1) has a positive limit with an [exact formula](preprints/empty-simplices/2026-12-15/#what-is-the-leading-constant). Its numerical value remains open.<br>
+Lean [`logarithmic`](preprints/empty-simplices/2026-12-15/lean/TetraStereo/Combinatorics/EmptySimplexOrdinary.lean#L100) and [`leading`](preprints/empty-simplices/2026-12-15/lean/TetraStereo/Combinatorics/EmptySimplexLimit.lean#L55) · [Proof scope](preprints/empty-simplices/2026-12-15/AUDIT.md)
+
+**[004 · Sharp rank gap](families/004/)**<br>
+In these bipartite systems, the number *h* of sites per side is a power of two at least four. The largest gap between the real rank of the sign rows and the binary rank of their half-differences is ⌊(2*h* − 3)/5⌋.<br>
+[Written proof](preprints/seam/) · [Supporting Lean lemmas](formalizations/THEOREMS.md#family-004)
+
+**[005 · Distinguished parity obstruction](families/005/)**<br>
+For locally valid sign tables in this model, joining along a tree preserves parity exactly when the class θ vanishes. With hidden signs, every proper connected subtree can pass while the tree fails.<br>
+[Written proof, Theorem 3](preprints/join/9419aa0.pdf#page=5) · [Examples](preprints/join/)
+
+**[020 · Exact decoding](formalizations/arithmetic/)**<br>
+An odd divisor greater than one can be recovered from any nonempty initial segment of the reciprocal OR formula at any integer scale above the input. A full table of positive products is equivalent to its total and one product per direction.<br>
+Lean [signature and inverse theorems](formalizations/THEOREMS.md#family-020)
+
+**[020 · Linear-query reduction](families/020/)**<br>
+For a *b*-bit product of two distinct odd primes, at most 9*b* answers to specified binomial divisibility questions recover a factor. The bound counts queries.<br>
+[Written proof and finite tests](preprints/arithmetic/notes/02-linear-reduction.md) · [Cost bounds](preprints/arithmetic/)
 
 ### Ring geometry and shared constraints
 
-| Result and guide | What it establishes | Evidence |
-|---|---|---|
-| [002 · Simultaneous cycle closure](families/002/) | With integer edge differences from 0 to 2, cycle tests guarantee common heights for every labelling exactly on finite simple graphs with no K₄ minor. For ranges 0 to *m* with *m* ≥ 3, the criterion is cyclic orientability. | [Written proof, Theorem 4](preprints/overlap/9419aa0.pdf) |
-| [009 · Four sign changes](families/009/) | Near a strictly convex planar polygon with fixed side lengths, a bend pattern is possible exactly when all bends are flat or the nonzero signs change at least four times around the ring. | [Written proof, Theorem 1](preprints/puckering/9419aa0.pdf) |
-| [010 · Five turns force a collision](families/010/) | On the ideal tetrahedral strip, the pattern − + + + − forces two sites to coincide. Releasing one sign gives 2, 4, 4, 4 or 2 embeddings in order, up to proper motions. | Lean [`five_impossible`](formalizations/lean/TetraStereo/Combinatorics/HexagonStripThreshold.lean#L47) and [`release_counts`](formalizations/lean/TetraStereo/Combinatorics/HexagonOrbit.lean#L103) |
-| [011 · Common realization](families/011/) | An exact decision procedure checks whether one real assignment satisfies every constraint in a finite system of Boolean combinations of rational polynomial tests. | Lean [`decideJoin_iff`](formalizations/lean/TetraStereo/Combinatorics/UniversalJoin.lean#L351) · [14-carbon example](verification/data/cyclotetradecane.json) |
-| [017 · Gluing local frames](families/017/) | Suppose the frames cover all labels and each label’s occurrences stay connected. Local distances fit together exactly when one choice of rigid alignments composes to the identity around every loop. Distinctness needs a separate check. | Lean [`gluing_iff`](https://github.com/graviterra/stereolib/blob/a03da418a67a4122d98554c581d9f0e74ff4c3f0/TetraStereo/Combinatorics/UniversalPathGluing.lean#L62) |
+**[002 · Simultaneous cycle closure](families/002/)**<br>
+With integer edge differences from 0 to 2, cycle tests guarantee common heights for every labelling exactly on finite simple graphs with no K₄ minor. For ranges 0 to *m* with *m* ≥ 3, the criterion is cyclic orientability.<br>
+[Written proof, Theorem 4](preprints/overlap/9419aa0.pdf)
+
+**[009 · Four sign changes](families/009/)**<br>
+Near a strictly convex planar polygon with fixed side lengths, a bend pattern is possible exactly when all bends are flat or the nonzero signs change at least four times around the ring.<br>
+[Written proof, Theorem 1](preprints/puckering/9419aa0.pdf)
+
+**[010 · Five turns force a collision](families/010/)**<br>
+On the ideal tetrahedral strip, the pattern − + + + − forces two sites to coincide. Releasing one sign gives 2, 4, 4, 4 or 2 embeddings in order, up to proper motions.<br>
+Lean [`five_impossible`](formalizations/lean/TetraStereo/Combinatorics/HexagonStripThreshold.lean#L47) and [`release_counts`](formalizations/lean/TetraStereo/Combinatorics/HexagonOrbit.lean#L103)
+
+**[011 · Common realization](families/011/)**<br>
+An exact decision procedure checks whether one real assignment satisfies every constraint in a finite system of Boolean combinations of rational polynomial tests.<br>
+Lean [`decideJoin_iff`](formalizations/lean/TetraStereo/Combinatorics/UniversalJoin.lean#L351) · [14-carbon example](verification/data/cyclotetradecane.json)
+
+**[017 · Gluing local frames](families/017/)**<br>
+Suppose the frames cover all labels and each label’s occurrences stay connected. Local distances fit together exactly when one choice of rigid alignments composes to the identity around every loop. Distinctness needs a separate check.<br>
+Lean [`gluing_iff`](https://github.com/graviterra/stereolib/blob/a03da418a67a4122d98554c581d9f0e74ff4c3f0/TetraStereo/Combinatorics/UniversalPathGluing.lean#L62)
 
 ### Motion and configuration spaces
 
-| Result and guide | What it establishes | Evidence |
-|---|---|---|
-| [003 · Six-vertex motion classification](families/003/) | For labelled simple graphs on six vertices, spatial-graph homology and ordered hexagon types decide collision-free motion with straight edges of variable length. | [Written draft](manuscript/original/manuscript.pdf) · [486,720 finite comparisons](families/003/#evidence-and-boundary) |
-| [006 · Motion under relabelling](families/006/) | Given a finite partition into connected cells and local path connectedness, graph reachability tests motion up to one permitted permutation of all labels. | Lean [`motion_mod_relabelling_iff`](https://github.com/graviterra/stereolib/blob/9419aa0a94fb25bc5a0f9aebdbd4688e7a628ec6/TetraStereo/Combinatorics/ConfigurationSpaceCells.lean#L112) |
-| [012 · Energy barrier dichotomy](families/012/) | For the specified polynomial model, one finite computable list covers every finite barrier strictly above both endpoint energies. A path at the limiting energy may fail to exist. | Lean [`barrier_dichotomy`](https://github.com/graviterra/stereolib/blob/a03da418a67a4122d98554c581d9f0e74ff4c3f0/TetraStereo/Combinatorics/UniversalCellLandscape.lean#L65) |
-| [013 · Simultaneous radial maxima](families/013/) | With side lengths in positive closed intervals and lower bounds from one vertex, a feasible ring can maximize all distances from that vertex at once. Crossings and coincidences are allowed. | Lean [`radial_iff`](https://github.com/graviterra/stereolib/blob/a03da418a67a4122d98554c581d9f0e74ff4c3f0/TetraStereo/Combinatorics/UniversalFlipRadial.lean#L77) |
-| [014 · Remote contact threshold](families/014/) | In the six-site example, raising a remote minimum squared distance from 48/25 to 2 blocks reversal while both endpoints remain feasible. | Lean [`full_classification`](https://github.com/graviterra/stereolib/blob/a03da418a67a4122d98554c581d9f0e74ff4c3f0/TetraStereo/Combinatorics/UniversalContactSafeReplay.lean#L79) |
+**[003 · Six-vertex motion classification](families/003/)**<br>
+For labelled simple graphs on six vertices, spatial-graph homology and ordered hexagon types decide collision-free motion with straight edges of variable length.<br>
+[Written draft](manuscript/original/manuscript.pdf) · [486,720 finite comparisons](families/003/#evidence-and-boundary)
+
+**[006 · Motion under relabelling](families/006/)**<br>
+Given a finite partition into connected cells and local path connectedness, graph reachability tests motion up to one permitted permutation of all labels.<br>
+Lean [`motion_mod_relabelling_iff`](https://github.com/graviterra/stereolib/blob/9419aa0a94fb25bc5a0f9aebdbd4688e7a628ec6/TetraStereo/Combinatorics/ConfigurationSpaceCells.lean#L112)
+
+**[012 · Energy barrier dichotomy](families/012/)**<br>
+For the specified polynomial model, one finite computable list covers every finite barrier strictly above both endpoint energies. A path at the limiting energy may fail to exist.<br>
+Lean [`barrier_dichotomy`](https://github.com/graviterra/stereolib/blob/a03da418a67a4122d98554c581d9f0e74ff4c3f0/TetraStereo/Combinatorics/UniversalCellLandscape.lean#L65)
+
+**[013 · Simultaneous radial maxima](families/013/)**<br>
+With side lengths in positive closed intervals and lower bounds from one vertex, a feasible ring can maximize all distances from that vertex at once. Crossings and coincidences are allowed.<br>
+Lean [`radial_iff`](https://github.com/graviterra/stereolib/blob/a03da418a67a4122d98554c581d9f0e74ff4c3f0/TetraStereo/Combinatorics/UniversalFlipRadial.lean#L77)
+
+**[014 · Remote contact threshold](families/014/)**<br>
+In the six-site example, raising a remote minimum squared distance from 48/25 to 2 blocks reversal while both endpoints remain feasible.<br>
+Lean [`full_classification`](https://github.com/graviterra/stereolib/blob/a03da418a67a4122d98554c581d9f0e74ff4c3f0/TetraStereo/Combinatorics/UniversalContactSafeReplay.lean#L79)
 
 The [16-page motion paper](manuscript/original/manuscript.pdf) reports 28 components where a published lower bound gives 30. The [manuscript archive](manuscript/) includes a motion certificate for review and the [integrated draft](manuscript/integrated/manuscript.pdf).
 
 ### Measurement and reconstruction
 
-| Result and guide | What it establishes | Evidence |
-|---|---|---|
-| [007 · Disjoint cage completions](families/007/) | Two partial records each allow 20 of 40 graph configurations and share none. The tested InChI to SMILES conversion gives both the same string. | [Lean partition](formalizations/THEOREMS.md#family-007) · [Software experiment](families/007/#what-disappears) |
-| [008 · Two four-note stencils](families/008/) | In the 24-step census, directed counts through triples leave six ambiguous pairs up to rotation and reversal. Two stencils separate all six. No single stencil suffices. | [Finite census](families/008/#turn-each-chord-into-a-measuring-tool) · [Recording](experiments/) · [Three tests for 17 arithmetic shifts](families/008/ARITHMETIC.md) |
-| [015 · Sharp local thresholds](families/015/) | For complete distance tables in three dimensions, reflection-invariant tests need up to six labels. Adding handedness requests raises this to eight. Sharing all orientation signs lowers it to five. | [Six Lean statements including sharp examples](formalizations/THEOREMS.md#family-015) |
-| [016 · Three-anchor completion](families/016/) | Given full rows from three noncollinear anchors and a feasible placement of distinct sites, *c* components of unresolved side choices require exactly max(*c* − 1, 0) more pair distances to determine the full table. | Lean [`fixed_optimal`](https://github.com/graviterra/stereolib/blob/a03da418a67a4122d98554c581d9f0e74ff4c3f0/TetraStereo/Combinatorics/UniversalPlaneAdaptive.lean#L80) for rational anchor data |
-| [018 · Counting optimal matches](families/018/) | For 2,048 ideal ring classes, all distinct pairs tie on best squared-distance error through eight bonds. The number of optimal assignments takes 97 values. | [Finite search](families/018/#how-many-comparisons-identify-the-pattern) · [Lean recovery](formalizations/THEOREMS.md#family-018) assumes the transfer formula · [Counting with an unknown margin](families/018/ARITHMETIC.md) |
-| [019 · Sharp error multiplier](families/019/) | Twelve squared distances force a thirteenth in three dimensions. In this six-site example, a uniform error multiplier works for sufficiently small errors exactly when it exceeds 11. | Lean [`works_iff`](https://github.com/graviterra/stereolib/blob/a03da418a67a4122d98554c581d9f0e74ff4c3f0/TetraStereo/Combinatorics/UniversalChoiceProbeSharp.lean#L15) |
+**[007 · Disjoint cage completions](families/007/)**<br>
+Two partial records each allow 20 of 40 graph configurations and share none. The tested InChI to SMILES conversion gives both the same string.<br>
+[Lean partition](formalizations/THEOREMS.md#family-007) · [Software experiment](families/007/#what-disappears)
+
+**[008 · Two four-note stencils](families/008/)**<br>
+In the 24-step census, directed counts through triples leave six ambiguous pairs up to rotation and reversal. Two stencils separate all six. No single stencil suffices.<br>
+[Finite census](families/008/#turn-each-chord-into-a-measuring-tool) · [Recording](experiments/) · [Three tests for 17 arithmetic shifts](families/008/ARITHMETIC.md)
+
+**[015 · Sharp local thresholds](families/015/)**<br>
+For complete distance tables in three dimensions, reflection-invariant tests need up to six labels. Adding handedness requests raises this to eight. Sharing all orientation signs lowers it to five.<br>
+[Six Lean statements including sharp examples](formalizations/THEOREMS.md#family-015)
+
+**[016 · Three-anchor completion](families/016/)**<br>
+Given full rows from three noncollinear anchors and a feasible placement of distinct sites, *c* components of unresolved side choices require exactly max(*c* − 1, 0) more pair distances to determine the full table.<br>
+Lean [`fixed_optimal`](https://github.com/graviterra/stereolib/blob/a03da418a67a4122d98554c581d9f0e74ff4c3f0/TetraStereo/Combinatorics/UniversalPlaneAdaptive.lean#L80) for rational anchor data
+
+**[018 · Counting optimal matches](families/018/)**<br>
+For 2,048 ideal ring classes, all distinct pairs tie on best squared-distance error through eight bonds. The number of optimal assignments takes 97 values.<br>
+[Finite search](families/018/#how-many-comparisons-identify-the-pattern) · [Lean recovery](formalizations/THEOREMS.md#family-018) assumes the transfer formula · [Counting with an unknown margin](families/018/ARITHMETIC.md)
+
+**[019 · Sharp error multiplier](families/019/)**<br>
+Twelve squared distances force a thirteenth in three dimensions. In this six-site example, a uniform error multiplier works for sufficiently small errors exactly when it exceeds 11.<br>
+Lean [`works_iff`](https://github.com/graviterra/stereolib/blob/a03da418a67a4122d98554c581d9f0e74ff4c3f0/TetraStereo/Combinatorics/UniversalChoiceProbeSharp.lean#L15)
 
 [Try the ring decoder](https://www.graviterra.org/stereolib#sl-counts) · [Check the rounded molecular distances](verification/#check-a-molecular-shape-after-rounding)
 

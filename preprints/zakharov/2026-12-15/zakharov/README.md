@@ -57,7 +57,7 @@ The normalization reduces the modular choices to a finite collection of systems 
 
 ## What a hypothetical failure must look like
 
-A family of counterexamples at unbounded primes can be restricted to exactly $L(5)+1$ labels. Give each label all its independent bounded integer coordinates. The number of these coordinates, after constants are removed, is the **projection rank**. The theorem $\texttt{five_frontier}$ proves that only ranks two and three can occur. This deduction has no numerical premise.
+A family of counterexamples at unbounded primes can be restricted to exactly $L(5)+1$ labels. Give each label all its independent bounded integer coordinates. The number of these coordinates, after constants are removed, is the **projection rank**. The theorem `five_frontier` proves that only ranks two and three can occur. This deduction has no numerical premise.
 
 | Projection | Necessary consequences |
 |---|---|
@@ -98,7 +98,7 @@ The tetrahedron has twenty sites. [The actual face theorem](../lean/TetraStereo/
 
 * `Zakharov.glue` excludes every witness when the simultaneous lift generates the bounded rows on each relevant support and the restricted Haar obstruction holds. `adjacent_children` justifies splitting a patch along a generated binary row.
 * `three_level` derives the possible mass-nine triples from prism identities. `small_triangle`, `large_triangle`, `chart_ten` and `shear` give the population and coordinate inequalities used for the two triangle sizes and model 10. `no_centered_nine` proves the interval obstruction once the geometric section bounds are supplied.
-* `chart_three` uses a shorter argument than the original search. In the lexicographic site order of study script `charts.py` the two complete graphs on corner sites are $\{0,4,10,12\}$ and $\{1,3,9,13\}$. Each uses the same six middle sites once. For each block, twice the corner mass plus the middle mass is at most 42, verified on the four corner weights. Adding the two inequalities gives total mass at most 42. The site identification is external to the Lean inequality.
+* `chart_three` uses a shorter argument than the original search. In the lexicographic site order of study script `charts.py` the two complete graphs on corner sites are {0, 4, 10, 12} and {1, 3, 9, 13}. Each uses the same six middle sites once. For each block, twice the corner mass plus the middle mass is at most 42, verified on the four corner weights. Adding the two inequalities gives total mass at most 42. The site identification is external to the Lean inequality.
 * `Tetrahedron.bound` eliminates size 46 directly. Write $V,E,C$ for the vertex, outer edge-site and facet-center sums, and $F$ for the sum of the four facet masses. Write $E_j$ for the three weights at sites $2e_i+e_j$ with fixed $j$, summed over $i\ne j$. Write $C_j$ for the sum of the three corresponding centers. The centered-line condition gives $3E_j+2C_j\le43$, sharpened to 42 when $C_j\ge10$. Since $F=3V+2E+C$, the identity $9N=3F+3E+6C$ gives $9N\le240+172$. Thus $N\le45$.
 * `Tetrahedron.large` shows that at size at least 43 some facet has mass 19 or 20. Otherwise $F\le72$, so $C=2N+V-F\ge14$, making each $C_j\ge10$. The improved column bound then gives $9N\le216+168$, a contradiction.
 

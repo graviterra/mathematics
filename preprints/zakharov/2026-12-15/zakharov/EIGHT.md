@@ -21,7 +21,10 @@ The result is a list of [**588 distinct codes**](../lean/TetraStereo/Combinatori
 The four face centers give an affine basis, but a face center can now be empty. The [support check](../lean/TetraStereo/Combinatorics/LiftZNDecode.lean) proves that whenever $O_i$ is absent, there are complementary indices $j,k,l$ for which $O_k,O_l,X_{kj},X_{lj}$ are occupied. For every affine scalar reading $r$ we have
 
 $$
-r(O_i)=r(X_{kj})+r(O_k)-r(O_l),\qquad
+r(O_i)=r(X_{kj})+r(O_k)-r(O_l).
+$$
+
+$$
 2r(O_i)=r(X_{kj})+r(X_{lj}).
 $$
 
