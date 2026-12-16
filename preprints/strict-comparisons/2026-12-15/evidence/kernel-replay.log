@@ -1,0 +1,13 @@
+Matched sources, build fingerprints and artifact presence for 9 modules
+MemoryMax=4294967296 MemorySwapMax=0
+replaying TetraStereo.KernelOnly
+replaying TetraStereo.Combinatorics.LeapGapBudget
+replaying TetraStereo.Combinatorics.LeapGapPair
+replaying TetraStereo.Combinatorics.LeapGapSearch
+replaying TetraStereo.Combinatorics.LeapGapHeight
+replaying TetraStereo.Combinatorics.LeapGapRoot
+replaying TetraStereo.Combinatorics.LeapGapCompare
+replaying TetraStereo.Combinatorics.LeapGapResults
+replaying TetraStereo.Combinatorics.LeapGapSign
+MemoryPeak=295862272 SwapPeak=0
+Kernel replay matched all 9 modules

@@ -6,6 +6,8 @@
 
 [**Results by subject**](#theorems-and-proofs-by-subject) · [**Lean proofs by name**](formalizations/THEOREMS.md) · [All 20 guides](CONTENTS.md) · [Papers and data](preprints/) · [Reproduce a result](verification/)
 
+**[One rational step preserves all comparison signs](preprints/strict-comparisons/2026-12-15/)** · After integer scaling, a single explicit tolerance preserves pole and plane-intersection tests throughout a short positive interval. The separate feasibility equivalence assumes a complete and sound closed geometric search. [Lean proof](preprints/strict-comparisons/2026-12-15/lean/TetraStereo/Combinatorics/LeapGapResults.lean)
+
 **[A small angular tolerance can demand arbitrarily many tests](preprints/small-tolerances/2026-12-15/)** · With sufficiently small positive axial tolerance and a fixed carrier threshold, any prescribed number of tests can be individually essential to an infeasible system. The input directions are rational. [Lean proof](preprints/small-tolerances/2026-12-15/lean/TetraStereo/Combinatorics/LeapPoseResults.lean)
 
 **[An invisible tilt can hide a real difference](preprints/projector-collisions/2026-12-15/)** · For freely varying unit directions observed through affine combinations of projectors, local uniqueness is equivalent to a two-sided distance bound. A missed tangent direction produces distinct configurations with exactly the same report. [Lean proof](preprints/projector-collisions/2026-12-15/lean/TetraStereo/Combinatorics/LeapCollisionResults.lean)

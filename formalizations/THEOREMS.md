@@ -2,6 +2,12 @@
 
 [Research highlights](../README.md) · [Questions and findings](../CONTENTS.md) · [Proof registers and build records](README.md) · [Offline checks](../verification/)
 
+## One rational step preserves all comparison signs
+
+Proved a uniform sign interval for a finite algebraic search with strict carrier comparisons and isolated the geometric coverage hypothesis. [Scope and definitions](../preprints/strict-comparisons/2026-12-15/)
+
+[`TetraStereo.Combinatorics.Gap.comparisons`](../preprints/strict-comparisons/2026-12-15/lean/TetraStereo/Combinatorics/LeapGapResults.lean#L89) · [`TetraStereo.Combinatorics.Gap.explicit_gap`](../preprints/strict-comparisons/2026-12-15/lean/TetraStereo/Combinatorics/LeapGapResults.lean#L102) · [`TetraStereo.Combinatorics.Gap.restore`](../preprints/strict-comparisons/2026-12-15/lean/TetraStereo/Combinatorics/LeapGapResults.lean#L63) · [`TetraStereo.Combinatorics.Gap.slack`](../preprints/strict-comparisons/2026-12-15/lean/TetraStereo/Combinatorics/LeapGapResults.lean#L67)
+
 ## A small angular tolerance can demand arbitrarily many tests
 
 Proved an explicit interval of squared tolerances supporting arbitrarily large deletion-minimal families of rational probes. [Scope and definitions](../preprints/small-tolerances/2026-12-15/)

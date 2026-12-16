@@ -1,0 +1,11 @@
+bounded Lean build: exact topological plan contains 9 modules
+bounded Lean build: dependency selection contains 9 modules
+  TetraStereo.KernelOnly
+  TetraStereo.Combinatorics.LeapGapSign
+  TetraStereo.Combinatorics.LeapGapRoot
+  TetraStereo.Combinatorics.LeapGapBudget
+  TetraStereo.Combinatorics.LeapGapCompare
+  TetraStereo.Combinatorics.LeapGapHeight
+  TetraStereo.Combinatorics.LeapGapPair
+  TetraStereo.Combinatorics.LeapGapSearch
+  TetraStereo.Combinatorics.LeapGapResults

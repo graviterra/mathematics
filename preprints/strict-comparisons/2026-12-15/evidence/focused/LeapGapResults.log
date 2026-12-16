@@ -1,0 +1,15 @@
+Aggregate MemoryMax 5368709120, MemorySwapMax 0, scope /sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/app.slice/run-p682292-i706083.scope
+bounded Lean build: exact topological plan contains 192 modules
+bounded Lean build: dependency selection contains 9 modules
+bounded Lean build: [1/192] cached TetraStereo/KernelOnly.lean
+bounded Lean build: [2/192] cached TetraStereo/Combinatorics/LeapGapSign.lean
+bounded Lean build: [3/192] cached TetraStereo/Combinatorics/LeapGapRoot.lean
+bounded Lean build: [4/192] cached TetraStereo/Combinatorics/LeapGapBudget.lean
+bounded Lean build: [5/192] cached TetraStereo/Combinatorics/LeapGapCompare.lean
+bounded Lean build: [6/192] cached TetraStereo/Combinatorics/LeapGapHeight.lean
+bounded Lean build: [7/192] cached TetraStereo/Combinatorics/LeapGapPair.lean
+bounded Lean build: [8/192] cached TetraStereo/Combinatorics/LeapGapSearch.lean
+bounded Lean build: [9/192] TetraStereo/Combinatorics/LeapGapResults.lean
+✔ [1474/1474] Built TetraStereo.Combinatorics.LeapGapResults (2.3s)
+Build completed successfully (1474 jobs).
+bounded Lean build: completed [9/192] modules

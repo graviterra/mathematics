@@ -2,6 +2,8 @@
 
 The original [Stereolib library](../preprints/library.csv) is pinned to revision `9419aa0`. Two 14 December development archives supply the local geometry extracts. The [studies in families 012–019](../preprints/) use a [second Stereolib revision](https://github.com/graviterra/stereolib/commit/a03da418a67a4122d98554c581d9f0e74ff4c3f0). The [manuscript archive](../manuscript/) includes the drafts and verification data. All [106 study packages](packages/) are available offline and covered by the edition manifest. Use the package checksums to verify each ZIP. Where the register describes remote sources it still refers to the historical pinned revision.
 
+[One rational step preserves all comparison signs](../preprints/strict-comparisons/2026-12-15/REPLAY.md) · 9 modules in the kernel replay. [Archive checksum](records/strict-comparisons.sha256)
+
 [A small angular tolerance can demand arbitrarily many tests](../preprints/small-tolerances/2026-12-15/REPLAY.md) · 59 modules in the kernel replay. [Archive checksum](records/small-tolerances.sha256)
 
 [An invisible tilt can hide a real difference](../preprints/projector-collisions/2026-12-15/REPLAY.md) · 105 modules in the kernel replay. [Archive checksum](records/projector-collisions.sha256)

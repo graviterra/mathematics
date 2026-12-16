@@ -1,5 +1,9 @@
 # Edition history
 
+## 15 December 2026 · One rational step preserves all comparison signs
+
+Proved a uniform sign interval for a finite algebraic search with strict carrier comparisons and isolated the geometric coverage hypothesis. [Proof and replay package](preprints/strict-comparisons/2026-12-15/)
+
 ## 15 December 2026 · A small angular tolerance can demand arbitrarily many tests
 
 Proved an explicit interval of squared tolerances supporting arbitrarily large deletion-minimal families of rational probes. [Proof and replay package](preprints/small-tolerances/2026-12-15/)

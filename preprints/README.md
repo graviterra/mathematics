@@ -2,6 +2,10 @@
 
 [Table of 91 Stereolib entries](library.csv) · [Evidence and citations](../CITATION.md)
 
+## One rational step preserves all comparison signs · 15 December 2026
+
+After integer scaling, a single explicit tolerance preserves pole and plane-intersection tests throughout a short positive interval. The separate feasibility equivalence assumes a complete and sound closed geometric search. [Result and scope](strict-comparisons/2026-12-15/) · [Replay](strict-comparisons/2026-12-15/REPLAY.md) · [Download](strict-comparisons/2026-12-15/reproduction.zip)
+
 ## Small axial uncertainty still permits large minimal obstructions · 15 December 2026
 
 With sufficiently small positive axial tolerance and a fixed carrier threshold, any prescribed number of tests can be individually essential to an infeasible system. The input directions are rational. [Result and scope](small-tolerances/2026-12-15/) · [Replay](small-tolerances/2026-12-15/REPLAY.md) · [Download](small-tolerances/2026-12-15/reproduction.zip)
