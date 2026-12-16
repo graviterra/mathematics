@@ -1,0 +1,51 @@
+Replay directory <temporary>
+reproduction.zip: OK
+Admissible oriented rows 2184 orbits {19: 370, 20: 5}
+Second pass (0, 2, 0, 2, 2, 4, 2, 4, 2, 1) opposite 0 matrix sizes [101, 90, 42]
+Second pass (0, 2, 0, 2, 2, 4, 2, 4, 2, 2) opposite 0 matrix sizes [285, 232, 140]
+Eliminated after one / two passes 1873 2
+Lean data match
+Matched all prepared facet certificates
+19 2 lift count 0 projected 0 total 0
+19 3 lift count 14 projected 6 total 6
+19 8 lift count 4152 projected 2262 total 2268
+19 9 lift count 0 projected 0 total 2268
+19 10 lift count 6422 projected 1026 total 2490
+19 11 lift count 8 projected 12 total 2490
+19 12 lift count 1068 projected 294 total 2580
+20 3 lift count 1 projected 0 total 0
+20 8 lift count 13 projected 24 total 24
+20 10 lift count 10 projected 6 total 24
+Admissible oriented rows 2184 orbits {19: 370, 20: 5}
+Second pass (0, 2, 0, 2, 2, 4, 2, 4, 2, 1) opposite 0 matrix sizes [101, 90, 42]
+Second pass (0, 2, 0, 2, 2, 4, 2, 4, 2, 2) opposite 0 matrix sizes [285, 232, 140]
+Eliminated after one / two passes 1873 2
+Lean data match
+Matched regenerated table digests and exceptional instances
+Matched all three face generators
+0 Counter({'pack': 7, 'split': 6, 'force': 5})
+1 Counter({'pack': 4, 'split': 3})
+2 Counter({'pack': 9, 'split': 8, 'force': 6})
+3 Counter({'force': 126, 'split': 58, 'pack': 49, 'stop': 10})
+4 Counter({'pack': 1})
+5 Counter({'pack': 8, 'split': 7, 'force': 7})
+6 Counter({'pack': 1})
+8 Counter({'pack': 8, 'split': 7, 'force': 7})
+10 Counter({'force': 111, 'split': 49, 'pack': 39, 'stop': 11})
+7 Counter({'force': 332, 'split': 189, 'pack': 173, 'stop': 17})
+9 Counter({'force': 691, 'split': 286, 'pack': 274, 'stop': 13})
+11 Counter({'force': 964, 'split': 406, 'pack': 383, 'stop': 24})
+0 0 Counter({'force': 37, 'split': 31, 'pack': 26, 'stop': 6})
+1 0 Counter({'split': 25, 'pack': 24, 'force': 23, 'stop': 2})
+2 6 Counter({'split': 39, 'pack': 38, 'force': 32, 'stop': 2})
+4 0 Counter({'pack': 1})
+5 1 Counter({'force': 43, 'split': 39, 'pack': 33, 'stop': 7})
+6 0 Counter({'pack': 1})
+8 0 Counter({'split': 22, 'pack': 20, 'force': 20, 'stop': 3})
+3 3 Counter({'force': 322, 'split': 157, 'pack': 123, 'stop': 35})
+10 1 Counter({'force': 341, 'split': 153, 'pack': 108, 'stop': 46})
+7 12 Counter({'force': 837, 'split': 575, 'pack': 499, 'stop': 77})
+9 9 Counter({'force': 1378, 'split': 947, 'pack': 851, 'stop': 97})
+11 10 Counter({'force': 2538, 'split': 1581, 'pack': 1125, 'stop': 457})
+roots 446
+Matched the twelve point lists, 5827 obstruction inputs and 78 generated Lean modules

@@ -4,6 +4,10 @@
 
 Each entry identifies the scope of the selected declarations. The register uses the original qualified names. The links point to either the exact Stereolib snapshot or a local source copy. A theorem about an input model leaves open the choice of that model. An empty list means no declaration is offered here for the principal claim.
 
+## Stabilization through dimension five
+
+The separate [470-module proof](../preprints/zakharov/2026-12-15/lean/TetraStereo/Combinatorics/FiveStable.lean) proves `Zakharov.conjecture_1_6_five`, `Zakharov.stable_five` and `Zakharov.through_five`. The [geometric formulation](../preprints/zakharov/2026-12-15/lean/TetraStereo/Combinatorics/FaceVertices.lean) uses rational faces and their intrinsic affine lattices. Its [source inventory](../preprints/zakharov/2026-12-15/lean/plan.log) and [replay](../preprints/zakharov/2026-12-15/REPLAY.md) are independent of the selected-declaration register above.
+
 ## Twelve-cell reconstruction
 
 The [coordinate proof and 26 named checks](twelve-cell/coordinates.md) derive the graph statistic from the 216 measured points and recover a unique representative in any atom order. [Replay all 15 modules](twelve-cell/coordinates.md#replay).

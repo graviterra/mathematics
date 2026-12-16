@@ -1,0 +1,117 @@
+--- a/TetraStereo/Combinatorics/GeoSolid.lean
++++ b/TetraStereo/Combinatorics/GeoSolid.lean
+@@ -38,9 +38,28 @@
+   ∃ z : Fin 2 → Row (Fin n), Full z ∧ HollowImage z ∧
+     ∀ j, ∃ c : ℤ, ∃ a : Fin 3 → ℤ, ∀ i, z j i = c + ∑ l, a l * b l i
+ 
++/-- Only arrays with at least nine distinct sites enter the proof.
++The distinction is essential when several labels coincide at one site. -/
+ def SolidClassification :=
+   ∀ {m : ℕ} (b : Fin 3 → Row (Fin m)), Full b → HollowImage b →
++    8 < (univ.image (fun i l => b l i)).card →
+     Projects b ∨ Ten.Covered (fun i l => b l i)
++
++theorem unit_sites {b : Fin 3 → Row (Fin n)}
++    (hu : UnitConfig (fun i l => b l i)) (hn : 8 < n) :
++    8 < (univ.image (fun i l => b l i)).card := by
++  rw [card_image_of_injective _ (Ten.unit_inj hu),card_univ,Fintype.card_fin]
++  exact hn
++
++theorem Family.Base.four_sites {g : Family 4 n} (D : Base g 3)
++    (hn : 16 < n) : 8 < (univ.image (fun i l => D.b l i)).card := by
++  have le := card_le_mul_card_image (f:=fun i l => D.b l i) univ (L 1) fun z _ =>
++    recurs_le stable_one (D.fiber (e:=1) _ z fun i hi => congrFun (mem_filter.mp hi).2)
++  rw [card_univ,Fintype.card_fin,L_one] at le
++  omega
++
++assert_kernel_only unit_sites
++assert_kernel_only Family.Base.four_sites
+ 
+ theorem Family.Base.project {f : Family d n} (B : Base f 3) (h : Projects B.b) :
+     ∃ z : Fin 2 → Row (Fin n), (∀ j, f.Global (z j)) ∧ f.Free z ∧ HollowImage z := by
+@@ -65,8 +84,8 @@
+ theorem three_eq (models : SolidClassification) : L 3 = 9 := by
+   refine le_antisymm ?_ nine_le
+   by_contra! h
+-  obtain ⟨b,hb,ho,_,np,nc⟩ := three_missing h
+-  exact (models b hb ho).elim np nc
++  obtain ⟨b,hb,ho,hu,np,nc⟩ := three_missing h
++  exact (models b hb ho (unit_sites (b:=b) hu (by omega))).elim np nc
+ 
+ assert_kernel_only Family.Free.full
+ assert_kernel_only Family.Base.project
+--- a/TetraStereo/Combinatorics/GeoSliceReduction.lean
++++ b/TetraStereo/Combinatorics/GeoSliceReduction.lean
+@@ -58,14 +58,14 @@
+ 
+ def WideClassification :=
+   ∀ {m : ℕ} (a : Fin 3 → Row (Fin m)), Full a → HollowImage a →
+-    ¬ Narrow a → ¬ ThreeLayers a → solved a
++    8 < (univ.image (fun i l => a l i)).card → ¬ Narrow a → ¬ ThreeLayers a → solved a
+ 
+ theorem classification (plane : HalfClassification) (wide : WideClassification) :
+     SolidClassification := by
+-  intro m a hf ho
++  intro m a hf ho count
+   by_cases h : Narrow a ∨ ThreeLayers a
+   · exact layer_solved plane hf ho h
+-  · exact wide a hf ho (fun e => h (.inl e)) (fun e => h (.inr e))
++  · exact wide a hf ho count (fun e => h (.inl e)) (fun e => h (.inr e))
+ 
+ assert_kernel_only normalized
+ assert_kernel_only layer_solved
+--- a/TetraStereo/Combinatorics/GeoNineRows.lean
++++ b/TetraStereo/Combinatorics/GeoNineRows.lean
+@@ -22,7 +22,7 @@
+     rw [L_two] at le
+     omega
+   · exact f.plane_corner_sum B.b B.mem B.free B.hollow rfl
+-  · rcases models B.b B.free.full B.hollow with proj | cover
++  · rcases models B.b B.free.full B.hollow (unit_sites (b:=B.b) B.full_unit (by decide)) with proj | cover
+     · obtain ⟨z,hz,hf,ho⟩ := B.project proj
+       exact f.plane_corner_sum z hz hf ho rfl
+     · obtain ⟨a,b,c,ht⟩ := Ten.common_triple B.full_unit cover
+--- a/TetraStereo/Combinatorics/GeoProjectFourCases.lean
++++ b/TetraStereo/Combinatorics/GeoProjectFourCases.lean
+@@ -82,7 +82,7 @@
+     omega
+   · have := plane_cap4 cap g B.b B.mem B.free B.hollow
+     omega
+-  · rcases h B.b B.free.full B.hollow with proj|covered
++  · rcases h B.b B.free.full B.hollow (B.four_sites (by decide)) with proj|covered
+     · obtain ⟨z,hz,hf,ho⟩ := B.project proj
+       have := plane_cap4 cap g z hz hf ho
+       omega
+--- a/TetraStereo/Combinatorics/GeoProjectLarge.lean
++++ b/TetraStereo/Combinatorics/GeoProjectLarge.lean
+@@ -154,7 +154,7 @@
+     omega
+   · have := plane_cap4 cap g B.b B.mem B.free B.hollow
+     omega
+-  · rcases h B.b B.free.full B.hollow with proj|covered
++  · rcases h B.b B.free.full B.hollow (B.four_sites (by omega)) with proj|covered
+     · obtain ⟨z,hz,hf,ho⟩ := B.project proj
+       have := plane_cap4 cap g z hz hf ho
+       omega
+--- a/TetraStereo/Combinatorics/GeoActualLift.lean
++++ b/TetraStereo/Combinatorics/GeoActualLift.lean
+@@ -64,7 +64,7 @@
+     obtain ⟨z,hz,hf,ho⟩ := D.project p
+     have := plane18 h g z hz hf ho
+     omega
+-  exact ⟨g,D,he,no,(h D.b D.free.full D.hollow).resolve_left no,P.lift_coords D he⟩
++  exact ⟨g,D,he,no,(h D.b D.free.full D.hollow (D.four_sites (by omega))).resolve_left no,P.lift_coords D he⟩
+ 
+ theorem Base.unlisted_lift (B : Base f 3) (h : SolidClassification)
+     (hn : L 5 < n) (fit : Ten.Fits (fun i j => B.b j i) Ten.model7) :
+--- a/TetraStereo/Combinatorics/FiveSpatial.lean
++++ b/TetraStereo/Combinatorics/FiveSpatial.lean
+@@ -18,7 +18,7 @@
+ 
+ theorem reduce_spatial (models : SolidClassification) (B : Base f 3) (hn : L 5 < n)
+     (hd : SpatialDefect B) : Residual B := by
+-  rcases models B.b B.free.full hd.hollow with p | hc
++  rcases models B.b B.free.full hd.hollow (lt_of_lt_of_le (show 8 < 11 by decide) hd.sites) with p | hc
+   · exact Or.inl p
+   rcases three_lists B hn (three_eq models).le hc with ⟨fit,_⟩ | ⟨fit,⟨P⟩,le⟩ | ⟨fit,_⟩
+   · exact False.elim (hn.not_ge ((double_bound B models fit).trans edel))

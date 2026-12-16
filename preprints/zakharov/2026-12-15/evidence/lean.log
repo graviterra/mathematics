@@ -1,0 +1,420 @@
+Isolated directory <temporary>
+bounded Lean build: exact topological plan contains 103 modules
+bounded Lean build: dependency selection contains 103 modules
+  TetraStereo.KernelOnly
+  TetraStereo.Combinatorics.EmptySimplexPacking
+  TetraStereo.Combinatorics.EmptySimplexContraction
+  TetraStereo.ZakharovProfiles
+  TetraStereo.ZakharovColumns
+  TetraStereo.ZakharovSpokes
+  TetraStereo.ZakharovExceptional
+  TetraStereo.ZakharovLower
+  TetraStereo.ZakharovGlue
+  TetraStereo.Zakharov
+  TetraStereo.Combinatorics.Facets
+  TetraStereo.Combinatorics.PhaseCompare
+  TetraStereo.Combinatorics.PhaseLift
+  TetraStereo.Combinatorics.PhasePeak
+  TetraStereo.Combinatorics.PhaseMean
+  TetraStereo.Combinatorics.PhaseObstruction
+  TetraStereo.Combinatorics.PhaseSpan
+  TetraStereo.ZakharovEdel
+  TetraStereo.Combinatorics.PhaseLimit
+  TetraStereo.Combinatorics.GeoClassLift
+  TetraStereo.Combinatorics.GeoClassSpan
+  TetraStereo.Combinatorics.GeoClassJoint
+  TetraStereo.Combinatorics.GeoClassBasis
+  TetraStereo.Combinatorics.WideRank
+  TetraStereo.Combinatorics.GeoClass
+  TetraStereo.Combinatorics.WideLayers
+  TetraStereo.Combinatorics.WideRows
+  TetraStereo.Combinatorics.WidePlane
+  TetraStereo.Combinatorics.ThroughThree
+  TetraStereo.Combinatorics.WideBasis
+  TetraStereo.Combinatorics.WideProjection
+  TetraStereo.Combinatorics.WideCompletions
+  TetraStereo.Combinatorics.WideDirections
+  TetraStereo.Combinatorics.GeoClassNormals
+  TetraStereo.Combinatorics.GeoClassPosition
+  TetraStereo.Combinatorics.GeoClassMatrix
+  TetraStereo.Combinatorics.GeoClassPatches
+  TetraStereo.Combinatorics.GeoClassRect
+  TetraStereo.Combinatorics.GeoClassLines
+  TetraStereo.Combinatorics.GeoClassTri
+  TetraStereo.Combinatorics.GeoClassTrio
+  TetraStereo.Combinatorics.GeoClassTrioSpan
+  TetraStereo.Combinatorics.GeoClassFull
+  TetraStereo.Combinatorics.GeoClassPencils
+  TetraStereo.Combinatorics.GeoClassThree
+  TetraStereo.Combinatorics.WidePatches
+  TetraStereo.Combinatorics.GeoPlaneCone
+  TetraStereo.Combinatorics.GeoPlaneMiddle
+  TetraStereo.Combinatorics.GeoPlaneSlice
+  TetraStereo.Combinatorics.GeoPlaneFrame
+  TetraStereo.Combinatorics.GeoPlaneAxes
+  TetraStereo.Combinatorics.GeoPlane
+  TetraStereo.Combinatorics.WideFibers
+  TetraStereo.Combinatorics.GeoPlaneBase
+  TetraStereo.Combinatorics.GeoPlaneSmall
+  TetraStereo.Combinatorics.GeoPlaneSmallTwo
+  TetraStereo.Combinatorics.WideDrops
+  TetraStereo.Combinatorics.WideLocal
+  TetraStereo.Combinatorics.WideGain
+  TetraStereo.Combinatorics.WideMedian
+  TetraStereo.Combinatorics.WideSecond
+  TetraStereo.Combinatorics.GeoClassCover
+  TetraStereo.Combinatorics.GeoClassPlus
+  TetraStereo.Combinatorics.GeoClassFew
+  TetraStereo.Combinatorics.GeoClassSimplex
+  TetraStereo.Combinatorics.WideObstructions
+  TetraStereo.Combinatorics.WideEdges
+  TetraStereo.Combinatorics.GeoPlaneNine
+  TetraStereo.Combinatorics.GeoPlaneBands
+  TetraStereo.Combinatorics.GeoPlaneException
+  TetraStereo.Combinatorics.GeoRestrict
+  TetraStereo.Combinatorics.GeoClassPlaneData
+  TetraStereo.Combinatorics.GeoClassPlanes
+  TetraStereo.Combinatorics.GeoPlaneSites
+  TetraStereo.Combinatorics.GeoPlaneWeights
+  TetraStereo.Combinatorics.GeoPlaneHeavy
+  TetraStereo.Combinatorics.WideTriangle
+  TetraStereo.Combinatorics.ThroughFour
+  TetraStereo.Combinatorics.WideFailure
+  TetraStereo.Combinatorics.GeoRestrictCap
+  TetraStereo.Combinatorics.GeoRestrictLift
+  TetraStereo.Combinatorics.WideException
+  TetraStereo.Combinatorics.WidePin
+  TetraStereo.Combinatorics.GeoFaceCore
+  TetraStereo.Combinatorics.GeoFaceSmall
+  TetraStereo.Combinatorics.GeoFaceData
+  TetraStereo.Combinatorics.GeoFaceFast
+  TetraStereo.Combinatorics.GeoFaceCheck
+  TetraStereo.Combinatorics.GeoFaceCheck10
+  TetraStereo.Combinatorics.GeoFaceCheck27
+  TetraStereo.Combinatorics.GeoFaceCheck44
+  TetraStereo.Combinatorics.GeoFaceCheck61
+  TetraStereo.Combinatorics.GeoFaceCheck78
+  TetraStereo.Combinatorics.GeoFaceLocal
+  TetraStereo.Combinatorics.GeoFaceExtension
+  TetraStereo.Combinatorics.GeoFace
+  TetraStereo.Combinatorics.GeoFaceRows
+  TetraStereo.Combinatorics.GeoFaceInput
+  TetraStereo.Combinatorics.GeoFaceLift
+  TetraStereo.Combinatorics.GeoFaceChart
+  TetraStereo.Combinatorics.GeoFaceBound
+  TetraStereo.Combinatorics.WideTetra
+  TetraStereo.Combinatorics.FiveFrontier
+MemoryMax=4294967296 MemorySwapMax=0
+bounded Lean build: exact topological plan contains 103 modules
+bounded Lean build: dependency selection contains 103 modules
+bounded Lean build: [1/103] TetraStereo/KernelOnly.lean
+✔ [2/2] Built TetraStereo.KernelOnly (330ms)
+Build completed successfully (2 jobs).
+bounded Lean build: [2/103] TetraStereo/Combinatorics/EmptySimplexPacking.lean
+✔ [979/979] Built TetraStereo.Combinatorics.EmptySimplexPacking (2.5s)
+Build completed successfully (979 jobs).
+bounded Lean build: [3/103] TetraStereo/Combinatorics/EmptySimplexContraction.lean
+✔ [1863/1863] Built TetraStereo.Combinatorics.EmptySimplexContraction (2.2s)
+Build completed successfully (1863 jobs).
+bounded Lean build: [4/103] TetraStereo/ZakharovProfiles.lean
+✔ [108/108] Built TetraStereo.ZakharovProfiles (2.4s)
+Build completed successfully (108 jobs).
+bounded Lean build: [5/103] TetraStereo/ZakharovColumns.lean
+✔ [805/805] Built TetraStereo.ZakharovColumns (2.2s)
+Build completed successfully (805 jobs).
+bounded Lean build: [6/103] TetraStereo/ZakharovSpokes.lean
+✔ [806/806] Built TetraStereo.ZakharovSpokes (1.2s)
+Build completed successfully (806 jobs).
+bounded Lean build: [7/103] TetraStereo/ZakharovExceptional.lean
+✔ [807/807] Built TetraStereo.ZakharovExceptional (1.8s)
+Build completed successfully (807 jobs).
+bounded Lean build: [8/103] TetraStereo/ZakharovLower.lean
+✔ [1865/1865] Built TetraStereo.ZakharovLower (1.8s)
+Build completed successfully (1865 jobs).
+bounded Lean build: [9/103] TetraStereo/ZakharovGlue.lean
+✔ [1866/1866] Built TetraStereo.ZakharovGlue (1.7s)
+Build completed successfully (1866 jobs).
+bounded Lean build: [10/103] TetraStereo/Zakharov.lean
+✔ [1871/1871] Built TetraStereo.Zakharov (2.0s)
+Build completed successfully (1871 jobs).
+bounded Lean build: [11/103] TetraStereo/Combinatorics/Facets.lean
+✔ [1872/1872] Built TetraStereo.Combinatorics.Facets (30s)
+Build completed successfully (1872 jobs).
+bounded Lean build: [12/103] TetraStereo/Combinatorics/PhaseCompare.lean
+✔ [2262/2262] Built TetraStereo.Combinatorics.PhaseCompare (2.3s)
+Build completed successfully (2262 jobs).
+bounded Lean build: [13/103] TetraStereo/Combinatorics/PhaseLift.lean
+✔ [2260/2260] Built TetraStereo.Combinatorics.PhaseLift (3.5s)
+Build completed successfully (2260 jobs).
+bounded Lean build: [14/103] TetraStereo/Combinatorics/PhasePeak.lean
+✔ [1813/1813] Built TetraStereo.Combinatorics.PhasePeak (1.6s)
+Build completed successfully (1813 jobs).
+bounded Lean build: [15/103] TetraStereo/Combinatorics/PhaseMean.lean
+✔ [1814/1814] Built TetraStereo.Combinatorics.PhaseMean (2.8s)
+Build completed successfully (1814 jobs).
+bounded Lean build: [16/103] TetraStereo/Combinatorics/PhaseObstruction.lean
+✔ [2266/2266] Built TetraStereo.Combinatorics.PhaseObstruction (2.2s)
+Build completed successfully (2266 jobs).
+bounded Lean build: [17/103] TetraStereo/Combinatorics/PhaseSpan.lean
+✔ [2267/2267] Built TetraStereo.Combinatorics.PhaseSpan (2.5s)
+Build completed successfully (2267 jobs).
+bounded Lean build: [18/103] TetraStereo/ZakharovEdel.lean
+✔ [1872/1872] Built TetraStereo.ZakharovEdel (2.2s)
+Build completed successfully (1872 jobs).
+bounded Lean build: [19/103] TetraStereo/Combinatorics/PhaseLimit.lean
+✔ [2275/2275] Built TetraStereo.Combinatorics.PhaseLimit (3.9s)
+Build completed successfully (2275 jobs).
+bounded Lean build: [20/103] TetraStereo/Combinatorics/GeoClassLift.lean
+✔ [2276/2276] Built TetraStereo.Combinatorics.GeoClassLift (1.9s)
+Build completed successfully (2276 jobs).
+bounded Lean build: [21/103] TetraStereo/Combinatorics/GeoClassSpan.lean
+✔ [2277/2277] Built TetraStereo.Combinatorics.GeoClassSpan (2.0s)
+Build completed successfully (2277 jobs).
+bounded Lean build: [22/103] TetraStereo/Combinatorics/GeoClassJoint.lean
+✔ [2278/2278] Built TetraStereo.Combinatorics.GeoClassJoint (2.3s)
+Build completed successfully (2278 jobs).
+bounded Lean build: [23/103] TetraStereo/Combinatorics/GeoClassBasis.lean
+✔ [2279/2279] Built TetraStereo.Combinatorics.GeoClassBasis (1.7s)
+Build completed successfully (2279 jobs).
+bounded Lean build: [24/103] TetraStereo/Combinatorics/WideRank.lean
+✔ [2276/2276] Built TetraStereo.Combinatorics.WideRank (2.0s)
+Build completed successfully (2276 jobs).
+bounded Lean build: [25/103] TetraStereo/Combinatorics/GeoClass.lean
+✔ [2281/2281] Built TetraStereo.Combinatorics.GeoClass (2.8s)
+Build completed successfully (2281 jobs).
+bounded Lean build: [26/103] TetraStereo/Combinatorics/WideLayers.lean
+✔ [2276/2276] Built TetraStereo.Combinatorics.WideLayers (2.3s)
+Build completed successfully (2276 jobs).
+bounded Lean build: [27/103] TetraStereo/Combinatorics/WideRows.lean
+✔ [2277/2277] Built TetraStereo.Combinatorics.WideRows (5.4s)
+Build completed successfully (2277 jobs).
+bounded Lean build: [28/103] TetraStereo/Combinatorics/WidePlane.lean
+✔ [2278/2278] Built TetraStereo.Combinatorics.WidePlane (2.6s)
+Build completed successfully (2278 jobs).
+bounded Lean build: [29/103] TetraStereo/Combinatorics/ThroughThree.lean
+✔ [2285/2285] Built TetraStereo.Combinatorics.ThroughThree (3.4s)
+Build completed successfully (2285 jobs).
+bounded Lean build: [30/103] TetraStereo/Combinatorics/WideBasis.lean
+✔ [2287/2287] Built TetraStereo.Combinatorics.WideBasis (2.6s)
+Build completed successfully (2287 jobs).
+bounded Lean build: [31/103] TetraStereo/Combinatorics/WideProjection.lean
+✔ [2288/2288] Built TetraStereo.Combinatorics.WideProjection (4.6s)
+Build completed successfully (2288 jobs).
+bounded Lean build: [32/103] TetraStereo/Combinatorics/WideCompletions.lean
+✔ [2289/2289] Built TetraStereo.Combinatorics.WideCompletions (2.1s)
+Build completed successfully (2289 jobs).
+bounded Lean build: [33/103] TetraStereo/Combinatorics/WideDirections.lean
+✔ [2290/2290] Built TetraStereo.Combinatorics.WideDirections (1.7s)
+Build completed successfully (2290 jobs).
+bounded Lean build: [34/103] TetraStereo/Combinatorics/GeoClassNormals.lean
+✔ [2291/2291] Built TetraStereo.Combinatorics.GeoClassNormals (2.0s)
+Build completed successfully (2291 jobs).
+bounded Lean build: [35/103] TetraStereo/Combinatorics/GeoClassPosition.lean
+✔ [2292/2292] Built TetraStereo.Combinatorics.GeoClassPosition (2.1s)
+Build completed successfully (2292 jobs).
+bounded Lean build: [36/103] TetraStereo/Combinatorics/GeoClassMatrix.lean
+✔ [2277/2277] Built TetraStereo.Combinatorics.GeoClassMatrix (2.9s)
+Build completed successfully (2277 jobs).
+bounded Lean build: [37/103] TetraStereo/Combinatorics/GeoClassPatches.lean
+✔ [2279/2279] Built TetraStereo.Combinatorics.GeoClassPatches (2.1s)
+Build completed successfully (2279 jobs).
+bounded Lean build: [38/103] TetraStereo/Combinatorics/GeoClassRect.lean
+✔ [2280/2280] Built TetraStereo.Combinatorics.GeoClassRect (3.4s)
+Build completed successfully (2280 jobs).
+bounded Lean build: [39/103] TetraStereo/Combinatorics/GeoClassLines.lean
+✔ [2281/2281] Built TetraStereo.Combinatorics.GeoClassLines (2.5s)
+Build completed successfully (2281 jobs).
+bounded Lean build: [40/103] TetraStereo/Combinatorics/GeoClassTri.lean
+✔ [2294/2294] Built TetraStereo.Combinatorics.GeoClassTri (2.4s)
+Build completed successfully (2294 jobs).
+bounded Lean build: [41/103] TetraStereo/Combinatorics/GeoClassTrio.lean
+✔ [2298/2298] Built TetraStereo.Combinatorics.GeoClassTrio (1.8s)
+Build completed successfully (2298 jobs).
+bounded Lean build: [42/103] TetraStereo/Combinatorics/GeoClassTrioSpan.lean
+✔ [2299/2299] Built TetraStereo.Combinatorics.GeoClassTrioSpan (1.9s)
+Build completed successfully (2299 jobs).
+bounded Lean build: [43/103] TetraStereo/Combinatorics/GeoClassFull.lean
+✔ [2300/2300] Built TetraStereo.Combinatorics.GeoClassFull (1.0s)
+Build completed successfully (2300 jobs).
+bounded Lean build: [44/103] TetraStereo/Combinatorics/GeoClassPencils.lean
+✔ [2299/2299] Built TetraStereo.Combinatorics.GeoClassPencils (2.2s)
+Build completed successfully (2299 jobs).
+bounded Lean build: [45/103] TetraStereo/Combinatorics/GeoClassThree.lean
+✔ [2300/2300] Built TetraStereo.Combinatorics.GeoClassThree (2.7s)
+Build completed successfully (2300 jobs).
+bounded Lean build: [46/103] TetraStereo/Combinatorics/WidePatches.lean
+✔ [2289/2289] Built TetraStereo.Combinatorics.WidePatches (2.4s)
+Build completed successfully (2289 jobs).
+bounded Lean build: [47/103] TetraStereo/Combinatorics/GeoPlaneCone.lean
+✔ [2290/2290] Built TetraStereo.Combinatorics.GeoPlaneCone (1.8s)
+Build completed successfully (2290 jobs).
+bounded Lean build: [48/103] TetraStereo/Combinatorics/GeoPlaneMiddle.lean
+✔ [2291/2291] Built TetraStereo.Combinatorics.GeoPlaneMiddle (1.8s)
+Build completed successfully (2291 jobs).
+bounded Lean build: [49/103] TetraStereo/Combinatorics/GeoPlaneSlice.lean
+✔ [2291/2291] Built TetraStereo.Combinatorics.GeoPlaneSlice (2.1s)
+Build completed successfully (2291 jobs).
+bounded Lean build: [50/103] TetraStereo/Combinatorics/GeoPlaneFrame.lean
+✔ [2292/2292] Built TetraStereo.Combinatorics.GeoPlaneFrame (2.1s)
+Build completed successfully (2292 jobs).
+bounded Lean build: [51/103] TetraStereo/Combinatorics/GeoPlaneAxes.lean
+✔ [2293/2293] Built TetraStereo.Combinatorics.GeoPlaneAxes (1.0s)
+Build completed successfully (2293 jobs).
+bounded Lean build: [52/103] TetraStereo/Combinatorics/GeoPlane.lean
+✔ [2294/2294] Built TetraStereo.Combinatorics.GeoPlane (1.9s)
+Build completed successfully (2294 jobs).
+bounded Lean build: [53/103] TetraStereo/Combinatorics/WideFibers.lean
+✔ [2290/2290] Built TetraStereo.Combinatorics.WideFibers (2.9s)
+Build completed successfully (2290 jobs).
+bounded Lean build: [54/103] TetraStereo/Combinatorics/GeoPlaneBase.lean
+✔ [2297/2297] Built TetraStereo.Combinatorics.GeoPlaneBase (3.5s)
+Build completed successfully (2297 jobs).
+bounded Lean build: [55/103] TetraStereo/Combinatorics/GeoPlaneSmall.lean
+✔ [2298/2298] Built TetraStereo.Combinatorics.GeoPlaneSmall (2.6s)
+Build completed successfully (2298 jobs).
+bounded Lean build: [56/103] TetraStereo/Combinatorics/GeoPlaneSmallTwo.lean
+✔ [2299/2299] Built TetraStereo.Combinatorics.GeoPlaneSmallTwo (2.5s)
+Build completed successfully (2299 jobs).
+bounded Lean build: [57/103] TetraStereo/Combinatorics/WideDrops.lean
+✔ [2290/2290] Built TetraStereo.Combinatorics.WideDrops (2.5s)
+Build completed successfully (2290 jobs).
+bounded Lean build: [58/103] TetraStereo/Combinatorics/WideLocal.lean
+✔ [2290/2290] Built TetraStereo.Combinatorics.WideLocal (2.7s)
+Build completed successfully (2290 jobs).
+bounded Lean build: [59/103] TetraStereo/Combinatorics/WideGain.lean
+✔ [2291/2291] Built TetraStereo.Combinatorics.WideGain (1.0s)
+Build completed successfully (2291 jobs).
+bounded Lean build: [60/103] TetraStereo/Combinatorics/WideMedian.lean
+✔ [2304/2304] Built TetraStereo.Combinatorics.WideMedian (1.0s)
+Build completed successfully (2304 jobs).
+bounded Lean build: [61/103] TetraStereo/Combinatorics/WideSecond.lean
+✔ [2305/2305] Built TetraStereo.Combinatorics.WideSecond (2.4s)
+Build completed successfully (2305 jobs).
+bounded Lean build: [62/103] TetraStereo/Combinatorics/GeoClassCover.lean
+✔ [2319/2319] Built TetraStereo.Combinatorics.GeoClassCover (1.8s)
+Build completed successfully (2319 jobs).
+bounded Lean build: [63/103] TetraStereo/Combinatorics/GeoClassPlus.lean
+✔ [2320/2320] Built TetraStereo.Combinatorics.GeoClassPlus (2.6s)
+Build completed successfully (2320 jobs).
+bounded Lean build: [64/103] TetraStereo/Combinatorics/GeoClassFew.lean
+✔ [2321/2321] Built TetraStereo.Combinatorics.GeoClassFew (2.0s)
+Build completed successfully (2321 jobs).
+bounded Lean build: [65/103] TetraStereo/Combinatorics/GeoClassSimplex.lean
+✔ [2322/2322] Built TetraStereo.Combinatorics.GeoClassSimplex (3.8s)
+Build completed successfully (2322 jobs).
+bounded Lean build: [66/103] TetraStereo/Combinatorics/WideObstructions.lean
+✔ [2322/2322] Built TetraStereo.Combinatorics.WideObstructions (3.4s)
+Build completed successfully (2322 jobs).
+bounded Lean build: [67/103] TetraStereo/Combinatorics/WideEdges.lean
+✔ [2293/2293] Built TetraStereo.Combinatorics.WideEdges (1.0s)
+Build completed successfully (2293 jobs).
+bounded Lean build: [68/103] TetraStereo/Combinatorics/GeoPlaneNine.lean
+✔ [2294/2294] Built TetraStereo.Combinatorics.GeoPlaneNine (2.0s)
+Build completed successfully (2294 jobs).
+bounded Lean build: [69/103] TetraStereo/Combinatorics/GeoPlaneBands.lean
+✔ [2298/2298] Built TetraStereo.Combinatorics.GeoPlaneBands (3.2s)
+Build completed successfully (2298 jobs).
+bounded Lean build: [70/103] TetraStereo/Combinatorics/GeoPlaneException.lean
+✔ [2301/2301] Built TetraStereo.Combinatorics.GeoPlaneException (2.5s)
+Build completed successfully (2301 jobs).
+bounded Lean build: [71/103] TetraStereo/Combinatorics/GeoRestrict.lean
+✔ [2306/2306] Built TetraStereo.Combinatorics.GeoRestrict (3.3s)
+Build completed successfully (2306 jobs).
+bounded Lean build: [72/103] TetraStereo/Combinatorics/GeoClassPlaneData.lean
+✔ [2300/2300] Built TetraStereo.Combinatorics.GeoClassPlaneData (1.0s)
+Build completed successfully (2300 jobs).
+bounded Lean build: [73/103] TetraStereo/Combinatorics/GeoClassPlanes.lean
+✔ [2301/2301] Built TetraStereo.Combinatorics.GeoClassPlanes (2.4s)
+Build completed successfully (2301 jobs).
+bounded Lean build: [74/103] TetraStereo/Combinatorics/GeoPlaneSites.lean
+✔ [2298/2298] Built TetraStereo.Combinatorics.GeoPlaneSites (2.3s)
+Build completed successfully (2298 jobs).
+bounded Lean build: [75/103] TetraStereo/Combinatorics/GeoPlaneWeights.lean
+✔ [2299/2299] Built TetraStereo.Combinatorics.GeoPlaneWeights (5.4s)
+Build completed successfully (2299 jobs).
+bounded Lean build: [76/103] TetraStereo/Combinatorics/GeoPlaneHeavy.lean
+✔ [2300/2300] Built TetraStereo.Combinatorics.GeoPlaneHeavy (2.7s)
+Build completed successfully (2300 jobs).
+bounded Lean build: [77/103] TetraStereo/Combinatorics/WideTriangle.lean
+✔ [2298/2298] Built TetraStereo.Combinatorics.WideTriangle (1.9s)
+Build completed successfully (2298 jobs).
+bounded Lean build: [78/103] TetraStereo/Combinatorics/ThroughFour.lean
+✔ [2313/2313] Built TetraStereo.Combinatorics.ThroughFour (2.3s)
+Build completed successfully (2313 jobs).
+bounded Lean build: [79/103] TetraStereo/Combinatorics/WideFailure.lean
+✔ [2326/2326] Built TetraStereo.Combinatorics.WideFailure (2.9s)
+Build completed successfully (2326 jobs).
+bounded Lean build: [80/103] TetraStereo/Combinatorics/GeoRestrictCap.lean
+✔ [2328/2328] Built TetraStereo.Combinatorics.GeoRestrictCap (2.8s)
+Build completed successfully (2328 jobs).
+bounded Lean build: [81/103] TetraStereo/Combinatorics/GeoRestrictLift.lean
+✔ [2329/2329] Built TetraStereo.Combinatorics.GeoRestrictLift (2.7s)
+Build completed successfully (2329 jobs).
+bounded Lean build: [82/103] TetraStereo/Combinatorics/WideException.lean
+✔ [2332/2332] Built TetraStereo.Combinatorics.WideException (2.7s)
+Build completed successfully (2332 jobs).
+bounded Lean build: [83/103] TetraStereo/Combinatorics/WidePin.lean
+✔ [2334/2334] Built TetraStereo.Combinatorics.WidePin (2.5s)
+Build completed successfully (2334 jobs).
+bounded Lean build: [84/103] TetraStereo/Combinatorics/GeoFaceCore.lean
+✔ [807/807] Built TetraStereo.Combinatorics.GeoFaceCore (1.2s)
+Build completed successfully (807 jobs).
+bounded Lean build: [85/103] TetraStereo/Combinatorics/GeoFaceSmall.lean
+✔ [808/808] Built TetraStereo.Combinatorics.GeoFaceSmall (1.0s)
+Build completed successfully (808 jobs).
+bounded Lean build: [86/103] TetraStereo/Combinatorics/GeoFaceData.lean
+✔ [809/809] Built TetraStereo.Combinatorics.GeoFaceData (2.8s)
+Build completed successfully (809 jobs).
+bounded Lean build: [87/103] TetraStereo/Combinatorics/GeoFaceFast.lean
+✔ [809/809] Built TetraStereo.Combinatorics.GeoFaceFast (2.9s)
+Build completed successfully (809 jobs).
+bounded Lean build: [88/103] TetraStereo/Combinatorics/GeoFaceCheck.lean
+✔ [1877/1877] Built TetraStereo.Combinatorics.GeoFaceCheck (11s)
+Build completed successfully (1877 jobs).
+bounded Lean build: [89/103] TetraStereo/Combinatorics/GeoFaceCheck10.lean
+✔ [1878/1878] Built TetraStereo.Combinatorics.GeoFaceCheck10 (11s)
+Build completed successfully (1878 jobs).
+bounded Lean build: [90/103] TetraStereo/Combinatorics/GeoFaceCheck27.lean
+✔ [1878/1878] Built TetraStereo.Combinatorics.GeoFaceCheck27 (19s)
+Build completed successfully (1878 jobs).
+bounded Lean build: [91/103] TetraStereo/Combinatorics/GeoFaceCheck44.lean
+✔ [1878/1878] Built TetraStereo.Combinatorics.GeoFaceCheck44 (11s)
+Build completed successfully (1878 jobs).
+bounded Lean build: [92/103] TetraStereo/Combinatorics/GeoFaceCheck61.lean
+✔ [1878/1878] Built TetraStereo.Combinatorics.GeoFaceCheck61 (10s)
+Build completed successfully (1878 jobs).
+bounded Lean build: [93/103] TetraStereo/Combinatorics/GeoFaceCheck78.lean
+✔ [1878/1878] Built TetraStereo.Combinatorics.GeoFaceCheck78 (8.9s)
+Build completed successfully (1878 jobs).
+bounded Lean build: [94/103] TetraStereo/Combinatorics/GeoFaceLocal.lean
+✔ [811/811] Built TetraStereo.Combinatorics.GeoFaceLocal (1.1s)
+Build completed successfully (811 jobs).
+bounded Lean build: [95/103] TetraStereo/Combinatorics/GeoFaceExtension.lean
+✔ [1879/1879] Built TetraStereo.Combinatorics.GeoFaceExtension (1.6s)
+Build completed successfully (1879 jobs).
+bounded Lean build: [96/103] TetraStereo/Combinatorics/GeoFace.lean
+✔ [1886/1886] Built TetraStereo.Combinatorics.GeoFace (1.8s)
+Build completed successfully (1886 jobs).
+bounded Lean build: [97/103] TetraStereo/Combinatorics/GeoFaceRows.lean
+✔ [1887/1887] Built TetraStereo.Combinatorics.GeoFaceRows (1.3s)
+Build completed successfully (1887 jobs).
+bounded Lean build: [98/103] TetraStereo/Combinatorics/GeoFaceInput.lean
+✔ [1888/1888] Built TetraStereo.Combinatorics.GeoFaceInput (11s)
+Build completed successfully (1888 jobs).
+bounded Lean build: [99/103] TetraStereo/Combinatorics/GeoFaceLift.lean
+✔ [1889/1889] Built TetraStereo.Combinatorics.GeoFaceLift (2.4s)
+Build completed successfully (1889 jobs).
+bounded Lean build: [100/103] TetraStereo/Combinatorics/GeoFaceChart.lean
+✔ [1890/1890] Built TetraStereo.Combinatorics.GeoFaceChart (2.2s)
+Build completed successfully (1890 jobs).
+bounded Lean build: [101/103] TetraStereo/Combinatorics/GeoFaceBound.lean
+✔ [1891/1891] Built TetraStereo.Combinatorics.GeoFaceBound (2.1s)
+Build completed successfully (1891 jobs).
+bounded Lean build: [102/103] TetraStereo/Combinatorics/WideTetra.lean
+✔ [2318/2318] Built TetraStereo.Combinatorics.WideTetra (3.6s)
+Build completed successfully (2318 jobs).
+bounded Lean build: [103/103] TetraStereo/Combinatorics/FiveFrontier.lean
+✔ [2360/2360] Built TetraStereo.Combinatorics.FiveFrontier (4.9s)
+Build completed successfully (2360 jobs).
+bounded Lean build: completed [103/103] modules
+MemoryPeak=3805999104 SwapPeak=0

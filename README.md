@@ -6,6 +6,8 @@
 
 [**Results by subject**](#theorems-and-proofs-by-subject) · [**Lean proofs by name**](formalizations/THEOREMS.md) · [All 20 guides](CONTENTS.md) · [Papers and data](preprints/) · [Reproduce a result](verification/)
 
+**[Zakharov’s Conjecture 1.6 in dimension five](preprints/zakharov/2026-12-15/)** · How large can a set of vectors be if the only way to sum $p$ of them to zero is to pick the same vector every time? For every sufficiently large prime $p$, the answer in five dimensions equals a single geometric maximum, the vertex count of a hollow rational polytope. [Lean proves the equality](preprints/zakharov/2026-12-15/lean/TetraStereo/Combinatorics/FiveStable.lean#L39) without needing to know that number. [Proof guide](preprints/zakharov/2026-12-15/zakharov/) · [Verification](preprints/zakharov/2026-12-15/REPLAY.md)
+
 **[Which distances meet at the same atom?](formalizations/twelve-cell/coordinates.md)** · Six counts leave four pairs of ring patterns tied. One bit from a proximity graph separates them all. [Lean proves](formalizations/twelve-cell/coordinates.md#proof-register) that the 216 points may arrive in any order, with errors up to 0.000100 Å per coordinate in the twelve-cell model.
 
 **[A first measurement saves one position on a ring](formalizations/twelve-cell/)** · One fixed pattern needs five positions. Let the count of opposite-cell disagreements choose the pattern and four suffice. The [18 named results](formalizations/twelve-cell/#proof-register) cover all 4,096 binary inputs in the twelve-cell model.

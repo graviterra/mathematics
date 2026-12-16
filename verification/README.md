@@ -28,6 +28,16 @@ For [the 140 recorded products](../preprints/arithmetic/notes/mean-batches.csv),
 
 [Replay instructions](../preprints/arithmetic/notes/REPLAY.md) give the sampling, search and hashing conventions. The [experiment register](../preprints/arithmetic/notes/evidence.csv) records the populations, comparators and limitations. Some checks require additional mathematical software.
 
+## Zakharov’s conjecture in dimension five
+
+Check the [standalone archive](../preprints/zakharov/2026-12-15/reproduction.zip) before extraction with the following command.
+
+```bash
+sha256sum -c verification/records/zakharov-five.sha256
+```
+
+The [replay guide](../preprints/zakharov/2026-12-15/REPLAY.md) separates the fixed source inventory, Lean compilation, kernel replay and optional certificate regeneration. The [final theorem](../preprints/zakharov/2026-12-15/lean/TetraStereo/Combinatorics/FiveStable.lean) gives the dimension-five equality for all sufficiently large primes.
+
 ## Empty lattice simplices
 
 The [reproduction guide](../preprints/empty-simplices/2026-12-15/REPLAY.md) covers the two counting functions, the capacity experiments and a fresh 51-module Lean replay. Verify the [standalone archive](../preprints/empty-simplices/2026-12-15/reproduction.zip) with the following command from the repository root.

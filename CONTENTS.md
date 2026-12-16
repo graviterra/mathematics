@@ -1,5 +1,7 @@
 # Twenty questions from ring geometry to arithmetic
 
+[**Stabilization in dimension five**](preprints/zakharov/2026-12-15/) · A geometric maximum governs zero sums over every sufficiently large prime field. [Proof and scope](preprints/zakharov/2026-12-15/zakharov/)
+
 [Ring class from 216 points](formalizations/twelve-cell/coordinates.md) · How shared endpoints resolve four ties even after permuting the atoms.
 
 [Twelve-cell reconstruction](formalizations/twelve-cell/) · A one-bit test, four ambiguous pairs and a sharp difference between a fixed and an adaptive measurement.
