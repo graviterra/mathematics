@@ -1,0 +1,39 @@
+bounded Lean build: exact topological plan contains 714 modules
+bounded Lean build: dependency selection contains 14 modules
+  TetraStereo.KernelOnly
+  TetraStereo.ZakharovProfiles
+  TetraStereo.ZakharovColumns
+  TetraStereo.ZakharovSpokes
+  TetraStereo.ZakharovExceptional
+  TetraStereo.Combinatorics.EmptySimplexPacking
+  TetraStereo.Combinatorics.EmptySimplexContraction
+  TetraStereo.ZakharovLower
+  TetraStereo.ZakharovGlue
+  TetraStereo.Zakharov
+  TetraStereo.ZakharovEdel
+  TetraStereo.Combinatorics.MomentFive
+  TetraStereo.Combinatorics.LatticeLocal
+  TetraStereo.Combinatorics.LatticeFlat
+MemoryMax=4294967296 MemorySwapMax=0
+bounded Lean build: exact topological plan contains 714 modules
+bounded Lean build: dependency selection contains 14 modules
+bounded Lean build: [1/714] cached TetraStereo/KernelOnly.lean
+bounded Lean build: [2/714] cached TetraStereo/ZakharovProfiles.lean
+bounded Lean build: [3/714] cached TetraStereo/ZakharovColumns.lean
+bounded Lean build: [4/714] cached TetraStereo/ZakharovSpokes.lean
+bounded Lean build: [5/714] cached TetraStereo/ZakharovExceptional.lean
+bounded Lean build: [6/714] cached TetraStereo/Combinatorics/EmptySimplexPacking.lean
+bounded Lean build: [7/714] cached TetraStereo/Combinatorics/EmptySimplexContraction.lean
+bounded Lean build: [8/714] cached TetraStereo/ZakharovLower.lean
+bounded Lean build: [9/714] cached TetraStereo/ZakharovGlue.lean
+bounded Lean build: [10/714] cached TetraStereo/Zakharov.lean
+bounded Lean build: [11/714] cached TetraStereo/ZakharovEdel.lean
+bounded Lean build: [12/714] cached TetraStereo/Combinatorics/MomentFive.lean
+bounded Lean build: [13/714] cached TetraStereo/Combinatorics/LatticeLocal.lean
+bounded Lean build: [14/714] TetraStereo/Combinatorics/LatticeFlat.lean
+ℹ [1873/1875] Replayed TetraStereo.Combinatorics.MomentFive
+info: TetraStereo/Combinatorics/MomentFive.lean:179:0: 'Zakharov.MomentFive.lattice_bound_five' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [1875/1875] Built TetraStereo.Combinatorics.LatticeFlat (1.6s)
+Build completed successfully (1875 jobs).
+bounded Lean build: completed [14/714] modules
+MemoryPeak=471789568 SwapPeak=0

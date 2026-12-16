@@ -68,6 +68,8 @@ The [composite-modulus study](../preprints/zakharov/moduli-2026-12-15/) has 581 
 
 The [finite reading study](../preprints/zakharov/transport-2026-12-15/) has 635 modules. Verify `sha256sum -c verification/records/zakharov-transport.sha256` before following its [replay guide](../preprints/zakharov/transport-2026-12-15/REPLAY.md).
 
+The [interval proof](../preprints/zakharov/lattice-2026-12-16/) uses 405 modules. Run `sha256sum -c verification/records/zakharov-lattice.sha256` before following the [replay instructions](../preprints/zakharov/lattice-2026-12-16/REPLAY.md).
+
 The [explicit threshold proof](../preprints/zakharov/threshold-2026-12-16/) has 712 project modules. Verify `sha256sum -c verification/records/zakharov-threshold.sha256` before following its [replay guide](../preprints/zakharov/threshold-2026-12-16/REPLAY.md).
 
 The [direct descent study](../preprints/zakharov/descent-2026-12-15/) has 652 modules. Verify `sha256sum -c verification/records/zakharov-descent.sha256` before following its [replay guide](../preprints/zakharov/descent-2026-12-15/REPLAY.md).

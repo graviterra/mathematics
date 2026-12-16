@@ -46,6 +46,8 @@ The separate [470-module proof](../preprints/zakharov/2026-12-15/lean/TetraStere
 
 [Local and global readings](../preprints/zakharov/transport-2026-12-15/) gives the [finite-field comparison](THEOREMS.md#local-and-global-readings), a numerical upper threshold and a projection class with exact maximum 42.
 
+[**Why 126 vertices are impossible in dimension five**](../preprints/zakharov/lattice-2026-12-16/) · [Interval theorem](THEOREMS.md#the-numerical-interval-in-dimension-five) · [Replay](../preprints/zakharov/lattice-2026-12-16/REPLAY.md)
+
 [An explicit prime cutoff](../preprints/zakharov/threshold-2026-12-16/) gives a [two-sided threshold](THEOREMS.md#an-explicit-prime-cutoff-in-dimension-five) for the equality and a local-to-global replacement theorem for finite extensions.
 
 [Direct descent](../preprints/zakharov/descent-2026-12-15/) gives the [projection criteria and necessary obstruction](THEOREMS.md#direct-descent-in-dimension-five) for the two maxima.

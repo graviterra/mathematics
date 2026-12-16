@@ -34,6 +34,8 @@
 
 [**Local and global affine readings**](preprints/zakharov/transport-2026-12-15/) · A finite test for 43 points, a numerical upper cutoff and [42 points outside all affine ternary models](preprints/zakharov/transport-2026-12-15/GEOMETRY.md).
 
+[**Why 126 vertices are impossible**](preprints/zakharov/lattice-2026-12-16/) · Lean verifies 42 ≤ *L*(5) ≤ 125. [Proof and replay](preprints/zakharov/lattice-2026-12-16/REPLAY.md)
+
 [**An explicit prime cutoff in dimension five**](preprints/zakharov/threshold-2026-12-16/) · Both maxima agree above T(106). [Proof](preprints/zakharov/threshold-2026-12-16/PROOF.md) · [Replay](preprints/zakharov/threshold-2026-12-16/REPLAY.md)
 
 [**Direct descent in dimension five**](preprints/zakharov/descent-2026-12-15/) · Four independent readings suffice. With three, a failure requires four incompatible directions.

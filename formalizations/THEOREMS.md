@@ -100,6 +100,12 @@ Proved exact degrees for a connected chain of trienes driven by one rational see
 
 [`TetraStereo.Combinatorics.Universal.Rail.fixed_seed`](../preprints/radical-chain/2026-12-15/lean/TetraStereo/Combinatorics/LeapRailResults.lean#L71) · [`TetraStereo.Combinatorics.Universal.Rail.square_class_independent`](../preprints/radical-chain/2026-12-15/lean/TetraStereo/Combinatorics/LeapRailResults.lean#L40) · [`TetraStereo.Combinatorics.Universal.Rail.weighted_primitive`](../preprints/radical-chain/2026-12-15/lean/TetraStereo/Combinatorics/LeapRailResults.lean#L54) · [`TetraStereo.Combinatorics.Universal.Rail.oriented_primitive`](../preprints/radical-chain/2026-12-15/lean/TetraStereo/Combinatorics/LeapRailResults.lean#L63) · [`TetraStereo.Combinatorics.Universal.Rail.observed_projectors`](../preprints/radical-chain/2026-12-15/lean/TetraStereo/Combinatorics/LeapRailResults.lean#L48)
 
+## The numerical interval in dimension five
+
+[`Zakharov.Lattice.interval`](../preprints/zakharov/lattice-2026-12-16/lean/TetraStereo/Combinatorics/LatticeBound.lean#L82) gives 42 ≤ *L*(5) ≤ 125 with no hypotheses. It combines Edel’s lower bound with [`upper`](../preprints/zakharov/lattice-2026-12-16/lean/TetraStereo/Combinatorics/LatticeBound.lean#L70). The upper bound transfers to the prime-field maximum above T(106) by the next theorem.
+
+[Localize the relation](../preprints/zakharov/lattice-2026-12-16/lean/TetraStereo/Combinatorics/LatticeLocal.lean#L56) · [Rule it out on the flat](../preprints/zakharov/lattice-2026-12-16/lean/TetraStereo/Combinatorics/LatticeFlat.lean#L39) · [Scope and replay](../preprints/zakharov/lattice-2026-12-16/REPLAY.md)
+
 ## An explicit prime cutoff in dimension five
 
 [The recurrence and scope](../preprints/zakharov/threshold-2026-12-16/) · [Proof guide](../preprints/zakharov/threshold-2026-12-16/PROOF.md) · [Verification](../preprints/zakharov/threshold-2026-12-16/REPLAY.md)

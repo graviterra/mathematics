@@ -38,6 +38,8 @@ For [Family 020](families/020/), give the numbered note and section, the reposit
 
 ### Zakharov’s stabilization conjecture in dimension five
 
+For the numerical interval, cite Graviterra (2026, December 16), [*Why 126 vertices are impossible in dimension five*](preprints/zakharov/lattice-2026-12-16/), research with ChatGPT Astra. Include the revision, [`Zakharov.Lattice.interval`](preprints/zakharov/lattice-2026-12-16/lean/TetraStereo/Combinatorics/LatticeBound.lean#L82) and [archive checksum](verification/records/zakharov-lattice.sha256). Credit Edel for the lower bound and [Wu and Peng, §4](https://doi.org/10.5281/zenodo.25068162) for the marked-face argument.
+
 For the explicit bound, cite Graviterra (2026, December 16), [*An explicit prime cutoff in dimension five*](preprints/zakharov/threshold-2026-12-16/), research with ChatGPT Astra. Identify the revision, [`Zakharov.Transport.two_sided_106`](preprints/zakharov/threshold-2026-12-16/lean/TetraStereo/Combinatorics/ShortExactResult.lean#L103) and the [archive checksum](verification/records/zakharov-threshold.sha256). The earlier existence proof has its own citation below.
 
 > Graviterra. (2026, December 15). [*Zakharov’s stabilization conjecture in dimension five*](https://github.com/graviterra/mathematics/tree/6c64d0fce0300a42effd6cc60604ab2708399fa7/preprints/zakharov/2026-12-15). Research with ChatGPT Astra. Lean theorem [`Zakharov.conjecture_1_6_five`](https://github.com/graviterra/mathematics/blob/6c64d0fce0300a42effd6cc60604ab2708399fa7/preprints/zakharov/2026-12-15/lean/TetraStereo/Combinatorics/FiveStable.lean#L39), revision `6c64d0f`.

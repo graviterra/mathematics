@@ -1,0 +1,6 @@
+TetraStereo.Combinatorics.LatticeLocal
+TetraStereo.Combinatorics.LatticeFlat
+TetraStereo.Combinatorics.LatticeRank
+TetraStereo.Combinatorics.LatticePeak
+TetraStereo.Combinatorics.LatticeInsert
+TetraStereo.Combinatorics.LatticeBound
