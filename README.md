@@ -20,7 +20,7 @@
 
 ## An explicit cutoff for Zakharov’s conjecture in dimension five
 
-**[For every prime *p* > T(106), the finite-field maximum equals the hollow-polytope maximum.](preprints/zakharov/threshold-2026-12-16/)** Lean verifies both inequalities with a cutoff specified by a recurrence. No unknown coordinates or exceptional primes enter that bound. The [formal bounds are 42 ≤ *L*(5) ≤ 123 and *L*(4) ≤ 33](preprints/zakharov/endpoint-2026-12-16/). Both exact maxima remain open.
+**[For every prime *p* > T(106), the finite-field maximum equals the hollow-polytope maximum.](preprints/zakharov/threshold-2026-12-16/)** Lean verifies both inequalities with a cutoff specified by a recurrence. No unknown coordinates or exceptional primes enter that bound. The [formal bounds are 42 ≤ *L*(5) ≤ 123 and *L*(4) ≤ 33](preprints/zakharov/endpoint-2026-12-16/). Both exact maxima remain open. For dimension four, [Peng and Wu’s separate preprint](https://doi.org/10.5281/zenodo.25066650) reports the stronger bound of 32.
 
 **Why can’t 124 vertices fit?** The geometry forces at least eleven supporting equations. If five are independent, [a quadratic test](preprints/zakharov/endpoint-2026-12-16/lean/TetraStereo/Combinatorics/SilentResult.lean#L15) separates a point from at most four vertices that would have to reproduce its readings. Otherwise at least 122 vertices must fit into [at most 121 places](preprints/zakharov/endpoint-2026-12-16/lean/TetraStereo/Combinatorics/LowBudget.lean#L77) once we count which coordinate parities are available.
 
