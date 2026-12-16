@@ -34,6 +34,8 @@ For [Family 020](families/020/), give the numbered note and section, the reposit
 
 ### Zakharov’s stabilization conjecture in dimension five
 
+For the explicit bound, cite Graviterra (2026, December 16), [*An explicit prime cutoff in dimension five*](preprints/zakharov/threshold-2026-12-16/), research with ChatGPT Astra. Identify the revision, [`Zakharov.Transport.two_sided_106`](preprints/zakharov/threshold-2026-12-16/lean/TetraStereo/Combinatorics/ShortExactResult.lean#L103) and the [archive checksum](verification/records/zakharov-threshold.sha256). The earlier existence proof has its own citation below.
+
 > Graviterra. (2026, December 15). [*Zakharov’s stabilization conjecture in dimension five*](https://github.com/graviterra/mathematics/tree/6c64d0fce0300a42effd6cc60604ab2708399fa7/preprints/zakharov/2026-12-15). Research with ChatGPT Astra. Lean theorem [`Zakharov.conjecture_1_6_five`](https://github.com/graviterra/mathematics/blob/6c64d0fce0300a42effd6cc60604ab2708399fa7/preprints/zakharov/2026-12-15/lean/TetraStereo/Combinatorics/FiveStable.lean#L39), revision `6c64d0f`.
 
 Credit [Zakharov’s Conjecture 1.6](https://arxiv.org/pdf/2002.09892#page=4) for the question. The [proof guide](https://github.com/graviterra/mathematics/blob/6c64d0fce0300a42effd6cc60604ab2708399fa7/preprints/zakharov/2026-12-15/zakharov/README.md#origin-of-the-reduction) describes the contributions of Edel, Peng and Wu and the earlier work used in the reduction. For a reproduction, include the [archive checksum](verification/records/zakharov-five.sha256) and identify the checks you ran. Independent mathematical review is pending.

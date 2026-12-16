@@ -1,5 +1,9 @@
 # Edition history
 
+## 16 December 2026 · An explicit cutoff in dimension five
+
+[The two-sided bound](preprints/zakharov/threshold-2026-12-16/) proves equality for every prime *p* > T(106). The proof transfers bounded affine readings on every restriction to one auxiliary prime and excludes all three geometric cases. The [kernel replay](preprints/zakharov/threshold-2026-12-16/REPLAY.md) covers all 712 project modules, including 60 additions.
+
 ## 15 December 2026 · Direct descent
 
 [The descent criteria](preprints/zakharov/descent-2026-12-15/) construct prime-field configurations while preserving prescribed readings. At three fixed coordinates, failure requires a nonprime cross-ratio on four maximal supports. The [replay](preprints/zakharov/descent-2026-12-15/REPLAY.md) covers 17 additional modules and 635 inherited dependencies.

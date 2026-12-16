@@ -44,11 +44,15 @@ Choose one squared projection per ring, then add the readings with nonzero ratio
 
 Start with the [twenty family guides](../CONTENTS.md) for a short argument and its limits. This library preserves all **91 research PDFs** from the [Stereolib snapshot](https://github.com/graviterra/stereolib/blob/9419aa0a94fb25bc5a0f9aebdbd4688e7a628ec6/docs/research-notes/README.md). Some are short examples. Several use the same experiment. Each record links to the original data, a [package checksum](../verification/records/stereolib-packages.sha256) and citation details.
 
-## Zakharov’s Conjecture 1.6 in dimension five · 15 December 2026
+## Zakharov’s Conjecture 1.6 in dimension five
+
+[An explicit prime cutoff](zakharov/threshold-2026-12-16/) · [Proof guide](zakharov/threshold-2026-12-16/PROOF.md) · [Replay](zakharov/threshold-2026-12-16/REPLAY.md) · [Complete archive](zakharov/threshold-2026-12-16/reproduction.zip)
+
+For every prime *p* > T(106), the two maxima agree. The key step proves that local success can be realized globally on the same number of labels under the stated entry bound. At *p* > T(630) the replacement works with unrestricted coordinates in every finite extension.
 
 [Result and definitions](zakharov/2026-12-15/) · [Spatial and projection arguments](zakharov/2026-12-15/zakharov/CLOSURE.md) · [Lean proof](zakharov/2026-12-15/lean/TetraStereo/Combinatorics/FiveStable.lean) · [Reproduction archive](zakharov/2026-12-15/reproduction.zip)
 
-The largest size of a set with only constant zero sums of length *p* in five dimensions eventually equals the vertex maximum for hollow rational polytopes. The proof supplies no explicit threshold or numerical value of the maximum.
+The largest size of a set with only constant zero sums of length *p* in five dimensions eventually equals the vertex maximum for hollow rational polytopes. This qualitative proof establishes existence. The numerical value of the maximum is still unknown.
 
 [Can a 43rd point fit?](zakharov/bounded-tests-2026-12-15/) · [Finite catalogue and exceptional primes](zakharov/bounded-tests-2026-12-15/PROOF.md) · [Reproduction archive](zakharov/bounded-tests-2026-12-15/reproduction.zip)
 
@@ -60,7 +64,7 @@ The same catalogue admits a solution over the complex numbers exactly when it ad
 
 [Eleven remaining sizes](zakharov/axes-2026-12-15/) · [Replay](zakharov/axes-2026-12-15/REPLAY.md) · [Complete source archive](zakharov/axes-2026-12-15/reproduction.zip)
 
-For primes above 2<sup>1,048,576</sup> the maxima agree through dimension four. In dimension five, the size tests agree outside 43 through 53 and the first comparison bounds the gap by six. Full numerical stabilization in dimension five and the exact value of the maximum remain open.
+For primes above 2<sup>1,048,576</sup> the maxima agree through dimension four. In dimension five, the size tests agree outside 43 through 53 and the first comparison bounds the gap by six. The explicit equality above uses the larger cutoff T(106).
 
 [Rigidity at a gap of six](zakharov/rigidity-2026-12-15/) · [Replay](zakharov/rigidity-2026-12-15/REPLAY.md) · [Complete source archive](zakharov/rigidity-2026-12-15/reproduction.zip)
 
@@ -80,7 +84,7 @@ Local and global prime-valued affine readings give the two maxima in a single fi
 
 [Direct descent in dimension five](zakharov/descent-2026-12-15/) · [Proof guide](zakharov/descent-2026-12-15/PROOF.md) · [Replay](zakharov/descent-2026-12-15/REPLAY.md) · [Complete archive](zakharov/descent-2026-12-15/reproduction.zip)
 
-Four independent prime-valued readings suffice for descent. With three fixed readings, failure requires four distinct directions and a cross-ratio outside the prime field. The numerical equality theorem still has a geometric hypothesis.
+Four independent prime-valued readings suffice for descent. With three fixed readings, failure requires four distinct directions and a cross-ratio outside the prime field. The [explicit cutoff proof](zakharov/threshold-2026-12-16/) completes the geometric exclusion.
 
 ## Further studies in ring geometry · 15 December 2026
 

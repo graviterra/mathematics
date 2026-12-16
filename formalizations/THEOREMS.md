@@ -62,6 +62,19 @@ Proved exact degrees for a connected chain of trienes driven by one rational see
 
 [`TetraStereo.Combinatorics.Universal.Rail.fixed_seed`](../preprints/radical-chain/2026-12-15/lean/TetraStereo/Combinatorics/LeapRailResults.lean#L71) · [`TetraStereo.Combinatorics.Universal.Rail.square_class_independent`](../preprints/radical-chain/2026-12-15/lean/TetraStereo/Combinatorics/LeapRailResults.lean#L40) · [`TetraStereo.Combinatorics.Universal.Rail.weighted_primitive`](../preprints/radical-chain/2026-12-15/lean/TetraStereo/Combinatorics/LeapRailResults.lean#L54) · [`TetraStereo.Combinatorics.Universal.Rail.oriented_primitive`](../preprints/radical-chain/2026-12-15/lean/TetraStereo/Combinatorics/LeapRailResults.lean#L63) · [`TetraStereo.Combinatorics.Universal.Rail.observed_projectors`](../preprints/radical-chain/2026-12-15/lean/TetraStereo/Combinatorics/LeapRailResults.lean#L48)
 
+## An explicit prime cutoff in dimension five
+
+[The recurrence and scope](../preprints/zakharov/threshold-2026-12-16/) · [Proof guide](../preprints/zakharov/threshold-2026-12-16/PROOF.md) · [Verification](../preprints/zakharov/threshold-2026-12-16/REPLAY.md)
+
+[`Zakharov.Transport.two_sided_106`](../preprints/zakharov/threshold-2026-12-16/lean/TetraStereo/Combinatorics/ShortExactResult.lean#L103) · [`Zakharov.Transport.conjecture_1_6_five`](../preprints/zakharov/threshold-2026-12-16/lean/TetraStereo/Combinatorics/ShortExactResult.lean#L111)<br>
+For every prime *p* > T(106), *w*(*p*, 5) = *L*(5) = the maximum vertex count of a hollow rational polytope in dimension at most five. No geometric premise remains. The theorem leaves the common value and the least cutoff open.
+
+[move_entries_global](../preprints/zakharov/threshold-2026-12-16/lean/TetraStereo/Combinatorics/ShortExactResult.lean#L77) · [move_106](../preprints/zakharov/threshold-2026-12-16/lean/TetraStereo/Combinatorics/ShortExactResult.lean#L90) · [move_630](../preprints/zakharov/threshold-2026-12-16/lean/TetraStereo/Combinatorics/ShortExactResult.lean#L96)<br>
+In any finite extension, local success implies a global arrangement on the same labels for *p* > T(*r*) when coordinates use bounded integers and at most *r* other values, *r* ≥ 1. For arbitrary coordinates, *p* > T(630) suffices. The arrangement may change.
+
+[joint_bound](../preprints/zakharov/threshold-2026-12-16/lean/TetraStereo/Combinatorics/ShortExactResult.lean#L18) · [entry_bound](../preprints/zakharov/threshold-2026-12-16/lean/TetraStereo/Combinatorics/ShortExactResult.lean#L47) · [local_global_106](../preprints/zakharov/threshold-2026-12-16/lean/TetraStereo/Combinatorics/ShortExactResult.lean#L116)<br>
+The first two lemmas combine geometric exclusion with a bound of 126 labels. In the range 43–53, the normalized local and global existence tests coincide for *p* > T(106).
+
 ## Zakharov’s conjecture in dimension five
 
 Pick *p* vectors from a set in 𝔽<sub><i>p</i></sub><sup>5</sup>, allowing repetitions. Require that a zero sum forces all *p* picks to be equal. For every sufficiently large prime *p*, the maximum set size equals the maximum vertex count of a [hollow rational polytope](../preprints/zakharov/2026-12-15/) in dimension at most five.
@@ -92,7 +105,7 @@ The two formulations admit the same vertex counts in every dimension.
 
 **Why three directions help.** The ground sites have three nonnegative integer coordinates summing to four. Count a site once for each coordinate at least two. Every site contributes once except the three permutations of (2, 2, 0), which contribute twice. [Line bounds at these midpoints](../preprints/zakharov/2026-12-15/zakharov/CLOSURE.md#the-constraint-that-removes-the-last-spurious-profiles) limit the combined counts and eliminate profiles that pass each test separately.
 
-This release leaves the exact value of *L*(5) and the numerical threshold unspecified. [Proof guide](../preprints/zakharov/2026-12-15/zakharov/) · [Replay and axioms](../preprints/zakharov/2026-12-15/REPLAY.md) · [Cite the theorem](../CITATION.md#zakharovs-stabilization-conjecture-in-dimension-five)
+The qualitative proof leaves the exact value of *L*(5) unspecified. [Proof guide](../preprints/zakharov/2026-12-15/zakharov/) · [Replay and axioms](../preprints/zakharov/2026-12-15/REPLAY.md) · [Cite the theorem](../CITATION.md#zakharovs-stabilization-conjecture-in-dimension-five)
 
 ## Bounded tests and exceptional primes
 
@@ -185,7 +198,7 @@ The displayed six-point configuration passes the modular test last at 71. It fai
 At *p* > 2ᵐ four independent prime-valued rows modulo constants can be preserved in a prime-field realization. With three prescribed rows over a finite extension at *p* > 3 · 2ᵐ, failure requires four incomparable maximal supports with a nonprime cross-ratio.
 
 [exact_test](../preprints/zakharov/descent-2026-12-15/lean/TetraStereo/Combinatorics/ShortDescentResult.lean#L62) · [exact_of_exclusion](../preprints/zakharov/descent-2026-12-15/lean/TetraStereo/Combinatorics/ShortDescentResult.lean#L77)<br>
-The first missing size must satisfy the descent restrictions for every available choice of three rows. A two-sided numerical prime bound in Lean still requires exclusion of the resulting candidates, including those with fewer than three rows.
+The first missing size must satisfy the descent restrictions for every available choice of three rows. The [explicit cutoff proof](#an-explicit-prime-cutoff-in-dimension-five) excludes the candidates, including those with fewer than three rows.
 
 ## Local and global readings
 
@@ -195,7 +208,7 @@ The first missing size must satisfy the descent restrictions for every available
 For *p* > T(630), both maxima are realized by finite affine reading problems over the same field. The global condition asks for prime-field values at all points, the local condition only at points in the chosen list. Passing locally may require a change of configuration to pass globally.
 
 [upper_106](../preprints/zakharov/transport-2026-12-15/lean/TetraStereo/Combinatorics/ShortTransportFinal.lean#L58) · [next_size_test](../preprints/zakharov/transport-2026-12-15/lean/TetraStereo/Combinatorics/ShortTransportCriterion.lean#L56) · [single_field](../preprints/zakharov/transport-2026-12-15/lean/TetraStereo/Combinatorics/ShortTransportLocal.lean#L41)<br>
-For *p* > T(106), the weak maximum is at most *L*(5). The single finite test for *L*(5) = 42 uses at most 89 free point entries. Neither its evaluation nor a numerical two-sided cutoff is asserted.
+For *p* > T(106), the weak maximum is at most *L*(5). The single finite test for *L*(5) = 42 uses at most 89 free point entries. That test remains unevaluated.
 
 [Zakharov.ParityCube.bound](../preprints/zakharov/transport-2026-12-15/lean/TetraStereo/Combinatorics/ShortParityCube.lean#L55) · [attained](../preprints/zakharov/transport-2026-12-15/lean/TetraStereo/Combinatorics/ShortParityCubeUnit.lean#L119) · [no_embedding](../preprints/zakharov/transport-2026-12-15/lean/TetraStereo/Combinatorics/ShortParityCubeTernary.lean#L38)<br>
 For the fourteen-site projection the maximum is 42, with three labels per site at equality. A maximizing example admits no injective rational affine map into a ternary cube in any dimension.

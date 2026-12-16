@@ -6,6 +6,14 @@
 
 [**Results by subject**](#theorems-and-proofs-by-subject) · [**Lean proofs by name**](formalizations/THEOREMS.md) · [All 20 guides](CONTENTS.md) · [Papers and data](preprints/) · [Reproduce a result](verification/)
 
+## An explicit cutoff for Zakharov’s conjecture in dimension five
+
+**[For every prime *p* > T(106), the finite-field maximum equals the hollow-polytope maximum.](preprints/zakharov/threshold-2026-12-16/)** Lean verifies both inequalities with a cutoff specified by a recurrence. No unknown coordinates or exceptional primes enter that bound. The common number remains open.
+
+The key step allows the points to move. A test that succeeds separately on each list of labels can be replaced by one that works globally, under [precise conditions on the field and coordinates](preprints/zakharov/threshold-2026-12-16/#why-local-information-suffices).
+
+[Proof guide](preprints/zakharov/threshold-2026-12-16/PROOF.md) · [Lean theorem](preprints/zakharov/threshold-2026-12-16/lean/TetraStereo/Combinatorics/ShortExactResult.lean#L103) · [Kernel replay](preprints/zakharov/threshold-2026-12-16/REPLAY.md) · [Reproduction package](preprints/zakharov/threshold-2026-12-16/reproduction.zip)
+
 ## New proofs · 15 December 2026
 
 **[When does a single rational step decide feasibility?](preprints/closed-search/2026-12-15/)** For bounded integer rows on the unit sphere, replacing all strict tests by one explicit tightening preserves the existence of a solution. The proof covers tangencies and redundant constraints. [Lean proof](preprints/closed-search/2026-12-15/lean/TetraStereo/Combinatorics/LeapClosedResults.lean)
@@ -32,7 +40,7 @@ Each of these nine packages includes a proof guide, the Lean sources, a separate
 
 Pick *p* vectors from a set of five-coordinate vectors modulo a prime *p*, allowing repetitions. How large can the set be if the only way to sum to zero is to pick the same vector every time?
 
-For every sufficiently large prime *p*, [Lean proves the equality](preprints/zakharov/2026-12-15/lean/TetraStereo/Combinatorics/FiveStable.lean#L39)
+For every prime *p* above [the explicit cutoff T(106)](preprints/zakharov/threshold-2026-12-16/#how-large-is-the-bound), [Lean proves the equality](preprints/zakharov/threshold-2026-12-16/lean/TetraStereo/Combinatorics/ShortExactResult.lean#L111)
 
 > <i>w</i>(𝔽<sub><i>p</i></sub><sup>5</sup>) = <i>L</i>(5)
 
@@ -44,7 +52,7 @@ The left side is the largest possible set size. The right side is the largest ve
 
 **[Two zero-sum tests in one finite field](preprints/zakharov/transport-2026-12-15/)**. For each list of *p* labels containing at least two different labels, choose an affine function with nonzero sum on the list. Require prime-field values only at the listed points, and the maximum is *L*(5). Require prime-field values at every point, and the maximum is *w*(*p*, 5). [Lean proves both statements](preprints/zakharov/transport-2026-12-15/lean/TetraStereo/Combinatorics/ShortTransportResult.lean#L35) in one specified finite extension for every prime above an explicit bound.
 
-This gives a [numerical upper cutoff](preprints/zakharov/transport-2026-12-15/#what-is-now-numerical) and a single finite test for *L*(5) = 42. The test has yet to be evaluated. [A 42-point example](preprints/zakharov/transport-2026-12-15/GEOMETRY.md) escapes every rational affine embedding into a ternary cube.
+The [same work](preprints/zakharov/transport-2026-12-15/#what-is-now-numerical) also gives a single finite test for *L*(5) = 42. The test has yet to be evaluated. [A 42-point example](preprints/zakharov/transport-2026-12-15/GEOMETRY.md) escapes every rational affine embedding into a ternary cube.
 
 **[One set of integer points works for many moduli](preprints/zakharov/moduli-2026-12-15/)**. In dimension five, one lattice maximizer works at every modulus whose prime factors are sufficiently large. The same points work for prime powers and products of different primes. A [six-point example](preprints/zakharov/moduli-2026-12-15/#six-points-that-pass-at-71-and-fail-at-every-larger-length) passes at 71 and fails at every larger length.
 
