@@ -62,6 +62,8 @@ The [five-point bound](../preprints/zakharov/kernel-2026-12-15/) uses 558 module
 
 The [composite-modulus study](../preprints/zakharov/moduli-2026-12-15/) has 581 modules. Verify `sha256sum -c verification/records/zakharov-moduli.sha256` before following its [replay guide](../preprints/zakharov/moduli-2026-12-15/REPLAY.md).
 
+The [finite reading study](../preprints/zakharov/transport-2026-12-15/) has 635 modules. Verify `sha256sum -c verification/records/zakharov-transport.sha256` before following its [replay guide](../preprints/zakharov/transport-2026-12-15/REPLAY.md).
+
 Check the [standalone archive](../preprints/zakharov/2026-12-15/reproduction.zip) before extraction with the following command.
 
 ```bash

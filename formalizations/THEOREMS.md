@@ -177,6 +177,19 @@ If every prime factor exceeds 2<sup>1,048,576</sup>, the maxima agree through di
 [classification](../preprints/zakharov/moduli-2026-12-15/lean/TetraStereo/Combinatorics/ShortLinkClass.lean#L32) · [last_success](../preprints/zakharov/moduli-2026-12-15/lean/TetraStereo/Combinatorics/ShortLinkClass.lean#L41) · [proper](../preprints/zakharov/moduli-2026-12-15/lean/TetraStereo/Combinatorics/ShortLinkDelete.lean#L75)<br>
 The displayed six-point configuration passes the modular test last at 71. It fails the intrinsic lattice condition while every proper subset satisfies that condition.
 
+## Local and global readings
+
+[Finite reading problems](../preprints/zakharov/transport-2026-12-15/) · [Proof guide](../preprints/zakharov/transport-2026-12-15/PROOF.md) · [Verification](../preprints/zakharov/transport-2026-12-15/REPLAY.md)
+
+[Zakharov.Transport.maxima](../preprints/zakharov/transport-2026-12-15/lean/TetraStereo/Combinatorics/ShortTransportResult.lean#L35) · [descent_iff](../preprints/zakharov/transport-2026-12-15/lean/TetraStereo/Combinatorics/ShortTransportResult.lean#L41) · [finite_separation](../preprints/zakharov/transport-2026-12-15/lean/TetraStereo/Combinatorics/ShortTransportCriterion.lean#L16)<br>
+For *p* > T(630), both maxima are realized by finite affine reading problems over the same field. The global condition asks for prime-field values at all points, the local condition only at points in the chosen list. Passing locally may require a change of configuration to pass globally.
+
+[upper_106](../preprints/zakharov/transport-2026-12-15/lean/TetraStereo/Combinatorics/ShortTransportFinal.lean#L58) · [next_size_test](../preprints/zakharov/transport-2026-12-15/lean/TetraStereo/Combinatorics/ShortTransportCriterion.lean#L56) · [single_field](../preprints/zakharov/transport-2026-12-15/lean/TetraStereo/Combinatorics/ShortTransportLocal.lean#L41)<br>
+For *p* > T(106), the weak maximum is at most *L*(5). The single finite test for *L*(5) = 42 uses at most 89 free point entries. Neither its evaluation nor a numerical two-sided cutoff is asserted.
+
+[Zakharov.ParityCube.bound](../preprints/zakharov/transport-2026-12-15/lean/TetraStereo/Combinatorics/ShortParityCube.lean#L55) · [attained](../preprints/zakharov/transport-2026-12-15/lean/TetraStereo/Combinatorics/ShortParityCubeUnit.lean#L119) · [no_embedding](../preprints/zakharov/transport-2026-12-15/lean/TetraStereo/Combinatorics/ShortParityCubeTernary.lean#L38)<br>
+For the fourteen-site projection the maximum is 42, with three labels per site at equality. A maximizing example admits no injective rational affine map into a ternary cube in any dimension.
+
 
 
 ## Ring reconstruction

@@ -74,6 +74,10 @@ The maxima differ by at most five above the same cutoff. The 48-point chart woul
 
 A fixed integer configuration eventually fails exactly on multiples of a finite list of divisors. This gives a common maximizer when the prime factors are sufficiently large. The numerical theorem compares any two eligible answers, including at composite moduli.
 
+[Two zero-sum tests in one finite field](zakharov/transport-2026-12-15/) · [Proof guide](zakharov/transport-2026-12-15/PROOF.md) · [Replay](zakharov/transport-2026-12-15/REPLAY.md) · [Complete archive](zakharov/transport-2026-12-15/reproduction.zip)
+
+Local and global prime-valued affine readings give the two maxima in a single finite field. An explicit threshold excludes upward exceptions. The finite test at 43 uses at most 89 free coordinate values. The numerical answer remains open.
+
 ## Further studies in ring geometry · 15 December 2026
 
 [Eight questions and their evidence](geometry/2026-12-15/) · [223 Lean entry checks](geometry/2026-12-15/ASSERTIONS.md) · [Register as CSV](geometry/2026-12-15/assertions.csv) · [ZIP checksums](../verification/records/geometry-supplement.sha256)

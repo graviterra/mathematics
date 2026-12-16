@@ -28,6 +28,8 @@
 
 [**A common maximizer for many moduli**](preprints/zakharov/moduli-2026-12-15/) · Prime powers, composite lengths, and a six-point example with a last success at 71. [Lean statements](formalizations/THEOREMS.md#prime-powers-and-products)
 
+[**Local and global affine readings**](preprints/zakharov/transport-2026-12-15/) · A finite test for 43 points, a numerical upper cutoff and [42 points outside all affine ternary models](preprints/zakharov/transport-2026-12-15/GEOMETRY.md).
+
 [**The 43-point question**](preprints/zakharov/ideal-tests-2026-12-15/) · A characteristic-zero criterion and one integer per size. [Determinant and volume tests](preprints/zakharov/bounded-tests-2026-12-15/)
 
 [Ring class from 216 points](formalizations/twelve-cell/coordinates.md) · How shared endpoints resolve four ties even after permuting the atoms.

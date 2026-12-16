@@ -1,5 +1,9 @@
 # Edition history
 
+## 15 December 2026 · Local and global readings
+
+[The finite reading study](preprints/zakharov/transport-2026-12-15/) identifies the lattice and weak zero-sum maxima through two conditions on points in one finite field. Lean proves an explicit one-sided prime cutoff and a finite test for the lower endpoint. The [reproduction package](preprints/zakharov/transport-2026-12-15/REPLAY.md) adds 54 modules and includes all 581 dependencies.
+
 ## 15 December 2026 · When does a single rational step decide feasibility?
 
 Proved that the pole and plane-pair search is exact for every nonnegative step. This discharges the geometric premise of the strict comparison theorem. [Proof and replay package](preprints/closed-search/2026-12-15/)

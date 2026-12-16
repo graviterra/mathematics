@@ -40,6 +40,10 @@ The left side is the largest possible set size. The right side is the largest ve
 
 [Proof guide](preprints/zakharov/2026-12-15/zakharov/) · [Eight named results](formalizations/THEOREMS.md#zakharovs-conjecture-in-dimension-five) · [Verification](preprints/zakharov/2026-12-15/REPLAY.md) · [Cite the proof](CITATION.md#zakharovs-stabilization-conjecture-in-dimension-five)
 
+**[Two zero-sum tests in one finite field](preprints/zakharov/transport-2026-12-15/)**. For each list of *p* labels containing at least two different labels, choose an affine function with nonzero sum on the list. Require prime-field values only at the listed points, and the maximum is *L*(5). Require prime-field values at every point, and the maximum is *w*(*p*, 5). [Lean proves both statements](preprints/zakharov/transport-2026-12-15/lean/TetraStereo/Combinatorics/ShortTransportResult.lean#L35) in one specified finite extension for every prime above an explicit bound.
+
+This gives a [numerical upper cutoff](preprints/zakharov/transport-2026-12-15/#what-is-now-numerical) and a single finite test for *L*(5) = 42. The test has yet to be evaluated. [A 42-point example](preprints/zakharov/transport-2026-12-15/GEOMETRY.md) escapes every rational affine embedding into a ternary cube.
+
 **[One set of integer points works for many moduli](preprints/zakharov/moduli-2026-12-15/)**. In dimension five, one lattice maximizer works at every modulus whose prime factors are sufficiently large. The same points work for prime powers and products of different primes. A [six-point example](preprints/zakharov/moduli-2026-12-15/#six-points-that-pass-at-71-and-fail-at-every-larger-length) passes at 71 and fails at every larger length.
 
 **[Twelve lines rule out a six-point gap](preprints/zakharov/kernel-2026-12-15/)**. For every prime above 2<sup>1,048,576</sup>, the finite-field and lattice maxima in dimension five differ by at most **five**. A configuration large enough to give a gap of six would force both maxima to be at least 48, contradicting the required smaller value of 42. [Lean theorem](formalizations/THEOREMS.md#the-five-point-bound)
