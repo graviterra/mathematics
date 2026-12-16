@@ -1,5 +1,9 @@
 # Edition history
 
+## 15 December 2026 · Direct descent
+
+[The descent criteria](preprints/zakharov/descent-2026-12-15/) construct prime-field configurations while preserving prescribed readings. At three fixed coordinates, failure requires a nonprime cross-ratio on four maximal supports. The [replay](preprints/zakharov/descent-2026-12-15/REPLAY.md) covers 17 additional modules and 635 inherited dependencies.
+
 ## 15 December 2026 · Local and global readings
 
 [The finite reading study](preprints/zakharov/transport-2026-12-15/) identifies the lattice and weak zero-sum maxima through two conditions on points in one finite field. Lean proves an explicit one-sided prime cutoff and a finite test for the lower endpoint. The [reproduction package](preprints/zakharov/transport-2026-12-15/REPLAY.md) adds 54 modules and includes all 581 dependencies.

@@ -78,6 +78,10 @@ A fixed integer configuration eventually fails exactly on multiples of a finite 
 
 Local and global prime-valued affine readings give the two maxima in a single finite field. An explicit threshold excludes upward exceptions. The finite test at 43 uses at most 89 free coordinate values. The numerical answer remains open.
 
+[Direct descent in dimension five](zakharov/descent-2026-12-15/) · [Proof guide](zakharov/descent-2026-12-15/PROOF.md) · [Replay](zakharov/descent-2026-12-15/REPLAY.md) · [Complete archive](zakharov/descent-2026-12-15/reproduction.zip)
+
+Four independent prime-valued readings suffice for descent. With three fixed readings, failure requires four distinct directions and a cross-ratio outside the prime field. The numerical equality theorem still has a geometric hypothesis.
+
 ## Further studies in ring geometry · 15 December 2026
 
 [Eight questions and their evidence](geometry/2026-12-15/) · [223 Lean entry checks](geometry/2026-12-15/ASSERTIONS.md) · [Register as CSV](geometry/2026-12-15/assertions.csv) · [ZIP checksums](../verification/records/geometry-supplement.sha256)

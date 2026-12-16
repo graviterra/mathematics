@@ -42,6 +42,8 @@ The separate [470-module proof](../preprints/zakharov/2026-12-15/lean/TetraStere
 
 [Local and global readings](../preprints/zakharov/transport-2026-12-15/) gives the [finite-field comparison](THEOREMS.md#local-and-global-readings), a numerical upper threshold and a projection class with exact maximum 42.
 
+[Direct descent](../preprints/zakharov/descent-2026-12-15/) gives the [projection criteria and necessary obstruction](THEOREMS.md#direct-descent-in-dimension-five) for the two maxima.
+
 ## Twelve-cell reconstruction
 
 The [coordinate proof and 26 named checks](twelve-cell/coordinates.md) derive the graph statistic from the 216 measured points and recover a unique representative in any atom order. [Replay all 15 modules](twelve-cell/coordinates.md#replay).

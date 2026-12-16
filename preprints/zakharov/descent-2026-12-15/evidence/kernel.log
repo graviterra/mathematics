@@ -1,0 +1,21 @@
+Matched sources, build fingerprints and artifact presence for 652 modules
+MemoryMax=5368709120 MemorySwapMax=0
+replaying TetraStereo.Combinatorics.ShortDescentTwenty
+replaying TetraStereo.Combinatorics.ShortDescentThin
+replaying TetraStereo.Combinatorics.ShortDescentSupports
+replaying TetraStereo.Combinatorics.ShortDescentSlopeRatio
+replaying TetraStereo.Combinatorics.ShortDescentSlope
+replaying TetraStereo.Combinatorics.ShortDescentResult
+replaying TetraStereo.Combinatorics.ShortDescentRay
+replaying TetraStereo.Combinatorics.ShortDescentQuadratic
+replaying TetraStereo.Combinatorics.ShortDescentProjection
+replaying TetraStereo.Combinatorics.ShortDescentObstruction
+replaying TetraStereo.Combinatorics.ShortDescentLine
+replaying TetraStereo.Combinatorics.ShortDescentHeavy
+replaying TetraStereo.Combinatorics.ShortDescentFrame
+replaying TetraStereo.Combinatorics.ShortDescentDirect
+replaying TetraStereo.Combinatorics.ShortDescentCounts
+replaying TetraStereo.Combinatorics.ShortDescentAvoid
+replaying TetraStereo.Combinatorics.ShortDescentApex
+MemoryPeak=363302912 SwapPeak=0
+Kernel replay matched all 17 additions

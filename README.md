@@ -40,6 +40,8 @@ The left side is the largest possible set size. The right side is the largest ve
 
 [Proof guide](preprints/zakharov/2026-12-15/zakharov/) · [Eight named results](formalizations/THEOREMS.md#zakharovs-conjecture-in-dimension-five) · [Verification](preprints/zakharov/2026-12-15/REPLAY.md) · [Cite the proof](CITATION.md#zakharovs-stabilization-conjecture-in-dimension-five)
 
+**[When can local readings be made global?](preprints/zakharov/descent-2026-12-15/)** Lean proves a direct construction that keeps four independent prime-valued readings fixed. With three fixed readings, failure forces four groups of labels whose directions have a cross-ratio outside the prime field. The [proof guide](preprints/zakharov/descent-2026-12-15/PROOF.md) explains why three directions always align and what a fourth can change.
+
 **[Two zero-sum tests in one finite field](preprints/zakharov/transport-2026-12-15/)**. For each list of *p* labels containing at least two different labels, choose an affine function with nonzero sum on the list. Require prime-field values only at the listed points, and the maximum is *L*(5). Require prime-field values at every point, and the maximum is *w*(*p*, 5). [Lean proves both statements](preprints/zakharov/transport-2026-12-15/lean/TetraStereo/Combinatorics/ShortTransportResult.lean#L35) in one specified finite extension for every prime above an explicit bound.
 
 This gives a [numerical upper cutoff](preprints/zakharov/transport-2026-12-15/#what-is-now-numerical) and a single finite test for *L*(5) = 42. The test has yet to be evaluated. [A 42-point example](preprints/zakharov/transport-2026-12-15/GEOMETRY.md) escapes every rational affine embedding into a ternary cube.

@@ -177,6 +177,16 @@ If every prime factor exceeds 2<sup>1,048,576</sup>, the maxima agree through di
 [classification](../preprints/zakharov/moduli-2026-12-15/lean/TetraStereo/Combinatorics/ShortLinkClass.lean#L32) · [last_success](../preprints/zakharov/moduli-2026-12-15/lean/TetraStereo/Combinatorics/ShortLinkClass.lean#L41) · [proper](../preprints/zakharov/moduli-2026-12-15/lean/TetraStereo/Combinatorics/ShortLinkDelete.lean#L75)<br>
 The displayed six-point configuration passes the modular test last at 71. It fails the intrinsic lattice condition while every proper subset satisfies that condition.
 
+## Direct descent in dimension five
+
+[Results](../preprints/zakharov/descent-2026-12-15/) · [Proof guide](../preprints/zakharov/descent-2026-12-15/PROOF.md) · [Verification](../preprints/zakharov/descent-2026-12-15/REPLAY.md)
+
+[frame_descent](../preprints/zakharov/descent-2026-12-15/lean/TetraStereo/Combinatorics/ShortDescentFrame.lean#L38) · [Plane.direct](../preprints/zakharov/descent-2026-12-15/lean/TetraStereo/Combinatorics/ShortDescentDirect.lean#L63) · [Plane.above_weak](../preprints/zakharov/descent-2026-12-15/lean/TetraStereo/Combinatorics/ShortDescentObstruction.lean#L69)<br>
+At *p* > 2ᵐ four independent prime-valued rows modulo constants can be preserved in a prime-field realization. With three prescribed rows over a finite extension at *p* > 3 · 2ᵐ, failure requires four incomparable maximal supports with a nonprime cross-ratio.
+
+[exact_test](../preprints/zakharov/descent-2026-12-15/lean/TetraStereo/Combinatorics/ShortDescentResult.lean#L62) · [exact_of_exclusion](../preprints/zakharov/descent-2026-12-15/lean/TetraStereo/Combinatorics/ShortDescentResult.lean#L77)<br>
+The first missing size must satisfy the descent restrictions for every available choice of three rows. A two-sided numerical prime bound in Lean still requires exclusion of the resulting candidates, including those with fewer than three rows.
+
 ## Local and global readings
 
 [Finite reading problems](../preprints/zakharov/transport-2026-12-15/) · [Proof guide](../preprints/zakharov/transport-2026-12-15/PROOF.md) · [Verification](../preprints/zakharov/transport-2026-12-15/REPLAY.md)

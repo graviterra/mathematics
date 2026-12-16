@@ -30,6 +30,8 @@
 
 [**Local and global affine readings**](preprints/zakharov/transport-2026-12-15/) · A finite test for 43 points, a numerical upper cutoff and [42 points outside all affine ternary models](preprints/zakharov/transport-2026-12-15/GEOMETRY.md).
 
+[**Direct descent in dimension five**](preprints/zakharov/descent-2026-12-15/) · Four independent readings suffice. With three, a failure requires four incompatible directions.
+
 [**The 43-point question**](preprints/zakharov/ideal-tests-2026-12-15/) · A characteristic-zero criterion and one integer per size. [Determinant and volume tests](preprints/zakharov/bounded-tests-2026-12-15/)
 
 [Ring class from 216 points](formalizations/twelve-cell/coordinates.md) · How shared endpoints resolve four ties even after permuting the atoms.
