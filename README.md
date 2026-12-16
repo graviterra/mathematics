@@ -2,6 +2,8 @@
 
 **How much can you learn about a whole structure from a few measurements?** A question about the shapes of molecular rings led to 20 studies spanning geometry, music, lattice points and prime numbers.
 
+[**Cite this work**](CITATION.md) · [Original writing and figures · CC BY 4.0](LICENSE) · [Software · Apache 2.0](formalizations/lean/LICENSE) · [Scope and exceptions](CITATION.md#licenses-by-material)
+
 [**Results by subject**](#theorems-and-proofs-by-subject) · [**Lean proofs by name**](formalizations/THEOREMS.md) · [All 20 guides](CONTENTS.md) · [Papers and data](preprints/) · [Reproduce a result](verification/)
 
 **[Which distances meet at the same atom?](formalizations/twelve-cell/coordinates.md)** · Six counts leave four pairs of ring patterns tied. One bit from a proximity graph separates them all. [Lean proves](formalizations/twelve-cell/coordinates.md#proof-register) that the 216 points may arrive in any order, with errors up to 0.000100 Å per coordinate in the twelve-cell model.

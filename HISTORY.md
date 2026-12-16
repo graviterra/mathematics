@@ -1,5 +1,9 @@
 # Edition history
 
+## 15 December 2026 · Citation and reuse
+
+Added [versioned citations and reuse terms](CITATION.md) for the collection. Graviterra licenses its original writing and figures under [CC BY 4.0](LICENSE) and its original software under [Apache 2.0](formalizations/lean/LICENSE). Existing licenses and specific notices remain in force. The archived studies and proof sources are unchanged.
+
 ## 15 December 2026 · From atomic coordinates to a single ring class
 
 The [coordinate proof](formalizations/twelve-cell/coordinates.md) adds ten modules and 26 named checks matching [Stereolib](https://github.com/graviterra/stereolib/commit/5170d33f0048bde4eb7ae638bf2070e3eb0d2e5a). It proves the proximity edge count under bounded coordinate errors and removes the need to supply the decoder with a cell assignment. A [fresh focused build](formalizations/twelve-cell/coordinates-build.log) covers the complete 15-module chain. The original ideal calculation remains an independent check.
