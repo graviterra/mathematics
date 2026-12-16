@@ -42,6 +42,8 @@
 
 [**Why 124 vertices are impossible**](preprints/zakharov/endpoint-2026-12-16/) · Lean verifies 42 ≤ *L*(5) ≤ 123 and *L*(4) ≤ 33. [Proof and replay](preprints/zakharov/endpoint-2026-12-16/REPLAY.md)
 
+[**Repetitions modulo three**](preprints/zakharov/endpoint-2026-12-16/congruences/) · Two sharp conditional bounds, [coordinate examples](preprints/zakharov/endpoint-2026-12-16/congruences/#sharp-examples) and [kernel replay](preprints/zakharov/endpoint-2026-12-16/congruences/REPLAY.md).
+
 [**A point that passes the cubic tests needs five labels**](preprints/zakharov/ratio-2026-12-16/) · A conditional separation theorem in four dimensions.
 
 [**Why 126 vertices are impossible**](preprints/zakharov/lattice-2026-12-16/) · Lean verifies 42 ≤ *L*(5) ≤ 125. [Proof and replay](preprints/zakharov/lattice-2026-12-16/REPLAY.md)

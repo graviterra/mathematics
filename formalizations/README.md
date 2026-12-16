@@ -54,6 +54,8 @@ The separate [470-module proof](../preprints/zakharov/2026-12-15/lean/TetraStere
 
 [**Why 124 vertices are impossible**](../preprints/zakharov/endpoint-2026-12-16/) · [Dimension five](../preprints/zakharov/endpoint-2026-12-16/lean/TetraStereo/Combinatorics/EndpointResult.lean#L37) · [Dimension four](../preprints/zakharov/endpoint-2026-12-16/lean/TetraStereo/Combinatorics/NarrowBound.lean#L138) · [Replay](../preprints/zakharov/endpoint-2026-12-16/REPLAY.md)
 
+[**When repetitions modulo three force extra supports**](../preprints/zakharov/endpoint-2026-12-16/congruences/) · [Assumptions](../preprints/zakharov/endpoint-2026-12-16/congruences/lean/TetraStereo/Combinatorics/CongruentMoves.lean#L20) · [Theorem](../preprints/zakharov/endpoint-2026-12-16/congruences/lean/TetraStereo/Combinatorics/CongruentResult.lean#L28) · [Replay](../preprints/zakharov/endpoint-2026-12-16/congruences/REPLAY.md)
+
 [**Cubic tests in four dimensions**](../preprints/zakharov/ratio-2026-12-16/) · [Three consequences](THEOREMS.md#cubic-tests-in-four-dimensions) · [Verification](../preprints/zakharov/ratio-2026-12-16/#verification)
 
 [**Why 126 vertices are impossible in dimension five**](../preprints/zakharov/lattice-2026-12-16/) · [Interval theorem](THEOREMS.md#the-one-point-argument) · [Replay](../preprints/zakharov/lattice-2026-12-16/REPLAY.md)

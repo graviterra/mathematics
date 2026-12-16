@@ -26,6 +26,8 @@
 
 [Read the two cases](preprints/zakharov/endpoint-2026-12-16/) · [Lean statement](preprints/zakharov/endpoint-2026-12-16/lean/TetraStereo/Combinatorics/EndpointResult.lean#L37) · [Verify the bounds](preprints/zakharov/endpoint-2026-12-16/REPLAY.md)
 
+[**What does a repeated residue tell us?**](preprints/zakharov/endpoint-2026-12-16/congruences/) Under two bounds on lattice points, a pair of same-parity vertices must share at least three maximal supports if each repeats somewhere modulo three. A six-vertex simplex attains three. The assumptions remain to be justified at 123 vertices.
+
 The cutoff proof allows the points to move. A test that succeeds separately on each list of labels can be replaced by one that works globally, under [precise conditions on the field and coordinates](preprints/zakharov/threshold-2026-12-16/#why-local-information-suffices).
 
 [Proof guide](preprints/zakharov/threshold-2026-12-16/PROOF.md) · [Lean theorem](preprints/zakharov/threshold-2026-12-16/lean/TetraStereo/Combinatorics/ShortExactResult.lean#L103) · [Kernel replay](preprints/zakharov/threshold-2026-12-16/REPLAY.md) · [Reproduction package](preprints/zakharov/threshold-2026-12-16/reproduction.zip)

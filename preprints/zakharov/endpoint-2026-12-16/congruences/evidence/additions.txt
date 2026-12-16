@@ -1,0 +1,5 @@
+TetraStereo.Combinatorics.CongruentMoves
+TetraStereo.Combinatorics.CongruentSquare
+TetraStereo.Combinatorics.CongruentStep
+TetraStereo.Combinatorics.CongruentContact
+TetraStereo.Combinatorics.CongruentResult

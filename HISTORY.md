@@ -1,5 +1,9 @@
 # Edition history
 
+## 16 December 2026 · How residue collisions constrain supports
+
+[Moving the midpoint](preprints/zakharov/endpoint-2026-12-16/congruences/) gives two sharp bounds under explicit private and shared point hypotheses. The [kernel replay](preprints/zakharov/endpoint-2026-12-16/congruences/REPLAY.md) covers five additional modules. The interval for *L*(5) is unchanged.
+
 ## 16 December 2026 · The upper endpoint falls to 123
 
 [The two rank cases](preprints/zakharov/endpoint-2026-12-16/) exclude 124 vertices in dimension five. A separate argument gives *L*(4) ≤ 33. The [replay](preprints/zakharov/endpoint-2026-12-16/REPLAY.md) covers 93 additional modules and matches the 479 shared modules against the previous proof.

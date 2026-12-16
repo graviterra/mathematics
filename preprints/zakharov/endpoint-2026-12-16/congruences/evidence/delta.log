@@ -1,0 +1,9 @@
+Matched sources, build fingerprints and artifact presence for 488 modules
+Source and olean matches against the 572-module replay: 483
+MemoryMax=5368709120 MemorySwapMax=0
+replaying TetraStereo.Combinatorics.CongruentResult
+replaying TetraStereo.Combinatorics.CongruentContact
+replaying TetraStereo.Combinatorics.CongruentStep
+replaying TetraStereo.Combinatorics.CongruentSquare
+replaying TetraStereo.Combinatorics.CongruentMoves
+MemoryPeak=350367744 SwapPeak=0

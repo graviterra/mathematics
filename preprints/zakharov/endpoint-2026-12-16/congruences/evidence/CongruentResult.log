@@ -1,0 +1,644 @@
+MemoryMax=4294967296 MemorySwapMax=0
+bounded Lean build: exact topological plan contains 863 modules
+bounded Lean build: dependency selection contains 488 modules
+bounded Lean build: [1/863] cached TetraStereo/KernelOnly.lean
+bounded Lean build: [2/863] cached TetraStereo/ZakharovProfiles.lean
+bounded Lean build: [3/863] cached TetraStereo/ZakharovColumns.lean
+bounded Lean build: [4/863] cached TetraStereo/ZakharovSpokes.lean
+bounded Lean build: [5/863] cached TetraStereo/ZakharovExceptional.lean
+bounded Lean build: [6/863] cached TetraStereo/Combinatorics/EmptySimplexPacking.lean
+bounded Lean build: [7/863] cached TetraStereo/Combinatorics/EmptySimplexContraction.lean
+bounded Lean build: [8/863] cached TetraStereo/ZakharovLower.lean
+bounded Lean build: [9/863] cached TetraStereo/ZakharovGlue.lean
+bounded Lean build: [10/863] cached TetraStereo/Zakharov.lean
+bounded Lean build: [11/863] cached TetraStereo/ZakharovEdel.lean
+bounded Lean build: [12/863] cached TetraStereo/Combinatorics/MomentFive.lean
+bounded Lean build: [13/863] cached TetraStereo/Combinatorics/LatticeLocal.lean
+bounded Lean build: [14/863] cached TetraStereo/Combinatorics/LatticeFlat.lean
+bounded Lean build: [15/863] cached TetraStereo/Combinatorics/ShortMinors.lean
+bounded Lean build: [16/863] cached TetraStereo/Combinatorics/Facets.lean
+bounded Lean build: [17/863] cached TetraStereo/Combinatorics/PhaseCompare.lean
+bounded Lean build: [18/863] cached TetraStereo/Combinatorics/PhaseLift.lean
+bounded Lean build: [19/863] cached TetraStereo/Combinatorics/PhasePeak.lean
+bounded Lean build: [20/863] cached TetraStereo/Combinatorics/PhaseMean.lean
+bounded Lean build: [21/863] cached TetraStereo/Combinatorics/PhaseObstruction.lean
+bounded Lean build: [22/863] cached TetraStereo/Combinatorics/PhaseSpan.lean
+bounded Lean build: [23/863] cached TetraStereo/Combinatorics/PhaseLimit.lean
+bounded Lean build: [24/863] cached TetraStereo/Combinatorics/GeoClassLift.lean
+bounded Lean build: [25/863] cached TetraStereo/Combinatorics/GeoClassSpan.lean
+bounded Lean build: [26/863] cached TetraStereo/Combinatorics/GeoClassJoint.lean
+bounded Lean build: [27/863] cached TetraStereo/Combinatorics/GeoClassBasis.lean
+bounded Lean build: [28/863] cached TetraStereo/Combinatorics/WideRank.lean
+bounded Lean build: [29/863] cached TetraStereo/Combinatorics/GeoClass.lean
+bounded Lean build: [30/863] cached TetraStereo/Combinatorics/WideLayers.lean
+bounded Lean build: [31/863] cached TetraStereo/Combinatorics/WideRows.lean
+bounded Lean build: [32/863] cached TetraStereo/Combinatorics/WidePlane.lean
+bounded Lean build: [33/863] cached TetraStereo/Combinatorics/ThroughThree.lean
+bounded Lean build: [34/863] cached TetraStereo/Combinatorics/WideBasis.lean
+bounded Lean build: [35/863] cached TetraStereo/Combinatorics/WideProjection.lean
+bounded Lean build: [36/863] cached TetraStereo/Combinatorics/WidePatches.lean
+bounded Lean build: [37/863] cached TetraStereo/Combinatorics/LatticeRank.lean
+bounded Lean build: [38/863] cached TetraStereo/Combinatorics/WideCompletions.lean
+bounded Lean build: [39/863] cached TetraStereo/Combinatorics/WideDirections.lean
+bounded Lean build: [40/863] cached TetraStereo/Combinatorics/GeoClassNormals.lean
+bounded Lean build: [41/863] cached TetraStereo/Combinatorics/GeoClassPosition.lean
+bounded Lean build: [42/863] cached TetraStereo/Combinatorics/GeoClassMatrix.lean
+bounded Lean build: [43/863] cached TetraStereo/Combinatorics/GeoClassPatches.lean
+bounded Lean build: [44/863] cached TetraStereo/Combinatorics/GeoClassRect.lean
+bounded Lean build: [45/863] cached TetraStereo/Combinatorics/GeoClassLines.lean
+bounded Lean build: [46/863] cached TetraStereo/Combinatorics/GeoClassTri.lean
+bounded Lean build: [47/863] cached TetraStereo/Combinatorics/GeoClassTrio.lean
+bounded Lean build: [48/863] cached TetraStereo/Combinatorics/GeoClassTrioSpan.lean
+bounded Lean build: [49/863] cached TetraStereo/Combinatorics/GeoClassFull.lean
+bounded Lean build: [50/863] cached TetraStereo/Combinatorics/GeoClassPencils.lean
+bounded Lean build: [51/863] cached TetraStereo/Combinatorics/GeoClassThree.lean
+bounded Lean build: [52/863] cached TetraStereo/Combinatorics/GeoPlaneCone.lean
+bounded Lean build: [53/863] cached TetraStereo/Combinatorics/GeoPlaneMiddle.lean
+bounded Lean build: [54/863] cached TetraStereo/Combinatorics/GeoPlaneSlice.lean
+bounded Lean build: [55/863] cached TetraStereo/Combinatorics/GeoPlaneFrame.lean
+bounded Lean build: [56/863] cached TetraStereo/Combinatorics/GeoPlaneAxes.lean
+bounded Lean build: [57/863] cached TetraStereo/Combinatorics/GeoPlane.lean
+bounded Lean build: [58/863] cached TetraStereo/Combinatorics/WideFibers.lean
+bounded Lean build: [59/863] cached TetraStereo/Combinatorics/GeoPlaneBase.lean
+bounded Lean build: [60/863] cached TetraStereo/Combinatorics/GeoPlaneSmall.lean
+bounded Lean build: [61/863] cached TetraStereo/Combinatorics/GeoPlaneSmallTwo.lean
+bounded Lean build: [62/863] cached TetraStereo/Combinatorics/WideDrops.lean
+bounded Lean build: [63/863] cached TetraStereo/Combinatorics/WideLocal.lean
+bounded Lean build: [64/863] cached TetraStereo/Combinatorics/WideGain.lean
+bounded Lean build: [65/863] cached TetraStereo/Combinatorics/WideMedian.lean
+bounded Lean build: [66/863] cached TetraStereo/Combinatorics/WideSecond.lean
+bounded Lean build: [67/863] cached TetraStereo/Combinatorics/GeoClassCover.lean
+bounded Lean build: [68/863] cached TetraStereo/Combinatorics/GeoClassPlus.lean
+bounded Lean build: [69/863] cached TetraStereo/Combinatorics/GeoClassFew.lean
+bounded Lean build: [70/863] cached TetraStereo/Combinatorics/GeoClassSimplex.lean
+bounded Lean build: [71/863] cached TetraStereo/Combinatorics/WideObstructions.lean
+bounded Lean build: [72/863] cached TetraStereo/Combinatorics/WideEdges.lean
+bounded Lean build: [73/863] cached TetraStereo/Combinatorics/GeoPlaneNine.lean
+bounded Lean build: [74/863] cached TetraStereo/Combinatorics/GeoPlaneBands.lean
+bounded Lean build: [75/863] cached TetraStereo/Combinatorics/GeoPlaneException.lean
+bounded Lean build: [76/863] cached TetraStereo/Combinatorics/GeoRestrict.lean
+bounded Lean build: [77/863] cached TetraStereo/Combinatorics/GeoClassPlaneData.lean
+bounded Lean build: [78/863] cached TetraStereo/Combinatorics/GeoClassPlanes.lean
+bounded Lean build: [79/863] cached TetraStereo/Combinatorics/GeoPlaneSites.lean
+bounded Lean build: [80/863] cached TetraStereo/Combinatorics/GeoPlaneWeights.lean
+bounded Lean build: [81/863] cached TetraStereo/Combinatorics/GeoPlaneHeavy.lean
+bounded Lean build: [82/863] cached TetraStereo/Combinatorics/WideTriangle.lean
+bounded Lean build: [83/863] cached TetraStereo/Combinatorics/ThroughFour.lean
+bounded Lean build: [84/863] cached TetraStereo/Combinatorics/WideFailure.lean
+bounded Lean build: [85/863] cached TetraStereo/Combinatorics/GeoRestrictCap.lean
+bounded Lean build: [86/863] cached TetraStereo/Combinatorics/GeoRestrictLift.lean
+bounded Lean build: [87/863] cached TetraStereo/Combinatorics/WideException.lean
+bounded Lean build: [88/863] cached TetraStereo/Combinatorics/WidePin.lean
+bounded Lean build: [89/863] cached TetraStereo/Combinatorics/GeoFaceCore.lean
+bounded Lean build: [90/863] cached TetraStereo/Combinatorics/GeoFaceSmall.lean
+bounded Lean build: [91/863] cached TetraStereo/Combinatorics/GeoFaceData.lean
+bounded Lean build: [92/863] cached TetraStereo/Combinatorics/GeoFaceFast.lean
+bounded Lean build: [93/863] cached TetraStereo/Combinatorics/GeoFaceCheck.lean
+bounded Lean build: [94/863] cached TetraStereo/Combinatorics/GeoFaceCheck10.lean
+bounded Lean build: [95/863] cached TetraStereo/Combinatorics/GeoFaceCheck27.lean
+bounded Lean build: [96/863] cached TetraStereo/Combinatorics/GeoFaceCheck44.lean
+bounded Lean build: [97/863] cached TetraStereo/Combinatorics/GeoFaceCheck61.lean
+bounded Lean build: [98/863] cached TetraStereo/Combinatorics/GeoFaceCheck78.lean
+bounded Lean build: [99/863] cached TetraStereo/Combinatorics/GeoFaceLocal.lean
+bounded Lean build: [100/863] cached TetraStereo/Combinatorics/GeoFaceExtension.lean
+bounded Lean build: [101/863] cached TetraStereo/Combinatorics/GeoFace.lean
+bounded Lean build: [102/863] cached TetraStereo/Combinatorics/GeoFaceRows.lean
+bounded Lean build: [103/863] cached TetraStereo/Combinatorics/GeoFaceInput.lean
+bounded Lean build: [104/863] cached TetraStereo/Combinatorics/GeoFaceLift.lean
+bounded Lean build: [105/863] cached TetraStereo/Combinatorics/GeoFaceChart.lean
+bounded Lean build: [106/863] cached TetraStereo/Combinatorics/GeoFaceBound.lean
+bounded Lean build: [107/863] cached TetraStereo/Combinatorics/WideTetra.lean
+bounded Lean build: [108/863] cached TetraStereo/Combinatorics/FiveFrontier.lean
+bounded Lean build: [109/863] cached TetraStereo/Combinatorics/GeoChildren.lean
+bounded Lean build: [110/863] cached TetraStereo/Combinatorics/GeoBranch.lean
+bounded Lean build: [111/863] cached TetraStereo/Combinatorics/GeoFlagDefs.lean
+bounded Lean build: [112/863] cached TetraStereo/Combinatorics/GeoCommonFrame.lean
+bounded Lean build: [113/863] cached TetraStereo/Combinatorics/GeoCorner.lean
+bounded Lean build: [114/863] cached TetraStereo/Combinatorics/GeoCommon.lean
+bounded Lean build: [115/863] cached TetraStereo/Combinatorics/GeoFlagAxes.lean
+bounded Lean build: [116/863] cached TetraStereo/Combinatorics/GeoFlagCut.lean
+bounded Lean build: [117/863] cached TetraStereo/Combinatorics/GeoFlagIncidence.lean
+bounded Lean build: [118/863] cached TetraStereo/Combinatorics/GeoFlagData.lean
+bounded Lean build: [119/863] cached TetraStereo/Combinatorics/GeoFlag.lean
+bounded Lean build: [120/863] cached TetraStereo/Combinatorics/GeoPlaneOrient.lean
+bounded Lean build: [121/863] cached TetraStereo/Combinatorics/FivePlanar.lean
+bounded Lean build: [122/863] cached TetraStereo/Combinatorics/GeoFaceGap.lean
+bounded Lean build: [123/863] cached TetraStereo/Combinatorics/GeoLineNine.lean
+bounded Lean build: [124/863] cached TetraStereo/Combinatorics/GeoThreeCap.lean
+bounded Lean build: [125/863] cached TetraStereo/Combinatorics/GeoThreeSolid.lean
+bounded Lean build: [126/863] cached TetraStereo/Combinatorics/GeoTenLink.lean
+bounded Lean build: [127/863] cached TetraStereo/Combinatorics/GeoTenMasks.lean
+bounded Lean build: [128/863] cached TetraStereo/Combinatorics/GeoTenSearchCore.lean
+bounded Lean build: [129/863] cached TetraStereo/Combinatorics/GeoTenSearch.lean
+bounded Lean build: [130/863] cached TetraStereo/Combinatorics/GeoTenSearchA.lean
+bounded Lean build: [131/863] cached TetraStereo/Combinatorics/GeoTenSearchB.lean
+bounded Lean build: [132/863] cached TetraStereo/Combinatorics/GeoTenSearchC.lean
+bounded Lean build: [133/863] cached TetraStereo/Combinatorics/GeoTenSearchD.lean
+bounded Lean build: [134/863] cached TetraStereo/Combinatorics/GeoTenSearchAll.lean
+bounded Lean build: [135/863] cached TetraStereo/Combinatorics/GeoTenWitnessCheck.lean
+bounded Lean build: [136/863] cached TetraStereo/Combinatorics/GeoTenWitnessA.lean
+bounded Lean build: [137/863] cached TetraStereo/Combinatorics/GeoTenWitnessB.lean
+bounded Lean build: [138/863] cached TetraStereo/Combinatorics/GeoTenWitnessC.lean
+bounded Lean build: [139/863] cached TetraStereo/Combinatorics/GeoTenWitness.lean
+bounded Lean build: [140/863] cached TetraStereo/Combinatorics/GeoTenModels.lean
+bounded Lean build: [141/863] cached TetraStereo/Combinatorics/GeoSolid.lean
+bounded Lean build: [142/863] cached TetraStereo/Combinatorics/GeoTenNinesCore.lean
+bounded Lean build: [143/863] cached TetraStereo/Combinatorics/GeoTenNinesA.lean
+bounded Lean build: [144/863] cached TetraStereo/Combinatorics/GeoTenNinesB.lean
+bounded Lean build: [145/863] cached TetraStereo/Combinatorics/GeoTenNinesC.lean
+bounded Lean build: [146/863] cached TetraStereo/Combinatorics/GeoTenNinesD.lean
+bounded Lean build: [147/863] cached TetraStereo/Combinatorics/GeoTenNinesE.lean
+bounded Lean build: [148/863] cached TetraStereo/Combinatorics/GeoTenNines.lean
+bounded Lean build: [149/863] cached TetraStereo/Combinatorics/GeoTenTransport.lean
+bounded Lean build: [150/863] cached TetraStereo/Combinatorics/GeoThreeNinePlaneCounts.lean
+bounded Lean build: [151/863] cached TetraStereo/Combinatorics/GeoThreeNinePlaneSide.lean
+bounded Lean build: [152/863] cached TetraStereo/Combinatorics/GeoThreeNinePlaneSums.lean
+bounded Lean build: [153/863] cached TetraStereo/Combinatorics/GeoThreeNinePlane.lean
+bounded Lean build: [154/863] cached TetraStereo/Combinatorics/GeoNineRows.lean
+bounded Lean build: [155/863] cached TetraStereo/Combinatorics/GeoFlatCover.lean
+bounded Lean build: [156/863] cached TetraStereo/Combinatorics/GeoCovers.lean
+bounded Lean build: [157/863] cached TetraStereo/Combinatorics/GeoTetraFit.lean
+bounded Lean build: [158/863] cached TetraStereo/Combinatorics/FiveCharts.lean
+bounded Lean build: [159/863] cached TetraStereo/Combinatorics/GeoLineCap.lean
+bounded Lean build: [160/863] cached TetraStereo/Combinatorics/GeoDouble.lean
+bounded Lean build: [161/863] cached TetraStereo/Combinatorics/GeoPyramid.lean
+bounded Lean build: [162/863] cached TetraStereo/Combinatorics/FiveSpatial.lean
+bounded Lean build: [163/863] cached TetraStereo/Combinatorics/GeoActualBits.lean
+bounded Lean build: [164/863] cached TetraStereo/Combinatorics/GeoActualFast.lean
+bounded Lean build: [165/863] cached TetraStereo/Combinatorics/GeoActualData.lean
+bounded Lean build: [166/863] cached TetraStereo/Combinatorics/GeoActualBatch0.lean
+bounded Lean build: [167/863] cached TetraStereo/Combinatorics/GeoActualBatch160.lean
+bounded Lean build: [168/863] cached TetraStereo/Combinatorics/GeoActualBatch240.lean
+bounded Lean build: [169/863] cached TetraStereo/Combinatorics/GeoActualBatch320.lean
+bounded Lean build: [170/863] cached TetraStereo/Combinatorics/GeoActualBatch400.lean
+bounded Lean build: [171/863] cached TetraStereo/Combinatorics/GeoActualBatch80.lean
+bounded Lean build: [172/863] cached TetraStereo/Combinatorics/GeoActualAll.lean
+bounded Lean build: [173/863] cached TetraStereo/Combinatorics/GeoActualCatalog.lean
+bounded Lean build: [174/863] cached TetraStereo/Combinatorics/GeoActualLocal.lean
+bounded Lean build: [175/863] cached TetraStereo/Combinatorics/GeoActualLarge.lean
+bounded Lean build: [176/863] cached TetraStereo/Combinatorics/GeoActualColumn.lean
+bounded Lean build: [177/863] cached TetraStereo/Combinatorics/GeoActualBound.lean
+bounded Lean build: [178/863] cached TetraStereo/Combinatorics/GeoActualFit.lean
+bounded Lean build: [179/863] cached TetraStereo/Combinatorics/GeoApexCentre.lean
+bounded Lean build: [180/863] cached TetraStereo/Combinatorics/GeoApexSides.lean
+bounded Lean build: [181/863] cached TetraStereo/Combinatorics/GeoApexCover.lean
+bounded Lean build: [182/863] cached TetraStereo/Combinatorics/GeoProjectCovers.lean
+bounded Lean build: [183/863] cached TetraStereo/Combinatorics/GeoProjectFourCases.lean
+bounded Lean build: [184/863] cached TetraStereo/Combinatorics/GeoProjectRank.lean
+bounded Lean build: [185/863] cached TetraStereo/Combinatorics/GeoApexBottom.lean
+bounded Lean build: [186/863] cached TetraStereo/Combinatorics/GeoApex.lean
+bounded Lean build: [187/863] cached TetraStereo/Combinatorics/GeoSmallFace.lean
+bounded Lean build: [188/863] cached TetraStereo/Combinatorics/GeoSmallWeights.lean
+bounded Lean build: [189/863] cached TetraStereo/Combinatorics/GeoSmallIncidence.lean
+bounded Lean build: [190/863] cached TetraStereo/Combinatorics/GeoSmallTetra.lean
+bounded Lean build: [191/863] cached TetraStereo/Combinatorics/GeoProjectFour.lean
+bounded Lean build: [192/863] cached TetraStereo/Combinatorics/GeoProjectChild.lean
+bounded Lean build: [193/863] cached TetraStereo/Combinatorics/GeoProjectCounts.lean
+bounded Lean build: [194/863] cached TetraStereo/Combinatorics/GeoProjectSide.lean
+bounded Lean build: [195/863] cached TetraStereo/Combinatorics/GeoProjected.lean
+bounded Lean build: [196/863] cached TetraStereo/Combinatorics/FiveTetra.lean
+bounded Lean build: [197/863] cached TetraStereo/Combinatorics/GeoActualPlane.lean
+bounded Lean build: [198/863] cached TetraStereo/Combinatorics/GeoProjectLarge.lean
+bounded Lean build: [199/863] cached TetraStereo/Combinatorics/GeoActualGain.lean
+bounded Lean build: [200/863] cached TetraStereo/Combinatorics/GeoActualTriangle.lean
+bounded Lean build: [201/863] cached TetraStereo/Combinatorics/GeoActualLift.lean
+bounded Lean build: [202/863] cached TetraStereo/Combinatorics/GeoActualSite.lean
+bounded Lean build: [203/863] cached TetraStereo/Combinatorics/GeoActualProjection.lean
+bounded Lean build: [204/863] cached TetraStereo/Combinatorics/GeoActualShadow.lean
+bounded Lean build: [205/863] cached TetraStereo/Combinatorics/GeoReducedMask.lean
+bounded Lean build: [206/863] cached TetraStereo/Combinatorics/GeoPairMask.lean
+bounded Lean build: [207/863] cached TetraStereo/Combinatorics/GeoPairCheck.lean
+bounded Lean build: [208/863] cached TetraStereo/Combinatorics/GeoPairRow1004.lean
+bounded Lean build: [209/863] cached TetraStereo/Combinatorics/GeoPairRow1008.lean
+bounded Lean build: [210/863] cached TetraStereo/Combinatorics/GeoPairRow127.lean
+bounded Lean build: [211/863] cached TetraStereo/Combinatorics/GeoPairRow183.lean
+bounded Lean build: [212/863] cached TetraStereo/Combinatorics/GeoPairRow194.lean
+bounded Lean build: [213/863] cached TetraStereo/Combinatorics/GeoPairRow276.lean
+bounded Lean build: [214/863] cached TetraStereo/Combinatorics/GeoPairRow366.lean
+bounded Lean build: [215/863] cached TetraStereo/Combinatorics/GeoPairRow399.lean
+bounded Lean build: [216/863] cached TetraStereo/Combinatorics/GeoPairRow527.lean
+bounded Lean build: [217/863] cached TetraStereo/Combinatorics/GeoPairRow665.lean
+bounded Lean build: [218/863] cached TetraStereo/Combinatorics/GeoPairRow725.lean
+bounded Lean build: [219/863] cached TetraStereo/Combinatorics/GeoPairRow841.lean
+bounded Lean build: [220/863] cached TetraStereo/Combinatorics/GeoPairRow858.lean
+bounded Lean build: [221/863] cached TetraStereo/Combinatorics/GeoPairRow947.lean
+bounded Lean build: [222/863] cached TetraStereo/Combinatorics/GeoPairAll.lean
+bounded Lean build: [223/863] cached TetraStereo/Combinatorics/GeoPairCoords.lean
+bounded Lean build: [224/863] cached TetraStereo/Combinatorics/GeoReduced.lean
+bounded Lean build: [225/863] cached TetraStereo/Combinatorics/GeoReducedCert.lean
+bounded Lean build: [226/863] cached TetraStereo/Combinatorics/GeoReducedBalance.lean
+bounded Lean build: [227/863] cached TetraStereo/Combinatorics/GeoReducedWeights.lean
+bounded Lean build: [228/863] cached TetraStereo/Combinatorics/GeoReducedRational.lean
+bounded Lean build: [229/863] cached TetraStereo/Combinatorics/GeoReducedFacets.lean
+bounded Lean build: [230/863] cached TetraStereo/Combinatorics/GeoReducedGlue.lean
+bounded Lean build: [231/863] cached TetraStereo/Combinatorics/GeoReducedGood.lean
+bounded Lean build: [232/863] cached TetraStereo/Combinatorics/GeoPairEdge.lean
+bounded Lean build: [233/863] cached TetraStereo/Combinatorics/GeoMidSlice.lean
+bounded Lean build: [234/863] cached TetraStereo/Combinatorics/GeoMid.lean
+bounded Lean build: [235/863] cached TetraStereo/Combinatorics/GeoSliceTrianglePlane.lean
+bounded Lean build: [236/863] cached TetraStereo/Combinatorics/GeoSliceShape.lean
+bounded Lean build: [237/863] cached TetraStereo/Combinatorics/GeoSliceNormTri.lean
+bounded Lean build: [238/863] cached TetraStereo/Combinatorics/GeoSliceNorm.lean
+bounded Lean build: [239/863] cached TetraStereo/Combinatorics/GeoSliceMove.lean
+bounded Lean build: [240/863] cached TetraStereo/Combinatorics/GeoSliceCheck.lean
+bounded Lean build: [241/863] cached TetraStereo/Combinatorics/GeoSliceBatch0.lean
+bounded Lean build: [242/863] cached TetraStereo/Combinatorics/GeoSliceBatch12.lean
+bounded Lean build: [243/863] cached TetraStereo/Combinatorics/GeoSliceBatch16.lean
+bounded Lean build: [244/863] cached TetraStereo/Combinatorics/GeoSliceBatch20.lean
+bounded Lean build: [245/863] cached TetraStereo/Combinatorics/GeoSliceBatch24.lean
+bounded Lean build: [246/863] cached TetraStereo/Combinatorics/GeoSliceBatch28.lean
+bounded Lean build: [247/863] cached TetraStereo/Combinatorics/GeoSliceBatch32.lean
+bounded Lean build: [248/863] cached TetraStereo/Combinatorics/GeoSliceBatch36.lean
+bounded Lean build: [249/863] cached TetraStereo/Combinatorics/GeoSliceBatch4.lean
+bounded Lean build: [250/863] cached TetraStereo/Combinatorics/GeoSliceBatch40.lean
+bounded Lean build: [251/863] cached TetraStereo/Combinatorics/GeoSliceBatch44.lean
+bounded Lean build: [252/863] cached TetraStereo/Combinatorics/GeoSliceBatch48.lean
+bounded Lean build: [253/863] cached TetraStereo/Combinatorics/GeoSliceBatch52.lean
+bounded Lean build: [254/863] cached TetraStereo/Combinatorics/GeoSliceBatch56.lean
+bounded Lean build: [255/863] cached TetraStereo/Combinatorics/GeoSliceBatch60.lean
+bounded Lean build: [256/863] cached TetraStereo/Combinatorics/GeoSliceBatch64.lean
+bounded Lean build: [257/863] cached TetraStereo/Combinatorics/GeoSliceBatch68.lean
+bounded Lean build: [258/863] cached TetraStereo/Combinatorics/GeoSliceBatch72.lean
+bounded Lean build: [259/863] cached TetraStereo/Combinatorics/GeoSliceBatch76.lean
+bounded Lean build: [260/863] cached TetraStereo/Combinatorics/GeoSliceBatch8.lean
+bounded Lean build: [261/863] cached TetraStereo/Combinatorics/GeoSliceSweep.lean
+bounded Lean build: [262/863] cached TetraStereo/Combinatorics/GeoSliceTriangleChart.lean
+bounded Lean build: [263/863] cached TetraStereo/Combinatorics/GeoSliceTriangle.lean
+bounded Lean build: [264/863] cached TetraStereo/Combinatorics/GeoSliceWidth.lean
+bounded Lean build: [265/863] cached TetraStereo/Combinatorics/GeoTall.lean
+bounded Lean build: [266/863] cached TetraStereo/Combinatorics/GeoTallMove.lean
+bounded Lean build: [267/863] cached TetraStereo/Combinatorics/GeoSliceReduction.lean
+bounded Lean build: [268/863] cached TetraStereo/Combinatorics/FiveReduction.lean
+bounded Lean build: [269/863] cached TetraStereo/Combinatorics/GeoActualFilterCount.lean
+bounded Lean build: [270/863] cached TetraStereo/Combinatorics/GeoActualCubeCount.lean
+bounded Lean build: [271/863] cached TetraStereo/Combinatorics/GeoActualCubeSites.lean
+bounded Lean build: [272/863] cached TetraStereo/Combinatorics/GeoActualCubeAxis.lean
+bounded Lean build: [273/863] cached TetraStereo/Combinatorics/GeoActualFilterData.lean
+bounded Lean build: [274/863] cached TetraStereo/Combinatorics/GeoActualFilter.lean
+bounded Lean build: [275/863] cached TetraStereo/Combinatorics/GeoActualFilterArithmetic.lean
+bounded Lean build: [276/863] cached TetraStereo/Combinatorics/GeoActualFilterMoments.lean
+bounded Lean build: [277/863] cached TetraStereo/Combinatorics/GeoActualFilterReduced.lean
+bounded Lean build: [278/863] cached TetraStereo/Combinatorics/GeoActualFinal.lean
+bounded Lean build: [279/863] cached TetraStereo/Combinatorics/GeoBoxSites.lean
+bounded Lean build: [280/863] cached TetraStereo/Combinatorics/GeoHalfAxesMin.lean
+bounded Lean build: [281/863] cached TetraStereo/Combinatorics/GeoHalfAxesMove.lean
+bounded Lean build: [282/863] cached TetraStereo/Combinatorics/GeoHalfAxesStack.lean
+bounded Lean build: [283/863] cached TetraStereo/Combinatorics/GeoHalfAxes.lean
+bounded Lean build: [284/863] cached TetraStereo/Combinatorics/GeoHalfBound.lean
+bounded Lean build: [285/863] cached TetraStereo/Combinatorics/GeoHalfTree.lean
+bounded Lean build: [286/863] cached TetraStereo/Combinatorics/GeoHalfBox.lean
+bounded Lean build: [287/863] cached TetraStereo/Combinatorics/GeoHalfGrid003.lean
+bounded Lean build: [288/863] cached TetraStereo/Combinatorics/GeoHalfGrid004.lean
+bounded Lean build: [289/863] cached TetraStereo/Combinatorics/GeoHalfGrid012.lean
+bounded Lean build: [290/863] cached TetraStereo/Combinatorics/GeoHalfGrid013.lean
+bounded Lean build: [291/863] cached TetraStereo/Combinatorics/GeoHalfGrid014.lean
+bounded Lean build: [292/863] cached TetraStereo/Combinatorics/GeoHalfGrid103.lean
+bounded Lean build: [293/863] cached TetraStereo/Combinatorics/GeoHalfGrid104.lean
+bounded Lean build: [294/863] cached TetraStereo/Combinatorics/GeoHalfGrid112.lean
+bounded Lean build: [295/863] cached TetraStereo/Combinatorics/GeoHalfGrid113.lean
+bounded Lean build: [296/863] cached TetraStereo/Combinatorics/GeoHalfGrid114.lean
+bounded Lean build: [297/863] cached TetraStereo/Combinatorics/GeoHalfGrid.lean
+bounded Lean build: [298/863] cached TetraStereo/Combinatorics/GeoHalfHighCert.lean
+bounded Lean build: [299/863] cached TetraStereo/Combinatorics/GeoHalfHighTable.lean
+bounded Lean build: [300/863] cached TetraStereo/Combinatorics/GeoHalfLine.lean
+bounded Lean build: [301/863] cached TetraStereo/Combinatorics/GeoHalfHigh.lean
+bounded Lean build: [302/863] cached TetraStereo/Combinatorics/GeoHalfPlane.lean
+bounded Lean build: [303/863] cached TetraStereo/Combinatorics/GeoColumnPlane.lean
+bounded Lean build: [304/863] cached TetraStereo/Combinatorics/GeoColumnDet.lean
+bounded Lean build: [305/863] cached TetraStereo/Combinatorics/GeoColumn.lean
+bounded Lean build: [306/863] cached TetraStereo/Combinatorics/GeoColumnGap.lean
+bounded Lean build: [307/863] cached TetraStereo/Combinatorics/GeoConeSmall.lean
+bounded Lean build: [308/863] cached TetraStereo/Combinatorics/GeoConeMix.lean
+bounded Lean build: [309/863] cached TetraStereo/Combinatorics/GeoColumnBox.lean
+bounded Lean build: [310/863] cached TetraStereo/Combinatorics/GeoColumnSize.lean
+bounded Lean build: [311/863] cached TetraStereo/Combinatorics/GeoFinite.lean
+bounded Lean build: [312/863] cached TetraStereo/Combinatorics/FiveFinite.lean
+bounded Lean build: [313/863] cached TetraStereo/Combinatorics/GeoTinyArea.lean
+bounded Lean build: [314/863] cached TetraStereo/Combinatorics/GeoTinyGapMix.lean
+bounded Lean build: [315/863] cached TetraStereo/Combinatorics/GeoTinyGap.lean
+bounded Lean build: [316/863] cached TetraStereo/Combinatorics/GeoTinySlope.lean
+bounded Lean build: [317/863] cached TetraStereo/Combinatorics/GeoTinyHeight.lean
+bounded Lean build: [318/863] cached TetraStereo/Combinatorics/GeoTinyMaskCheck.lean
+bounded Lean build: [319/863] cached TetraStereo/Combinatorics/GeoTinyMask.lean
+bounded Lean build: [320/863] cached TetraStereo/Combinatorics/GeoTinyDomain.lean
+bounded Lean build: [321/863] cached TetraStereo/Combinatorics/FiveShort.lean
+bounded Lean build: [322/863] cached TetraStereo/Combinatorics/GeoPointGap.lean
+bounded Lean build: [323/863] cached TetraStereo/Combinatorics/GeoPointMaskCheck.lean
+bounded Lean build: [324/863] cached TetraStereo/Combinatorics/GeoPointMask.lean
+bounded Lean build: [325/863] cached TetraStereo/Combinatorics/GeoPointDomain.lean
+bounded Lean build: [326/863] cached TetraStereo/Combinatorics/FivePoints.lean
+bounded Lean build: [327/863] cached TetraStereo/Combinatorics/FiveRange.lean
+bounded Lean build: [328/863] cached TetraStereo/Combinatorics/SpatBand.lean
+bounded Lean build: [329/863] cached TetraStereo/Combinatorics/SpatCharts.lean
+bounded Lean build: [330/863] cached TetraStereo/Combinatorics/SpatLayouts.lean
+bounded Lean build: [331/863] cached TetraStereo/Combinatorics/GridWalls.lean
+bounded Lean build: [332/863] cached TetraStereo/Combinatorics/GridMix.lean
+bounded Lean build: [333/863] cached TetraStereo/Combinatorics/GridReject.lean
+bounded Lean build: [334/863] cached TetraStereo/Combinatorics/GridRules.lean
+bounded Lean build: [335/863] cached TetraStereo/Combinatorics/GridTree.lean
+bounded Lean build: [336/863] cached TetraStereo/Combinatorics/GridExtra.lean
+bounded Lean build: [337/863] cached TetraStereo/Combinatorics/GridSet0.lean
+bounded Lean build: [338/863] cached TetraStereo/Combinatorics/GridSet1M.lean
+bounded Lean build: [339/863] cached TetraStereo/Combinatorics/GridSet1P.lean
+bounded Lean build: [340/863] cached TetraStereo/Combinatorics/GridSet1Z.lean
+bounded Lean build: [341/863] cached TetraStereo/Combinatorics/GridSet2MM.lean
+bounded Lean build: [342/863] cached TetraStereo/Combinatorics/GridSet2MP.lean
+bounded Lean build: [343/863] cached TetraStereo/Combinatorics/GridSet2MZ.lean
+bounded Lean build: [344/863] cached TetraStereo/Combinatorics/GridSet2PM.lean
+bounded Lean build: [345/863] cached TetraStereo/Combinatorics/GridSet2PP.lean
+bounded Lean build: [346/863] cached TetraStereo/Combinatorics/GridSet2PZ.lean
+bounded Lean build: [347/863] cached TetraStereo/Combinatorics/GridSet2ZM.lean
+bounded Lean build: [348/863] cached TetraStereo/Combinatorics/GridSet2ZP.lean
+bounded Lean build: [349/863] cached TetraStereo/Combinatorics/GridSet2ZZ.lean
+bounded Lean build: [350/863] cached TetraStereo/Combinatorics/GridSet3M.lean
+bounded Lean build: [351/863] cached TetraStereo/Combinatorics/GridSet3P.lean
+bounded Lean build: [352/863] cached TetraStereo/Combinatorics/GridSet3Z.lean
+bounded Lean build: [353/863] cached TetraStereo/Combinatorics/GridSet4MM.lean
+bounded Lean build: [354/863] cached TetraStereo/Combinatorics/GridSet4MP.lean
+bounded Lean build: [355/863] cached TetraStereo/Combinatorics/GridSet4MZ.lean
+bounded Lean build: [356/863] cached TetraStereo/Combinatorics/GridSet4PM.lean
+bounded Lean build: [357/863] cached TetraStereo/Combinatorics/GridSet4PP.lean
+bounded Lean build: [358/863] cached TetraStereo/Combinatorics/GridSet4PZ.lean
+bounded Lean build: [359/863] cached TetraStereo/Combinatorics/GridSet4ZM.lean
+bounded Lean build: [360/863] cached TetraStereo/Combinatorics/GridSet4ZP.lean
+bounded Lean build: [361/863] cached TetraStereo/Combinatorics/GridSet4ZZ.lean
+bounded Lean build: [362/863] cached TetraStereo/Combinatorics/SpatSurround.lean
+bounded Lean build: [363/863] cached TetraStereo/Combinatorics/SpatTree.lean
+bounded Lean build: [364/863] cached TetraStereo/Combinatorics/SpatSimplex.lean
+bounded Lean build: [365/863] cached TetraStereo/Combinatorics/SpatCase0.lean
+bounded Lean build: [366/863] cached TetraStereo/Combinatorics/SpatCase1.lean
+bounded Lean build: [367/863] cached TetraStereo/Combinatorics/SpatCase10.lean
+bounded Lean build: [368/863] cached TetraStereo/Combinatorics/SpatCase11.lean
+bounded Lean build: [369/863] cached TetraStereo/Combinatorics/SpatCase2.lean
+bounded Lean build: [370/863] cached TetraStereo/Combinatorics/SpatCase3.lean
+bounded Lean build: [371/863] cached TetraStereo/Combinatorics/SpatCase4.lean
+bounded Lean build: [372/863] cached TetraStereo/Combinatorics/SpatCase5.lean
+bounded Lean build: [373/863] cached TetraStereo/Combinatorics/SpatCase6.lean
+bounded Lean build: [374/863] cached TetraStereo/Combinatorics/SpatCase7.lean
+bounded Lean build: [375/863] cached TetraStereo/Combinatorics/SpatCase8.lean
+bounded Lean build: [376/863] cached TetraStereo/Combinatorics/SpatCase9.lean
+bounded Lean build: [377/863] cached TetraStereo/Combinatorics/SpatCorner.lean
+bounded Lean build: [378/863] cached TetraStereo/Combinatorics/SpatTriangle.lean
+bounded Lean build: [379/863] cached TetraStereo/Combinatorics/SpatDispatchCheck.lean
+bounded Lean build: [380/863] cached TetraStereo/Combinatorics/SpatPlanar0.lean
+bounded Lean build: [381/863] cached TetraStereo/Combinatorics/SpatPlanar1.lean
+bounded Lean build: [382/863] cached TetraStereo/Combinatorics/SpatPlanar2.lean
+bounded Lean build: [383/863] cached TetraStereo/Combinatorics/SpatPlanar3.lean
+bounded Lean build: [384/863] cached TetraStereo/Combinatorics/SpatDispatch.lean
+bounded Lean build: [385/863] cached TetraStereo/Combinatorics/GridSolid.lean
+bounded Lean build: [386/863] cached TetraStereo/Combinatorics/FiveGrid.lean
+bounded Lean build: [387/863] cached TetraStereo/Combinatorics/ShortRational.lean
+bounded Lean build: [388/863] cached TetraStereo/Combinatorics/ShortExtend.lean
+bounded Lean build: [389/863] cached TetraStereo/Combinatorics/ShortChord.lean
+bounded Lean build: [390/863] cached TetraStereo/Combinatorics/ShortPhase.lean
+bounded Lean build: [391/863] cached TetraStereo/Combinatorics/ShortRows.lean
+bounded Lean build: [392/863] cached TetraStereo/Combinatorics/ShortWeights.lean
+bounded Lean build: [393/863] cached TetraStereo/Combinatorics/ShortSource.lean
+bounded Lean build: [394/863] cached TetraStereo/Combinatorics/ShortTarget.lean
+bounded Lean build: [395/863] cached TetraStereo/Combinatorics/ShortMass.lean
+bounded Lean build: [396/863] cached TetraStereo/Combinatorics/ShortDrop.lean
+bounded Lean build: [397/863] cached TetraStereo/Combinatorics/ShortParity.lean
+bounded Lean build: [398/863] cached TetraStereo/Combinatorics/ShortSupport.lean
+bounded Lean build: [399/863] cached TetraStereo/Combinatorics/ShortTree.lean
+bounded Lean build: [400/863] cached TetraStereo/Combinatorics/ShortReduction.lean
+bounded Lean build: [401/863] cached TetraStereo/Combinatorics/ShortHeight.lean
+bounded Lean build: [402/863] cached TetraStereo/Combinatorics/SmallPlane.lean
+bounded Lean build: [403/863] cached TetraStereo/Combinatorics/LatticePeak.lean
+bounded Lean build: [404/863] cached TetraStereo/Combinatorics/LatticeInsert.lean
+bounded Lean build: [405/863] cached TetraStereo/Combinatorics/LatticeBound.lean
+bounded Lean build: [406/863] cached TetraStereo/Combinatorics/TwoSite.lean
+bounded Lean build: [407/863] cached TetraStereo/Combinatorics/InteriorHull.lean
+bounded Lean build: [408/863] cached TetraStereo/Combinatorics/InteriorCoordinates.lean
+bounded Lean build: [409/863] cached TetraStereo/Combinatorics/LiftSectionTransfer.lean
+bounded Lean build: [410/863] cached TetraStereo/Combinatorics/RatioSpan.lean
+bounded Lean build: [411/863] cached TetraStereo/Combinatorics/InteriorReduce.lean
+bounded Lean build: [412/863] cached TetraStereo/Combinatorics/RatioSupport.lean
+bounded Lean build: [413/863] cached TetraStereo/Combinatorics/RatioAction.lean
+bounded Lean build: [414/863] cached TetraStereo/Combinatorics/RatioInvariant.lean
+bounded Lean build: [415/863] cached TetraStereo/Combinatorics/RatioFive.lean
+bounded Lean build: [416/863] cached TetraStereo/Combinatorics/InteriorAction.lean
+bounded Lean build: [417/863] cached TetraStereo/Combinatorics/InteriorGap.lean
+bounded Lean build: [418/863] cached TetraStereo/Combinatorics/InteriorCount.lean
+bounded Lean build: [419/863] cached TetraStereo/Combinatorics/InteriorExtreme.lean
+bounded Lean build: [420/863] cached TetraStereo/Combinatorics/RatioFourteenAffine.lean
+bounded Lean build: [421/863] cached TetraStereo/Combinatorics/ThreeLayerFrame.lean
+bounded Lean build: [422/863] cached TetraStereo/Combinatorics/ThreeLayer.lean
+bounded Lean build: [423/863] cached TetraStereo/Combinatorics/RatioFourteenFrame.lean
+bounded Lean build: [424/863] cached TetraStereo/Combinatorics/RatioFourteen.lean
+bounded Lean build: [425/863] cached TetraStereo/Combinatorics/InteriorFrame.lean
+bounded Lean build: [426/863] cached TetraStereo/Combinatorics/InteriorResult.lean
+bounded Lean build: [427/863] cached TetraStereo/Combinatorics/CubicLine.lean
+bounded Lean build: [428/863] cached TetraStereo/Combinatorics/TwoExposePeak.lean
+bounded Lean build: [429/863] cached TetraStereo/Combinatorics/TwoExpose.lean
+bounded Lean build: [430/863] cached TetraStereo/Combinatorics/ThreeNormal.lean
+bounded Lean build: [431/863] cached TetraStereo/Combinatorics/InteriorProject.lean
+bounded Lean build: [432/863] cached TetraStereo/Combinatorics/QuarticDim.lean
+bounded Lean build: [433/863] cached TetraStereo/Combinatorics/QuarticFlat.lean
+bounded Lean build: [434/863] cached TetraStereo/Combinatorics/QuarticPointPair.lean
+bounded Lean build: [435/863] cached TetraStereo/Combinatorics/QuarticPointAffine.lean
+bounded Lean build: [436/863] cached TetraStereo/Combinatorics/QuarticPoint.lean
+bounded Lean build: [437/863] cached TetraStereo/Combinatorics/QuarticTriple.lean
+bounded Lean build: [438/863] cached TetraStereo/Combinatorics/LiftSectionLine.lean
+bounded Lean build: [439/863] cached TetraStereo/Combinatorics/LiftSectionRead.lean
+bounded Lean build: [440/863] cached TetraStereo/Combinatorics/LiftSection.lean
+bounded Lean build: [441/863] cached TetraStereo/Combinatorics/TwoDropSpan.lean
+bounded Lean build: [442/863] cached TetraStereo/Combinatorics/ThreeReduction.lean
+bounded Lean build: [443/863] cached TetraStereo/Combinatorics/ThreeCode.lean
+bounded Lean build: [444/863] cached TetraStereo/Combinatorics/ThreeLayerCap.lean
+bounded Lean build: [445/863] cached TetraStereo/Combinatorics/ThreePlane.lean
+bounded Lean build: [446/863] cached TetraStereo/Combinatorics/ThreeCover.lean
+bounded Lean build: [447/863] cached TetraStereo/Combinatorics/ThreeSafe.lean
+bounded Lean build: [448/863] cached TetraStereo/Combinatorics/ThreeBound.lean
+bounded Lean build: [449/863] cached TetraStereo/Combinatorics/ThreeLayerRank.lean
+bounded Lean build: [450/863] cached TetraStereo/Combinatorics/ThreeLayerPolynomial.lean
+bounded Lean build: [451/863] cached TetraStereo/Combinatorics/ThreeLayerSupport.lean
+bounded Lean build: [452/863] cached TetraStereo/Combinatorics/ThreeLayerTight.lean
+bounded Lean build: [453/863] cached TetraStereo/Combinatorics/ThreeResult.lean
+bounded Lean build: [454/863] cached TetraStereo/Combinatorics/ThreeDepend.lean
+bounded Lean build: [455/863] cached TetraStereo/Combinatorics/ThreeRestrict.lean
+bounded Lean build: [456/863] cached TetraStereo/Combinatorics/ThreePrivate.lean
+bounded Lean build: [457/863] cached TetraStereo/Combinatorics/LiftSectionPrime.lean
+bounded Lean build: [458/863] cached TetraStereo/Combinatorics/LiftSectionRational.lean
+bounded Lean build: [459/863] cached TetraStereo/Combinatorics/PairSites.lean
+bounded Lean build: [460/863] cached TetraStereo/Combinatorics/PairCut.lean
+bounded Lean build: [461/863] cached TetraStereo/Combinatorics/PairExpose.lean
+bounded Lean build: [462/863] cached TetraStereo/Combinatorics/PairMidpoint.lean
+bounded Lean build: [463/863] cached TetraStereo/Combinatorics/PairReduce.lean
+bounded Lean build: [464/863] cached TetraStereo/Combinatorics/PairProject.lean
+bounded Lean build: [465/863] cached TetraStereo/Combinatorics/LiftSectionClasses.lean
+bounded Lean build: [466/863] cached TetraStereo/Combinatorics/CubicContract.lean
+bounded Lean build: [467/863] cached TetraStereo/Combinatorics/CubicKernel.lean
+bounded Lean build: [468/863] cached TetraStereo/Combinatorics/CubicSpan.lean
+bounded Lean build: [469/863] cached TetraStereo/Combinatorics/CubicIndividual.lean
+bounded Lean build: [470/863] cached TetraStereo/Combinatorics/TwoExposeSite.lean
+bounded Lean build: [471/863] cached TetraStereo/Combinatorics/CubicThreeNormals.lean
+bounded Lean build: [472/863] cached TetraStereo/Combinatorics/CubicTags.lean
+bounded Lean build: [473/863] cached TetraStereo/Combinatorics/CubicThird.lean
+bounded Lean build: [474/863] cached TetraStereo/Combinatorics/CubicDouble.lean
+bounded Lean build: [475/863] cached TetraStereo/Combinatorics/PairBound.lean
+bounded Lean build: [476/863] cached TetraStereo/Combinatorics/PairReserve.lean
+bounded Lean build: [477/863] cached TetraStereo/Combinatorics/PairReserveSlots.lean
+bounded Lean build: [478/863] cached TetraStereo/Combinatorics/PairReserveCost.lean
+bounded Lean build: [479/863] cached TetraStereo/Combinatorics/CubicResult.lean
+bounded Lean build: [480/863] cached TetraStereo/Combinatorics/SlotDegree.lean
+bounded Lean build: [481/863] cached TetraStereo/Combinatorics/SlotFlatRank.lean
+bounded Lean build: [482/863] cached TetraStereo/Combinatorics/SlotFlat.lean
+bounded Lean build: [483/863] cached TetraStereo/Combinatorics/SlotContact.lean
+bounded Lean build: [484/863] cached TetraStereo/Combinatorics/CongruentMoves.lean
+bounded Lean build: [485/863] cached TetraStereo/Combinatorics/CongruentSquare.lean
+bounded Lean build: [486/863] cached TetraStereo/Combinatorics/CongruentStep.lean
+bounded Lean build: [487/863] cached TetraStereo/Combinatorics/CongruentContact.lean
+bounded Lean build: [488/863] TetraStereo/Combinatorics/CongruentResult.lean
+ℹ [1872/2118] Replayed TetraStereo.Combinatorics.MomentFive
+info: TetraStereo/Combinatorics/MomentFive.lean:179:0: 'Zakharov.MomentFive.lattice_bound_five' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [1878/2118] Replayed TetraStereo.Combinatorics.RatioInvariant
+info: TetraStereo/Combinatorics/RatioInvariant.lean:93:0: 'Zakharov.Ratio.Eval.spans_all' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [1879/2118] Replayed TetraStereo.Combinatorics.RatioFive
+info: TetraStereo/Combinatorics/RatioFive.lean:63:0: 'Zakharov.Ratio.Eval.no_midpoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/RatioFive.lean:64:0: 'Zakharov.Ratio.Eval.ratio_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2305/2603] Replayed TetraStereo.Combinatorics.ShortMinors
+info: TetraStereo/Combinatorics/ShortMinors.lean:148:0: 'Zakharov.ShortMinors.minor_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/ShortMinors.lean:149:0: 'Zakharov.ShortMinors.independent_mod' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/ShortMinors.lean:150:0: 'Zakharov.ShortMinors.saturated_mod' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2309/2603] Replayed TetraStereo.Combinatorics.ShortExtend
+info: TetraStereo/Combinatorics/ShortExtend.lean:115:0: 'Zakharov.ShortExtend.extend' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/ShortExtend.lean:116:0: 'Zakharov.ShortExtend.row_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2311/2603] Replayed TetraStereo.Combinatorics.ShortWeights
+info: TetraStereo/Combinatorics/ShortWeights.lean:230:0: 'Zakharov.ShortWeights.uniform' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2313/2603] Replayed TetraStereo.Combinatorics.ShortSource
+info: TetraStereo/Combinatorics/ShortSource.lean:106:0: 'Zakharov.Short.prime_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/ShortSource.lean:107:0: 'Zakharov.Short.rational_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2314/2603] Replayed TetraStereo.Combinatorics.ShortDrop
+info: TetraStereo/Combinatorics/ShortDrop.lean:129:0: 'Zakharov.ShortDrop.minor_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/ShortDrop.lean:130:0: 'Zakharov.ShortDrop.dependent_on' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2315/2603] Replayed TetraStereo.Combinatorics.ShortParity
+info: TetraStereo/Combinatorics/ShortParity.lean:140:0: 'Zakharov.ShortParity.bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2320/2603] Replayed TetraStereo.Combinatorics.ShortReduction
+info: TetraStereo/Combinatorics/ShortReduction.lean:99:0: 'Zakharov.Short.affine_reduce' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/ShortReduction.lean:100:0: 'Zakharov.Short.Tree.reduce_fit' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2321/2603] Replayed TetraStereo.Combinatorics.ShortHeight
+info: TetraStereo/Combinatorics/ShortHeight.lean:81:0: 'Zakharov.Short.good_axes' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/ShortHeight.lean:82:0: 'Zakharov.Short.height_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2672/2753] Replayed TetraStereo.Combinatorics.SmallPlane
+info: TetraStereo/Combinatorics/SmallPlane.lean:216:0: 'Zakharov.Last.small_root' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2675/2753] Replayed TetraStereo.Combinatorics.LatticeBound
+info: TetraStereo/Combinatorics/LatticeBound.lean:87:0: 'Zakharov.Lattice.interval' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2679/2753] Replayed TetraStereo.Combinatorics.LiftSectionTransfer
+info: TetraStereo/Combinatorics/LiftSectionTransfer.lean:69:0: 'Zakharov.Lattice.rationalColumn.specialize' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2680/2753] Replayed TetraStereo.Combinatorics.InteriorReduce
+info: TetraStereo/Combinatorics/InteriorReduce.lean:89:0: 'Zakharov.Lattice.interior_reduce' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2681/2753] Replayed TetraStereo.Combinatorics.InteriorAction
+info: TetraStereo/Combinatorics/InteriorAction.lean:85:0: 'Zakharov.Interior.Good.action' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2683/2753] Replayed TetraStereo.Combinatorics.InteriorCount
+info: TetraStereo/Combinatorics/InteriorCount.lean:62:0: 'Zakharov.Interior.Action.thirteen' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2684/2753] Replayed TetraStereo.Combinatorics.InteriorExtreme
+info: TetraStereo/Combinatorics/InteriorExtreme.lean:62:0: 'Zakharov.Interior.unit_extreme' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2685/2753] Replayed TetraStereo.Combinatorics.RatioFourteenAffine
+info: TetraStereo/Combinatorics/RatioFourteenAffine.lean:83:0: 'Zakharov.Ratio.Eval.affine_five' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2687/2753] Replayed TetraStereo.Combinatorics.ThreeLayer
+info: TetraStereo/Combinatorics/ThreeLayer.lean:98:0: 'Zakharov.Lattice.three_affine' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/ThreeLayer.lean:99:0: 'Zakharov.Lattice.three_quadratic_strong' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2688/2753] Replayed TetraStereo.Combinatorics.RatioFourteenFrame
+info: TetraStereo/Combinatorics/RatioFourteenFrame.lean:68:0: 'Zakharov.Ratio.Eval.affine_cap' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2689/2753] Replayed TetraStereo.Combinatorics.RatioFourteen
+info: TetraStereo/Combinatorics/RatioFourteen.lean:82:0: 'Zakharov.Ratio.Eval.fourteen' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2690/2753] Replayed TetraStereo.Combinatorics.InteriorFrame
+info: TetraStereo/Combinatorics/InteriorFrame.lean:56:0: 'Zakharov.Interior.real_frame' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2691/2753] Replayed TetraStereo.Combinatorics.InteriorResult
+info: TetraStereo/Combinatorics/InteriorResult.lean:48:0: 'Zakharov.Lattice.cubic_separation' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2692/2753] Replayed TetraStereo.Combinatorics.CubicLine
+info: TetraStereo/Combinatorics/CubicLine.lean:77:0: 'Zakharov.Lattice.CubicRel.line' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2694/2753] Replayed TetraStereo.Combinatorics.TwoExpose
+info: TetraStereo/Combinatorics/TwoExpose.lean:110:0: 'Zakharov.Lattice.expose' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2695/2753] Replayed TetraStereo.Combinatorics.ThreeNormal
+info: TetraStereo/Combinatorics/ThreeNormal.lean:39:0: 'Zakharov.Lattice.three_normal' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2696/2753] Replayed TetraStereo.Combinatorics.InteriorProject
+info: TetraStereo/Combinatorics/InteriorProject.lean:82:0: 'Zakharov.Lattice.interior_project' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2698/2753] Replayed TetraStereo.Combinatorics.QuarticFlat
+info: TetraStereo/Combinatorics/QuarticFlat.lean:115:0: 'Zakharov.Lattice.quartic_flat' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2702/2753] Replayed TetraStereo.Combinatorics.QuarticTriple
+info: TetraStereo/Combinatorics/QuarticTriple.lean:83:0: 'Zakharov.Lattice.quartic_triple' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2703/2753] Replayed TetraStereo.Combinatorics.LiftSectionLine
+info: TetraStereo/Combinatorics/LiftSectionLine.lean:83:0: 'Zakharov.Lattice.quartic_two_marks' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2705/2753] Replayed TetraStereo.Combinatorics.LiftSection
+info: TetraStereo/Combinatorics/LiftSection.lean:57:0: 'Zakharov.Lattice.simultaneous_section' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2708/2753] Replayed TetraStereo.Combinatorics.ThreeLayerCap
+info: TetraStereo/Combinatorics/ThreeLayerCap.lean:95:0: 'Zakharov.Lattice.layer_cap_35' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/ThreeLayerCap.lean:96:0: 'Zakharov.Lattice.three_affine_cap' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/ThreeLayerCap.lean:97:0: 'Zakharov.Lattice.three_quadratic_cap' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2711/2753] Replayed TetraStereo.Combinatorics.ThreeBound
+info: TetraStereo/Combinatorics/ThreeBound.lean:71:0: 'Zakharov.Lattice.three_119' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2712/2753] Replayed TetraStereo.Combinatorics.ThreeLayerRank
+info: TetraStereo/Combinatorics/ThreeLayerRank.lean:133:0: 'Zakharov.Lattice.three_quadratic_24' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2715/2753] Replayed TetraStereo.Combinatorics.ThreeLayerTight
+info: TetraStereo/Combinatorics/ThreeLayerTight.lean:51:0: 'Zakharov.Lattice.three_quadratic_20' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2716/2753] Replayed TetraStereo.Combinatorics.ThreeResult
+info: TetraStereo/Combinatorics/ThreeResult.lean:31:0: 'Zakharov.Lattice.three_113' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2718/2753] Replayed TetraStereo.Combinatorics.ThreeRestrict
+info: TetraStereo/Combinatorics/ThreeRestrict.lean:48:0: 'Zakharov.Lattice.three_escape' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2720/2753] Replayed TetraStereo.Combinatorics.ThreeReduction
+info: TetraStereo/Combinatorics/ThreeReduction.lean:96:0: 'Zakharov.Lattice.three_reduction' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2721/2753] Replayed TetraStereo.Combinatorics.ThreePrivate
+info: TetraStereo/Combinatorics/ThreePrivate.lean:44:0: 'Zakharov.Lattice.private_site_cap' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2722/2753] Replayed TetraStereo.Combinatorics.LiftSectionPrime
+info: TetraStereo/Combinatorics/LiftSectionPrime.lean:89:0: 'Zakharov.Lattice.private_section_prime' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2723/2753] Replayed TetraStereo.Combinatorics.LiftSectionRational
+info: TetraStereo/Combinatorics/LiftSectionRational.lean:75:0: 'Zakharov.Lattice.private_section' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2725/2753] Replayed TetraStereo.Combinatorics.PairCut
+info: TetraStereo/Combinatorics/PairCut.lean:77:0: 'Zakharov.Lattice.pair_cut' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2726/2753] Replayed TetraStereo.Combinatorics.PairExpose
+info: TetraStereo/Combinatorics/PairExpose.lean:79:0: 'Zakharov.Lattice.pair_expose' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2727/2753] Replayed TetraStereo.Combinatorics.PairMidpoint
+info: TetraStereo/Combinatorics/PairMidpoint.lean:92:0: 'Zakharov.Lattice.midpoint_carriers' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2729/2753] Replayed TetraStereo.Combinatorics.PairProject
+info: TetraStereo/Combinatorics/PairProject.lean:73:0: 'Zakharov.Lattice.pair_good' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2730/2753] Replayed TetraStereo.Combinatorics.LiftSectionClasses
+info: TetraStereo/Combinatorics/LiftSectionClasses.lean:95:0: 'Zakharov.Lattice.paired_classes' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2732/2753] Replayed TetraStereo.Combinatorics.CubicKernel
+info: TetraStereo/Combinatorics/CubicKernel.lean:55:0: 'Zakharov.Lattice.cubic_kernel' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2733/2753] Replayed TetraStereo.Combinatorics.CubicSpan
+info: TetraStereo/Combinatorics/CubicSpan.lean:102:0: 'Zakharov.Lattice.CubicRel.span' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2734/2753] Replayed TetraStereo.Combinatorics.CubicIndividual
+info: TetraStereo/Combinatorics/CubicIndividual.lean:40:0: 'Zakharov.Lattice.individual' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2735/2753] Replayed TetraStereo.Combinatorics.TwoExposeSite
+info: TetraStereo/Combinatorics/TwoExposeSite.lean:29:0: 'Zakharov.Lattice.site_expose' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2736/2753] Replayed TetraStereo.Combinatorics.CubicThreeNormals
+info: TetraStereo/Combinatorics/CubicThreeNormals.lean:102:0: 'Zakharov.Lattice.three_normals' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/CubicThreeNormals.lean:103:0: 'Zakharov.Lattice.three_normals_rank' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2737/2753] Replayed TetraStereo.Combinatorics.CubicTags
+info: TetraStereo/Combinatorics/CubicTags.lean:68:0: 'Zakharov.Lattice.no_three_tags' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2738/2753] Replayed TetraStereo.Combinatorics.CubicThird
+info: TetraStereo/Combinatorics/CubicThird.lean:61:0: 'Zakharov.Lattice.cubic_third' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2739/2753] Replayed TetraStereo.Combinatorics.CubicDouble
+info: TetraStereo/Combinatorics/CubicDouble.lean:50:0: 'Zakharov.Lattice.doubled_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2740/2753] Replayed TetraStereo.Combinatorics.PairBound
+info: TetraStereo/Combinatorics/PairBound.lean:80:0: 'Zakharov.Lattice.shared_counts' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2741/2753] Replayed TetraStereo.Combinatorics.PairReserve
+info: TetraStereo/Combinatorics/PairReserve.lean:91:0: 'Zakharov.Lattice.Site.parity_partner' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2742/2753] Replayed TetraStereo.Combinatorics.PairReserveSlots
+info: TetraStereo/Combinatorics/PairReserveSlots.lean:90:0: 'Zakharov.Lattice.reserve_peak' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2743/2753] Replayed TetraStereo.Combinatorics.PairReserveCost
+info: TetraStereo/Combinatorics/PairReserveCost.lean:83:0: 'Zakharov.Lattice.reserve_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2744/2753] Replayed TetraStereo.Combinatorics.CubicResult
+info: TetraStereo/Combinatorics/CubicResult.lean:55:0: 'Zakharov.Lattice.private_exception' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2745/2753] Replayed TetraStereo.Combinatorics.SlotDegree
+info: TetraStereo/Combinatorics/SlotDegree.lean:38:0: 'Zakharov.Lattice.mem_incident' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2747/2753] Replayed TetraStereo.Combinatorics.CongruentStep
+info: TetraStereo/Combinatorics/CongruentStep.lean:64:0: 'Zakharov.Lattice.LongStep.shift' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/CongruentStep.lean:65:0: 'Zakharov.Lattice.LongStep.of_mod_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2748/2753] Replayed TetraStereo.Combinatorics.CongruentMoves
+info: TetraStereo/Combinatorics/CongruentMoves.lean:82:0: 'Zakharov.Lattice.moved_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2749/2753] Replayed TetraStereo.Combinatorics.CongruentSquare
+info: TetraStereo/Combinatorics/CongruentSquare.lean:60:0: 'Zakharov.Lattice.square_forces_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2750/2753] Replayed TetraStereo.Combinatorics.CongruentContact
+info: TetraStereo/Combinatorics/CongruentContact.lean:62:0: 'Zakharov.Lattice.long_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2751/2753] Replayed TetraStereo.Combinatorics.SlotFlatRank
+info: TetraStereo/Combinatorics/SlotFlatRank.lean:100:0: 'Zakharov.Lattice.flat_cap' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2752/2753] Replayed TetraStereo.Combinatorics.SlotFlat
+info: TetraStereo/Combinatorics/SlotFlat.lean:96:0: 'Zakharov.Lattice.double_cap' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/SlotFlat.lean:97:0: 'Zakharov.Lattice.triple_cap' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2753/2753] Built TetraStereo.Combinatorics.CongruentResult (3.4s)
+info: TetraStereo/Combinatorics/CongruentResult.lean:76:0: 'Zakharov.Lattice.repeated_degree' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (2753 jobs).
+bounded Lean build: completed [488/863] modules
+MemoryPeak=547557376 SwapPeak=0
