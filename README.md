@@ -6,6 +6,8 @@
 
 [**Results by subject**](#theorems-and-proofs-by-subject) · [**Lean proofs by name**](formalizations/THEOREMS.md) · [All 20 guides](CONTENTS.md) · [Papers and data](preprints/) · [Reproduce a result](verification/)
 
+**[One circuit for every order of contact](preprints/triene-jets/2026-12-15/)** · Choose the ring layout once. Around its reference field, each input expansion through any finite order lifts uniquely to the geometric equations. Its outputs agree with the arithmetic circuit to that order. [Lean proof](preprints/triene-jets/2026-12-15/lean/TetraStereo/Combinatorics/LeapJetResults.lean)
+
 **[A test for proposed recovery exponents](preprints/uncertainty-exponents/2026-12-15/)** · For formulas built from sums, minimum, maximum and a common rational scale, one identity characterizes which rates can occur. Linear observations of a compact set realize every passing formula. [Lean proof](preprints/uncertainty-exponents/2026-12-15/lean/TetraStereo/Combinatorics/LeapInverseClassification.lean)
 
 **[Two rings per multiplication](preprints/triene-circuits/2026-12-15/)** · A circuit with <i>n</i> inputs and <i>b</i> products fits on <i>n</i> + 2<i>b</i> rings. A single geometric construction preserves exact solutions, continuous paths and specified recovery exponents. The model varies unit normals on fixed atom positions. [Lean proof](preprints/triene-circuits/2026-12-15/lean/TetraStereo/Combinatorics/LeapGateResults.lean)

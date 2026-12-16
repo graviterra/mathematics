@@ -2,6 +2,8 @@
 
 [**Stabilization in dimension five**](preprints/zakharov/2026-12-15/) · A geometric maximum governs zero sums over every sufficiently large prime field. [Proof and scope](preprints/zakharov/2026-12-15/zakharov/)
 
+[**One circuit for every order of contact**](preprints/triene-jets/2026-12-15/) · Proved exact local lifts and compatibility across truncations for rational circuits on triene chains.
+
 [**A test for proposed recovery exponents**](preprints/uncertainty-exponents/2026-12-15/) · Characterized two-point recovery exponents within a specified class of rational formulas by a necessary and sufficient clipping identity.
 
 [**Two rings per multiplication**](preprints/triene-circuits/2026-12-15/) · Proved the realization of rational straight-line circuits on a box by a connected triene chain with affine measurement constraints.

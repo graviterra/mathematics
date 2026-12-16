@@ -2,6 +2,10 @@
 
 [Table of 91 Stereolib entries](library.csv) · [Evidence and citations](../CITATION.md)
 
+## The same triene circuit works at every formal order · 15 December 2026
+
+Choose the ring layout once. Around its reference field, each input expansion through any finite order lifts uniquely to the geometric equations. Its outputs agree with the arithmetic circuit to that order. [Result and scope](triene-jets/2026-12-15/) · [Replay](triene-jets/2026-12-15/REPLAY.md) · [Download](triene-jets/2026-12-15/reproduction.zip)
+
 ## Which uncertainty exponents can measurements produce? · 15 December 2026
 
 For formulas built from sums, minimum, maximum and a common rational scale, one identity characterizes which rates can occur. Linear observations of a compact set realize every passing formula. [Result and scope](uncertainty-exponents/2026-12-15/) · [Replay](uncertainty-exponents/2026-12-15/REPLAY.md) · [Download](uncertainty-exponents/2026-12-15/reproduction.zip)

@@ -1,5 +1,9 @@
 # Edition history
 
+## 15 December 2026 · One circuit for every order of contact
+
+Proved exact local lifts and compatibility across truncations for rational circuits on triene chains. [Proof and replay package](preprints/triene-jets/2026-12-15/)
+
 ## 15 December 2026 · A test for proposed recovery exponents
 
 Characterized two-point recovery exponents within a specified class of rational formulas by a necessary and sufficient clipping identity. [Proof and replay package](preprints/uncertainty-exponents/2026-12-15/)

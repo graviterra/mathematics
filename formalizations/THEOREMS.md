@@ -2,6 +2,12 @@
 
 [Research highlights](../README.md) · [Questions and findings](../CONTENTS.md) · [Proof registers and build records](README.md) · [Offline checks](../verification/)
 
+## One circuit for every order of contact
+
+Proved exact local lifts and compatibility across truncations for rational circuits on triene chains. [Scope and definitions](../preprints/triene-jets/2026-12-15/)
+
+[`TetraStereo.Combinatorics.Universal.Patch.Fiber.Conic.Triple.LeapGate.Jet.all_orders`](../preprints/triene-jets/2026-12-15/lean/TetraStereo/Combinatorics/LeapJetResults.lean#L28) · [`TetraStereo.Combinatorics.Universal.Patch.Fiber.Conic.Triple.LeapGate.Jet.System.Regular.reflect`](../preprints/triene-jets/2026-12-15/lean/TetraStereo/Combinatorics/LeapJetResults.lean#L17)
+
 ## A test for proposed recovery exponents
 
 Characterized two-point recovery exponents within a specified class of rational formulas by a necessary and sufficient clipping identity. [Scope and definitions](../preprints/uncertainty-exponents/2026-12-15/)
