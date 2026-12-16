@@ -40,6 +40,8 @@ The left side is the largest possible set size. The right side is the largest ve
 
 **[Only eleven sizes remain in the prime comparison](preprints/zakharov/axes-2026-12-15/)**. For primes above 2<sup>1,048,576</sup>, the two maxima differ by at most six. If either reaches 54, they agree. Only sizes 43 through 53 can give different membership answers. The same cutoff gives equality in every dimension through four. [Lean statements](formalizations/THEOREMS.md#eleven-size-tests) · [Reproduce the proof](preprints/zakharov/axes-2026-12-15/REPLAY.md)
 
+**[What would a gap of six look like?](preprints/zakharov/rigidity-2026-12-15/)** The answers would have to be 42 and 48, with *L*(4) = 21. At a suitable prime, the 48 labels must project onto a tetrahedron with exactly three labels at each nonvertex site. Whether such a lift exists is open.
+
 **[Can complex coordinates settle the 43-point question?](preprints/zakharov/ideal-tests-2026-12-15/)** A complex solution to any one of the systems would guarantee a rational configuration of the same size, possibly through a different system. Lean also proves that *L*(5) = 42 exactly when one specified integer is nonzero. Its value remains unknown. [The 215-coordinate tests](preprints/zakharov/bounded-tests-2026-12-15/) · [When a prime changes the answer](preprints/zakharov/ideal-tests-2026-12-15/#a-formula-for-a-sufficient-threshold)
 
 **[Which distances meet at the same atom?](formalizations/twelve-cell/coordinates.md)** · Six counts leave four pairs of ring patterns tied. One bit from a proximity graph separates them all. [Lean proves](formalizations/twelve-cell/coordinates.md#proof-register) that the 216 points may arrive in any order, with errors up to 0.000100 Å per coordinate in the twelve-cell model.

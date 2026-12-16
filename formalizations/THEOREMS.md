@@ -138,6 +138,17 @@ Equality follows if either five-dimensional maximum reaches 54 or if the dimensi
 [Zakharov.Last.eleven](../preprints/zakharov/axes-2026-12-15/lean/TetraStereo/Combinatorics/ShortLastFive.lean#L32) · [eleven_dvd](../preprints/zakharov/axes-2026-12-15/lean/TetraStereo/Combinatorics/ShortLastFive.lean#L59) · [lattice_test](../preprints/zakharov/axes-2026-12-15/lean/TetraStereo/Combinatorics/ShortLastFive.lean#L72)<br>
 Eleven comparisons of ideal tests characterize equality. An upward jump requires the prime to divide a positive product of the nonzero obstruction integers in that interval. The product has yet to be evaluated.
 
+## Rigidity at a gap of six
+
+[Projection table and hypotheses](../preprints/zakharov/rigidity-2026-12-15/) · [Verification](../preprints/zakharov/rigidity-2026-12-15/REPLAY.md)
+
+[Zakharov.Last.up_six](../preprints/zakharov/rigidity-2026-12-15/lean/TetraStereo/Combinatorics/ShortLastSix.lean#L40) · [down_six](../preprints/zakharov/rigidity-2026-12-15/lean/TetraStereo/Combinatorics/ShortLastSix.lean#L53)<br>
+At primes above 2<sup>1,048,576</sup> a gap of six requires *L*(4) = 21 and the pair 42 and 48. The 48-label projection has three labels on each nonvertex site. An upward jump requires this at the prime in question. A downward jump implies it at arbitrarily large auxiliary primes.
+
+[Zakharov.Last.nine_prime_rows](../preprints/zakharov/rigidity-2026-12-15/lean/TetraStereo/Combinatorics/ShortLastNine.lean#L27) · [triangle_model](../preprints/zakharov/rigidity-2026-12-15/lean/TetraStereo/Combinatorics/SmallTriangleModel.lean#L107) · [within_five](../preprints/zakharov/rigidity-2026-12-15/lean/TetraStereo/Combinatorics/ShortLastSix.lean#L68)<br>
+One triple determines the sum of every sufficiently small integral affine row on a nine-label three-dimensional configuration at these primes. The resulting population argument is necessary for the worst gap. The unconditional bound remains six.
+
+
 
 ## Ring reconstruction
 

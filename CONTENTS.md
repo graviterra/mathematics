@@ -22,6 +22,8 @@
 
 [**Eleven sizes remain in the prime comparison**](preprints/zakharov/axes-2026-12-15/) · A numerical cutoff through dimension four and a gap of at most six in dimension five. [Lean statements](formalizations/THEOREMS.md#eleven-size-tests)
 
+[**A gap of six would force sixteen triples**](preprints/zakharov/rigidity-2026-12-15/) · A geometric constraint on the only possible pair of answers at that distance.
+
 [**The 43-point question**](preprints/zakharov/ideal-tests-2026-12-15/) · A characteristic-zero criterion and one integer per size. [Determinant and volume tests](preprints/zakharov/bounded-tests-2026-12-15/)
 
 [Ring class from 216 points](formalizations/twelve-cell/coordinates.md) · How shared endpoints resolve four ties even after permuting the atoms.

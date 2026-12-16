@@ -1,0 +1,9 @@
+TetraStereo.Combinatorics.ShortLastLift
+TetraStereo.Combinatorics.ShortLastLines
+TetraStereo.Combinatorics.ShortLastNine
+TetraStereo.Combinatorics.ShortLastParity
+TetraStereo.Combinatorics.ShortLastRelations
+TetraStereo.Combinatorics.ShortLastSix
+TetraStereo.Combinatorics.SmallSpatialRank
+TetraStereo.Combinatorics.SmallTriangleCounts
+TetraStereo.Combinatorics.SmallTriangleModel

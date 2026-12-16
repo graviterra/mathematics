@@ -1,5 +1,9 @@
 # Edition history
 
+## 15 December 2026 · The only possible gap of six
+
+[The rigidity supplement](preprints/zakharov/rigidity-2026-12-15/) rules out the 44 and 50 case and forces an exact population pattern for the 42 and 48 case. Nine additional Lean modules preserve the common transverse coordinates and transfer the congruence for nine labels to a single prime. The [replay package](preprints/zakharov/rigidity-2026-12-15/REPLAY.md) includes all 544 source modules.
+
 ## 15 December 2026 · Eleven size tests
 
 [The numerical comparison](preprints/zakharov/axes-2026-12-15/) proves equality through dimension four at primes above 2<sup>1,048,576</sup>. In dimension five, only the tests for sizes 43 through 53 can disagree above that cutoff. The two maxima differ by at most six. The [reproduction package](preprints/zakharov/axes-2026-12-15/REPLAY.md) combines 506 previously verified Lean modules with 29 additions.

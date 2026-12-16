@@ -54,6 +54,8 @@ The [ideal tests](../preprints/zakharov/ideal-tests-2026-12-15/) combine both pr
 
 The [eleven-size comparison](../preprints/zakharov/axes-2026-12-15/) includes 535 modules. Check `sha256sum -c verification/records/zakharov-axes.sha256` and follow the [replay instructions](../preprints/zakharov/axes-2026-12-15/REPLAY.md). The previous kernel replay and the additional pass have disjoint inventories.
 
+The [rigidity supplement](../preprints/zakharov/rigidity-2026-12-15/) has 544 modules. Run `sha256sum -c verification/records/zakharov-rigidity.sha256` before extracting its [replay package](../preprints/zakharov/rigidity-2026-12-15/REPLAY.md).
+
 Check the [standalone archive](../preprints/zakharov/2026-12-15/reproduction.zip) before extraction with the following command.
 
 ```bash

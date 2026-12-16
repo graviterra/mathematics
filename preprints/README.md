@@ -58,6 +58,10 @@ The same catalogue admits a solution over the complex numbers exactly when it ad
 
 For primes above 2<sup>1,048,576</sup> the maxima agree through dimension four. In dimension five, the size tests agree outside 43 through 53 and the two maxima differ by at most six. Full numerical stabilization in dimension five and the exact value of the maximum remain open.
 
+[Rigidity at a gap of six](zakharov/rigidity-2026-12-15/) · [Replay](zakharov/rigidity-2026-12-15/REPLAY.md) · [Complete source archive](zakharov/rigidity-2026-12-15/reproduction.zip)
+
+A gap of six above the cutoff would force exactly 42 and 48 as the two answers. The geometric restriction on the larger configuration uses the same transverse coordinates on all twelve three-site lines. The upward and downward implications concern different primes.
+
 ## Further studies in ring geometry · 15 December 2026
 
 [Eight questions and their evidence](geometry/2026-12-15/) · [223 Lean entry checks](geometry/2026-12-15/ASSERTIONS.md) · [Register as CSV](geometry/2026-12-15/assertions.csv) · [ZIP checksums](../verification/records/geometry-supplement.sha256)
