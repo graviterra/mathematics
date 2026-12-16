@@ -1,0 +1,32 @@
+\documentclass[11pt]{article}
+\usepackage[letterpaper,top=1.08in,bottom=.94in,left=1.10in,right=1.10in,headheight=18pt,headsep=22pt,footskip=32pt]{geometry}
+\usepackage{amsmath,amssymb,xcolor,graphicx,fontspec,booktabs,longtable,array,calc}
+\usepackage{hyperref}
+\definecolor{ink}{HTML}{193243}
+\definecolor{teal}{HTML}{086C6F}
+\definecolor{light}{HTML}{91AEB0}
+\definecolor{muted}{HTML}{50717B}
+\hypersetup{colorlinks=true,urlcolor=teal,linkcolor=teal,pdftitle={One direction and four marks determine a spatial ring}}
+\setmainfont{Liberation Serif}
+\setsansfont{Lato}
+\setmonofont[Scale=.87]{DejaVu Sans Mono}
+\makeatletter
+\def\@oddhead{\vbox{\hbox to \textwidth{\sffamily\fontsize{9}{10}\selectfont\bfseries\color{teal} TETRASTEREO \hfill \color{muted} RING GEOMETRY}\vskip 5pt \color{light}\hrule height .45pt}}
+\def\@oddfoot{\vbox{\color{muted}\hrule height .45pt\vskip 5pt\hbox to \textwidth{\sffamily\fontsize{9}{10}\selectfont\bfseries\color{ink}One direction and four marks \hfill \bfseries\color{teal}\thepage}}}
+\makeatother
+\renewcommand{\section}[1]{\par{\raggedright\sffamily\bfseries\fontsize{24}{27}\selectfont\color{ink}#1\par}}
+\renewcommand{\subsection}[1]{\par\addvspace{12pt}{\raggedright\sffamily\bfseries\fontsize{16}{19}\selectfont\color{teal}#1\par}\nobreak}
+\newcommand{\tightlist}{\setlength{\itemsep}{2pt}\setlength{\parskip}{1pt}}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{5pt plus 1pt minus 1pt}
+\setlength{\emergencystretch}{1.5em}
+\setlength{\tabcolsep}{10pt}
+\renewcommand{\arraystretch}{1.14}
+\raggedbottom
+\begin{document}
+\color{ink}
+\fontsize{11.3}{14.3}\selectfont
+\input{content.tex}
+\end{document}
+
+

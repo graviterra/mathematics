@@ -1,0 +1,77 @@
+<!doctype html><html lang=en><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1"><title>One direction and four marks · TetraStereo</title><style>:root{--mono:ui-monospace,monospace;--serif:Georgia,serif}body{margin:0 auto;padding:5vw;max-width:1130px;font:1.1rem/1.55 system-ui;color:#233834;background:#f6f1e7}a{color:#095e5a;text-underline-offset:.17em}.gt-k{color:#90431e;font:600 .85rem/1.35 var(--mono);text-transform:uppercase}#four-marks h1{font:500 clamp(2.2rem,3.8vw,3.6rem)/1.04 var(--serif);letter-spacing:-.04em}</style><section id="four-marks" class="gt gt-part" aria-labelledby="fm-h">
+<style>
+#four-marks{display:grid;grid-template-columns:4fr 5fr;gap:4%;align-items:center;scroll-margin-top:1rem}
+#four-marks>*{min-width:0}
+#four-marks h2{font:500 clamp(2.2rem,3.8vw,3.6rem)/1.04 var(--serif);letter-spacing:-.04em;margin:14px 0 18px}
+#four-marks p{margin:0 0 14px}
+#four-marks button{font:500 .84rem/1.2 var(--mono);background:#fffcf5;color:#184c43;border:1px solid #78978a;border-radius:4px;padding:10px;min-height:44px;cursor:pointer}
+#four-marks button:hover,#four-marks button:focus-visible{background:#e2eee8;outline:2px solid #184c43}
+#fm-lab{background:#fffcf5;border-top:3px solid #90431e;padding:clamp(14px,2vw,26px)}
+#fm-view svg{width:100%;display:block}
+#fm-read{display:block;font:500 .83rem/1.55 var(--mono);color:#16493f;margin:10px 0 14px}
+#fm-slots,#fm-tools{display:flex;gap:5px;flex-wrap:wrap}
+#fm-slots{margin:13px 0}
+#fm-slots button{flex:1 0 10.8%;padding:5px}
+#fm-slots button[data-marked=true]{color:white;background:#94421b;border-color:#94421b}
+#fm-slots button:disabled{cursor:default;color:#6f675a;border-color:#ddd5c8;outline:none;background:#f7f3ec}
+#fm-tools button{flex:auto}#fm-lab details{margin:.7em 0;font: .92rem/1.55 system-ui}#fm-lab summary{cursor:pointer}#fm-lab #fm-text{white-space:pre-line}
+@media(max-width:800px){#four-marks{grid-template-columns:1fr;gap:15px}}
+</style>
+<div><p class="gt-k">New manuscript · Geometry of rings</p>
+<h1 id="fm-h">Four marks fix the shape of a ring</h1>
+<p>One drawing. Twenty-two lengths. Of the 705,432 ways this ring can close, just 2,730 avoid intersections. Each of those shapes fits in four marks and a direction.</p>
+<p>Select mark 2, then slot 3. Only the shared endpoint B changes depth. How many moves would it take to bring all four marks to the far right?</p>
+<p><a href="https://github.com/graviterra/stereolib/blob/main/docs/research-notes/four-marks.pdf">Read the paper ↗</a> &nbsp; <a href="https://github.com/graviterra/mathematics/tree/main/preprints/four-marks/2026-12-16">Proofs and data ↗</a></p>
+</div>
+<div id="fm-lab" hidden><div id="fm-view"></div><div id="fm-slots" aria-label="Fifteen slots around the ring"></div>
+<p>Select a rust mark, then an empty slot beside it. Select the mark again to cancel. Both paths share A and B.</p>
+<output id="fm-read" aria-live="polite"></output>
+<details><summary>Read both paths from A to B</summary><p id="fm-text"></p></details>
+<div id="fm-tools"><button>Next step →</button><button>Reflect</button><button>Reset</button></div></div>
+<script>
+(()=>{
+const root=document.getElementById("four-marks"),el=id=>root.querySelector("#fm-"+id),start=[2,4,12,14],slots=el("slots"),tools=el("tools").children
+let marks=start,sign=1,sel=0
+function draw(){
+ const d=i=>marks.includes(i)?sign:-sign
+ const L=[d(14),d(15),...Array(7).fill(sign),d(1),d(2)],R=Array.from({length:11},(_,i)=>-d(13-i))
+ function sums(a){let h=[0];for(const v of a)h.push(h[h.length-1]+v);return h}
+ const l=sums(L),r=sums(R),hi=Math.max(...l,...r),lo=Math.min(...l,...r)
+ const point=(i,z)=>[36+42*i,41+144*(hi-z)/(hi-lo)]
+ let svg='<svg viewBox="0 0 530 219" role="img" aria-label="Depth along both paths from A to B" font-family="system-ui" font-size="15" fill="#33342d"><text x="9" y="17" fill="#126358">● Left path</text><text x="137" y="17" fill="#98451f">○ Right path</text><text x="516" y="17" text-anchor="end">Vertex depth</text>'
+ for(let h=lo;h<=hi;h++){
+ const y=point(0,h)[1]
+ svg+='<path stroke="#d9d5c9" d="M32 '+y+'h472"/><text x="25" y="'+(y+5)+'" text-anchor="end">'+h+'</text>'
+ }
+ for(const [a,color] of [[r,"#98451f"],[l,"#126358"]]){
+ let pts=a.map((h,i)=>point(i,h))
+ svg+='<polyline fill="none" stroke="'+color+'" stroke-width="'+(a===r?6:3)+'" points="'+pts.join(" ")+'"/>'
+ for(const [x,y] of pts)svg+='<circle cx="'+x+'" cy="'+y+'" r="'+(a===r?6:3)+'" stroke="'+color+'" stroke-width="2" fill="'+(a===r?"#fffcf5":color)+'"/>'
+ }
+ el("view").innerHTML=svg+'<text x="31" y="211">A</text><text x="492" y="211">B</text></svg>'
+ el("text").textContent=(sign>0?"Rising":"Falling")+" central run.\nLeft  "+l.join(", ")+"\nRight  "+r.join(", ")
+ const dist=marks.reduce((s,a,i)=>s+12+i-a,0)
+ el("read").textContent=(sign>0?"↑":"↓")+"  B = "+l[11]+" · "+(hi-lo+1)+" levels · "+(dist?dist+" move"+(dist===1?"":"s")+" to slots 12–15":"Target reached")
+ for(let i=1;i<=15;i++){
+ const b=slots.children[i-1],marked=marks.includes(i),adj=marks.filter(j=>Math.abs(j-i)===1)
+ b.disabled=!marked&&(!adj.length||(sel!==0&&!adj.includes(sel)))
+ b.dataset.marked=String(marked)
+ b.setAttribute("aria-pressed",String(i===sel))
+ b.textContent=i+(i===sel?"•":"")
+ b.setAttribute("aria-label","Slot "+i+(marked?i===sel?", selected mark":", select mark":", move here"))
+ b.onclick=()=>{
+ if(marked){sel=sel===i?0:i;draw();return}
+ if(adj.length===2&&!adj.includes(sel)){el("read").textContent="Select mark "+adj.join(" or ")+" first.";return}
+ move(adj.includes(sel)?sel:adj[0],i)
+ }
+ }
+ tools[0].disabled=!dist
+}
+function move(a,b){marks=marks.map(i=>i===a?b:i);sel=0;draw()}
+for(let i=0;i<15;i++)slots.append(document.createElement("button"))
+tools[0].onclick=()=>{const a=marks.slice().reverse().find(i=>i<15&&!marks.includes(i+1));if(a)move(a,a+1)}
+tools[1].onclick=()=>{sign=-sign;draw()}
+tools[2].onclick=()=>{marks=start;sel=0;sign=1;draw()}
+draw();el("lab").hidden=false
+})()
+</script></section></html>

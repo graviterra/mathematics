@@ -2,6 +2,10 @@
 
 [Table of 91 Stereolib entries](library.csv) · [Evidence and citations](../CITATION.md)
 
+## One direction and four marks determine a spatial ring · 16 December 2026
+
+[Research paper](four-marks/2026-12-16/four-marks.pdf) · [Try the ring](https://www.graviterra.org/discoveries#four-marks) · [Sources, census and verification](four-marks/2026-12-16/) · [Checksums](../verification/records/four-marks.sha256)
+
 ## Universal reconstruction of finite systems of reversible moves · 16 December 2026
 
 [**Read the 15-page manuscript**](reversible-reconstruction/2026-12-16/universal-reconstruction.pdf) · [Reconstruction theorem](reversible-reconstruction/2026-12-16/#2-the-reconstruction-theorem) · [Ring closure](reversible-reconstruction/2026-12-16/#9-application-to-finite-ring-constraints) · [Source ZIP](reversible-reconstruction/2026-12-16/reproduction.zip) · [Checksums](../verification/records/reversible-reconstruction.sha256)

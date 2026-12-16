@@ -1,0 +1,21 @@
+{
+  edges: 14,
+  closed: 3432,
+  simple: 660,
+  minimum: 4,
+  undirectedMoves: 1680
+}
+{
+  edges: 18,
+  closed: 48620,
+  simple: 1430,
+  minimum: 6,
+  undirectedMoves: 3960
+}
+{
+  edges: 22,
+  closed: 705432,
+  simple: 2730,
+  minimum: 8,
+  undirectedMoves: 8008
+}

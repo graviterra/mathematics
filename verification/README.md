@@ -2,6 +2,8 @@
 
 The original [Stereolib library](../preprints/library.csv) is pinned to revision `9419aa0`. Two 14 December development archives supply the local geometry extracts. The [studies in families 012–019](../preprints/) use a [second Stereolib revision](https://github.com/graviterra/stereolib/commit/a03da418a67a4122d98554c581d9f0e74ff4c3f0). The [manuscript archive](../manuscript/) includes the drafts and verification data. All [106 study packages](packages/) are available offline and covered by the edition manifest. Use the package checksums to verify each ZIP. Where the register describes remote sources it still refers to the historical pinned revision.
 
+[Four marked positions on a ring](../preprints/four-marks/2026-12-16/BUILDING.md) · [Independent finite replay](../preprints/four-marks/2026-12-16/verify.mjs) · [PDF and proof package digests](records/four-marks.sha256)
+
 [Universal reconstruction of finite systems of reversible moves](../preprints/reversible-reconstruction/2026-12-16/verification.md) · [PDF](../preprints/reversible-reconstruction/2026-12-16/universal-reconstruction.pdf) · [Source archive](../preprints/reversible-reconstruction/2026-12-16/reproduction.zip) · [Checksums](records/reversible-reconstruction.sha256). Run `sha256sum --check verification/records/reversible-reconstruction.sha256` from the repository root. The [inspection guide](../preprints/reversible-reconstruction/2026-12-16/BUILDING.md) covers 36 checked targets and their local dependencies.
 
 [Unrestricted ring bound](../preprints/ring-order/2026-12-16/fourier/REPLAY.md) · [Archive checksum](records/ring-order-fourier.sha256). The supplement contains 314 Lean modules. The 20 additions passed a separate kernel replay.

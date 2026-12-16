@@ -2,6 +2,16 @@
 
 [Research highlights](../README.md) · [Questions and findings](../CONTENTS.md) · [Proof registers and build records](README.md) · [Offline checks](../verification/)
 
+## One direction and four marks
+
+[Manuscript and experiment](../preprints/four-marks/2026-12-16/) · [Verification](../preprints/four-marks/2026-12-16/BUILDING.md)
+
+- [Sharp minimum and spatial simplicity](../preprints/four-marks/2026-12-16/lean/TetraStereo/Combinatorics/UniversalMolFluxDepthRingExact.lean)
+- [Four marks and closure](../preprints/four-marks/2026-12-16/lean/TetraStereo/Combinatorics/UniversalMolFluxDepthRingCount.lean)
+- [Number of labelled lifts](../preprints/four-marks/2026-12-16/lean/TetraStereo/Combinatorics/UniversalMolFluxDepthRingLifts.lean)
+- [One vertex changes by two depth units](../preprints/four-marks/2026-12-16/lean/TetraStereo/Combinatorics/UniversalMolFluxDepthRingPhysical.lean)
+- [Shortest paths, attainable lengths and the unique median](../preprints/four-marks/2026-12-16/lean/TetraStereo/Combinatorics/UniversalMolFluxDepthRingRoutes.lean)
+
 ## Universal reconstruction of finite systems of reversible moves
 
 [Manuscript](../preprints/reversible-reconstruction/2026-12-16/universal-reconstruction.pdf) · [Proof map](../preprints/reversible-reconstruction/2026-12-16/) · [Verification and scope](../preprints/reversible-reconstruction/2026-12-16/verification.md) · [Download](../preprints/reversible-reconstruction/2026-12-16/reproduction.zip)

@@ -6,6 +6,16 @@
 
 [**Results by subject**](#theorems-and-proofs-by-subject) · [**Lean proofs by name**](formalizations/THEOREMS.md) · [All 20 guides](CONTENTS.md) · [Papers and data](preprints/) · [Reproduce a result](verification/)
 
+## How much depth can a drawing hide?
+
+**[One direction and four marks determine a spatial ring](preprints/four-marks/2026-12-16/four-marks.pdf)** · 16 December 2026
+
+A drawing and 22 edge lengths admit **705,432** closed lifts. Only **2,730** avoid all unintended intersections. Each surviving lift is determined by one direction and four marked positions. Change one vertex at a time and the marks slide along a path. The two components each contain **1,365** lifts, with a maximum shortest distance of **44** flips.
+
+[![A projected ring with five edges through one point, and the depths of a simple lift.](preprints/four-marks/2026-12-16/ring.svg)](https://www.graviterra.org/discoveries#four-marks)
+
+[**Move the four marks**](https://www.graviterra.org/discoveries#four-marks) · [Read the proof](preprints/four-marks/2026-12-16/manuscript.md) · [Reproduce the result](preprints/four-marks/2026-12-16/reproduction.zip) · [Check the Lean sources](preprints/four-marks/2026-12-16/BUILDING.md)
+
 ## Can return counts reveal an entire system?
 
 **[Universal reconstruction of finite systems of reversible moves](preprints/reversible-reconstruction/2026-12-16/universal-reconstruction.pdf)** · Research manuscript, 16 December 2026
