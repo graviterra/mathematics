@@ -10,7 +10,7 @@ The project manuscripts and verification packages under [manuscript](manuscript/
 
 Please cite both the collection and the specific work you used. GitHub’s **Cite this repository** button offers APA and BibTeX from the [citation file](CITATION.cff). The following citation identifies the 15 December research snapshot.
 
-> Graviterra. (2026). *Graviterra Mathematics* (2026.12.15). [Public edition, revision 6283013](https://github.com/graviterra/mathematics/tree/6283013f805fb4504539abcb2338bb349566d58b). Directed by M. Reale, Ph.D., in collaboration with ChatGPT Astra.
+> Graviterra. (2026). *Graviterra Mathematics* (2026.12.15). [Public edition, revision 6c64d0f](https://github.com/graviterra/mathematics/tree/6c64d0fce0300a42effd6cc60604ab2708399fa7). Directed by M. Reale, Ph.D., in collaboration with ChatGPT Astra.
 
 ```bibtex
 @misc{graviterra2026mathematics,
@@ -19,8 +19,8 @@ Please cite both the collection and the specific work you used. GitHub’s **Cit
   year         = {2026},
   howpublished = {Research collection, edition 2026.12.15},
   note         = {Directed by M. Reale in collaboration with ChatGPT Astra.
-                  Commit 6283013f805fb4504539abcb2338bb349566d58b},
-  url          = {https://github.com/graviterra/mathematics/tree/6283013f805fb4504539abcb2338bb349566d58b}
+                  Commit 6c64d0fce0300a42effd6cc60604ab2708399fa7},
+  url          = {https://github.com/graviterra/mathematics/tree/6c64d0fce0300a42effd6cc60604ab2708399fa7}
 }
 ```
 
@@ -31,6 +31,23 @@ Use the family number and title when applicable. If you consulted another revisi
 For an individual paper, use the title and attribution printed in that paper. Record the exact revision, page or theorem number and, for a replay, the package digest. The [paper library](preprints/) supplies versioned citations. Its short catalogue labels can differ from the title page.
 
 For [Family 020](families/020/), give the numbered note and section, the repository revision and the specific evidence file when applicable. The [arithmetic notebook](preprints/arithmetic/) has its own [file digests](preprints/arithmetic/notes/SHA256SUMS). Cite the original authors identified in each note for the mathematical methods it uses.
+
+### Zakharov’s stabilization conjecture in dimension five
+
+> Graviterra. (2026, December 15). [*Zakharov’s stabilization conjecture in dimension five*](https://github.com/graviterra/mathematics/tree/6c64d0fce0300a42effd6cc60604ab2708399fa7/preprints/zakharov/2026-12-15). Research with ChatGPT Astra. Lean theorem [`Zakharov.conjecture_1_6_five`](https://github.com/graviterra/mathematics/blob/6c64d0fce0300a42effd6cc60604ab2708399fa7/preprints/zakharov/2026-12-15/lean/TetraStereo/Combinatorics/FiveStable.lean#L39), revision `6c64d0f`.
+
+Credit [Zakharov’s Conjecture 1.6](https://arxiv.org/pdf/2002.09892#page=4) for the question. The [proof guide](https://github.com/graviterra/mathematics/blob/6c64d0fce0300a42effd6cc60604ab2708399fa7/preprints/zakharov/2026-12-15/zakharov/README.md#origin-of-the-reduction) describes the contributions of Edel, Peng and Wu and the earlier work used in the reduction. For a reproduction, include the [archive checksum](verification/records/zakharov-five.sha256) and identify the checks you ran. Independent mathematical review is pending.
+
+```bibtex
+@misc{graviterra2026zakharovfive,
+  author = {{Graviterra}},
+  title  = {{Zakharov}'s Stabilization Conjecture in Dimension Five},
+  year   = {2026},
+  note   = {Research with ChatGPT Astra. Lean theorem Zakharov.conjecture\_1\_6\_five.
+            Revision 6c64d0fce0300a42effd6cc60604ab2708399fa7},
+  url    = {https://github.com/graviterra/mathematics/tree/6c64d0fce0300a42effd6cc60604ab2708399fa7/preprints/zakharov/2026-12-15}
+}
+```
 
 ## Licenses by material
 
@@ -46,6 +63,6 @@ A package can contain several kinds of material. Apply the terms for each part. 
 
 When sharing or adapting [CC BY 4.0 material](https://creativecommons.org/licenses/by/4.0/), credit the named creators, retain applicable notices, link the source and license, and indicate changes. For example, a redrawn version of the four-pair table could use this credit.
 
-> Adapted from Graviterra, [*Reconstructing a twelve-cell ring from 216 points*](https://github.com/graviterra/mathematics/blob/6283013f805fb4504539abcb2338bb349566d58b/formalizations/twelve-cell/coordinates.md), 15 December 2026. [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The column headings and layout have been changed.
+> Adapted from Graviterra, [*Reconstructing a twelve-cell ring from 216 points*](https://github.com/graviterra/mathematics/blob/6c64d0fce0300a42effd6cc60604ab2708399fa7/formalizations/twelve-cell/coordinates.md), 15 December 2026. [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The column headings and layout have been changed.
 
 For software, follow the [Apache 2.0 redistribution conditions](formalizations/lean/LICENSE). The academic citation guidance adds no further software license requirements.

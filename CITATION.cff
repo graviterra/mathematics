@@ -6,8 +6,8 @@ authors:
   - name: Graviterra
 version: "2026.12.15"
 date-released: "2026-12-15"
-commit: "6283013f805fb4504539abcb2338bb349566d58b"
-url: "https://github.com/graviterra/mathematics/tree/6283013f805fb4504539abcb2338bb349566d58b"
+commit: "6c64d0fce0300a42effd6cc60604ab2708399fa7"
+url: "https://github.com/graviterra/mathematics/tree/6c64d0fce0300a42effd6cc60604ab2708399fa7"
 abstract: >-
   A research collection directed by M. Reale, Ph.D., at Graviterra in
   collaboration with ChatGPT Astra. It includes research notes, formal
@@ -23,6 +23,6 @@ preferred-citation:
   month: 12
   date-published: "2026-12-15"
   version: "2026.12.15"
-  commit: "6283013f805fb4504539abcb2338bb349566d58b"
-  url: "https://github.com/graviterra/mathematics/tree/6283013f805fb4504539abcb2338bb349566d58b"
+  commit: "6c64d0fce0300a42effd6cc60604ab2708399fa7"
+  url: "https://github.com/graviterra/mathematics/tree/6c64d0fce0300a42effd6cc60604ab2708399fa7"
   notes: "Research collection directed by M. Reale, Ph.D., in collaboration with ChatGPT Astra."
