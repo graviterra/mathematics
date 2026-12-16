@@ -108,6 +108,10 @@ Under the [two cubic identities](../preprints/zakharov/ratio-2026-12-16/#hypothe
 
 ## The numerical interval in dimension five
 
+[`Zakharov.Lattice.interval_123`](../preprints/zakharov/endpoint-2026-12-16/lean/TetraStereo/Combinatorics/EndpointResult.lean#L37) proves **42 ≤ *L*(5) ≤ 123** unconditionally. At least eleven maximal supports force a contradiction by [quadratic separation at high rank](../preprints/zakharov/endpoint-2026-12-16/lean/TetraStereo/Combinatorics/SilentResult.lean#L15) or [parity counting at low rank](../preprints/zakharov/endpoint-2026-12-16/lean/TetraStereo/Combinatorics/LowResult.lean#L17). The companion [`Zakharov.Lattice.upper_four_33`](../preprints/zakharov/endpoint-2026-12-16/lean/TetraStereo/Combinatorics/NarrowBound.lean#L138) proves **L(4) ≤ 33**. [Argument and verification](../preprints/zakharov/endpoint-2026-12-16/)
+
+### Preceding bounds and the 124-vertex assumption
+
 [`Zakharov.Lattice.interval_124`](../preprints/zakharov/two-2026-12-16/lean/TetraStereo/Combinatorics/TwoBound.lean#L80) proves 42 ≤ *L*(5) ≤ 124 with no hypotheses. [Two comparisons](../preprints/zakharov/two-2026-12-16/lean/TetraStereo/Combinatorics/TwoBound.lean#L20) give the two cubic identities needed for separation. A [midpoint](../preprints/zakharov/two-2026-12-16/lean/TetraStereo/Combinatorics/TwoBound.lean#L57) contradicts the result. [Proof guide](../preprints/zakharov/two-2026-12-16/) · [Replay](../preprints/zakharov/two-2026-12-16/REPLAY.md)
 
 [`Zakharov.Lattice.private_site_cap`](../preprints/zakharov/three-2026-12-16/lean/TetraStereo/Combinatorics/ThreePrivate.lean#L28) bounds the distinct private points of a single maximal support by two in a normalized unit configuration with at least 124 labels. [Localization from 113 labels](../preprints/zakharov/three-2026-12-16/lean/TetraStereo/Combinatorics/ThreeResult.lean#L21) requires a hollow reduction at a prime greater than three and coverage by three supports. [Proof guide](../preprints/zakharov/three-2026-12-16/) · [Replay](../preprints/zakharov/three-2026-12-16/REPLAY.md)

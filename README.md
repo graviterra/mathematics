@@ -20,13 +20,13 @@
 
 ## An explicit cutoff for Zakharov’s conjecture in dimension five
 
-**[For every prime *p* > T(106), the finite-field maximum equals the hollow-polytope maximum.](preprints/zakharov/threshold-2026-12-16/)** Lean verifies both inequalities with a cutoff specified by a recurrence. No unknown coordinates or exceptional primes enter that bound. The [formal bounds are 42 ≤ *L*(5) ≤ 124](preprints/zakharov/two-2026-12-16/). The exact value remains open.
+**[For every prime *p* > T(106), the finite-field maximum equals the hollow-polytope maximum.](preprints/zakharov/threshold-2026-12-16/)** Lean verifies both inequalities with a cutoff specified by a recurrence. No unknown coordinates or exceptional primes enter that bound. The [formal bounds are 42 ≤ *L*(5) ≤ 123 and *L*(4) ≤ 33](preprints/zakharov/endpoint-2026-12-16/). Both exact maxima remain open.
 
-Why can’t 125 vertices fit? Two vertices must have the same parity. Under the assumption of 125 vertices, [two comparisons](preprints/zakharov/two-2026-12-16/lean/TetraStereo/Combinatorics/TwoBound.lean#L20) force their midpoint to pass a [cubic test](preprints/zakharov/ratio-2026-12-16/) that requires at least five vertices to span it. Its two endpoints already suffice.
+**Why can’t 124 vertices fit?** The geometry forces at least eleven supporting equations. If five are independent, [a quadratic test](preprints/zakharov/endpoint-2026-12-16/lean/TetraStereo/Combinatorics/SilentResult.lean#L15) separates a point from at most four vertices that would have to reproduce its readings. Otherwise at least 122 vertices must fit into [at most 121 places](preprints/zakharov/endpoint-2026-12-16/lean/TetraStereo/Combinatorics/LowBudget.lean#L77) once we count which coordinate parities are available.
 
-What would 124 vertices require? In the normalized lattice a private point belongs to just one maximal support. Each support with at least two vertices has [one or two private points](preprints/zakharov/three-2026-12-16/). **[At most one support can have two.](preprints/zakharov/interior-2026-12-16/)** A point carried by exactly two supports [forces both to have just one private point](preprints/zakharov/interior-2026-12-16/lean/TetraStereo/Combinatorics/PairBound.lean#L72).
+[Read the two cases](preprints/zakharov/endpoint-2026-12-16/) · [Lean statement](preprints/zakharov/endpoint-2026-12-16/lean/TetraStereo/Combinatorics/EndpointResult.lean#L37) · [Verify the bounds](preprints/zakharov/endpoint-2026-12-16/REPLAY.md)
 
-The key step allows the points to move. A test that succeeds separately on each list of labels can be replaced by one that works globally, under [precise conditions on the field and coordinates](preprints/zakharov/threshold-2026-12-16/#why-local-information-suffices).
+The cutoff proof allows the points to move. A test that succeeds separately on each list of labels can be replaced by one that works globally, under [precise conditions on the field and coordinates](preprints/zakharov/threshold-2026-12-16/#why-local-information-suffices).
 
 [Proof guide](preprints/zakharov/threshold-2026-12-16/PROOF.md) · [Lean theorem](preprints/zakharov/threshold-2026-12-16/lean/TetraStereo/Combinatorics/ShortExactResult.lean#L103) · [Kernel replay](preprints/zakharov/threshold-2026-12-16/REPLAY.md) · [Reproduction package](preprints/zakharov/threshold-2026-12-16/reproduction.zip)
 

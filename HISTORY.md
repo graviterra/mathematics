@@ -1,8 +1,12 @@
 # Edition history
 
+## 16 December 2026 · The upper endpoint falls to 123
+
+[The two rank cases](preprints/zakharov/endpoint-2026-12-16/) exclude 124 vertices in dimension five. A separate argument gives *L*(4) ≤ 33. The [replay](preprints/zakharov/endpoint-2026-12-16/REPLAY.md) covers 93 additional modules and matches the 479 shared modules against the previous proof.
+
 ## 16 December 2026 · One possible exception at 124 vertices
 
-[Only one support can reach the two-point cap](preprints/zakharov/interior-2026-12-16/). The [replay](preprints/zakharov/interior-2026-12-16/REPLAY.md) checks 41 additional modules including cubic separation throughout a four-dimensional convex hull. Existence at 124 remains open.
+[Only one support can reach the two-point cap](preprints/zakharov/interior-2026-12-16/). The [replay](preprints/zakharov/interior-2026-12-16/REPLAY.md) checks 41 additional modules including cubic separation throughout a four-dimensional convex hull. This intermediate result left existence at 124 open.
 
 ## 16 December 2026 · Private lattice points at 124 vertices
 
