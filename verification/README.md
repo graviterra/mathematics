@@ -72,6 +72,8 @@ The [upper bound of 124](../preprints/zakharov/two-2026-12-16/) has 424 modules.
 
 The [private point bound](../preprints/zakharov/three-2026-12-16/) adds 24 modules to 414 previously replayed dependencies. Verify the [archive checksum](records/zakharov-three.sha256) and follow the [replay instructions](../preprints/zakharov/three-2026-12-16/REPLAY.md).
 
+The [one-exception theorem](../preprints/zakharov/interior-2026-12-16/) checks 41 additional modules after matching all 438 dependencies of the private point bound. [Archive checksum](records/zakharov-interior.sha256) · [Replay instructions](../preprints/zakharov/interior-2026-12-16/REPLAY.md)
+
 The [cubic separation theorem](../preprints/zakharov/ratio-2026-12-16/) has 19 modules. Check the [archive checksum](records/zakharov-ratio.sha256) before following the [instructions](../preprints/zakharov/ratio-2026-12-16/#verification).
 
 The [interval proof](../preprints/zakharov/lattice-2026-12-16/) uses 405 modules. Run `sha256sum -c verification/records/zakharov-lattice.sha256` before following the [replay instructions](../preprints/zakharov/lattice-2026-12-16/REPLAY.md).

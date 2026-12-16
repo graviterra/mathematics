@@ -1,5 +1,9 @@
 # Edition history
 
+## 16 December 2026 · One possible exception at 124 vertices
+
+[Only one support can reach the two-point cap](preprints/zakharov/interior-2026-12-16/). The [replay](preprints/zakharov/interior-2026-12-16/REPLAY.md) checks 41 additional modules including cubic separation throughout a four-dimensional convex hull. Existence at 124 remains open.
+
 ## 16 December 2026 · Private lattice points at 124 vertices
 
 [Three-support localization and quartic interpolation](preprints/zakharov/three-2026-12-16/) bound the private points on each maximal support. The [incremental replay](preprints/zakharov/three-2026-12-16/REPLAY.md) checks 24 additions. The numerical interval remains unchanged.
