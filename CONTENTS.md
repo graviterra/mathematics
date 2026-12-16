@@ -2,6 +2,8 @@
 
 [**Stabilization in dimension five**](preprints/zakharov/2026-12-15/) · A geometric maximum governs zero sums over every sufficiently large prime field. [Proof and scope](preprints/zakharov/2026-12-15/zakharov/)
 
+[**A single sum carries the entire measurement field**](preprints/radical-chain/2026-12-15/) · Proved exact degrees for a connected chain of trienes driven by one rational seed and a repeated quartic observation rule.
+
 [**The 43-point question**](preprints/zakharov/bounded-tests-2026-12-15/) · Determinant conditions for the next lattice point and a volume test for exceptional primes.
 
 [Ring class from 216 points](formalizations/twelve-cell/coordinates.md) · How shared endpoints resolve four ties even after permuting the atoms.

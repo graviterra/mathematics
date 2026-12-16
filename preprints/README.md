@@ -2,6 +2,10 @@
 
 [Table of 91 Stereolib entries](library.csv) · [Evidence and citations](../CITATION.md)
 
+## How one exact reading can encode a whole ring chain · 15 December 2026
+
+Choose one squared projection per ring, then add the readings with nonzero rational weights. In this connected chain the sum has degree 4<sup><i>n</i></sup> over the rationals, even though each reading has degree four. The oriented normals together have degree 8<sup><i>n</i></sup>. [Result and scope](radical-chain/2026-12-15/) · [Replay](radical-chain/2026-12-15/REPLAY.md) · [Download](radical-chain/2026-12-15/reproduction.zip)
+
 Start with the [twenty family guides](../CONTENTS.md) for a short argument and its limits. This library preserves all **91 research PDFs** from the [Stereolib snapshot](https://github.com/graviterra/stereolib/blob/9419aa0a94fb25bc5a0f9aebdbd4688e7a628ec6/docs/research-notes/README.md). Some are short examples. Several use the same experiment. Each record links to the original data, a [package checksum](../verification/records/stereolib-packages.sha256) and citation details.
 
 ## Zakharov’s Conjecture 1.6 in dimension five · 15 December 2026

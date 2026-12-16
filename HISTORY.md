@@ -1,5 +1,9 @@
 # Edition history
 
+## 15 December 2026 · A single sum carries the entire measurement field
+
+Proved exact degrees for a connected chain of trienes driven by one rational seed and a repeated quartic observation rule. [Proof and replay package](preprints/radical-chain/2026-12-15/)
+
 ## 15 December 2026 · Bounded tests for hollowness
 
 [Can a 43rd point fit?](preprints/zakharov/bounded-tests-2026-12-15/) gives a common finite family of determinant conditions for the lattice and large-prime problems. For an integral configuration in dimension five with coordinate magnitudes at most *H* ≥ 1, every prime above 720 *H*<sup>5</sup> preserves hollowness. The [focused replay](preprints/zakharov/bounded-tests-2026-12-15/REPLAY.md) covers both results. The exact maximum and a numerical stabilization threshold remain open.

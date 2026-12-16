@@ -6,6 +6,8 @@
 
 [**Results by subject**](#theorems-and-proofs-by-subject) · [**Lean proofs by name**](formalizations/THEOREMS.md) · [All 20 guides](CONTENTS.md) · [Papers and data](preprints/) · [Reproduce a result](verification/)
 
+**[A single sum carries the entire measurement field](preprints/radical-chain/2026-12-15/)** · Choose one squared projection per ring, then add the readings with nonzero rational weights. In this connected chain the sum has degree 4<sup><i>n</i></sup> over the rationals, even though each reading has degree four. The oriented normals together have degree 8<sup><i>n</i></sup>. [Lean proof](preprints/radical-chain/2026-12-15/lean/TetraStereo/Combinatorics/LeapRailResults.lean)
+
 **[Zakharov’s Conjecture 1.6 in dimension five](preprints/zakharov/2026-12-15/)**
 
 Pick *p* vectors from a set of five-coordinate vectors modulo a prime *p*, allowing repetitions. How large can the set be if the only way to sum to zero is to pick the same vector every time?

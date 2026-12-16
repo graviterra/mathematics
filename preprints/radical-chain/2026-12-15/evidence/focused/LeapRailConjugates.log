@@ -1,0 +1,15 @@
+Aggregate MemoryMax 5368709120, MemorySwapMax 0, scope /sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/app.slice/run-p573281-i639021.scope
+bounded Lean build: exact topological plan contains 113 modules
+bounded Lean build: dependency selection contains 9 modules
+bounded Lean build: [1/113] cached TetraStereo/KernelOnly.lean
+bounded Lean build: [2/113] cached TetraStereo/Combinatorics/LeapRailSeed.lean
+bounded Lean build: [3/113] cached TetraStereo/Combinatorics/LeapRailMarks.lean
+bounded Lean build: [4/113] cached TetraStereo/Combinatorics/UniversalRailFieldBase.lean
+bounded Lean build: [5/113] cached TetraStereo/Combinatorics/UniversalRailFieldSyntax.lean
+bounded Lean build: [6/113] cached TetraStereo/Combinatorics/UniversalRailFieldFlip.lean
+bounded Lean build: [7/113] cached TetraStereo/Combinatorics/UniversalRailField.lean
+bounded Lean build: [8/113] cached TetraStereo/Combinatorics/LeapRailIndependent.lean
+bounded Lean build: [9/113] TetraStereo/Combinatorics/LeapRailConjugates.lean
+✔ [2058/2058] Built TetraStereo.Combinatorics.LeapRailConjugates (2.4s)
+Build completed successfully (2058 jobs).
+bounded Lean build: completed [9/113] modules

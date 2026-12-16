@@ -2,6 +2,12 @@
 
 [Research highlights](../README.md) · [Questions and findings](../CONTENTS.md) · [Proof registers and build records](README.md) · [Offline checks](../verification/)
 
+## A single sum carries the entire measurement field
+
+Proved exact degrees for a connected chain of trienes driven by one rational seed and a repeated quartic observation rule. [Scope and definitions](../preprints/radical-chain/2026-12-15/)
+
+[`TetraStereo.Combinatorics.Universal.Rail.fixed_seed`](../preprints/radical-chain/2026-12-15/lean/TetraStereo/Combinatorics/LeapRailResults.lean#L71) · [`TetraStereo.Combinatorics.Universal.Rail.square_class_independent`](../preprints/radical-chain/2026-12-15/lean/TetraStereo/Combinatorics/LeapRailResults.lean#L40) · [`TetraStereo.Combinatorics.Universal.Rail.weighted_primitive`](../preprints/radical-chain/2026-12-15/lean/TetraStereo/Combinatorics/LeapRailResults.lean#L54) · [`TetraStereo.Combinatorics.Universal.Rail.oriented_primitive`](../preprints/radical-chain/2026-12-15/lean/TetraStereo/Combinatorics/LeapRailResults.lean#L63) · [`TetraStereo.Combinatorics.Universal.Rail.observed_projectors`](../preprints/radical-chain/2026-12-15/lean/TetraStereo/Combinatorics/LeapRailResults.lean#L48)
+
 ## Zakharov’s conjecture in dimension five
 
 Pick *p* vectors from a set in 𝔽<sub><i>p</i></sub><sup>5</sup>, allowing repetitions. Require that a zero sum forces all *p* picks to be equal. For every sufficiently large prime *p*, the maximum set size equals the maximum vertex count of a [hollow rational polytope](../preprints/zakharov/2026-12-15/) in dimension at most five.
