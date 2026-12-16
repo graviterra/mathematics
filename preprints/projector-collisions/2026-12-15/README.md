@@ -12,7 +12,9 @@ A projector records the pairwise products of the components of a unit direction.
 2. No nonzero tangent vector at the pose is killed by the derivative.
 3. In some neighborhood the distance between any two readings is bounded above and below by positive constants times the distance between the poses.
 
-The first statement concerns **all pairs nearby**. A single pose can have a unique reading in its own fiber even when distinct nearby poses collide with one another.
+The first statement concerns **all pairs nearby**. The starting pose can be locally isolated among poses with its reading even when other nearby pairs collide.
+
+For example, measure the square of the first coordinate on the unit circle. Near (1, 0) only that point reads 1. For each small positive *s*, the two points with first coordinate √(1 − *s*²) and second coordinate +*s* or −*s* both read 1 − *s*². They approach (1, 0) from different sides. Restricting the second coordinate to be nonnegative removes one member of every such pair. This illustrates why additional constraints matter.
 
 ## Keeping the same scale at every site
 

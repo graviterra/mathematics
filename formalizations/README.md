@@ -1,6 +1,6 @@
 # What has a Lean statement?
 
-[146 named declarations](THEOREMS.md) · [Family guides](../CONTENTS.md) · [Machine-readable register](manifest.json) · [Assertions at the four local entry points](endpoints.csv) · [How to check](../verification/)
+[Named proofs and the original 146 declarations](THEOREMS.md) · [Family guides](../CONTENTS.md) · [Machine-readable register](manifest.json) · [Assertions at the four local entry points](endpoints.csv) · [How to check](../verification/)
 
 [**One rational step preserves all comparison signs**](../preprints/strict-comparisons/2026-12-15/lean/TetraStereo/Combinatorics/LeapGapResults.lean) · 8 new Lean modules. [Full theorem and assumptions](../preprints/strict-comparisons/2026-12-15/)
 

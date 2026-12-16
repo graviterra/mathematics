@@ -6,23 +6,25 @@
 
 [**Results by subject**](#theorems-and-proofs-by-subject) · [**Lean proofs by name**](formalizations/THEOREMS.md) · [All 20 guides](CONTENTS.md) · [Papers and data](preprints/) · [Reproduce a result](verification/)
 
-**[One rational step preserves all comparison signs](preprints/strict-comparisons/2026-12-15/)** · After integer scaling, a single explicit tolerance preserves pole and plane-intersection tests throughout a short positive interval. The separate feasibility equivalence assumes a complete and sound closed geometric search. [Lean proof](preprints/strict-comparisons/2026-12-15/lean/TetraStereo/Combinatorics/LeapGapResults.lean)
+## New proofs · 15 December 2026
 
-**[A small angular tolerance can demand arbitrarily many tests](preprints/small-tolerances/2026-12-15/)** · With sufficiently small positive axial tolerance and a fixed carrier threshold, any prescribed number of tests can be individually essential to an infeasible system. The input directions are rational. [Lean proof](preprints/small-tolerances/2026-12-15/lean/TetraStereo/Combinatorics/LeapPoseResults.lean)
+**[How can two rings encode a product?](preprints/triene-circuits/2026-12-15/)** A triene ring can represent a number and its square. Taking the difference of two squares lets a chain represent a rational arithmetic circuit with one ring per input and two per multiplication. [The same layout works at every formal order](preprints/triene-jets/2026-12-15/) around its reference field. The model fixes the atom positions and imposes equations on the readings. [Worked example](https://www.graviterra.org/findings#circuits)
 
-**[An invisible tilt can hide a real difference](preprints/projector-collisions/2026-12-15/)** · For freely varying unit directions observed through affine combinations of projectors, local uniqueness is equivalent to a two-sided distance bound. A missed tangent direction produces distinct configurations with exactly the same report. [Lean proof](preprints/projector-collisions/2026-12-15/lean/TetraStereo/Combinatorics/LeapCollisionResults.lean)
+**[How many labels must a zero-sum test inspect?](preprints/hollow-selection/2026-12-15/)** For an odd prime *p*, every group of at most *p* − 1 labels can pass and all global selections still fail, even at any prescribed prime-power counting precision. Testing unions of up to *p* labels guarantees that every choice works.
 
-**[Removing one direction can restore a common orientation](preprints/essential-carriers/2026-12-15/)** · For every <i>N</i> ≥ 3 a connected chain of <i>N</i> + 1 rings fails a common orientation test. At each of <i>N</i> rings, deleting one designated carrier comparison restores feasibility with all other tests and coordinates unchanged. [Lean proof](preprints/essential-carriers/2026-12-15/lean/TetraStereo/Combinatorics/LeapGermEmbedded.lean)
+**[How much can one exact sum carry?](preprints/radical-chain/2026-12-15/)** Choose one squared projection per ring and add them with nonzero rational weights. For the fixed-seed chain each reading has degree four. The sum generates the entire field of readings, of degree 4<sup><i>n</i></sup>. The oriented normals together have degree 8<sup><i>n</i></sup>.
 
-**[One circuit for every order of contact](preprints/triene-jets/2026-12-15/)** · Choose the ring layout once. Around its reference field, each input expansion through any finite order lifts uniquely to the geometric equations. Its outputs agree with the arithmetic circuit to that order. [Lean proof](preprints/triene-jets/2026-12-15/lean/TetraStereo/Combinatorics/LeapJetResults.lean)
+### What measurements can miss
 
-**[A test for proposed recovery exponents](preprints/uncertainty-exponents/2026-12-15/)** · For formulas built from sums, minimum, maximum and a common rational scale, one identity characterizes which rates can occur. Linear observations of a compact set realize every passing formula. [Lean proof](preprints/uncertainty-exponents/2026-12-15/lean/TetraStereo/Combinatorics/LeapInverseClassification.lean)
+- [An invisible tilt forces exact collisions](preprints/projector-collisions/2026-12-15/) for affine reports on independent unit projectors. Extra equations can remove these ambiguities.
+- [Which recovery exponents can occur?](preprints/uncertainty-exponents/2026-12-15/) One identity characterizes the realizable formulas built from addition, minimum, maximum and division by a common positive integer.
+- [One essential carrier at each of arbitrarily many rings](preprints/essential-carriers/2026-12-15/) gives a connected rational pose with distinct sites and no crossings of nonincident bonds.
+- [Small axial uncertainty](preprints/small-tolerances/2026-12-15/) still allows arbitrarily large minimal families of rational probes.
+- [One rational step preserves all comparison signs](preprints/strict-comparisons/2026-12-15/) in a specified interval. The full geometric equivalence requires a sound and complete closed search.
 
-**[Two rings per multiplication](preprints/triene-circuits/2026-12-15/)** · A circuit with <i>n</i> inputs and <i>b</i> products fits on <i>n</i> + 2<i>b</i> rings. A single geometric construction preserves exact solutions, continuous paths and specified recovery exponents. The model varies unit normals on fixed atom positions. [Lean proof](preprints/triene-circuits/2026-12-15/lean/TetraStereo/Combinatorics/LeapGateResults.lean)
+Each of these nine packages includes a proof guide, the Lean sources, a separate kernel replay log and a reproduction archive. Across the nine, **86 new modules** contain **294 explicit kernel-authority checks**. These counts exclude reused dependencies. Independent expert review and assessment of historical novelty remain open.
 
-**[The sharp limit of local selection tests](preprints/hollow-selection/2026-12-15/)** · For every odd prime <i>p</i>, all groups of at most <i>p</i> − 1 labels can pass, even with arbitrary prime-power counting precision, while every global selection fails. Testing unions of up to <i>p</i> labels guarantees that every selection works. [Lean proof](preprints/hollow-selection/2026-12-15/lean/TetraStereo/Combinatorics/LeapSelectionSharp.lean)
-
-**[A single sum carries the entire measurement field](preprints/radical-chain/2026-12-15/)** · Choose one squared projection per ring, then add the readings with nonzero rational weights. In this connected chain the sum has degree 4<sup><i>n</i></sup> over the rationals, even though each reading has degree four. The oriented normals together have degree 8<sup><i>n</i></sup>. [Lean proof](preprints/radical-chain/2026-12-15/lean/TetraStereo/Combinatorics/LeapRailResults.lean)
+## Finite geometry
 
 **[Zakharov’s Conjecture 1.6 in dimension five](preprints/zakharov/2026-12-15/)**
 
@@ -86,7 +88,7 @@ Eleven exact measurements on pairs of coordinates recover all **31 directional p
 
 [Arithmetic](#arithmetic-and-lattices) · [Ring geometry](#ring-geometry-and-shared-constraints) · [Motion](#motion-and-configuration-spaces) · [Measurement](#measurement-and-reconstruction)
 
-Each result links to a guide with examples and assumptions. The [Lean index](formalizations/THEOREMS.md) lists **eight Zakharov results** and **146 selected declarations across 18 families**. The [proof register](formalizations/) records their scope and source versions. A finite calculation covers the cases tested.
+Each result links to a guide with examples and assumptions. The [Lean index](formalizations/THEOREMS.md) includes the nine new packages, the Zakharov results and the original 146 selected declarations across 18 families. The [proof register](formalizations/) records their scope and source versions. A finite calculation covers the cases tested.
 
 ### Arithmetic and lattices
 
