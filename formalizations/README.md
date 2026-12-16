@@ -28,6 +28,8 @@ The separate [470-module proof](../preprints/zakharov/2026-12-15/lean/TetraStere
 
 [Bounded affine tests](../preprints/zakharov/bounded-tests-2026-12-15/) give the [43-label equivalence](../preprints/zakharov/bounded-tests-2026-12-15/lean/TetraStereo/Combinatorics/ShortBoundary.lean#L58) and the [height bound for fixed coordinates](../preprints/zakharov/bounded-tests-2026-12-15/lean/TetraStereo/Combinatorics/ShortHeight.lean#L66). The [theorem index](THEOREMS.md#bounded-tests-and-exceptional-primes) separates the catalogue cutoff from the stabilization question.
 
+[Changing fields and testing primes](../preprints/zakharov/ideal-tests-2026-12-15/) combines the geometric theorem and the bounded tests. The [proof register](THEOREMS.md#changing-fields-at-size-43) records the exact hypotheses on each prime test.
+
 ## Twelve-cell reconstruction
 
 The [coordinate proof and 26 named checks](twelve-cell/coordinates.md) derive the graph statistic from the 216 measured points and recover a unique representative in any atom order. [Replay all 15 modules](twelve-cell/coordinates.md#replay).

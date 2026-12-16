@@ -1,0 +1,587 @@
+bounded Lean build: exact topological plan contains 516 modules
+bounded Lean build: dependency selection contains 50 modules
+  TetraStereo.KernelOnly
+  TetraStereo.ZakharovProfiles
+  TetraStereo.ZakharovColumns
+  TetraStereo.ZakharovSpokes
+  TetraStereo.ZakharovExceptional
+  TetraStereo.Combinatorics.EmptySimplexPacking
+  TetraStereo.Combinatorics.EmptySimplexContraction
+  TetraStereo.ZakharovLower
+  TetraStereo.ZakharovGlue
+  TetraStereo.Zakharov
+  TetraStereo.ZakharovEdel
+  TetraStereo.Combinatorics.MomentFive
+  TetraStereo.Combinatorics.PhaseCompare
+  TetraStereo.Combinatorics.PhaseLift
+  TetraStereo.Combinatorics.PhasePeak
+  TetraStereo.Combinatorics.PhaseMean
+  TetraStereo.Combinatorics.PhaseObstruction
+  TetraStereo.Combinatorics.PhaseSpan
+  TetraStereo.Combinatorics.EdelOdd
+  TetraStereo.Combinatorics.ShortExtend
+  TetraStereo.Combinatorics.ShortMinors
+  TetraStereo.Combinatorics.ShortChord
+  TetraStereo.Combinatorics.ShortPhase
+  TetraStereo.Combinatorics.ShortRows
+  TetraStereo.Combinatorics.ShortDet
+  TetraStereo.Combinatorics.ShortRational
+  TetraStereo.Combinatorics.ShortWeights
+  TetraStereo.Combinatorics.ShortSource
+  TetraStereo.Combinatorics.ShortTarget
+  TetraStereo.Combinatorics.ShortMass
+  TetraStereo.Combinatorics.ShortDrop
+  TetraStereo.Combinatorics.ShortParity
+  TetraStereo.Combinatorics.ShortSupport
+  TetraStereo.Combinatorics.ShortTree
+  TetraStereo.Combinatorics.ShortFinite
+  TetraStereo.Combinatorics.ShortCatalogue
+  TetraStereo.Combinatorics.ShortDimension
+  TetraStereo.Combinatorics.ShortBuild
+  TetraStereo.Combinatorics.ShortScaling
+  TetraStereo.Combinatorics.ShortSizes
+  TetraStereo.Combinatorics.ShortBoundary
+  TetraStereo.Combinatorics.ShortReduction
+  TetraStereo.Combinatorics.ShortHeight
+  TetraStereo.Combinatorics.ShortIdeal
+  TetraStereo.Combinatorics.ShortIdealInteger
+  TetraStereo.Combinatorics.ShortIdealSupport
+  TetraStereo.Combinatorics.ShortPrimitive
+  TetraStereo.Combinatorics.ShortSchur
+  TetraStereo.Combinatorics.ShortReductionGraph
+  TetraStereo.Combinatorics.ShortSpecialize
+MemoryMax=4294967296 MemorySwapMax=0
+bounded Lean build: exact topological plan contains 516 modules
+bounded Lean build: dependency selection contains 50 modules
+bounded Lean build: [1/516] cached TetraStereo/KernelOnly.lean
+bounded Lean build: [2/516] cached TetraStereo/ZakharovProfiles.lean
+bounded Lean build: [3/516] cached TetraStereo/ZakharovColumns.lean
+bounded Lean build: [4/516] cached TetraStereo/ZakharovSpokes.lean
+bounded Lean build: [5/516] cached TetraStereo/ZakharovExceptional.lean
+bounded Lean build: [6/516] cached TetraStereo/Combinatorics/EmptySimplexPacking.lean
+bounded Lean build: [7/516] cached TetraStereo/Combinatorics/EmptySimplexContraction.lean
+bounded Lean build: [8/516] cached TetraStereo/ZakharovLower.lean
+bounded Lean build: [9/516] cached TetraStereo/ZakharovGlue.lean
+bounded Lean build: [10/516] cached TetraStereo/Zakharov.lean
+bounded Lean build: [11/516] cached TetraStereo/ZakharovEdel.lean
+bounded Lean build: [12/516] TetraStereo/Combinatorics/MomentFive.lean
+ℹ [1873/1873] Built TetraStereo.Combinatorics.MomentFive (2.3s)
+info: TetraStereo/Combinatorics/MomentFive.lean:179:0: 'Zakharov.MomentFive.lattice_bound_five' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (1873 jobs).
+bounded Lean build: [13/516] cached TetraStereo/Combinatorics/PhaseCompare.lean
+bounded Lean build: [14/516] cached TetraStereo/Combinatorics/PhaseLift.lean
+bounded Lean build: [15/516] cached TetraStereo/Combinatorics/PhasePeak.lean
+bounded Lean build: [16/516] cached TetraStereo/Combinatorics/PhaseMean.lean
+bounded Lean build: [17/516] cached TetraStereo/Combinatorics/PhaseObstruction.lean
+bounded Lean build: [18/516] cached TetraStereo/Combinatorics/PhaseSpan.lean
+bounded Lean build: [19/516] TetraStereo/Combinatorics/EdelOdd.lean
+ℹ [1873/1873] Built TetraStereo.Combinatorics.EdelOdd (2.4s)
+info: TetraStereo/Combinatorics/EdelOdd.lean:259:0: 'Zakharov.Edel.Modular.prime_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (1873 jobs).
+bounded Lean build: [20/516] TetraStereo/Combinatorics/ShortExtend.lean
+ℹ [1771/1771] Built TetraStereo.Combinatorics.ShortExtend (2.4s)
+info: TetraStereo/Combinatorics/ShortExtend.lean:115:0: 'Zakharov.ShortExtend.extend' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/ShortExtend.lean:116:0: 'Zakharov.ShortExtend.row_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (1771 jobs).
+bounded Lean build: [21/516] TetraStereo/Combinatorics/ShortMinors.lean
+ℹ [1774/1774] Built TetraStereo.Combinatorics.ShortMinors (2.0s)
+info: TetraStereo/Combinatorics/ShortMinors.lean:148:0: 'Zakharov.ShortMinors.minor_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/ShortMinors.lean:149:0: 'Zakharov.ShortMinors.independent_mod' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/ShortMinors.lean:150:0: 'Zakharov.ShortMinors.saturated_mod' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (1774 jobs).
+bounded Lean build: [22/516] TetraStereo/Combinatorics/ShortChord.lean
+✔ [2261/2261] Built TetraStereo.Combinatorics.ShortChord (2.5s)
+Build completed successfully (2261 jobs).
+bounded Lean build: [23/516] TetraStereo/Combinatorics/ShortPhase.lean
+✔ [2269/2269] Built TetraStereo.Combinatorics.ShortPhase (2.3s)
+Build completed successfully (2269 jobs).
+bounded Lean build: [24/516] TetraStereo/Combinatorics/ShortRows.lean
+ℹ [2277/2279] Replayed TetraStereo.Combinatorics.ShortMinors
+info: TetraStereo/Combinatorics/ShortMinors.lean:148:0: 'Zakharov.ShortMinors.minor_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/ShortMinors.lean:149:0: 'Zakharov.ShortMinors.independent_mod' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/ShortMinors.lean:150:0: 'Zakharov.ShortMinors.saturated_mod' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2278/2279] Replayed TetraStereo.Combinatorics.ShortExtend
+info: TetraStereo/Combinatorics/ShortExtend.lean:115:0: 'Zakharov.ShortExtend.extend' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/ShortExtend.lean:116:0: 'Zakharov.ShortExtend.row_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [2279/2279] Built TetraStereo.Combinatorics.ShortRows (2.5s)
+Build completed successfully (2279 jobs).
+bounded Lean build: [25/516] TetraStereo/Combinatorics/ShortDet.lean
+ℹ [2277/2280] Replayed TetraStereo.Combinatorics.ShortMinors
+info: TetraStereo/Combinatorics/ShortMinors.lean:148:0: 'Zakharov.ShortMinors.minor_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/ShortMinors.lean:149:0: 'Zakharov.ShortMinors.independent_mod' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/ShortMinors.lean:150:0: 'Zakharov.ShortMinors.saturated_mod' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2278/2280] Replayed TetraStereo.Combinatorics.ShortExtend
+info: TetraStereo/Combinatorics/ShortExtend.lean:115:0: 'Zakharov.ShortExtend.extend' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/ShortExtend.lean:116:0: 'Zakharov.ShortExtend.row_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2280/2280] Built TetraStereo.Combinatorics.ShortDet (3.6s)
+info: TetraStereo/Combinatorics/ShortDet.lean:136:0: 'Zakharov.ShortDet.rows_iff_minor' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/ShortDet.lean:137:0: 'Zakharov.ShortDet.affine_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (2280 jobs).
+bounded Lean build: [26/516] TetraStereo/Combinatorics/ShortRational.lean
+✔ [1873/1873] Built TetraStereo.Combinatorics.ShortRational (2.3s)
+Build completed successfully (1873 jobs).
+bounded Lean build: [27/516] TetraStereo/Combinatorics/ShortWeights.lean
+ℹ [1657/1657] Built TetraStereo.Combinatorics.ShortWeights (1.9s)
+info: TetraStereo/Combinatorics/ShortWeights.lean:230:0: 'Zakharov.ShortWeights.uniform' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (1657 jobs).
+bounded Lean build: [28/516] TetraStereo/Combinatorics/ShortSource.lean
+ℹ [2277/2282] Replayed TetraStereo.Combinatorics.ShortMinors
+info: TetraStereo/Combinatorics/ShortMinors.lean:148:0: 'Zakharov.ShortMinors.minor_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/ShortMinors.lean:149:0: 'Zakharov.ShortMinors.independent_mod' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/ShortMinors.lean:150:0: 'Zakharov.ShortMinors.saturated_mod' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2278/2282] Replayed TetraStereo.Combinatorics.ShortExtend
+info: TetraStereo/Combinatorics/ShortExtend.lean:115:0: 'Zakharov.ShortExtend.extend' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/ShortExtend.lean:116:0: 'Zakharov.ShortExtend.row_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2280/2282] Replayed TetraStereo.Combinatorics.ShortWeights
+info: TetraStereo/Combinatorics/ShortWeights.lean:230:0: 'Zakharov.ShortWeights.uniform' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2282/2282] Built TetraStereo.Combinatorics.ShortSource (3.0s)
+info: TetraStereo/Combinatorics/ShortSource.lean:106:0: 'Zakharov.Short.prime_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/ShortSource.lean:107:0: 'Zakharov.Short.rational_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (2282 jobs).
+bounded Lean build: [29/516] TetraStereo/Combinatorics/ShortTarget.lean
+ℹ [1878/1886] Replayed TetraStereo.Combinatorics.ShortMinors
+info: TetraStereo/Combinatorics/ShortMinors.lean:148:0: 'Zakharov.ShortMinors.minor_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/ShortMinors.lean:149:0: 'Zakharov.ShortMinors.independent_mod' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/ShortMinors.lean:150:0: 'Zakharov.ShortMinors.saturated_mod' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [1886/1886] Built TetraStereo.Combinatorics.ShortTarget (2.4s)
+Build completed successfully (1886 jobs).
+bounded Lean build: [30/516] TetraStereo/Combinatorics/ShortMass.lean
+ℹ [2277/2284] Replayed TetraStereo.Combinatorics.ShortMinors
+info: TetraStereo/Combinatorics/ShortMinors.lean:148:0: 'Zakharov.ShortMinors.minor_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/ShortMinors.lean:149:0: 'Zakharov.ShortMinors.independent_mod' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/ShortMinors.lean:150:0: 'Zakharov.ShortMinors.saturated_mod' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2278/2284] Replayed TetraStereo.Combinatorics.ShortExtend
+info: TetraStereo/Combinatorics/ShortExtend.lean:115:0: 'Zakharov.ShortExtend.extend' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/ShortExtend.lean:116:0: 'Zakharov.ShortExtend.row_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2280/2284] Replayed TetraStereo.Combinatorics.ShortWeights
+info: TetraStereo/Combinatorics/ShortWeights.lean:230:0: 'Zakharov.ShortWeights.uniform' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2282/2284] Replayed TetraStereo.Combinatorics.ShortSource
+info: TetraStereo/Combinatorics/ShortSource.lean:106:0: 'Zakharov.Short.prime_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/ShortSource.lean:107:0: 'Zakharov.Short.rational_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [2284/2284] Built TetraStereo.Combinatorics.ShortMass (1.0s)
+Build completed successfully (2284 jobs).
+bounded Lean build: [31/516] TetraStereo/Combinatorics/ShortDrop.lean
+ℹ [1774/1782] Replayed TetraStereo.Combinatorics.ShortMinors
+info: TetraStereo/Combinatorics/ShortMinors.lean:148:0: 'Zakharov.ShortMinors.minor_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/ShortMinors.lean:149:0: 'Zakharov.ShortMinors.independent_mod' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/ShortMinors.lean:150:0: 'Zakharov.ShortMinors.saturated_mod' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [1782/1782] Built TetraStereo.Combinatorics.ShortDrop (2.6s)
+info: TetraStereo/Combinatorics/ShortDrop.lean:129:0: 'Zakharov.ShortDrop.minor_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/ShortDrop.lean:130:0: 'Zakharov.ShortDrop.dependent_on' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (1782 jobs).
+bounded Lean build: [32/516] TetraStereo/Combinatorics/ShortParity.lean
+ℹ [1774/1786] Replayed TetraStereo.Combinatorics.ShortMinors
+info: TetraStereo/Combinatorics/ShortMinors.lean:148:0: 'Zakharov.ShortMinors.minor_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/ShortMinors.lean:149:0: 'Zakharov.ShortMinors.independent_mod' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/ShortMinors.lean:150:0: 'Zakharov.ShortMinors.saturated_mod' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [1786/1786] Built TetraStereo.Combinatorics.ShortParity (2.2s)
+info: TetraStereo/Combinatorics/ShortParity.lean:140:0: 'Zakharov.ShortParity.bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (1786 jobs).
+bounded Lean build: [33/516] TetraStereo/Combinatorics/ShortSupport.lean
+ℹ [2277/2286] Replayed TetraStereo.Combinatorics.ShortMinors
+info: TetraStereo/Combinatorics/ShortMinors.lean:148:0: 'Zakharov.ShortMinors.minor_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/ShortMinors.lean:149:0: 'Zakharov.ShortMinors.independent_mod' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/ShortMinors.lean:150:0: 'Zakharov.ShortMinors.saturated_mod' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2278/2286] Replayed TetraStereo.Combinatorics.ShortExtend
+info: TetraStereo/Combinatorics/ShortExtend.lean:115:0: 'Zakharov.ShortExtend.extend' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/ShortExtend.lean:116:0: 'Zakharov.ShortExtend.row_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2280/2286] Replayed TetraStereo.Combinatorics.ShortWeights
+info: TetraStereo/Combinatorics/ShortWeights.lean:230:0: 'Zakharov.ShortWeights.uniform' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2282/2286] Replayed TetraStereo.Combinatorics.ShortSource
+info: TetraStereo/Combinatorics/ShortSource.lean:106:0: 'Zakharov.Short.prime_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/ShortSource.lean:107:0: 'Zakharov.Short.rational_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2283/2286] Replayed TetraStereo.Combinatorics.ShortDrop
+info: TetraStereo/Combinatorics/ShortDrop.lean:129:0: 'Zakharov.ShortDrop.minor_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/ShortDrop.lean:130:0: 'Zakharov.ShortDrop.dependent_on' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2285/2286] Replayed TetraStereo.Combinatorics.ShortParity
+info: TetraStereo/Combinatorics/ShortParity.lean:140:0: 'Zakharov.ShortParity.bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [2286/2286] Built TetraStereo.Combinatorics.ShortSupport (2.8s)
+Build completed successfully (2286 jobs).
+bounded Lean build: [34/516] TetraStereo/Combinatorics/ShortTree.lean
+ℹ [2277/2289] Replayed TetraStereo.Combinatorics.ShortMinors
+info: TetraStereo/Combinatorics/ShortMinors.lean:148:0: 'Zakharov.ShortMinors.minor_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/ShortMinors.lean:149:0: 'Zakharov.ShortMinors.independent_mod' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/ShortMinors.lean:150:0: 'Zakharov.ShortMinors.saturated_mod' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2278/2289] Replayed TetraStereo.Combinatorics.ShortExtend
+info: TetraStereo/Combinatorics/ShortExtend.lean:115:0: 'Zakharov.ShortExtend.extend' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/ShortExtend.lean:116:0: 'Zakharov.ShortExtend.row_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2280/2289] Replayed TetraStereo.Combinatorics.ShortWeights
+info: TetraStereo/Combinatorics/ShortWeights.lean:230:0: 'Zakharov.ShortWeights.uniform' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2282/2289] Replayed TetraStereo.Combinatorics.ShortSource
+info: TetraStereo/Combinatorics/ShortSource.lean:106:0: 'Zakharov.Short.prime_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/ShortSource.lean:107:0: 'Zakharov.Short.rational_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2283/2289] Replayed TetraStereo.Combinatorics.ShortDrop
+info: TetraStereo/Combinatorics/ShortDrop.lean:129:0: 'Zakharov.ShortDrop.minor_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/ShortDrop.lean:130:0: 'Zakharov.ShortDrop.dependent_on' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2285/2289] Replayed TetraStereo.Combinatorics.ShortParity
+info: TetraStereo/Combinatorics/ShortParity.lean:140:0: 'Zakharov.ShortParity.bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [2289/2289] Built TetraStereo.Combinatorics.ShortTree (2.6s)
+Build completed successfully (2289 jobs).
+bounded Lean build: [35/516] TetraStereo/Combinatorics/ShortFinite.lean
+ℹ [2277/2290] Replayed TetraStereo.Combinatorics.ShortMinors
+info: TetraStereo/Combinatorics/ShortMinors.lean:148:0: 'Zakharov.ShortMinors.minor_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/ShortMinors.lean:149:0: 'Zakharov.ShortMinors.independent_mod' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/ShortMinors.lean:150:0: 'Zakharov.ShortMinors.saturated_mod' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2278/2290] Replayed TetraStereo.Combinatorics.ShortExtend
+info: TetraStereo/Combinatorics/ShortExtend.lean:115:0: 'Zakharov.ShortExtend.extend' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/ShortExtend.lean:116:0: 'Zakharov.ShortExtend.row_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2280/2290] Replayed TetraStereo.Combinatorics.ShortWeights
+info: TetraStereo/Combinatorics/ShortWeights.lean:230:0: 'Zakharov.ShortWeights.uniform' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2282/2290] Replayed TetraStereo.Combinatorics.ShortSource
+info: TetraStereo/Combinatorics/ShortSource.lean:106:0: 'Zakharov.Short.prime_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/ShortSource.lean:107:0: 'Zakharov.Short.rational_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2283/2290] Replayed TetraStereo.Combinatorics.ShortDrop
+info: TetraStereo/Combinatorics/ShortDrop.lean:129:0: 'Zakharov.ShortDrop.minor_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/ShortDrop.lean:130:0: 'Zakharov.ShortDrop.dependent_on' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2285/2290] Replayed TetraStereo.Combinatorics.ShortParity
+info: TetraStereo/Combinatorics/ShortParity.lean:140:0: 'Zakharov.ShortParity.bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2290/2290] Built TetraStereo.Combinatorics.ShortFinite (2.0s)
+info: TetraStereo/Combinatorics/ShortFinite.lean:67:0: 'Zakharov.Short.Tree.list_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (2290 jobs).
+bounded Lean build: [36/516] TetraStereo/Combinatorics/ShortCatalogue.lean
+ℹ [2277/2291] Replayed TetraStereo.Combinatorics.ShortMinors
+info: TetraStereo/Combinatorics/ShortMinors.lean:148:0: 'Zakharov.ShortMinors.minor_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/ShortMinors.lean:149:0: 'Zakharov.ShortMinors.independent_mod' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/ShortMinors.lean:150:0: 'Zakharov.ShortMinors.saturated_mod' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2278/2291] Replayed TetraStereo.Combinatorics.ShortExtend
+info: TetraStereo/Combinatorics/ShortExtend.lean:115:0: 'Zakharov.ShortExtend.extend' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/ShortExtend.lean:116:0: 'Zakharov.ShortExtend.row_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2280/2291] Replayed TetraStereo.Combinatorics.ShortWeights
+info: TetraStereo/Combinatorics/ShortWeights.lean:230:0: 'Zakharov.ShortWeights.uniform' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2282/2291] Replayed TetraStereo.Combinatorics.ShortSource
+info: TetraStereo/Combinatorics/ShortSource.lean:106:0: 'Zakharov.Short.prime_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/ShortSource.lean:107:0: 'Zakharov.Short.rational_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2283/2291] Replayed TetraStereo.Combinatorics.ShortDrop
+info: TetraStereo/Combinatorics/ShortDrop.lean:129:0: 'Zakharov.ShortDrop.minor_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/ShortDrop.lean:130:0: 'Zakharov.ShortDrop.dependent_on' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2285/2291] Replayed TetraStereo.Combinatorics.ShortParity
+info: TetraStereo/Combinatorics/ShortParity.lean:140:0: 'Zakharov.ShortParity.bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2290/2291] Replayed TetraStereo.Combinatorics.ShortFinite
+info: TetraStereo/Combinatorics/ShortFinite.lean:67:0: 'Zakharov.Short.Tree.list_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2291/2291] Built TetraStereo.Combinatorics.ShortCatalogue (2.6s)
+info: TetraStereo/Combinatorics/ShortCatalogue.lean:136:0: 'Zakharov.Short.five_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (2291 jobs).
+bounded Lean build: [37/516] TetraStereo/Combinatorics/ShortDimension.lean
+ℹ [1771/1771] Built TetraStereo.Combinatorics.ShortDimension (3.8s)
+info: TetraStereo/Combinatorics/ShortDimension.lean:114:0: 'Zakharov.ShortDimension.dim_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/ShortDimension.lean:115:0: 'Zakharov.ShortDimension.two_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/ShortDimension.lean:116:0: 'Zakharov.ShortDimension.row_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/ShortDimension.lean:117:0: 'Zakharov.ShortDimension.drop' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (1771 jobs).
+bounded Lean build: [38/516] TetraStereo/Combinatorics/ShortBuild.lean
+ℹ [2277/2291] Replayed TetraStereo.Combinatorics.ShortMinors
+info: TetraStereo/Combinatorics/ShortMinors.lean:148:0: 'Zakharov.ShortMinors.minor_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/ShortMinors.lean:149:0: 'Zakharov.ShortMinors.independent_mod' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/ShortMinors.lean:150:0: 'Zakharov.ShortMinors.saturated_mod' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2278/2291] Replayed TetraStereo.Combinatorics.ShortExtend
+info: TetraStereo/Combinatorics/ShortExtend.lean:115:0: 'Zakharov.ShortExtend.extend' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/ShortExtend.lean:116:0: 'Zakharov.ShortExtend.row_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2280/2291] Replayed TetraStereo.Combinatorics.ShortWeights
+info: TetraStereo/Combinatorics/ShortWeights.lean:230:0: 'Zakharov.ShortWeights.uniform' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2282/2291] Replayed TetraStereo.Combinatorics.ShortSource
+info: TetraStereo/Combinatorics/ShortSource.lean:106:0: 'Zakharov.Short.prime_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/ShortSource.lean:107:0: 'Zakharov.Short.rational_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2283/2291] Replayed TetraStereo.Combinatorics.ShortDrop
+info: TetraStereo/Combinatorics/ShortDrop.lean:129:0: 'Zakharov.ShortDrop.minor_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/ShortDrop.lean:130:0: 'Zakharov.ShortDrop.dependent_on' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2285/2291] Replayed TetraStereo.Combinatorics.ShortParity
+info: TetraStereo/Combinatorics/ShortParity.lean:140:0: 'Zakharov.ShortParity.bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2290/2291] Replayed TetraStereo.Combinatorics.ShortDimension
+info: TetraStereo/Combinatorics/ShortDimension.lean:114:0: 'Zakharov.ShortDimension.dim_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/ShortDimension.lean:115:0: 'Zakharov.ShortDimension.two_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/ShortDimension.lean:116:0: 'Zakharov.ShortDimension.row_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/ShortDimension.lean:117:0: 'Zakharov.ShortDimension.drop' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2291/2291] Built TetraStereo.Combinatorics.ShortBuild (3.4s)
+info: TetraStereo/Combinatorics/ShortBuild.lean:101:0: 'Zakharov.Short.prime_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/ShortBuild.lean:102:0: 'Zakharov.Short.unit_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (2291 jobs).
+bounded Lean build: [39/516] TetraStereo/Combinatorics/ShortScaling.lean
+ℹ [2277/2290] Replayed TetraStereo.Combinatorics.ShortMinors
+info: TetraStereo/Combinatorics/ShortMinors.lean:148:0: 'Zakharov.ShortMinors.minor_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/ShortMinors.lean:149:0: 'Zakharov.ShortMinors.independent_mod' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/ShortMinors.lean:150:0: 'Zakharov.ShortMinors.saturated_mod' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2278/2290] Replayed TetraStereo.Combinatorics.ShortExtend
+info: TetraStereo/Combinatorics/ShortExtend.lean:115:0: 'Zakharov.ShortExtend.extend' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/ShortExtend.lean:116:0: 'Zakharov.ShortExtend.row_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2280/2290] Replayed TetraStereo.Combinatorics.ShortWeights
+info: TetraStereo/Combinatorics/ShortWeights.lean:230:0: 'Zakharov.ShortWeights.uniform' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2282/2290] Replayed TetraStereo.Combinatorics.ShortSource
+info: TetraStereo/Combinatorics/ShortSource.lean:106:0: 'Zakharov.Short.prime_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/ShortSource.lean:107:0: 'Zakharov.Short.rational_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2283/2290] Replayed TetraStereo.Combinatorics.ShortDrop
+info: TetraStereo/Combinatorics/ShortDrop.lean:129:0: 'Zakharov.ShortDrop.minor_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/ShortDrop.lean:130:0: 'Zakharov.ShortDrop.dependent_on' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2285/2290] Replayed TetraStereo.Combinatorics.ShortParity
+info: TetraStereo/Combinatorics/ShortParity.lean:140:0: 'Zakharov.ShortParity.bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [2290/2290] Built TetraStereo.Combinatorics.ShortScaling (2.2s)
+Build completed successfully (2290 jobs).
+bounded Lean build: [40/516] TetraStereo/Combinatorics/ShortSizes.lean
+ℹ [2277/2302] Replayed TetraStereo.Combinatorics.ShortMinors
+info: TetraStereo/Combinatorics/ShortMinors.lean:148:0: 'Zakharov.ShortMinors.minor_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/ShortMinors.lean:149:0: 'Zakharov.ShortMinors.independent_mod' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/ShortMinors.lean:150:0: 'Zakharov.ShortMinors.saturated_mod' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2278/2302] Replayed TetraStereo.Combinatorics.ShortExtend
+info: TetraStereo/Combinatorics/ShortExtend.lean:115:0: 'Zakharov.ShortExtend.extend' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/ShortExtend.lean:116:0: 'Zakharov.ShortExtend.row_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2280/2302] Replayed TetraStereo.Combinatorics.ShortWeights
+info: TetraStereo/Combinatorics/ShortWeights.lean:230:0: 'Zakharov.ShortWeights.uniform' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2282/2302] Replayed TetraStereo.Combinatorics.ShortSource
+info: TetraStereo/Combinatorics/ShortSource.lean:106:0: 'Zakharov.Short.prime_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/ShortSource.lean:107:0: 'Zakharov.Short.rational_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2283/2302] Replayed TetraStereo.Combinatorics.ShortDrop
+info: TetraStereo/Combinatorics/ShortDrop.lean:129:0: 'Zakharov.ShortDrop.minor_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/ShortDrop.lean:130:0: 'Zakharov.ShortDrop.dependent_on' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2285/2302] Replayed TetraStereo.Combinatorics.ShortParity
+info: TetraStereo/Combinatorics/ShortParity.lean:140:0: 'Zakharov.ShortParity.bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2290/2302] Replayed TetraStereo.Combinatorics.ShortDimension
+info: TetraStereo/Combinatorics/ShortDimension.lean:114:0: 'Zakharov.ShortDimension.dim_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/ShortDimension.lean:115:0: 'Zakharov.ShortDimension.two_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/ShortDimension.lean:116:0: 'Zakharov.ShortDimension.row_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/ShortDimension.lean:117:0: 'Zakharov.ShortDimension.drop' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2291/2302] Replayed TetraStereo.Combinatorics.ShortBuild
+info: TetraStereo/Combinatorics/ShortBuild.lean:101:0: 'Zakharov.Short.prime_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/ShortBuild.lean:102:0: 'Zakharov.Short.unit_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2292/2302] Replayed TetraStereo.Combinatorics.ShortFinite
+info: TetraStereo/Combinatorics/ShortFinite.lean:67:0: 'Zakharov.Short.Tree.list_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2300/2302] Replayed TetraStereo.Combinatorics.EdelOdd
+info: TetraStereo/Combinatorics/EdelOdd.lean:259:0: 'Zakharov.Edel.Modular.prime_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2301/2302] Replayed TetraStereo.Combinatorics.MomentFive
+info: TetraStereo/Combinatorics/MomentFive.lean:179:0: 'Zakharov.MomentFive.lattice_bound_five' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2302/2302] Built TetraStereo.Combinatorics.ShortSizes (4.0s)
+info: TetraStereo/Combinatorics/ShortSizes.lean:118:0: 'Zakharov.Short.weak_eq_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/ShortSizes.lean:119:0: 'Zakharov.Short.weak_eq_boundary_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (2302 jobs).
+bounded Lean build: [41/516] TetraStereo/Combinatorics/ShortBoundary.lean
+ℹ [2277/2305] Replayed TetraStereo.Combinatorics.ShortMinors
+info: TetraStereo/Combinatorics/ShortMinors.lean:148:0: 'Zakharov.ShortMinors.minor_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/ShortMinors.lean:149:0: 'Zakharov.ShortMinors.independent_mod' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/ShortMinors.lean:150:0: 'Zakharov.ShortMinors.saturated_mod' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2278/2305] Replayed TetraStereo.Combinatorics.ShortExtend
+info: TetraStereo/Combinatorics/ShortExtend.lean:115:0: 'Zakharov.ShortExtend.extend' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/ShortExtend.lean:116:0: 'Zakharov.ShortExtend.row_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2280/2305] Replayed TetraStereo.Combinatorics.ShortWeights
+info: TetraStereo/Combinatorics/ShortWeights.lean:230:0: 'Zakharov.ShortWeights.uniform' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2282/2305] Replayed TetraStereo.Combinatorics.ShortSource
+info: TetraStereo/Combinatorics/ShortSource.lean:106:0: 'Zakharov.Short.prime_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/ShortSource.lean:107:0: 'Zakharov.Short.rational_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2283/2305] Replayed TetraStereo.Combinatorics.ShortDrop
+info: TetraStereo/Combinatorics/ShortDrop.lean:129:0: 'Zakharov.ShortDrop.minor_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/ShortDrop.lean:130:0: 'Zakharov.ShortDrop.dependent_on' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2285/2305] Replayed TetraStereo.Combinatorics.ShortParity
+info: TetraStereo/Combinatorics/ShortParity.lean:140:0: 'Zakharov.ShortParity.bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2290/2305] Replayed TetraStereo.Combinatorics.ShortDimension
+info: TetraStereo/Combinatorics/ShortDimension.lean:114:0: 'Zakharov.ShortDimension.dim_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/ShortDimension.lean:115:0: 'Zakharov.ShortDimension.two_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/ShortDimension.lean:116:0: 'Zakharov.ShortDimension.row_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/ShortDimension.lean:117:0: 'Zakharov.ShortDimension.drop' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2291/2305] Replayed TetraStereo.Combinatorics.ShortBuild
+info: TetraStereo/Combinatorics/ShortBuild.lean:101:0: 'Zakharov.Short.prime_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/ShortBuild.lean:102:0: 'Zakharov.Short.unit_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2292/2305] Replayed TetraStereo.Combinatorics.ShortFinite
+info: TetraStereo/Combinatorics/ShortFinite.lean:67:0: 'Zakharov.Short.Tree.list_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2300/2305] Replayed TetraStereo.Combinatorics.EdelOdd
+info: TetraStereo/Combinatorics/EdelOdd.lean:259:0: 'Zakharov.Edel.Modular.prime_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2301/2305] Replayed TetraStereo.Combinatorics.MomentFive
+info: TetraStereo/Combinatorics/MomentFive.lean:179:0: 'Zakharov.MomentFive.lattice_bound_five' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2302/2305] Replayed TetraStereo.Combinatorics.ShortSizes
+info: TetraStereo/Combinatorics/ShortSizes.lean:118:0: 'Zakharov.Short.weak_eq_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/ShortSizes.lean:119:0: 'Zakharov.Short.weak_eq_boundary_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2303/2305] Replayed TetraStereo.Combinatorics.ShortCatalogue
+info: TetraStereo/Combinatorics/ShortCatalogue.lean:136:0: 'Zakharov.Short.five_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2304/2305] Replayed TetraStereo.Combinatorics.ShortDet
+info: TetraStereo/Combinatorics/ShortDet.lean:136:0: 'Zakharov.ShortDet.rows_iff_minor' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/ShortDet.lean:137:0: 'Zakharov.ShortDet.affine_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2305/2305] Built TetraStereo.Combinatorics.ShortBoundary (5.9s)
+info: TetraStereo/Combinatorics/ShortBoundary.lean:79:0: 'Zakharov.Short.forty_two_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/ShortBoundary.lean:80:0: 'Zakharov.Short.stabilization_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/ShortBoundary.lean:81:0: 'Zakharov.Short.boundary_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (2305 jobs).
+bounded Lean build: [42/516] TetraStereo/Combinatorics/ShortReduction.lean
+ℹ [2277/2290] Replayed TetraStereo.Combinatorics.ShortMinors
+info: TetraStereo/Combinatorics/ShortMinors.lean:148:0: 'Zakharov.ShortMinors.minor_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/ShortMinors.lean:149:0: 'Zakharov.ShortMinors.independent_mod' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/ShortMinors.lean:150:0: 'Zakharov.ShortMinors.saturated_mod' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2278/2290] Replayed TetraStereo.Combinatorics.ShortExtend
+info: TetraStereo/Combinatorics/ShortExtend.lean:115:0: 'Zakharov.ShortExtend.extend' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/ShortExtend.lean:116:0: 'Zakharov.ShortExtend.row_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2280/2290] Replayed TetraStereo.Combinatorics.ShortWeights
+info: TetraStereo/Combinatorics/ShortWeights.lean:230:0: 'Zakharov.ShortWeights.uniform' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2282/2290] Replayed TetraStereo.Combinatorics.ShortSource
+info: TetraStereo/Combinatorics/ShortSource.lean:106:0: 'Zakharov.Short.prime_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/ShortSource.lean:107:0: 'Zakharov.Short.rational_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2283/2290] Replayed TetraStereo.Combinatorics.ShortDrop
+info: TetraStereo/Combinatorics/ShortDrop.lean:129:0: 'Zakharov.ShortDrop.minor_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/ShortDrop.lean:130:0: 'Zakharov.ShortDrop.dependent_on' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2285/2290] Replayed TetraStereo.Combinatorics.ShortParity
+info: TetraStereo/Combinatorics/ShortParity.lean:140:0: 'Zakharov.ShortParity.bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2290/2290] Built TetraStereo.Combinatorics.ShortReduction (4.3s)
+info: TetraStereo/Combinatorics/ShortReduction.lean:99:0: 'Zakharov.Short.affine_reduce' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/ShortReduction.lean:100:0: 'Zakharov.Short.Tree.reduce_fit' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (2290 jobs).
+bounded Lean build: [43/516] TetraStereo/Combinatorics/ShortHeight.lean
+ℹ [2277/2291] Replayed TetraStereo.Combinatorics.ShortMinors
+info: TetraStereo/Combinatorics/ShortMinors.lean:148:0: 'Zakharov.ShortMinors.minor_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/ShortMinors.lean:149:0: 'Zakharov.ShortMinors.independent_mod' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/ShortMinors.lean:150:0: 'Zakharov.ShortMinors.saturated_mod' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2278/2291] Replayed TetraStereo.Combinatorics.ShortExtend
+info: TetraStereo/Combinatorics/ShortExtend.lean:115:0: 'Zakharov.ShortExtend.extend' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/ShortExtend.lean:116:0: 'Zakharov.ShortExtend.row_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2280/2291] Replayed TetraStereo.Combinatorics.ShortWeights
+info: TetraStereo/Combinatorics/ShortWeights.lean:230:0: 'Zakharov.ShortWeights.uniform' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2282/2291] Replayed TetraStereo.Combinatorics.ShortSource
+info: TetraStereo/Combinatorics/ShortSource.lean:106:0: 'Zakharov.Short.prime_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/ShortSource.lean:107:0: 'Zakharov.Short.rational_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2283/2291] Replayed TetraStereo.Combinatorics.ShortDrop
+info: TetraStereo/Combinatorics/ShortDrop.lean:129:0: 'Zakharov.ShortDrop.minor_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/ShortDrop.lean:130:0: 'Zakharov.ShortDrop.dependent_on' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2285/2291] Replayed TetraStereo.Combinatorics.ShortParity
+info: TetraStereo/Combinatorics/ShortParity.lean:140:0: 'Zakharov.ShortParity.bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2290/2291] Replayed TetraStereo.Combinatorics.ShortReduction
+info: TetraStereo/Combinatorics/ShortReduction.lean:99:0: 'Zakharov.Short.affine_reduce' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/ShortReduction.lean:100:0: 'Zakharov.Short.Tree.reduce_fit' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2291/2291] Built TetraStereo.Combinatorics.ShortHeight (4.5s)
+info: TetraStereo/Combinatorics/ShortHeight.lean:81:0: 'Zakharov.Short.good_axes' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/ShortHeight.lean:82:0: 'Zakharov.Short.height_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (2291 jobs).
+bounded Lean build: [44/516] TetraStereo/Combinatorics/ShortIdeal.lean
+ℹ [2277/2353] Replayed TetraStereo.Combinatorics.ShortMinors
+info: TetraStereo/Combinatorics/ShortMinors.lean:148:0: 'Zakharov.ShortMinors.minor_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/ShortMinors.lean:149:0: 'Zakharov.ShortMinors.independent_mod' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/ShortMinors.lean:150:0: 'Zakharov.ShortMinors.saturated_mod' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2278/2353] Replayed TetraStereo.Combinatorics.ShortExtend
+info: TetraStereo/Combinatorics/ShortExtend.lean:115:0: 'Zakharov.ShortExtend.extend' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/ShortExtend.lean:116:0: 'Zakharov.ShortExtend.row_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2280/2353] Replayed TetraStereo.Combinatorics.ShortWeights
+info: TetraStereo/Combinatorics/ShortWeights.lean:230:0: 'Zakharov.ShortWeights.uniform' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2282/2353] Replayed TetraStereo.Combinatorics.ShortSource
+info: TetraStereo/Combinatorics/ShortSource.lean:106:0: 'Zakharov.Short.prime_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/ShortSource.lean:107:0: 'Zakharov.Short.rational_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2283/2353] Replayed TetraStereo.Combinatorics.ShortDrop
+info: TetraStereo/Combinatorics/ShortDrop.lean:129:0: 'Zakharov.ShortDrop.minor_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/ShortDrop.lean:130:0: 'Zakharov.ShortDrop.dependent_on' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2285/2353] Replayed TetraStereo.Combinatorics.ShortParity
+info: TetraStereo/Combinatorics/ShortParity.lean:140:0: 'Zakharov.ShortParity.bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2290/2353] Replayed TetraStereo.Combinatorics.ShortFinite
+info: TetraStereo/Combinatorics/ShortFinite.lean:67:0: 'Zakharov.Short.Tree.list_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2291/2353] Replayed TetraStereo.Combinatorics.ShortCatalogue
+info: TetraStereo/Combinatorics/ShortCatalogue.lean:136:0: 'Zakharov.Short.five_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2353/2353] Built TetraStereo.Combinatorics.ShortIdeal (3.4s)
+info: TetraStereo/Combinatorics/ShortIdeal.lean:84:0: 'Zakharov.Short.sheet_ideal' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (2353 jobs).
+bounded Lean build: [45/516] TetraStereo/Combinatorics/ShortIdealInteger.lean
+ℹ [2276/2292] Replayed TetraStereo.Combinatorics.ShortMinors
+info: TetraStereo/Combinatorics/ShortMinors.lean:148:0: 'Zakharov.ShortMinors.minor_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/ShortMinors.lean:149:0: 'Zakharov.ShortMinors.independent_mod' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/ShortMinors.lean:150:0: 'Zakharov.ShortMinors.saturated_mod' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2277/2292] Replayed TetraStereo.Combinatorics.ShortExtend
+info: TetraStereo/Combinatorics/ShortExtend.lean:115:0: 'Zakharov.ShortExtend.extend' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/ShortExtend.lean:116:0: 'Zakharov.ShortExtend.row_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2279/2292] Replayed TetraStereo.Combinatorics.ShortWeights
+info: TetraStereo/Combinatorics/ShortWeights.lean:230:0: 'Zakharov.ShortWeights.uniform' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2281/2292] Replayed TetraStereo.Combinatorics.ShortSource
+info: TetraStereo/Combinatorics/ShortSource.lean:106:0: 'Zakharov.Short.prime_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/ShortSource.lean:107:0: 'Zakharov.Short.rational_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2282/2292] Replayed TetraStereo.Combinatorics.ShortDrop
+info: TetraStereo/Combinatorics/ShortDrop.lean:129:0: 'Zakharov.ShortDrop.minor_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/ShortDrop.lean:130:0: 'Zakharov.ShortDrop.dependent_on' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2284/2292] Replayed TetraStereo.Combinatorics.ShortParity
+info: TetraStereo/Combinatorics/ShortParity.lean:140:0: 'Zakharov.ShortParity.bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2291/2355] Replayed TetraStereo.Combinatorics.ShortFinite
+info: TetraStereo/Combinatorics/ShortFinite.lean:67:0: 'Zakharov.Short.Tree.list_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2292/2355] Replayed TetraStereo.Combinatorics.ShortCatalogue
+info: TetraStereo/Combinatorics/ShortCatalogue.lean:136:0: 'Zakharov.Short.five_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2353/2355] Replayed TetraStereo.Combinatorics.ShortIdeal
+info: TetraStereo/Combinatorics/ShortIdeal.lean:84:0: 'Zakharov.Short.sheet_ideal' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2355/2355] Built TetraStereo.Combinatorics.ShortIdealInteger (2.8s)
+info: TetraStereo/Combinatorics/ShortIdealInteger.lean:81:0: 'Zakharov.Short.sheet_integer_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/ShortIdealInteger.lean:82:0: 'Zakharov.Short.sheet_prime_dvd' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (2355 jobs).
+bounded Lean build: [46/516] TetraStereo/Combinatorics/ShortIdealSupport.lean
+ℹ [2276/2286] Replayed TetraStereo.Combinatorics.ShortMinors
+info: TetraStereo/Combinatorics/ShortMinors.lean:148:0: 'Zakharov.ShortMinors.minor_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/ShortMinors.lean:149:0: 'Zakharov.ShortMinors.independent_mod' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/ShortMinors.lean:150:0: 'Zakharov.ShortMinors.saturated_mod' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2277/2286] Replayed TetraStereo.Combinatorics.ShortExtend
+info: TetraStereo/Combinatorics/ShortExtend.lean:115:0: 'Zakharov.ShortExtend.extend' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/ShortExtend.lean:116:0: 'Zakharov.ShortExtend.row_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2279/2286] Replayed TetraStereo.Combinatorics.ShortWeights
+info: TetraStereo/Combinatorics/ShortWeights.lean:230:0: 'Zakharov.ShortWeights.uniform' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2281/2286] Replayed TetraStereo.Combinatorics.ShortSource
+info: TetraStereo/Combinatorics/ShortSource.lean:106:0: 'Zakharov.Short.prime_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/ShortSource.lean:107:0: 'Zakharov.Short.rational_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2282/2286] Replayed TetraStereo.Combinatorics.ShortDrop
+info: TetraStereo/Combinatorics/ShortDrop.lean:129:0: 'Zakharov.ShortDrop.minor_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/ShortDrop.lean:130:0: 'Zakharov.ShortDrop.dependent_on' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2285/2356] Replayed TetraStereo.Combinatorics.ShortParity
+info: TetraStereo/Combinatorics/ShortParity.lean:140:0: 'Zakharov.ShortParity.bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2290/2356] Replayed TetraStereo.Combinatorics.ShortFinite
+info: TetraStereo/Combinatorics/ShortFinite.lean:67:0: 'Zakharov.Short.Tree.list_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2291/2356] Replayed TetraStereo.Combinatorics.ShortCatalogue
+info: TetraStereo/Combinatorics/ShortCatalogue.lean:136:0: 'Zakharov.Short.five_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2353/2356] Replayed TetraStereo.Combinatorics.ShortIdeal
+info: TetraStereo/Combinatorics/ShortIdeal.lean:84:0: 'Zakharov.Short.sheet_ideal' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2355/2356] Replayed TetraStereo.Combinatorics.ShortIdealInteger
+info: TetraStereo/Combinatorics/ShortIdealInteger.lean:81:0: 'Zakharov.Short.sheet_integer_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/ShortIdealInteger.lean:82:0: 'Zakharov.Short.sheet_prime_dvd' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2356/2356] Built TetraStereo.Combinatorics.ShortIdealSupport (3.2s)
+info: TetraStereo/Combinatorics/ShortIdealSupport.lean:109:0: 'Zakharov.Short.obstruction_prime_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (2356 jobs).
+bounded Lean build: [47/516] TetraStereo/Combinatorics/ShortPrimitive.lean
+✔ [1883/1883] Built TetraStereo.Combinatorics.ShortPrimitive (1.9s)
+Build completed successfully (1883 jobs).
+bounded Lean build: [48/516] TetraStereo/Combinatorics/ShortSchur.lean
+✔ [1386/1386] Built TetraStereo.Combinatorics.ShortSchur (1.3s)
+Build completed successfully (1386 jobs).
+bounded Lean build: [49/516] TetraStereo/Combinatorics/ShortReductionGraph.lean
+✔ [1912/1912] Built TetraStereo.Combinatorics.ShortReductionGraph (2.8s)
+Build completed successfully (1912 jobs).
+bounded Lean build: [50/516] TetraStereo/Combinatorics/ShortSpecialize.lean
+ℹ [2276/2358] Replayed TetraStereo.Combinatorics.ShortMinors
+info: TetraStereo/Combinatorics/ShortMinors.lean:148:0: 'Zakharov.ShortMinors.minor_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/ShortMinors.lean:149:0: 'Zakharov.ShortMinors.independent_mod' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/ShortMinors.lean:150:0: 'Zakharov.ShortMinors.saturated_mod' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2277/2358] Replayed TetraStereo.Combinatorics.ShortExtend
+info: TetraStereo/Combinatorics/ShortExtend.lean:115:0: 'Zakharov.ShortExtend.extend' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/ShortExtend.lean:116:0: 'Zakharov.ShortExtend.row_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2279/2358] Replayed TetraStereo.Combinatorics.ShortWeights
+info: TetraStereo/Combinatorics/ShortWeights.lean:230:0: 'Zakharov.ShortWeights.uniform' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2281/2358] Replayed TetraStereo.Combinatorics.ShortSource
+info: TetraStereo/Combinatorics/ShortSource.lean:106:0: 'Zakharov.Short.prime_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/ShortSource.lean:107:0: 'Zakharov.Short.rational_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2282/2358] Replayed TetraStereo.Combinatorics.ShortDrop
+info: TetraStereo/Combinatorics/ShortDrop.lean:129:0: 'Zakharov.ShortDrop.minor_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/ShortDrop.lean:130:0: 'Zakharov.ShortDrop.dependent_on' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2284/2358] Replayed TetraStereo.Combinatorics.ShortParity
+info: TetraStereo/Combinatorics/ShortParity.lean:140:0: 'Zakharov.ShortParity.bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2289/2358] Replayed TetraStereo.Combinatorics.ShortFinite
+info: TetraStereo/Combinatorics/ShortFinite.lean:67:0: 'Zakharov.Short.Tree.list_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2290/2358] Replayed TetraStereo.Combinatorics.ShortCatalogue
+info: TetraStereo/Combinatorics/ShortCatalogue.lean:136:0: 'Zakharov.Short.five_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2352/2358] Replayed TetraStereo.Combinatorics.ShortIdeal
+info: TetraStereo/Combinatorics/ShortIdeal.lean:84:0: 'Zakharov.Short.sheet_ideal' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2368/2382] Replayed TetraStereo.Combinatorics.ShortDimension
+info: TetraStereo/Combinatorics/ShortDimension.lean:114:0: 'Zakharov.ShortDimension.dim_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/ShortDimension.lean:115:0: 'Zakharov.ShortDimension.two_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/ShortDimension.lean:116:0: 'Zakharov.ShortDimension.row_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/ShortDimension.lean:117:0: 'Zakharov.ShortDimension.drop' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2369/2382] Replayed TetraStereo.Combinatorics.ShortBuild
+info: TetraStereo/Combinatorics/ShortBuild.lean:101:0: 'Zakharov.Short.prime_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/ShortBuild.lean:102:0: 'Zakharov.Short.unit_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2377/2382] Replayed TetraStereo.Combinatorics.EdelOdd
+info: TetraStereo/Combinatorics/EdelOdd.lean:259:0: 'Zakharov.Edel.Modular.prime_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2378/2382] Replayed TetraStereo.Combinatorics.MomentFive
+info: TetraStereo/Combinatorics/MomentFive.lean:179:0: 'Zakharov.MomentFive.lattice_bound_five' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2379/2382] Replayed TetraStereo.Combinatorics.ShortSizes
+info: TetraStereo/Combinatorics/ShortSizes.lean:118:0: 'Zakharov.Short.weak_eq_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/ShortSizes.lean:119:0: 'Zakharov.Short.weak_eq_boundary_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2380/2382] Replayed TetraStereo.Combinatorics.ShortDet
+info: TetraStereo/Combinatorics/ShortDet.lean:136:0: 'Zakharov.ShortDet.rows_iff_minor' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/ShortDet.lean:137:0: 'Zakharov.ShortDet.affine_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2381/2382] Replayed TetraStereo.Combinatorics.ShortBoundary
+info: TetraStereo/Combinatorics/ShortBoundary.lean:79:0: 'Zakharov.Short.forty_two_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/ShortBoundary.lean:80:0: 'Zakharov.Short.stabilization_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/ShortBoundary.lean:81:0: 'Zakharov.Short.boundary_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [2382/2382] Built TetraStereo.Combinatorics.ShortSpecialize (3.0s)
+Build completed successfully (2382 jobs).
+bounded Lean build: completed [50/516] modules
+MemoryPeak=608120832 SwapPeak=0

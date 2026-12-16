@@ -104,6 +104,22 @@ A coordinate bound gives an explicit good-reduction range for a fixed unit confi
 [Zakharov.Short.bad_simplex](../preprints/zakharov/bounded-tests-2026-12-15/lean/TetraStereo/Combinatorics/ShortExceptional.lean#L43)<br>
 For a full-dimensional unit configuration, each exceptional prime divides a nonzero homogeneous simplex determinant.
 
+## Changing fields at size 43
+
+[Research note and scope](../preprints/zakharov/ideal-tests-2026-12-15/) · [Verification](../preprints/zakharov/ideal-tests-2026-12-15/REPLAY.md)
+
+[Zakharov.Short.char_zero_iff](../preprints/zakharov/ideal-tests-2026-12-15/lean/TetraStereo/Combinatorics/ShortObstruction.lean#L36)<br>
+At sizes 2 through 126, feasibility over a field extending the rationals is equivalent to feasibility over the rationals. The realizing sheet can change.
+
+[Zakharov.Short.forty_two_obstruction](../preprints/zakharov/ideal-tests-2026-12-15/lean/TetraStereo/Combinatorics/ShortObstruction.lean#L46) · [forty_two_ideals](../preprints/zakharov/ideal-tests-2026-12-15/lean/TetraStereo/Combinatorics/ShortObstruction.lean#L51)<br>
+The maximum is 42 precisely when the size-43 product is nonzero, or equivalently when every size-43 sheet generates the unit ideal over the rationals.
+
+[Zakharov.Short.obstruction_prime](../preprints/zakharov/ideal-tests-2026-12-15/lean/TetraStereo/Combinatorics/ShortObstruction.lean#L56) · [sheet_frobenius_iff](../preprints/zakharov/ideal-tests-2026-12-15/lean/TetraStereo/Combinatorics/ShortFrobenius.lean#L50)<br>
+For nonzero products, prime divisors characterize solutions over algebraic closures of prime fields. The additional Frobenius equations test the prime field itself.
+
+[Zakharov.Short.equality_above](../preprints/zakharov/ideal-tests-2026-12-15/lean/TetraStereo/Combinatorics/ShortPrimeIdeal.lean#L64) · [exact_exception](../preprints/zakharov/ideal-tests-2026-12-15/lean/TetraStereo/Combinatorics/ShortPrimeIdeal.lean#L71)<br>
+Given an extremizer and its height bound, a sufficient threshold uses the obstruction at the next size, with a separate case at 126. Above both the height and catalogue cutoffs the theorem gives an exact test for disagreement.
+
 ## Ring reconstruction
 
 **[From atomic coordinates to a ring class · 26 named results](twelve-cell/coordinates.md#proof-register)** includes `profile_from_atoms`, `graph_balance`, `graph_count_eq`, `reconstruction`, `unlabelled_readout` and `atom_readout`.

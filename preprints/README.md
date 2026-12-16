@@ -50,6 +50,10 @@ The largest size of a set with only constant zero sums of length *p* in five dim
 
 A companion proof bounds the number and size of tests in a single certificate. For a full-dimensional unit configuration, every exceptional prime divides a nonzero simplex determinant.
 
+[Changing fields at size 43](zakharov/ideal-tests-2026-12-15/) · [Replay](zakharov/ideal-tests-2026-12-15/REPLAY.md) · [Complete source archive](zakharov/ideal-tests-2026-12-15/reproduction.zip)
+
+The same catalogue admits a solution over the complex numbers exactly when it admits one over the rationals. This gives an integer criterion for the maximum and a way to test individual prime fields. The integer at size 43 has yet to be evaluated.
+
 ## Further studies in ring geometry · 15 December 2026
 
 [Eight questions and their evidence](geometry/2026-12-15/) · [223 Lean entry checks](geometry/2026-12-15/ASSERTIONS.md) · [Register as CSV](geometry/2026-12-15/assertions.csv) · [ZIP checksums](../verification/records/geometry-supplement.sha256)

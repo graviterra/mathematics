@@ -20,7 +20,7 @@
 
 [**A single sum carries the entire measurement field**](preprints/radical-chain/2026-12-15/) · Proved exact degrees for a connected chain of trienes driven by one rational seed and a repeated quartic observation rule.
 
-[**The 43-point question**](preprints/zakharov/bounded-tests-2026-12-15/) · Determinant conditions for the next lattice point and a volume test for exceptional primes.
+[**The 43-point question**](preprints/zakharov/ideal-tests-2026-12-15/) · A characteristic-zero criterion and one integer per size. [Determinant and volume tests](preprints/zakharov/bounded-tests-2026-12-15/)
 
 [Ring class from 216 points](formalizations/twelve-cell/coordinates.md) · How shared endpoints resolve four ties even after permuting the atoms.
 

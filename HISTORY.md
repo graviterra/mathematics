@@ -1,5 +1,9 @@
 # Edition history
 
+## 15 December 2026 · The 43-point question over different fields
+
+[Ten further Lean modules](preprints/zakharov/ideal-tests-2026-12-15/) show that the complete size test has the same answer over every field of characteristic zero. They characterize exceptional primes above the catalogue and height bounds using polynomial ideals and give a sufficient threshold in terms of two quantities still to be evaluated.
+
 ## 15 December 2026 · Guide to the nine new proof packages
 
 Grouped the releases by question and clarified local uniqueness with a unit-circle example in the [collision guide](preprints/projector-collisions/2026-12-15/). Only the exposition and its checksums changed inside that package. The [initial package](https://github.com/graviterra/mathematics/tree/068fd8a10f56414c766cfc1ef80dc5e4a3a8d899/preprints/projector-collisions/2026-12-15/) retains the same Lean files and replay evidence.

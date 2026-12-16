@@ -50,6 +50,8 @@ For [the 140 recorded products](../preprints/arithmetic/notes/mean-batches.csv),
 
 The [bounded tests supplement](../preprints/zakharov/bounded-tests-2026-12-15/) has its own [source archive](../preprints/zakharov/bounded-tests-2026-12-15/reproduction.zip), [replay](../preprints/zakharov/bounded-tests-2026-12-15/REPLAY.md) and checksums. Run `sha256sum -c verification/records/zakharov-bounded-tests.sha256` from the repository root.
 
+The [ideal tests](../preprints/zakharov/ideal-tests-2026-12-15/) combine both proofs in one [506-module archive](../preprints/zakharov/ideal-tests-2026-12-15/reproduction.zip). Run `sha256sum -c verification/records/zakharov-ideal-tests.sha256` before following the [replay instructions](../preprints/zakharov/ideal-tests-2026-12-15/REPLAY.md).
+
 Check the [standalone archive](../preprints/zakharov/2026-12-15/reproduction.zip) before extraction with the following command.
 
 ```bash
