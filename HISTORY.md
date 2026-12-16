@@ -1,5 +1,9 @@
 # Edition history
 
+## 15 December 2026 · A test for proposed recovery exponents
+
+Characterized two-point recovery exponents within a specified class of rational formulas by a necessary and sufficient clipping identity. [Proof and replay package](preprints/uncertainty-exponents/2026-12-15/)
+
 ## 15 December 2026 · Two rings per multiplication
 
 Proved the realization of rational straight-line circuits on a box by a connected triene chain with affine measurement constraints. [Proof and replay package](preprints/triene-circuits/2026-12-15/)

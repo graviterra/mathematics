@@ -2,6 +2,10 @@
 
 [Table of 91 Stereolib entries](library.csv) · [Evidence and citations](../CITATION.md)
 
+## Which uncertainty exponents can measurements produce? · 15 December 2026
+
+For formulas built from sums, minimum, maximum and a common rational scale, one identity characterizes which rates can occur. Linear observations of a compact set realize every passing formula. [Result and scope](uncertainty-exponents/2026-12-15/) · [Replay](uncertainty-exponents/2026-12-15/REPLAY.md) · [Download](uncertainty-exponents/2026-12-15/reproduction.zip)
+
 ## Arithmetic from the squared projections of connected triene rings · 15 December 2026
 
 A circuit with <i>n</i> inputs and <i>b</i> products fits on <i>n</i> + 2<i>b</i> rings. A single geometric construction preserves exact solutions, continuous paths and specified recovery exponents. The model varies unit normals on fixed atom positions. [Result and scope](triene-circuits/2026-12-15/) · [Replay](triene-circuits/2026-12-15/REPLAY.md) · [Download](triene-circuits/2026-12-15/reproduction.zip)

@@ -1,0 +1,11 @@
+Matched sources, build fingerprints and artifact presence for 7 modules
+MemoryMax=4294967296 MemorySwapMax=0
+replaying TetraStereo.KernelOnly
+replaying TetraStereo.Combinatorics.LeapInverseExact
+replaying TetraStereo.Combinatorics.LeapInverseNecessary
+replaying TetraStereo.Combinatorics.LeapInverseFormula
+replaying TetraStereo.Combinatorics.LeapInverseClip
+replaying TetraStereo.Combinatorics.LeapInverseSheets
+replaying TetraStereo.Combinatorics.LeapInverseClassification
+MemoryPeak=341446656 SwapPeak=0
+Kernel replay matched all 7 modules

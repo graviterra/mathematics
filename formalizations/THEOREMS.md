@@ -2,6 +2,12 @@
 
 [Research highlights](../README.md) · [Questions and findings](../CONTENTS.md) · [Proof registers and build records](README.md) · [Offline checks](../verification/)
 
+## A test for proposed recovery exponents
+
+Characterized two-point recovery exponents within a specified class of rational formulas by a necessary and sufficient clipping identity. [Scope and definitions](../preprints/uncertainty-exponents/2026-12-15/)
+
+[`TetraStereo.Combinatorics.Inverse.Form.classification`](../preprints/uncertainty-exponents/2026-12-15/lean/TetraStereo/Combinatorics/LeapInverseClassification.lean#L127) · [`TetraStereo.Combinatorics.Inverse.Form.exact_realization`](../preprints/uncertainty-exponents/2026-12-15/lean/TetraStereo/Combinatorics/LeapInverseClassification.lean#L135) · [`TetraStereo.Combinatorics.Inverse.Form.max_bound`](../preprints/uncertainty-exponents/2026-12-15/lean/TetraStereo/Combinatorics/LeapInverseClassification.lean#L89)
+
 ## Two rings per multiplication
 
 Proved the realization of rational straight-line circuits on a box by a connected triene chain with affine measurement constraints. [Scope and definitions](../preprints/triene-circuits/2026-12-15/)

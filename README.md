@@ -6,6 +6,8 @@
 
 [**Results by subject**](#theorems-and-proofs-by-subject) · [**Lean proofs by name**](formalizations/THEOREMS.md) · [All 20 guides](CONTENTS.md) · [Papers and data](preprints/) · [Reproduce a result](verification/)
 
+**[A test for proposed recovery exponents](preprints/uncertainty-exponents/2026-12-15/)** · For formulas built from sums, minimum, maximum and a common rational scale, one identity characterizes which rates can occur. Linear observations of a compact set realize every passing formula. [Lean proof](preprints/uncertainty-exponents/2026-12-15/lean/TetraStereo/Combinatorics/LeapInverseClassification.lean)
+
 **[Two rings per multiplication](preprints/triene-circuits/2026-12-15/)** · A circuit with <i>n</i> inputs and <i>b</i> products fits on <i>n</i> + 2<i>b</i> rings. A single geometric construction preserves exact solutions, continuous paths and specified recovery exponents. The model varies unit normals on fixed atom positions. [Lean proof](preprints/triene-circuits/2026-12-15/lean/TetraStereo/Combinatorics/LeapGateResults.lean)
 
 **[The sharp limit of local selection tests](preprints/hollow-selection/2026-12-15/)** · For every odd prime <i>p</i>, all groups of at most <i>p</i> − 1 labels can pass, even with arbitrary prime-power counting precision, while every global selection fails. Testing unions of up to <i>p</i> labels guarantees that every selection works. [Lean proof](preprints/hollow-selection/2026-12-15/lean/TetraStereo/Combinatorics/LeapSelectionSharp.lean)

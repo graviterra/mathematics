@@ -2,6 +2,8 @@
 
 [146 named declarations](THEOREMS.md) · [Family guides](../CONTENTS.md) · [Machine-readable register](manifest.json) · [Assertions at the four local entry points](endpoints.csv) · [How to check](../verification/)
 
+[**A test for proposed recovery exponents**](../preprints/uncertainty-exponents/2026-12-15/lean/TetraStereo/Combinatorics/LeapInverseClassification.lean) · 6 new Lean modules. [Full theorem and assumptions](../preprints/uncertainty-exponents/2026-12-15/)
+
 [**Two rings per multiplication**](../preprints/triene-circuits/2026-12-15/lean/TetraStereo/Combinatorics/LeapGateResults.lean) · 12 new Lean modules. [Full theorem and assumptions](../preprints/triene-circuits/2026-12-15/)
 
 [**The sharp limit of local selection tests**](../preprints/hollow-selection/2026-12-15/lean/TetraStereo/Combinatorics/LeapSelectionSharp.lean) · 10 new Lean modules. [Full theorem and assumptions](../preprints/hollow-selection/2026-12-15/)
