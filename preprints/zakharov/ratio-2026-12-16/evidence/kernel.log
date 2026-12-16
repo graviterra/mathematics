@@ -1,0 +1,23 @@
+Matched sources, build fingerprints and artifact presence for 19 modules
+MemoryMax=5368709120 MemorySwapMax=0
+replaying TetraStereo.ZakharovColumns
+replaying TetraStereo.ZakharovSpokes
+replaying TetraStereo.KernelOnly
+replaying TetraStereo.ZakharovEdel
+replaying TetraStereo.ZakharovGlue
+replaying TetraStereo.Zakharov
+replaying TetraStereo.Combinatorics.RatioFive
+replaying TetraStereo.Combinatorics.LatticeFlat
+replaying TetraStereo.Combinatorics.MomentFive
+replaying TetraStereo.Combinatorics.RatioInvariant
+replaying TetraStereo.Combinatorics.EmptySimplexContraction
+replaying TetraStereo.Combinatorics.RatioSpan
+replaying TetraStereo.Combinatorics.EmptySimplexPacking
+replaying TetraStereo.Combinatorics.RatioSupport
+replaying TetraStereo.Combinatorics.LatticeLocal
+replaying TetraStereo.Combinatorics.RatioAction
+replaying TetraStereo.ZakharovLower
+replaying TetraStereo.ZakharovExceptional
+replaying TetraStereo.ZakharovProfiles
+MemoryPeak=330711040 SwapPeak=0
+Kernel replay matched all 19 modules

@@ -22,6 +22,8 @@
 
 **[For every prime *p* > T(106), the finite-field maximum equals the hollow-polytope maximum.](preprints/zakharov/threshold-2026-12-16/)** Lean verifies both inequalities with a cutoff specified by a recurrence. No unknown coordinates or exceptional primes enter that bound. The [formal bounds are 42 ≤ *L*(5) ≤ 125](preprints/zakharov/lattice-2026-12-16/). The exact value remains open.
 
+A [separate four-dimensional theorem](preprints/zakharov/ratio-2026-12-16/) shows when a point passing the cubic tests needs five labels to span it. The two cubic hypotheses remain to be established for the proposed application to a tighter numerical bound.
+
 The key step allows the points to move. A test that succeeds separately on each list of labels can be replaced by one that works globally, under [precise conditions on the field and coordinates](preprints/zakharov/threshold-2026-12-16/#why-local-information-suffices).
 
 [Proof guide](preprints/zakharov/threshold-2026-12-16/PROOF.md) · [Lean theorem](preprints/zakharov/threshold-2026-12-16/lean/TetraStereo/Combinatorics/ShortExactResult.lean#L103) · [Kernel replay](preprints/zakharov/threshold-2026-12-16/REPLAY.md) · [Reproduction package](preprints/zakharov/threshold-2026-12-16/reproduction.zip)

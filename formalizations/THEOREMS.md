@@ -100,6 +100,12 @@ Proved exact degrees for a connected chain of trienes driven by one rational see
 
 [`TetraStereo.Combinatorics.Universal.Rail.fixed_seed`](../preprints/radical-chain/2026-12-15/lean/TetraStereo/Combinatorics/LeapRailResults.lean#L71) · [`TetraStereo.Combinatorics.Universal.Rail.square_class_independent`](../preprints/radical-chain/2026-12-15/lean/TetraStereo/Combinatorics/LeapRailResults.lean#L40) · [`TetraStereo.Combinatorics.Universal.Rail.weighted_primitive`](../preprints/radical-chain/2026-12-15/lean/TetraStereo/Combinatorics/LeapRailResults.lean#L54) · [`TetraStereo.Combinatorics.Universal.Rail.oriented_primitive`](../preprints/radical-chain/2026-12-15/lean/TetraStereo/Combinatorics/LeapRailResults.lean#L63) · [`TetraStereo.Combinatorics.Universal.Rail.observed_projectors`](../preprints/radical-chain/2026-12-15/lean/TetraStereo/Combinatorics/LeapRailResults.lean#L48)
 
+## Cubic tests in four dimensions
+
+Under the [two cubic identities](../preprints/zakharov/ratio-2026-12-16/#hypotheses-and-conclusion) for a hollow prime-field configuration, every subset spanning the extra point contains at least five labels. The ratios separate the vertices.
+
+[`Zakharov.Ratio.Eval.five`](../preprints/zakharov/ratio-2026-12-16/lean/TetraStereo/Combinatorics/RatioFive.lean#L13) · [`no_midpoint`](../preprints/zakharov/ratio-2026-12-16/lean/TetraStereo/Combinatorics/RatioFive.lean#L35) · [`ratio_injective`](../preprints/zakharov/ratio-2026-12-16/lean/TetraStereo/Combinatorics/RatioFive.lean#L51)
+
 ## The numerical interval in dimension five
 
 [`Zakharov.Lattice.interval`](../preprints/zakharov/lattice-2026-12-16/lean/TetraStereo/Combinatorics/LatticeBound.lean#L82) gives 42 ≤ *L*(5) ≤ 125 with no hypotheses. It combines Edel’s lower bound with [`upper`](../preprints/zakharov/lattice-2026-12-16/lean/TetraStereo/Combinatorics/LatticeBound.lean#L70). The upper bound transfers to the prime-field maximum above T(106) by the next theorem.

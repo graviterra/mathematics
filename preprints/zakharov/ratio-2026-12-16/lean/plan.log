@@ -1,0 +1,21 @@
+bounded Lean build: exact topological plan contains 19 modules
+bounded Lean build: dependency selection contains 19 modules
+  TetraStereo.KernelOnly
+  TetraStereo.Combinatorics.EmptySimplexPacking
+  TetraStereo.Combinatorics.EmptySimplexContraction
+  TetraStereo.ZakharovProfiles
+  TetraStereo.ZakharovColumns
+  TetraStereo.ZakharovSpokes
+  TetraStereo.ZakharovExceptional
+  TetraStereo.ZakharovLower
+  TetraStereo.ZakharovGlue
+  TetraStereo.Zakharov
+  TetraStereo.ZakharovEdel
+  TetraStereo.Combinatorics.MomentFive
+  TetraStereo.Combinatorics.LatticeLocal
+  TetraStereo.Combinatorics.LatticeFlat
+  TetraStereo.Combinatorics.RatioSpan
+  TetraStereo.Combinatorics.RatioSupport
+  TetraStereo.Combinatorics.RatioAction
+  TetraStereo.Combinatorics.RatioInvariant
+  TetraStereo.Combinatorics.RatioFive

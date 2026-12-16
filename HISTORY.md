@@ -1,5 +1,9 @@
 # Edition history
 
+## 16 December 2026 · Cubic tests on a four-dimensional face
+
+[The ratio theorem](preprints/zakharov/ratio-2026-12-16/) excludes an extra point on any line through two labels under two cubic identities. Lean checked the implication. The five-dimensional application remains open.
+
 ## 16 December 2026 · An upper bound for the five-dimensional lattice constant
 
 [Six Lean modules](preprints/zakharov/lattice-2026-12-16/) lower this edition’s verified upper bound on *L*(5) from 126 to 125. The proof uses an extra lattice point to localize a quartic relation. The [replay](preprints/zakharov/lattice-2026-12-16/REPLAY.md) covers the 405 modules needed for the interval.
