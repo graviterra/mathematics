@@ -1,5 +1,9 @@
 # Edition history
 
+## 15 December 2026 · Eleven size tests
+
+[The numerical comparison](preprints/zakharov/axes-2026-12-15/) proves equality through dimension four at primes above 2<sup>1,048,576</sup>. In dimension five, only the tests for sizes 43 through 53 can disagree above that cutoff. The two maxima differ by at most six. The [reproduction package](preprints/zakharov/axes-2026-12-15/REPLAY.md) combines 506 previously verified Lean modules with 29 additions.
+
 ## 15 December 2026 · The 43-point question over different fields
 
 [Ten further Lean modules](preprints/zakharov/ideal-tests-2026-12-15/) show that the complete size test has the same answer over every field of characteristic zero. They characterize exceptional primes above the catalogue and height bounds using polynomial ideals and give a sufficient threshold in terms of two quantities still to be evaluated.

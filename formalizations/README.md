@@ -30,6 +30,8 @@ The separate [470-module proof](../preprints/zakharov/2026-12-15/lean/TetraStere
 
 [Changing fields and testing primes](../preprints/zakharov/ideal-tests-2026-12-15/) combines the geometric theorem and the bounded tests. The [proof register](THEOREMS.md#changing-fields-at-size-43) records the exact hypotheses on each prime test.
 
+[Eleven remaining sizes](../preprints/zakharov/axes-2026-12-15/) gives a numerical comparison through dimension five. The [theorem index](THEOREMS.md#eleven-size-tests) states the unconditional cutoff through dimension four and the remaining alternatives in dimension five.
+
 ## Twelve-cell reconstruction
 
 The [coordinate proof and 26 named checks](twelve-cell/coordinates.md) derive the graph statistic from the 216 measured points and recover a unique representative in any atom order. [Replay all 15 modules](twelve-cell/coordinates.md#replay).

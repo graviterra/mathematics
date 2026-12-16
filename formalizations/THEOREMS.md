@@ -120,6 +120,25 @@ For nonzero products, prime divisors characterize solutions over algebraic closu
 [Zakharov.Short.equality_above](../preprints/zakharov/ideal-tests-2026-12-15/lean/TetraStereo/Combinatorics/ShortPrimeIdeal.lean#L64) · [exact_exception](../preprints/zakharov/ideal-tests-2026-12-15/lean/TetraStereo/Combinatorics/ShortPrimeIdeal.lean#L71)<br>
 Given an extremizer and its height bound, a sufficient threshold uses the obstruction at the next size, with a separate case at 126. Above both the height and catalogue cutoffs the theorem gives an exact test for disagreement.
 
+## Eleven size tests
+
+[Result and proof guide](../preprints/zakharov/axes-2026-12-15/) · [Verification](../preprints/zakharov/axes-2026-12-15/REPLAY.md)
+
+All prime comparisons here assume *p* > 2<sup>1,048,576</sup>.
+
+[Zakharov.Last.through_four](../preprints/zakharov/axes-2026-12-15/lean/TetraStereo/Combinatorics/ShortLastFour.lean#L23) · [four_model](../preprints/zakharov/axes-2026-12-15/lean/TetraStereo/Combinatorics/ShortLastFourLower.lean#L8)<br>
+The two maxima agree in every dimension from zero to four. A four-dimensional lattice maximizer has a bounded representative.
+
+[Zakharov.Last.window](../preprints/zakharov/axes-2026-12-15/lean/TetraStereo/Combinatorics/ShortLastGap.lean#L54) · [distance](../preprints/zakharov/axes-2026-12-15/lean/TetraStereo/Combinatorics/ShortLastGap.lean#L62) · [outside](../preprints/zakharov/axes-2026-12-15/lean/TetraStereo/Combinatorics/ShortLastGap.lean#L83)<br>
+The five-dimensional maxima differ by at most six. At every size outside 43 through 53, existence on one side is equivalent to existence on the other.
+
+[Zakharov.Last.large_equality](../preprints/zakharov/axes-2026-12-15/lean/TetraStereo/Combinatorics/ShortLastGap.lean#L74) · [tetra_sharp](../preprints/zakharov/axes-2026-12-15/lean/TetraStereo/Combinatorics/SmallSpatialSharp.lean#L47)<br>
+Equality follows if either five-dimensional maximum reaches 54 or if the dimension-four maximum reaches 27. The upper end of the discrepancy interval uses parity on a family of eighteen lines.
+
+[Zakharov.Last.eleven](../preprints/zakharov/axes-2026-12-15/lean/TetraStereo/Combinatorics/ShortLastFive.lean#L32) · [eleven_dvd](../preprints/zakharov/axes-2026-12-15/lean/TetraStereo/Combinatorics/ShortLastFive.lean#L59) · [lattice_test](../preprints/zakharov/axes-2026-12-15/lean/TetraStereo/Combinatorics/ShortLastFive.lean#L72)<br>
+Eleven comparisons of ideal tests characterize equality. An upward jump requires the prime to divide a positive product of the nonzero obstruction integers in that interval. The product has yet to be evaluated.
+
+
 ## Ring reconstruction
 
 **[From atomic coordinates to a ring class · 26 named results](twelve-cell/coordinates.md#proof-register)** includes `profile_from_atoms`, `graph_balance`, `graph_count_eq`, `reconstruction`, `unlabelled_readout` and `atom_readout`.

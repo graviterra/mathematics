@@ -1,0 +1,33 @@
+Matched sources, build fingerprints and artifact presence for 535 modules
+MemoryMax=5368709120 MemorySwapMax=0
+replaying TetraStereo.Combinatorics.ThresholdNumbers
+replaying TetraStereo.Combinatorics.SmallTwenty
+replaying TetraStereo.Combinatorics.SmallSpatialSharp
+replaying TetraStereo.Combinatorics.SmallSpatialProject
+replaying TetraStereo.Combinatorics.SmallSpatialCovers
+replaying TetraStereo.Combinatorics.SmallSpatialChart
+replaying TetraStereo.Combinatorics.SmallPlanePrime
+replaying TetraStereo.Combinatorics.SmallPlaneLine
+replaying TetraStereo.Combinatorics.SmallPlaneField
+replaying TetraStereo.Combinatorics.SmallPlane
+replaying TetraStereo.Combinatorics.SmallNine
+replaying TetraStereo.Combinatorics.SmallLinearSparse
+replaying TetraStereo.Combinatorics.SmallLinearLift
+replaying TetraStereo.Combinatorics.SmallLinear
+replaying TetraStereo.Combinatorics.SmallDouble
+replaying TetraStereo.Combinatorics.ShortLastWindow
+replaying TetraStereo.Combinatorics.ShortLastTransfer
+replaying TetraStereo.Combinatorics.ShortLastThree
+replaying TetraStereo.Combinatorics.ShortLastSpatial
+replaying TetraStereo.Combinatorics.ShortLastRank
+replaying TetraStereo.Combinatorics.ShortLastMinor
+replaying TetraStereo.Combinatorics.ShortLastGap
+replaying TetraStereo.Combinatorics.ShortLastFrame
+replaying TetraStereo.Combinatorics.ShortLastFourLower
+replaying TetraStereo.Combinatorics.ShortLastFour
+replaying TetraStereo.Combinatorics.ShortLastFlat
+replaying TetraStereo.Combinatorics.ShortLastFive
+replaying TetraStereo.Combinatorics.ShortLastCenter
+replaying TetraStereo.Combinatorics.ShortLastCases
+MemoryPeak=514326528 SwapPeak=0
+Kernel replay matched all 29 additions

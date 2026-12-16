@@ -20,6 +20,8 @@
 
 [**A single sum carries the entire measurement field**](preprints/radical-chain/2026-12-15/) · Proved exact degrees for a connected chain of trienes driven by one rational seed and a repeated quartic observation rule.
 
+[**Eleven sizes remain in the prime comparison**](preprints/zakharov/axes-2026-12-15/) · A numerical cutoff through dimension four and a gap of at most six in dimension five. [Lean statements](formalizations/THEOREMS.md#eleven-size-tests)
+
 [**The 43-point question**](preprints/zakharov/ideal-tests-2026-12-15/) · A characteristic-zero criterion and one integer per size. [Determinant and volume tests](preprints/zakharov/bounded-tests-2026-12-15/)
 
 [Ring class from 216 points](formalizations/twelve-cell/coordinates.md) · How shared endpoints resolve four ties even after permuting the atoms.

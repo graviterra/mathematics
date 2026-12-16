@@ -54,6 +54,10 @@ A companion proof bounds the number and size of tests in a single certificate. F
 
 The same catalogue admits a solution over the complex numbers exactly when it admits one over the rationals. This gives an integer criterion for the maximum and a way to test individual prime fields. The integer at size 43 has yet to be evaluated.
 
+[Eleven remaining sizes](zakharov/axes-2026-12-15/) · [Replay](zakharov/axes-2026-12-15/REPLAY.md) · [Complete source archive](zakharov/axes-2026-12-15/reproduction.zip)
+
+For primes above 2<sup>1,048,576</sup> the maxima agree through dimension four. In dimension five, the size tests agree outside 43 through 53 and the two maxima differ by at most six. Full numerical stabilization in dimension five and the exact value of the maximum remain open.
+
 ## Further studies in ring geometry · 15 December 2026
 
 [Eight questions and their evidence](geometry/2026-12-15/) · [223 Lean entry checks](geometry/2026-12-15/ASSERTIONS.md) · [Register as CSV](geometry/2026-12-15/assertions.csv) · [ZIP checksums](../verification/records/geometry-supplement.sha256)
