@@ -12,6 +12,8 @@ Two different systems can agree on every walk tested separately. Count how many 
 
 [Three related studies](ring-order/2026-12-16/) connect [four-site recovery](ring-order/2026-12-16/four-site-recovery/), [unbounded order](ring-order/2026-12-16/ring-measurement-hierarchy/) and an [exact polynomial law](ring-order/2026-12-16/ring-order-law.pdf). [Checksums](../verification/records/ring-order.sha256)
 
+The [Fourier supplement](ring-order/2026-12-16/fourier/) closes the growth bound for every length. It proves a common-shift theorem even when Fourier coefficients vanish. [Lean source](ring-order/2026-12-16/lean/TetraStereo/Combinatorics/FourLawFUpper.lean) · [314-module archive](ring-order/2026-12-16/fourier/reproduction.zip)
+
 ## What a ring measurement preserves · 16 December 2026
 
 [15 studies](ring-observations/2026-12-16/) connect common orientations, joint motion and the limits of pooled readings. [Larger rings](ring-observations/2026-12-16/four-counts/) · [Hinged chains](ring-observations/2026-12-16/moving-rates/) · [Checksums](../verification/records/ring-observations.sha256)

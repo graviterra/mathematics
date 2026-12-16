@@ -24,7 +24,16 @@ The names below are relative to `TetraStereo.Combinatorics.UniversalStereo.MolMi
 
 ## How many sites determine a ring?
 
-[Measurement model and paper](../preprints/ring-order/2026-12-16/) · Names here belong to `TetraStereo.Four`. The last item has two explicit hypotheses.
+[Measurement model and paper](../preprints/ring-order/2026-12-16/) · Names here belong to `TetraStereo.Four`. The [Fourier supplement](../preprints/ring-order/2026-12-16/fourier/) discharges both reconstruction hypotheses.
+
+- [`Law.fourier_upper`](../preprints/ring-order/2026-12-16/lean/TetraStereo/Combinatorics/FourLawFUpper.lean#L15) Every positive length satisfies W(n) ≤ 18(ω(n) + 3).
+- [`Law.bounded_iff`](../preprints/ring-order/2026-12-16/lean/TetraStereo/Combinatorics/FourLawFUpper.lean#L25) Bounded order on a family is equivalent to bounded distinct-prime counts.
+- [`Law.parity_upper`](../preprints/ring-order/2026-12-16/lean/TetraStereo/Combinatorics/FourLawFUpper.lean#L36) Equality of the full parity table at the stated order is equivalent to orbit membership.
+- [`Law.linear_growth`](../preprints/ring-order/2026-12-16/lean/TetraStereo/Combinatorics/FourLawFScale.lean#L30) For n > 1, the order lies between ω(n)/2 and 72ω(n).
+- [`Law.Spectral.helly`](../preprints/ring-order/2026-12-16/lean/TetraStereo/Combinatorics/FourLawFHelly.lean#L18) A conflict among character equations has a witness of size at most d + 1 under the torsion bound.
+- [`Law.Spectral.reconstruct`](../preprints/ring-order/2026-12-16/lean/TetraStereo/Combinatorics/FourLawFAbelian.lean) Rational channels on a finite abelian group share one shift at order 3(d + 1).
+- [`Law.Spectral.inner_bound`](../preprints/ring-order/2026-12-16/lean/TetraStereo/Combinatorics/FourLawFInner.lean#L38) Six-point reconstruction up to translation for binary words.
+- [`Law.Spectral.outer_bound`](../preprints/ring-order/2026-12-16/lean/TetraStereo/Combinatorics/FourLawFOuter.lean#L40) One step and color choice work for all inner tests.
 
 - [`Law.max_contact`](../preprints/ring-order/2026-12-16/lean/TetraStereo/Combinatorics/FourLawPolynomial.lean#L69) Maximum root multiplicity gives the exact order at a length.
 - [`Law.depth_law`](../preprints/ring-order/2026-12-16/lean/TetraStereo/Combinatorics/FourLawPolynomial.lean#L59) First separation of two inequivalent words.
@@ -37,7 +46,7 @@ The names below are relative to `TetraStereo.Combinatorics.UniversalStereo.MolMi
 - [`Rise.every_even_order`](../preprints/ring-order/2026-12-16/lean/TetraStereo/Combinatorics/FourRiseResults.lean#L26) Every even order from four onward occurs.
 - [`Eleven.exact_six`](../preprints/ring-order/2026-12-16/lean/TetraStereo/Combinatorics/FourSix.lean#L33) Length eleven needs six sites.
 - [`complete`](../preprints/ring-order/2026-12-16/lean/TetraStereo/Combinatorics/FourResults.lean#L16) Four-site recovery of the original period under the stated promises.
-- [`Law.rank_bridge`](../preprints/ring-order/2026-12-16/lean/TetraStereo/Combinatorics/FourLawResults.lean#L50) The growth bound, conditional on two reconstruction premises.
+- [`Law.rank_bridge`](../preprints/ring-order/2026-12-16/lean/TetraStereo/Combinatorics/FourLawResults.lean#L50) Original reduction to the two reconstruction premises proved above.
 
 ## Joint motion and pooled observations
 

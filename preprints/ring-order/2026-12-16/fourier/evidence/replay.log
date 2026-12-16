@@ -1,0 +1,21 @@
+Aggregate MemoryMax 5368709120, MemorySwapMax 0, scope /sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/app.slice/run-p2038685-i2037621.scope
+replaying TetraStereo.Combinatorics.FourLawFScale
+replaying TetraStereo.Combinatorics.FourLawFUpper
+replaying TetraStereo.Combinatorics.FourLawFOuter
+replaying TetraStereo.Combinatorics.FourLawFChannels
+replaying TetraStereo.Combinatorics.FourLawFInner
+replaying TetraStereo.Combinatorics.FourLawFCRT
+replaying TetraStereo.Combinatorics.FourLawFTwo
+replaying TetraStereo.Combinatorics.FourLawFAbelian
+replaying TetraStereo.Combinatorics.FourLawFHelly
+replaying TetraStereo.Combinatorics.FourLawFConflict
+replaying TetraStereo.Combinatorics.FourLawFIndependent
+replaying TetraStereo.Combinatorics.FourLawFPacking
+replaying TetraStereo.Combinatorics.FourLawFProject
+replaying TetraStereo.Combinatorics.FourLawFWave
+replaying TetraStereo.Combinatorics.FourLawFUnits
+replaying TetraStereo.Combinatorics.FourLawFRational
+replaying TetraStereo.Combinatorics.FourLawFRadius
+replaying TetraStereo.Combinatorics.FourLawFInvert
+replaying TetraStereo.Combinatorics.FourLawFDeck
+replaying TetraStereo.Combinatorics.FourLawFLinear

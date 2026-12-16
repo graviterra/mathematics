@@ -4,6 +4,8 @@ The original [Stereolib library](../preprints/library.csv) is pinned to revision
 
 [Universal reconstruction of finite systems of reversible moves](../preprints/reversible-reconstruction/2026-12-16/verification.md) · [PDF](../preprints/reversible-reconstruction/2026-12-16/universal-reconstruction.pdf) · [Source archive](../preprints/reversible-reconstruction/2026-12-16/reproduction.zip) · [Checksums](records/reversible-reconstruction.sha256). Run `sha256sum --check verification/records/reversible-reconstruction.sha256` from the repository root. The [inspection guide](../preprints/reversible-reconstruction/2026-12-16/BUILDING.md) covers 36 checked targets and their local dependencies.
 
+[Unrestricted ring bound](../preprints/ring-order/2026-12-16/fourier/REPLAY.md) · [Archive checksum](records/ring-order-fourier.sha256). The supplement contains 314 Lean modules. The 20 additions passed a separate kernel replay.
+
 [Exact order of binary ring measurements](../preprints/ring-order/2026-12-16/REPLAY.md) · [Three archive checksums](records/ring-order.sha256). The package contains 294 Lean modules, a separate replay for the 15 additions, an integer census through length 21 and a direct check through length 13.
 
 [Ring observations and motion](../preprints/ring-observations/2026-12-16/) · 15 source packages with [SHA-256 checksums](records/ring-observations.sha256). Run `sha256sum --check verification/records/ring-observations.sha256` from the repository root, then verify the enclosed manifests after extracting each ZIP separately. The [1,470-site verification](../preprints/ring-observations/2026-12-16/four-counts/) includes an exact calculation with a saved output.

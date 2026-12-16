@@ -1,6 +1,6 @@
 # How many sites determine a binary ring?
 
-[**Download the complete proof package**](reproduction.zip) · [Manuscript](ring-order-law.pdf) · [LaTeX](ring-order-law.tex) · [Lean entry point](lean/TetraStereo/Combinatorics/FourLawResults.lean) · [Census](census.txt) · [Verification](REPLAY.md)
+[**Unrestricted Fourier proof**](fourier/) · [314-module archive](fourier/reproduction.zip) · [Original study package](reproduction.zip) · [Manuscript](ring-order-law.pdf) · [LaTeX](ring-order-law.tex) · [Lean entry point](lean/TetraStereo/Combinatorics/FourLawResults.lean) · [Census](census.txt) · [Verification](REPLAY.md)
 
 The ring has a binary word of length n > 0. We identify words under translation, multiplication by any invertible residue and an optional global exchange of colors. The scanner reports an odd-parity count over all starts and all steps for each list of offsets. At even positive order k these readings are equivalent to all invariant polynomials of degree at most k. The same number of sites may allow many readings. This model differs from ordinary rotation or dihedral equivalence.
 
@@ -39,7 +39,8 @@ The Lean namespace is `TetraStereo.Four.Law`. Each row links to the defining fil
 | Repetition preserves comparisons, divisibility implies monotonicity | [repeat_iff, divides](lean/TetraStereo/Combinatorics/FourLawRepeat.lean) |
 | Quadratic data determine all repeating block lengths | [same_block, primitive_cutoff](lean/TetraStereo/Combinatorics/FourLawPrimitive.lean) |
 | r independent coprime factors of size at least five force order at least r for r ≥ 3 | [cycle_bound, primes_lower, omega_bound](lean/TetraStereo/Combinatorics/FourLawRank.lean) |
-| Two-stage upper bound with hypotheses | [outer_eq, compose_bounds](lean/TetraStereo/Combinatorics/FourLawComposition.lean) |
+| Unrestricted bound and bounded families | [fourier_upper, bounded_iff, parity_upper](lean/TetraStereo/Combinatorics/FourLawFUpper.lean) · [linear_growth](lean/TetraStereo/Combinatorics/FourLawFScale.lean) |
+| Two-stage reduction | [outer_eq, compose_bounds](lean/TetraStereo/Combinatorics/FourLawComposition.lean) |
 | Primitive divisor formula, actual parity counts, template test and bound at 6,126,120 | [primitive_law, exact_parity, templates, eight](lean/TetraStereo/Combinatorics/FourLawResults.lean) |
 
 In Lean, `good n k` tests whether every pair tied at k is tied at 2n. The latter order separates all orbits by the minority theorem. The orders below 2n where the test fails form an initial segment. Its size is `orderAt n`. The polynomial maximum and the least sufficient order both equal this integer. The Python implementation accelerates this search by using representatives, even degrees and diagonal moment groups.
@@ -48,6 +49,6 @@ In Lean, `good n k` tests whether every pair tied at k is tied at 2n. The latter
 
 The exact answer varies among primes. Lean verifies the lower bound ω(n) ≤ W(n) + 2. An earlier signed-cycle construction, included here, gives a pair with first separating order eight at n = 6,126,120. Its existence proves W(n) ≥ 8 at that length.
 
-Sections 6 and 7 give a paper proof of W(n) ≤ 18(ω(n)+3). Together the arguments imply that a family has bounded order exactly when the numbers of distinct prime divisors are bounded. Section 9 gives the paper bound W(p) ≤ 18 for prime p. The Fourier reconstruction lemma and its use to discharge the two explicit assumptions of `rank_bridge` remain outside Lean. The manuscript discusses the related work of Pebody, Radcliffe and Scott, signed-graph switching and group-averaged kernels. Historical priority and independent mathematical review remain open.
+The [new Lean supplement](fourier/) proves W(n) ≤ 18(ω(n) + 3) for every positive n and discharges both premises of `rank_bridge`. A family has bounded measurement order exactly when its numbers of distinct prime divisors are bounded. The original PDF predates this formalization. The sharper special bounds in Section 9, including W(p) ≤ 18 for odd primes, remain paper arguments. The manuscript discusses the related work of Pebody, Radcliffe and Scott, signed-graph switching and group-averaged kernels. Historical priority and independent mathematical review remain open.
 
 The computation through 21 and separate scanner check through 13 are finite program checks. No laboratory measurement, physical realizability, general chemical interpretation or statistical robustness is inferred. The source extraction and manuscript are local research materials.
