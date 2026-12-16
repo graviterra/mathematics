@@ -1,0 +1,17 @@
+Matched sources, build fingerprints and artifact presence for 13 modules
+MemoryMax=4294967296 MemorySwapMax=0
+replaying TetraStereo.KernelOnly
+replaying TetraStereo.Combinatorics.LeapSelectionAssembly
+replaying TetraStereo.Combinatorics.LeapSelectionSlots
+replaying TetraStereo.Combinatorics.LeapSelectionTernary
+replaying TetraStereo.Combinatorics.LeapSelectionCount
+replaying TetraStereo.Combinatorics.LeapSelectionLift
+replaying TetraStereo.Combinatorics.LeapHJ
+replaying TetraStereo.Combinatorics.LeapSelectionSharp
+replaying TetraStereo.Combinatorics.EmptySimplexContraction
+replaying TetraStereo.Combinatorics.EmptySimplexPacking
+replaying TetraStereo.Combinatorics.LeapLine
+replaying TetraStereo.Combinatorics.LeapSelectionClasses
+replaying TetraStereo.Combinatorics.LeapColor
+MemoryPeak=312483840 SwapPeak=0
+Kernel replay matched all 13 modules

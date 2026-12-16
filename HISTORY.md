@@ -1,5 +1,9 @@
 # Edition history
 
+## 15 December 2026 · The sharp limit of local selection tests
+
+Proved the sharp testing depth for disjoint supports over an odd prime field, including the failure of any prescribed finite number of hollow sets to meet all supports in the examples. [Proof and replay package](preprints/hollow-selection/2026-12-15/)
+
 ## 15 December 2026 · A single sum carries the entire measurement field
 
 Proved exact degrees for a connected chain of trienes driven by one rational seed and a repeated quartic observation rule. [Proof and replay package](preprints/radical-chain/2026-12-15/)

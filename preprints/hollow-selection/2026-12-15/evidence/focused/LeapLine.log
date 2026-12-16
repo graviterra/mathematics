@@ -1,0 +1,10 @@
+Aggregate MemoryMax 5368709120, MemorySwapMax 0, scope /sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/app.slice/run-p561845-i626744.scope
+bounded Lean build: exact topological plan contains 51 modules
+bounded Lean build: dependency selection contains 2 modules
+bounded Lean build: [1/51] cached TetraStereo/KernelOnly.lean
+bounded Lean build: [2/51] TetraStereo/Combinatorics/LeapLine.lean
+✔ [677/707] Built Mathlib.Data.Fintype.Shrink (1.1s)
+✔ [706/707] Built Mathlib.Combinatorics.HalesJewett (1.7s)
+✔ [707/707] Built TetraStereo.Combinatorics.LeapLine (999ms)
+Build completed successfully (707 jobs).
+bounded Lean build: completed [2/51] modules

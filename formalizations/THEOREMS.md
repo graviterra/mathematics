@@ -2,6 +2,12 @@
 
 [Research highlights](../README.md) · [Questions and findings](../CONTENTS.md) · [Proof registers and build records](README.md) · [Offline checks](../verification/)
 
+## The sharp limit of local selection tests
+
+Proved the sharp testing depth for disjoint supports over an odd prime field, including the failure of any prescribed finite number of hollow sets to meet all supports in the examples. [Scope and definitions](../preprints/hollow-selection/2026-12-15/)
+
+[`EmptySimplex.Leap.Selection.sharp`](../preprints/hollow-selection/2026-12-15/lean/TetraStereo/Combinatorics/LeapSelectionSharp.lean#L27) · [`EmptySimplex.Leap.Selection.every_selection`](../preprints/hollow-selection/2026-12-15/lean/TetraStereo/Combinatorics/LeapSelectionSharp.lean#L11)
+
 ## A single sum carries the entire measurement field
 
 Proved exact degrees for a connected chain of trienes driven by one rational seed and a repeated quartic observation rule. [Scope and definitions](../preprints/radical-chain/2026-12-15/)
