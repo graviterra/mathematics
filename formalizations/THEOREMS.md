@@ -34,6 +34,22 @@ The two formulations admit the same vertex counts in every dimension.
 
 This release leaves the exact value of *L*(5) and the numerical threshold unspecified. [Proof guide](../preprints/zakharov/2026-12-15/zakharov/) · [Replay and axioms](../preprints/zakharov/2026-12-15/REPLAY.md) · [Cite the theorem](../CITATION.md#zakharovs-stabilization-conjecture-in-dimension-five)
 
+## Bounded tests and exceptional primes
+
+[Can a 43rd point fit?](../preprints/zakharov/bounded-tests-2026-12-15/) · [Proof outline](../preprints/zakharov/bounded-tests-2026-12-15/PROOF.md) · [Replay](../preprints/zakharov/bounded-tests-2026-12-15/REPLAY.md)
+
+[Zakharov.Short.forty_two_iff](../preprints/zakharov/bounded-tests-2026-12-15/lean/TetraStereo/Combinatorics/ShortBoundary.lean#L58)<br>
+The lattice maximum is 42 exactly when the 43-label catalogue is infeasible over the rationals.
+
+[Zakharov.Short.stabilization_iff](../preprints/zakharov/bounded-tests-2026-12-15/lean/TetraStereo/Combinatorics/ShortBoundary.lean#L63)<br>
+For every prime *p* > 2<sup>12074</sup>, equality is equivalent to agreement on feasibility at sizes 43 through 126. The theorem leaves agreement to be proved.
+
+[Zakharov.Short.good_axes](../preprints/zakharov/bounded-tests-2026-12-15/lean/TetraStereo/Combinatorics/ShortHeight.lean#L58)<br>
+A coordinate bound gives an explicit good-reduction range for a fixed unit configuration.
+
+[Zakharov.Short.bad_simplex](../preprints/zakharov/bounded-tests-2026-12-15/lean/TetraStereo/Combinatorics/ShortExceptional.lean#L43)<br>
+For a full-dimensional unit configuration, each exceptional prime divides a nonzero homogeneous simplex determinant.
+
 ## Ring reconstruction
 
 **[From atomic coordinates to a ring class · 26 named results](twelve-cell/coordinates.md#proof-register)** includes `profile_from_atoms`, `graph_balance`, `graph_count_eq`, `reconstruction`, `unlabelled_readout` and `atom_readout`.

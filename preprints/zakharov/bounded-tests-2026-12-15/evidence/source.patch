@@ -1,0 +1,12 @@
+--- a/TetraStereo/Combinatorics/MomentFive.lean
++++ b/TetraStereo/Combinatorics/MomentFive.lean
+@@ -181 +180,0 @@
+-
+--- a/TetraStereo/Combinatorics/ThresholdNumbers.lean
++++ b/TetraStereo/Combinatorics/ThresholdNumbers.lean
+@@ -8 +8,2 @@
+-The short-row and field transfer lemmas remain written arguments.
++The short-row construction is in ShortBuild. PivotHeight and RationalTransfer
++handle the univariate inputs. Deriving those inputs from geometry remains open in Lean.
+@@ -307 +307,0 @@
+-

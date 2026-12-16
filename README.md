@@ -18,6 +18,8 @@ The left side is the largest possible set size. The right side is the largest ve
 
 [Proof guide](preprints/zakharov/2026-12-15/zakharov/) · [Eight named results](formalizations/THEOREMS.md#zakharovs-conjecture-in-dimension-five) · [Verification](preprints/zakharov/2026-12-15/REPLAY.md) · [Cite the proof](CITATION.md#zakharovs-stabilization-conjecture-in-dimension-five)
 
+**[Can a 43rd point fit?](preprints/zakharov/bounded-tests-2026-12-15/)** Lean proves that *L*(5) = 42 exactly when a finite family of determinant tests on 215 rational coordinates has no solution. Each individual determinant involves at most seven labels. The same catalogue applies over sufficiently large prime fields. Deciding whether the 43 points exist remains open. [What can go wrong at a prime?](preprints/zakharov/bounded-tests-2026-12-15/#which-primes-can-spoil-a-given-configuration)
+
 **[Which distances meet at the same atom?](formalizations/twelve-cell/coordinates.md)** · Six counts leave four pairs of ring patterns tied. One bit from a proximity graph separates them all. [Lean proves](formalizations/twelve-cell/coordinates.md#proof-register) that the 216 points may arrive in any order, with errors up to 0.000100 Å per coordinate in the twelve-cell model.
 
 **[A first measurement saves one position on a ring](formalizations/twelve-cell/)** · One fixed pattern needs five positions. Let the count of opposite-cell disagreements choose the pattern and four suffice. The [18 named results](formalizations/twelve-cell/#proof-register) cover all 4,096 binary inputs in the twelve-cell model.

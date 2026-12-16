@@ -8,6 +8,8 @@ Each entry identifies the scope of the selected declarations. The register uses 
 
 The separate [470-module proof](../preprints/zakharov/2026-12-15/lean/TetraStereo/Combinatorics/FiveStable.lean) proves `Zakharov.conjecture_1_6_five`, `Zakharov.stable_five` and `Zakharov.through_five`. The [geometric formulation](../preprints/zakharov/2026-12-15/lean/TetraStereo/Combinatorics/FaceVertices.lean) uses rational faces and their intrinsic affine lattices. Its [source inventory](../preprints/zakharov/2026-12-15/lean/plan.log) and [replay](../preprints/zakharov/2026-12-15/REPLAY.md) are independent of the selected-declaration register above.
 
+[Bounded affine tests](../preprints/zakharov/bounded-tests-2026-12-15/) give the [43-label equivalence](../preprints/zakharov/bounded-tests-2026-12-15/lean/TetraStereo/Combinatorics/ShortBoundary.lean#L58) and the [height bound for fixed coordinates](../preprints/zakharov/bounded-tests-2026-12-15/lean/TetraStereo/Combinatorics/ShortHeight.lean#L66). The [theorem index](THEOREMS.md#bounded-tests-and-exceptional-primes) separates the catalogue cutoff from the stabilization question.
+
 ## Twelve-cell reconstruction
 
 The [coordinate proof and 26 named checks](twelve-cell/coordinates.md) derive the graph statistic from the 216 measured points and recover a unique representative in any atom order. [Replay all 15 modules](twelve-cell/coordinates.md#replay).

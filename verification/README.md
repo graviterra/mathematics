@@ -30,6 +30,8 @@ For [the 140 recorded products](../preprints/arithmetic/notes/mean-batches.csv),
 
 ## Zakharov’s conjecture in dimension five
 
+The [bounded tests supplement](../preprints/zakharov/bounded-tests-2026-12-15/) has its own [source archive](../preprints/zakharov/bounded-tests-2026-12-15/reproduction.zip), [replay](../preprints/zakharov/bounded-tests-2026-12-15/REPLAY.md) and checksums. Run `sha256sum -c verification/records/zakharov-bounded-tests.sha256` from the repository root.
+
 Check the [standalone archive](../preprints/zakharov/2026-12-15/reproduction.zip) before extraction with the following command.
 
 ```bash

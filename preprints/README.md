@@ -10,6 +10,10 @@ Start with the [twenty family guides](../CONTENTS.md) for a short argument and i
 
 The largest size of a set with only constant zero sums of length *p* in five dimensions eventually equals the vertex maximum for hollow rational polytopes. The proof supplies no explicit threshold or numerical value of the maximum.
 
+[Can a 43rd point fit?](zakharov/bounded-tests-2026-12-15/) · [Finite catalogue and exceptional primes](zakharov/bounded-tests-2026-12-15/PROOF.md) · [Reproduction archive](zakharov/bounded-tests-2026-12-15/reproduction.zip)
+
+A companion proof bounds the number and size of tests in a single certificate. For a full-dimensional unit configuration, every exceptional prime divides a nonzero simplex determinant.
+
 ## Further studies in ring geometry · 15 December 2026
 
 [Eight questions and their evidence](geometry/2026-12-15/) · [223 Lean entry checks](geometry/2026-12-15/ASSERTIONS.md) · [Register as CSV](geometry/2026-12-15/assertions.csv) · [ZIP checksums](../verification/records/geometry-supplement.sha256)

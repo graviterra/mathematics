@@ -1,5 +1,9 @@
 # Edition history
 
+## 15 December 2026 · Bounded tests for hollowness
+
+[Can a 43rd point fit?](preprints/zakharov/bounded-tests-2026-12-15/) gives a common finite family of determinant conditions for the lattice and large-prime problems. For an integral configuration in dimension five with coordinate magnitudes at most *H* ≥ 1, every prime above 720 *H*<sup>5</sup> preserves hollowness. The [focused replay](preprints/zakharov/bounded-tests-2026-12-15/REPLAY.md) covers both results. The exact maximum and a numerical stabilization threshold remain open.
+
 ## 15 December 2026 · Citation and reuse
 
 Added [versioned citations and reuse terms](CITATION.md) for the collection. Graviterra licenses its original writing and figures under [CC BY 4.0](LICENSE) and its original software under [Apache 2.0](formalizations/lean/LICENSE). Existing licenses and specific notices remain in force. The archived studies and proof sources are unchanged.
