@@ -1,0 +1,45 @@
+MemoryMax=4294967296 MemorySwapMax=0
+bounded Lean build: exact topological plan contains 747 modules
+bounded Lean build: dependency selection contains 23 modules
+bounded Lean build: [1/747] cached TetraStereo/KernelOnly.lean
+bounded Lean build: [2/747] cached TetraStereo/ZakharovProfiles.lean
+bounded Lean build: [3/747] cached TetraStereo/ZakharovColumns.lean
+bounded Lean build: [4/747] cached TetraStereo/ZakharovSpokes.lean
+bounded Lean build: [5/747] cached TetraStereo/ZakharovExceptional.lean
+bounded Lean build: [6/747] cached TetraStereo/Combinatorics/EmptySimplexPacking.lean
+bounded Lean build: [7/747] cached TetraStereo/Combinatorics/EmptySimplexContraction.lean
+bounded Lean build: [8/747] cached TetraStereo/ZakharovLower.lean
+bounded Lean build: [9/747] cached TetraStereo/ZakharovGlue.lean
+bounded Lean build: [10/747] cached TetraStereo/Zakharov.lean
+bounded Lean build: [11/747] cached TetraStereo/ZakharovEdel.lean
+bounded Lean build: [12/747] cached TetraStereo/Combinatorics/MomentFive.lean
+bounded Lean build: [13/747] cached TetraStereo/Combinatorics/LatticeLocal.lean
+bounded Lean build: [14/747] cached TetraStereo/Combinatorics/LatticeFlat.lean
+bounded Lean build: [15/747] cached TetraStereo/Combinatorics/ShortMinors.lean
+bounded Lean build: [16/747] cached TetraStereo/Combinatorics/RatioSpan.lean
+bounded Lean build: [17/747] cached TetraStereo/Combinatorics/RatioSupport.lean
+bounded Lean build: [18/747] cached TetraStereo/Combinatorics/RatioAction.lean
+bounded Lean build: [19/747] cached TetraStereo/Combinatorics/ThreeLayerFrame.lean
+bounded Lean build: [20/747] cached TetraStereo/Combinatorics/ThreeLayer.lean
+bounded Lean build: [21/747] cached TetraStereo/Combinatorics/ThreeLayerCap.lean
+bounded Lean build: [22/747] cached TetraStereo/Combinatorics/ThreeLayerRank.lean
+bounded Lean build: [23/747] TetraStereo/Combinatorics/ThreeLayerPolynomial.lean
+ℹ [1876/1896] Replayed TetraStereo.Combinatorics.MomentFive
+info: TetraStereo/Combinatorics/MomentFive.lean:179:0: 'Zakharov.MomentFive.lattice_bound_five' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [1888/1896] Replayed TetraStereo.Combinatorics.ShortMinors
+info: TetraStereo/Combinatorics/ShortMinors.lean:148:0: 'Zakharov.ShortMinors.minor_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/ShortMinors.lean:149:0: 'Zakharov.ShortMinors.independent_mod' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/ShortMinors.lean:150:0: 'Zakharov.ShortMinors.saturated_mod' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [1890/1896] Replayed TetraStereo.Combinatorics.ThreeLayer
+info: TetraStereo/Combinatorics/ThreeLayer.lean:98:0: 'Zakharov.Lattice.three_affine' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/ThreeLayer.lean:99:0: 'Zakharov.Lattice.three_quadratic_strong' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [1894/1896] Replayed TetraStereo.Combinatorics.ThreeLayerCap
+info: TetraStereo/Combinatorics/ThreeLayerCap.lean:95:0: 'Zakharov.Lattice.layer_cap_35' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/ThreeLayerCap.lean:96:0: 'Zakharov.Lattice.three_affine_cap' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/ThreeLayerCap.lean:97:0: 'Zakharov.Lattice.three_quadratic_cap' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [1895/1896] Replayed TetraStereo.Combinatorics.ThreeLayerRank
+info: TetraStereo/Combinatorics/ThreeLayerRank.lean:133:0: 'Zakharov.Lattice.three_quadratic_24' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [1896/1896] Built TetraStereo.Combinatorics.ThreeLayerPolynomial (1.6s)
+Build completed successfully (1896 jobs).
+bounded Lean build: completed [23/747] modules
+MemoryPeak=500834304 SwapPeak=0

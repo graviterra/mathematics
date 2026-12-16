@@ -24,6 +24,8 @@
 
 Why can’t 125 vertices fit? Two vertices must have the same parity. Under the assumption of 125 vertices, [two comparisons](preprints/zakharov/two-2026-12-16/lean/TetraStereo/Combinatorics/TwoBound.lean#L20) force their midpoint to pass a [cubic test](preprints/zakharov/ratio-2026-12-16/) that requires at least five vertices to span it. Its two endpoints already suffice.
 
+What would 124 vertices require? In the normalized lattice, [each maximal support could have at most two private points](preprints/zakharov/three-2026-12-16/). A private point belongs to only one such support. The restriction leaves open what happens when several supports share points.
+
 The key step allows the points to move. A test that succeeds separately on each list of labels can be replaced by one that works globally, under [precise conditions on the field and coordinates](preprints/zakharov/threshold-2026-12-16/#why-local-information-suffices).
 
 [Proof guide](preprints/zakharov/threshold-2026-12-16/PROOF.md) · [Lean theorem](preprints/zakharov/threshold-2026-12-16/lean/TetraStereo/Combinatorics/ShortExactResult.lean#L103) · [Kernel replay](preprints/zakharov/threshold-2026-12-16/REPLAY.md) · [Reproduction package](preprints/zakharov/threshold-2026-12-16/reproduction.zip)

@@ -1,5 +1,9 @@
 # Edition history
 
+## 16 December 2026 · Private lattice points at 124 vertices
+
+[Three-support localization and quartic interpolation](preprints/zakharov/three-2026-12-16/) bound the private points on each maximal support. The [incremental replay](preprints/zakharov/three-2026-12-16/REPLAY.md) checks 24 additions. The numerical interval remains unchanged.
+
 ## 16 December 2026 · Excluding 125 vertices in dimension five
 
 [The midpoint argument](preprints/zakharov/two-2026-12-16/) derives both cubic identities and proves 42 ≤ *L*(5) ≤ 124. The [replay](preprints/zakharov/two-2026-12-16/REPLAY.md) covers 424 project modules. This matches the written upper bound of Wu and Peng.

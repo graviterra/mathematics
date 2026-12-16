@@ -1,0 +1,48 @@
+MemoryMax=4294967296 MemorySwapMax=0
+bounded Lean build: exact topological plan contains 751 modules
+bounded Lean build: dependency selection contains 25 modules
+bounded Lean build: [1/751] cached TetraStereo/KernelOnly.lean
+bounded Lean build: [2/751] cached TetraStereo/ZakharovProfiles.lean
+bounded Lean build: [3/751] cached TetraStereo/ZakharovColumns.lean
+bounded Lean build: [4/751] cached TetraStereo/ZakharovSpokes.lean
+bounded Lean build: [5/751] cached TetraStereo/ZakharovExceptional.lean
+bounded Lean build: [6/751] cached TetraStereo/Combinatorics/EmptySimplexPacking.lean
+bounded Lean build: [7/751] cached TetraStereo/Combinatorics/EmptySimplexContraction.lean
+bounded Lean build: [8/751] cached TetraStereo/ZakharovLower.lean
+bounded Lean build: [9/751] cached TetraStereo/ZakharovGlue.lean
+bounded Lean build: [10/751] cached TetraStereo/Zakharov.lean
+bounded Lean build: [11/751] cached TetraStereo/ZakharovEdel.lean
+bounded Lean build: [12/751] cached TetraStereo/Combinatorics/MomentFive.lean
+bounded Lean build: [13/751] cached TetraStereo/Combinatorics/LatticeLocal.lean
+bounded Lean build: [14/751] cached TetraStereo/Combinatorics/LatticeFlat.lean
+bounded Lean build: [15/751] cached TetraStereo/Combinatorics/ShortMinors.lean
+bounded Lean build: [16/751] cached TetraStereo/Combinatorics/ThreeLayerFrame.lean
+bounded Lean build: [17/751] cached TetraStereo/Combinatorics/ThreeLayer.lean
+bounded Lean build: [18/751] cached TetraStereo/Combinatorics/RatioSpan.lean
+bounded Lean build: [19/751] cached TetraStereo/Combinatorics/RatioSupport.lean
+bounded Lean build: [20/751] cached TetraStereo/Combinatorics/RatioAction.lean
+bounded Lean build: [21/751] cached TetraStereo/Combinatorics/ThreeLayerCap.lean
+bounded Lean build: [22/751] cached TetraStereo/Combinatorics/ThreeLayerRank.lean
+bounded Lean build: [23/751] cached TetraStereo/Combinatorics/ThreeLayerPolynomial.lean
+bounded Lean build: [24/751] cached TetraStereo/Combinatorics/ThreeLayerSupport.lean
+bounded Lean build: [25/751] TetraStereo/Combinatorics/ThreeLayerTight.lean
+ℹ [1873/1898] Replayed TetraStereo.Combinatorics.MomentFive
+info: TetraStereo/Combinatorics/MomentFive.lean:179:0: 'Zakharov.MomentFive.lattice_bound_five' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [1888/1898] Replayed TetraStereo.Combinatorics.ShortMinors
+info: TetraStereo/Combinatorics/ShortMinors.lean:148:0: 'Zakharov.ShortMinors.minor_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/ShortMinors.lean:149:0: 'Zakharov.ShortMinors.independent_mod' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/ShortMinors.lean:150:0: 'Zakharov.ShortMinors.saturated_mod' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [1890/1898] Replayed TetraStereo.Combinatorics.ThreeLayer
+info: TetraStereo/Combinatorics/ThreeLayer.lean:98:0: 'Zakharov.Lattice.three_affine' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/ThreeLayer.lean:99:0: 'Zakharov.Lattice.three_quadratic_strong' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [1894/1898] Replayed TetraStereo.Combinatorics.ThreeLayerCap
+info: TetraStereo/Combinatorics/ThreeLayerCap.lean:95:0: 'Zakharov.Lattice.layer_cap_35' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/ThreeLayerCap.lean:96:0: 'Zakharov.Lattice.three_affine_cap' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/ThreeLayerCap.lean:97:0: 'Zakharov.Lattice.three_quadratic_cap' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [1895/1898] Replayed TetraStereo.Combinatorics.ThreeLayerRank
+info: TetraStereo/Combinatorics/ThreeLayerRank.lean:133:0: 'Zakharov.Lattice.three_quadratic_24' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [1898/1898] Built TetraStereo.Combinatorics.ThreeLayerTight (1.0s)
+info: TetraStereo/Combinatorics/ThreeLayerTight.lean:51:0: 'Zakharov.Lattice.three_quadratic_20' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (1898 jobs).
+bounded Lean build: completed [25/751] modules
+MemoryPeak=478797824 SwapPeak=0

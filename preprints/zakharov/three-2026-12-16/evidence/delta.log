@@ -1,0 +1,29 @@
+Matched sources, build fingerprints and artifact presence for 438 modules
+Source and olean matches against the 424-module replay: 414
+MemoryMax=5368709120 MemorySwapMax=0
+replaying TetraStereo.Combinatorics.ThreePrivate
+replaying TetraStereo.Combinatorics.ThreeRestrict
+replaying TetraStereo.Combinatorics.ThreeReduction
+replaying TetraStereo.Combinatorics.ThreeNormal
+replaying TetraStereo.Combinatorics.ThreeDepend
+replaying TetraStereo.Combinatorics.ThreeResult
+replaying TetraStereo.Combinatorics.ThreeLayerTight
+replaying TetraStereo.Combinatorics.ThreeLayerSupport
+replaying TetraStereo.Combinatorics.ThreeLayerPolynomial
+replaying TetraStereo.Combinatorics.ThreeLayerRank
+replaying TetraStereo.Combinatorics.ThreeBound
+replaying TetraStereo.Combinatorics.ThreeSafe
+replaying TetraStereo.Combinatorics.ThreeCover
+replaying TetraStereo.Combinatorics.ThreePlane
+replaying TetraStereo.Combinatorics.ThreeLayerCap
+replaying TetraStereo.Combinatorics.ThreeCode
+replaying TetraStereo.Combinatorics.QuarticTriple
+replaying TetraStereo.Combinatorics.QuarticPoint
+replaying TetraStereo.Combinatorics.QuarticPointAffine
+replaying TetraStereo.Combinatorics.QuarticPointPair
+replaying TetraStereo.Combinatorics.QuarticFlat
+replaying TetraStereo.Combinatorics.ThreeLayer
+replaying TetraStereo.Combinatorics.QuarticDim
+replaying TetraStereo.Combinatorics.ThreeLayerFrame
+MemoryPeak=339869696 SwapPeak=0
+Kernel replay matched all 24 added modules

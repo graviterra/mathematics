@@ -110,6 +110,8 @@ Under the [two cubic identities](../preprints/zakharov/ratio-2026-12-16/#hypothe
 
 [`Zakharov.Lattice.interval_124`](../preprints/zakharov/two-2026-12-16/lean/TetraStereo/Combinatorics/TwoBound.lean#L80) proves 42 ≤ *L*(5) ≤ 124 with no hypotheses. [Two comparisons](../preprints/zakharov/two-2026-12-16/lean/TetraStereo/Combinatorics/TwoBound.lean#L20) give the two cubic identities needed for separation. A [midpoint](../preprints/zakharov/two-2026-12-16/lean/TetraStereo/Combinatorics/TwoBound.lean#L57) contradicts the result. [Proof guide](../preprints/zakharov/two-2026-12-16/) · [Replay](../preprints/zakharov/two-2026-12-16/REPLAY.md)
 
+[`Zakharov.Lattice.private_site_cap`](../preprints/zakharov/three-2026-12-16/lean/TetraStereo/Combinatorics/ThreePrivate.lean#L28) bounds the distinct private points of a single maximal support by two in a normalized unit configuration with at least 124 labels. [Localization from 113 labels](../preprints/zakharov/three-2026-12-16/lean/TetraStereo/Combinatorics/ThreeResult.lean#L21) requires a hollow reduction at a prime greater than three and coverage by three supports. [Proof guide](../preprints/zakharov/three-2026-12-16/) · [Replay](../preprints/zakharov/three-2026-12-16/REPLAY.md)
+
 ## The one-point argument
 
 [`Zakharov.Lattice.interval`](../preprints/zakharov/lattice-2026-12-16/lean/TetraStereo/Combinatorics/LatticeBound.lean#L82) gives 42 ≤ *L*(5) ≤ 125 with no hypotheses. It combines Edel’s lower bound with [`upper`](../preprints/zakharov/lattice-2026-12-16/lean/TetraStereo/Combinatorics/LatticeBound.lean#L70). The upper bound transfers to the prime-field maximum above T(106) by the next theorem.

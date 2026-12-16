@@ -1,0 +1,26 @@
+MemoryMax=4294967296 MemorySwapMax=0
+bounded Lean build: exact topological plan contains 756 modules
+bounded Lean build: dependency selection contains 17 modules
+bounded Lean build: [1/756] cached TetraStereo/KernelOnly.lean
+bounded Lean build: [2/756] cached TetraStereo/ZakharovProfiles.lean
+bounded Lean build: [3/756] cached TetraStereo/ZakharovColumns.lean
+bounded Lean build: [4/756] cached TetraStereo/ZakharovSpokes.lean
+bounded Lean build: [5/756] cached TetraStereo/ZakharovExceptional.lean
+bounded Lean build: [6/756] cached TetraStereo/Combinatorics/EmptySimplexPacking.lean
+bounded Lean build: [7/756] cached TetraStereo/Combinatorics/EmptySimplexContraction.lean
+bounded Lean build: [8/756] cached TetraStereo/ZakharovLower.lean
+bounded Lean build: [9/756] cached TetraStereo/ZakharovGlue.lean
+bounded Lean build: [10/756] cached TetraStereo/Zakharov.lean
+bounded Lean build: [11/756] cached TetraStereo/ZakharovEdel.lean
+bounded Lean build: [12/756] cached TetraStereo/Combinatorics/MomentFive.lean
+bounded Lean build: [13/756] cached TetraStereo/Combinatorics/LatticeLocal.lean
+bounded Lean build: [14/756] cached TetraStereo/Combinatorics/LatticeFlat.lean
+bounded Lean build: [15/756] cached TetraStereo/Combinatorics/QuarticPointPair.lean
+bounded Lean build: [16/756] cached TetraStereo/Combinatorics/QuarticPointAffine.lean
+bounded Lean build: [17/756] TetraStereo/Combinatorics/QuarticPoint.lean
+ℹ [1873/1878] Replayed TetraStereo.Combinatorics.MomentFive
+info: TetraStereo/Combinatorics/MomentFive.lean:179:0: 'Zakharov.MomentFive.lattice_bound_five' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [1878/1878] Built TetraStereo.Combinatorics.QuarticPoint (1.5s)
+Build completed successfully (1878 jobs).
+bounded Lean build: completed [17/756] modules
+MemoryPeak=496984064 SwapPeak=0

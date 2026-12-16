@@ -48,6 +48,8 @@ The separate [470-module proof](../preprints/zakharov/2026-12-15/lean/TetraStere
 
 [**Why 125 vertices are impossible in dimension five**](../preprints/zakharov/two-2026-12-16/) · [Interval theorem](THEOREMS.md#the-numerical-interval-in-dimension-five) · [Replay](../preprints/zakharov/two-2026-12-16/REPLAY.md)
 
+[**At most two private lattice points per support**](../preprints/zakharov/three-2026-12-16/) · [Theorem](../preprints/zakharov/three-2026-12-16/lean/TetraStereo/Combinatorics/ThreePrivate.lean#L28) · [Replay](../preprints/zakharov/three-2026-12-16/REPLAY.md)
+
 [**Cubic tests in four dimensions**](../preprints/zakharov/ratio-2026-12-16/) · [Three consequences](THEOREMS.md#cubic-tests-in-four-dimensions) · [Verification](../preprints/zakharov/ratio-2026-12-16/#verification)
 
 [**Why 126 vertices are impossible in dimension five**](../preprints/zakharov/lattice-2026-12-16/) · [Interval theorem](THEOREMS.md#the-one-point-argument) · [Replay](../preprints/zakharov/lattice-2026-12-16/REPLAY.md)

@@ -1,0 +1,29 @@
+MemoryMax=4294967296 MemorySwapMax=0
+bounded Lean build: exact topological plan contains 739 modules
+bounded Lean build: dependency selection contains 16 modules
+bounded Lean build: [1/739] cached TetraStereo/KernelOnly.lean
+bounded Lean build: [2/739] cached TetraStereo/ZakharovProfiles.lean
+bounded Lean build: [3/739] cached TetraStereo/ZakharovColumns.lean
+bounded Lean build: [4/739] cached TetraStereo/ZakharovSpokes.lean
+bounded Lean build: [5/739] cached TetraStereo/ZakharovExceptional.lean
+bounded Lean build: [6/739] cached TetraStereo/Combinatorics/EmptySimplexPacking.lean
+bounded Lean build: [7/739] cached TetraStereo/Combinatorics/EmptySimplexContraction.lean
+bounded Lean build: [8/739] cached TetraStereo/ZakharovLower.lean
+bounded Lean build: [9/739] cached TetraStereo/ZakharovGlue.lean
+bounded Lean build: [10/739] cached TetraStereo/Zakharov.lean
+bounded Lean build: [11/739] cached TetraStereo/ZakharovEdel.lean
+bounded Lean build: [12/739] cached TetraStereo/Combinatorics/MomentFive.lean
+bounded Lean build: [13/739] cached TetraStereo/Combinatorics/LatticeLocal.lean
+bounded Lean build: [14/739] cached TetraStereo/Combinatorics/LatticeFlat.lean
+bounded Lean build: [15/739] cached TetraStereo/Combinatorics/ShortMinors.lean
+bounded Lean build: [16/739] TetraStereo/Combinatorics/ThreeLayerFrame.lean
+ℹ [1873/1889] Replayed TetraStereo.Combinatorics.MomentFive
+info: TetraStereo/Combinatorics/MomentFive.lean:179:0: 'Zakharov.MomentFive.lattice_bound_five' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [1888/1889] Replayed TetraStereo.Combinatorics.ShortMinors
+info: TetraStereo/Combinatorics/ShortMinors.lean:148:0: 'Zakharov.ShortMinors.minor_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/ShortMinors.lean:149:0: 'Zakharov.ShortMinors.independent_mod' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/ShortMinors.lean:150:0: 'Zakharov.ShortMinors.saturated_mod' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [1889/1889] Built TetraStereo.Combinatorics.ThreeLayerFrame (1.9s)
+Build completed successfully (1889 jobs).
+bounded Lean build: completed [16/739] modules
+MemoryPeak=478666752 SwapPeak=0

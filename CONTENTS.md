@@ -36,6 +36,8 @@
 
 [**Why 125 vertices are impossible**](preprints/zakharov/two-2026-12-16/) · Lean verifies 42 ≤ *L*(5) ≤ 124. [Proof and replay](preprints/zakharov/two-2026-12-16/REPLAY.md)
 
+[**At most two private lattice points per support**](preprints/zakharov/three-2026-12-16/) · A necessary condition at 124 vertices. [Proof and replay](preprints/zakharov/three-2026-12-16/REPLAY.md)
+
 [**A point that passes the cubic tests needs five labels**](preprints/zakharov/ratio-2026-12-16/) · A conditional separation theorem in four dimensions.
 
 [**Why 126 vertices are impossible**](preprints/zakharov/lattice-2026-12-16/) · Lean verifies 42 ≤ *L*(5) ≤ 125. [Proof and replay](preprints/zakharov/lattice-2026-12-16/REPLAY.md)
