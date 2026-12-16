@@ -24,6 +24,8 @@
 
 [**Twelve lines rule out a six-point gap**](preprints/zakharov/kernel-2026-12-15/) · Small integer equations transfer the [exceptional configuration](preprints/zakharov/rigidity-2026-12-15/) between fields. [Lean statements](formalizations/THEOREMS.md#the-five-point-bound)
 
+[**A common maximizer for many moduli**](preprints/zakharov/moduli-2026-12-15/) · Prime powers, composite lengths, and a six-point example with a last success at 71. [Lean statements](formalizations/THEOREMS.md#prime-powers-and-products)
+
 [**The 43-point question**](preprints/zakharov/ideal-tests-2026-12-15/) · A characteristic-zero criterion and one integer per size. [Determinant and volume tests](preprints/zakharov/bounded-tests-2026-12-15/)
 
 [Ring class from 216 points](formalizations/twelve-cell/coordinates.md) · How shared endpoints resolve four ties even after permuting the atoms.

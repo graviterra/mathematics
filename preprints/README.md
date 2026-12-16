@@ -66,6 +66,10 @@ A gap of six above the cutoff would force exactly 42 and 48 as the two answers. 
 
 The maxima differ by at most five above the same cutoff. The 48-point chart would transfer to every sufficiently large prime and to the lattice problem, ruling out 42 as the other answer.
 
+[One set of integer points for many moduli](zakharov/moduli-2026-12-15/) · [Replay](zakharov/moduli-2026-12-15/REPLAY.md) · [Complete source archive](zakharov/moduli-2026-12-15/reproduction.zip)
+
+A fixed integer configuration eventually fails exactly on multiples of a finite list of divisors. This gives a common maximizer when the prime factors are sufficiently large. The numerical theorem compares any two eligible answers, including at composite moduli.
+
 ## Further studies in ring geometry · 15 December 2026
 
 [Eight questions and their evidence](geometry/2026-12-15/) · [223 Lean entry checks](geometry/2026-12-15/ASSERTIONS.md) · [Register as CSV](geometry/2026-12-15/assertions.csv) · [ZIP checksums](../verification/records/geometry-supplement.sha256)

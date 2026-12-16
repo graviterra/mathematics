@@ -38,9 +38,11 @@ The left side is the largest possible set size. The right side is the largest ve
 
 [Proof guide](preprints/zakharov/2026-12-15/zakharov/) · [Eight named results](formalizations/THEOREMS.md#zakharovs-conjecture-in-dimension-five) · [Verification](preprints/zakharov/2026-12-15/REPLAY.md) · [Cite the proof](CITATION.md#zakharovs-stabilization-conjecture-in-dimension-five)
 
+**[One set of integer points works for many moduli](preprints/zakharov/moduli-2026-12-15/)**. In dimension five, one lattice maximizer works at every modulus whose prime factors are sufficiently large. The same points work for prime powers and products of different primes. A [six-point example](preprints/zakharov/moduli-2026-12-15/#six-points-that-pass-at-71-and-fail-at-every-larger-length) passes at 71 and fails at every larger length.
+
 **[Twelve lines rule out a six-point gap](preprints/zakharov/kernel-2026-12-15/)**. For every prime above 2<sup>1,048,576</sup>, the finite-field and lattice maxima in dimension five differ by at most **five**. A configuration large enough to give a gap of six would force both maxima to be at least 48, contradicting the required smaller value of 42. [Lean theorem](formalizations/THEOREMS.md#the-five-point-bound)
 
-[Only eleven sizes remain in the comparison](preprints/zakharov/axes-2026-12-15/). The maxima agree if either reaches 54. Only sizes 43 through 53 can give different membership answers. The same cutoff gives equality in every dimension through four. [How the 48 points are arranged](preprints/zakharov/rigidity-2026-12-15/)
+For moduli whose prime factors all exceed the displayed cutoff, any two weak maxima in dimension five differ by at most five. [The comparison table](preprints/zakharov/moduli-2026-12-15/#where-two-answers-can-still-differ) leaves at most five sizes once *L*(4) is known. Across all cases those sizes lie [between 43 and 53](preprints/zakharov/axes-2026-12-15/). [Geometry of the 48 labels](preprints/zakharov/rigidity-2026-12-15/)
 
 **[Can complex coordinates settle the 43-point question?](preprints/zakharov/ideal-tests-2026-12-15/)** A complex solution to any one of the systems would guarantee a rational configuration of the same size, possibly through a different system. Lean also proves that *L*(5) = 42 exactly when one specified integer is nonzero. Its value remains unknown. [The 215-coordinate tests](preprints/zakharov/bounded-tests-2026-12-15/) · [When a prime changes the answer](preprints/zakharov/ideal-tests-2026-12-15/#a-formula-for-a-sufficient-threshold)
 

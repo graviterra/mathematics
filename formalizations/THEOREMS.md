@@ -158,6 +158,19 @@ For primes above 2<sup>1,048,576</sup>, the two five-dimensional maxima differ b
 [Equations.from_prime](../preprints/zakharov/kernel-2026-12-15/lean/TetraStereo/Combinatorics/ShortKernelTransfer.lean#L71) · [Equations.from_lattice](../preprints/zakharov/kernel-2026-12-15/lean/TetraStereo/Combinatorics/ShortKernelTransfer.lean#L79) · [propagate](../preprints/zakharov/kernel-2026-12-15/lean/TetraStereo/Combinatorics/ShortKernelPropagate.lean#L54)<br>
 A kernel of dimension at most six defined by bounded integer equations suffices to transfer the size of a configuration under the stated hypotheses. In the 48-label case, affine functions on twelve lines agree on the overlaps and determine one global affine function.
 
+## Prime powers and products
+
+[Results and comparison table](../preprints/zakharov/moduli-2026-12-15/) · [Verification](../preprints/zakharov/moduli-2026-12-15/REPLAY.md)
+
+[Zakharov.Link.composite_five](../preprints/zakharov/moduli-2026-12-15/lean/TetraStereo/Combinatorics/ShortLinkRough.lean#L40) · [uniform_iff](../preprints/zakharov/moduli-2026-12-15/lean/TetraStereo/Combinatorics/ShortLinkRough.lean#L19) · [unit_law](../preprints/zakharov/moduli-2026-12-15/lean/TetraStereo/Combinatorics/ShortLinkLaw.lean#L49)<br>
+For moduli greater than one with sufficiently large prime factors, the same integer configuration attains the maximum. The bound for equality in dimension five is existential.
+
+[through_four](../preprints/zakharov/moduli-2026-12-15/lean/TetraStereo/Combinatorics/ShortLinkThrough.lean#L25) · [distance](../preprints/zakharov/moduli-2026-12-15/lean/TetraStereo/Combinatorics/ShortLinkFive.lean#L55) · [five_tests](../preprints/zakharov/moduli-2026-12-15/lean/TetraStereo/Combinatorics/ShortLinkFive.lean#L47) · [three_rounds](../preprints/zakharov/moduli-2026-12-15/lean/TetraStereo/Combinatorics/ShortLinkQuery.lean#L82)<br>
+If every prime factor exceeds 2<sup>1,048,576</sup>, the maxima agree through dimension four. In dimension five any two answers differ by at most five. The adaptive ideal comparisons are for prime moduli and assume answers to the specified predicates.
+
+[classification](../preprints/zakharov/moduli-2026-12-15/lean/TetraStereo/Combinatorics/ShortLinkClass.lean#L32) · [last_success](../preprints/zakharov/moduli-2026-12-15/lean/TetraStereo/Combinatorics/ShortLinkClass.lean#L41) · [proper](../preprints/zakharov/moduli-2026-12-15/lean/TetraStereo/Combinatorics/ShortLinkDelete.lean#L75)<br>
+The displayed six-point configuration passes the modular test last at 71. It fails the intrinsic lattice condition while every proper subset satisfies that condition.
+
 
 
 ## Ring reconstruction

@@ -1,5 +1,9 @@
 # Edition history
 
+## 15 December 2026 · Prime powers and products
+
+[The composite-modulus study](preprints/zakharov/moduli-2026-12-15/) gives one common integral maximizer for moduli with sufficiently large prime factors through dimension five. It proves a numerical bound on the difference between any two eligible maxima and a divisibility criterion for fixed configurations. The [replay package](preprints/zakharov/moduli-2026-12-15/REPLAY.md) includes 23 additional modules and all 558 dependencies.
+
 ## 15 December 2026 · A gap of at most five
 
 [The five-point bound](preprints/zakharov/kernel-2026-12-15/) follows from a general transfer criterion using bounded integer equations. Applying it on twelve overlapping lines excludes the last case at distance six. The [replay package](preprints/zakharov/kernel-2026-12-15/REPLAY.md) contains 558 Lean modules, including fourteen additions.
