@@ -14,3 +14,15 @@ abstract: >-
   statements, source code and computational checks for geometry, arithmetic
   and information in molecular structures.
 repository-code: "https://github.com/graviterra/mathematics"
+preferred-citation:
+  type: generic
+  authors:
+    - name: Graviterra
+  title: "Graviterra Mathematics"
+  year: 2026
+  month: 12
+  date-published: "2026-12-15"
+  version: "2026.12.15"
+  commit: "6283013f805fb4504539abcb2338bb349566d58b"
+  url: "https://github.com/graviterra/mathematics/tree/6283013f805fb4504539abcb2338bb349566d58b"
+  notes: "Research collection directed by M. Reale, Ph.D., in collaboration with ChatGPT Astra."
