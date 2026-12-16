@@ -1,0 +1,100 @@
+import TetraStereo.Combinatorics.UniversalFlowClassification
+import TetraStereo.Combinatorics.UniversalFlowTime
+import TetraStereo.Combinatorics.UniversalFlowCorePair
+import TetraStereo.Combinatorics.UniversalFlowObstruction
+import TetraStereo.Combinatorics.UniversalFlowRingMonotone
+import TetraStereo.Combinatorics.UniversalFlowUnstable
+import TetraStereo.Combinatorics.UniversalFlowSwitch
+import TetraStereo.Combinatorics.UniversalFlowClosureLift
+
+/-! # Finite tests for continuous motions and mandatory alternation on a four-site ring -/
+namespace TetraStereo.Combinatorics.Universal.Price.Flow
+
+-- Lifting and crossing moving cells.
+
+assert_kernel_only through_sparse
+assert_kernel_only bridge
+assert_kernel_only boundary
+assert_kernel_only funnel_bound
+assert_kernel_only window
+assert_kernel_only persistent
+assert_kernel_only closure_lift
+assert_kernel_only cross
+assert_kernel_only shield_finite
+assert_kernel_only closure_fibre_finite
+assert_kernel_only contact_nonempty
+assert_kernel_only transport
+assert_kernel_only tour
+assert_kernel_only schedule_by
+
+-- Finite parameter tests and sharp limits on stability.
+
+assert_kernel_only visit_iff
+assert_kernel_only linked_iff
+assert_kernel_only visitM_spec
+assert_kernel_only gate_interval
+assert_kernel_only gates_length
+assert_kernel_only lift_visit
+assert_kernel_only locked_finite
+assert_kernel_only from_run
+assert_kernel_only frozen
+assert_kernel_only atlas_iff
+assert_kernel_only steady_iff
+assert_kernel_only monomial_runs
+assert_kernel_only runs_iff
+assert_kernel_only Unstable.sine
+assert_kernel_only Unstable.flat_sine
+
+-- Decision, explicit exponents, certified time, every Boolean profile.
+
+assert_kernel_only relax
+assert_kernel_only realize
+assert_kernel_only testM_spec
+assert_kernel_only finite_order_iff
+assert_kernel_only sampleM_spec
+assert_kernel_only sampleM_component
+assert_kernel_only timeM_steps
+assert_kernel_only timeM_max
+assert_kernel_only timeM_spec
+assert_kernel_only profiles
+assert_kernel_only partial_profiles
+assert_kernel_only censusM_calls
+assert_kernel_only truth_computed
+assert_kernel_only profile_iff
+assert_kernel_only hinge_computed
+assert_kernel_only four_sites
+assert_kernel_only stationary
+
+-- Forced alternation, the graph of recurrent visits and two realizations.
+
+assert_kernel_only settledM_spec
+assert_kernel_only settled_frequently_iff
+assert_kernel_only forced_iff
+assert_kernel_only classifyM_steps
+assert_kernel_only classifyM_spec
+assert_kernel_only persistent_cover
+assert_kernel_only forced_pair_strong
+assert_kernel_only forced_pair
+assert_kernel_only connected_cut
+assert_kernel_only contact_cut
+assert_kernel_only Touches.vertices
+assert_kernel_only contact_graph
+assert_kernel_only contact_pair
+assert_kernel_only common_pair
+assert_kernel_only private_visits
+assert_kernel_only core_pair
+assert_kernel_only core_pair_closed
+assert_kernel_only forced_unstable
+assert_kernel_only no_analytic_extension
+assert_kernel_only Ring.no_simultaneous
+assert_kernel_only Ring.legal_limit
+assert_kernel_only Ring.accepted_ring
+assert_kernel_only Ring.classified
+assert_kernel_only Ring.excursions
+assert_kernel_only Ring.crossings
+assert_kernel_only Ring.common_minima
+assert_kernel_only Ring.not_steady
+assert_kernel_only Ring.Cubic.speed_bound
+assert_kernel_only Ring.Cubic.peaks
+assert_kernel_only Ring.Cubic.witness
+end TetraStereo.Combinatorics.Universal.Price.Flow

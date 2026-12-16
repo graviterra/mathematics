@@ -1,0 +1,4 @@
+22 rows at both error budgets reproduce the printed certificate.
+Built 100 pairs at the first ambiguous budget, including odd and even multipliers.
+4620 sites, 652 errors on each side. All 48 divisor moments agree.
+490 times agree by direct launch enumeration. At 1470 sites a fourth site gives 4518 vs 4590.

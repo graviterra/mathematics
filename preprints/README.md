@@ -2,6 +2,10 @@
 
 [Table of 91 Stereolib entries](library.csv) · [Evidence and citations](../CITATION.md)
 
+## What a ring measurement preserves · 16 December 2026
+
+[15 studies](ring-observations/2026-12-16/) connect common orientations, joint motion and the limits of pooled readings. [Larger rings](ring-observations/2026-12-16/four-counts/) · [Hinged chains](ring-observations/2026-12-16/moving-rates/) · [Checksums](../verification/records/ring-observations.sha256)
+
 ## Three counts recover the prime period of a damaged ring · 16 December 2026
 
 Three fixed pooled observations recover the original prime period of a binary 210-site ring after up to 29 flips. Two never suffice in the fixed model. [Research note](ring-witnesses/2026-12-16/) · [Proof](ring-witnesses/2026-12-16/PROOF.md) · [Replay](ring-witnesses/2026-12-16/REPLAY.md) · [Download](ring-witnesses/2026-12-16/reproduction.zip)

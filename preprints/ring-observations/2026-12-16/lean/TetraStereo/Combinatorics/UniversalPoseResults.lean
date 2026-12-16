@@ -1,0 +1,68 @@
+import TetraStereo.Combinatorics.UniversalPoseClosureFloor
+import TetraStereo.Combinatorics.UniversalPoseDecision
+import TetraStereo.Combinatorics.UniversalPoseDuoConnected
+import TetraStereo.Combinatorics.UniversalPoseEraseBits
+import TetraStereo.Combinatorics.UniversalPosePolarTetra
+import TetraStereo.Combinatorics.UniversalPoseReady
+import TetraStereo.Combinatorics.UniversalPoseRelaxGraph
+import TetraStereo.Combinatorics.UniversalPoseSkewEnd
+
+/-! # Shared oriented normals for correlated ring ensembles
+
+Exact axis constraints give bounded witnesses and mergeable finite
+summaries. Even one fixed positive tolerance admits arbitrarily large
+minimal obstructions on a fixed graph. The general projected decision
+does not depend on a bound on witness size.
+-/
+namespace TetraStereo.Combinatorics.Universal.Pose
+
+assert_kernel_only three
+assert_kernel_only rank_pairs
+assert_kernel_only perfect
+assert_kernel_only summary
+assert_kernel_only two_summary
+assert_kernel_only Erase.streaming
+assert_kernel_only Erase.merge
+assert_kernel_only Erase.Bits.correct
+assert_kernel_only Erase.Bits.steps
+assert_kernel_only Group.three_poses
+assert_kernel_only Batch.region_iff
+assert_kernel_only Batch.plan_spec
+assert_kernel_only Study.check
+assert_kernel_only Relax.zero_iff
+assert_kernel_only Relax.Experiment.check
+assert_kernel_only Sharp.sharp
+assert_kernel_only OpenArc.sample_optimum
+assert_kernel_only OpenArc.no_fixed
+assert_kernel_only Pinned.pins
+assert_kernel_only Pinned.bonds
+assert_kernel_only Pinned.clearance
+assert_kernel_only Pinned.changes
+assert_kernel_only Pinned.short
+assert_kernel_only Pinned.threshold
+assert_kernel_only Pinned.symmetric_threshold
+assert_kernel_only Pinned.exact_distance
+assert_kernel_only Pinned.joint_iff
+assert_kernel_only Pinned.frontier
+assert_kernel_only Pinned.pairs_radius
+assert_kernel_only Pinned.allowed_iff
+assert_kernel_only Slack.optimal
+assert_kernel_only Polar.all_ranks
+assert_kernel_only Polar.squared
+assert_kernel_only Polar.rotate
+assert_kernel_only Polar.Tetra.gap
+assert_kernel_only Polar.Tetra.all
+assert_kernel_only Grid.minimal
+assert_kernel_only Grid.poses
+assert_kernel_only Duo.turn
+assert_kernel_only Duo.path
+assert_kernel_only Duo.pins
+assert_kernel_only Duo.unit_edges
+assert_kernel_only Duo.injective
+assert_kernel_only Duo.clearance
+assert_kernel_only Duo.pair_iff
+assert_kernel_only Duo.unbounded
+assert_kernel_only Duo.connected
+assert_kernel_only Duo.size
+
+end TetraStereo.Combinatorics.Universal.Pose

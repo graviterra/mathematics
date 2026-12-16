@@ -26,6 +26,8 @@ Please cite both the collection and the specific work you used. GitHub’s **Cit
 
 ## Cite a particular result
 
+For [joint motion and ring observations](preprints/ring-observations/2026-12-16/), cite the title and attribution in the individual study, the revision and the [package checksum](verification/records/ring-observations.sha256). For the [larger-ring obstruction](preprints/ring-observations/2026-12-16/four-counts/), identify *Prime-period recovery from four pooled counts on a binary cycle*, 16 December 2026, and the theorem or section used. The separate ZIPs retain their own licenses and provenance. The [twisted alkene survey](preprints/ring-observations/2026-12-16/universal-twist/) identifies the excluded PubChem records in its README.
+
 For pooled period recovery, cite Graviterra (2026, December 16), [*Three counts recover the prime period of a damaged ring*](preprints/ring-witnesses/2026-12-16/), research with ChatGPT. Give the revision and [archive digest](verification/records/ring-witnesses.sha256). Cite [`Trio.three_exact`](preprints/ring-witnesses/2026-12-16/lean/TetraStereo/Combinatorics/LeapTrioResults.lean#L44) for sufficiency and the [finite certificate](preprints/ring-witnesses/2026-12-16/pairs/) for optimality among fixed tick choices.
 
 Use the family number and title when applicable. If you consulted another revision, replace the commit, link and date with those of the source you actually used.

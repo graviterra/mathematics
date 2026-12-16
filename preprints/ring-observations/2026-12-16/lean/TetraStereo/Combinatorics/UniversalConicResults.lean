@@ -1,0 +1,74 @@
+import TetraStereo.Combinatorics.UniversalConicBareSpectrum
+import TetraStereo.Combinatorics.UniversalConicBound
+import TetraStereo.Combinatorics.UniversalConicEncodeFive
+import TetraStereo.Combinatorics.UniversalConicExampleFields
+import TetraStereo.Combinatorics.UniversalConicMatrix
+import TetraStereo.Combinatorics.UniversalConicRigidity
+import TetraStereo.Combinatorics.UniversalConicShared
+import TetraStereo.Combinatorics.UniversalConicTripleRing
+
+/-! # One shared direction and the isolated spectrum of one fixed triene
+
+The tests use ordered sites at supplied rational coordinates. Only
+affine limit coefficients and the reported affine function vary in
+the three-site realization. Existence of coefficients does not supply
+an executable compiler from target polynomials. The statements impose
+no force field, chemical accessibility condition or CIP comparison.
+
+The endpoint proof treats open and closed tests together. Independent
+blocks may also share a single reported scalar in the last three results.
+-/
+namespace TetraStereo.Combinatorics.Universal.Patch.Fiber.Conic
+
+assert_kernel_only matrix_iff_language
+assert_kernel_only Language.exists_block
+assert_kernel_only Language.forall_block
+assert_kernel_only Language.recover_readout
+assert_kernel_only quadratic_punctured
+assert_kernel_only Language.density
+assert_kernel_only Language.moving
+assert_kernel_only registered_density
+assert_kernel_only Joint.coordinates
+assert_kernel_only Isolated.rigidity
+assert_kernel_only Language.isolated_scalar
+assert_kernel_only isolated_spectrum
+
+assert_kernel_only Triple.cycle
+assert_kernel_only Triple.valence
+assert_kernel_only Triple.distinct
+assert_kernel_only Triple.rotation
+assert_kernel_only Triple.preserves_graph
+assert_kernel_only Triple.orbit
+assert_kernel_only Triple.site_iff
+assert_kernel_only Triple.balance_measured
+assert_kernel_only Triple.decode_measured
+assert_kernel_only Encode.Three.exact_read
+assert_kernel_only bound_encode
+assert_kernel_only Triple.bare_degree_spectrum
+assert_kernel_only Triple.bare_spectrum
+
+assert_kernel_only one_ring_bare
+assert_kernel_only Example.unique
+assert_kernel_only Example.admissible
+assert_kernel_only Example.forced
+assert_kernel_only Example.coordinate_quartic
+assert_kernel_only Example.forced_joint
+assert_kernel_only Example.fields
+
+assert_kernel_only Example.projective_field
+assert_kernel_only contact_branch
+assert_kernel_only stationary_branch
+assert_kernel_only open_stationary_four
+assert_kernel_only sample_or_cross
+assert_kernel_only simultaneous
+
+assert_kernel_only Table.boundary
+assert_kernel_only endpoint
+assert_kernel_only Language.finite_frontier
+
+assert_kernel_only Language.partition
+assert_kernel_only shared_changes
+assert_kernel_only shared_endpoint
+assert_kernel_only shared_samples
+
+end TetraStereo.Combinatorics.Universal.Patch.Fiber.Conic

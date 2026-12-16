@@ -1,5 +1,9 @@
 # Edition history
 
+## 16 December 2026 · Joint motion and limits of pooled observations
+
+[15 dated packages](preprints/ring-observations/2026-12-16/) preserve their separate proof and evidence snapshots. The [1,470-site obstruction](preprints/ring-observations/2026-12-16/four-counts/) complements the fixed three-count result at 210 sites. The [proof index](formalizations/THEOREMS.md) distinguishes the all-length three-square assumption from the unconditional finite examples.
+
 ## 16 December 2026 · Counting probes on a damaged ring
 
 [Three fixed ticks suffice](preprints/ring-witnesses/2026-12-16/) at 29 flipped sites, and a finite certificate excludes every fixed pair. The [371-module replay](preprints/ring-witnesses/2026-12-16/REPLAY.md) includes the three-count theorem, the effect of feedback on site measurements, and a clock that presents every subset of prime divisors once per cycle.

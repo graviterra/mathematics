@@ -6,6 +6,12 @@
 
 [**Results by subject**](#theorems-and-proofs-by-subject) · [**Lean proofs by name**](formalizations/THEOREMS.md) · [All 20 guides](CONTENTS.md) · [Papers and data](preprints/) · [Reproduce a result](verification/)
 
+## When every tick tells the same story · 16 December 2026
+
+**[Two different prime periods can produce identical counts forever.](preprints/ring-observations/2026-12-16/four-counts/)** On a ring of 1,470 sites, change 204 signs in each of two patterns. One originally repeated every five sites, the other every seven. Every pooled count agrees. One four-site measurement separates the pair, giving **4,518 and 4,590**. [Lean statement](preprints/ring-observations/2026-12-16/lean/TetraStereo/Combinatorics/UniversalRecoverFourSites.lean#L29) · [Paper](preprints/ring-observations/2026-12-16/four-counts/four-counts.pdf)
+
+[Explore all 15 studies](preprints/ring-observations/2026-12-16/), including [a single chain that realizes joint motion rates](preprints/ring-observations/2026-12-16/moving-rates/) and [eight rings that hide a large error](preprints/ring-observations/2026-12-16/fiber-connected/).
+
 ## What survives 29 flips? · 16 December 2026
 
 **[Three counts recover the prime period of a damaged ring.](preprints/ring-witnesses/2026-12-16/)** A pattern repeats every 2, 3, 5 or 7 sites. Even after 29 of 210 signs change, the exact totals at steps **1, 5 and 119** identify the original period. Lean proves that these three readings suffice. A separate finite certificate rules out all 22,155 fixed pairs of ticks. At 30 flips even the complete ring can be ambiguous.

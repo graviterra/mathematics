@@ -1,5 +1,7 @@
 # Twenty questions from ring geometry to arithmetic
 
+[**What a ring measurement preserves**](preprints/ring-observations/2026-12-16/) · 15 studies on hidden orientations, motion, recurrence and the information lost in pooled counts.
+
 [**Three counts recover the prime period of a damaged ring**](preprints/ring-witnesses/2026-12-16/) · Exact pooled counts, single-site measurements, noisy feedback and the arithmetic of return times. [Proof index](preprints/ring-witnesses/2026-12-16/RESULTS.md)
 
 [**Stabilization in dimension five**](preprints/zakharov/2026-12-15/) · A geometric maximum governs zero sums over every sufficiently large prime field. [Proof and scope](preprints/zakharov/2026-12-15/zakharov/)

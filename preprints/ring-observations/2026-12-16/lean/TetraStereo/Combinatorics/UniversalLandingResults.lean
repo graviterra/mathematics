@@ -1,0 +1,150 @@
+import TetraStereo.Combinatorics.UniversalLandingConnected
+import TetraStereo.Combinatorics.UniversalLandingDifference
+import TetraStereo.Combinatorics.UniversalLandingPerturbIff
+import TetraStereo.Combinatorics.UniversalLandingMustRate
+import TetraStereo.Combinatorics.UniversalLandingPaired
+import TetraStereo.Combinatorics.UniversalLandingSeparation
+import TetraStereo.Combinatorics.UniversalLandingSpanGrid
+
+/-!
+# Recurrence and finite observation resolution on moving rings
+
+All claims are relative to the specified geometries, observations and costs.
+The arithmetic procedures decide existence. They do not simulate trajectories.
+-/
+namespace TetraStereo.Combinatorics.Universal.Price.Landing
+
+-- From nested tolerances to statements about continuous motions.
+
+assert_kernel_only ray_iff
+assert_kernel_only diagonal
+assert_kernel_only iterated
+assert_kernel_only fixed_eq
+assert_kernel_only region_flat
+assert_kernel_only region_powers
+assert_kernel_only ordersM_steps
+assert_kernel_only limits_iff
+assert_kernel_only limits_fixed
+assert_kernel_only limits_power
+assert_kernel_only power_to_fixed
+assert_kernel_only endpoints_iff
+assert_kernel_only upgrade
+assert_kernel_only endpointsM_steps
+
+-- Exact cluster sets and quantitative tests.
+
+assert_kernel_only cluster_piece
+assert_kernel_only cluster_connected
+assert_kernel_only Rays.cluster
+assert_kernel_only Rays.split
+assert_kernel_only Rays.noncompact
+assert_kernel_only window_iff
+assert_kernel_only closedF_iff
+assert_kernel_only collect_iff
+assert_kernel_only window_collect
+assert_kernel_only sweep
+assert_kernel_only clusters_iff
+assert_kernel_only spectrum_rate
+assert_kernel_only spectrum_sample
+assert_kernel_only clustersM_steps
+assert_kernel_only decideM_iff
+assert_kernel_only decideM_steps
+assert_kernel_only alarmM_correct
+assert_kernel_only alarmM_steps
+assert_kernel_only exact_of_trials
+
+-- The grid quantifies over finitely many boxes on a single motion.
+
+assert_kernel_only Grid.card_sites
+assert_kernel_only Grid.cover
+assert_kernel_only Grid.matches_exact
+assert_kernel_only Grid.matches_fit
+assert_kernel_only finite_grid
+assert_kernel_only resolutionM_spec
+assert_kernel_only resolutionM_steps
+assert_kernel_only computed_grid
+assert_kernel_only finite_obstruction
+assert_kernel_only gridM_correct
+assert_kernel_only gridM_work
+assert_kernel_only gridM_steps
+
+-- Possible and unavoidable observations. The universal tests alone may be vacuous.
+
+assert_kernel_only may_iff
+assert_kernel_only possible_closed
+assert_kernel_only not_may_iff
+assert_kernel_only may_rate
+assert_kernel_only mayM_steps
+assert_kernel_only must_iff
+assert_kernel_only must_closed
+assert_kernel_only must_power_iff
+assert_kernel_only must_slow_iff
+assert_kernel_only mustTogetherM_steps
+assert_kernel_only returns_iff
+assert_kernel_only returnsM_steps
+assert_kernel_only forcedHits_iff
+assert_kernel_only forcedHitsM_steps
+assert_kernel_only modesM_spec
+assert_kernel_only modesM_steps
+assert_kernel_only common_iff
+
+-- Scalar exceptions and exact algebraic output.
+
+assert_kernel_only Scalar.intervals
+assert_kernel_only Scalar.interior_hits
+assert_kernel_only Scalar.two_exceptions
+assert_kernel_only Scalar.endpoints_algebraic
+assert_kernel_only Scalar.exception_bound
+assert_kernel_only Scalar.transcendental_return
+assert_kernel_only Scalar.exceptionsM_iff
+assert_kernel_only Scalar.exceptionsM_valid
+assert_kernel_only Scalar.exceptionsM_steps
+
+-- Two profiles on the same hinge, and the resolution lower bound.
+
+assert_kernel_only Span.signed
+assert_kernel_only Span.no_limit
+assert_kernel_only Span.common_minima
+assert_kernel_only Span.cluster_set
+assert_kernel_only Span.interval_iff
+assert_kernel_only Span.endpointsM_empty
+assert_kernel_only Sharp.witness
+assert_kernel_only Sharp.two_exceptions
+assert_kernel_only Paired.relax_profile
+assert_kernel_only Paired.strict_relaxation
+assert_kernel_only Paired.same
+assert_kernel_only Paired.contacts
+assert_kernel_only Paired.codes
+assert_kernel_only Paired.classified
+assert_kernel_only Span.box_iff
+assert_kernel_only Span.replay_iff
+assert_kernel_only Span.midpoint
+assert_kernel_only Span.first_obstruction
+assert_kernel_only Span.stable_obstruction
+assert_kernel_only Span.Shift.no_uniform
+assert_kernel_only Span.Shift.passes_iff
+assert_kernel_only Span.Shift.reversals
+assert_kernel_only Span.Shift.cutoff_iff
+assert_kernel_only Span.Shift.threshold_lower
+assert_kernel_only Span.Shift.scan_lower
+assert_kernel_only Span.Shift.separation
+
+-- No scalar exceptional-set bound survives joint equality.
+
+assert_kernel_only Perturb.stable_power
+assert_kernel_only Perturb.robust_iff
+assert_kernel_only Offset.shift_meets
+assert_kernel_only Pin.best_iff
+assert_kernel_only Joint.forced
+assert_kernel_only Joint.shared
+assert_kernel_only Joint.base
+assert_kernel_only Joint.witness
+assert_kernel_only Joint.projection
+assert_kernel_only Joint.marginals
+assert_kernel_only Joint.all_orders
+assert_kernel_only Joint.separates
+assert_kernel_only Joint.every_joint
+assert_kernel_only Joint.no_joint
+assert_kernel_only Joint.decisions
+
+end TetraStereo.Combinatorics.Universal.Price.Landing

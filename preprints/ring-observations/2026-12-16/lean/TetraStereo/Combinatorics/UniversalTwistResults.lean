@@ -1,0 +1,49 @@
+import TetraStereo.Combinatorics.UniversalTwistCenter
+import TetraStereo.Combinatorics.UniversalTwistOnePlane
+import TetraStereo.Combinatorics.UniversalTwistLossStrict
+import TetraStereo.Combinatorics.UniversalTwistMeanThreshold
+import TetraStereo.Combinatorics.UniversalTwistPlanarSite
+import TetraStereo.Combinatorics.UniversalTwistQuarter
+import TetraStereo.Combinatorics.UniversalTwistSelector
+import TetraStereo.Combinatorics.UniversalTwistShared
+
+/-! # Twisted carrier systems on shared real coordinates
+
+Entry point for the finite transverse model. The geometric hypotheses,
+the input atom order, the printed central coordinates and the two
+different runtime cost models are explicit in the referenced theorems.
+-/
+namespace TetraStereo.Combinatorics.Universal.Twist
+
+assert_kernel_only triples_iff
+assert_kernel_only signed_cut
+assert_kernel_only Worst.obstruction
+assert_kernel_only Worst.center
+assert_kernel_only bisector_unique
+assert_kernel_only pairs_iff
+assert_kernel_only Quarter.sharp
+assert_kernel_only planar_pair
+assert_kernel_only planar_site
+assert_kernel_only planar_three
+assert_kernel_only strict_exclusive
+assert_kernel_only Mean.threshold
+assert_kernel_only Mean.threshold_flip
+assert_kernel_only Mean.align_score
+assert_kernel_only Mean.compare_score
+assert_kernel_only matched_score
+assert_kernel_only margin_sum
+assert_kernel_only Mean.loss
+assert_kernel_only Mean.loss_zero_iff
+assert_kernel_only Cone.robust_iff
+assert_kernel_only Cone.ring_box_wide
+assert_kernel_only Crystal.central_iff
+assert_kernel_only Crystal.bracket
+assert_kernel_only Cone.common
+assert_kernel_only Cone.fixed_iff
+assert_kernel_only Crystal.common_plane
+assert_kernel_only Request.test_iff
+assert_kernel_only System.solve
+assert_kernel_only System.verify
+assert_kernel_only System.complete
+
+end TetraStereo.Combinatorics.Universal.Twist

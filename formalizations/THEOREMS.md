@@ -2,6 +2,25 @@
 
 [Research highlights](../README.md) · [Questions and findings](../CONTENTS.md) · [Proof registers and build records](README.md) · [Offline checks](../verification/)
 
+## Joint motion and pooled observations
+
+[15 studies and their entry points](../preprints/ring-observations/2026-12-16/) · Names below are relative to `TetraStereo.Combinatorics.Universal`. The linked modules are excerpts. Each study includes its own complete local dependency set in the ZIP.
+
+- [`Recover.Intrinsic.Scaled.full_1470`](../preprints/ring-observations/2026-12-16/lean/TetraStereo/Combinatorics/UniversalRecoverScaled.lean#L72)
+- [`Recover.Intrinsic.Scaled.four_1470`](../preprints/ring-observations/2026-12-16/lean/TetraStereo/Combinatorics/UniversalRecoverScaled.lean#L84)
+- [`Recover.Intrinsic.AffineTest.three_iff`](../preprints/ring-observations/2026-12-16/lean/TetraStereo/Combinatorics/UniversalRecoverThree.lean#L53)
+- [`Recover.Intrinsic.AffineTest.first_difference`](../preprints/ring-observations/2026-12-16/lean/TetraStereo/Combinatorics/UniversalRecoverFourSites.lean#L29)
+- [`Recover.Intrinsic.Scaled.lower`](../preprints/ring-observations/2026-12-16/lean/TetraStereo/Combinatorics/UniversalRecoverScaled.lean#L22)
+- [`Recover.Intrinsic.Scaled.exact_radius`](../preprints/ring-observations/2026-12-16/lean/TetraStereo/Combinatorics/UniversalRecoverScaled.lean#L36) (requires `ThreeSquares`)
+- [`Price.Internal.observation_equivalence`](../preprints/ring-observations/2026-12-16/lean/TetraStereo/Combinatorics/UniversalInternalResults.lean#L19)
+- [`Price.computed_test`](../preprints/ring-observations/2026-12-16/lean/TetraStereo/Combinatorics/UniversalPriceResults.lean#L28)
+- [`Ray.classification`](../preprints/ring-observations/2026-12-16/lean/TetraStereo/Combinatorics/UniversalRayResults.lean#L21)
+- [`Ray.snapshot`](../preprints/ring-observations/2026-12-16/lean/TetraStereo/Combinatorics/UniversalRayResults.lean#L39)
+- [`Patch.Fiber.Conic.Assembly.Motion.Delay.Fourth.Network.classify`](../preprints/ring-observations/2026-12-16/lean/TetraStereo/Combinatorics/UniversalOrbitNetworkResults.lean#L37)
+- [`Patch.Fiber.Conic.Assembly.eight_rings`](../preprints/ring-observations/2026-12-16/lean/TetraStereo/Combinatorics/UniversalOrbitConnectedResults.lean#L21)
+- [`Patch.Fiber.Conic.Triple.bare_spectrum`](../preprints/ring-observations/2026-12-16/lean/TetraStereo/Combinatorics/UniversalConicBareSpectrum.lean#L57)
+- [`Pose.Duo.unbounded`](../preprints/ring-observations/2026-12-16/lean/TetraStereo/Combinatorics/UniversalPoseDuoResult.lean#L72)
+
 ## Three counts recover the prime period of a damaged ring
 
 [Model and conclusions](../preprints/ring-witnesses/2026-12-16/) · [Proof guide](../preprints/ring-witnesses/2026-12-16/PROOF.md) · [Related results](../preprints/ring-witnesses/2026-12-16/RESULTS.md). Names below are relative to `TetraStereo.Combinatorics.Universal.Recover`. A [separate calculation](../preprints/ring-witnesses/2026-12-16/pairs/) establishes the fixed two-count lower bound.

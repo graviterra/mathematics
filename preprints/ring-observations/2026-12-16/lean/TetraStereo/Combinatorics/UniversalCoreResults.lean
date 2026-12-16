@@ -1,0 +1,106 @@
+import TetraStereo.Combinatorics.UniversalCoreCensus
+import TetraStereo.Combinatorics.UniversalCoreCoverMargin
+import TetraStereo.Combinatorics.UniversalCoreDomain
+import TetraStereo.Combinatorics.UniversalCoreFlatness
+import TetraStereo.Combinatorics.UniversalCorePowerRing
+import TetraStereo.Combinatorics.UniversalCoreScopeBand
+import TetraStereo.Combinatorics.UniversalCoreSingular
+import TetraStereo.Combinatorics.UniversalCoreSwingMeter
+import TetraStereo.Combinatorics.UniversalCoreTrap
+
+/-! # Motion profiles, threshold oscillation, and implications for finite ring systems -/
+namespace TetraStereo.Combinatorics.Universal.Price.Core
+
+-- Signed motion and the limits of replacing geometry with energies.
+
+assert_kernel_only Fixed.best_iff
+assert_kernel_only Tour.recurrent
+assert_kernel_only Visit.testM_spec
+assert_kernel_only Fixed.tour_iff
+assert_kernel_only Fixed.checkM_spec
+assert_kernel_only Fixed.compileM_steps
+assert_kernel_only Fixed.censusM_exact
+assert_kernel_only Fixed.censusM_calls
+assert_kernel_only Fixed.censusM_steps
+assert_kernel_only Fixed.census_iff
+assert_kernel_only Fixed.reduceM_exact
+assert_kernel_only Fixed.reduceM_steps
+assert_kernel_only Fixed.all_profiles
+assert_kernel_only Fixed.constant_target
+assert_kernel_only Fixed.profile_iff
+assert_kernel_only Fixed.profileM_spec
+assert_kernel_only Fixed.leastM_spec
+assert_kernel_only Fixed.leastM_steps
+assert_kernel_only Fixed.leastM_zero
+assert_kernel_only Swing.static
+assert_kernel_only Swing.motion_signed
+assert_kernel_only Swing.least_two
+assert_kernel_only Swing.no_classifier
+assert_kernel_only Swing.separation
+assert_kernel_only Swing.scaled
+assert_kernel_only box_order
+assert_kernel_only power_box
+assert_kernel_only power_ball
+assert_kernel_only best_iff_admissible
+assert_kernel_only Swing.all_potentials
+assert_kernel_only Swing.impossible_all
+assert_kernel_only Singular.counterexample
+assert_kernel_only Singular.spectrum
+
+-- Implications and characteristic tables.
+assert_kernel_only testM_steps
+assert_kernel_only scale_test
+assert_kernel_only transfer_iff
+assert_kernel_only entails_iff
+assert_kernel_only counterexample
+assert_kernel_only Slice
+assert_kernel_only sliceM_steps
+assert_kernel_only PowerRing.trade
+assert_kernel_only PowerRing.quartic
+assert_kernel_only Profile.best_iff
+assert_kernel_only Profile.pattern
+assert_kernel_only Table.any
+assert_kernel_only Table.codeM_steps
+assert_kernel_only Table.codeM_le
+assert_kernel_only Matrix.tableM_steps
+assert_kernel_only Matrix.rowsM_calls
+assert_kernel_only Matrix.table_real
+assert_kernel_only Matrix.table_forced
+assert_kernel_only Matrix.table_least
+assert_kernel_only Matrix.invariant
+assert_kernel_only Matrix.normalize
+assert_kernel_only Matrix.compiled
+assert_kernel_only Matrix.hingeM_steps
+assert_kernel_only Matrix.no_invention
+assert_kernel_only Matrix.truth_hinge
+assert_kernel_only Matrix.characteristic_subset
+assert_kernel_only Scope.two
+assert_kernel_only Scope.band_signed
+assert_kernel_only Scope.strict
+assert_kernel_only Scope.minimum
+
+-- Minimum and deletion-minimal sublists.
+assert_kernel_only coreM_spec
+assert_kernel_only pruneM_spec
+assert_kernel_only coreM_steps
+assert_kernel_only pruneM_steps
+assert_kernel_only minimizeM_calls
+assert_kernel_only greedyM_calls
+assert_kernel_only coreM_context
+assert_kernel_only pruneM_context
+assert_kernel_only coreM_shorter
+assert_kernel_only pruneM_proper
+assert_kernel_only basis
+assert_kernel_only slice_reduction
+assert_kernel_only minimal_bound
+assert_kernel_only minimal_domain
+assert_kernel_only Sharp.minimum_features
+assert_kernel_only Sharp.minimum_length
+assert_kernel_only Trap.gap
+assert_kernel_only Cover.cardinalities
+assert_kernel_only Cover.reduction
+assert_kernel_only Cover.optimum
+assert_kernel_only Cover.cubic
+assert_kernel_only Cover.read_iff
+assert_kernel_only Cover.band_test
+end TetraStereo.Combinatorics.Universal.Price.Core

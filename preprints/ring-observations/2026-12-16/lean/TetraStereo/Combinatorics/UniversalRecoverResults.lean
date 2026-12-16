@@ -1,0 +1,67 @@
+import TetraStereo.Combinatorics.UniversalRecoverPooled
+import TetraStereo.Combinatorics.UniversalRecoverCost
+import TetraStereo.Combinatorics.UniversalRecoverTwoTicks
+import TetraStereo.Combinatorics.UniversalRecoverDensity
+import TetraStereo.Combinatorics.UniversalRecoverLoss
+import TetraStereo.Combinatorics.UniversalRecoverSpectrum
+import TetraStereo.Combinatorics.UniversalRecoverComparableNearest
+import TetraStereo.Combinatorics.UniversalRecoverConnectivity
+
+/-! # Geometric, spectral and operational recovery of cyclic motion -/
+namespace TetraStereo.Combinatorics.Universal.Recover
+
+/-! The regular unit-pendant domain, the intrinsic clock, the noisy
+registered sample and the adaptive reply stream are distinct experiments.
+The finite decision trees and full schedule table have separate replays. -/
+
+assert_kernel_only Defect.mixed_realization
+assert_kernel_only Defect.single_210
+assert_kernel_only Defect.height_distance
+assert_kernel_only Intrinsic.returns_iff
+assert_kernel_only Intrinsic.advance_iterate
+assert_kernel_only Intrinsic.tick_affine
+assert_kernel_only Intrinsic.echo_moves
+assert_kernel_only Intrinsic.checkShift_eq
+assert_kernel_only Intrinsic.density_denominator
+assert_kernel_only Intrinsic.density_prime
+assert_kernel_only Intrinsic.program
+assert_kernel_only Intrinsic.two_ticks
+assert_kernel_only Intrinsic.balance
+assert_kernel_only Intrinsic.spectrum_iff
+assert_kernel_only Intrinsic.power_normSq
+assert_kernel_only Intrinsic.peel
+assert_kernel_only Intrinsic.same_traffic
+assert_kernel_only Intrinsic.lost_adjacency
+assert_kernel_only Intrinsic.same_returns_different_counts
+assert_kernel_only Intrinsic.all_shifts
+assert_kernel_only Intrinsic.pooled_210
+assert_kernel_only Intrinsic.four_exact
+assert_kernel_only Intrinsic.impossible_30
+assert_kernel_only incomparable_minimum
+assert_kernel_only comparable_minimum
+assert_kernel_only comparable_nearest_bijective
+assert_kernel_only erase_210
+assert_kernel_only erase_word_210
+assert_kernel_only Sparse.decodes_iff
+assert_kernel_only Sparse.separates_iff_delete
+assert_kernel_only Sparse.rigid_209_iff
+assert_kernel_only Reading.correct_iff
+assert_kernel_only Reading.recover
+assert_kernel_only Reading.least_free
+assert_kernel_only Reading.least_seven
+assert_kernel_only Reading.least_fifteen
+assert_kernel_only Reading.least_puncture
+assert_kernel_only Reading.least_209
+assert_kernel_only all_iff
+assert_kernel_only least_all
+assert_kernel_only all_decodes
+assert_kernel_only full_transcript
+assert_kernel_only short_transcript
+assert_kernel_only short_210
+assert_kernel_only Adaptive.least_adaptive
+assert_kernel_only Adaptive.adaptive_210
+assert_kernel_only Adaptive.stopping_cost
+assert_kernel_only Adaptive.readout
+assert_kernel_only Adaptive.pulse_lower
+assert_kernel_only Adaptive.pulse_depths_57
+end TetraStereo.Combinatorics.Universal.Recover

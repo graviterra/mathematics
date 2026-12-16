@@ -1,0 +1,42 @@
+import TetraStereo.Combinatorics.UniversalNerveTestsTree
+import TetraStereo.Combinatorics.UniversalNerveMultiExample
+import TetraStereo.Combinatorics.UniversalNerveCountRuntime
+import TetraStereo.Combinatorics.UniversalNervePanel
+
+/-! # Minimal periods, geometric realizations and sharp limits on observation -/
+namespace TetraStereo.Combinatorics.Universal.Choice.Orbit.Exchange.Bands.UnitRing.Nerve
+
+
+assert_kernel_only universal_iff
+assert_kernel_only minimum_universal
+assert_kernel_only least_three
+assert_kernel_only distinguish
+assert_kernel_only available_iff
+assert_kernel_only simulate
+assert_kernel_only lower_any
+assert_kernel_only minimum_four
+assert_kernel_only count_four
+assert_kernel_only count_model
+assert_kernel_only test_iff
+assert_kernel_only forced_budgets
+assert_kernel_only Tests.eleven_iff
+assert_kernel_only Tests.universal_lower
+assert_kernel_only Tests.minimum_tests
+assert_kernel_only count_open
+assert_kernel_only counted_domain
+assert_kernel_only countCheck_iff
+assert_kernel_only counted_rational
+assert_kernel_only compression
+assert_kernel_only ring_universal
+assert_kernel_only least_compression
+assert_kernel_only least_panel
+assert_kernel_only tower_costs
+assert_kernel_only multi_iff
+assert_kernel_only multi_obstruction
+assert_kernel_only multi_max
+assert_kernel_only multi_extremal
+assert_kernel_only multi_deficit
+assert_kernel_only multi_second
+assert_kernel_only six_need_three
+assert_kernel_only four_no_five
+end TetraStereo.Combinatorics.Universal.Choice.Orbit.Exchange.Bands.UnitRing.Nerve
