@@ -2,6 +2,12 @@
 
 [Research highlights](../README.md) · [Questions and findings](../CONTENTS.md) · [Proof registers and build records](README.md) · [Offline checks](../verification/)
 
+## Two rings per multiplication
+
+Proved the realization of rational straight-line circuits on a box by a connected triene chain with affine measurement constraints. [Scope and definitions](../preprints/triene-circuits/2026-12-15/)
+
+[`TetraStereo.Combinatorics.Universal.Patch.Fiber.Conic.Triple.LeapGate.Circuit.chain`](../preprints/triene-circuits/2026-12-15/lean/TetraStereo/Combinatorics/LeapGateResults.lean#L19)
+
 ## The sharp limit of local selection tests
 
 Proved the sharp testing depth for disjoint supports over an odd prime field, including the failure of any prescribed finite number of hollow sets to meet all supports in the examples. [Scope and definitions](../preprints/hollow-selection/2026-12-15/)

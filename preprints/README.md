@@ -2,6 +2,10 @@
 
 [Table of 91 Stereolib entries](library.csv) · [Evidence and citations](../CITATION.md)
 
+## Arithmetic from the squared projections of connected triene rings · 15 December 2026
+
+A circuit with <i>n</i> inputs and <i>b</i> products fits on <i>n</i> + 2<i>b</i> rings. A single geometric construction preserves exact solutions, continuous paths and specified recovery exponents. The model varies unit normals on fixed atom positions. [Result and scope](triene-circuits/2026-12-15/) · [Replay](triene-circuits/2026-12-15/REPLAY.md) · [Download](triene-circuits/2026-12-15/reproduction.zip)
+
 ## How many labels must a zero-sum test inspect? · 15 December 2026
 
 For every odd prime <i>p</i>, all groups of at most <i>p</i> − 1 labels can pass, even with arbitrary prime-power counting precision, while every global selection fails. Testing unions of up to <i>p</i> labels guarantees that every selection works. [Result and scope](hollow-selection/2026-12-15/) · [Replay](hollow-selection/2026-12-15/REPLAY.md) · [Download](hollow-selection/2026-12-15/reproduction.zip)

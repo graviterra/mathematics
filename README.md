@@ -6,6 +6,8 @@
 
 [**Results by subject**](#theorems-and-proofs-by-subject) · [**Lean proofs by name**](formalizations/THEOREMS.md) · [All 20 guides](CONTENTS.md) · [Papers and data](preprints/) · [Reproduce a result](verification/)
 
+**[Two rings per multiplication](preprints/triene-circuits/2026-12-15/)** · A circuit with <i>n</i> inputs and <i>b</i> products fits on <i>n</i> + 2<i>b</i> rings. A single geometric construction preserves exact solutions, continuous paths and specified recovery exponents. The model varies unit normals on fixed atom positions. [Lean proof](preprints/triene-circuits/2026-12-15/lean/TetraStereo/Combinatorics/LeapGateResults.lean)
+
 **[The sharp limit of local selection tests](preprints/hollow-selection/2026-12-15/)** · For every odd prime <i>p</i>, all groups of at most <i>p</i> − 1 labels can pass, even with arbitrary prime-power counting precision, while every global selection fails. Testing unions of up to <i>p</i> labels guarantees that every selection works. [Lean proof](preprints/hollow-selection/2026-12-15/lean/TetraStereo/Combinatorics/LeapSelectionSharp.lean)
 
 **[A single sum carries the entire measurement field](preprints/radical-chain/2026-12-15/)** · Choose one squared projection per ring, then add the readings with nonzero rational weights. In this connected chain the sum has degree 4<sup><i>n</i></sup> over the rationals, even though each reading has degree four. The oriented normals together have degree 8<sup><i>n</i></sup>. [Lean proof](preprints/radical-chain/2026-12-15/lean/TetraStereo/Combinatorics/LeapRailResults.lean)

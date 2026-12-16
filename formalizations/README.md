@@ -2,6 +2,8 @@
 
 [146 named declarations](THEOREMS.md) · [Family guides](../CONTENTS.md) · [Machine-readable register](manifest.json) · [Assertions at the four local entry points](endpoints.csv) · [How to check](../verification/)
 
+[**Two rings per multiplication**](../preprints/triene-circuits/2026-12-15/lean/TetraStereo/Combinatorics/LeapGateResults.lean) · 12 new Lean modules. [Full theorem and assumptions](../preprints/triene-circuits/2026-12-15/)
+
 [**The sharp limit of local selection tests**](../preprints/hollow-selection/2026-12-15/lean/TetraStereo/Combinatorics/LeapSelectionSharp.lean) · 10 new Lean modules. [Full theorem and assumptions](../preprints/hollow-selection/2026-12-15/)
 
 [**A single sum carries the entire measurement field**](../preprints/radical-chain/2026-12-15/lean/TetraStereo/Combinatorics/LeapRailResults.lean) · 8 new Lean modules. [Full theorem and assumptions](../preprints/radical-chain/2026-12-15/)

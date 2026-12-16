@@ -2,6 +2,8 @@
 
 [**Stabilization in dimension five**](preprints/zakharov/2026-12-15/) · A geometric maximum governs zero sums over every sufficiently large prime field. [Proof and scope](preprints/zakharov/2026-12-15/zakharov/)
 
+[**Two rings per multiplication**](preprints/triene-circuits/2026-12-15/) · Proved the realization of rational straight-line circuits on a box by a connected triene chain with affine measurement constraints.
+
 [**The sharp limit of local selection tests**](preprints/hollow-selection/2026-12-15/) · Proved the sharp testing depth for disjoint supports over an odd prime field, including the failure of any prescribed finite number of hollow sets to meet all supports in the examples.
 
 [**A single sum carries the entire measurement field**](preprints/radical-chain/2026-12-15/) · Proved exact degrees for a connected chain of trienes driven by one rational seed and a repeated quartic observation rule.

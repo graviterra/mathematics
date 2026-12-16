@@ -2,6 +2,8 @@
 
 The original [Stereolib library](../preprints/library.csv) is pinned to revision `9419aa0`. Two 14 December development archives supply the local geometry extracts. The [studies in families 012–019](../preprints/) use a [second Stereolib revision](https://github.com/graviterra/stereolib/commit/a03da418a67a4122d98554c581d9f0e74ff4c3f0). The [manuscript archive](../manuscript/) includes the drafts and verification data. All [106 study packages](packages/) are available offline and covered by the edition manifest. Use the package checksums to verify each ZIP. Where the register describes remote sources it still refers to the historical pinned revision.
 
+[Two rings per multiplication](../preprints/triene-circuits/2026-12-15/REPLAY.md) · 111 modules in the kernel replay. [Archive checksum](records/triene-circuits.sha256)
+
 [The sharp limit of local selection tests](../preprints/hollow-selection/2026-12-15/REPLAY.md) · 13 modules in the kernel replay. [Archive checksum](records/hollow-selection.sha256)
 
 [A single sum carries the entire measurement field](../preprints/radical-chain/2026-12-15/REPLAY.md) · 115 modules in the kernel replay. [Archive checksum](records/radical-chain.sha256)
