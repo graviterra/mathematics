@@ -1,5 +1,9 @@
 # Edition history
 
+## 15 December 2026 · An invisible tilt can hide a real difference
+
+Proved the local dichotomy for affine measurements of independent unit projectors and its signed triene specialization. [Proof and replay package](preprints/projector-collisions/2026-12-15/)
+
 ## 15 December 2026 · Removing one direction can restore a common orientation
 
 Proved the strict-carrier obstruction for every length, with distinct rational sites, nonintersecting nonincident bonds and an explicit minimal subsystem. [Proof and replay package](preprints/essential-carriers/2026-12-15/)

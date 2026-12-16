@@ -2,6 +2,12 @@
 
 [Research highlights](../README.md) · [Questions and findings](../CONTENTS.md) · [Proof registers and build records](README.md) · [Offline checks](../verification/)
 
+## An invisible tilt can hide a real difference
+
+Proved the local dichotomy for affine measurements of independent unit projectors and its signed triene specialization. [Scope and definitions](../preprints/projector-collisions/2026-12-15/)
+
+[`TetraStereo.Combinatorics.Universal.Collision.dichotomy`](../preprints/projector-collisions/2026-12-15/lean/TetraStereo/Combinatorics/LeapCollisionResults.lean#L18) · [`TetraStereo.Combinatorics.Universal.Collision.Triene.lost_information`](../preprints/projector-collisions/2026-12-15/lean/TetraStereo/Combinatorics/LeapCollisionResults.lean#L52) · [`TetraStereo.Combinatorics.Universal.Collision.Triene.faithful`](../preprints/projector-collisions/2026-12-15/lean/TetraStereo/Combinatorics/LeapCollisionResults.lean#L45)
+
 ## Removing one direction can restore a common orientation
 
 Proved the strict-carrier obstruction for every length, with distinct rational sites, nonintersecting nonincident bonds and an explicit minimal subsystem. [Scope and definitions](../preprints/essential-carriers/2026-12-15/)

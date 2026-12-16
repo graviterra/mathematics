@@ -2,6 +2,10 @@
 
 [Table of 91 Stereolib entries](library.csv) · [Evidence and citations](../CITATION.md)
 
+## When a lost first derivative forces an exact collision · 15 December 2026
+
+For freely varying unit directions observed through affine combinations of projectors, local uniqueness is equivalent to a two-sided distance bound. A missed tangent direction produces distinct configurations with exactly the same report. [Result and scope](projector-collisions/2026-12-15/) · [Replay](projector-collisions/2026-12-15/REPLAY.md) · [Download](projector-collisions/2026-12-15/reproduction.zip)
+
 ## A single carrier can be essential at arbitrarily many ring sites · 15 December 2026
 
 For every <i>N</i> ≥ 3 a connected chain of <i>N</i> + 1 rings fails a common orientation test. At each of <i>N</i> rings, deleting one designated carrier comparison restores feasibility with all other tests and coordinates unchanged. [Result and scope](essential-carriers/2026-12-15/) · [Replay](essential-carriers/2026-12-15/REPLAY.md) · [Download](essential-carriers/2026-12-15/reproduction.zip)

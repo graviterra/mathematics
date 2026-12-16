@@ -2,6 +2,8 @@
 
 The original [Stereolib library](../preprints/library.csv) is pinned to revision `9419aa0`. Two 14 December development archives supply the local geometry extracts. The [studies in families 012–019](../preprints/) use a [second Stereolib revision](https://github.com/graviterra/stereolib/commit/a03da418a67a4122d98554c581d9f0e74ff4c3f0). The [manuscript archive](../manuscript/) includes the drafts and verification data. All [106 study packages](packages/) are available offline and covered by the edition manifest. Use the package checksums to verify each ZIP. Where the register describes remote sources it still refers to the historical pinned revision.
 
+[An invisible tilt can hide a real difference](../preprints/projector-collisions/2026-12-15/REPLAY.md) · 105 modules in the kernel replay. [Archive checksum](records/projector-collisions.sha256)
+
 [Removing one direction can restore a common orientation](../preprints/essential-carriers/2026-12-15/REPLAY.md) · 58 modules in the kernel replay. [Archive checksum](records/essential-carriers.sha256)
 
 [One circuit for every order of contact](../preprints/triene-jets/2026-12-15/REPLAY.md) · 121 modules in the kernel replay. [Archive checksum](records/triene-jets.sha256)

@@ -2,6 +2,8 @@
 
 [146 named declarations](THEOREMS.md) · [Family guides](../CONTENTS.md) · [Machine-readable register](manifest.json) · [Assertions at the four local entry points](endpoints.csv) · [How to check](../verification/)
 
+[**An invisible tilt can hide a real difference**](../preprints/projector-collisions/2026-12-15/lean/TetraStereo/Combinatorics/LeapCollisionResults.lean) · 6 new Lean modules. [Full theorem and assumptions](../preprints/projector-collisions/2026-12-15/)
+
 [**Removing one direction can restore a common orientation**](../preprints/essential-carriers/2026-12-15/lean/TetraStereo/Combinatorics/LeapGermEmbedded.lean) · 14 new Lean modules. [Full theorem and assumptions](../preprints/essential-carriers/2026-12-15/)
 
 [**One circuit for every order of contact**](../preprints/triene-jets/2026-12-15/lean/TetraStereo/Combinatorics/LeapJetResults.lean) · 10 new Lean modules. [Full theorem and assumptions](../preprints/triene-jets/2026-12-15/)

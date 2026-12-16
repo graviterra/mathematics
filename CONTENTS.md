@@ -2,6 +2,8 @@
 
 [**Stabilization in dimension five**](preprints/zakharov/2026-12-15/) · A geometric maximum governs zero sums over every sufficiently large prime field. [Proof and scope](preprints/zakharov/2026-12-15/zakharov/)
 
+[**An invisible tilt can hide a real difference**](preprints/projector-collisions/2026-12-15/) · Proved the local dichotomy for affine measurements of independent unit projectors and its signed triene specialization.
+
 [**Removing one direction can restore a common orientation**](preprints/essential-carriers/2026-12-15/) · Proved the strict-carrier obstruction for every length, with distinct rational sites, nonintersecting nonincident bonds and an explicit minimal subsystem.
 
 [**One circuit for every order of contact**](preprints/triene-jets/2026-12-15/) · Proved exact local lifts and compatibility across truncations for rational circuits on triene chains.
