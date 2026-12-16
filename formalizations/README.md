@@ -46,9 +46,11 @@ The separate [470-module proof](../preprints/zakharov/2026-12-15/lean/TetraStere
 
 [Local and global readings](../preprints/zakharov/transport-2026-12-15/) gives the [finite-field comparison](THEOREMS.md#local-and-global-readings), a numerical upper threshold and a projection class with exact maximum 42.
 
+[**Why 125 vertices are impossible in dimension five**](../preprints/zakharov/two-2026-12-16/) · [Interval theorem](THEOREMS.md#the-numerical-interval-in-dimension-five) · [Replay](../preprints/zakharov/two-2026-12-16/REPLAY.md)
+
 [**Cubic tests in four dimensions**](../preprints/zakharov/ratio-2026-12-16/) · [Three consequences](THEOREMS.md#cubic-tests-in-four-dimensions) · [Verification](../preprints/zakharov/ratio-2026-12-16/#verification)
 
-[**Why 126 vertices are impossible in dimension five**](../preprints/zakharov/lattice-2026-12-16/) · [Interval theorem](THEOREMS.md#the-numerical-interval-in-dimension-five) · [Replay](../preprints/zakharov/lattice-2026-12-16/REPLAY.md)
+[**Why 126 vertices are impossible in dimension five**](../preprints/zakharov/lattice-2026-12-16/) · [Interval theorem](THEOREMS.md#the-one-point-argument) · [Replay](../preprints/zakharov/lattice-2026-12-16/REPLAY.md)
 
 [An explicit prime cutoff](../preprints/zakharov/threshold-2026-12-16/) gives a [two-sided threshold](THEOREMS.md#an-explicit-prime-cutoff-in-dimension-five) for the equality and a local-to-global replacement theorem for finite extensions.
 

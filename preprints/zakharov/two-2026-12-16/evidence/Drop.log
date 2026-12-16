@@ -1,0 +1,36 @@
+MemoryMax=4294967296 MemorySwapMax=0
+bounded Lean build: exact topological plan contains 728 modules
+bounded Lean build: dependency selection contains 21 modules
+bounded Lean build: [1/728] cached TetraStereo/KernelOnly.lean
+bounded Lean build: [2/728] cached TetraStereo/ZakharovProfiles.lean
+bounded Lean build: [3/728] cached TetraStereo/ZakharovColumns.lean
+bounded Lean build: [4/728] cached TetraStereo/ZakharovSpokes.lean
+bounded Lean build: [5/728] cached TetraStereo/ZakharovExceptional.lean
+bounded Lean build: [6/728] cached TetraStereo/Combinatorics/EmptySimplexPacking.lean
+bounded Lean build: [7/728] cached TetraStereo/Combinatorics/EmptySimplexContraction.lean
+bounded Lean build: [8/728] cached TetraStereo/ZakharovLower.lean
+bounded Lean build: [9/728] cached TetraStereo/ZakharovGlue.lean
+bounded Lean build: [10/728] cached TetraStereo/Zakharov.lean
+bounded Lean build: [11/728] cached TetraStereo/ZakharovEdel.lean
+bounded Lean build: [12/728] cached TetraStereo/Combinatorics/MomentFive.lean
+bounded Lean build: [13/728] cached TetraStereo/Combinatorics/LatticeLocal.lean
+bounded Lean build: [14/728] cached TetraStereo/Combinatorics/LatticeFlat.lean
+bounded Lean build: [15/728] cached TetraStereo/Combinatorics/RatioSpan.lean
+bounded Lean build: [16/728] cached TetraStereo/Combinatorics/RatioSupport.lean
+bounded Lean build: [17/728] cached TetraStereo/Combinatorics/RatioAction.lean
+bounded Lean build: [18/728] cached TetraStereo/Combinatorics/RatioInvariant.lean
+bounded Lean build: [19/728] cached TetraStereo/Combinatorics/RatioFive.lean
+bounded Lean build: [20/728] cached TetraStereo/Combinatorics/TwoDropSpan.lean
+bounded Lean build: [21/728] TetraStereo/Combinatorics/TwoDrop.lean
+ℹ [1873/1882] Replayed TetraStereo.Combinatorics.MomentFive
+info: TetraStereo/Combinatorics/MomentFive.lean:179:0: 'Zakharov.MomentFive.lattice_bound_five' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [1879/1882] Replayed TetraStereo.Combinatorics.RatioInvariant
+info: TetraStereo/Combinatorics/RatioInvariant.lean:93:0: 'Zakharov.Ratio.Eval.spans_all' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [1880/1882] Replayed TetraStereo.Combinatorics.RatioFive
+info: TetraStereo/Combinatorics/RatioFive.lean:63:0: 'Zakharov.Ratio.Eval.no_midpoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/RatioFive.lean:64:0: 'Zakharov.Ratio.Eval.ratio_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [1882/1882] Built TetraStereo.Combinatorics.TwoDrop (1.6s)
+info: TetraStereo/Combinatorics/TwoDrop.lean:76:0: 'Zakharov.Lattice.two_drop' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (1882 jobs).
+bounded Lean build: completed [21/728] modules
+MemoryPeak=488419328 SwapPeak=0

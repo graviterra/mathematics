@@ -1,0 +1,42 @@
+MemoryMax=4294967296 MemorySwapMax=0
+bounded Lean build: exact topological plan contains 732 modules
+bounded Lean build: dependency selection contains 34 modules
+bounded Lean build: [1/732] cached TetraStereo/KernelOnly.lean
+bounded Lean build: [2/732] cached TetraStereo/ZakharovProfiles.lean
+bounded Lean build: [3/732] cached TetraStereo/ZakharovColumns.lean
+bounded Lean build: [4/732] cached TetraStereo/ZakharovSpokes.lean
+bounded Lean build: [5/732] cached TetraStereo/ZakharovExceptional.lean
+bounded Lean build: [6/732] cached TetraStereo/Combinatorics/EmptySimplexPacking.lean
+bounded Lean build: [7/732] cached TetraStereo/Combinatorics/EmptySimplexContraction.lean
+bounded Lean build: [8/732] cached TetraStereo/ZakharovLower.lean
+bounded Lean build: [9/732] cached TetraStereo/ZakharovGlue.lean
+bounded Lean build: [10/732] cached TetraStereo/Zakharov.lean
+bounded Lean build: [11/732] cached TetraStereo/Combinatorics/Facets.lean
+bounded Lean build: [12/732] cached TetraStereo/Combinatorics/PhaseCompare.lean
+bounded Lean build: [13/732] cached TetraStereo/Combinatorics/PhaseLift.lean
+bounded Lean build: [14/732] cached TetraStereo/Combinatorics/PhasePeak.lean
+bounded Lean build: [15/732] cached TetraStereo/Combinatorics/PhaseMean.lean
+bounded Lean build: [16/732] cached TetraStereo/Combinatorics/PhaseObstruction.lean
+bounded Lean build: [17/732] cached TetraStereo/Combinatorics/PhaseSpan.lean
+bounded Lean build: [18/732] cached TetraStereo/ZakharovEdel.lean
+bounded Lean build: [19/732] cached TetraStereo/Combinatorics/PhaseLimit.lean
+bounded Lean build: [20/732] cached TetraStereo/Combinatorics/GeoClassLift.lean
+bounded Lean build: [21/732] cached TetraStereo/Combinatorics/GeoClassSpan.lean
+bounded Lean build: [22/732] cached TetraStereo/Combinatorics/GeoClassJoint.lean
+bounded Lean build: [23/732] cached TetraStereo/Combinatorics/GeoClassBasis.lean
+bounded Lean build: [24/732] cached TetraStereo/Combinatorics/WideRank.lean
+bounded Lean build: [25/732] cached TetraStereo/Combinatorics/GeoClass.lean
+bounded Lean build: [26/732] cached TetraStereo/Combinatorics/WideLayers.lean
+bounded Lean build: [27/732] cached TetraStereo/Combinatorics/WideRows.lean
+bounded Lean build: [28/732] cached TetraStereo/Combinatorics/WidePlane.lean
+bounded Lean build: [29/732] cached TetraStereo/Combinatorics/ThroughThree.lean
+bounded Lean build: [30/732] cached TetraStereo/Combinatorics/WideBasis.lean
+bounded Lean build: [31/732] cached TetraStereo/Combinatorics/WideProjection.lean
+bounded Lean build: [32/732] cached TetraStereo/Combinatorics/WidePatches.lean
+bounded Lean build: [33/732] cached TetraStereo/Combinatorics/TwoExposePeak.lean
+bounded Lean build: [34/732] TetraStereo/Combinatorics/TwoExpose.lean
+ℹ [2292/2292] Built TetraStereo.Combinatorics.TwoExpose (2.2s)
+info: TetraStereo/Combinatorics/TwoExpose.lean:110:0: 'Zakharov.Lattice.expose' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (2292 jobs).
+bounded Lean build: completed [34/732] modules
+MemoryPeak=539906048 SwapPeak=0

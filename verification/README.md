@@ -68,6 +68,8 @@ The [composite-modulus study](../preprints/zakharov/moduli-2026-12-15/) has 581 
 
 The [finite reading study](../preprints/zakharov/transport-2026-12-15/) has 635 modules. Verify `sha256sum -c verification/records/zakharov-transport.sha256` before following its [replay guide](../preprints/zakharov/transport-2026-12-15/REPLAY.md).
 
+The [upper bound of 124](../preprints/zakharov/two-2026-12-16/) has 424 modules. Verify the [archive checksum](records/zakharov-two.sha256) and follow the [replay instructions](../preprints/zakharov/two-2026-12-16/REPLAY.md).
+
 The [cubic separation theorem](../preprints/zakharov/ratio-2026-12-16/) has 19 modules. Check the [archive checksum](records/zakharov-ratio.sha256) before following the [instructions](../preprints/zakharov/ratio-2026-12-16/#verification).
 
 The [interval proof](../preprints/zakharov/lattice-2026-12-16/) uses 405 modules. Run `sha256sum -c verification/records/zakharov-lattice.sha256` before following the [replay instructions](../preprints/zakharov/lattice-2026-12-16/REPLAY.md).

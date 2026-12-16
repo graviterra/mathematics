@@ -108,6 +108,10 @@ Under the [two cubic identities](../preprints/zakharov/ratio-2026-12-16/#hypothe
 
 ## The numerical interval in dimension five
 
+[`Zakharov.Lattice.interval_124`](../preprints/zakharov/two-2026-12-16/lean/TetraStereo/Combinatorics/TwoBound.lean#L80) proves 42 ≤ *L*(5) ≤ 124 with no hypotheses. [Two comparisons](../preprints/zakharov/two-2026-12-16/lean/TetraStereo/Combinatorics/TwoBound.lean#L20) give the two cubic identities needed for separation. A [midpoint](../preprints/zakharov/two-2026-12-16/lean/TetraStereo/Combinatorics/TwoBound.lean#L57) contradicts the result. [Proof guide](../preprints/zakharov/two-2026-12-16/) · [Replay](../preprints/zakharov/two-2026-12-16/REPLAY.md)
+
+## The one-point argument
+
 [`Zakharov.Lattice.interval`](../preprints/zakharov/lattice-2026-12-16/lean/TetraStereo/Combinatorics/LatticeBound.lean#L82) gives 42 ≤ *L*(5) ≤ 125 with no hypotheses. It combines Edel’s lower bound with [`upper`](../preprints/zakharov/lattice-2026-12-16/lean/TetraStereo/Combinatorics/LatticeBound.lean#L70). The upper bound transfers to the prime-field maximum above T(106) by the next theorem.
 
 [Localize the relation](../preprints/zakharov/lattice-2026-12-16/lean/TetraStereo/Combinatorics/LatticeLocal.lean#L56) · [Rule it out on the flat](../preprints/zakharov/lattice-2026-12-16/lean/TetraStereo/Combinatorics/LatticeFlat.lean#L39) · [Scope and replay](../preprints/zakharov/lattice-2026-12-16/REPLAY.md)

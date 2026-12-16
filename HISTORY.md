@@ -1,8 +1,12 @@
 # Edition history
 
+## 16 December 2026 · Excluding 125 vertices in dimension five
+
+[The midpoint argument](preprints/zakharov/two-2026-12-16/) derives both cubic identities and proves 42 ≤ *L*(5) ≤ 124. The [replay](preprints/zakharov/two-2026-12-16/REPLAY.md) covers 424 project modules. This matches the written upper bound of Wu and Peng.
+
 ## 16 December 2026 · Cubic tests on a four-dimensional face
 
-[The ratio theorem](preprints/zakharov/ratio-2026-12-16/) excludes an extra point on any line through two labels under two cubic identities. Lean checked the implication. The five-dimensional application remains open.
+[The ratio theorem](preprints/zakharov/ratio-2026-12-16/) excludes an extra point on any line through two labels under two cubic identities. Lean checked the implication. The subsequent midpoint argument supplies the five-dimensional application.
 
 ## 16 December 2026 · An upper bound for the five-dimensional lattice constant
 

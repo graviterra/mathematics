@@ -20,9 +20,9 @@
 
 ## An explicit cutoff for Zakharov’s conjecture in dimension five
 
-**[For every prime *p* > T(106), the finite-field maximum equals the hollow-polytope maximum.](preprints/zakharov/threshold-2026-12-16/)** Lean verifies both inequalities with a cutoff specified by a recurrence. No unknown coordinates or exceptional primes enter that bound. The [formal bounds are 42 ≤ *L*(5) ≤ 125](preprints/zakharov/lattice-2026-12-16/). The exact value remains open.
+**[For every prime *p* > T(106), the finite-field maximum equals the hollow-polytope maximum.](preprints/zakharov/threshold-2026-12-16/)** Lean verifies both inequalities with a cutoff specified by a recurrence. No unknown coordinates or exceptional primes enter that bound. The [formal bounds are 42 ≤ *L*(5) ≤ 124](preprints/zakharov/two-2026-12-16/). The exact value remains open.
 
-A [separate four-dimensional theorem](preprints/zakharov/ratio-2026-12-16/) shows when a point passing the cubic tests needs five labels to span it. The two cubic hypotheses remain to be established for the proposed application to a tighter numerical bound.
+Why can’t 125 vertices fit? Two vertices must have the same parity. Under the assumption of 125 vertices, [two comparisons](preprints/zakharov/two-2026-12-16/lean/TetraStereo/Combinatorics/TwoBound.lean#L20) force their midpoint to pass a [cubic test](preprints/zakharov/ratio-2026-12-16/) that requires at least five vertices to span it. Its two endpoints already suffice.
 
 The key step allows the points to move. A test that succeeds separately on each list of labels can be replaced by one that works globally, under [precise conditions on the field and coordinates](preprints/zakharov/threshold-2026-12-16/#why-local-information-suffices).
 
@@ -58,7 +58,7 @@ For every prime *p* above [the explicit cutoff T(106)](preprints/zakharov/thresh
 
 > <i>w</i>(𝔽<sub><i>p</i></sub><sup>5</sup>) = <i>L</i>(5)
 
-The left side is the largest possible set size. The right side is the largest vertex count of a hollow rational polytope in dimension at most five. Edel’s construction achieves 42. [The lattice proof](preprints/zakharov/lattice-2026-12-16/) rules out 126 by adding one extra point and tracking the zero sums it can change. The stronger written bound of 124 in [Wu and Peng, §4](https://doi.org/10.5281/zenodo.25068162) remains outside this Lean result.
+The left side is the largest possible set size. The right side is the largest vertex count of a hollow rational polytope in dimension at most five. Edel’s construction achieves 42. The [Lean upper bound](preprints/zakharov/two-2026-12-16/lean/TetraStereo/Combinatorics/TwoBound.lean#L73) matches the written result in [Wu and Peng, §4](https://doi.org/10.5281/zenodo.25068162). The [kernel replay](preprints/zakharov/two-2026-12-16/REPLAY.md) covers 424 project modules. Whether 43 vertices fit remains open.
 
 [Proof guide](preprints/zakharov/2026-12-15/zakharov/) · [Eight named results](formalizations/THEOREMS.md#zakharovs-conjecture-in-dimension-five) · [Verification](preprints/zakharov/2026-12-15/REPLAY.md) · [Cite the proof](CITATION.md#zakharovs-stabilization-conjecture-in-dimension-five)
 
