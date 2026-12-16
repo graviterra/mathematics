@@ -2,9 +2,13 @@
 
 [Table of 91 Stereolib entries](library.csv) · [Evidence and citations](../CITATION.md)
 
+## One exact rational test for strict carrier constraints · 15 December 2026
+
+For bounded integer rows on the unit sphere, replacing all strict tests by one explicit tightening preserves the existence of a solution. The proof covers tangencies and redundant constraints. [Result and scope](closed-search/2026-12-15/) · [Replay](closed-search/2026-12-15/REPLAY.md) · [Download](closed-search/2026-12-15/reproduction.zip)
+
 ## One rational step preserves all comparison signs · 15 December 2026
 
-After integer scaling, a single explicit tolerance preserves pole and plane-intersection tests throughout a short positive interval. The separate feasibility equivalence assumes a complete and sound closed geometric search. [Result and scope](strict-comparisons/2026-12-15/) · [Replay](strict-comparisons/2026-12-15/REPLAY.md) · [Download](strict-comparisons/2026-12-15/reproduction.zip)
+After integer scaling, a single explicit tolerance preserves pole and plane-intersection tests throughout a short positive interval. Its geometric premise is [proved in the companion release](closed-search/2026-12-15/). [Result and scope](strict-comparisons/2026-12-15/) · [Replay](strict-comparisons/2026-12-15/REPLAY.md) · [Download](strict-comparisons/2026-12-15/reproduction.zip)
 
 ## Small axial uncertainty still permits large minimal obstructions · 15 December 2026
 

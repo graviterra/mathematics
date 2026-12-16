@@ -8,6 +8,8 @@
 
 ## New proofs · 15 December 2026
 
+**[When does a single rational step decide feasibility?](preprints/closed-search/2026-12-15/)** For bounded integer rows on the unit sphere, replacing all strict tests by one explicit tightening preserves the existence of a solution. The proof covers tangencies and redundant constraints. [Lean proof](preprints/closed-search/2026-12-15/lean/TetraStereo/Combinatorics/LeapClosedResults.lean)
+
 **[How can two rings encode a product?](preprints/triene-circuits/2026-12-15/)** A triene ring can represent a number and its square. Taking the difference of two squares lets a chain represent a rational arithmetic circuit with one ring per input and two per multiplication. [The same layout works at every formal order](preprints/triene-jets/2026-12-15/) around its reference field. The model fixes the atom positions and imposes equations on the readings. [Worked example](https://www.graviterra.org/findings#circuits)
 
 **[How many labels must a zero-sum test inspect?](preprints/hollow-selection/2026-12-15/)** For an odd prime *p*, every group of at most *p* − 1 labels can pass and all global selections still fail, even at any prescribed prime-power counting precision. Testing unions of up to *p* labels guarantees that every choice works.
@@ -20,7 +22,7 @@
 - [Which recovery exponents can occur?](preprints/uncertainty-exponents/2026-12-15/) One identity characterizes the realizable formulas built from addition, minimum, maximum and division by a common positive integer.
 - [One essential carrier at each of arbitrarily many rings](preprints/essential-carriers/2026-12-15/) gives a connected rational pose with distinct sites and no crossings of nonincident bonds.
 - [Small axial uncertainty](preprints/small-tolerances/2026-12-15/) still allows arbitrarily large minimal families of rational probes.
-- [One rational step preserves all comparison signs](preprints/strict-comparisons/2026-12-15/) in a specified interval. The full geometric equivalence requires a sound and complete closed search.
+- [One rational step preserves all comparison signs](preprints/strict-comparisons/2026-12-15/) in a specified interval. The [geometric proof](preprints/closed-search/2026-12-15/) now shows that this preserves feasibility.
 
 Each of these nine packages includes a proof guide, the Lean sources, a separate kernel replay log and a reproduction archive. Across the nine, **86 new modules** contain **294 explicit kernel-authority checks**. These counts exclude reused dependencies. Independent expert review and assessment of historical novelty remain open.
 

@@ -2,6 +2,8 @@
 
 [Named proofs and the original 146 declarations](THEOREMS.md) · [Family guides](../CONTENTS.md) · [Machine-readable register](manifest.json) · [Assertions at the four local entry points](endpoints.csv) · [How to check](../verification/)
 
+[**When does a single rational step decide feasibility?**](../preprints/closed-search/2026-12-15/lean/TetraStereo/Combinatorics/LeapClosedResults.lean) · 5 new Lean modules. [Full theorem and assumptions](../preprints/closed-search/2026-12-15/)
+
 [**One rational step preserves all comparison signs**](../preprints/strict-comparisons/2026-12-15/lean/TetraStereo/Combinatorics/LeapGapResults.lean) · 8 new Lean modules. [Full theorem and assumptions](../preprints/strict-comparisons/2026-12-15/)
 
 [**A small angular tolerance can demand arbitrarily many tests**](../preprints/small-tolerances/2026-12-15/lean/TetraStereo/Combinatorics/LeapPoseResults.lean) · 12 new Lean modules. [Full theorem and assumptions](../preprints/small-tolerances/2026-12-15/)

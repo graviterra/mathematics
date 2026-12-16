@@ -2,7 +2,9 @@
 
 [**Stabilization in dimension five**](preprints/zakharov/2026-12-15/) · A geometric maximum governs zero sums over every sufficiently large prime field. [Proof and scope](preprints/zakharov/2026-12-15/zakharov/)
 
-[**One rational step preserves all comparison signs**](preprints/strict-comparisons/2026-12-15/) · Proved a uniform sign interval for a finite algebraic search with strict carrier comparisons and isolated the geometric coverage hypothesis.
+[**When does a single rational step decide feasibility?**](preprints/closed-search/2026-12-15/) · Proved that the pole and plane-pair search is exact for every nonnegative step. This discharges the geometric premise of the strict comparison theorem.
+
+[**One rational step preserves all comparison signs**](preprints/strict-comparisons/2026-12-15/) · Proved a uniform sign interval for a finite algebraic search with strict carrier comparisons and isolated the geometric premise [now proved here](preprints/closed-search/2026-12-15/).
 
 [**A small angular tolerance can demand arbitrarily many tests**](preprints/small-tolerances/2026-12-15/) · Proved an explicit interval of squared tolerances supporting arbitrarily large deletion-minimal families of rational probes.
 

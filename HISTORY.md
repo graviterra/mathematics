@@ -1,5 +1,9 @@
 # Edition history
 
+## 15 December 2026 · When does a single rational step decide feasibility?
+
+Proved that the pole and plane-pair search is exact for every nonnegative step. This discharges the geometric premise of the strict comparison theorem. [Proof and replay package](preprints/closed-search/2026-12-15/)
+
 ## 15 December 2026 · Prime powers and products
 
 [The composite-modulus study](preprints/zakharov/moduli-2026-12-15/) gives one common integral maximizer for moduli with sufficiently large prime factors through dimension five. It proves a numerical bound on the difference between any two eligible maxima and a divisibility criterion for fixed configurations. The [replay package](preprints/zakharov/moduli-2026-12-15/REPLAY.md) includes 23 additional modules and all 558 dependencies.

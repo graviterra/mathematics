@@ -2,9 +2,15 @@
 
 [Research highlights](../README.md) · [Questions and findings](../CONTENTS.md) · [Proof registers and build records](README.md) · [Offline checks](../verification/)
 
+## When does a single rational step decide feasibility?
+
+Proved that the pole and plane-pair search is exact for every nonnegative step. This discharges the geometric premise of the strict comparison theorem. [Scope and definitions](../preprints/closed-search/2026-12-15/)
+
+[`TetraStereo.Combinatorics.Gap.search_exact`](../preprints/closed-search/2026-12-15/lean/TetraStereo/Combinatorics/LeapClosedResults.lean#L17) · [`TetraStereo.Combinatorics.Gap.closed_search`](../preprints/closed-search/2026-12-15/lean/TetraStereo/Combinatorics/LeapClosedResults.lean#L31) · [`TetraStereo.Combinatorics.Gap.exact_gap`](../preprints/closed-search/2026-12-15/lean/TetraStereo/Combinatorics/LeapClosedResults.lean#L38) · [`TetraStereo.Combinatorics.Gap.full_window`](../preprints/closed-search/2026-12-15/lean/TetraStereo/Combinatorics/LeapClosedResults.lean#L45)
+
 ## One rational step preserves all comparison signs
 
-Proved a uniform sign interval for a finite algebraic search with strict carrier comparisons and isolated the geometric coverage hypothesis. [Scope and definitions](../preprints/strict-comparisons/2026-12-15/)
+Proved a uniform sign interval for a finite algebraic search with strict carrier comparisons and isolated the geometric premise [now proved here](../preprints/closed-search/2026-12-15/). [Scope and definitions](../preprints/strict-comparisons/2026-12-15/)
 
 [`TetraStereo.Combinatorics.Gap.comparisons`](../preprints/strict-comparisons/2026-12-15/lean/TetraStereo/Combinatorics/LeapGapResults.lean#L89) · [`TetraStereo.Combinatorics.Gap.explicit_gap`](../preprints/strict-comparisons/2026-12-15/lean/TetraStereo/Combinatorics/LeapGapResults.lean#L102) · [`TetraStereo.Combinatorics.Gap.restore`](../preprints/strict-comparisons/2026-12-15/lean/TetraStereo/Combinatorics/LeapGapResults.lean#L63) · [`TetraStereo.Combinatorics.Gap.slack`](../preprints/strict-comparisons/2026-12-15/lean/TetraStereo/Combinatorics/LeapGapResults.lean#L67)
 
