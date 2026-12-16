@@ -6,6 +6,16 @@
 
 [**Results by subject**](#theorems-and-proofs-by-subject) · [**Lean proofs by name**](formalizations/THEOREMS.md) · [All 20 guides](CONTENTS.md) · [Papers and data](preprints/) · [Reproduce a result](verification/)
 
+## Can return counts reveal an entire system?
+
+**[Universal reconstruction of finite systems of reversible moves](preprints/reversible-reconstruction/2026-12-16/universal-reconstruction.pdf)** · Research manuscript, 16 December 2026
+
+On seven states, two systems can give identical return counts for every individual walk. Ask how many starting states work for two particular walks together and the answers are **one and zero**. For systems of up to **8,597 states**, all tests using at most five walks from the same start determine every named reversible move up to a single relabeling, even when moves can be blocked.
+
+[![One block of a labelled ring. The upper path encodes a walk and the orange paths each retrace the first move.](preprints/reversible-reconstruction/2026-12-16/block.svg)](preprints/reversible-reconstruction/2026-12-16/#91-reconstruction-using-rings-of-degree-at-most-three)
+
+[**Read the 15-page PDF**](preprints/reversible-reconstruction/2026-12-16/universal-reconstruction.pdf) · [Mathematical proof](preprints/reversible-reconstruction/2026-12-16/#53-a-group-constraint-beyond-the-polynomial-optimum) · [Ring closure and chemical scope](preprints/reversible-reconstruction/2026-12-16/#9-application-to-finite-ring-constraints) · [Lean theorem](preprints/reversible-reconstruction/2026-12-16/lean/TetraStereo/Combinatorics/UniversalMolPortDoubling.lean#L21) · [Download the sources](preprints/reversible-reconstruction/2026-12-16/reproduction.zip)
+
 ## How many sites determine a ring?
 
 **Three prime lengths give three different answers.** A binary ring of length 3 needs order 2, length 7 needs order 4, and length 11 needs order 6. For any pair of rings, count matching sites under each allowed alignment. Lean proves that the multiplicity of a single polynomial root gives the first order at which the two arrangements can be told apart.
@@ -164,6 +174,10 @@ For a *b*-bit product of two distinct odd primes, at most 9*b* answers to specif
 
 ### Ring geometry and shared constraints
 
+**[One starting state for every path](preprints/reversible-reconstruction/2026-12-16/#9-application-to-finite-ring-constraints)**<br>
+Labelled ring networks with at most three edges meeting at a junction encode the return counts. This statement concerns a given finite model of allowed moves. Its application to a real molecule depends on the adequacy of those choices.<br>
+[Manuscript, Corollary 12](preprints/reversible-reconstruction/2026-12-16/universal-reconstruction.pdf) · [Lean proof](preprints/reversible-reconstruction/2026-12-16/lean/TetraStereo/Combinatorics/UniversalMolPortDoubling.lean#L27)
+
 **[002 · Simultaneous cycle closure](families/002/)**<br>
 With integer edge differences from 0 to 2, cycle tests guarantee common heights for every labelling exactly on finite simple graphs with no K₄ minor. For ranges 0 to *m* with *m* ≥ 3, the criterion is cyclic orientability.<br>
 [Written proof, Theorem 4](preprints/overlap/9419aa0.pdf)
@@ -209,6 +223,10 @@ Lean [`full_classification`](https://github.com/graviterra/stereolib/blob/a03da4
 The [16-page motion paper](manuscript/original/manuscript.pdf) reports 28 components where a published lower bound gives 30. The [manuscript archive](manuscript/) includes a motion certificate for review and the [integrated draft](manuscript/integrated/manuscript.pdf).
 
 ### Measurement and reconstruction
+
+**[Universal reconstruction of reversible moves](preprints/reversible-reconstruction/2026-12-16/)**<br>
+For systems on $n$ states, words shorter than $2n^2$ suffice. Each test counts the starts that work for all its words. Section 5.3 explains why the bound from the optimal degree-five polynomial can be exceeded.<br>
+[Manuscript, Theorems 1 and 6B](preprints/reversible-reconstruction/2026-12-16/universal-reconstruction.pdf) · [Verification guide](preprints/reversible-reconstruction/2026-12-16/verification.md)
 
 **[007 · Disjoint cage completions](families/007/)**<br>
 Two partial records each allow 20 of 40 graph configurations and share none. The tested InChI to SMILES conversion gives both the same string.<br>

@@ -1,5 +1,7 @@
 # Questions by subject
 
+**Related manuscript · 16 December 2026.** [Universal reconstruction of finite systems of reversible moves](../preprints/reversible-reconstruction/2026-12-16/universal-reconstruction.pdf) connects [graph actions](G.md), [inverse problems](I.md) and [common ring closure](O.md). Start with the [two-walk example](../preprints/reversible-reconstruction/2026-12-16/#8-when-a-single-walk-suffices-and-when-it-fails) or the [proof for ring networks](../preprints/reversible-reconstruction/2026-12-16/#91-reconstruction-using-rings-of-degree-at-most-three). The historical table below retains its original counts.
+
 [Family 020 · Arithmetic reconstruction](../preprints/arithmetic/) has a [separate index of 293 notes in 18 topics](../preprints/arithmetic/notes/NOTE_INDEX.md). It includes preliminary arguments, calculations and open questions. The original Stereolib counts below remain fixed.
 
 The [catalogue at 9419aa0](https://github.com/graviterra/stereolib/blob/9419aa0a94fb25bc5a0f9aebdbd4688e7a628ec6/docs/research-notes/mathematics.md) includes 277 entries in 23 subjects. A single theorem can appear in several entries. Some entries are observations or open problems. Use the subject codes when comparing statements across papers.

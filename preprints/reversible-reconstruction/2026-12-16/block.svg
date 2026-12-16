@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 168" width="900" height="168" role="img" aria-labelledby="title note">
+<title id="title">One block of the cyclic graph</title>
+<desc id="note">The word path and a two-step path connect adjacent junctions. A second two-step path leads to the next block. Each two-step path follows the first letter of the word and immediately undoes it.</desc>
+<rect width="900" height="168" fill="white"/>
+<g fill="none" stroke-width="4">
+<path d="M16 83H132M724 83L772 30H885M724 83L772 136H885" stroke="#8fabb3" stroke-dasharray="8 6"/>
+<path d="M132 83L186 32H400L454 83" stroke="#0b696e"/>
+<path d="M132 83L292 137L454 83H724" stroke="#ab4a22"/>
+</g>
+<g fill="#193243">
+<circle cx="132" cy="83" r="9"/><circle cx="454" cy="83" r="9"/><circle cx="724" cy="83" r="9"/>
+</g>
+<g fill="white" stroke="#ab4a22" stroke-width="3"><circle cx="292" cy="137" r="7"/><circle cx="589" cy="83" r="7"/></g>
+<g font-family="Liberation Serif,serif" font-style="italic" font-size="25" text-anchor="middle" fill="#193243">
+<text x="291" y="20" fill="#0b696e">wᵢ</text>
+<text x="100" y="62">uᵢ</text><text x="468" y="57">vᵢ</text><text x="705" y="57">uᵢ₊₁</text>
+<g fill="#ab4a22">
+<text x="200" y="142">aᵢ</text><text x="387" y="142">aᵢ<tspan font-style="normal" font-size="18" dy="-10">−1</tspan></text>
+<text x="520" y="112">aᵢ</text><text x="657" y="112">aᵢ<tspan font-style="normal" font-size="18" dy="-10">−1</tspan></text>
+</g></g></svg>

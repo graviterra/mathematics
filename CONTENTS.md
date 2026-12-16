@@ -1,5 +1,7 @@
 # Twenty questions from ring geometry to arithmetic
 
+[**Can common return counts reconstruct every move?**](preprints/reversible-reconstruction/2026-12-16/universal-reconstruction.pdf) · A seven-state example connects permutation actions to labelled rings. [General theorem](preprints/reversible-reconstruction/2026-12-16/#2-the-reconstruction-theorem) · [Ring construction](preprints/reversible-reconstruction/2026-12-16/#91-reconstruction-using-rings-of-degree-at-most-three) · [Verification guide](preprints/reversible-reconstruction/2026-12-16/verification.md)
+
 [**What a ring measurement preserves**](preprints/ring-observations/2026-12-16/) · 15 studies on hidden orientations, motion, recurrence and the information lost in pooled counts.
 
 [**Three counts recover the prime period of a damaged ring**](preprints/ring-witnesses/2026-12-16/) · Exact pooled counts, single-site measurements, noisy feedback and the arithmetic of return times. [Proof index](preprints/ring-witnesses/2026-12-16/RESULTS.md)

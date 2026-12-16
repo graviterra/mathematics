@@ -2,6 +2,12 @@
 
 [Table of 91 Stereolib entries](library.csv) · [Evidence and citations](../CITATION.md)
 
+## Universal reconstruction of finite systems of reversible moves · 16 December 2026
+
+[**Read the 15-page manuscript**](reversible-reconstruction/2026-12-16/universal-reconstruction.pdf) · [Reconstruction theorem](reversible-reconstruction/2026-12-16/#2-the-reconstruction-theorem) · [Ring closure](reversible-reconstruction/2026-12-16/#9-application-to-finite-ring-constraints) · [Source ZIP](reversible-reconstruction/2026-12-16/reproduction.zip) · [Checksums](../verification/records/reversible-reconstruction.sha256)
+
+Two different systems can agree on every walk tested separately. Count how many starts return on all walks of a test together. Through 8,597 states, agreement on all tests of at most five walks forces a single relabeling of the states. [Proof map and executable example](reversible-reconstruction/2026-12-16/verification.md)
+
 ## How many sites determine a ring? · 16 December 2026
 
 [Three related studies](ring-order/2026-12-16/) connect [four-site recovery](ring-order/2026-12-16/four-site-recovery/), [unbounded order](ring-order/2026-12-16/ring-measurement-hierarchy/) and an [exact polynomial law](ring-order/2026-12-16/ring-order-law.pdf). [Checksums](../verification/records/ring-order.sha256)

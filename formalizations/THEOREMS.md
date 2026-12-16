@@ -2,6 +2,26 @@
 
 [Research highlights](../README.md) · [Questions and findings](../CONTENTS.md) · [Proof registers and build records](README.md) · [Offline checks](../verification/)
 
+## Universal reconstruction of finite systems of reversible moves
+
+[Manuscript](../preprints/reversible-reconstruction/2026-12-16/universal-reconstruction.pdf) · [Proof map](../preprints/reversible-reconstruction/2026-12-16/) · [Verification and scope](../preprints/reversible-reconstruction/2026-12-16/verification.md) · [Download](../preprints/reversible-reconstruction/2026-12-16/reproduction.zip)
+
+The names below are relative to `TetraStereo.Combinatorics.UniversalStereo.MolMirror.Port`. The 8,597-state result is a sufficient bound. Optimality applies to the polynomial problem on all proper reciprocal indices.
+
+- [`reconstruction_iff`](../preprints/reversible-reconstruction/2026-12-16/lean/TetraStereo/Combinatorics/UniversalMolPortReconstruction.lean#L22) Joint return counts for words of bounded length determine a reversible system under either stated bound.
+- [`factorial_iff`](../preprints/reversible-reconstruction/2026-12-16/lean/TetraStereo/Combinatorics/UniversalMolPortReconstruction.lean#L38) Fewer than k! states admit tests of at most k words each, for positive k.
+- [`threshold_short`](../preprints/reversible-reconstruction/2026-12-16/lean/TetraStereo/Combinatorics/UniversalMolPortThreshold.lean#L184) At positive arity, universal sufficiency for partial moves is equivalent to sufficiency for permutations.
+- [`optimal_five_real_unique`](../preprints/reversible-reconstruction/2026-12-16/lean/TetraStereo/Combinatorics/UniversalMolPortOptimalReal.lean#L97) A unique degree-five polynomial attains the optimum on the full reciprocal sequence.
+- [`halfCount_gap`](../preprints/reversible-reconstruction/2026-12-16/lean/TetraStereo/Combinatorics/UniversalMolPortGap.lean#L63) Through 8,597 states a discrepancy forces at least 84 more states with stabilizers of index two on the opposite side.
+- [`fixed_parity`](../preprints/reversible-reconstruction/2026-12-16/lean/TetraStereo/Combinatorics/UniversalMolPortParity.lean#L50) Restriction to an index-two subgroup preserves parity of the fixed count on invariant samples.
+- [`parity_descent`](../preprints/reversible-reconstruction/2026-12-16/lean/TetraStereo/Combinatorics/UniversalMolPortDescent.lean#L16) A smaller group would inherit a discrepancy with odd parity.
+- [`five_bounded`](../preprints/reversible-reconstruction/2026-12-16/lean/TetraStereo/Combinatorics/UniversalMolPortDoubling.lean#L21) Five words per test suffice through 8,597 states.
+- [`five_subcubic`](../preprints/reversible-reconstruction/2026-12-16/lean/TetraStereo/Combinatorics/UniversalMolPortDoubling.lean#L27) Assignment counts on the specified ring networks of degree at most three suffice in the same range.
+- [`Wire.layout_exact`](../preprints/reversible-reconstruction/2026-12-16/lean/TetraStereo/Combinatorics/UniversalMolPortDegree.lean#L90) Nonempty words require four extra edges per word in the ring construction.
+- [`branch_count`](../preprints/reversible-reconstruction/2026-12-16/lean/TetraStereo/Combinatorics/UniversalMolPortBranch.lean#L55) A sum of return counts counts assignments to binary constraints on a rooted network.
+- [`sharp`](../preprints/reversible-reconstruction/2026-12-16/lean/TetraStereo/Combinatorics/UniversalMolPortSharp.lean#L53) On seven states one walk per test may fail, while two always suffice.
+- [`Example.distinguish`](../preprints/reversible-reconstruction/2026-12-16/lean/TetraStereo/Combinatorics/UniversalMolPortExample.lean#L53) Executable comparison separates a partial arrow from an unavailable move.
+
 ## How many sites determine a ring?
 
 [Measurement model and paper](../preprints/ring-order/2026-12-16/) · Names here belong to `TetraStereo.Four`. The last item has two explicit hypotheses.
