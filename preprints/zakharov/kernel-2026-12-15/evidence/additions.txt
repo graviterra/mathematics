@@ -1,0 +1,14 @@
+TetraStereo.Combinatorics.ShortKernelAnchor
+TetraStereo.Combinatorics.ShortKernelFive
+TetraStereo.Combinatorics.ShortKernelGlue
+TetraStereo.Combinatorics.ShortKernelLine
+TetraStereo.Combinatorics.ShortKernelLocal
+TetraStereo.Combinatorics.ShortKernelModel
+TetraStereo.Combinatorics.ShortKernelNine
+TetraStereo.Combinatorics.ShortKernelPatch
+TetraStereo.Combinatorics.ShortKernelPropagate
+TetraStereo.Combinatorics.ShortKernelRank
+TetraStereo.Combinatorics.ShortKernelRead
+TetraStereo.Combinatorics.ShortKernelSlope
+TetraStereo.Combinatorics.ShortKernelTransfer
+TetraStereo.Combinatorics.ShortKernelTree

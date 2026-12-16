@@ -56,11 +56,15 @@ The same catalogue admits a solution over the complex numbers exactly when it ad
 
 [Eleven remaining sizes](zakharov/axes-2026-12-15/) · [Replay](zakharov/axes-2026-12-15/REPLAY.md) · [Complete source archive](zakharov/axes-2026-12-15/reproduction.zip)
 
-For primes above 2<sup>1,048,576</sup> the maxima agree through dimension four. In dimension five, the size tests agree outside 43 through 53 and the two maxima differ by at most six. Full numerical stabilization in dimension five and the exact value of the maximum remain open.
+For primes above 2<sup>1,048,576</sup> the maxima agree through dimension four. In dimension five, the size tests agree outside 43 through 53 and the first comparison bounds the gap by six. Full numerical stabilization in dimension five and the exact value of the maximum remain open.
 
 [Rigidity at a gap of six](zakharov/rigidity-2026-12-15/) · [Replay](zakharov/rigidity-2026-12-15/REPLAY.md) · [Complete source archive](zakharov/rigidity-2026-12-15/reproduction.zip)
 
 A gap of six above the cutoff would force exactly 42 and 48 as the two answers. The geometric restriction on the larger configuration uses the same transverse coordinates on all twelve three-site lines. The upward and downward implications concern different primes.
+
+[Twelve lines rule out a six-point gap](zakharov/kernel-2026-12-15/) · [Replay](zakharov/kernel-2026-12-15/REPLAY.md) · [Complete source archive](zakharov/kernel-2026-12-15/reproduction.zip)
+
+The maxima differ by at most five above the same cutoff. The 48-point chart would transfer to every sufficiently large prime and to the lattice problem, ruling out 42 as the other answer.
 
 ## Further studies in ring geometry · 15 December 2026
 

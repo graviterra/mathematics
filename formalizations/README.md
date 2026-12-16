@@ -34,6 +34,8 @@ The separate [470-module proof](../preprints/zakharov/2026-12-15/lean/TetraStere
 
 [The rigidity supplement](../preprints/zakharov/rigidity-2026-12-15/) uses a [single-prime congruence](../preprints/zakharov/rigidity-2026-12-15/lean/TetraStereo/Combinatorics/ShortLastNine.lean#L27) to characterize the projected populations required for a gap of six.
 
+[The five-point bound](../preprints/zakharov/kernel-2026-12-15/) eliminates the last case at distance six by [transferring bounded equations](THEOREMS.md#the-five-point-bound) between fields.
+
 ## Twelve-cell reconstruction
 
 The [coordinate proof and 26 named checks](twelve-cell/coordinates.md) derive the graph statistic from the 216 measured points and recover a unique representative in any atom order. [Replay all 15 modules](twelve-cell/coordinates.md#replay).

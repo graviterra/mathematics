@@ -146,7 +146,17 @@ Eleven comparisons of ideal tests characterize equality. An upward jump requires
 At primes above 2<sup>1,048,576</sup> a gap of six requires *L*(4) = 21 and the pair 42 and 48. The 48-label projection has three labels on each nonvertex site. An upward jump requires this at the prime in question. A downward jump implies it at arbitrarily large auxiliary primes.
 
 [Zakharov.Last.nine_prime_rows](../preprints/zakharov/rigidity-2026-12-15/lean/TetraStereo/Combinatorics/ShortLastNine.lean#L27) · [triangle_model](../preprints/zakharov/rigidity-2026-12-15/lean/TetraStereo/Combinatorics/SmallTriangleModel.lean#L107) · [within_five](../preprints/zakharov/rigidity-2026-12-15/lean/TetraStereo/Combinatorics/ShortLastSix.lean#L68)<br>
-One triple determines the sum of every sufficiently small integral affine row on a nine-label three-dimensional configuration at these primes. The resulting population argument is necessary for the worst gap. The unconditional bound remains six.
+One triple determines the sum of every sufficiently small integral affine row on a nine-label three-dimensional configuration at these primes. The population argument constrains the six-point case eliminated below.
+
+## The five-point bound
+
+[Proof and hypotheses](../preprints/zakharov/kernel-2026-12-15/) · [Verification](../preprints/zakharov/kernel-2026-12-15/REPLAY.md)
+
+[Zakharov.Last.distance_five](../preprints/zakharov/kernel-2026-12-15/lean/TetraStereo/Combinatorics/ShortKernelFive.lean#L47) · [chart_transfer](../preprints/zakharov/kernel-2026-12-15/lean/TetraStereo/Combinatorics/ShortKernelFive.lean#L22)<br>
+For primes above 2<sup>1,048,576</sup>, the two five-dimensional maxima differ by at most five. If *L*(4) = 21 and the 48-point chart exists at such a prime, both maxima are at least 48 throughout this range.
+
+[Equations.from_prime](../preprints/zakharov/kernel-2026-12-15/lean/TetraStereo/Combinatorics/ShortKernelTransfer.lean#L71) · [Equations.from_lattice](../preprints/zakharov/kernel-2026-12-15/lean/TetraStereo/Combinatorics/ShortKernelTransfer.lean#L79) · [propagate](../preprints/zakharov/kernel-2026-12-15/lean/TetraStereo/Combinatorics/ShortKernelPropagate.lean#L54)<br>
+A kernel of dimension at most six defined by bounded integer equations suffices to transfer the size of a configuration under the stated hypotheses. In the 48-label case, affine functions on twelve lines agree on the overlaps and determine one global affine function.
 
 
 

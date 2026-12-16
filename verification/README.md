@@ -56,6 +56,8 @@ The [eleven-size comparison](../preprints/zakharov/axes-2026-12-15/) includes 53
 
 The [rigidity supplement](../preprints/zakharov/rigidity-2026-12-15/) has 544 modules. Run `sha256sum -c verification/records/zakharov-rigidity.sha256` before extracting its [replay package](../preprints/zakharov/rigidity-2026-12-15/REPLAY.md).
 
+The [five-point bound](../preprints/zakharov/kernel-2026-12-15/) uses 558 modules across four disjoint kernel inventories. Run `sha256sum -c verification/records/zakharov-kernel.sha256` and follow the [replay guide](../preprints/zakharov/kernel-2026-12-15/REPLAY.md).
+
 Check the [standalone archive](../preprints/zakharov/2026-12-15/reproduction.zip) before extraction with the following command.
 
 ```bash
