@@ -26,6 +26,8 @@ Please cite both the collection and the specific work you used. GitHub’s **Cit
 
 ## Cite a particular result
 
+For pooled period recovery, cite Graviterra (2026, December 16), [*Three counts recover the prime period of a damaged ring*](preprints/ring-witnesses/2026-12-16/), research with ChatGPT. Give the revision and [archive digest](verification/records/ring-witnesses.sha256). Cite [`Trio.three_exact`](preprints/ring-witnesses/2026-12-16/lean/TetraStereo/Combinatorics/LeapTrioResults.lean#L44) for sufficiency and the [finite certificate](preprints/ring-witnesses/2026-12-16/pairs/) for optimality among fixed tick choices.
+
 Use the family number and title when applicable. If you consulted another revision, replace the commit, link and date with those of the source you actually used.
 
 For an individual paper, use the title and attribution printed in that paper. Record the exact revision, page or theorem number and, for a replay, the package digest. The [paper library](preprints/) supplies versioned citations. Its short catalogue labels can differ from the title page.

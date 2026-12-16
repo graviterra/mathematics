@@ -6,6 +6,12 @@
 
 [**Results by subject**](#theorems-and-proofs-by-subject) · [**Lean proofs by name**](formalizations/THEOREMS.md) · [All 20 guides](CONTENTS.md) · [Papers and data](preprints/) · [Reproduce a result](verification/)
 
+## What survives 29 flips? · 16 December 2026
+
+**[Three counts recover the prime period of a damaged ring.](preprints/ring-witnesses/2026-12-16/)** A pattern repeats every 2, 3, 5 or 7 sites. Even after 29 of 210 signs change, the exact totals at steps **1, 5 and 119** identify the original period. Lean proves that these three readings suffice. A separate finite certificate rules out all 22,155 fixed pairs of ticks. At 30 flips even the complete ring can be ambiguous.
+
+[Read the argument](preprints/ring-witnesses/2026-12-16/PROOF.md) · [Lean proof](preprints/ring-witnesses/2026-12-16/lean/TetraStereo/Combinatorics/LeapTrioResults.lean#L44) · [Two-count witnesses](preprints/ring-witnesses/2026-12-16/pairs/) · [Related ring theorems](preprints/ring-witnesses/2026-12-16/RESULTS.md) · [Reproduction package](preprints/ring-witnesses/2026-12-16/reproduction.zip)
+
 ## An explicit cutoff for Zakharov’s conjecture in dimension five
 
 **[For every prime *p* > T(106), the finite-field maximum equals the hollow-polytope maximum.](preprints/zakharov/threshold-2026-12-16/)** Lean verifies both inequalities with a cutoff specified by a recurrence. No unknown coordinates or exceptional primes enter that bound. The common number remains open.

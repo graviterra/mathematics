@@ -1,0 +1,32 @@
+import TetraStereo.Combinatorics.LeapCodeDecode
+import TetraStereo.Combinatorics.LeapCodeReadout
+
+/-! # The code forced by a maximal or nearly maximal minimal failure -/
+
+namespace TetraStereo.Combinatorics.Universal.Choice.Orbit.Exchange.Bands.UnitRing.Nerve.LeapCode
+
+open Finset Nat
+
+assert_kernel_only pose_bit
+assert_kernel_only read_cut
+assert_kernel_only response_twins
+assert_kernel_only maximum_code
+assert_kernel_only plotkin
+assert_kernel_only optimal_length
+assert_kernel_only optimal_extra
+assert_kernel_only group_cost
+assert_kernel_only runner_up
+assert_kernel_only runner_code
+assert_kernel_only before_loss_code
+assert_kernel_only loss_attained
+assert_kernel_only loss_shape
+assert_kernel_only first_loss_distance
+assert_kernel_only unique_decode
+assert_kernel_only confusable_iff
+assert_kernel_only decode_before_loss
+assert_kernel_only representative_bound
+assert_kernel_only raw_distance
+assert_kernel_only collision_bound
+assert_kernel_only collision_attained
+
+end TetraStereo.Combinatorics.Universal.Choice.Orbit.Exchange.Bands.UnitRing.Nerve.LeapCode

@@ -2,6 +2,10 @@
 
 [Table of 91 Stereolib entries](library.csv) · [Evidence and citations](../CITATION.md)
 
+## Three counts recover the prime period of a damaged ring · 16 December 2026
+
+Three fixed pooled observations recover the original prime period of a binary 210-site ring after up to 29 flips. Two never suffice in the fixed model. [Research note](ring-witnesses/2026-12-16/) · [Proof](ring-witnesses/2026-12-16/PROOF.md) · [Replay](ring-witnesses/2026-12-16/REPLAY.md) · [Download](ring-witnesses/2026-12-16/reproduction.zip)
+
 ## One exact rational test for strict carrier constraints · 15 December 2026
 
 For bounded integer rows on the unit sphere, replacing all strict tests by one explicit tightening preserves the existence of a solution. The proof covers tangencies and redundant constraints. [Result and scope](closed-search/2026-12-15/) · [Replay](closed-search/2026-12-15/REPLAY.md) · [Download](closed-search/2026-12-15/reproduction.zip)

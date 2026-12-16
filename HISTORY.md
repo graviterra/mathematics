@@ -1,5 +1,9 @@
 # Edition history
 
+## 16 December 2026 · Counting probes on a damaged ring
+
+[Three fixed ticks suffice](preprints/ring-witnesses/2026-12-16/) at 29 flipped sites, and a finite certificate excludes every fixed pair. The [371-module replay](preprints/ring-witnesses/2026-12-16/REPLAY.md) includes the three-count theorem, the effect of feedback on site measurements, and a clock that presents every subset of prime divisors once per cycle.
+
 ## 16 December 2026 · An explicit cutoff in dimension five
 
 [The two-sided bound](preprints/zakharov/threshold-2026-12-16/) proves equality for every prime *p* > T(106). The proof transfers bounded affine readings on every restriction to one auxiliary prime and excludes all three geometric cases. The [kernel replay](preprints/zakharov/threshold-2026-12-16/REPLAY.md) covers all 712 project modules, including 60 additions.

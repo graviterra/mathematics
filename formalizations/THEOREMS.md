@@ -2,6 +2,25 @@
 
 [Research highlights](../README.md) · [Questions and findings](../CONTENTS.md) · [Proof registers and build records](README.md) · [Offline checks](../verification/)
 
+## Three counts recover the prime period of a damaged ring
+
+[Model and conclusions](../preprints/ring-witnesses/2026-12-16/) · [Proof guide](../preprints/ring-witnesses/2026-12-16/PROOF.md) · [Related results](../preprints/ring-witnesses/2026-12-16/RESULTS.md). Names below are relative to `TetraStereo.Combinatorics.Universal.Recover`. A [separate calculation](../preprints/ring-witnesses/2026-12-16/pairs/) establishes the fixed two-count lower bound.
+
+- [`Intrinsic.Trio.three_exact`](../preprints/ring-witnesses/2026-12-16/lean/TetraStereo/Combinatorics/LeapTrioResults.lean#L44)
+- [`Intrinsic.Trio.decoder`](../preprints/ring-witnesses/2026-12-16/lean/TetraStereo/Combinatorics/LeapTrioResults.lean#L59)
+- [`Intrinsic.four_exact`](../preprints/ring-witnesses/2026-12-16/lean/TetraStereo/Combinatorics/UniversalRecoverPooled.lean#L75)
+- [`Intrinsic.impossible_30`](../preprints/ring-witnesses/2026-12-16/lean/TetraStereo/Combinatorics/UniversalRecoverPooled.lean#L87)
+- [`Intrinsic.spectrum_iff`](../preprints/ring-witnesses/2026-12-16/lean/TetraStereo/Combinatorics/UniversalRecoverSpectrum.lean#L50)
+- [`Intrinsic.one_question_one_tick`](../preprints/ring-witnesses/2026-12-16/lean/TetraStereo/Combinatorics/LeapReturnUnique.lean#L34)
+- [`Intrinsic.local_rotation`](../preprints/ring-witnesses/2026-12-16/lean/TetraStereo/Combinatorics/LeapReturnEdge.lean#L33)
+- [`Intrinsic.same_answers`](../preprints/ring-witnesses/2026-12-16/lean/TetraStereo/Combinatorics/LeapReturnSupport.lean#L35)
+- [`Reading.Fixed.Noise.arbitrary_optimal`](../preprints/ring-witnesses/2026-12-16/lean/TetraStereo/Combinatorics/LeapNoiseResults.lean#L46)
+- [`Reading.Eventual.finite_law`](../preprints/ring-witnesses/2026-12-16/lean/TetraStereo/Combinatorics/LeapEventResults.lean#L20)
+- [`Adaptive.Feedback.least_clean`](../preprints/ring-witnesses/2026-12-16/lean/TetraStereo/Combinatorics/LeapFeedbackResults.lean#L63)
+- [`Adaptive.first_five`](../preprints/ring-witnesses/2026-12-16/lean/TetraStereo/Combinatorics/LeapAdaptiveExtended.lean#L30)
+- [`Adaptive.all_exchanges`](../preprints/ring-witnesses/2026-12-16/lean/TetraStereo/Combinatorics/LeapAdaptiveSpatial.lean#L26)
+- [`Pooled.sharp`](../preprints/ring-witnesses/2026-12-16/lean/TetraStereo/Combinatorics/LeapReturnWeight.lean#L93)
+
 ## When does a single rational step decide feasibility?
 
 Proved that the pole and plane-pair search is exact for every nonnegative step. This discharges the geometric premise of the strict comparison theorem. [Scope and definitions](../preprints/closed-search/2026-12-15/)

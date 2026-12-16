@@ -1,5 +1,7 @@
 # Twenty questions from ring geometry to arithmetic
 
+[**Three counts recover the prime period of a damaged ring**](preprints/ring-witnesses/2026-12-16/) · Exact pooled counts, single-site measurements, noisy feedback and the arithmetic of return times. [Proof index](preprints/ring-witnesses/2026-12-16/RESULTS.md)
+
 [**Stabilization in dimension five**](preprints/zakharov/2026-12-15/) · A geometric maximum governs zero sums over every sufficiently large prime field. [Proof and scope](preprints/zakharov/2026-12-15/zakharov/)
 
 [**When does a single rational step decide feasibility?**](preprints/closed-search/2026-12-15/) · Proved that the pole and plane-pair search is exact for every nonnegative step. This discharges the geometric premise of the strict comparison theorem.

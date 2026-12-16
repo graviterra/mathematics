@@ -2,6 +2,8 @@
 
 The original [Stereolib library](../preprints/library.csv) is pinned to revision `9419aa0`. Two 14 December development archives supply the local geometry extracts. The [studies in families 012–019](../preprints/) use a [second Stereolib revision](https://github.com/graviterra/stereolib/commit/a03da418a67a4122d98554c581d9f0e74ff4c3f0). The [manuscript archive](../manuscript/) includes the drafts and verification data. All [106 study packages](packages/) are available offline and covered by the edition manifest. Use the package checksums to verify each ZIP. Where the register describes remote sources it still refers to the historical pinned revision.
 
+[Three counts recover the prime period of a damaged ring](../preprints/ring-witnesses/2026-12-16/REPLAY.md) · Separate kernel replay of 371 modules, 104 fixed-pair witnesses, a partial adaptive obstruction and six registered-site strategies. [Archive checksum](records/ring-witnesses.sha256)
+
 [When does a single rational step decide feasibility?](../preprints/closed-search/2026-12-15/REPLAY.md) · 60 modules in the kernel replay. [Archive checksum](records/closed-search.sha256)
 
 [One rational step preserves all comparison signs](../preprints/strict-comparisons/2026-12-15/REPLAY.md) · 9 modules in the kernel replay. [Archive checksum](records/strict-comparisons.sha256)

@@ -2,6 +2,8 @@
 
 [Named proofs and the original 146 declarations](THEOREMS.md) · [Family guides](../CONTENTS.md) · [Machine-readable register](manifest.json) · [Assertions at the four local entry points](endpoints.csv) · [How to check](../verification/)
 
+[**Three counts recover the prime period of a damaged ring**](../preprints/ring-witnesses/2026-12-16/lean/TetraStereo/Combinatorics/LeapTrioResults.lean) · [371-module closure](../preprints/ring-witnesses/2026-12-16/lean/TetraStereo/Combinatorics/LeapWitnessResults.lean). Lean verifies sufficiency and the obstruction at 30 flips. The [lower bound against two ticks](../preprints/ring-witnesses/2026-12-16/pairs/) is a separate finite computation.
+
 [**When does a single rational step decide feasibility?**](../preprints/closed-search/2026-12-15/lean/TetraStereo/Combinatorics/LeapClosedResults.lean) · 5 new Lean modules. [Full theorem and assumptions](../preprints/closed-search/2026-12-15/)
 
 [**One rational step preserves all comparison signs**](../preprints/strict-comparisons/2026-12-15/lean/TetraStereo/Combinatorics/LeapGapResults.lean) · 8 new Lean modules. [Full theorem and assumptions](../preprints/strict-comparisons/2026-12-15/)
