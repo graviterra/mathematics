@@ -1,5 +1,9 @@
 # Edition history
 
+## 16 December 2026 · Six kinds of equality
+
+[The ternary cap calculation](preprints/zakharov/cap-2026-12-16/) gives the sharp maximum 42 for unit sets in the ternary five-cube with no triple of integral centroid. Exact checks distinguish eight signed coordinate layouts and six affine types. The unrestricted interval remains unchanged.
+
 ## 16 December 2026 · Combining lattice reflections
 
 [Counting vertices in dimensions four and five](preprints/zakharov/reflections-2026-12-16/) brings together 52 Lean modules on ternary counting, finite calculations and written geometric arguments. The [reflection theorem](preprints/zakharov/reflections-2026-12-16/lean/TetraStereo/Combinatorics/TernaryJoint.lean#L50) accounts for overlapping forbidden positions. The [proposed reduction at 121](preprints/zakharov/reflections-2026-12-16/reflections/) isolates a family of sites shared by two faces. The exact value of *L*(5) remains open.

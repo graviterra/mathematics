@@ -90,6 +90,8 @@ The [one-exception theorem](../preprints/zakharov/interior-2026-12-16/) checks 4
 
 The [upper bounds of 123 and 33](../preprints/zakharov/endpoint-2026-12-16/) use 572 project modules, 479 matched to the preceding replay and 93 checked separately. [Archive checksum](records/zakharov-endpoint.sha256) · [Replay instructions](../preprints/zakharov/endpoint-2026-12-16/REPLAY.md)
 
+[The ternary cap classification](../preprints/zakharov/cap-2026-12-16/) includes a fast [eight-layout check](../preprints/zakharov/cap-2026-12-16/distinctions.py), a [full computational replay](../preprints/zakharov/cap-2026-12-16/replay.sh) and the [archive checksum](records/zakharov-cap.sha256). No Lean build is required.
+
 [Simultaneous lattice reflections](../preprints/zakharov/reflections-2026-12-16/) · 535 project modules, including 52 ternary modules with 179 kernel-only checks. The [replay guide](../preprints/zakharov/reflections-2026-12-16/REPLAY.md) separates the geometric assumptions and finite calculations from the formal proofs. [Archive checksum](records/zakharov-reflections.sha256) · [File checksums](../preprints/zakharov/reflections-2026-12-16/SHA256SUMS)
 
 The [residue test](../preprints/zakharov/endpoint-2026-12-16/congruences/) matches 483 modules to the interval proof and checks five additional modules. [Archive checksum](records/zakharov-congruences.sha256) · [Replay instructions](../preprints/zakharov/endpoint-2026-12-16/congruences/REPLAY.md)

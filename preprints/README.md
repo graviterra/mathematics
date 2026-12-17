@@ -80,6 +80,8 @@ Start with the [twenty family guides](../CONTENTS.md) for a short argument and i
 
 ## Zakharov’s Conjecture 1.6 in dimension five
 
+[Why 45 points become 42](zakharov/cap-2026-12-16/) · [Six affine types](zakharov/cap-2026-12-16/distinctions.py) · [Ternary cap replay](zakharov/cap-2026-12-16/reproduction.zip)
+
 [Counting vertices in dimensions four and five](zakharov/reflections-2026-12-16/) · [Proposed reduction at 121](zakharov/reflections-2026-12-16/reflections/) · [Lean reflection theorem](zakharov/reflections-2026-12-16/lean/TetraStereo/Combinatorics/TernaryJoint.lean#L50) · [Replay](zakharov/reflections-2026-12-16/REPLAY.md) · [Complete archive](zakharov/reflections-2026-12-16/reproduction.zip)
 
 The [kernel-checked interval](zakharov/endpoint-2026-12-16/) remains 42 ≤ *L*(5) ≤ 123. The proposed upper bounds of 121 in dimension five and 31 in dimension four rely on written geometry and finite calculations.

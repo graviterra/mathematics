@@ -1,0 +1,40 @@
+All 201 extensions create a triple
+Lower example: 42 distinct points, no zero sum modulo three among 11,480 triples
+Three-dimensional counts [(0, 1), (1, 27), (2, 351), (3, 2876), (4, 15922), (5, 52180), (6, 92374), (7, 79164), (8, 26188), (9, 186)]
+linear 15840
+affine 720
+first orbits Counter({np.int16(0): 90, np.int16(3): 90, np.int16(12): 72, np.int16(2): 45, np.int16(14): 36, np.int16(51): 20, np.int16(52): 10})
+Counter({np.int64(0): 90, np.int64(135): 90, np.int64(225): 72, np.int64(90): 45, np.int64(297): 36, np.int64(333): 20, np.int64(353): 10})
+353 354 11618 868239 41828739 3363
+35527 3363
+45-point cap, 363 signed forms, addition and 720 affine actions verified
+Class size 1 fixed frames 363 65340 7644780 619227180 30094440948
+Class size 90 fixed frames 1 2 2 0 0
+Class size 45 fixed frames 43 1020 15444 130572 492804
+Class size 180 fixed frames 7 32 68 108 252
+Class size 90 fixed frames 1 2 2 0 0
+Class size 90 fixed frames 7 32 68 108 252
+Class size 144 fixed frames 3 0 0 0 48
+Class size 80 fixed frames 3 0 81 0 0
+Burnside orbits 7 167 11618 868239 41828739
+269269 masks verified for heredity, signed symmetry and small slices
+3363 canonical frames, 35527 exact deletion pairs verified
+unresolved 0 Counter()
+353 354 11618 868239 41828739 46803
+46803 Hill frames, 1135075 deletion triples, zero unresolved
+All 201 extensions create a triple
+Lower example: 42 distinct points, no zero sum modulo three among 11,480 triples
+1944 possible affine pullbacks, 288 cap automorphisms
+Orbit minima 0 36 72 108 144 168 192 216 240 258 276 294 312 324 332 338 344 348 351 354 357 360
+All 201 extensions create a triple
+Lower example: 42 distinct points, no zero sum modulo three among 11,480 triples
+Burnside orbits 22 777 40974 2427717 105649686
+269269 masks verified for heredity, signed symmetry and small slices
+3770 canonical frames, 339300 slices checked
+Complete cap: 3770 frames, 8 signed layouts, 6 rational affine types [[3752, 3758], [3754, 3760], [3756], [3757], [3766], [3768]]
+Displacements occurring three times and unit-distance pairs [(126, 12), (62, 28), (60, 0), (12, 16), (126, 0), (62, 16), (56, 0), (8, 16)]
+Eight layouts verified, including both unimodular identifications
+Spatial coverage and both transverse schedules checked for odd moduli 3 through 63
+43-point choices by deletions 1608 6753600 9183770400 6061288464000 2328443963445600 578075021324760960
+Requiring joint slice checks 0 0 0 0 3160 113508
+No 43-point ternary extension retains 37 or more sites
