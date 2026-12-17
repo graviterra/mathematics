@@ -1,0 +1,293 @@
+\documentclass[11pt]{article}
+\usepackage[letterpaper,top=.98in,bottom=.96in,left=.95in,right=.95in,headheight=18pt,headsep=22pt,footskip=32pt]{geometry}
+\usepackage{amsmath,amssymb,xcolor,graphicx,fontspec,booktabs,longtable,array,calc}
+\usepackage{tikz}
+\usepackage{hyperref}
+\definecolor{ink}{HTML}{193243}
+\definecolor{teal}{HTML}{086C6F}
+\definecolor{light}{HTML}{91AEB0}
+\definecolor{muted}{HTML}{50717B}
+\hypersetup{colorlinks=true,urlcolor=teal,linkcolor=teal,pdftitle={One base for every ring},pdfauthor={TetraStereo research note}}
+\setmainfont{Liberation Serif}
+\setsansfont[Extension=.ttf,UprightFont=*-Regular,BoldFont=*-Bold,ItalicFont=*-Italic,BoldItalicFont=*-BoldItalic,Path=/usr/share/fonts/truetype/lato/]{Lato}
+\setmonofont[Scale=.87]{DejaVu Sans Mono}
+\makeatletter
+\def\@oddhead{\vbox{\hbox to \textwidth{\sffamily\fontsize{9}{10}\selectfont\bfseries\color{teal} TETRASTEREO \hfill \color{muted} RING GEOMETRY    /    DECEMBER 2026}\vskip 5pt \color{light}\hrule height .45pt}}
+\def\@oddfoot{\vbox{\color{muted}\hrule height .45pt\vskip 5pt\hbox to \textwidth{\sffamily\fontsize{9}{10}\selectfont\bfseries\color{ink}One base for every ring \hfill \bfseries\color{teal}\thepage}}}
+\makeatother
+\renewcommand{\section}[1]{\par{\raggedright\sffamily\bfseries\fontsize{22}{25}\selectfont\color{ink}#1\par}}
+\renewcommand{\subsection}[1]{\par\addvspace{12pt}{\raggedright\sffamily\bfseries\fontsize{14.5}{17}\selectfont\color{teal}#1\par}\nobreak}
+\newcommand{\tightlist}{\setlength{\itemsep}{2pt}\setlength{\parskip}{1pt}}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{4.5pt plus 1pt minus 1pt}
+\setlength{\emergencystretch}{1.5em}
+\setlength{\tabcolsep}{10pt}
+\renewcommand{\arraystretch}{1.14}
+\raggedbottom
+\begin{document}
+\color{ink}
+\fontsize{11.0}{13.55}\selectfont
+
+
+\definecolor{rust}{HTML}{AC4214}
+\definecolor{gold}{HTML}{B97700}
+\setlength{\abovedisplayskip}{5pt plus 1pt minus 2pt}
+\setlength{\belowdisplayskip}{5pt plus 1pt minus 2pt}
+\newcommand{\legendtext}[1]{\par{\sffamily\fontsize{9.5}{12.1}\selectfont\color{muted}#1\par}}
+\newcommand{\proofmap}[1]{\par\addvspace{5pt}{\sffamily\fontsize{9.5}{12}\selectfont\color{teal}\raggedright\textbf{Lean modules}\enspace #1\par}}
+
+
+\newcommand{\R}{\mathbb R}
+\newcommand{\Q}{\mathbb Q}
+\newcommand{\A}{\mathbb A}
+\newcommand{\F}{\mathcal F}
+\newcommand{\code}[1]{\textcolor{teal}{\texttt{#1}}}
+\section{One base for every ring}
+{\sffamily\color{teal}\large A four-cycle tests an arithmetic condition for shape recognition\par}
+\smallskip
+{\sffamily\small TetraStereo research note \hfill December 2026\par}
+\medskip
+
+Can the same real number serve as the base of an exact shape code for every finite arrangement of sites? Consider a specific rule. Write the squared distances and signed tetrahedral determinants as polynomial coefficients. Evaluate the polynomial at a base $t$ under every permitted relabelling, then take the least result.
+
+\textbf{Theorem 1.} For this rule the following conditions on $t\in\R$ are equivalent.
+\begin{enumerate}\tightlist
+\item The reading distinguishes all inequivalent algebraic shapes at every finite size and for every group of allowed site permutations.
+\item It does so on the algebraically replayable shapes of one unit four-cycle, allowing all eight symmetries of the cycle.
+\item The base $t$ is transcendental over $\Q$.
+\end{enumerate}
+Each comparison fixes the site count, indexing, feature order, units and group. Only the base is shared across all problems. Algebraicity here concerns intrinsic features. Even an irrational translation of a shape leaves all its features unchanged.
+
+\begin{center}
+\begin{tikzpicture}[x=1cm,y=1cm,font=\sffamily\small]
+\begin{scope}[xshift=1.75cm]
+\coordinate (a) at (1.42,.42); \coordinate (b) at (0,1.17);
+\coordinate (c) at (-1.42,.42); \coordinate (d) at (0,-1.17);
+\draw[ink,line width=.9pt] (a)--(b)--(c)--(d)--cycle;
+\draw[teal,thick] (a)--node[midway,below left] {$A$}(c);
+\draw[rust,thick,dashed] (b)--node[pos=.74,right] {$B$}(d);
+\foreach \p/\l/\s in {a/0/right,b/1/above,c/2/left,d/3/below}{
+\fill[ink] (\p) circle (2pt) node[\s] {\l};}
+\end{scope}
+\begin{scope}[xshift=4.4cm]
+\draw[light] (0,-1.48)--(0,1.48);
+\node[align=left,anchor=west,text=teal,font=\sffamily\bfseries] at (.5,1.1) {Which shapes can one reading distinguish?};
+\foreach \y/\l/\r/\col in {.40/{Algebraic shapes, transcendental base}/{All}/teal,-.27/{Algebraic shapes, algebraic base}/{Some collide}/rust,-.94/{All real shapes, any base}/{Some collide}/rust}{
+\node[anchor=west] at (.5,\y) {\l};
+\node[anchor=east,text=\col,font=\sffamily\bfseries] at (11.65,\y) {\r};}
+\end{scope}
+\end{tikzpicture}
+\end{center}
+\legendtext{Figure 1. The ideal four-cycle. The two diagonals are labelled by their squared lengths. The crossing in the drawing may lie at two different depths. All statements in the table concern this cycle.}
+
+\subsection{What the test detects}
+Try $t=1$. The signed volumes cancel in opposite orders. The reading reduces to $2(4+A+B)$, so the sorted diagonal pairs $(1,1)$ and $(3/2,1/2)$ both give 12. The surprise is that even an algebraic base of arbitrarily high degree must fail somewhere on the same four-cycle.
+
+The positive direction uses the same arithmetic principle as the transcendental alphabet of Amir and colleagues [1]. The converse requires a geometric obstruction and a transfer argument. Equal readings on real shapes must sometimes have algebraic witnesses. Exactly which bases force that transfer is the central question here.
+
+With unrestricted real coordinates, no base succeeds alone. Two bases, $+1$ and $-1$, recover the entire four-cycle (page 5). Larger panels work in general. We also give an executable census for molecular input. Chemical stability and experimental accessibility are separate questions.
+
+\proofmap{RenameThreshold, RenameSignal, RenameCollisionFour. The prefix for all module names in this note is UniversalMolJoint. A name following a dot identifies a declaration in that file.}
+
+\newpage
+\section{From rigid motion to a polynomial}
+Let $p=(p_0,\ldots,p_{n-1})$ be a placement in $\R^3$. Work in one fixed length unit so that every numerical entry below is dimensionless. A proper motion is a translation followed by a rotation in $\mathrm{SO}(3)$. Write $p\sim_G q$ if a single proper motion sends $p_i$ to $q_{g(i)}$ for all $i$, for some $g$ in a fixed subgroup $G$ of the site permutations.
+
+\subsection{Complete coordinates}
+List all ordered pairs, then all ordered quadruples, lexicographically within each block. Retain repeated indices. The vector $\F(p)$ of length $d=n^2+n^4$ consists of
+\[
+ D_{ij}=\|p_i-p_j\|^2,\qquad
+ V_{oijk}=\det(p_i-p_o,p_j-p_o,p_k-p_o).
+\]
+These features agree for two placements precisely when a proper motion matches them with labels fixed. To see this, subtract the position of any one site $o$ from every point. Polarization gives the Gram entries $(D_{oi}+D_{oj}-D_{ij})/2$. Equal Gram matrices give an isometry of the spans. In full dimension a nonzero determinant fixes its orientation. In smaller dimension the extension on the orthogonal complement can always be chosen to preserve orientation. The empty arrangement is immediate. Norm and determinant invariants for special orthogonal actions have a substantial history [2].
+
+\subsection{The minimum over labellings}
+Let $\A$ be the field of real algebraic numbers. A shape is algebraic when $\F(p)\in\A^d$. In fact algebraic squared distances suffice, since each determinant squared is a Gram determinant. Define
+\[
+ P_p(X)=\sum_{j=0}^{d-1}\F_j(p)X^j,\qquad
+ S_{G,t}(p)=\min_{g\in G} P_{p\circ g}(t).
+\]
+Every relabelling permutes feature positions, including the ordered volume entries. Proper motions fix them. Group multiplication permutes the candidate values without changing their minimum, so $S_{G,t}$ is invariant. It is continuous as a minimum of finitely many continuous functions.
+
+\subsection{Why transcendence suffices}
+Choose minimizing moves $g,h$ for two algebraic shapes with equal readings. Then
+\[
+ (P_{p\circ g}-P_{q\circ h})(t)=0.
+\]
+A transcendental $t$ over $\Q$ is also transcendental over $\A$, by transitivity of algebraicity. The difference polynomial must vanish identically. Equality of all coefficients gives a proper match after these relabellings. Composing with $g^{-1}$ supplies one move in $G$ for the original pair.
+
+Amir et al. [1, Appendix B.1, p.~24] sum powers of a transcendental number to encode finite multisets over an infinite alphabet. The same polynomial argument works here with algebraic coefficients in fixed positions, and remains valid after independent choices of minimizers.
+
+\textbf{Replays.} In the rational constraint language, a replay stores an indexed real root of a rational polynomial and expressions decoding a shape up to proper motion. For algebraic features, real closed field transfer [3] yields an algebraic placement. A primitive element for its coordinates suffices to encode them. Conversely a replay gives algebraic features, proving that the general separation property implies the four-cycle test.
+
+\proofmap{Root.replays\_iff, Pose.values\_iff, RenameSweep, RenameSignal.exact\_algebraic.}
+
+\newpage
+\section{Why the four-cycle is decisive}
+Take a cyclically ordered quadrilateral with unit sides in space. Require distinct vertices and disjoint nonadjacent edges. Allow flat configurations. Write $A=D_{02}$ and $B=D_{13}$, and sort them into $a=\max(A,B)$ and $b=\min(A,B)$. Under the dihedral group of order eight, $(a,b)$ classifies these shapes up to proper motion. A cyclic shift can exchange the diagonals. Once the diagonals match, so do all distances. Swapping sites 1 and 3 preserves these distances and reverses the oriented tetrahedron, resolving any orientation discrepancy.
+
+\subsection{A collision that survives the symmetry}
+The space of sorted pairs is
+\[
+ T=\{(a,b):0<b\le a,\ a+b\le4\}.
+\]
+Indeed $4-A-B$ is four times the squared distance between diagonal midpoints, by expansion. A continuous choice of placement for each pair in $T$ is
+\[
+ (x,0,z),\quad (0,y,0),\quad (-x,0,z),\quad (0,-y,0),
+ \qquad (x,y,z)=\tfrac12(\sqrt a,\sqrt b,\sqrt{4-a-b}).
+\]
+Each side has squared length $x^2+y^2+z^2=1$. The projection onto the first two coordinates is a convex quadrilateral, so the required disjointness holds.
+
+Restrict any continuous scalar reading to these placements. For $0<\varepsilon<2$, take the three corners
+\[
+ U=(\varepsilon,\varepsilon),\qquad V=(4-\varepsilon,\varepsilon),\qquad W=(2,2).
+\]
+The median of their readings recurs on the opposite segment by the intermediate value theorem. If the median occurs at $U$ or $V$, the first coordinates differ by at least $2-\varepsilon$. If at $W$, the second coordinates differ by $2-\varepsilon$. Thus even the full dihedral group cannot identify the colliding pair. In particular every $S_{G,t}$ fails on some real shapes of this cycle, with $G$ the dihedral group.
+
+\subsection{Transfer the pair, including the equality}
+Suppose equality of readings on valid pairs has a definition by rational polynomial conditions. For any $r<2$ take a rational $s$ strictly between $\max(0,r)$ and 2. The assertion that two valid placements have equal readings and differ by more than $s$ in a sorted coordinate is then a rational semialgebraic existence statement. The preceding construction proves it over $\R$. Real closed field transfer [3] gives a pair over $\A$ satisfying the entire assertion.
+
+For algebraic $t$, a rational polynomial and rational isolating interval specify $t$ uniquely. Quantify this one shared root, compare the two finite minima, and eliminate the quantifier. This supplies precisely the definition required above. Both resulting shapes admit exact replays by page 2. This proves the converse in Theorem 1.
+
+If a transcendental base admitted such an equality definition, transfer would again give a replayable collision, contradicting page 2. Thus on the real four-cycle the equality relation is definable over $\Q$ exactly for algebraic bases. With $t$ itself allowed as a parameter it is always semialgebraic.
+
+The order of operations is essential. Approximating two real placements independently can break an exact equality. Transferring the joint statement keeps the readings identical while the two diagonal pairs stay a prescribed distance apart.
+
+\proofmap{SquareFold, SquareFoldWidth, Root.replays\_iff, RenameDefinable, RenameCollisionWidth.near\_two, RenameThreshold.definable\_iff.}
+\newpage
+\section{A finite panel for unrestricted real shapes}
+A single exact reading can be fragile even on algebraic shapes. Approximate the two points of a real collision on page 3 by rational points of $T$. The section is continuous and produces algebraic coordinates on rational inputs. For any prescribed $r<2$, we can keep a sorted diagonal gap above $r$ while making the readings arbitrarily close. A positive measurement tolerance therefore changes what one reading can guarantee.
+
+\subsection{Theorem 2 \enspace Agreement, errors and erasures}
+Let $u=|G|$ and $D=u^2\max(d-1,0)$. Evaluate $S_{G,t}$ at $m$ distinct real bases, for instance $1,\ldots,m$. Inequivalent placements can agree at most $D$ times. With $s$ known erasures and at most $e$ arbitrary replacements among the remaining entries, the observed panel determines at most one orbit whenever
+\[
+                         m>D+s+2e.
+\]
+
+\textbf{Proof.} Consider the sets of polynomials obtained by all permitted moves on the two placements. For distinct orbits the sets are disjoint by coefficient completeness. At a base where the minima agree, some polynomial on one side meets one on the other. Each such difference has at most $d-1$ real roots. There are at most $u^2$ pairs, giving the bound by union. One can replace $u^2$ with the product of the actual numbers of distinct polynomials. The case $d=0$ has only one orbit. Two explanations of the same received panel agree on at least $m-s-2e$ entries after deleting both sets of alleged errors, which proves uniqueness.
+
+\subsection{One relabelling works across all features}
+Suppose each explanation fits its good entries to absolute tolerance $\eta$. More than $D$ common good entries then differ by at most $2\eta$. Choose a minimizing move for each side at each of these entries. When $d>0$, some pair $(g,h)$ occurs at least $d$ times. On $d$ such bases the observed differences between the two predicted panels are evaluations of one polynomial with coefficient vector $\F(p\circ g)-\F(q\circ h)$.
+
+Let $K$ be the largest induced infinity norm of the inverse Vandermonde matrices on $d$ chosen bases, taking the maximum over all such choices. Distinctness makes $K$ finite. Inverting and undoing the first permutation yields
+\[
+  \|\F(p)-\F(q\circ h\circ g^{-1})\|_\infty\le 2K\eta .
+\]
+This bounds the joint feature error. Lean uses a possibly larger constant, maximizing over all panel subsets the norms of chosen linear maps that are left inverses whenever the evaluation map is injective. Cartesian displacement needs further analysis, and $K$ can be large.
+
+\subsection{How much of this argument was known?}
+The negative reading is a max filter on a permutation orbit with template $-(1,t,\dots,t^{d-1})$. Cahill, Iverson, Mixon and Packer [4, Lemma 20] already use the repeated pair of optimizers to prove a stability bound. Vandermonde templates are full spark [5]. Together these give the central panel argument. For the four-cycle $d=272$ and $u=8$, the generic counting bound gives 17,345 readings, whereas the next page proves that two suffice for that cycle. For a prescribed site count, replacing $u$ by $n!$ gives a single sufficient panel size for every possible group. These bounds serve uniformity, with no claim of optimality.
+
+\proofmap{SquareFoldReplayNoise, RenameSamples, RenameSamplesPanel, RenameSamplesStability, RenameSamplesRobust.noisy\_correction.}
+\newpage
+\section{Two evaluations recover the entire four-cycle}
+For the unmarked unit four-cycle, two real bases suffice even when the sites have arbitrary real coordinates. They are the two real roots of $t^2=1$. Each base separately fails even on algebraic shapes. The pair also measures the distance between shapes exactly.
+
+\subsection{What cancels at each base}
+Write $S_+=S_{G,1}$ and $S_-=S_{G,-1}$, with $G$ the eight cycle symmetries. In the prescribed order, a distance has exponent $4i+j$ and a determinant has exponent $16+64o+16i+4j+k$. Interchanging $o$ and $i$ reverses the determinant while preserving the weight at both bases. All determinant terms cancel.
+
+At $+1$ the eight directed sides contribute eight. At $-1$ they cancel in opposite directions. The two directions of diagonal $02$ then contribute $2A$ and those of $13$ contribute $-2B$. A quarter turn interchanges $A$ and $B$. Taking the minimum over the group therefore gives
+\[
+ S_+=8+2(a+b), \qquad S_-=-2(a-b).
+\]
+\begin{center}
+\begin{tikzpicture}[font=\sffamily\small,x=.48cm,y=.43cm]
+\fill[teal!7] (0,0)--(8,0)--(8,8)--cycle;
+\draw[teal,thick] (0,0)--(8,0)--(8,8);
+\draw[muted,dashed] (0,0)--(8,8);
+\draw[rust,thick] (4,0)--(4,3.99);
+\foreach \x/\y in {0/0,8/8}{\draw[muted,fill=white] (\x,\y) circle(2pt);}
+\foreach \x/\y in {4/0,4/2}{\fill[rust] (\x,\y) circle(2.5pt);}
+\node[below] at (0,0) {0};
+\node[below] at (4,0) {4};
+\node[below] at (8,0) {8};
+\node[above] at (8,8) {$Y=-S_-$};
+\node[below] at (4,-.84) {$X=S_+-8$};
+\node[left,rust] at (4,2) {$(4,2)$};
+\node[right,rust] at (4,.65) {$(4,0)$};
+\node[anchor=west,text width=9.3cm,align=left] at (10,3.85) {
+{\bfseries\color{teal} The two examples on page 1}\\[5pt]
+Both give $S_+=12$, placing them on the same vertical line.
+The second reading separates them.\\[5pt]
+\begin{tabular}{@{}ccc@{}}
+$(a,b)$ & $(S_+,S_-)$ & $(X,Y)$\\
+\midrule
+$(1,1)$ & $(12,0)$ & $(4,0)$\\
+$(3/2,1/2)$ & $(12,-2)$ & $(4,2)$
+\end{tabular}};
+\end{tikzpicture}
+\end{center}
+\legendtext{Figure 2. The region $0\le Y<X\le8$ in reading coordinates. The dashed edge would force the shorter diagonal to vanish. Every point below it in the shaded region represents one shape.}
+\subsection{An exact ruler on the space of shapes}
+The inverse is $a=(X+Y)/4$ and $b=(X-Y)/4$. For any two shapes, the elementary identity $|v+w|+|v-w|=2\max(|v|,|w|)$ gives
+\[
+ 4\max(|\Delta a|,|\Delta b|)=|\Delta S_+|+|\Delta S_-|.
+\]
+If each reading has error at most $\eta$, any two shapes consistent with both reports differ by at most $\eta$ in either squared diagonal. The direct inverse has error at most $\eta/2$ in each coordinate, though noisy data can put that estimate outside the triangle. This estimate uses the displayed scales. The companion paper studies one reading under a specified gain limit.
+
+\proofmap{RenamePolar, RenamePolarPair, RenamePolarMetric, RenameThreshold.real\_collision, SquareFold.sorted\_iff.}
+\newpage
+\section{Which shapes should a counter keep?}
+Theorem 1 compares two given shapes. Counting all admissible shapes from a molecular description is a separate task. The executable counter uses rational polynomial elimination and an input-dependent scalar on finite families. It never evaluates a transcendental base.
+
+\subsection{What labels mean}
+The input combines supported OpenSMILES text and a geometry plan. The plan can constrain distances, bends, orientations and selected alkene ligands. The expanded graph includes hydrogens. A permitted permutation preserves element, optional isotope number, charge, aromatic flag and the normalized bond table, including missing bonds. As in graph-based molecular alignment [7], one correspondence must match all sites together.
+
+A written stereochemical constraint can restrict valid placements without serving as a color in this graph. A permutation can therefore take a valid placement outside the allowed family. Compare two valid placements by the ambient group action, allowing only a proper spatial motion.
+
+\subsection{Selecting one valid representative}
+If a squared distance ranges over an interval of positive length, the labelled count is infinite and a finite group cannot make it finite. Conversely, if all distance projections are finite, the distance table has finitely many possibilities, each with at most two orientations. Semialgebraicity ensures any infinite projection contains an interval. The infinite branch therefore skips the graph search.
+
+In the finite case the labelled solver supplies a scalar support $S$ and rational polynomial decoders $d_j(x)$ for every feature on $S$. Such a code is possible because each finite rationally definable feature projection consists of algebraic numbers. An integer linear form can separate the finite product of projections by avoiding finitely many hyperplanes. Interpolation on this product gives rational decoders when the projections are enlarged to include all conjugates and the form separates that enlarged product. Indeed uniqueness of the interpolants of degree below the product size makes their coefficients invariant under Galois conjugation.
+
+The implementation constructs the code incrementally. Pair the existing reading $u$ with the next feature $v$, project to the graph of $w=u+bv$, and choose one nonnegative integer $b$ with polynomial decoders for both coordinates. Composing the old decoders with the one for $u$ preserves every earlier feature.
+
+Keep $x\in S$ precisely when
+\[
+ \nexists y\in S\ \left(y<x\ \land\
+     \bigvee_{g\in G}\bigwedge_{j<d} d_j(x)=d_{g\cdot j}(y)\right),
+\]
+where $g\cdot j$ moves all site indices of feature $j$. The formula keeps the least valid code in each orbit by completeness of the features. Counting the survivors gives the quotient count $k$.
+
+\subsection{Why dividing by the group order can fail}
+For a finite census, let $N$ count valid labelled shapes and $H$ count all labelled shapes reached by permuting them, including invalid ones. Then $N\le H\le k|G|$. The first equality holds exactly when the valid family is closed under the moves. The second holds exactly when each orbit has full size, or equivalently no nonidentity move fixes a shape up to proper motion. Both conditions are necessary for division by $|G|$ to give the count.
+
+\proofmap{SheetsFold, Pose, RenameGraphSource, RenameFilter.section\_iff, RenameCount.census\_exact, RenameExamplesSharp.division\_iff, RenameSource, RenameSpec.}
+\newpage
+\section{Three model calculations}
+Each row fixes the geometry. The quotient column allows every constitutional automorphism. All three statements concern the mathematical output of the counter under specific idealized constraints.
+
+\begin{center}
+{\small
+\begin{tabular}{@{}llrr@{}}
+\toprule
+\textbf{Text} & \textbf{Model} & \textbf{Labelled} & \textbf{Quotient}\\
+\midrule
+\code{C1CC1} & Unit bonds and fixed C--C--H bends & 8 & 1\\
+\code{P12P3P1P23} & Tetrahedron with six unit edges & 2 & 1\\
+\code{S1SSS1} & Strict unit four-cycle & $\infty$ & $\infty$\\
+\bottomrule
+\end{tabular}}
+\end{center}
+
+For the triangle, each C--C--H bend has cosine $-1/2$. At each carbon the two hydrogen sites can exchange labels independently, accounting for the eight choices. For the tetrahedron an odd permutation exchanges the two orientations. For the four-cycle the interval of diagonal lengths survives every finite identification.
+
+The counter distinguishes the empty case from a parse error, a size mismatch or an unsupported request. Its cost bounds use a model of exact arithmetic operations. Wall time, bit complexity and practical capacity for large molecules remain separate questions. These examples establish no thermodynamic preferences, barriers to interconversion or nomenclature assignments.
+
+\proofmap{RenameCyclo.cyclopropane, RenameTetra.tetrahedron, RenameTetra.four\_cycle, RenameSpec, RenameSource.runM\_steps.}
+
+\subsection{Scope and precedent}
+Generic invariant embeddings [2] and max filtering [4,6] address much broader representation families. Our question fixes the polynomial order and asks which individual bases work simultaneously. The distinction matters even for a countable domain. Avoiding a countable union of exceptional sets may give almost every base, while leaving open whether a single algebraic base works. Here a geometric collision and transfer of its equality condition exclude every such base. For the scalar code on page 6, compare \href{https://doi.org/10.1007/s002000050114}{Rouillier's 1999 rational univariate representation} for zero-dimensional systems. Here only the feature image must be finite. We make no claim of first discovery.
+
+\subsection{References}
+{\fontsize{10}{12.1}\selectfont\setlength{\parskip}{4pt}
+\newcommand{\entry}[2]{\par\raggedright\hangindent=18pt\hangafter=1\makebox[18pt][l]{[#1]}#2\par}
+\entry{1}{T. Amir, S. Gortler, I. Avni, R. Ravina and N. Dym. \href{https://papers.nips.cc/paper_files/paper/2023/file/84b686f7cc7b7751e9aaac0da74f755a-Paper-Conference.pdf}{Neural Injective Functions for Multisets, Measures and Graphs via a Finite Witness Theorem}. NeurIPS 36 (2023), Appendix B.1, p.~24.}
+\entry{2}{N. Dym and S. J. Gortler. \href{https://arxiv.org/pdf/2205.02956}{Low Dimensional Invariant Embeddings for Universal Geometric Learning}. arXiv:2205.02956, Proposition 2.5.}
+\entry{3}{S. Basu. \href{https://arxiv.org/pdf/1409.1534}{Algorithms in Real Algebraic Geometry: A Survey}. arXiv:1409.1534, Theorem 2.1 and the transfer principle.}
+\entry{4}{J. Cahill, J. W. Iverson, D. G. Mixon and D. Packer. \href{https://doi.org/10.1007/s10208-024-09656-9}{Group-Invariant Max Filtering}. Foundations of Computational Mathematics 25 (2025), 1047--1084. See \href{https://arxiv.org/pdf/2205.14039}{arXiv:2205.14039}, proof of Lemma 20.}
+\entry{5}{B. Alexeev, J. Cahill and D. G. Mixon. \href{https://arxiv.org/pdf/1110.3548}{Full Spark Frames}. arXiv:1110.3548, Lemma 2.}
+\entry{6}{D. G. Mixon and Y. Qaddura. \href{https://arxiv.org/pdf/2212.11156}{Injectivity, Stability, and Positive Definiteness of Max Filtering}. arXiv:2212.11156.}
+\entry{7}{E. W. Bell and Y. Zhang. \href{https://doi.org/10.1186/s13321-019-0362-7}{DockRMSD: an open-source tool for atom mapping and RMSD calculation of symmetric molecules through graph isomorphism}. Journal of Cheminformatics 11 (2019), 40.}
+}
+\end{document}

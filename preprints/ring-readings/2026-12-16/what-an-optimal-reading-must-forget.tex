@@ -1,0 +1,310 @@
+\documentclass[11pt]{article}
+\usepackage[letterpaper,top=.98in,bottom=.96in,left=.95in,right=.95in,headheight=18pt,headsep=22pt,footskip=32pt]{geometry}
+\usepackage{amsmath,amssymb,xcolor,graphicx,fontspec,booktabs,longtable,array,calc}
+\usepackage{tikz}
+\usepackage{hyperref}
+\definecolor{ink}{HTML}{193243}
+\definecolor{teal}{HTML}{086C6F}
+\definecolor{light}{HTML}{91AEB0}
+\definecolor{muted}{HTML}{50717B}
+\hypersetup{colorlinks=true,urlcolor=teal,linkcolor=teal,pdfauthor={TetraStereo research note},pdftitle={What an optimal reading must forget}}
+\setmainfont{Liberation Serif}
+\setsansfont[Extension=.ttf,UprightFont=*-Regular,BoldFont=*-Bold,ItalicFont=*-Italic,BoldItalicFont=*-BoldItalic,Path=/usr/share/fonts/truetype/lato/]{Lato}
+\setmonofont[Scale=.87]{DejaVu Sans Mono}
+\makeatletter
+\def\@oddhead{\vbox{\hbox to \textwidth{\sffamily\fontsize{9}{10}\selectfont\bfseries\color{teal} TETRASTEREO \hfill \color{muted} RING GEOMETRY    /    DECEMBER 2026}\vskip 5pt \color{light}\hrule height .45pt}}
+\def\@oddfoot{\vbox{\color{muted}\hrule height .45pt\vskip 5pt\hbox to \textwidth{\sffamily\fontsize{9}{10}\selectfont\bfseries\color{ink}What an optimal reading must forget \hfill \bfseries\color{teal}\thepage}}}
+\makeatother
+\renewcommand{\section}[1]{\par{\raggedright\sffamily\bfseries\fontsize{22}{25}\selectfont\color{ink}#1\par}}
+\renewcommand{\subsection}[1]{\par\addvspace{12pt}{\raggedright\sffamily\bfseries\fontsize{14.5}{17}\selectfont\color{teal}#1\par}\nobreak}
+\newcommand{\tightlist}{\setlength{\itemsep}{2pt}\setlength{\parskip}{1pt}}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{4.5pt plus 1pt minus 1pt}
+\setlength{\emergencystretch}{1.5em}
+\setlength{\tabcolsep}{10pt}
+\renewcommand{\arraystretch}{1.14}
+\raggedbottom
+\begin{document}
+\color{ink}
+\fontsize{11.3}{14.25}\selectfont
+
+
+\definecolor{rust}{HTML}{AC4214}
+\definecolor{gold}{HTML}{B97700}
+\setlength{\abovedisplayskip}{5pt plus 1pt minus 2pt}
+\setlength{\belowdisplayskip}{5pt plus 1pt minus 2pt}
+\newcommand{\legendtext}[1]{\par{\sffamily\fontsize{9.5}{12.1}\selectfont\color{muted}#1\par}}
+\newcommand{\proofmap}[1]{\par\addvspace{5pt}{\sffamily\fontsize{9.5}{12}\selectfont\raggedright\color{teal}\textbf{Lean modules}\enspace #1\par}}
+
+
+\newcommand{\R}{\mathbb R}
+\newcommand{\mathset}[1]{\mathcal{#1}}
+\newcommand{\pagehead}[1]{\newpage\section{#1}}
+\newcommand{\note}[1]{\par\smallskip\noindent\colorbox{teal!7}{\parbox{\dimexpr\linewidth-2\fboxsep}{\vspace{3pt}\small #1\vspace{3pt}}}\par}
+\newcommand{\T}{\mathcal T}
+\newcommand{\C}{\mathcal C}
+\newcommand{\A}{\mathcal A}
+\newcommand{\D}{\mathcal D}
+
+\section{What an optimal reading must forget}
+{\sffamily\color{teal}\large Noise, symmetry and exact identification on a four-membered ring\par}
+\legendtext{TetraStereo research note \quad / \quad 16 December 2026}
+\medskip
+Join four unit rods in a flexible loop. Suppose that any rotation or reversal of the order of the joints is allowed when comparing two shapes. Two numbers suffice to identify the loop in three dimensions. They are the longer and shorter \textbf{squared} diagonal lengths, $M$ and $m$.
+
+Now allow only one real reading, with bounded gain and bounded additive error. How much ambiguity is inevitable? What information must the best possible measurement discard?
+
+\begin{center}
+\begin{tikzpicture}[font=\sffamily\small]
+\foreach \s/\y/\lab in {0/0.55/{2/9},5.15/1.1/{8/9},10.3/1.65/{2}} {
+\begin{scope}[shift={(\s,0)}]
+\coordinate (a) at (-1.65,0); \coordinate (c) at (1.65,0);
+\coordinate (b) at (0,\y); \coordinate (d) at (0,-\y);
+\draw[ink,thick] (a)--(b)--(c)--(d)--cycle;
+\draw[teal,line width=1.5pt] (a)--(c);
+\draw[rust,line width=1.3pt,dashed] (b)--(d);
+\foreach \pt in {a,b,c,d} {\fill[ink] (\pt) circle (2.1pt);}
+\node[teal] at (0,-2.02) {$M=2,\quad m=\lab$};
+\end{scope}}
+\end{tikzpicture}
+\end{center}
+\legendtext{Orthographic projections at a common scale. The gap in depth between the diagonal midpoints decreases to zero from left to right. Each spatial edge has length one. All three shapes are algebraically replayable.}
+
+\subsection{An optimizer with no choice}
+Suppose the gain cap is one and the absolute error in the reading is at most $1.5$. The smallest possible worst-case diameter of the indistinguishable shapes, measured in the maximum norm on the two squared diagonals, is $3$. Moreover, \textbf{every optimal continuous invariant reading on the valid rings is $c+M$ or $c-M$}. Each must give the same value on all three drawings.
+
+It is possible to identify all algebraic shapes exactly in the absence of error, even with one continuous reading. Require this property as well, and the best diameter at error $1.5$ is still $3$ as an infimum. No reading now attains it. We prove the full law, including the endpoints, in Sections 2--4.
+
+\subsection{The same geometry with different marks}
+The symmetries also govern how many continuous readings suffice for all real shapes. Under a requirement of continuity through collisions, moving an isotope mark can raise the minimum from two to three. Section 5 gives two strings with identical geometric constraints that exhibit this change.
+
+\legendtext{The model describes ideal spatial linkages. No experimental measurement, energetic accessibility or chemical stability is assumed. Theorem references and historical comparisons follow the proofs.}
+
+\pagehead{1 \quad The space of shapes}
+Let $\C$ consist of placements $p=(p_0,p_1,p_2,p_3)$ in $\R^3$ with distinct vertices, all cyclic edges of length one and opposite edge segments disjoint. A proper motion is a translation followed by a rotation. We also permit the eight symmetries of the cycle $D_4$ to relabel the sites. A scalar reading $f$ is \emph{invariant} when it is constant on each resulting class. The relabelling must work simultaneously at every site.
+
+\subsection{A triangle and an orientation}
+Set $A=\|p_0-p_2\|^2$, $B=\|p_1-p_3\|^2$ and $V=\det(p_1-p_0,p_2-p_0,p_3-p_0)$. Write $u,v$ for the half-diagonal vectors and $w$ for the separation of their midpoints. Expanding the four unit-length equations $\|w\pm u\pm v\|^2=1$ gives mutual orthogonality and $\|w\|^2=1-(A+B)/4$. In particular,
+\[
+  A,B>0,\quad A+B\le4,\qquad 4V^2=AB(4-A-B).
+\]
+For any such pair $(a,b)$ put $x=\sqrt{a}/2$, $y=\sqrt{b}/2$ and $z=\sqrt{4-a-b}/2$. A continuous sample placement is
+\[
+ P(a,b)=\big((x,0,z),(0,y,0),(-x,0,z),(0,-y,0)\big).
+\]
+Its projection onto the first two axes is a convex rhombus, so opposite sides are disjoint. This placement gives $V=-4xyz$. Its negative gives the other sign. Matching the orthogonal frames shows that $(A,B,V)$ is complete for fixed labels under proper motions, including the flat case.
+
+Interchanging sites 1 and 3 reverses $V$ while preserving $A$ and $B$. A quarter-turn of the labels exchanges $A$ and $B$. Hence the complete invariant for $D_4$ is
+\[
+ U(p)=(M,m)=(\max(A,B),\min(A,B))\in
+ \T=\{(M,m):0<m\le M,\ M+m\le4\}.
+\]
+The two numbers $(A+B,AB)$ give a polynomial alternative. The squared diagonals are the roots of the corresponding monic quadratic.
+
+\subsection{Three domains}
+\textbf{Valid real poses} are the members of $\C$. The space of \textbf{replayable poses} $\A\subset\C$ consists of those with algebraic squared distances. This is equivalent here to $A,B$ being algebraic over $\mathbb Q$. The exact verifier uses a real algebraic root, encoded by its polynomial and rank, to reconstruct a placement up to proper motion. A change of frame may introduce transcendental Cartesian coordinates.
+
+Write $\A_0$ for the poses in $\A$ with algebraic Cartesian coordinates. Every replayable class meets $\A_0$ by the sample formula and a possible change of sign. Also $\A_0$ is dense in $\C$. One may approximate any valid pose by a sample with rational diagonals in the same orientation and approximate its proper motion by algebraic motions. More generally the formal proof imposes small rational boxes about all coordinates together and selects an algebraic witness satisfying the original constraints.
+
+\textbf{The closure} $\overline{\C}$ also includes limits with coincident sites. It enters only the extension question in Section 5. No measurement at a collision is needed for the noise law.
+
+\proofmap{SourceFour, SourceStrip, SquareFold, Root, SquareFoldReplay, RenameArchive. Each suffix in this note follows the prefix \texttt{UniversalMolJoint}.}
+
+\pagehead{2 \quad The sharp ambiguity diameter}
+Fix $L>0$. The gain cap on a continuous $f:\C\to\R$ is the following condition for \emph{all} feasible diagonal pairs, in either order.
+\[
+ |f(P(a,b))-f(P(c,d))|\le L\max(|a-c|,|b-d|).
+\]
+There is no gain condition away from these samples. The two poses $p,q$ admit the same report with absolute error at most $\delta$ exactly when $|f(p)-f(q)|\le 2\delta$. On a domain $S$ let
+\[
+ D_S(f,\delta)=\sup\{\|U(p)-U(q)\|_\infty:p,q\in S,\ |f(p)-f(q)|\le2\delta\}.
+\]
+This is a diameter in squared edge units. It measures the possible discrepancy between two explanations of a report, without choosing a decoder.
+
+\textbf{Theorem 1.} On $\C$ for $\delta\ge0$, or on $\A_0$ or $\A$ for $\delta>0$, the minimum over the stated continuous readings is
+\[
+  \min_f D_S(f,\delta)=\min\big(4,\max(2,2\delta/L)\big).
+\]
+The same minimum holds if invariance is required.
+\begin{center}
+\begin{tikzpicture}[x=3.4cm,y=.70cm,font=\sffamily\small]
+\fill[teal!6] (0,0) rectangle (1,4.2);
+\fill[rust!6] (1,0) rectangle (2,4.2);
+\draw[light,dashed] (0,4)--(2,4) (1,0)--(1,4.2) (2,0)--(2,4.2);
+\draw[ink,->] (0,0)--(3.05,0) node[right] {$\delta/L$};
+\draw[ink,->] (0,0)--(0,4.65) node[above right] {Diameter};
+\foreach \x in {0,1,2,3} {\node[below] at (\x,0) {\x};}
+\foreach \y in {2,4} {\node[left] at (0,\y) {\y};}
+\draw[teal,line width=2pt] (0,2)--(1,2);
+\draw[rust,line width=2pt] (1,2)--(2,4);
+\draw[teal,line width=2pt] (2,4)--(3,4);
+\fill[teal] (0,2) circle(2.4pt) (2,4) circle(2.4pt);
+\fill[rust] (1,2) circle(2.4pt);
+\node[teal] at (.5,.96) {Plateau};
+\node[rust] at (1.5,.96) {Unique up to sign};
+\node[rust] at (1.5,.42) {and offset};
+\node[teal] at (2.52,2) {Full diameter};
+\end{tikzpicture}
+\end{center}
+\legendtext{The solid curve is the optimum on real shapes. The rising part including $\delta=L$ and excluding $\delta=2L$ forces a unique form among invariant optimizers. Section 4 adds exact identification on replays.}
+\subsection{Proof}
+Take the triangle of samples at $(e,e),(4-e,e),(2,2)$ with $0<e<2$. The median of their three readings also occurs on the opposite edge by continuity. Each vertex is at least $2-e$ from its opposite edge in the maximum norm. Let $e$ decrease to zero. This is the triangle case of topological Radon~[1].
+
+For $0<t<\min(4,2\delta/L)$ take $(2+t/2,2-t/2)$ and $(2-t/2,2-t/2)$. The gain cap gives a reading gap at most $Lt<2\delta$. This is the noisy indistinguishability argument of [3]. For positive error both lower bounds transfer to $\A_0$ by density and strict slack in the reading gap. Conversely $f=LM$ has gain at most $L$, and confusing a pair forces $|\Delta M|\le2\delta/L$. Always $0<m\le2$ and $0<M<4$, proving the upper bound.
+
+\proofmap{SquareFoldWidth, SquareFoldNoise, SquareFoldReplayNoise.}
+
+\pagehead{3 \quad Why every optimizer loses $m$}
+\textbf{Theorem 2.} Suppose $L\le\delta<2L$. Among continuous invariant readings with gain at most $L$, the optimizers on any of the three domains of Theorem 1 are precisely
+\[
+ \boxed{\quad f(p)=c+kM(p)\quad\text{on all of }\C,\qquad |k|=L.\quad}
+\]
+Even without invariance the same formula is forced on the samples $P(M,m)$ with $(M,m)\in\T$.
+
+\subsection{A pair at the gain limit}
+Write $r=2\delta/L$, so $2\le r<4$. If the diameter on $\A_0$ is at most $r$, density and continuity force
+\[
+ |M(p)-M(q)|>r\quad\Longrightarrow\quad |f(p)-f(q)|\ge Lr
+ \qquad (p,q\in\C).
+\]
+Otherwise two strict inequalities persist on nearby replays. Set $F(a,b)=f(P(a,b))$. For $0<a<4-r$, put $d=4-a-r$. The points $U_0=(a,a)$ and $U_1=(a+r,d)$ in $\T$ are at distance $r$. Move $U_1$ to $(a+r+e,d-e)$ with $0<e<d$, then let $e$ tend to zero. The implication gives a gap at least $Lr$ between the endpoint readings. The gain cap gives the reverse inequality.
+
+\begin{center}
+\begin{tikzpicture}[x=1.72cm,y=1.40cm,font=\sffamily\small]
+\fill[teal!6] (0,0)--(2,2)--(4,0)--cycle;
+\draw[ink,thick] (0,0)--(2,2)--(4,0);
+\draw[muted,dashed] (0,0)--(4,0);
+\draw[teal,thick] (.5,.5)--(2,2)--(3.5,.5) (.5,.5)--(2,.5)--(3.5,.5);
+\draw[teal,thick,dashed] (.5,.5)--(2,.04)--(3.5,.5);
+\draw[rust,line width=2pt] (2,.04)--(2,2);
+\fill[ink] (.5,.5) circle(2.3pt) (3.5,.5) circle(2.3pt);
+\node[above left] at (.5,.5) {$U_0$};
+\node[above right] at (3.5,.5) {$U_1$};
+\node[below] at (0,0) {$0$};\node[below] at (4,0) {$4$};
+\node[below,rust] at (2,0) {$x=2$};
+\node[above] at (2,2) {$(2,2)$};
+\node[anchor=west,text width=6.3cm,align=left] at (4.55,1.0) {\textbf{A whole segment is forced.}\\[3pt]Here $r=3$ and $a=d=1/2$. Every point of the orange slice is at distance $1.5$ from both black endpoints. Its reading must lie exactly halfway between the endpoint readings. The open base is excluded.};
+\end{tikzpicture}
+\end{center}
+
+\subsection{A shortest path through every point of a slice}
+Fix $0<x<4$ and choose $a=x(4-r)/4$, hence $d=(4-x)(4-r)/4$. Then $2a\le x$ and $2d\le4-x$. For every admissible $y$, the distances from $(x,y)$ to $U_0$ and $U_1$ are $x-a$ and $a+r-x$. Their sum is $r$. Indeed $0<y\le x$ and $2a\le x$ imply $|y-a|\le x-a$. Likewise $y\le4-x$ and $2d\le4-x$ imply $|y-d|\le4-x-d$. The two permitted intervals for $F(x,y)$ touch at a single point, independent of $y$.
+
+Thus $F(x,y)=g(x)$ on $\T$. Compare any two $x$ values at a shared sufficiently small $y$ to see that $g$ is $L$-Lipschitz. Every interval $[a,a+r]\subset(0,4)$ attains equality at its endpoints, forcing slope $L$ or $-L$ throughout. These intervals cover $(0,4)$ and overlap in positive length. All slopes agree. Invariance extends the result to every valid placement. The converse follows from Theorem 1.
+
+\proofmap{RenameAttainRigidity, RenameAttainAffine, RenameAttainClass, RenameOptimum.}
+
+\pagehead{4 \quad The price of perfect identification}
+Add a condition on the reading. On $\A$, equality of its values must be equivalent to congruence under a proper motion and a cycle relabelling. The reading must still extend continuously from $\A$ to all of $\C$ and satisfy the same gain cap.
+
+\textbf{Theorem 3.} For $L>0$ the following table gives every attainable guarantee $D_{\A}(f,\delta)\le r$. Each row optimizes over readings separately. The same answers hold if global invariance is imposed.
+\begin{center}
+\begin{tabular}{lll}
+\toprule
+\textbf{Error allowance} & \textbf{Possible guarantees} & \textbf{At the infimum}\\
+\midrule
+$\delta=0$ & $r\ge 0$ & Exact identification\\
+$0<\delta<L$ & $r\ge 2$ & Attained\\
+$L\le\delta<2L$ & \color{rust}$r>2\delta/L$ & \color{rust}Unattainable\\
+$\delta\ge2L$ & $r\ge 4$ & Attained\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\subsection{Why the strict inequality is necessary}
+At positive error Theorem 1 gives the lower bound. In the rising range let $r=2\delta/L$. Choose a rational $a$ with $0<a<4-r$. Both $P(a,a/2)$ and $P(a,a)$ are valid algebraic poses. They are inequivalent because their shorter squared diagonals differ. Section 3 forces identical readings on these two samples at the claimed endpoint. This contradicts exact identification even if the reading has no invariance requirement outside $\A$.
+
+\subsection{How to approach the boundary}
+Take a transcendental $u$ in $(0,1)$ and use a small weight on the shorter diagonal.
+\[
+ f_u(p)=L\big((1-u)M(p)+u\,m(p)\big).
+\]
+Sorting is nonexpansive in the maximum norm, so the gain cap holds. For two replays the differences $\Delta M,\Delta m$ are algebraic. If the readings agree, then $\Delta M+u(\Delta m-\Delta M)=0$, forcing both differences to vanish. The rule is invariant for all real poses.
+
+As $|f_u-LM|\le4Lu$, two compatible readings satisfy
+\[
+ |\Delta M|\le 2\delta/L+8u,\qquad |\Delta m|\le 2.
+\]
+For any $r\ge2$ with $r>2\delta/L$, choose $u<(r-2\delta/L)/8$. Such transcendental weights exist arbitrarily close to zero. A guarantee of four always holds. At zero error exact identification gives diameter zero.
+
+\note{\textbf{Two distinct limits.} For every fixed exact reading the diameter jumps from zero to at least two at every positive error. Separately, for fixed error on the rising segment, the readings above approach an optimizer as $u$ tends to zero. That limiting optimizer loses exact identification. The argument assumes exact real coefficients and exact equality at zero error.}
+
+\proofmap{RenameBlend, RenameUpper, RenameAttain, RenameMinimax, RenameLaw. The companion note \emph{One base for every ring} studies an encoding across different ring systems.}
+
+\pagehead{5 \quad Move one isotope mark}
+Keep all four edges at unit length. Keep every nonbond distance unrestricted, all sites distinct and opposite edges disjoint. Change only the location of two different isotope marks in the source. The compiler verifies the same geometric rows in both cases. The graph automorphisms permitted for comparing two valid placements change.
+
+\begin{center}
+\begin{tikzpicture}[font=\sffamily\small]
+\foreach \x/\code/\lab in {0/{[34S]1S[33S]S1}/{Opposite marks},7/{[34S]1[33S]SS1}/{Adjacent marks}}{
+\begin{scope}[shift={(\x,0)}]
+\draw[ink,thick](-1.8,0)--(0,1.1)--(1.8,0)--(0,-1.1)--cycle;
+\ifnum\x=0
+\draw[teal,dashed,thick](-2.65,0)--(2.65,0);
+\node[fill=white,inner sep=3pt] at (0,1.1) {S};
+\node[fill=white,inner sep=3pt,text=rust] at (1.8,0) {$^{33}\mathrm S$};
+\else
+\node[fill=white,inner sep=3pt,text=rust] at (0,1.1) {$^{33}\mathrm S$};
+\node[fill=white,inner sep=3pt] at (1.8,0) {S};
+\fi
+\node[fill=white,inner sep=3pt,text=teal] at (-1.8,0) {$^{34}\mathrm S$};
+\node[fill=white,inner sep=3pt] at (0,-1.1) {S};
+\node[teal] at (0,1.76) {\textbf{\lab}};
+\node at (0,-1.76) {\texttt{\code}};
+\end{scope}}
+\end{tikzpicture}
+\end{center}
+
+\textbf{Opposite marks.} The reversal fixing sites 0 and 2 exchanges 1 and 3. It preserves $(A,B)$ and negates $V$. The pair $(A,B)$ now classifies all shapes even on the closure. One continuous reading fails by the triangle argument in Section 2, since it fails even with all eight relabellings.
+
+\textbf{Adjacent marks.} The identity is the only allowed permutation. For each strict pair $(A,B)$ there are two classes related by inversion unless $A+B=4$, when they coincide. On strict shapes two continuous readings suffice,
+\[
+ A-B,\qquad \frac{V}{AB+|V|}.
+\]
+Indeed the second recovers $q=V/(AB)$ by undoing $q\mapsto q/(1+|q|)$. At fixed $A-B$ and $q$, the left side of $4q^2AB+A+B=4$ increases with $A$, so the pair is unique. If both readings must extend to $\overline\C$, the sharp minimum rises to three, attained by $(A,B,V)$.
+
+\subsection{Why the extension costs a third reading}
+Use the sample frame with $x^2=(1+s)(1-t^2)/2$, $y^2=(1-s)(1-t^2)/2$, $z=t$ on $[-1,1]^2$, taking nonnegative $x,y$. The interior parametrizes distinct strict classes. On the rim, $(s,t)$ and $(s,-t)$ are properly congruent. Continuity and invariance on strict placements force their limits to agree.
+
+Suppose two extending readings gave a planar map $F$ injective in the interior. Subtract its central value and identify the plane with $\mathbb C$. On the half-size square $F(w)$ deforms through nonzero loops to $F(w)-F(-w)$ by moving the second point from $0$ to $-w$. The final loop changes sign under a half-turn. A continuous argument thus changes by an odd multiple of $\pi$ on each half, the same multiple by continuity. The winding is odd. No rim point $b$ can map to zero. Otherwise $F(hw)-F((1+h)b/2)$ for $0\le h\le1$ deforms a nonzero constant into the odd loop without passing through zero. For $h<1$ the two arguments have different radii and lie in the interior. The inner loop therefore expands to the rim, which retraces itself and has winding zero. This contradiction proves the lower bound.
+
+\proofmap{RenameGraphFour, RenameGraphFourMeaning, RenameGraphFourTransition, SquareDimension, SquareObstruction. The Lean proof expresses winding parity by existence of a periodic square root.}
+\pagehead{6 \quad Precedents and limits}
+Three established ideas meet in this calculation. A continuous scalar on a triangle must identify separated points. A noisy scalar with a gain cap must confuse nearby inputs. A linkage loses orientation information when a symmetry exchanges two vertices. None of these principles requires an assumption about the physical accessibility of ring conformations.
+
+\subsection{What the calculation adds}
+The extra question is what \emph{every} optimal reading must do. The shape triangle has enough shortest paths between suitable endpoints to force a whole interval of shapes to give the same reading. At $2\delta/L=2$ the lower bound from noise just meets the topological bound. Already at that endpoint the intervals cover every slice. At $2\delta/L=4$ the diameter of the whole space becomes an admissible guarantee for any reading.
+
+This is a statement about the chosen metric, gain condition and output dimension. Changing from squared lengths to lengths changes the metric. Bounding response per unit Cartesian displacement would change the gain condition. Neither change is covered by the formula. The historical comparison below identifies antecedents of the argument and makes no priority claim.
+
+\subsection{Sources and points of contact}
+\textbf{[1] E.\ G.\ Bajmóczy and I.\ Bárány} (1979).
+\href{https://www.renyi.hu/~barany/cikkek/2.pdf}{On a common generalization of Borsuk's and Radon's theorem}.
+\emph{Acta Math.\ Acad.\ Sci.\ Hungar.} \textbf{34}, 347--350.
+Theorem 1 gives coincidence on disjoint faces for continuous maps from a polytope boundary. Section 2 uses the median argument for a triangle.
+
+\textbf{[2] A.\ Gournay} (2011). \href{https://arxiv.org/abs/0711.3081}{Width of $\ell^p$ balls}.
+\emph{Houston J.\ Math.} \textbf{37}, 1227--1248. Definition 1.1 uses continuous maps with small fibres to polyhedra. Here the target is fixed to the line and positive error thickens each fibre.
+
+\textbf{[3] D.\ Krieg, E.\ Novak, L.\ Plaskota and M.\ Ullrich} (2026).
+\href{https://doi.org/10.1007/s00041-026-10249-z}{Noisy Nonlinear Information and Entropy Numbers}.
+\emph{J.\ Fourier Anal.\ Appl.} \textbf{32}, 36. Theorem 7 and Remark 8 give the indistinguishability scale $2\delta/L$ and a recovery lower bound involving half the modulus of continuity. Our loss is the full ambiguity diameter before a decoder is chosen.
+
+\textbf{[4] A.\ Cohen, R.\ DeVore, G.\ Petrova and P.\ Wojtaszczyk} (2020 preprint).
+\href{https://arxiv.org/abs/2009.09907}{Optimal stable nonlinear approximation}.
+Stable manifold widths impose Lipschitz control on both measurement and reconstruction.
+
+\textbf{[5] M.\ Kapovich and J.\ J.\ Millson} (1996).
+\href{https://www.math.ucdavis.edu/~kapovich/EPR/KM_96.pdf}{The symplectic geometry of polygons in Euclidean space}.
+\emph{J.\ Differential Geom.} \textbf{44}, 479--513. Their fixed side length polygon spaces supply the proper-motion setting.
+
+\textbf{[6] D.\ Blanc and N.\ Shvalb} (2022 preprint).
+\href{https://arxiv.org/abs/2207.08173}{Symmetric configuration spaces of linkages}.
+They quotient by linkage automorphisms, including examples for planar quadrilaterals. Section 5 treats spatial placements with marks.
+
+\textbf{[7] D.\ Cremer and J.\ A.\ Pople} (1975).
+\href{https://doi.org/10.1021/ja00839a011}{General definition of ring puckering coordinates}.
+\emph{J.\ Am.\ Chem.\ Soc.} \textbf{97}, 1354--1358. Their $n-3$ puckering coordinates describe out-of-plane distortions. Our readings must distinguish in-plane shape changes as well.
+
+\legendtext{The accompanying theorem map links the Lean statements. The related TetraStereo note \emph{The cost of continuity} gives further background on continuous and algebraic readings.}
+\end{document}

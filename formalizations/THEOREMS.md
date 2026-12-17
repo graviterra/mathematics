@@ -2,6 +2,10 @@
 
 [Research highlights](../README.md) · [Questions and findings](../CONTENTS.md) · [Proof registers and build records](README.md) · [Offline checks](../verification/)
 
+## One exact reading, two stable readings
+
+[Transcendence criterion](../preprints/ring-readings/2026-12-16/lean/TetraStereo/Combinatorics/UniversalMolJointRenameThreshold.lean) · [Two evaluations](../preprints/ring-readings/2026-12-16/lean/TetraStereo/Combinatorics/UniversalMolJointRenamePolarPair.lean) · [Exact metric](../preprints/ring-readings/2026-12-16/lean/TetraStereo/Combinatorics/UniversalMolJointRenamePolarMetric.lean) · [Optimizer classification](../preprints/ring-readings/2026-12-16/lean/TetraStereo/Combinatorics/UniversalMolJointRenameOptimum.lean) · [Sharp bounds](../preprints/ring-readings/2026-12-16/lean/TetraStereo/Combinatorics/UniversalMolJointRenameLaw.lean) · [Isotope positions](../preprints/ring-readings/2026-12-16/lean/TetraStereo/Combinatorics/UniversalMolJointRenameGraphFourTransition.lean) · [Both manuscripts](../preprints/ring-readings/2026-12-16/)
+
 ## One direction and four marks
 
 [Manuscript and experiment](../preprints/four-marks/2026-12-16/) · [Verification](../preprints/four-marks/2026-12-16/BUILDING.md)
