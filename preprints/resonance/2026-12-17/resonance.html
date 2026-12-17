@@ -1,0 +1,197 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="author" content="Graviterra">
+<meta name="description" content="A two-page TetraStereo research note on the six bipartite spin pairings of benzene, the one relation between them and what it implies for resonance drawings.">
+<title>What is real about resonance?</title>
+<style>
+:root {--ink:#132f44;--type:#213c4c;--teal:#006965;--burnt:#ad4221;--pale:#f2f7f5;--line:#cbd9d6;}
+* {box-sizing:border-box;}
+body {margin:0;background:#e5eceb;color:var(--type);font:11.35pt/1.42 "Lato","Segoe UI",Arial,sans-serif;text-rendering:optimizeLegibility;}
+article {width:210mm;position:relative;padding:12mm 16.5mm 18mm;margin:18px auto;min-height:296.8mm;background:white;}
+header,footer {display:flex;justify-content:space-between;font-size:9pt;line-height:1.2;align-items:center;}
+header {border-bottom:1.5pt solid var(--ink);padding-bottom:3.2mm;}
+header strong, .label,footer b, .kicker {color:var(--teal);letter-spacing:1.25px;text-transform:uppercase;font-size:8.7pt;font-weight:900;}
+header time {font-weight:700; color:var(--ink);}
+footer {position:absolute;bottom:8.3mm;left:16.5mm;right:16.5mm;border-top:.8pt solid var(--line);padding-top:2.5mm;color:#506672;}
+h1,h2,h3,.lead,.equation {font-family:"Noto Serif",Georgia,serif;color:var(--ink);font-weight:400;}
+h1,h2 {letter-spacing:-1.2px;font-size:30.6pt;line-height:1.2;margin:5mm 0 3mm;}
+h2 {font-size:27pt;}
+h3 {font-size:16.5pt;line-height:1.2;margin:4mm 0 1.6mm;letter-spacing:-.28px;}
+p {margin:0 0 2.6mm;}
+.lead {font-size:13.3pt;line-height:1.42;color:var(--teal);margin:0 0 4.2mm;}
+strong,b {color:var(--ink);}
+a {color:var(--teal);text-decoration:underline;text-underline-offset:2px;text-decoration-thickness:.7pt;}
+figure {margin:4.5mm 0 3.5mm;}
+svg {display:block;width:100%;height:auto;background:var(--pale);}
+.legend {display:flex;gap:5.2mm;margin-bottom:1.9mm;justify-content:space-between;align-items:baseline;line-height:1.25;color:var(--ink);font-size:10.4pt;font-weight:700;}
+.legend span:nth-child(2) {color:var(--teal);}
+.legend span:nth-child(3) {color:var(--burnt);}
+figcaption {font-size:10.4pt;line-height:1.4;color:#405c68;margin:1.8mm 0 0;}
+.equation {font-size:19.5pt;line-height:1.45;color:var(--teal);text-align:center;font-weight:500;margin:1mm 0 2mm;}
+.math {font-family:"Noto Serif",Georgia,serif;}
+.math sub {font-size:.75em;vertical-align:-.2em;}
+.twocol {display:grid;grid-template-columns:1fr 1fr;gap:5mm;align-items:start;}
+.mini {margin:2.8mm 0 3.8mm;display:grid;grid-template-columns:55% auto;gap:4.5mm;align-items:center;}
+.mini p {font-size:10.8pt;line-height:1.4;margin:0;}
+table {border-collapse:collapse;text-align:center;font-size:10.5pt;color:var(--ink);width:100%;font-variant-numeric:tabular-nums;}
+td,th {padding:1.6mm 1.35mm;line-height:1.3;border-bottom:.7pt solid var(--line);}
+th {font-weight:900;color:var(--teal);background:var(--pale);}
+td {font-weight:600;}
+td.pick {background:#fceee5;color:#923918;font-weight:900;}
+.compare {border-left:2.2pt solid var(--teal);background:var(--pale);padding:3mm 4mm;margin:3.5mm 0;}
+.compare p {margin:0;}
+.compare .equation {font-size:17pt;margin:0 0 1.6mm;}
+.refs {margin-top:4mm;padding-top:2.8mm;border-top:.8pt solid var(--line);font-size:9.45pt;line-height:1.39;}
+.refs p {margin:0 0 1.5mm;}
+.refs .label {margin:0 0 1.7mm;}
+.note {font-size:10.3pt;line-height:1.42;}
+@page {size:A4; margin:0;}
+@media print {body {background:white;-webkit-print-color-adjust:exact;print-color-adjust:exact;} article {margin:0;} article+article{break-before:page;}}
+@media screen and (max-width:810px) {article {width:100%;min-height:0;height:auto;padding:24px 5vw;margin:0 auto 12px;} h1,h2 {font-size:8vw;} .legend,header{flex-wrap:wrap;gap:8px;} .mini,.twocol{display:block;} .mini p {margin-top:10px;}footer {position:static;margin-top:20px;}}
+</style>
+</head>
+<body>
+<article>
+<header><strong>Graviterra &nbsp;·&nbsp; TetraStereo research note</strong><time datetime="2026-12-17">17 December 2026</time></header>
+<h1>What is real about resonance?</h1>
+<p class="lead">Benzene has a measurable structure. Which properties of its electronic state survive a change in how we draw it?</p>
+<p>At equilibrium, benzene has six equivalent C–C bond lengths. <a href="https://doi.org/10.1021/jacs.3c03109">Esselman and colleagues</a> obtained 1.3913(1) Å from spectroscopy and calculations. This distance constrains a physical theory. It cannot assign a unique weight to a drawing.</p>
+<p><a href="https://goldbook.iupac.org/terms/view/R05326">IUPAC describes resonance</a> as a way to represent electronic structure. In valence-bond theory, a wavefunction can combine several contributions. The drawings label terms in that sum. Reading them as successive snapshots would add a claim about molecular motion.</p>
+<h3>One carbon ring, six ways to pair spins</h3>
+<p>Keep the carbon framework fixed. Assign one spin to each of the six π electrons, one at each carbon. Divide the sites into alternating sets A (0, 2, 4) and B (1, 3, 5). Pair each A site with a different B site. Each arrow denotes a spin singlet oriented from A to B, with a common sign convention.</p>
+<figure>
+<div class="legend"><span class="label">All six A-to-B pairings</span><span>Short arrows · neighbors</span><span>Long arrows · opposite sites</span></div>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 702 366" role="img" aria-label="On six ring sites numbered clockwise from zero, three orange or teal arrows give a pair of spins for each of three even sites. The Kekulé forms use neighbors. Dewar pairings include one diagonal. The Claus pairing uses three diagonals.">
+<path d="M16 183H686 M236 10V356 M466 10V356" stroke="#d0dcd9" stroke-width="1"/>
+<g transform="translate(121 77)" font-family="Lato, Arial, sans-serif" text-anchor="middle" fill="#122f45">
+<polygon points="0,-51 44.167,-25.5 44.167,25.5 0,51 -44.167,25.5 -44.167,-25.5" stroke="#98aab3" stroke-width="2" fill="none"/>
+<g transform="translate(0 -51) rotate(30.000)" stroke="#00736e" fill="#00736e">
+<path d="M9.5 0H30.000" stroke-width="3.75"/><path stroke="none" d="M42.250 0l-14 -6 2 6 -2 6z"/></g>
+<g transform="translate(44.167 25.5) rotate(150.000)" stroke="#00736e" fill="#00736e">
+<path d="M9.5 0H30.000" stroke-width="3.75"/><path stroke="none" d="M42.250 0l-14 -6 2 6 -2 6z"/></g>
+<g transform="translate(-44.167 25.5) rotate(-90.000)" stroke="#00736e" fill="#00736e">
+<path d="M9.5 0H30.000" stroke-width="3.75"/><path stroke="none" d="M42.250 0l-14 -6 2 6 -2 6z"/></g><circle cx="0" cy="-51" r="9" fill="#142f42" stroke="#142f42" stroke-width="1.45"/><text x="0" y="-46.350" font-weight="700" font-size="13" fill="#ffffff">0</text>
+<circle cx="44.167" cy="-25.5" r="9" fill="#ffffff" stroke="#142f42" stroke-width="1.45"/><text x="44.167" y="-20.850" font-weight="700" font-size="13" fill="#142f42">1</text>
+<circle cx="44.167" cy="25.5" r="9" fill="#142f42" stroke="#142f42" stroke-width="1.45"/><text x="44.167" y="30.150" font-weight="700" font-size="13" fill="#ffffff">2</text>
+<circle cx="0" cy="51" r="9" fill="#ffffff" stroke="#142f42" stroke-width="1.45"/><text x="0" y="55.650" font-weight="700" font-size="13" fill="#142f42">3</text>
+<circle cx="-44.167" cy="25.5" r="9" fill="#142f42" stroke="#142f42" stroke-width="1.45"/><text x="-44.167" y="30.150" font-weight="700" font-size="13" fill="#ffffff">4</text>
+<circle cx="-44.167" cy="-25.5" r="9" fill="#ffffff" stroke="#142f42" stroke-width="1.45"/><text x="-44.167" y="-20.850" font-weight="700" font-size="13" fill="#142f42">5</text>
+<text x="0" y="88" font-size="16"><tspan font-weight="800">K₁</tspan>  ·  Kekulé</text>
+</g>
+<g transform="translate(351 77)" font-family="Lato, Arial, sans-serif" text-anchor="middle" fill="#122f45">
+<polygon points="0,-51 44.167,-25.5 44.167,25.5 0,51 -44.167,25.5 -44.167,-25.5" stroke="#98aab3" stroke-width="2" fill="none"/>
+<g transform="translate(44.167 25.5) rotate(-90.000)" stroke="#00736e" fill="#00736e">
+<path d="M9.5 0H30.000" stroke-width="3.75"/><path stroke="none" d="M42.250 0l-14 -6 2 6 -2 6z"/></g>
+<g transform="translate(-44.167 25.5) rotate(30.000)" stroke="#00736e" fill="#00736e">
+<path d="M9.5 0H30.000" stroke-width="3.75"/><path stroke="none" d="M42.250 0l-14 -6 2 6 -2 6z"/></g>
+<g transform="translate(0 -51) rotate(150.000)" stroke="#00736e" fill="#00736e">
+<path d="M9.5 0H30.000" stroke-width="3.75"/><path stroke="none" d="M42.250 0l-14 -6 2 6 -2 6z"/></g><circle cx="0" cy="-51" r="9" fill="#142f42" stroke="#142f42" stroke-width="1.45"/><text x="0" y="-46.350" font-weight="700" font-size="13" fill="#ffffff">0</text>
+<circle cx="44.167" cy="-25.5" r="9" fill="#ffffff" stroke="#142f42" stroke-width="1.45"/><text x="44.167" y="-20.850" font-weight="700" font-size="13" fill="#142f42">1</text>
+<circle cx="44.167" cy="25.5" r="9" fill="#142f42" stroke="#142f42" stroke-width="1.45"/><text x="44.167" y="30.150" font-weight="700" font-size="13" fill="#ffffff">2</text>
+<circle cx="0" cy="51" r="9" fill="#ffffff" stroke="#142f42" stroke-width="1.45"/><text x="0" y="55.650" font-weight="700" font-size="13" fill="#142f42">3</text>
+<circle cx="-44.167" cy="25.5" r="9" fill="#142f42" stroke="#142f42" stroke-width="1.45"/><text x="-44.167" y="30.150" font-weight="700" font-size="13" fill="#ffffff">4</text>
+<circle cx="-44.167" cy="-25.5" r="9" fill="#ffffff" stroke="#142f42" stroke-width="1.45"/><text x="-44.167" y="-20.850" font-weight="700" font-size="13" fill="#142f42">5</text>
+<text x="0" y="88" font-size="16"><tspan font-weight="800">K₂</tspan>  ·  Kekulé</text>
+</g>
+<g transform="translate(581 77)" font-family="Lato, Arial, sans-serif" text-anchor="middle" fill="#122f45">
+<polygon points="0,-51 44.167,-25.5 44.167,25.5 0,51 -44.167,25.5 -44.167,-25.5" stroke="#98aab3" stroke-width="2" fill="none"/>
+<g transform="translate(-44.167 25.5) rotate(-30.000)" stroke="#b34723" fill="#b34723">
+<path d="M9.5 0H80.999" stroke-width="3.75"/><path stroke="none" d="M93.249 0l-14 -6 2 6 -2 6z"/></g>
+<g transform="translate(0 -51) rotate(90.000)" stroke="#b34723" fill="#b34723">
+<path d="M9.5 0H81.000" stroke-width="3.75"/><path stroke="none" d="M93.250 0l-14 -6 2 6 -2 6z"/></g>
+<g transform="translate(44.167 25.5) rotate(-150.000)" stroke="#b34723" fill="#b34723">
+<path d="M9.5 0H80.999" stroke-width="3.75"/><path stroke="none" d="M93.249 0l-14 -6 2 6 -2 6z"/></g><circle cx="0" cy="-51" r="9" fill="#142f42" stroke="#142f42" stroke-width="1.45"/><text x="0" y="-46.350" font-weight="700" font-size="13" fill="#ffffff">0</text>
+<circle cx="44.167" cy="-25.5" r="9" fill="#ffffff" stroke="#142f42" stroke-width="1.45"/><text x="44.167" y="-20.850" font-weight="700" font-size="13" fill="#142f42">1</text>
+<circle cx="44.167" cy="25.5" r="9" fill="#142f42" stroke="#142f42" stroke-width="1.45"/><text x="44.167" y="30.150" font-weight="700" font-size="13" fill="#ffffff">2</text>
+<circle cx="0" cy="51" r="9" fill="#ffffff" stroke="#142f42" stroke-width="1.45"/><text x="0" y="55.650" font-weight="700" font-size="13" fill="#142f42">3</text>
+<circle cx="-44.167" cy="25.5" r="9" fill="#142f42" stroke="#142f42" stroke-width="1.45"/><text x="-44.167" y="30.150" font-weight="700" font-size="13" fill="#ffffff">4</text>
+<circle cx="-44.167" cy="-25.5" r="9" fill="#ffffff" stroke="#142f42" stroke-width="1.45"/><text x="-44.167" y="-20.850" font-weight="700" font-size="13" fill="#142f42">5</text>
+<text x="0" y="88" font-size="16"><tspan font-weight="800">C</tspan>  ·  Claus</text>
+</g>
+<g transform="translate(121 261)" font-family="Lato, Arial, sans-serif" text-anchor="middle" fill="#122f45">
+<polygon points="0,-51 44.167,-25.5 44.167,25.5 0,51 -44.167,25.5 -44.167,-25.5" stroke="#98aab3" stroke-width="2" fill="none"/>
+<g transform="translate(44.167 25.5) rotate(-90.000)" stroke="#00736e" fill="#00736e">
+<path d="M9.5 0H30.000" stroke-width="3.75"/><path stroke="none" d="M42.250 0l-14 -6 2 6 -2 6z"/></g>
+<g transform="translate(0 -51) rotate(90.000)" stroke="#b34723" fill="#b34723">
+<path d="M9.5 0H81.000" stroke-width="3.75"/><path stroke="none" d="M93.250 0l-14 -6 2 6 -2 6z"/></g>
+<g transform="translate(-44.167 25.5) rotate(-90.000)" stroke="#00736e" fill="#00736e">
+<path d="M9.5 0H30.000" stroke-width="3.75"/><path stroke="none" d="M42.250 0l-14 -6 2 6 -2 6z"/></g><circle cx="0" cy="-51" r="9" fill="#142f42" stroke="#142f42" stroke-width="1.45"/><text x="0" y="-46.350" font-weight="700" font-size="13" fill="#ffffff">0</text>
+<circle cx="44.167" cy="-25.5" r="9" fill="#ffffff" stroke="#142f42" stroke-width="1.45"/><text x="44.167" y="-20.850" font-weight="700" font-size="13" fill="#142f42">1</text>
+<circle cx="44.167" cy="25.5" r="9" fill="#142f42" stroke="#142f42" stroke-width="1.45"/><text x="44.167" y="30.150" font-weight="700" font-size="13" fill="#ffffff">2</text>
+<circle cx="0" cy="51" r="9" fill="#ffffff" stroke="#142f42" stroke-width="1.45"/><text x="0" y="55.650" font-weight="700" font-size="13" fill="#142f42">3</text>
+<circle cx="-44.167" cy="25.5" r="9" fill="#142f42" stroke="#142f42" stroke-width="1.45"/><text x="-44.167" y="30.150" font-weight="700" font-size="13" fill="#ffffff">4</text>
+<circle cx="-44.167" cy="-25.5" r="9" fill="#ffffff" stroke="#142f42" stroke-width="1.45"/><text x="-44.167" y="-20.850" font-weight="700" font-size="13" fill="#142f42">5</text>
+<text x="0" y="88" font-size="16"><tspan font-weight="800">D₁</tspan>  ·  Dewar</text>
+</g>
+<g transform="translate(351 261)" font-family="Lato, Arial, sans-serif" text-anchor="middle" fill="#122f45">
+<polygon points="0,-51 44.167,-25.5 44.167,25.5 0,51 -44.167,25.5 -44.167,-25.5" stroke="#98aab3" stroke-width="2" fill="none"/>
+<g transform="translate(-44.167 25.5) rotate(-30.000)" stroke="#b34723" fill="#b34723">
+<path d="M9.5 0H80.999" stroke-width="3.75"/><path stroke="none" d="M93.249 0l-14 -6 2 6 -2 6z"/></g>
+<g transform="translate(44.167 25.5) rotate(150.000)" stroke="#00736e" fill="#00736e">
+<path d="M9.5 0H30.000" stroke-width="3.75"/><path stroke="none" d="M42.250 0l-14 -6 2 6 -2 6z"/></g>
+<g transform="translate(0 -51) rotate(150.000)" stroke="#00736e" fill="#00736e">
+<path d="M9.5 0H30.000" stroke-width="3.75"/><path stroke="none" d="M42.250 0l-14 -6 2 6 -2 6z"/></g><circle cx="0" cy="-51" r="9" fill="#142f42" stroke="#142f42" stroke-width="1.45"/><text x="0" y="-46.350" font-weight="700" font-size="13" fill="#ffffff">0</text>
+<circle cx="44.167" cy="-25.5" r="9" fill="#ffffff" stroke="#142f42" stroke-width="1.45"/><text x="44.167" y="-20.850" font-weight="700" font-size="13" fill="#142f42">1</text>
+<circle cx="44.167" cy="25.5" r="9" fill="#142f42" stroke="#142f42" stroke-width="1.45"/><text x="44.167" y="30.150" font-weight="700" font-size="13" fill="#ffffff">2</text>
+<circle cx="0" cy="51" r="9" fill="#ffffff" stroke="#142f42" stroke-width="1.45"/><text x="0" y="55.650" font-weight="700" font-size="13" fill="#142f42">3</text>
+<circle cx="-44.167" cy="25.5" r="9" fill="#142f42" stroke="#142f42" stroke-width="1.45"/><text x="-44.167" y="30.150" font-weight="700" font-size="13" fill="#ffffff">4</text>
+<circle cx="-44.167" cy="-25.5" r="9" fill="#ffffff" stroke="#142f42" stroke-width="1.45"/><text x="-44.167" y="-20.850" font-weight="700" font-size="13" fill="#142f42">5</text>
+<text x="0" y="88" font-size="16"><tspan font-weight="800">D₂</tspan>  ·  Dewar</text>
+</g>
+<g transform="translate(581 261)" font-family="Lato, Arial, sans-serif" text-anchor="middle" fill="#122f45">
+<polygon points="0,-51 44.167,-25.5 44.167,25.5 0,51 -44.167,25.5 -44.167,-25.5" stroke="#98aab3" stroke-width="2" fill="none"/>
+<g transform="translate(0 -51) rotate(30.000)" stroke="#00736e" fill="#00736e">
+<path d="M9.5 0H30.000" stroke-width="3.75"/><path stroke="none" d="M42.250 0l-14 -6 2 6 -2 6z"/></g>
+<g transform="translate(-44.167 25.5) rotate(30.000)" stroke="#00736e" fill="#00736e">
+<path d="M9.5 0H30.000" stroke-width="3.75"/><path stroke="none" d="M42.250 0l-14 -6 2 6 -2 6z"/></g>
+<g transform="translate(44.167 25.5) rotate(-150.000)" stroke="#b34723" fill="#b34723">
+<path d="M9.5 0H80.999" stroke-width="3.75"/><path stroke="none" d="M93.249 0l-14 -6 2 6 -2 6z"/></g><circle cx="0" cy="-51" r="9" fill="#142f42" stroke="#142f42" stroke-width="1.45"/><text x="0" y="-46.350" font-weight="700" font-size="13" fill="#ffffff">0</text>
+<circle cx="44.167" cy="-25.5" r="9" fill="#ffffff" stroke="#142f42" stroke-width="1.45"/><text x="44.167" y="-20.850" font-weight="700" font-size="13" fill="#142f42">1</text>
+<circle cx="44.167" cy="25.5" r="9" fill="#142f42" stroke="#142f42" stroke-width="1.45"/><text x="44.167" y="30.150" font-weight="700" font-size="13" fill="#ffffff">2</text>
+<circle cx="0" cy="51" r="9" fill="#ffffff" stroke="#142f42" stroke-width="1.45"/><text x="0" y="55.650" font-weight="700" font-size="13" fill="#142f42">3</text>
+<circle cx="-44.167" cy="25.5" r="9" fill="#142f42" stroke="#142f42" stroke-width="1.45"/><text x="-44.167" y="30.150" font-weight="700" font-size="13" fill="#ffffff">4</text>
+<circle cx="-44.167" cy="-25.5" r="9" fill="#ffffff" stroke="#142f42" stroke-width="1.45"/><text x="-44.167" y="-20.850" font-weight="700" font-size="13" fill="#142f42">5</text>
+<text x="0" y="88" font-size="16"><tspan font-weight="800">D₃</tspan>  ·  Dewar</text>
+</g>
+</svg>
+<figcaption>The pale hexagon traces the carbon skeleton. K₁ and K₂ use ring edges only. Each D couples two opposite sites. C pairs every site with its opposite. The arrows show spin couplings. Their direction carries no implication of electron motion. See <a href="https://hrcak.srce.hr/file/23#page=1">Graovac et al., Fig. 1</a> for the pairing types.</figcaption>
+</figure>
+<h3>What the drawing adds</h3>
+<p>On the ring encoded by <code>c1ccccc1</code>, only K₁ and K₂ are alternating bond placements. The four extended pairings change how we describe spins on that same ring. The name <a href="https://www.acs.org/molecule-of-the-week/archive/d/dewar-benzene.html">Dewar&nbsp;benzene</a> also denotes a distinct bicyclic isomer with different connectivity.</p>
+<footer><span>Benzene &nbsp; / &nbsp; The chemical question</span><b>01 &nbsp; / &nbsp; 02</b></footer>
+</article><article>
+<header><strong>Graviterra &nbsp;·&nbsp; TetraStereo research note</strong><time datetime="2026-12-17">17 December 2026</time></header>
+<h2>Six drawings, one free parameter</h2>
+<p>Each drawing represents a product of three singlet states. Their sums below agree exactly at every spin configuration, down to the sign of each amplitude.</p>
+<div class="equation">K₁ + K₂ + C &nbsp;=&nbsp; D₁ + D₂ + D₃</div>
+<p><strong>Why the sums agree.</strong> Write 1 for down on A or up on B, and 0 otherwise. A singlet requires opposite spins, so paired bits agree. Each pairing maps any three-bit A string to one B string, with amplitude +1/√8 for even numbers of ones on A and −1/√8 for odd.</p>
+<p>At least two A bits agree. Swapping those sites pairs each even permutation (top row on page&nbsp;1) with an odd one (bottom row) giving the same B string and amplitude.</p>
+<h3>Which coefficients can change?</h3>
+<p>Mark one A site and one B site with a 1 and set the other bits to zero. Only drawings pairing the two marked sites can contribute. Each choice leaves exactly two drawings.</p>
+<div class="mini">
+<table aria-label="Compatible spin pairings given the single marked sites on A and B">
+<thead><tr><th>A / B</th><th>1</th><th>3</th><th>5</th></tr></thead>
+<tbody><tr><th>0</th><td class="pick">K₁, D₃</td><td>C, D₁</td><td>K₂, D₂</td></tr>
+<tr><th>2</th><td>K₂, D₁</td><td>K₁, D₂</td><td>C, D₃</td></tr>
+<tr><th>4</th><td>C, D₂</td><td>K₂, D₃</td><td>K₁, D₁</td></tr></tbody>
+</table>
+<p>Marking sites 0 and 1 selects K₁ and D₃. Up to the common singlet factor, the amplitude is the negative of their coefficient sum. All nine combinations of an even and an odd drawing appear once.</p>
+</div>
+<p>Equal vectors have equal sums. If the K₁ coefficient changes by <i>t</i>, all three D coefficients must change by −<i>t</i>. K₂ and C must then change by <i>t</i> too. The identity proves that every such shift works. <strong>If both lists omit the same drawing, the shift must vanish.</strong> The five <a href="https://eprints.whiterose.ac.uk/id/eprint/171105/1/Manuscript_SCGVB_NewPerspectives_Final.pdf#page=8">Rumer pairings</a> without C are linearly independent, as is the pair K₁, K₂.</p>
+<div class="compare">
+<div class="equation">K₁ &nbsp;=&nbsp; D₁ + D₂ + D₃ − K₂ − C</div>
+<p>A string on A is <b>common</b> if all the drawings with nonzero coefficients send it to the same B string. For K₁ alone all <b>eight</b> qualify. Across the three D drawings, each A site pairs once with each B site. All bits must agree. Only <b>two</b> strings qualify, 000 and 111.</p>
+</div>
+<p><b>The count changes while the state stays fixed.</b> Even the full state cannot tell us which of these two lists of drawings was used. Our six-spin model has real coefficients and omits charge fluctuations and orbital relaxation. It leaves the ground-state coefficients of benzene open.</p>
+<div class="refs">
+<p class="label">Sources and verification</p>
+<p><a href="https://goldbook.iupac.org/terms/view/C01309">IUPAC Gold Book, contributing structure</a> · <a href="https://doi.org/10.1021/jacs.3c03109">Esselman et al., JACS 145 (2023)</a> · <a href="https://hrcak.srce.hr/file/23#page=1">Graovac et al., Croat. Chem. Acta 78 (2005)</a> <br><a href="https://arxiv.org/pdf/cond-mat/0605103#page=5">Beach &amp; Sandvik, §III and Fig. 2</a> on orientation · <a href="https://doi.org/10.1021/acs.jpca.0c10472">Dunning et al., J. Phys. Chem. A 125 (2021)</a> on Rumer pairings.</p>
+<p>TetraStereo’s Lean proofs check the <a href="https://github.com/graviterra/stereolib/blob/main/TetraStereo/Combinatorics/UniversalMolResonanceBenzene.lean">ring and six pairings</a> and the <a href="https://github.com/graviterra/stereolib/blob/main/TetraStereo/Combinatorics/UniversalMolResonanceBenzeneKernel.lean">one-parameter ambiguity</a>. We make no priority claim.</p>
+</div>
+<footer><span>Benzene &nbsp; / &nbsp; The spin calculation</span><b>02 &nbsp; / &nbsp; 02</b></footer>
+</article>
+</body>
+</html>

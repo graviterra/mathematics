@@ -2,6 +2,12 @@
 
 [Table of 91 Stereolib entries](library.csv) · [Evidence and citations](../CITATION.md)
 
+## Resonance in benzene and fused rings · 17 December 2026
+
+[**What is real about resonance?**](resonance/2026-12-17/resonance.pdf) · [Read the argument](resonance/2026-12-17/) · [Download ZIP](resonance/2026-12-17/reproduction.zip)
+
+Two lists of spin pairings on benzene give the same state, amplitude for amplitude. The six pairings have exactly one independent relation. Restrict the pairs to ring edges and the ambiguity disappears. A separate proof shows why even the pattern of zero amplitudes identifies the active ring-edge pairings of benzo[a]coronene in this model.
+
 ## Measuring a four-cycle · 16 December 2026
 
 [**One base for every ring**](ring-readings/2026-12-16/one-base-for-every-ring.pdf) · [**What an optimal reading must forget**](ring-readings/2026-12-16/what-an-optimal-reading-must-forget.pdf) · [Lean proofs and sources](ring-readings/2026-12-16/) · [Download both papers and proofs](ring-readings/2026-12-16/reproduction.zip)

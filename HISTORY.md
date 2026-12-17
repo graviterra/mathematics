@@ -1,5 +1,9 @@
 # Edition history
 
+## 17 December 2026 · Resonance in benzene and fused rings
+
+[What is real about resonance?](preprints/resonance/2026-12-17/) gives the full coefficient ambiguity for six oriented singlet products on benzene and a criterion for identifying signed ring-edge expansions. The package includes the illustrated note and 30 checked Lean modules with their local dependencies.
+
 ## 16 December 2026 · Six kinds of equality
 
 [The ternary cap calculation](preprints/zakharov/cap-2026-12-16/) gives the sharp maximum 42 for unit sets in the ternary five-cube with no triple of integral centroid. Exact checks distinguish eight signed coordinate layouts and six affine types. The unrestricted interval remains unchanged.

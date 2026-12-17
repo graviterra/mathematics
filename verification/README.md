@@ -2,6 +2,8 @@
 
 The original [Stereolib library](../preprints/library.csv) is pinned to revision `9419aa0`. Two 14 December development archives supply the local geometry extracts. The [studies in families 012–019](../preprints/) use a [second Stereolib revision](https://github.com/graviterra/stereolib/commit/a03da418a67a4122d98554c581d9f0e74ff4c3f0). The [manuscript archive](../manuscript/) includes the drafts and verification data. All [106 study packages](packages/) are available offline and covered by the edition manifest. Use the package checksums to verify each ZIP. Where the register describes remote sources it still refers to the historical pinned revision.
 
+[Benzene and fused-ring checks](../preprints/resonance/2026-12-17/BUILDING.md) · [Checked target hashes](../preprints/resonance/2026-12-17/lean/checked-targets.sha256) · [PDF and proof package digests](records/resonance.sha256)
+
 [One base for every ring](../preprints/ring-readings/2026-12-16/one-base-for-every-ring.md) · [What an optimal reading must forget](../preprints/ring-readings/2026-12-16/what-an-optimal-reading-must-forget.md) · [Replay instructions](../preprints/ring-readings/2026-12-16/BUILDING.md) · [Checksums](records/ring-readings.sha256)
 
 [Four marked positions on a ring](../preprints/four-marks/2026-12-16/BUILDING.md) · [Independent finite replay](../preprints/four-marks/2026-12-16/verify.mjs) · [PDF and proof package digests](records/four-marks.sha256)
