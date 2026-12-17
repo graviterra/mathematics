@@ -36,6 +36,22 @@ The names below are relative to `TetraStereo.Combinatorics.UniversalStereo.MolMi
 
 [Measurement model and paper](../preprints/ring-order/2026-12-16/) · Names here belong to `TetraStereo.Four`. The [Fourier supplement](../preprints/ring-order/2026-12-16/fourier/) discharges both reconstruction hypotheses.
 
+[**Selector supplement**](../preprints/ring-order/2026-12-16/selector/) · [Proof replay](../preprints/ring-order/2026-12-16/selector/REPLAY.md)
+
+- [`Law.Spectral.Select.obstruction`](../preprints/ring-order/2026-12-16/lean/TetraStereo/Combinatorics/FourLawQLaw.lean#L39) At every length, exactly which words lack a two-step selector.
+- [`Law.Spectral.Select.prime_failure`](../preprints/ring-order/2026-12-16/lean/TetraStereo/Combinatorics/FourLawQPrime.lean#L40) At prime length, one multiplicative Fourier transform detects the obstruction.
+- [`Law.Spectral.Mirror.dihedral`](../preprints/ring-order/2026-12-16/lean/TetraStereo/Combinatorics/FourLawQDihedral.lean#L39) Reflection-pooled correlations through triples recover rational signals at odd prime length up to a shift and reflection.
+- [`Law.Spectral.Select.prime_six`](../preprints/ring-order/2026-12-16/lean/TetraStereo/Combinatorics/FourLawQSix.lean#L34) Six sites suffice for every selectable reference at odd prime length.
+- [`Law.Spectral.Select.ElevenCert.sharp`](../preprints/ring-order/2026-12-16/lean/TetraStereo/Combinatorics/FourLawQSharp.lean#L36) Both sides of the 11-site collision have selectors.
+- [`Law.Spectral.Multiplier.Regular.matching`](../preprints/ring-order/2026-12-16/lean/TetraStereo/Combinatorics/FourLawQPeak.lean#L55) Square multipliers give translates under the common-power condition.
+- [`Law.Spectral.Fold.failure_iff_center`](../preprints/ring-order/2026-12-16/lean/TetraStereo/Combinatorics/FourLawQDilation.lean#L51) Safe primes at least seven have exactly the centered dilation exceptions.
+- [`Law.Spectral.Fold.failure_count`](../preprints/ring-order/2026-12-16/lean/TetraStereo/Combinatorics/FourLawQCensus.lean#L27) Exactly 6p + 2 labeled words fail the selector test at safe primes p ≥ 7.
+- [`Law.Spectral.Fold.safe_optimal`](../preprints/ring-order/2026-12-16/lean/TetraStereo/Combinatorics/FourLawQConstant.lean#L62) Six is the least uniform bound over the safe primes.
+- [`Law.Spectral.Fold.three_mod_four`](../preprints/ring-order/2026-12-16/lean/TetraStereo/Combinatorics/FourLawQCompose.lean#L50) Twelve sites suffice at primes congruent to 3 modulo 4.
+- [`Law.Spectral.Fold.two_requests`](../preprints/ring-order/2026-12-16/lean/TetraStereo/Combinatorics/FourLawQOrbitTest.lean#L55) One channel per active even orbit and at most two simultaneous phase equations suffice to test a six-site tie after color alignment.
+- [`Law.Spectral.Fold.six_boundary`](../preprints/ring-order/2026-12-16/lean/TetraStereo/Combinatorics/FourLawQBoundary.lean#L20) Exact failure criterion at any prime for the proposed order-six bound.
+- [`Law.refined_31`](../preprints/ring-order/2026-12-16/lean/TetraStereo/Combinatorics/FourLawQResults.lean#L16) Twelve for the whole length and six for the example.
+
 - [`Law.separation_31`](../preprints/ring-order/2026-12-16/lean/TetraStereo/Combinatorics/FourLawPResults.lean#L16) A specific 31-site word is identifiable at order eight while the independent budget starts at 18. [Example](../preprints/ring-order/2026-12-16/lean/TetraStereo/Combinatorics/FourLawPExample.lean)
 - [`Law.Spectral.Select.prime_eight`](../preprints/ring-order/2026-12-16/lean/TetraStereo/Combinatorics/FourLawPEight.lean#L40) Two steps isolated by an affine combination of pair correlations suffice for order-eight identification at odd primes.
 - [`Law.Spectral.cyclic_threshold`](../preprints/ring-order/2026-12-16/lean/TetraStereo/Combinatorics/FourLawPExact.lean#L66) Exact common-shift threshold for rational channels at even cyclic order at least four.

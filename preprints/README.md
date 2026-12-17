@@ -16,6 +16,8 @@ Two different systems can agree on every walk tested separately. Count how many 
 
 [Three related studies](ring-order/2026-12-16/) connect [four-site recovery](ring-order/2026-12-16/four-site-recovery/), [unbounded order](ring-order/2026-12-16/ring-measurement-hierarchy/) and an [exact polynomial law](ring-order/2026-12-16/ring-order-law.pdf). [Checksums](../verification/records/ring-order.sha256)
 
+The [selector supplement](ring-order/2026-12-16/selector/) characterizes selector failure at every length. At safe primes p ≥ 7, exactly 6p + 2 labeled words have that obstruction. Six sites per reading suffice even for those words. [Phase criterion](ring-order/2026-12-16/lean/TetraStereo/Combinatorics/FourLawQBoundary.lean#L20) · [392-module archive](ring-order/2026-12-16/selector/reproduction.zip)
+
 The [prime supplement](ring-order/2026-12-16/prime/) proves the 18-site bound for all primes, classifies the exact rational channel threshold and gives a word-dependent eight-site criterion. [31-site example](ring-order/2026-12-16/lean/TetraStereo/Combinatorics/FourLawPExample.lean) · [350-module archive](ring-order/2026-12-16/prime/reproduction.zip)
 
 The [Fourier supplement](ring-order/2026-12-16/fourier/) closes the growth bound for every length. It proves a common-shift theorem even when Fourier coefficients vanish. [Lean source](ring-order/2026-12-16/lean/TetraStereo/Combinatorics/FourLawFUpper.lean) · [314-module archive](ring-order/2026-12-16/fourier/reproduction.zip)
