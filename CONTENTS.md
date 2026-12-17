@@ -1,5 +1,7 @@
 # Twenty questions from ring geometry to arithmetic
 
+[**What can two readings tell us about a third?**](preprints/gaussian-flags/) · Two Gaussian filtration systems agree on every pair and differ on triples. [Proof of the gap](preprints/gaussian-flags/absolute-independence/HISTORY.md) · [Covariance and addition](preprints/gaussian-flags/absolute-independence/REDUCTION.md) · [Six readings and the seventh](preprints/gaussian-flags/nested-geometry/)
+
 [**Can common return counts reconstruct every move?**](preprints/reversible-reconstruction/2026-12-16/universal-reconstruction.pdf) · A seven-state example connects permutation actions to labelled rings. [General theorem](preprints/reversible-reconstruction/2026-12-16/#2-the-reconstruction-theorem) · [Ring construction](preprints/reversible-reconstruction/2026-12-16/#91-reconstruction-using-rings-of-degree-at-most-three) · [Verification guide](preprints/reversible-reconstruction/2026-12-16/verification.md)
 
 [**What a ring measurement preserves**](preprints/ring-observations/2026-12-16/) · 15 studies on hidden orientations, motion, recurrence and the information lost in pooled counts.

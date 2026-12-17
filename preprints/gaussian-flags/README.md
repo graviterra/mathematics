@@ -1,0 +1,43 @@
+# What can two readings tell us about a third?
+
+**Graviterra · Research with ChatGPT Astra · 16–17 December 2026**
+
+Take two fair bits. Read the first, the second, and whether they differ. Knowing any two readings tells you the third. What happens if you keep only information about pairs of the *spaces* attached to these readings?
+
+In the example below, each reading has a Gaussian score. Raising the score threshold leaves a smaller subspace. The resulting nested family is called a **filtration** or **flag**. At a given threshold, take the dimension of the sum of the three subspaces and subtract the dimension they all share. Divide by the ambient dimension. Call this number the **spread**.
+
+## Two systems agree on every pair and separate on triples
+
+We can put two systems on the same space, with identical subspaces at the median and identical joint laws at every pair of thresholds. Both keep exact independence between constructions on the three readings and constructions on an outside bit. At the upper quartile their spreads differ.
+
+| How the next threshold is built | Spread at the upper quartile |
+|---|---:|
+| Assign an independent magnitude to each reading | 139/256 |
+| Refine by another binary digit | 511/1024 |
+| Difference | **45/1024** |
+
+[Proof and interpretation](absolute-independence/HISTORY.md) · [Finite replay](absolute-independence/verify_atom.py) · [Lean arithmetic](absolute-independence/lean/TetraStereo/Combinatorics/AbsoluteHistory.lean)
+
+This example concerns the seven positive linear readings of three fair bits. Pair laws leave open how the next refinement is attached to the first. Both constructions fail an additional requirement that the three ways of adding two readings give the same flag.
+
+## How the requirements fit together
+
+1. **[An explicit construction on two bits](absolute-filtration/)** covers every partition of four outcomes. The [degree filtration](absolute-filtration/LEGACY.md) connects this question to the empty-simplex work. The [extension obstruction](absolute-filtration/GAP.md) explains why one cannot simply keep the same median geometry over the rationals on three bits.
+2. **[Exact independence](absolute-independence/)** can be achieved for the seven positive readings using a [128-dimensional block](absolute-independence/HISTORY.md). A [separate construction](absolute-independence/SIGNED.md) allows signed chains of linear partitions and preserves exact independence, but gives the wrong covariance between a reading and the larger collection containing it.
+3. **[Nested Gaussian covariance](nested-geometry/)** holds in an explicit construction after deleting any one point. [A finite obstruction](nested-geometry/LAYER.md) explains why all seven cannot coexist with independent frame scores and common sums in a nonconstant finite rational system. For Gaussian limits see [one scalar criterion](nested-geometry/CRITERION.md), [the exterior gap](nested-geometry/WEIGHTED.md) and [the transport obstruction](nested-geometry/TRANSPORT.md).
+
+The [operation theorem](absolute-independence/REDUCTION.md) explains why the covariance matters. Given the prescribed Gaussian laws for paths along a common chain, addition on disjoint supports holds exactly when every disjoint pair has zero covariance. Full independence implies that last condition. These results concern explicit restricted constructions. They do not supply an unrestricted arithmetic object.
+
+## Sources and verification
+
+We use the terminology of Ulam.ai, [*Shtukas over Spec Z*, §§4–5](https://www.ulam.ai/archive/shtukas-over-spec-z.pdf#page=11) and the [released Gaussian geometry framework](https://github.com/AndrewVSutherland/alpoge-anon-claude/blob/91ea0fd91b5fa65ae27c3b5a743ea0b3a856fb14/projects/13-abc-number-fields/src/P/Framework/GaussianModelRealization/GaussianModels/GaussianGeometry.lean#L23-L41). The notes identify written arguments, formal statements with hypotheses and finite computations separately. No historical priority claim is made.
+
+| Package | Sources and scope | Recorded Lean replay |
+|---|---|---|
+| [Two bits and extension tests](absolute-filtration/reproduction.zip) | [Proof map](absolute-filtration/#proof-map) | [Three modules](absolute-filtration/fresh-replay.log) |
+| [Independence and addition](absolute-independence/reproduction.zip) | [Verification scope](absolute-independence/#what-was-checked) | [Three modules](absolute-independence/fresh-replay.log) |
+| [Six readings and the seventh](nested-geometry/reproduction.zip) | [Verification scope](nested-geometry/#verification) | [One module](nested-geometry/fresh-replay.log) |
+
+[Archive checksums](../../verification/records/gaussian-flags.sha256) · [How to cite this research](../../CITATION.md#gaussian-filtrations)
+
+Extract each ZIP into a separate directory. Follow the instructions in that directory's README. The three recorded replays use Lean 4.28.0 with one module per build. Check the build plans before running any Lean checks.

@@ -1,0 +1,5 @@
+Integral tree and triangle bases checked on all 196 deletion cases
+copies (1, 0) dimension 128 all 28 splits, gain 3/32, residuals 0, 0
+copies (0, 1) dimension 128 all 28 splits, gain 3/32, residuals 0, 0
+copies (1, 1) dimension 256 all 28 splits, gain 3/32, residuals 0, 0
+Quarter spreads on 81 digit pairs and 72 magnitude cases, difference 45/1024

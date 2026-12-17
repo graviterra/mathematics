@@ -1,0 +1,51 @@
+6d25cd7a0563084340de8252a2854d44f5551f43e3dfd2beb2d8141a57d5f6db  reproduction.zip
+Fresh extraction, 33 manifest entries verified. Exact finite output matches evidence/finite.log.
+bounded Lean build: exact topological plan contains 3 modules
+bounded Lean build: dependency selection contains 1 modules
+  TetraStereo.Combinatorics.AbsoluteAtomInequality
+bounded Lean build: exact topological plan contains 3 modules
+bounded Lean build: dependency selection contains 1 modules
+  TetraStereo.Combinatorics.AbsoluteFlags
+bounded Lean build: exact topological plan contains 3 modules
+bounded Lean build: dependency selection contains 1 modules
+  TetraStereo.Combinatorics.AbsoluteFanoGap
+MemoryMax=4294967296 MemorySwapMax=0
+bounded Lean build: exact topological plan contains 3 modules
+bounded Lean build: dependency selection contains 1 modules
+bounded Lean build: [1/3] TetraStereo/Combinatorics/AbsoluteAtomInequality.lean
+ℹ [974/974] Built TetraStereo.Combinatorics.AbsoluteAtomInequality (3.0s)
+info: TetraStereo/Combinatorics/AbsoluteAtomInequality.lean:129:0: 'Graviterra.Atom.lower_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/AbsoluteAtomInequality.lean:130:0: 'Graviterra.Atom.exact_singles' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/AbsoluteAtomInequality.lean:131:0: 'Graviterra.Atom.exact_pairs' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/AbsoluteAtomInequality.lean:132:0: 'Graviterra.Atom.attained' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/AbsoluteAtomInequality.lean:133:0: 'Graviterra.Atom.attained_singles' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/AbsoluteAtomInequality.lean:134:0: 'Graviterra.Atom.attained_pairs' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (974 jobs).
+bounded Lean build: completed [1/3] modules
+replaying TetraStereo.Combinatorics.AbsoluteAtomInequality
+MemoryPeak=487927808 SwapPeak=0
+MemoryMax=4294967296 MemorySwapMax=0
+bounded Lean build: exact topological plan contains 3 modules
+bounded Lean build: dependency selection contains 1 modules
+bounded Lean build: [1/3] TetraStereo/Combinatorics/AbsoluteFlags.lean
+ℹ [1530/1530] Built TetraStereo.Combinatorics.AbsoluteFlags (3.6s)
+info: TetraStereo/Combinatorics/AbsoluteFlags.lean:124:0: 'Graviterra.Flag.two_flags' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/AbsoluteFlags.lean:125:0: 'Graviterra.Flag.entropy_table' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/AbsoluteFlags.lean:126:0: 'Graviterra.Flag.third_ray' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (1530 jobs).
+bounded Lean build: completed [1/3] modules
+replaying TetraStereo.Combinatorics.AbsoluteFlags
+MemoryPeak=505987072 SwapPeak=0
+MemoryMax=4294967296 MemorySwapMax=0
+bounded Lean build: exact topological plan contains 3 modules
+bounded Lean build: dependency selection contains 1 modules
+bounded Lean build: [1/3] TetraStereo/Combinatorics/AbsoluteFanoGap.lean
+ℹ [1530/1530] Built TetraStereo.Combinatorics.AbsoluteFanoGap (2.2s)
+info: TetraStereo/Combinatorics/AbsoluteFanoGap.lean:120:0: 'Graviterra.Fano.force' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/AbsoluteFanoGap.lean:121:0: 'Graviterra.Fano.threshold' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/AbsoluteFanoGap.lean:122:0: 'Graviterra.Fano.at_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/AbsoluteFanoGap.lean:132:0: 'Graviterra.Fano.envelope' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (1530 jobs).
+bounded Lean build: completed [1/3] modules
+replaying TetraStereo.Combinatorics.AbsoluteFanoGap
+MemoryPeak=470724608 SwapPeak=0

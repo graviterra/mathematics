@@ -1,0 +1,56 @@
+3b9c8e26c0b17a1f4ac501654551b4101053179c2643cc5f6cea6e6854eb2186  reproduction.zip
+35 entries verified on extraction. Python replay matched evidence/finite.log exactly.
+bounded Lean build: exact topological plan contains 3 modules
+bounded Lean build: dependency selection contains 1 modules
+  TetraStereo.Combinatorics.AbsolutePencils
+bounded Lean build: exact topological plan contains 3 modules
+bounded Lean build: dependency selection contains 1 modules
+  TetraStereo.Combinatorics.AbsoluteHistory
+bounded Lean build: exact topological plan contains 3 modules
+bounded Lean build: dependency selection contains 1 modules
+  TetraStereo.Combinatorics.AbsoluteGrid
+MemoryMax=4294967296 MemorySwapMax=0
+bounded Lean build: exact topological plan contains 3 modules
+bounded Lean build: dependency selection contains 1 modules
+bounded Lean build: [1/3] TetraStereo/Combinatorics/AbsolutePencils.lean
+ℹ [1530/1530] Built TetraStereo.Combinatorics.AbsolutePencils (2.3s)
+info: TetraStereo/Combinatorics/AbsolutePencils.lean:177:0: 'Graviterra.Pencils.force' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/AbsolutePencils.lean:178:0: 'Graviterra.Pencils.threshold' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/AbsolutePencils.lean:179:0: 'Graviterra.Pencils.independent_split' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/AbsolutePencils.lean:180:0: 'Graviterra.Pencils.budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/AbsolutePencils.lean:181:0: 'Graviterra.Pencils.trim' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/AbsolutePencils.lean:182:0: 'Graviterra.Pencils.coupled' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/AbsolutePencils.lean:183:0: 'Graviterra.Pencils.at_median' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (1530 jobs).
+bounded Lean build: completed [1/3] modules
+replaying TetraStereo.Combinatorics.AbsolutePencils
+MemoryPeak=487948288 SwapPeak=0
+MemoryMax=4294967296 MemorySwapMax=0
+bounded Lean build: exact topological plan contains 3 modules
+bounded Lean build: dependency selection contains 1 modules
+bounded Lean build: [1/3] TetraStereo/Combinatorics/AbsoluteHistory.lean
+ℹ [856/856] Built TetraStereo.Combinatorics.AbsoluteHistory (1.9s)
+info: TetraStereo/Combinatorics/AbsoluteHistory.lean:121:0: 'Graviterra.History.weights' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/AbsoluteHistory.lean:122:0: 'Graviterra.History.halves' depends on axioms: [propext]
+info: TetraStereo/Combinatorics/AbsoluteHistory.lean:123:0: 'Graviterra.History.histories' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/AbsoluteHistory.lean:124:0: 'Graviterra.History.residual' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/AbsoluteHistory.lean:125:0: 'Graviterra.History.envelope' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/AbsoluteHistory.lean:126:0: 'Graviterra.History.optimize' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (856 jobs).
+bounded Lean build: completed [1/3] modules
+replaying TetraStereo.Combinatorics.AbsoluteHistory
+MemoryPeak=472883200 SwapPeak=0
+MemoryMax=4294967296 MemorySwapMax=0
+bounded Lean build: exact topological plan contains 3 modules
+bounded Lean build: dependency selection contains 1 modules
+bounded Lean build: [1/3] TetraStereo/Combinatorics/AbsoluteGrid.lean
+ℹ [950/950] Built TetraStereo.Combinatorics.AbsoluteGrid (1.5s)
+info: TetraStereo/Combinatorics/AbsoluteGrid.lean:95:0: 'Graviterra.Grid.increasing' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/AbsoluteGrid.lean:96:0: 'Graviterra.Grid.grid' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/AbsoluteGrid.lean:97:0: 'Graviterra.Grid.no_slack' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/AbsoluteGrid.lean:98:0: 'Graviterra.Grid.common_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/AbsoluteGrid.lean:99:0: 'Graviterra.Grid.constant_shift' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (950 jobs).
+bounded Lean build: completed [1/3] modules
+replaying TetraStereo.Combinatorics.AbsoluteGrid
+MemoryPeak=404828160 SwapPeak=0

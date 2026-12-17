@@ -1,0 +1,14 @@
+MemoryMax=4294967296 MemorySwapMax=0
+bounded Lean build: exact topological plan contains 2 modules
+bounded Lean build: dependency selection contains 1 modules
+bounded Lean build: [1/2] TetraStereo/Combinatorics/AbsoluteAtomInequality.lean
+ℹ [974/974] Built TetraStereo.Combinatorics.AbsoluteAtomInequality (2.8s)
+info: TetraStereo/Combinatorics/AbsoluteAtomInequality.lean:129:0: 'Graviterra.Atom.lower_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/AbsoluteAtomInequality.lean:130:0: 'Graviterra.Atom.exact_singles' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/AbsoluteAtomInequality.lean:131:0: 'Graviterra.Atom.exact_pairs' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/AbsoluteAtomInequality.lean:132:0: 'Graviterra.Atom.attained' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/AbsoluteAtomInequality.lean:133:0: 'Graviterra.Atom.attained_singles' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/AbsoluteAtomInequality.lean:134:0: 'Graviterra.Atom.attained_pairs' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (974 jobs).
+bounded Lean build: completed [1/2] modules
+MemoryPeak=469626880 SwapPeak=0

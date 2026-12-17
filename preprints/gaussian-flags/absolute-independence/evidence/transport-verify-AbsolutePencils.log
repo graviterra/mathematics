@@ -1,0 +1,15 @@
+MemoryMax=4294967296 MemorySwapMax=0
+bounded Lean build: exact topological plan contains 1 modules
+bounded Lean build: dependency selection contains 1 modules
+bounded Lean build: [1/1] TetraStereo/Combinatorics/AbsolutePencils.lean
+ℹ [1530/1530] Built TetraStereo.Combinatorics.AbsolutePencils (2.4s)
+info: TetraStereo/Combinatorics/AbsolutePencils.lean:177:0: 'Graviterra.Pencils.force' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/AbsolutePencils.lean:178:0: 'Graviterra.Pencils.threshold' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/AbsolutePencils.lean:179:0: 'Graviterra.Pencils.independent_split' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/AbsolutePencils.lean:180:0: 'Graviterra.Pencils.budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/AbsolutePencils.lean:181:0: 'Graviterra.Pencils.trim' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/AbsolutePencils.lean:182:0: 'Graviterra.Pencils.coupled' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/AbsolutePencils.lean:183:0: 'Graviterra.Pencils.at_median' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (1530 jobs).
+bounded Lean build: completed [1/1] modules
+MemoryPeak=476004352 SwapPeak=0

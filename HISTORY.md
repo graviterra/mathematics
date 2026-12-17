@@ -1,5 +1,9 @@
 # Edition history
 
+## 17 December 2026 · Gaussian filtrations and independence
+
+[Two-bit flags](preprints/gaussian-flags/absolute-filtration/) give a restricted arithmetic construction. The [independence study](preprints/gaussian-flags/absolute-independence/) separates pairwise measurements from three-way geometry and characterizes disjoint addition under the prescribed nested Gaussian laws. The [research guide](preprints/gaussian-flags/) distinguishes written results, finite checks and Lean proofs.
+
 ## 17 December 2026 · Resonance in benzene and fused rings
 
 [What is real about resonance?](preprints/resonance/2026-12-17/) gives the full coefficient ambiguity for six oriented singlet products on benzene and a criterion for identifying signed ring-edge expansions. The package includes the illustrated note and 30 checked Lean modules with their local dependencies.

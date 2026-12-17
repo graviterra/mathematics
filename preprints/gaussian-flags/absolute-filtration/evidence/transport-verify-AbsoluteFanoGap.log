@@ -1,0 +1,12 @@
+MemoryMax=4294967296 MemorySwapMax=0
+bounded Lean build: exact topological plan contains 3 modules
+bounded Lean build: dependency selection contains 1 modules
+bounded Lean build: [1/3] TetraStereo/Combinatorics/AbsoluteFanoGap.lean
+ℹ [1530/1530] Built TetraStereo.Combinatorics.AbsoluteFanoGap (2.2s)
+info: TetraStereo/Combinatorics/AbsoluteFanoGap.lean:120:0: 'Graviterra.Fano.force' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/AbsoluteFanoGap.lean:121:0: 'Graviterra.Fano.threshold' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/AbsoluteFanoGap.lean:122:0: 'Graviterra.Fano.at_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/AbsoluteFanoGap.lean:132:0: 'Graviterra.Fano.envelope' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (1530 jobs).
+bounded Lean build: completed [1/3] modules
+MemoryPeak=468000768 SwapPeak=0

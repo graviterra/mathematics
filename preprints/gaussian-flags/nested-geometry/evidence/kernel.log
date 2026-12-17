@@ -1,0 +1,24 @@
+bounded Lean build: exact topological plan contains 1 modules
+bounded Lean build: dependency selection contains 1 modules
+  TetraStereo.Combinatorics.NestedLayer
+MemoryMax=4294967296 MemorySwapMax=0
+bounded Lean build: exact topological plan contains 1 modules
+bounded Lean build: dependency selection contains 1 modules
+bounded Lean build: [1/1] TetraStereo/Combinatorics/NestedLayer.lean
+ℹ [1530/1530] Built TetraStereo.Combinatorics.NestedLayer (2.2s)
+info: TetraStereo/Combinatorics/NestedLayer.lean:116:0: 'Graviterra.Nested.fourError' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/NestedLayer.lean:117:0: 'Graviterra.Nested.firstLayer' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/NestedLayer.lean:118:0: 'Graviterra.Nested.averagedErrors' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/NestedLayer.lean:119:0: 'Graviterra.Nested.lineMean' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/NestedLayer.lean:120:0: 'Graviterra.Nested.weightedGap' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/NestedLayer.lean:121:0: 'Graviterra.Nested.quotientGap' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/NestedLayer.lean:122:0: 'Graviterra.Nested.totalDefect' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/NestedLayer.lean:123:0: 'Graviterra.Nested.chainMoment' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/NestedLayer.lean:124:0: 'Graviterra.Nested.transportTail' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/NestedLayer.lean:125:0: 'Graviterra.Nested.anchorBudget' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (1530 jobs).
+bounded Lean build: completed [1/1] modules
+MemoryPeak=462196736 SwapPeak=0
+MemoryMax=4294967296 MemorySwapMax=0
+replaying TetraStereo.Combinatorics.NestedLayer
+MemoryPeak=281038848 SwapPeak=0

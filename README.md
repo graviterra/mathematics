@@ -6,6 +6,14 @@
 
 [**Results by subject**](#theorems-and-proofs-by-subject) · [**Lean proofs by name**](formalizations/THEOREMS.md) · [All 20 guides](CONTENTS.md) · [Papers and data](preprints/) · [Reproduce a result](verification/)
 
+## What can two readings tell us about a third?
+
+Read two independent bits and their parity. Two systems of nested subspaces can agree at the median and give identical Gaussian laws for every pair at every threshold. Keep the top quarter of each reading and the three-way spreads differ by **45/1024**. Both systems preserve exact independence from an outside bit, even after matrix operations.
+
+In three bits, **six of the seven readings** admit the required nested Gaussian limits on compatible supports. Requiring all seven in a finite rational model with independent frame splittings and identical pair sums on each line forces every score to be constant. [The decisive layer](preprints/gaussian-flags/nested-geometry/LAYER.md) · [What survives in the limit](preprints/gaussian-flags/nested-geometry/)
+
+[**See how the two systems differ**](preprints/gaussian-flags/) · [Proof](preprints/gaussian-flags/absolute-independence/HISTORY.md) · [What covariance adds](preprints/gaussian-flags/absolute-independence/REDUCTION.md) · [Verification](verification/records/gaussian-flags.sha256)
+
 ## What is real about resonance?
 
 Two lists of spin pairings on benzene give the same state, amplitude for amplitude. The six pairings have exactly one independent relation. Restrict the pairs to ring edges and the ambiguity disappears. A separate proof shows why even the pattern of zero amplitudes identifies the active ring-edge pairings of benzo[a]coronene in this model.

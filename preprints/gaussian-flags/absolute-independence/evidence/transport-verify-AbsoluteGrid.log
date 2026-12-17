@@ -1,0 +1,13 @@
+MemoryMax=4294967296 MemorySwapMax=0
+bounded Lean build: exact topological plan contains 3 modules
+bounded Lean build: dependency selection contains 1 modules
+bounded Lean build: [1/3] TetraStereo/Combinatorics/AbsoluteGrid.lean
+ℹ [950/950] Built TetraStereo.Combinatorics.AbsoluteGrid (1.5s)
+info: TetraStereo/Combinatorics/AbsoluteGrid.lean:95:0: 'Graviterra.Grid.increasing' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/AbsoluteGrid.lean:96:0: 'Graviterra.Grid.grid' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/AbsoluteGrid.lean:97:0: 'Graviterra.Grid.no_slack' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/AbsoluteGrid.lean:98:0: 'Graviterra.Grid.common_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/AbsoluteGrid.lean:99:0: 'Graviterra.Grid.constant_shift' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (950 jobs).
+bounded Lean build: completed [1/3] modules
+MemoryPeak=406970368 SwapPeak=0

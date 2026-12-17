@@ -1,0 +1,14 @@
+MemoryMax=4294967296 MemorySwapMax=0
+bounded Lean build: exact topological plan contains 2 modules
+bounded Lean build: dependency selection contains 1 modules
+bounded Lean build: [1/2] TetraStereo/Combinatorics/AbsoluteHistory.lean
+ℹ [856/856] Built TetraStereo.Combinatorics.AbsoluteHistory (1.9s)
+info: TetraStereo/Combinatorics/AbsoluteHistory.lean:121:0: 'Graviterra.History.weights' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/AbsoluteHistory.lean:122:0: 'Graviterra.History.halves' depends on axioms: [propext]
+info: TetraStereo/Combinatorics/AbsoluteHistory.lean:123:0: 'Graviterra.History.histories' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/AbsoluteHistory.lean:124:0: 'Graviterra.History.residual' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/AbsoluteHistory.lean:125:0: 'Graviterra.History.envelope' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/AbsoluteHistory.lean:126:0: 'Graviterra.History.optimize' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (856 jobs).
+bounded Lean build: completed [1/2] modules
+MemoryPeak=487747584 SwapPeak=0

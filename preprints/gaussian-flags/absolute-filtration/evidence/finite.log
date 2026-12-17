@@ -1,0 +1,13 @@
+layout 3752 ambient index -> fibre count {2: 14}
+layout 3754 ambient index -> fibre count {1: 8, 4: 6}
+layout 3756 ambient index -> fibre count {2: 14}
+layout 3757 ambient index -> fibre count {1: 8, 4: 6}
+layout 3758 ambient index -> fibre count {2: 14}
+layout 3760 ambient index -> fibre count {1: 8, 4: 6}
+layout 3766 ambient index -> fibre count {2: 14}
+layout 3768 ambient index -> fibre count {1: 8, 4: 6}
+15 partitions, 60 refining pairs, 24 relabellings, exact covariance coefficients
+characteristics 0, 2, 3, 5, 7, 101: tensor event 1/6, pair rank 2 vs triple rank 3, normalized 3/4 -> 19/24
+Fano plane: all 7 lines and 168 ordered bases meet the incidence tests
+exterior characteristic 0 spread gain 1/28 outside excess 1/112
+exterior characteristic 2 spread gain 0 outside excess 0

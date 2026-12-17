@@ -2,6 +2,12 @@
 
 [Table of 91 Stereolib entries](library.csv) · [Evidence and citations](../CITATION.md)
 
+## Gaussian filtrations and independence · 17 December 2026
+
+[**What can two readings tell us about a third?**](gaussian-flags/) · [Two-bit flags](gaussian-flags/absolute-filtration/) · [Independent readings and the geometry of their sums](gaussian-flags/absolute-independence/) · [Archive checksums](../verification/records/gaussian-flags.sha256)
+
+Two constructions agree on every pair of positive readings and differ on triples. A separate theorem identifies the exact covariance condition for adding disjoint experiments once the nested Gaussian laws hold. [Six readings and the seventh](gaussian-flags/nested-geometry/) tests when those laws can hold.
+
 ## Resonance in benzene and fused rings · 17 December 2026
 
 [**What is real about resonance?**](resonance/2026-12-17/resonance.pdf) · [Read the argument](resonance/2026-12-17/) · [Download ZIP](resonance/2026-12-17/reproduction.zip)

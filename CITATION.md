@@ -36,6 +36,10 @@ For an individual paper, use the title and attribution printed in that paper. Re
 
 For [Family 020](families/020/), give the numbered note and section, the repository revision and the specific evidence file when applicable. The [arithmetic notebook](preprints/arithmetic/) has its own [file digests](preprints/arithmetic/notes/SHA256SUMS). Cite the original authors identified in each note for the mathematical methods it uses.
 
+### Gaussian filtrations
+
+Cite Graviterra (2026, December 17), [*What can two readings tell us about a third?*](preprints/gaussian-flags/), research with ChatGPT Astra. Identify the specific note, revision, and any [archive checksum](verification/records/gaussian-flags.sha256) used. Credit [Ulam.ai, §§4–5](https://www.ulam.ai/archive/shtukas-over-spec-z.pdf#page=11) and the [released Lean framework](https://github.com/AndrewVSutherland/alpoge-anon-claude/tree/91ea0fd91b5fa65ae27c3b5a743ea0b3a856fb14/projects/13-abc-number-fields) for the underlying definitions.
+
 ### Zakharov’s stabilization conjecture in dimension five
 
 For the upper bound of 124, cite Graviterra (2026, December 16), [*Why 125 vertices are impossible in dimension five*](preprints/zakharov/two-2026-12-16/), research with ChatGPT Astra. Include the revision, [`Zakharov.Lattice.interval_124`](preprints/zakharov/two-2026-12-16/lean/TetraStereo/Combinatorics/TwoBound.lean#L80) and [archive checksum](verification/records/zakharov-two.sha256). Credit [Wu and Peng, §4](https://doi.org/10.5281/zenodo.25068162) for the numerical upper bound and Edel for the lower bound.

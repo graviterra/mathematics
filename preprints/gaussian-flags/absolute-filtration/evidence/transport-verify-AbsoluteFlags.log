@@ -1,0 +1,11 @@
+MemoryMax=4294967296 MemorySwapMax=0
+bounded Lean build: exact topological plan contains 2 modules
+bounded Lean build: dependency selection contains 1 modules
+bounded Lean build: [1/2] TetraStereo/Combinatorics/AbsoluteFlags.lean
+ℹ [1530/1530] Built TetraStereo.Combinatorics.AbsoluteFlags (3.4s)
+info: TetraStereo/Combinatorics/AbsoluteFlags.lean:124:0: 'Graviterra.Flag.two_flags' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/AbsoluteFlags.lean:125:0: 'Graviterra.Flag.entropy_table' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/AbsoluteFlags.lean:126:0: 'Graviterra.Flag.third_ray' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (1530 jobs).
+bounded Lean build: completed [1/2] modules
+MemoryPeak=494141440 SwapPeak=0
