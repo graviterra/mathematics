@@ -1,0 +1,12 @@
+125 normals, 1543 flat masks, 2548 covers
+Parity support 0 covers 125 maximum floor 51
+Parity support 2 covers 900 maximum floor 38
+Parity support 3 covers 900 maximum floor 40
+Parity support 4 covers 497 maximum floor 42
+Parity support 5 covers 126 maximum floor 42
+Modulus 5, target 0 (1, 1, 1, 1, 1) 53 sites, 13 disjoint triples
+Modulus 5, target 0 (1, 1, 1, 1, 2) 47 sites, 8 disjoint triples
+Modulus 5, target 0 (1, 1, 1, 2, 2) 49 sites, 9 disjoint triples
+Modulus 5, target 0 (1, 1, 2, 2, 2) 49 sites, 8 disjoint triples
+Modulus 5, target 0 (1, 2, 2, 2, 2) 47 sites, 8 disjoint triples
+Modulus 5, target 0 (2, 2, 2, 2, 2) 53 sites, 13 disjoint triples

@@ -1,0 +1,5 @@
+Modulus 3: all 13122 targets across the 54 representatives
+Modulus 5: all 168750 targets across the 54 representatives
+All 4096 colorings: 147456 direct tests including both exceptions and 10^100+1
+Largest number of summand groups in that sweep: 7
+Additional transverse and single-axis checks: 234240

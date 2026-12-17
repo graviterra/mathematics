@@ -1,0 +1,8 @@
+basis graph 66 alpha 24 histogram [((23, 31), 600), ((23, 32), 13955), ((23, 33), 14430), ((23, 34), 1710), ((23, 35), 720), ((24, 33), 750)]
+-- graph 63 alpha 24 histogram [((23, 31), 390), ((23, 32), 528), ((23, 34), 36), ((23, 35), 24), ((24, 32), 24)]
+admissible extra points at 24 [(0, 12), (1, 12)]
+++- graph 61 alpha 22 histogram [((22, 33), 442)]
++--- graph 60 alpha 22 histogram [((22, 33), 199)]
+++++ graph 60 alpha 22 histogram [((22, 33), 199)]
+----- graph 60 alpha 20 histogram [((20, 30), 360)]
++++-- graph 60 alpha 20 histogram [((20, 30), 36)]

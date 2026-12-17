@@ -60,6 +60,10 @@ The measurements pool starts and steps and allow a global color exchange. **Whic
 
 [Read the two cases](preprints/zakharov/endpoint-2026-12-16/) · [Lean statement](preprints/zakharov/endpoint-2026-12-16/lean/TetraStereo/Combinatorics/EndpointResult.lean#L37) · [Verify the bounds](preprints/zakharov/endpoint-2026-12-16/REPLAY.md)
 
+**[Can 121 vertices fit?](preprints/zakharov/reflections-2026-12-16/reflections/)** When you reduce five integer coordinates modulo three, only 243 positions remain. A nonvertex lattice point belonging to just one maximal marked face rules out a reflected copy of the positions occupied outside that face. [Lean verifies the count](preprints/zakharov/reflections-2026-12-16/lean/TetraStereo/Combinatorics/TernaryJoint.lean#L50) for any finite collection of such points on the same face, even when their reflected copies overlap.
+
+The written argument finds a specific requirement for 121 vertices. Two maximal marked faces would have to share at least four nonvertex lattice points that lie on no other such face and span at least a plane. The proof also excludes [one tetrahedral arrangement](preprints/zakharov/reflections-2026-12-16/reflections/TETRA.md). The proposed upper bounds of [121 in dimension five](preprints/zakharov/reflections-2026-12-16/proof/BOUND121.md) and [31 in dimension four](preprints/zakharov/reflections-2026-12-16/frontier/THIRTYONE.md) still require geometric arguments outside Lean. [Research guide](preprints/zakharov/reflections-2026-12-16/) · [Verification](preprints/zakharov/reflections-2026-12-16/REPLAY.md) · [Reproduction package](preprints/zakharov/reflections-2026-12-16/reproduction.zip)
+
 [**What does a repeated residue tell us?**](preprints/zakharov/endpoint-2026-12-16/congruences/) Under two bounds on lattice points, a pair of same-parity vertices must share at least three maximal supports if each repeats somewhere modulo three. A six-vertex simplex attains three. The assumptions remain to be justified at 123 vertices.
 
 The cutoff proof allows the points to move. A test that succeeds separately on each list of labels can be replaced by one that works globally, under [precise conditions on the field and coordinates](preprints/zakharov/threshold-2026-12-16/#why-local-information-suffices).
@@ -96,7 +100,7 @@ For every prime *p* above [the explicit cutoff T(106)](preprints/zakharov/thresh
 
 > <i>w</i>(𝔽<sub><i>p</i></sub><sup>5</sup>) = <i>L</i>(5)
 
-The left side is the largest possible set size. The right side is the largest vertex count of a hollow rational polytope in dimension at most five. Edel’s construction achieves 42. The [Lean upper bound](preprints/zakharov/two-2026-12-16/lean/TetraStereo/Combinatorics/TwoBound.lean#L73) matches the written result in [Wu and Peng, §4](https://doi.org/10.5281/zenodo.25068162). The [kernel replay](preprints/zakharov/two-2026-12-16/REPLAY.md) covers 424 project modules. Whether 43 vertices fit remains open.
+The left side is the largest possible set size. The right side is the largest vertex count of a hollow rational polytope in dimension at most five. Edel’s construction achieves 42. The [Lean upper bound of 123](preprints/zakharov/endpoint-2026-12-16/lean/TetraStereo/Combinatorics/EndpointResult.lean#L37) improves the earlier [bound of 124](preprints/zakharov/two-2026-12-16/lean/TetraStereo/Combinatorics/TwoBound.lean#L73) from the approach of [Wu and Peng, §4](https://doi.org/10.5281/zenodo.25068162). Whether 43 vertices fit remains open.
 
 [Proof guide](preprints/zakharov/2026-12-15/zakharov/) · [Eight named results](formalizations/THEOREMS.md#zakharovs-conjecture-in-dimension-five) · [Verification](preprints/zakharov/2026-12-15/REPLAY.md) · [Cite the proof](CITATION.md#zakharovs-stabilization-conjecture-in-dimension-five)
 

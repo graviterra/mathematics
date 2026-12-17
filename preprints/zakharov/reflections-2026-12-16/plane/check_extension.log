@@ -1,0 +1,5 @@
+Pure transverse parity rank 0,1,2: 3 18 33
+p=5: every one of 54 templates covers all 3125 targets in p-1 choices
+p=7: every one of 54 templates covers all 16807 targets in p-1 choices
+p=11: every one of 54 templates covers all 161051 targets in p-1 choices
+p=13: every one of 54 templates covers all 371293 targets in p-1 choices

@@ -1,0 +1,14 @@
+Odd parity layer triples 46414188 requiring the sum check 0
+(0, 0, 0, 1) layer triples 0 requiring the sum check 0
+(0, 0, 1, 1) fourfold cover, capacity 81
+(0, 1, 1, 1) layer triples 299746575 requiring the sum check 0
+(0, 1, 1, 2) layer triples 0 requiring the sum check 0
+(1, 1, 1, 1) layer triples 538553904 requiring the sum check 0
+(1, 1, 1, 2) layer triples 6199247 requiring the sum check 0
+(1, 1, 1, 3) layer triples 0 requiring the sum check 0
+(1, 1, 2, 2) layer triples 133240952 requiring the sum check 4
+(1, 1, 2, 3) layer triples 38864 requiring the sum check 0
+(1, 1, 2, 4) layer triples 0 requiring the sum check 0
+(1, 2, 2, 3) layer triples 2879082 requiring the sum check 0
+(1, 2, 3, 4) layer triples 22518 requiring the sum check 0
+980681142 tested, 4 failed the final sum check, none remaining

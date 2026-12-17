@@ -1,0 +1,13 @@
+central fours per kernel [(0, 58), (6, 2), (8, 9), (20, 6)]
+minimum expansion for b = 1 through 11 [5, 6, 6, 8, 9, 9, 9, 9, 9, 9, 9]
+N unsplit largest_minor split
+103 72 9 63
+104 73 4 69
+105 74 3 71
+106 75 3 72
+107 76 1 75
+108 77 0 -
+109 78 0 -
+110 79 0 -
+111 80 0 -
+112 81 0 -

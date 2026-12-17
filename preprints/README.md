@@ -74,6 +74,10 @@ Start with the [twenty family guides](../CONTENTS.md) for a short argument and i
 
 ## Zakharov’s Conjecture 1.6 in dimension five
 
+[Counting vertices in dimensions four and five](zakharov/reflections-2026-12-16/) · [Proposed reduction at 121](zakharov/reflections-2026-12-16/reflections/) · [Lean reflection theorem](zakharov/reflections-2026-12-16/lean/TetraStereo/Combinatorics/TernaryJoint.lean#L50) · [Replay](zakharov/reflections-2026-12-16/REPLAY.md) · [Complete archive](zakharov/reflections-2026-12-16/reproduction.zip)
+
+The [kernel-checked interval](zakharov/endpoint-2026-12-16/) remains 42 ≤ *L*(5) ≤ 123. The proposed upper bounds of 121 in dimension five and 31 in dimension four rely on written geometry and finite calculations.
+
 [An explicit prime cutoff](zakharov/threshold-2026-12-16/) · [Proof guide](zakharov/threshold-2026-12-16/PROOF.md) · [Replay](zakharov/threshold-2026-12-16/REPLAY.md) · [Complete archive](zakharov/threshold-2026-12-16/reproduction.zip)
 
 For every prime *p* > T(106), the two maxima agree. The key step proves that local success can be realized globally on the same number of labels under the stated entry bound. At *p* > T(630) the replacement works with unrestricted coordinates in every finite extension.

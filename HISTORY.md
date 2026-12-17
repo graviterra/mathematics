@@ -1,5 +1,9 @@
 # Edition history
 
+## 16 December 2026 · Combining lattice reflections
+
+[Counting vertices in dimensions four and five](preprints/zakharov/reflections-2026-12-16/) brings together 52 Lean modules on ternary counting, finite calculations and written geometric arguments. The [reflection theorem](preprints/zakharov/reflections-2026-12-16/lean/TetraStereo/Combinatorics/TernaryJoint.lean#L50) accounts for overlapping forbidden positions. The [proposed reduction at 121](preprints/zakharov/reflections-2026-12-16/reflections/) isolates a family of sites shared by two faces. The exact value of *L*(5) remains open.
+
 ## 16 December 2026 · How residue collisions constrain supports
 
 [Moving the midpoint](preprints/zakharov/endpoint-2026-12-16/congruences/) gives two sharp bounds under explicit private and shared point hypotheses. The [kernel replay](preprints/zakharov/endpoint-2026-12-16/congruences/REPLAY.md) covers five additional modules. The interval for *L*(5) is unchanged.

@@ -1,0 +1,9 @@
+Three-dimensional counts [(0, 1), (1, 27), (2, 351), (3, 2876), (4, 15922), (5, 52180), (6, 92374), (7, 79164), (8, 26188), (9, 186)]
+125 halfspaces
+2988 covers
+1199 forced three-flat checks
+6273 high layers before symmetry
+69 layer splits
+241 point splits
+Largest cost 4699914065/100000001 at [1, 1, 1, 1, 1]
+Integer bound 46

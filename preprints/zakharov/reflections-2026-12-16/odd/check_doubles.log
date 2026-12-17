@@ -1,0 +1,45 @@
+axis doubled 0 maximum doubled edges 8
+axis doubled 1 maximum doubled edges 6
+12-double boundary example passes both necessary tests
+axis profile 0000 cumulative 4813962
+axis profile 0001 cumulative 9008144
+axis profile 0002 cumulative 11906264
+axis profile 0011 cumulative 15354294
+axis profile 0012 cumulative 17586152
+axis profile 0022 cumulative 19058812
+axis profile 0111 cumulative 21858589
+axis profile 0112 cumulative 23618712
+axis profile 0122 cumulative 24741713
+axis profile 0222 cumulative 25456255
+axis profile 1111 cumulative 27546151
+axis profile 1112 cumulative 28802870
+axis profile 1122 cumulative 29545606
+axis profile 1222 cumulative 29960049
+axis profile 2222 cumulative 30164489
+doubles 20 survivors 0 first ceiling 40
+  histogram [4]
+  witness doubles fcc9381c93 survivors 0000000000
+doubles 19 survivors 2 first ceiling 40
+  histogram [4, 56, 4]
+  witness doubles f4c9381c93 survivors 0800010000
+doubles 18 survivors 4 first ceiling 40
+  histogram [1260, 60, 380, 56, 12]
+  witness doubles f0c9381c93 survivors 0c00018000
+doubles 17 survivors 6 first ceiling 40
+  histogram [20692, 13300, 3528, 1838, 618, 200, 28]
+  witness doubles d0c9381c93 survivors 2c0001c000
+doubles 16 survivors 10 first ceiling 42
+  histogram [114743, 132670, 110910, 62049, 23752, 7446, 2929, 550, 179, 6, 4]
+  witness doubles d45682454a survivors 28882c0a20
+doubles 15 survivors 12 first ceiling 42
+  histogram [65313, 285548, 563415, 587845, 460523, 269518, 124006, 50997, 17423, 5628, 1126, 226, 58]
+  witness doubles d0c8381893 survivors 2c01c1c448
+doubles 14 survivors 16 first ceiling 44
+  histogram [59400, 244098, 657878, 1063739, 1391337, 1417518, 1327767, 943263, 580227, 279470, 119791, 43874, 13703, 3962, 744, 245, 40]
+  witness doubles 50cac00cac survivors 0f34311343
+doubles 13 survivors 21 first ceiling 47
+  histogram [34128, 151489, 437179, 954986, 1543296, 2114696, 2531764, 2695448, 2641412, 2195199, 1698353, 1076738, 592489, 257632, 110254, 36554, 12559, 3316, 768, 188, 75, 6]
+  witness doubles 4058588585 survivors 2fa5a55a5a
+doubles 14 link tests 885 survivors 0
+doubles 13 link tests 170698 survivors 0
+No 43-label lift with at least 13 doubled sites

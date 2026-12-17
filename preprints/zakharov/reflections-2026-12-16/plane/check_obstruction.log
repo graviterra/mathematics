@@ -1,0 +1,10 @@
+Colors, numerator, denominator: (1, 1, 2, 2, 3, 3) (4, -5, 7, 8, -13) 3
+Positive denominator and scaled common average: 25 (4, 1, 1, 2, -1)
+Point, positive count, signed coefficient: (0, 0, -1, -1, 1) 3 -1
+Point, positive count, signed coefficient: (0, 2, -1, -1, 1) 2 2
+Point, positive count, signed coefficient: (0, 2, -1, 1, 1) 3 -1
+Point, positive count, signed coefficient: (2, 0, -1, 1, 1) 1 1
+Point, positive count, signed coefficient: (2, 0, 1, 1, -1) 14 -2
+Point, positive count, signed coefficient: (2, 0, 1, 1, 1) 1 1
+Verified 24576 exact obstructions across all 4096 colorings
+Maximum number of old points in the sweep: 7

@@ -1,0 +1,20 @@
+Recovered 14 independent ratios from 736 directions
+Shift test: 75993 displacements over 25 primes
+p 3 gaps 15 assignments 1 all targets first covered at 2
+p 3 gaps 7 assignments 1 all targets first covered at 2
+p 5 gaps 15 assignments 32768 all targets first covered at 4
+p 5 gaps 7 assignments 128 all targets first covered at 4
+p 7 gaps 15 assignments 2 all targets first covered at 6
+p 7 gaps 7 assignments 2 all targets first covered at 6
+p 9 gaps 15 assignments 2 all targets first covered at 8
+p 9 gaps 7 assignments 2 all targets first covered at 8
+p 11 gaps 15 assignments 2 all targets first covered at 10
+p 11 gaps 7 assignments 2 all targets first covered at 10
+p 13 gaps 15 assignments 2 all targets first covered at 12
+p 13 gaps 7 assignments 2 all targets first covered at 12
+p 15 gaps 15 assignments 2 all targets first covered at 14
+p 15 gaps 7 assignments 2 all targets first covered at 14
+p 17 gaps 15 assignments 2 all targets first covered at 16
+p 17 gaps 7 assignments 2 all targets first covered at 16
+p 19 gaps 15 assignments 2 all targets first covered at 18
+p 19 gaps 7 assignments 2 all targets first covered at 18

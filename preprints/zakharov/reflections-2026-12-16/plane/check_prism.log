@@ -1,0 +1,11 @@
+p=3: 1 unordered triples, p-2 holes 18..18, p-1 holes 0
+p=3: signed counts passed for 1 ordered triples
+p=5: 4 unordered triples, p-2 holes 36..38, p-1 holes 0
+p=5: signed counts passed for 8 ordered triples
+p=7: 10 unordered triples, p-2 holes 38..50, p-1 holes 0
+p=7: signed counts passed for 27 ordered triples
+p=11: 35 unordered triples, p-2 holes 48..74, p-1 holes 0
+p=11: signed counts passed for 125 ordered triples
+p=13: 56 unordered triples, p-2 holes 54..86, p-1 holes 0
+p=17: 120 unordered triples, p-2 holes 66..110, p-1 holes 0
+p=19: 165 unordered triples, p-2 holes 72..122, p-1 holes 0

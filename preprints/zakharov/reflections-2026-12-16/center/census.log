@@ -1,0 +1,55 @@
+Three-dimensional counts [(0, 1), (1, 27), (2, 351), (3, 2876), (4, 15922), (5, 52180), (6, 92374), (7, 79164), (8, 26188), (9, 186)]
+0001 0 layer triples, 0 joined, 0 final
+0011 25034030400 layer triples, 0 joined, 0 final
+0111 48262328748 layer triples, 368108 joined, 0 final
+0112 1743384 layer triples, 13 joined, 13 final
+1111 44505649652 layer triples, 196 joined, 22 final
+1112 169211241 layer triples, 12 joined, 12 final
+1113 2232 layer triples, 3 joined, 3 final
+1122 1497437159 layer triples, 400 joined, 7 final
+1123 8890324 layer triples, 3 joined, 3 final
+1124 744 layer triples, 1 joined, 1 final
+1223 112817392 layer triples, 2 joined, 2 final
+1234 9526897 layer triples, 1 joined, 1 final
+parity 3 target 0 153650592 layer triples, 24 joined, 0 final
+parity 3 target 1 8084482152 layer triples, 332 joined, 332 final
+parity 4 target 0 2520054420 layer triples, 0 joined, 0 final
+parity 4 target 1 678969108 layer triples, 416 joined, 416 final
+mod 3 target 0 5508 layer triples, 0 joined, 0 final
+mod 3 target 1 5508 layer triples, 0 joined, 0 final
+Size 19 3536 sets in 24 orbits
+Size 20 68 sets in 3 orbits
+No size 21 extension
+{
+  "19": [
+    "0x4021b552ab6100",
+    "0x4042b4cccb5080",
+    "0x441230d8085aaa",
+    "0x8021d5a16ae100",
+    "0x8022b992675100",
+    "0x8042d552aad080",
+    "0x8104e1b361c820",
+    "0x40024ed806dc900",
+    "0x4020aaa2d155410",
+    "0x840024572041c9b0",
+    "0x84016015506c9c10",
+    "0x28aaa0820aaa2a000",
+    "0x2d40548254056a000",
+    "0x50542a82a85415000",
+    "0x88aaa0820aaa2a000",
+    "0x8c511428511462800",
+    "0xa8a2a0800aaaaa000",
+    "0xa8a2a0820aaa2a000",
+    "0xa940548254056a000",
+    "0xad00548254056a000",
+    "0xad40508055056a000",
+    "0xad410428150002b50",
+    "0x550428a00a28415410",
+    "0x2142085145142085082"
+  ],
+  "20": [
+    "0xa8aaa0820aaa2a000",
+    "0xad40548254056a000",
+    "0x10550428a00a28415410"
+  ]
+}

@@ -1,0 +1,5 @@
+import TetraStereo.Combinatorics.GeoTenNinesA
+import TetraStereo.Combinatorics.GeoTenNinesB
+import TetraStereo.Combinatorics.GeoTenNinesC
+import TetraStereo.Combinatorics.GeoTenNinesD
+import TetraStereo.Combinatorics.GeoTenNinesE

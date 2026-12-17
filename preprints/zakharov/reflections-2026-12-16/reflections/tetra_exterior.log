@@ -1,0 +1,11 @@
+conflicts 0 minimum doubled saving 40
+conflicts 1 minimum doubled saving 34
+conflicts 2 minimum doubled saving 28
+conflicts 3 minimum doubled saving 20
+conflicts 4 minimum doubled saving 14
+conflicts 5 minimum doubled saving 4
+conflicts 6 minimum doubled saving 8
+m 6 starting U 105 outside both [48, 45, 44, 43, 42, 41, 40, 40]
+m 7 starting U 107 outside both [46, 45, 44, 43, 43, 41]
+m 8 starting U 109 outside both [47, 47, 46, 45]
+m 9 starting U 111 outside both [49, 49]

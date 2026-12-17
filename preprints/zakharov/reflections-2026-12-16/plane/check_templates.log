@@ -1,0 +1,60 @@
+288 symmetry actions, 39 corner-compatible slopes up to sign
+Order +x,-x,+y,-y,+z,-z. Rows exclude constants and identify opposite slopes.
+Template  Orbit  Rows  Distinguished labels
+DDDDDD        1     6    42
+DDDDD1       18     3    14
+DDDD11        9     3    14
+DDDD12       18     3    14
+DDD1D1       36     3    14
+DDD1D2       72     3    14
+DDD111       36     3    14
+DDD112      144     3    14
+DDD122       72     3    14
+DDD123       72     3    14
+DD1111        9     3    14
+DD1112       72     3    14
+DD1122       18     3    14
+DD1123       36     3    14
+DD1212       36     3    14
+DD1213       72     3    14
+D1D1D1       24     3    14
+D1D1D2      144     3    14
+D1D111       36     3    14
+D1D112      144     3    14
+D1D122       72     3    14
+D1D123       72     3    14
+D1D2D3       48     3    14
+D1D211      144     3    14
+D1D212      144     3    14
+D1D213      288     3    14
+D1D233       72     3    14
+D11111       18     3    14
+D11112      144     3    14
+D11122       72     3    14
+D11123       72     3    14
+D11212      144     3    14
+D11213      144     3    14
+D11222      144     3    14
+D11223      288     3    14
+D11233      144     3    14
+D12222       36     4    28
+D12223      144     4    28
+D12233       36     4    28
+D12323       72     4    28
+111111        3     5    42
+111112       36     3    14
+111122       18     3    14
+111123       18     3    14
+111212       72     3    14
+111213       72     3    14
+111222       36     3    14
+111223      144     3    14
+111233       72     3    14
+112233        6     3    14
+112323       36     3    14
+121212       24     3    14
+121213      144     3    14
+121323       48     3    14
+Colorings: 4096 total, 4 injective, 288 give 28 classes, 3804 give 14 classes
+Orbits: 54 total, 2 injective, 4 give 28 classes, 48 give 14 classes
+Only the three spatial slope directions have level counts (15, 12, 15).

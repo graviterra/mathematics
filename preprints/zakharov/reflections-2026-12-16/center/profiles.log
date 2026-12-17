@@ -1,0 +1,15 @@
+19 sites, 24 signed orbits, 8 affine classes
+Orbits (1, 2, 4, 5, 7, 8, 9, 14, 15, 16, 19) histogram multiplicities [((1, 9, 9), 1), ((5, 8, 6), 5), ((6, 7, 6), 2)]
+Orbits (3,) histogram multiplicities [((1, 9, 9), 1), ((2, 8, 9), 2), ((6, 6, 7), 1)]
+Orbits (6, 24) histogram multiplicities [((1, 9, 9), 1), ((5, 8, 6), 3), ((6, 7, 6), 1)]
+Orbits (10, 11) histogram multiplicities [((2, 8, 9), 3), ((6, 6, 7), 2)]
+Orbits (12, 13, 18, 20) histogram multiplicities [((5, 8, 6), 3), ((6, 7, 6), 4)]
+Orbits (17, 21) histogram multiplicities [((5, 7, 7), 2), ((5, 8, 6), 1), ((6, 7, 6), 2)]
+Orbits (22,) histogram multiplicities [((2, 8, 9), 1), ((5, 8, 6), 1), ((6, 7, 6), 2)]
+Orbits (23,) histogram multiplicities [((5, 8, 6), 2), ((6, 7, 6), 2)]
+Primitive profiles [('00011', 0), ('00111', 0), ('01111', 0), ('01112', 1), ('11111', 1), ('11112', 1), ('11122', 1)]
+20 sites, 3 signed orbits, 2 affine classes
+Orbits (1, 2) histogram multiplicities [((6, 8, 6), 7)]
+Orbits (3,) histogram multiplicities [((6, 8, 6), 4)]
+Primitive profiles [('00011', 0), ('00111', 0), ('01111', 0)]
+Shear (x,y,z,t) -> (x,y,z-y,t) sends orbit 1 representative to 2

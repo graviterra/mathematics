@@ -1,0 +1,6 @@
+Inside projected pairs screened {(3, 8): 21882, (4, 7): 19602, (5, 6): 7398, (6, 5): 1395}
+One overrun, projected pairs screened {(3, 8): 5694, (4, 7): 1232, (5, 6): 1159, (6, 5): 430, (7, 4): 50}
+Both overruns, grid size 78 trials including repeats {'rectangles': 46, 'levels': 43364, 'pairwise': 32402, 'flats': 108}
+Projected two, nine, nine. Symmetric copies 6
+Exceptional two, nine, nine. Hidden apex trials 2
+All candidates excluded

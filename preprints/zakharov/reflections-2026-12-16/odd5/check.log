@@ -1,0 +1,30 @@
+Rank 1 required prime powers [2]
+Rank 2 required prime powers [2, 3, 4]
+Rank 3 required prime powers [2, 3, 4, 5, 7, 8, 9, 16]
+Rank 4 required prime powers [3, 4, 5, 7, 8, 9, 16, 32]
+Character denominator 32 total masks 538
+Character denominator 9 total masks 2058
+Character denominator 5 total masks 2626
+Character denominator 7 total masks 4322
+Maximal local masks 4795
+Masks before residual symmetry 1155367
+Surviving orbits with at least seven corners 347250
+Candidate rows over all local corner masks 1030378
+Opposite pairs 76726887, passing initial screen 66314195, surviving 12248, configurations 110759
+At most six corners: 6878 rows needing 349609 subset tests
+Edel survives with all 42 labels
+Corners 7 checked 1325
+Corners 8 checked 3755
+Corners 9 checked 8828
+Corners 10 checked 19362
+Corners 11 checked 36020
+Corners 12 checked 57712
+Corners 13 checked 72896
+Corners 14 checked 71698
+Corners 15 checked 48518
+Corners 16 checked 20970
+Corners 17 checked 5231
+Corners 18 checked 843
+Corners 19 checked 83
+Corners 20 checked 9
+No unit subset of 43 labels among the 122 odd ternary points

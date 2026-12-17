@@ -1,0 +1,12 @@
+Local option counts: [600, 600, 600, 600]
+Compatible option tuples: 121592
+Old ends | q + one = two | q + two = three
+       5 |         24936 |             576
+       6 |         16746 |              76
+       7 |          9516 |               0
+       8 |          4122 |               0
+       9 |          1476 |               0
+      10 |           612 |               0
+      11 |            72 |               0
+      12 |            84 |               0
+All tuples with at least five old ends have a certificate: 58216

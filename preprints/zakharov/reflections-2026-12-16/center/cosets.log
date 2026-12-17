@@ -1,0 +1,17 @@
+4 2 (0, 1, 1, 1, 1) 60 20 disjoint midpoint triples
+4 2 (1, 1, 1, 1, 1) 60 18 disjoint midpoint triples
+4 2 (1, 1, 1, 1, 2) 62 two outside slices, each capped at 11
+Modulus 4 target 2 profiles 3 over 42 3
+5 1 (1, 1, 1, 1, 1) 50 9 disjoint midpoint triples
+5 1 (1, 1, 1, 1, 2) 48 10 disjoint midpoint triples
+5 1 (1, 1, 1, 2, 2) 49 9 disjoint midpoint triples
+5 1 (1, 1, 2, 2, 2) 48 9 disjoint midpoint triples
+5 1 (1, 2, 2, 2, 2) 50 9 disjoint midpoint triples
+5 1 (2, 2, 2, 2, 2) 45 12 disjoint midpoint triples
+Modulus 5 target 1 profiles 6 over 42 6
+Modulus 8 target 4 profiles 21 over 42 0
+8 0 (0, 1, 1, 1, 1) 57 linear rank < 5
+8 0 (0, 3, 3, 3, 3) 57 linear rank < 5
+8 0 (1, 1, 1, 1, 1) 51 linear rank < 5
+8 0 (3, 3, 3, 3, 3) 51 linear rank < 5
+Modulus 8 target 0 profiles 21 over 42 4

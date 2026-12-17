@@ -1,0 +1,6 @@
+p=3: 6 input classes, nonfull states [6, 1], max holes 1
+p=5: 260 input classes, nonfull states [260, 30699, 2490, 1], max holes 1
+p=3: all 40 split direction multisets passed
+p=5: all 1666 split direction multisets passed
+p=7: all 71184 split direction multisets passed
+Sharpness examples passed for 11 primes

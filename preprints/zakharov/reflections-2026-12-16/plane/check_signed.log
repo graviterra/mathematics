@@ -1,0 +1,10 @@
+One case is one height orbit and one ordered positive split of p-1.
+p=5, 2 orbits: 6 cases, 2 complete, 4 exceptional (2 with one hole, 2 with two)
+p=7, 4 orbits: 20 cases, 11 complete, 9 exceptional (6 with one hole, 3 with two)
+p=11, 7 orbits: 63 cases, 46 complete, 17 exceptional (12 with one hole, 5 with two)
+p=13, 10 orbits: 110 cases, 86 complete, 24 exceptional (18 with one hole, 6 with two)
+p=17, 15 orbits: 225 cases, 189 complete, 36 exceptional (28 with one hole, 8 with two)
+p=19, 19 orbits: 323 cases, 278 complete, 45 exceptional (36 with one hole, 9 with two)
+Orbit total: 747 cases, 612 complete, 135 exceptional (102 with one hole, 33 with two)
+Including all ordered nonzero height triples by symmetry: 189864 cases, 160320 complete, 29544 exceptional (24288 with one hole, 5256 with two)
+Every computed missing set matched the predicted points exactly.

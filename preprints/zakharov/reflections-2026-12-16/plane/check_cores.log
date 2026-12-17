@@ -1,0 +1,4 @@
+22-point cores tested: 4096
+Ranks 0,1,2: 16 720 3360
+All six anchors determine their own triangle in every coloring.
+All rank-two cores have a strict lower transverse witness.
