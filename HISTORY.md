@@ -1,5 +1,9 @@
 # Edition history
 
+## 18 December 2026 · Reversible reconstruction
+
+The [revised manuscript](preprints/reversible-reconstruction/2026-12-18/) adds a pdfLaTeX edition and [a standalone proof of Theorem 1](https://github.com/graviterra/mathematics/tree/f506b0b5c69a2ce70b2ea6345bb8c83ef7c8000e). The [original manuscript and evidence](preprints/reversible-reconstruction/2026-12-16/) remain available. The [replay report](https://github.com/graviterra/mathematics/blob/f506b0b5c69a2ce70b2ea6345bb8c83ef7c8000e/VERIFICATION.md) covers the three sufficient bounds and the five-word specialization.
+
 ## 18 December 2026 · Seven readings and one compatibility equation
 
 [One octagon](preprints/gaussian-flags/one-octagon/) controls the 29 independent cycles under the stated local laws. A [finite rational model](preprints/gaussian-flags/four-directions/) with exact independence attains worst mean squared error 1/2. A [cube argument](preprints/gaussian-flags/one-octagon/SQUARES.md) proves sharpness for coordinate-invariant support rules. The unrestricted finite rational problem remains open.

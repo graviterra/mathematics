@@ -5,7 +5,7 @@
 | Subject | Start with |
 |---|---|
 | [Lattices and zero sums](#lattices-and-zero-sums) | [Prime cutoff](zakharov/threshold-2026-12-16/) · [Vertex bounds](zakharov/endpoint-2026-12-16/) · [Empty simplices](empty-simplices/2026-12-15/) |
-| [Reconstruction](#reconstruction) | [Reversible moves](reversible-reconstruction/2026-12-16/) · [Binary rings](ring-order/2026-12-16/) · [Prime periods](ring-witnesses/2026-12-16/) |
+| [Reconstruction](#reconstruction) | [Reversible moves](reversible-reconstruction/2026-12-18/) · [Binary rings](ring-order/2026-12-16/) · [Prime periods](ring-witnesses/2026-12-16/) |
 | [Probability](#probability) | [Gaussian filtrations](gaussian-flags/) · [Exact independence](gaussian-flags/rational-approximation/) |
 | [Spin and resonance](#spin-and-resonance) | [Pauli measurements](clar-readout/2026-12-18/) · [Spin symmetry](spin-return/2026-12-18-v2/) · [Benzene](resonance/2026-12-17/) |
 | [Ring geometry and motion](#ring-geometry-and-motion) | [Spatial lifts](four-marks/2026-12-16/) · [Four-cycle](ring-readings/2026-12-16/) · [Motion and measurement](#motion-and-measurement) |
@@ -86,7 +86,9 @@ For every odd prime <i>p</i>, all groups of at most <i>p</i> − 1 labels can pa
 
 ### Universal reconstruction of finite systems of reversible moves · 16 December 2026
 
-[**Read the 15-page manuscript**](reversible-reconstruction/2026-12-16/universal-reconstruction.pdf) · [Reconstruction theorem](reversible-reconstruction/2026-12-16/#2-the-reconstruction-theorem) · [Ring closure](reversible-reconstruction/2026-12-16/#9-application-to-finite-ring-constraints) · [Source ZIP](reversible-reconstruction/2026-12-16/reproduction.zip) · [Checksums](../verification/records/reversible-reconstruction.sha256)
+[**Revised 18 December**](reversible-reconstruction/2026-12-18/) · Michael Reale, Ph.D. · Graviterra · [Lean 4.37.1 proof](https://github.com/graviterra/mathematics/tree/f506b0b5c69a2ce70b2ea6345bb8c83ef7c8000e) · [Local replay](https://github.com/graviterra/mathematics/blob/f506b0b5c69a2ce70b2ea6345bb8c83ef7c8000e/VERIFICATION.md)
+
+[**Read the 15-page manuscript**](reversible-reconstruction/2026-12-18/reversible-reconstruction.pdf) · [Reconstruction theorem](reversible-reconstruction/2026-12-16/#2-the-reconstruction-theorem) · [Ring closure](reversible-reconstruction/2026-12-16/#9-application-to-finite-ring-constraints) · [TeX source](reversible-reconstruction/2026-12-18/reversible-reconstruction-hexagon.zip) · [Original archive](reversible-reconstruction/2026-12-16/reproduction.zip) · [Edition checksums](reversible-reconstruction/2026-12-18/SHA256SUMS)
 
 Two different systems can agree on every walk tested separately. Count how many starts return on all walks of a test together. Through 8,597 states, agreement on all tests of at most five walks forces a single relabeling of the states. [Proof map and executable example](reversible-reconstruction/2026-12-16/verification.md)
 

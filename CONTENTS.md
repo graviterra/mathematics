@@ -52,7 +52,7 @@ A family brings together arguments, examples and checks that address the same qu
 
 ### Reconstruction and ring geometry
 
-[**Can common return counts reconstruct every move?**](preprints/reversible-reconstruction/2026-12-16/universal-reconstruction.pdf) · A seven-state example connects permutation actions to labelled rings. [General theorem](preprints/reversible-reconstruction/2026-12-16/#2-the-reconstruction-theorem) · [Ring construction](preprints/reversible-reconstruction/2026-12-16/#91-reconstruction-using-rings-of-degree-at-most-three) · [Verification guide](preprints/reversible-reconstruction/2026-12-16/verification.md)
+[**Can common return counts reconstruct every move?**](preprints/reversible-reconstruction/2026-12-18/reversible-reconstruction.pdf) · A seven-state example connects permutation actions to labelled rings. [General theorem](preprints/reversible-reconstruction/2026-12-16/#2-the-reconstruction-theorem) · [Ring construction](preprints/reversible-reconstruction/2026-12-16/#91-reconstruction-using-rings-of-degree-at-most-three) · [Verification guide](preprints/reversible-reconstruction/2026-12-16/verification.md)
 
 [**What a ring measurement preserves**](preprints/ring-observations/2026-12-16/) · 15 studies on hidden orientations, motion, recurrence and the information lost in pooled counts.
 

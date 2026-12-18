@@ -20,7 +20,7 @@ How many points modulo a prime *p* can we choose if every zero sum of length *p*
 
 Two systems of reversible moves can agree on the number of returns for every individual walk. Count the starting states from which **all walks in a list return**. For *n* ≤ 8,597 states, the counts for every list of up to five walks, each shorter than 2*n*², determine the system up to a single relabelling.
 
-[Paper](preprints/reversible-reconstruction/2026-12-16/universal-reconstruction.pdf) · [Seven-state example](preprints/reversible-reconstruction/2026-12-16/#8-when-a-single-walk-suffices-and-when-it-fails) · [Lean theorem](preprints/reversible-reconstruction/2026-12-16/lean/TetraStereo/Combinatorics/UniversalMolPortDoubling.lean#L21) · [Verification](preprints/reversible-reconstruction/2026-12-16/verification.md)
+[Paper](preprints/reversible-reconstruction/2026-12-18/reversible-reconstruction.pdf) · [Seven-state example](preprints/reversible-reconstruction/2026-12-16/#8-when-a-single-walk-suffices-and-when-it-fails) · [Lean theorem](preprints/reversible-reconstruction/2026-12-16/lean/TetraStereo/Combinatorics/UniversalMolPortDoubling.lean#L21) · [Proof and replay](preprints/reversible-reconstruction/2026-12-18/#formal-verification)
 
 <a name="how-many-states-can-give-exactly-the-same-spin-readings"></a>
 

@@ -40,7 +40,9 @@ Start with the [original family index](#find-a-result) for studies 001–020. Th
 
 ## Universal reconstruction of finite systems of reversible moves
 
-[Manuscript](../preprints/reversible-reconstruction/2026-12-16/universal-reconstruction.pdf) · [Proof map](../preprints/reversible-reconstruction/2026-12-16/) · [Verification and scope](../preprints/reversible-reconstruction/2026-12-16/verification.md) · [Download](../preprints/reversible-reconstruction/2026-12-16/reproduction.zip)
+[Manuscript](../preprints/reversible-reconstruction/2026-12-18/reversible-reconstruction.pdf) · [Proof map](../preprints/reversible-reconstruction/2026-12-16/) · [Verification and scope](../preprints/reversible-reconstruction/2026-12-16/verification.md) · [Download](../preprints/reversible-reconstruction/2026-12-16/reproduction.zip)
+
+The [standalone project for Palomar](https://github.com/graviterra/mathematics/tree/f506b0b5c69a2ce70b2ea6345bb8c83ef7c8000e) gives [the full statement](https://github.com/graviterra/mathematics/blob/f506b0b5c69a2ce70b2ea6345bb8c83ef7c8000e/Challenge.lean) and [the proof of all three bounds](https://github.com/graviterra/mathematics/blob/f506b0b5c69a2ce70b2ea6345bb8c83ef7c8000e/Solution.lean#L72). Both Comparator targets passed [local three-kernel replay](https://github.com/graviterra/mathematics/blob/f506b0b5c69a2ce70b2ea6345bb8c83ef7c8000e/VERIFICATION.md).
 
 The names below are relative to `TetraStereo.Combinatorics.UniversalStereo.MolMirror.Port`. The 8,597-state result is a sufficient bound. Optimality applies to the polynomial problem on all proper reciprocal indices.
 

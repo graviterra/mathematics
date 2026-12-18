@@ -23,6 +23,8 @@ The original [Stereolib library](../preprints/library.csv) is pinned to revision
 
 ## Reversible moves
 
+[**Theorem 1 · 18 December edition**](../preprints/reversible-reconstruction/2026-12-18/) · [Standalone proof](https://github.com/graviterra/mathematics/tree/f506b0b5c69a2ce70b2ea6345bb8c83ef7c8000e) · [Verification record](https://github.com/graviterra/mathematics/blob/f506b0b5c69a2ce70b2ea6345bb8c83ef7c8000e/VERIFICATION.md) · [Checksums](records/reversible-reconstruction-2026-12-18.sha256). Local statement comparison and axiom checks passed. Lean, NanoDa and con-ron accepted the proof export.
+
 [Universal reconstruction of finite systems of reversible moves](../preprints/reversible-reconstruction/2026-12-16/verification.md) · [PDF](../preprints/reversible-reconstruction/2026-12-16/universal-reconstruction.pdf) · [Source archive](../preprints/reversible-reconstruction/2026-12-16/reproduction.zip) · [Checksums](records/reversible-reconstruction.sha256). Run `sha256sum --check verification/records/reversible-reconstruction.sha256` from the repository root. The [inspection guide](../preprints/reversible-reconstruction/2026-12-16/BUILDING.md) covers 36 checked targets and their local dependencies.
 
 ## Binary rings

@@ -2,6 +2,8 @@
 
 [Named proofs and the original 146 declarations](THEOREMS.md) · [Family guides](../CONTENTS.md) · [Machine-readable register](manifest.json) · [Assertions at the four local entry points](endpoints.csv) · [How to check](../verification/)
 
+[**Reconstruction from common returns**](../preprints/reversible-reconstruction/2026-12-18/) · [Theorem 1](https://github.com/graviterra/mathematics/blob/f506b0b5c69a2ce70b2ea6345bb8c83ef7c8000e/Challenge.lean) · [Proof](https://github.com/graviterra/mathematics/blob/f506b0b5c69a2ce70b2ea6345bb8c83ef7c8000e/Solution.lean) · [Local Comparator results](https://github.com/graviterra/mathematics/blob/f506b0b5c69a2ce70b2ea6345bb8c83ef7c8000e/VERIFICATION.md). All three sufficient bounds are formalized, including five words per test through 8,597 states.
+
 [**Ring observations and joint motion**](../preprints/ring-observations/2026-12-16/) · 15 entry points with archive-specific imports, direct check counts and separate evidence for finite and general claims.
 
 [**Three counts recover the prime period of a damaged ring**](../preprints/ring-witnesses/2026-12-16/lean/TetraStereo/Combinatorics/LeapTrioResults.lean) · [371-module closure](../preprints/ring-witnesses/2026-12-16/lean/TetraStereo/Combinatorics/LeapWitnessResults.lean). Lean verifies sufficiency and the obstruction at 30 flips. The [lower bound against two ticks](../preprints/ring-witnesses/2026-12-16/pairs/) is a separate finite computation.
