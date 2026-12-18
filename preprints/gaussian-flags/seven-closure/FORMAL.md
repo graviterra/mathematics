@@ -2,7 +2,7 @@
 
 Three binary coordinates have seven nonzero linear readings. Can two paths to the last reading agree at every threshold while separate groups of coordinates remain independent, even after rational matrix operations?
 
-The key point in the Lean proof is that **the same subspaces satisfy all four tests below**. Start at [`model`](lean/TetraStereo/Combinatorics/SevenModel.lean#L7111). Fix an ultrafilter on the natural numbers containing the tails. For each binary basis, weight vector and threshold, this definition returns an actual rational subspace. Each basis indexes a summand of the regular representation of the binary general linear group.
+The key point in the Lean proof is that **the same subspaces satisfy all five tests below**. Start at [`model`](lean/TetraStereo/Combinatorics/SevenModel.lean#L7111). Fix an ultrafilter on the natural numbers containing the tails. For each binary basis, weight vector and threshold, this definition returns an actual rational subspace. Each basis indexes a summand of the regular representation of the binary general linear group.
 
 | Test on that family | Checked conclusion |
 |---|---|
@@ -10,6 +10,7 @@ The key point in the Lean proof is that **the same subspaces satisfy all four te
 | [Joint Gaussian ranks](lean/TetraStereo/Combinatorics/SevenModel.lean#L7134) | `model_rank` gives the rank of the intersection of any nonempty finite family of cuts admitting a common binary frame. It allows independently chosen representatives, ties, zero weights and both signs. |
 | [Exact independence](lean/TetraStereo/Combinatorics/SevenModel.lean#L7244) | `model_product` proves that the rank of the array space is the product of the two ranks. It applies in any binary frame to a two-coordinate plane and the remaining coordinate. The plane inputs can each use a different invertible two-by-two binary change of basis. |
 | [Continuous sum](lean/TetraStereo/Combinatorics/SevenModel.lean#L7757) | For every pair, `model_sum` constructs an adapted frame in which adding the weights gives exactly the cut determined by all rational rectangles. [The cut is unique](lean/TetraStereo/Combinatorics/SevenModel.lean#L7780). |
+| [Metric midpoint](lean/TetraStereo/Combinatorics/SevenDistance.lean#L928) | For any two model flags, one midpoint satisfies the integral inequality for every distinguished test filtration. It is unique at every threshold. Its double is the rectangle sum. [How the proof works](MIDPOINT.md) |
 
 [The two-flag theorem](lean/TetraStereo/Combinatorics/SevenModel.lean#L7293) removes the common-frame assumption for every pair. It finds a frame and a permutation of the second weight list that work for all thresholds. In those coordinates the exact finite score covariance at every positive slot count is the dot product of the paired weights. The proof uses [simultaneous adaptation](lean/TetraStereo/Combinatorics/SevenModel.lean#L3062) and [invariance under changing representatives](lean/TetraStereo/Combinatorics/SevenModel.lean#L7115). An arbitrary larger family may lack a common frame.
 
@@ -41,7 +42,7 @@ The two tests are finite expressions built from cuts, zero, full space, sums, in
 
 ## Scope
 
-[The written proof](SEVEN.md) goes further. Lean checks the continuous rectangle formula, including its boundary convention. Identifying the resulting midpoint by the metric inequality against every external test flag in §4 remains a written argument. The Gaussian mass calculation uses the explicit grid definition above. This package does not prove a separate identification with a named Mathlib multivariate Gaussian measure. The higher-dimensional extensions, replication, rigidity and shear examples have their own stated evidence.
+The [midpoint proof](MIDPOINT.md) constructs a joint law for each pair it needs. The Gaussian mass calculation uses the explicit grid definition above. This package does not prove a separate identification with a named Mathlib multivariate Gaussian measure. The higher-dimensional extensions, replication, rigidity and shear examples have their own stated evidence.
 
 The result concerns binary linear readings. It leaves finite-dimensional rational approximation and the additional axioms for an absolute shtuka open.
 

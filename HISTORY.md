@@ -1,12 +1,16 @@
 # Edition history
 
+## 18 December 2026 · The metric midpoint for seven Gaussian readings
+
+[One midpoint](preprints/gaussian-flags/seven-closure/MIDPOINT.md) works against every test filtration of the distinguished lattice. The [Lean theorem](preprints/gaussian-flags/seven-closure/lean/TetraStereo/Combinatorics/SevenDistance.lean#L928) uses the integral distance, constructs the pair laws and proves uniqueness of the realized cuts. Doubling the midpoint recovers the continuous sum. [Kernel replay](preprints/gaussian-flags/seven-closure/fresh-replay.log)
+
 ## 18 December 2026 · Six-spin reentry
 
 [When the singlet returns](preprints/v6-reentry/2026-12-18/) gives the exact return window, resolves the five-state boundary and follows both singlets through their two encounters. The study includes the paper, Lean sources, two independent calculations and literature audits.
 
 ## 18 December 2026 · Continuous sums of Gaussian flags
 
-[The rectangle formula](preprints/gaussian-flags/seven-closure/FORMAL.md#what-determines-the-sum-of-two-continuous-flags) determines the sum of every pair of model flags, even when opposite scores cancel exactly. Lean checks existence and independence of the common basis. The metric inequality against arbitrary test flags remains a written proof. [The first release](https://github.com/graviterra/mathematics/tree/ce9cb771de605e954323f3133a7bb86808c1a24d/preprints/gaussian-flags/seven-closure) retains its original archive and logs.
+[The rectangle formula](preprints/gaussian-flags/seven-closure/FORMAL.md#what-determines-the-sum-of-two-continuous-flags) determines the sum of every pair of model flags, even when opposite scores cancel exactly. Lean checks existence and independence of the common basis. That [revision](https://github.com/graviterra/mathematics/tree/8449f429871aa9c0b39ba7643997a0e22fe17202/preprints/gaussian-flags/seven-closure) left the metric inequality as a written proof. [The first release](https://github.com/graviterra/mathematics/tree/ce9cb771de605e954323f3133a7bb86808c1a24d/preprints/gaussian-flags/seven-closure) retains its original archive and logs.
 
 ## 17 December 2026 · Seven Gaussian readings
 

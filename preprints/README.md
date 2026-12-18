@@ -28,7 +28,7 @@ On one 50-site graph, **128 mutually orthogonal states** can give identical join
 
 ## Gaussian filtrations and independence · 17 December 2026
 
-[**Seven Gaussian readings with exact independence**](gaussian-flags/seven-closure/) · [How the two scales work](gaussian-flags/seven-closure/DIGITS.md) · [Lean proof map](gaussian-flags/seven-closure/FORMAL.md) · [Reproduction package](gaussian-flags/seven-closure/reproduction.zip)
+[**Seven Gaussian readings with exact independence**](gaussian-flags/seven-closure/) · [How the two scales work](gaussian-flags/seven-closure/DIGITS.md) · [Metric midpoint](gaussian-flags/seven-closure/MIDPOINT.md) · [Lean proof map](gaussian-flags/seven-closure/FORMAL.md) · [Reproduction package](gaussian-flags/seven-closure/reproduction.zip)
 
 [**What can two readings tell us about a third?**](gaussian-flags/) · [Two-bit flags](gaussian-flags/absolute-filtration/) · [Independent readings and the geometry of their sums](gaussian-flags/absolute-independence/) · [Archive checksums](../verification/records/gaussian-flags.sha256)
 

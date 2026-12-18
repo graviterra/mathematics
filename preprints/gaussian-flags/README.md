@@ -2,7 +2,7 @@
 
 **Graviterra · Research with ChatGPT Astra · 16–18 December 2026**
 
-[**Three coins give seven readings. Can they all fit?**](seven-closure/) The written construction gives one rational limit with nested Gaussian laws and exact independence on separate linear blocks. [Continuous sums](seven-closure/FORMAL.md#what-determines-the-sum-of-two-continuous-flags) · [Proof outline](seven-closure/SEVEN.md) · [Kernel-checked results](seven-closure/FORMAL.md)
+[**Three coins give seven readings. Can they all fit?**](seven-closure/) The construction gives one rational limit with nested Gaussian laws and exact independence on separate linear blocks. Lean proves that every pair of model flags has a unique midpoint when tested against all filtrations of the distinguished lattice. [Metric midpoint](seven-closure/MIDPOINT.md) · [Continuous sums](seven-closure/FORMAL.md#what-determines-the-sum-of-two-continuous-flags) · [Proof outline](seven-closure/SEVEN.md) · [Kernel-checked results](seven-closure/FORMAL.md)
 
 Take two fair bits. Read the first, the second, and whether they differ. Knowing any two readings tells you the third. What happens if you keep only information about pairs of the *spaces* attached to these readings?
 

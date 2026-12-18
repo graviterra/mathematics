@@ -1,6 +1,6 @@
 # Twenty questions from ring geometry to arithmetic
 
-[**How do seven readings fit in one rational geometry?**](preprints/gaussian-flags/seven-closure/) · [Threshold equality](preprints/gaussian-flags/seven-closure/DIGITS.md) · [Exact independence](preprints/gaussian-flags/seven-closure/INDEPENDENCE.md) · [Formal scope](preprints/gaussian-flags/seven-closure/FORMAL.md)
+[**How do seven readings fit in one rational geometry?**](preprints/gaussian-flags/seven-closure/) · [Threshold equality](preprints/gaussian-flags/seven-closure/DIGITS.md) · [Exact independence](preprints/gaussian-flags/seven-closure/INDEPENDENCE.md) · [Metric midpoint](preprints/gaussian-flags/seven-closure/MIDPOINT.md) · [Formal scope](preprints/gaussian-flags/seven-closure/FORMAL.md)
 
 [**What can two readings tell us about a third?**](preprints/gaussian-flags/) · Two Gaussian filtration systems agree on every pair and differ on triples. [Proof of the gap](preprints/gaussian-flags/absolute-independence/HISTORY.md) · [Covariance and addition](preprints/gaussian-flags/absolute-independence/REDUCTION.md) · [Six readings and the seventh](preprints/gaussian-flags/nested-geometry/)
 

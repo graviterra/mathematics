@@ -6,6 +6,8 @@
 
 [Read the theorem and proof](SEVEN.md) · [See how the two lifts agree](DIGITS.md) · [Check independence](INDEPENDENCE.md)
 
+**Which flag lies halfway between two readings?** [The metric proof](MIDPOINT.md) constructs a single midpoint that works against every test filtration in the distinguished lattice. Lean proves uniqueness at every threshold, including ties. Doubling that midpoint gives the continuous rectangle sum.
+
 ## The missing connection
 
 After a common sign choice, the two paths give the integer vectors $(-1,-1,1)$ and $(-1,1,-1)$. Over the rationals these are independent directions. Their difference is twice a vector. Keep both facts by working first modulo $2^n$ in $2n^4$ tensor slots.
@@ -29,11 +31,11 @@ These are results for binary **linear** partitions and compatible linear relabel
 
 ## Verification
 
-The [Lean proof map](FORMAL.md) follows one family of rational subspaces through the joint Gaussian law, exact matrix independence, the seventh threshold identity and the continuous sum of two flags. The [main Lean source](lean/TetraStereo/Combinatorics/SevenModel.lean) proves all four for the same definition of a cut. The metric midpoint inequality against arbitrary test flags and the larger extensions remain written proofs. The [finite lemmas](lean/TetraStereo/Combinatorics/SevenClosure.lean) and [earlier transport test](previous/lean/TetraStereo/Combinatorics/SevenTransport.lean) replay separately. See the [kernel report](evidence/lean.log).
+The [Lean proof map](FORMAL.md) follows one family of rational subspaces through the joint Gaussian law, exact matrix independence, the seventh threshold identity and the continuous sum of two flags. The [main Lean source](lean/TetraStereo/Combinatorics/SevenModel.lean) proves all four for the same definition of a cut. [SevenMidpoint](lean/TetraStereo/Combinatorics/SevenMidpoint.lean) proves the grid inequality. [SevenDistance](lean/TetraStereo/Combinatorics/SevenDistance.lean#L928) proves the definition with the two distance integrals and constructs the required pair laws. The larger extensions retain their stated scopes. The [finite lemmas](lean/TetraStereo/Combinatorics/SevenClosure.lean) and [earlier transport test](previous/lean/TetraStereo/Combinatorics/SevenTransport.lean) replay separately. See the [kernel report](evidence/lean.log).
 
 The [finite replay](check.py) checks all 168 binary frames over the ring modulo eight and compares 312 tensor thresholds with the length bound. Of these, 180 have nonzero finite discrepancy. For 42 cases it independently constructs the uncompressed exterior matrices. It also checks the length algorithm against all 256 two-by-two matrices modulo four. See the [finite log](evidence/finite.log).
 
-From a fresh extraction, use Python 3.10 or later for the arithmetic. The Lean replay requires a prepared [Stereolib checkout](https://github.com/graviterra/stereolib-lean/tree/cbadeccc4b30f8078563c474576c7cf46ed14544) with the matching toolchain, cached Mathlib, user systemd scopes and cgroup v2. Inspect the one-module plans before running either replay. The replay uses an isolated directory, a 4 GiB aggregate cap and zero swap allowance.
+From a fresh extraction, use Python 3.10 or later for the arithmetic. The Lean replay requires a prepared [Stereolib checkout](https://github.com/graviterra/stereolib-lean/tree/cbadeccc4b30f8078563c474576c7cf46ed14544) with the matching toolchain, cached Mathlib, user systemd scopes and cgroup v2. Inspect each target and its dependency plan before running either replay. The replay uses an isolated directory, a 4 GiB aggregate cap and zero swap allowance.
 
 ~~~sh
 sha256sum -c SHA256SUMS

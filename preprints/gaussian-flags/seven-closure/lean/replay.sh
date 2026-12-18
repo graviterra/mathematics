@@ -21,11 +21,16 @@ cp -R "$here/TetraStereo" "$temp/"
 git init --quiet "$temp"
 cd "$temp"
 git add -f TetraStereo
-targets=(SevenClosure SevenModel)
+targets=(SevenClosure SevenModel SevenMidpoint SevenDistance)
 for name in "${targets[@]}"; do
     target="TetraStereo.Combinatorics.$name"
     python3 -B "$helper" --project-root "$temp" --module "$target" --check | tee "$name.plan"
-    test "$(sed -n 's/^  \(TetraStereo\..*\)$/\1/p' "$name.plan")" = "$target"
+    expected="$target"
+    case "$name" in
+        SevenMidpoint) expected=$(printf "TetraStereo.Combinatorics.SevenModel\n%s" "$target");;
+        SevenDistance) expected=$(printf "TetraStereo.Combinatorics.SevenModel\nTetraStereo.Combinatorics.SevenMidpoint\n%s" "$target");;
+    esac
+    test "$(sed -n 's/^  \(TetraStereo\..*\)$/\1/p' "$name.plan")" = "$expected"
 done
 test "${2:-}" = --run || exit 0
 mkdir -p "$project/tmp/constant-round2"
@@ -46,7 +51,7 @@ for name in "${targets[@]}"; do
     grep -Fx "replaying $target" "$name.log"
     expected=$(grep -c "^#print axioms " "TetraStereo/Combinatorics/$name.lean")
     test "$expected" -gt 0
-    test "$(grep -Ec "depends on axioms:|does not depend on any axioms" "$name.log")" = "$expected"
+    test "$(grep -Ec "^info: TetraStereo/Combinatorics/$name[.]lean:.*(depends on axioms:|does not depend on any axioms)" "$name.log")" = "$expected"
     if grep -E "sorryAx|uses .sorry.|Lean\.ofReduceBool|Lean\.trustCompiler|^error:" "$name.log"; then exit 1; fi
     if grep "depends on axioms:" "$name.log" | grep -Ev "depends on axioms: \[(propext|Classical\.choice|Quot\.sound)(, (propext|Classical\.choice|Quot\.sound))*\]$"; then exit 1; fi
 done
