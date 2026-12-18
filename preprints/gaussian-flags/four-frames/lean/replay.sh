@@ -1,0 +1,53 @@
+#!/usr/bin/env bash
+# Requires a matching prepared Stereolib checkout. No dependency installation.
+set -euo pipefail
+here=$(dirname "$(realpath "$0")")
+project=$(realpath "${1:?Pass the root of a prepared Stereolib checkout}")
+case "${2:-}" in ""|--run) ;; *) exit 2;; esac
+for name in lean-toolchain lake-manifest.json; do cmp "$project/$name" "$here/$name"; done
+helper="$project/tools/build_lean_project_bounded.py"
+echo "193d48439b501ca2d440eb390e82851baffd589d9773cfe63822ebe03d999f1c  $helper" | sha256sum -c -
+while read -r dep; do
+    test "$dep" != Mathlib
+    test -s "$project/.lake/packages/mathlib/.lake/build/lib/lean/${dep//.//}.olean"
+done < <(awk '/^import Mathlib/ {print $2}' "$here"/TetraStereo/Combinatorics/*.lean | sort -u)
+mkdir -p "$project/tmp"
+temp=$(mktemp -d "$project/tmp/frame-replay.XXXXXXXX")
+echo "Isolated replay directory $temp"
+mkdir "$temp/.lake"
+ln -s "$project/.lake/packages" "$temp/.lake/packages"
+cp "$here"/{lean-toolchain,lakefile.lean,lake-manifest.json} "$temp/"
+cp -R "$here/TetraStereo" "$temp/"
+git init --quiet "$temp"
+cd "$temp"
+git add -f TetraStereo
+targets=(FrameCover OddExchange GridGrowth PairMatching TailBarrier ShiftCost)
+for name in "${targets[@]}"; do
+    target="TetraStereo.Combinatorics.$name"
+    python3 -B "$helper" --project-root "$temp" --module "$target" --check | tee "$name.plan"
+    expected="$target"
+    test "$(sed -n 's/^  \(TetraStereo\..*\)$/\1/p' "$name.plan")" = "$expected"
+done
+test "${2:-}" = --run || exit 0
+mkdir -p "$project/tmp/constant-round2"
+exec 9>"$project/tmp/constant-round2/lean.lock"
+flock 9
+for name in "${targets[@]}"; do
+    target="TetraStereo.Combinatorics.$name"
+    systemd-run --user --quiet --scope -p MemoryMax=4G -p MemorySwapMax=0 -p RuntimeMaxSec=450s bash -euc '
+      cg="/sys/fs/cgroup$(cut -d: -f3 /proc/self/cgroup)"
+      test "$(cat "$cg/memory.max")" = 4294967296
+      test "$(cat "$cg/memory.swap.max")" = 0
+      export LEAN_NUM_THREADS=1
+      echo "MemoryMax=4294967296 MemorySwapMax=0"
+      python3 -B "$1" --project-root "$2" --module "$3"
+      lake env leanchecker -v "$3"
+      echo "MemoryPeak=$(cat "$cg/memory.peak") SwapPeak=$(cat "$cg/memory.swap.peak")"
+    ' _ "$helper" "$temp" "$target" 2>&1 | tee "$name.log"
+    grep -Fx "replaying $target" "$name.log"
+    expected=$(grep -c "^#print axioms " "TetraStereo/Combinatorics/$name.lean")
+    test "$expected" -gt 0
+    test "$(grep -Ec "^info: TetraStereo/Combinatorics/$name[.]lean:.*(depends on axioms:|does not depend on any axioms)" "$name.log")" = "$expected"
+    if grep -E "sorryAx|uses .sorry.|Lean\.ofReduceBool|Lean\.trustCompiler|^error:" "$name.log"; then exit 1; fi
+    if grep "depends on axioms:" "$name.log" | grep -Ev "depends on axioms: \[(propext|Classical\.choice|Quot\.sound)(, (propext|Classical\.choice|Quot\.sound))*\]$"; then exit 1; fi
+done

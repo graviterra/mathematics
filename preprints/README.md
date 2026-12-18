@@ -126,6 +126,8 @@ On 1,470 sites two damaged patterns with different original prime periods agree 
 
 ### Gaussian filtrations and independence · 18 December 2026
 
+[**Seven readings and the information a sum must hide**](gaussian-flags/four-frames/) · [Entropy bound](gaussian-flags/four-frames/SHIFT12.md) · [Conditional uncertainty](gaussian-flags/four-frames/MATCHING.md) · [Kernel replay](gaussian-flags/four-frames/fresh-replay.log)
+
 [**Seven readings, 29 independent cycles, one equation**](gaussian-flags/one-octagon/) · [The rational example](gaussian-flags/four-directions/) · [The cube bound](gaussian-flags/one-octagon/SQUARES.md) · [Kernel replay](gaussian-flags/one-octagon/fresh-replay.log)
 
 For independent signed rational blocks with fair scores of −1 and +1 and squared weights summing to one, at least one of six comparisons has mean squared error ≥ 1/60. General finite rational approximation remains open.

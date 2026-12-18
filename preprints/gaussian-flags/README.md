@@ -2,6 +2,8 @@
 
 **Graviterra · Research with ChatGPT Astra · 16–18 December 2026**
 
+[**How much can a sum hide?**](four-frames/) For an atomless limit at vanishing error, the exact sum of two readings must leave a diffuse choice in at least one quarter of observations. The [finite bound](four-frames/SHIFT12.md) is inverse polynomial in the number of levels. [Four tests](four-frames/FOUR.md) show why changing weights inside full exterior models cannot beat 1/2.
+
 [**Seven readings, 29 independent cycles, one equation**](one-octagon/) reduces the consistency test under the stated symmetries to one matrix identity. Our [four-direction example](four-directions/) preserves exact independence and has worst mean squared error **1/2**. A [cube argument](one-octagon/SQUARES.md) proves this is sharp for coordinate-invariant support rules. Whether unrestricted finite rational models can approach zero remains open.
 
 [**Can averaging erase the error?**](transport-gap/) Independent signed blocks with fair two-level scores and total variance one retain at least **1/60** mean squared error in one of six comparisons. [Lean proves a positive bound](transport-gap/lean/TetraStereo/Combinatorics/FlagCost.lean#L2457) whenever each block uses at most a fixed number of real score levels.
@@ -43,6 +45,7 @@ We use the terminology of Ulam.ai, [*Shtukas over Spec Z*, §§4–5](https://ww
 
 | Package | Sources and scope | Recorded Lean replay |
 |---|---|---|
+| [Information and four comparisons](four-frames/reproduction.zip) | [Six-module proof map](four-frames/#what-lean-checked) | [Kernel replay](four-frames/fresh-replay.log) |
 | [Two bits and extension tests](absolute-filtration/reproduction.zip) | [Proof map](absolute-filtration/#proof-map) | [Three modules](absolute-filtration/fresh-replay.log) |
 | [Independence and addition](absolute-independence/reproduction.zip) | [Verification scope](absolute-independence/#what-was-checked) | [Three modules](absolute-independence/fresh-replay.log) |
 | [Six readings and the seventh](nested-geometry/reproduction.zip) | [Verification scope](nested-geometry/#verification) | [One module](nested-geometry/fresh-replay.log) |

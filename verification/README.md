@@ -52,6 +52,8 @@ The four supplements on six-site recovery share a nested set of Lean sources. Ea
 
 ## Gaussian filtrations
 
+[**Information and four comparisons**](../preprints/gaussian-flags/four-frames/) · [Six-module replay](../preprints/gaussian-flags/four-frames/fresh-replay.log) · [Archive](../preprints/gaussian-flags/four-frames/reproduction.zip) · [Checksums](records/gaussian-flags.sha256)
+
 [**29 cycles and one equation**](../preprints/gaussian-flags/one-octagon/) · [Seven-module replay](../preprints/gaussian-flags/one-octagon/fresh-replay.log) · [Archive](../preprints/gaussian-flags/one-octagon/reproduction.zip) · [Four-direction matrix replay](../preprints/gaussian-flags/four-directions/fresh-replay.log) · [Matrix archive](../preprints/gaussian-flags/four-directions/reproduction.zip) · [Checksums](records/gaussian-flags.sha256)
 
 [Gaussian filtrations](../preprints/gaussian-flags/) · [Two-bit replay](../preprints/gaussian-flags/absolute-filtration/#reproduction) · [Independence replay](../preprints/gaussian-flags/absolute-independence/#replay) · [Nested covariance](../preprints/gaussian-flags/nested-geometry/#verification) · [Archive checksums](records/gaussian-flags.sha256)

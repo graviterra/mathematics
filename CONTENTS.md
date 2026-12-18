@@ -66,6 +66,8 @@ A family brings together arguments, examples and checks that address the same qu
 
 ### Gaussian filtrations
 
+[**What information must a sum leave unresolved?**](preprints/gaussian-flags/four-frames/) · [Matching and the one-quarter bound](preprints/gaussian-flags/four-frames/MATCHING.md) · [The exponent 12](preprints/gaussian-flags/four-frames/SHIFT12.md) · [Ordered directions](preprints/gaussian-flags/four-frames/FOUR.md)
+
 [**Can all 29 independent cycles be checked at once?**](preprints/gaussian-flags/one-octagon/) · [Group equation](preprints/gaussian-flags/one-octagon/ONE.md) · [The 1/2 example](preprints/gaussian-flags/four-directions/FOUR.md) · [Quantitative symmetry obstruction](preprints/gaussian-flags/one-octagon/SQUARES.md)
 
 [**What can two readings tell us about a third?**](preprints/gaussian-flags/) · Two Gaussian filtration systems agree on every pair and differ on triples. [Proof of the gap](preprints/gaussian-flags/absolute-independence/HISTORY.md) · [Covariance and addition](preprints/gaussian-flags/absolute-independence/REDUCTION.md) · [Six readings and the seventh](preprints/gaussian-flags/nested-geometry/)

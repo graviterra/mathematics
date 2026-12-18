@@ -1,5 +1,9 @@
 # Edition history
 
+## 18 December 2026 · Seven readings and the information a sum must hide
+
+[The entropy bound](preprints/gaussian-flags/four-frames/SHIFT12.md) is inverse polynomial in the number of score levels. For an atomless limit at vanishing error, [at least a quarter of pair observations](preprints/gaussian-flags/four-frames/MATCHING.md) belong to the diffuse part of the conditional law given their sum. [Four comparisons](preprints/gaussian-flags/four-frames/FOUR.md) prove sharpness of 1/2 for full exterior models with individually scored directions. [Six Lean modules](preprints/gaussian-flags/four-frames/#what-lean-checked) verify components. The finite rational approximation problem remains open.
+
 ## 18 December 2026 · Reversible reconstruction
 
 The [revised manuscript](preprints/reversible-reconstruction/2026-12-18/) adds a pdfLaTeX edition and [a standalone proof of Theorem 1](https://github.com/graviterra/mathematics/tree/f506b0b5c69a2ce70b2ea6345bb8c83ef7c8000e). The [original manuscript and evidence](preprints/reversible-reconstruction/2026-12-16/) remain available. The [replay report](https://github.com/graviterra/mathematics/blob/f506b0b5c69a2ce70b2ea6345bb8c83ef7c8000e/VERIFICATION.md) covers the three sufficient bounds and the five-word specialization.
