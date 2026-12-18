@@ -1,5 +1,9 @@
 # Edition history
 
+## 18 December 2026 · A finite test for exact independence
+
+[One chain of subspaces](preprints/gaussian-flags/rational-approximation/) controls arbitrary rational matrix tests for a fixed finite arrangement with compatible projections. The release includes a four-dimensional counterexample to checking only sums and intersections, a separated-score inequality and two obstructions to polynomial constructions. General finite rational approximation remains open. [Six-module replay](preprints/gaussian-flags/rational-approximation/fresh-replay.log)
+
 ## 18 December 2026 · The metric midpoint for seven Gaussian readings
 
 [One midpoint](preprints/gaussian-flags/seven-closure/MIDPOINT.md) works against every test filtration of the distinguished lattice. The [Lean theorem](preprints/gaussian-flags/seven-closure/lean/TetraStereo/Combinatorics/SevenDistance.lean#L928) uses the integral distance, constructs the pair laws and proves uniqueness of the realized cuts. Doubling the midpoint recovers the continuous sum. [Kernel replay](preprints/gaussian-flags/seven-closure/fresh-replay.log)

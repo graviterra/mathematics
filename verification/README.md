@@ -2,6 +2,8 @@
 
 [**Clar readout · 18 December 2026**](../preprints/clar-readout/2026-12-18/verification.md) · [Proof inputs](../preprints/clar-readout/2026-12-18/lean/replay.tsv) · [Three exact checks](../preprints/clar-readout/2026-12-18/)
 
+[**Finite rational independence**](../preprints/gaussian-flags/rational-approximation/) · [Six Lean modules](../preprints/gaussian-flags/rational-approximation/lean/TetraStereo/Combinatorics/) · [Fresh kernel replay](../preprints/gaussian-flags/rational-approximation/fresh-replay.log) · [Archive checksums](records/gaussian-flags.sha256)
+
 [**Seven Gaussian readings**](../preprints/gaussian-flags/seven-closure/) · [Integral midpoint theorem](../preprints/gaussian-flags/seven-closure/MIDPOINT.md) · [Formal scope and replay instructions](../preprints/gaussian-flags/seven-closure/FORMAL.md) · [Kernel log](../preprints/gaussian-flags/seven-closure/fresh-replay.log) · [Archive checksums](records/gaussian-flags.sha256)
 
 [**Six-spin energy variance**](../preprints/v6-variance/2026-12-17/verification.md) · [Exact replay](../preprints/v6-variance/2026-12-17/check_v6_variance.py) · [Target hashes](../preprints/v6-variance/2026-12-17/lean/checked-targets.sha256) · [Release hashes](records/v6-variance.sha256)

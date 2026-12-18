@@ -1,0 +1,125 @@
+bounded Lean build: exact topological plan contains 6 modules
+bounded Lean build: dependency selection contains 1 modules
+  TetraStereo.Combinatorics.RationalBand
+bounded Lean build: exact topological plan contains 6 modules
+bounded Lean build: dependency selection contains 1 modules
+  TetraStereo.Combinatorics.RationalSplit
+bounded Lean build: exact topological plan contains 6 modules
+bounded Lean build: dependency selection contains 1 modules
+  TetraStereo.Combinatorics.RationalJet
+bounded Lean build: exact topological plan contains 6 modules
+bounded Lean build: dependency selection contains 1 modules
+  TetraStereo.Combinatorics.WeightedReversal
+bounded Lean build: exact topological plan contains 6 modules
+bounded Lean build: dependency selection contains 1 modules
+  TetraStereo.Combinatorics.RationalGrid
+bounded Lean build: exact topological plan contains 6 modules
+bounded Lean build: dependency selection contains 1 modules
+  TetraStereo.Combinatorics.RationalWitness
+MemoryMax=4294967296 MemorySwapMax=0
+bounded Lean build: exact topological plan contains 6 modules
+bounded Lean build: dependency selection contains 1 modules
+bounded Lean build: [1/6] TetraStereo/Combinatorics/RationalBand.lean
+ℹ [1535/1535] Built TetraStereo.Combinatorics.RationalBand (4.3s)
+info: TetraStereo/Combinatorics/RationalBand.lean:163:0: 'Graviterra.RationalBand.core_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/RationalBand.lean:164:0: 'Graviterra.RationalBand.direct_band' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/RationalBand.lean:291:0: 'Graviterra.RationalBand.survivor_product' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/RationalBand.lean:312:0: 'Graviterra.RationalBand.band_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/RationalBand.lean:607:0: 'Graviterra.RationalBand.split_cells' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/RationalBand.lean:608:0: 'Graviterra.RationalBand.metric_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/RationalBand.lean:609:0: 'Graviterra.RationalBand.frame_metric_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (1535 jobs).
+bounded Lean build: completed [1/6] modules
+replaying TetraStereo.Combinatorics.RationalBand
+MemoryPeak=540610560 SwapPeak=0
+replaying TetraStereo.Combinatorics.RationalBand
+MemoryMax=4294967296 MemorySwapMax=0
+bounded Lean build: exact topological plan contains 6 modules
+bounded Lean build: dependency selection contains 1 modules
+bounded Lean build: [1/6] TetraStereo/Combinatorics/RationalSplit.lean
+ℹ [1619/1619] Built TetraStereo.Combinatorics.RationalSplit (7.8s)
+info: TetraStereo/Combinatorics/RationalSplit.lean:232:0: 'Graviterra.RationalSplit.projection' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/RationalSplit.lean:233:0: 'Graviterra.RationalSplit.common_complement' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/RationalSplit.lean:234:0: 'Graviterra.RationalSplit.nested_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/RationalSplit.lean:387:0: 'Graviterra.RationalSplit.stable_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/RationalSplit.lean:447:0: 'Graviterra.RationalSplit.diagonal_rank' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/RationalSplit.lean:535:0: 'Graviterra.RationalSplit.finite_chain' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/RationalSplit.lean:635:0: 'Graviterra.RationalSplit.ClosedTuple.inf' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/RationalSplit.lean:636:0: 'Graviterra.RationalSplit.ClosedTuple.sup' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/RationalSplit.lean:637:0: 'Graviterra.RationalSplit.ClosedTuple.image' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/RationalSplit.lean:638:0: 'Graviterra.RationalSplit.ClosedTuple.preimage' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/RationalSplit.lean:639:0: 'Graviterra.RationalSplit.finite_independence' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/RationalSplit.lean:921:0: 'Graviterra.RationalSplit.FiniteBox.box_law' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/RationalSplit.lean:1010:0: 'Graviterra.RationalSplit.FiniteBox.finite_box' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/RationalSplit.lean:1099:0: 'Graviterra.RationalSplit.FiniteBox.bin_criterion' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/RationalSplit.lean:1100:0: 'Graviterra.RationalSplit.FiniteBox.minimum_layer' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (1619 jobs).
+bounded Lean build: completed [1/6] modules
+replaying TetraStereo.Combinatorics.RationalSplit
+MemoryPeak=586534912 SwapPeak=0
+replaying TetraStereo.Combinatorics.RationalSplit
+MemoryMax=4294967296 MemorySwapMax=0
+bounded Lean build: exact topological plan contains 6 modules
+bounded Lean build: dependency selection contains 1 modules
+bounded Lean build: [1/6] TetraStereo/Combinatorics/RationalJet.lean
+ℹ [1676/1676] Built TetraStereo.Combinatorics.RationalJet (3.7s)
+info: TetraStereo/Combinatorics/RationalJet.lean:263:0: 'Graviterra.RationalJet.shift_bijective' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/RationalJet.lean:264:0: 'Graviterra.RationalJet.shift_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/RationalJet.lean:265:0: 'Graviterra.RationalJet.head_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/RationalJet.lean:266:0: 'Graviterra.RationalJet.opposition' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/RationalJet.lean:267:0: 'Graviterra.RationalJet.return_loss' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/RationalJet.lean:268:0: 'Graviterra.RationalJet.large_return' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (1676 jobs).
+bounded Lean build: completed [1/6] modules
+replaying TetraStereo.Combinatorics.RationalJet
+MemoryPeak=514670592 SwapPeak=0
+replaying TetraStereo.Combinatorics.RationalJet
+MemoryMax=4294967296 MemorySwapMax=0
+bounded Lean build: exact topological plan contains 6 modules
+bounded Lean build: dependency selection contains 1 modules
+bounded Lean build: [1/6] TetraStereo/Combinatorics/WeightedReversal.lean
+ℹ [1782/1782] Built TetraStereo.Combinatorics.WeightedReversal (2.6s)
+info: TetraStereo/Combinatorics/WeightedReversal.lean:204:0: 'Graviterra.WeightedReversal.weighted_reversal' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/WeightedReversal.lean:255:0: 'Graviterra.WeightedReversal.nested' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/WeightedReversal.lean:256:0: 'Graviterra.WeightedReversal.total_loss' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (1782 jobs).
+bounded Lean build: completed [1/6] modules
+replaying TetraStereo.Combinatorics.WeightedReversal
+MemoryPeak=526708736 SwapPeak=0
+replaying TetraStereo.Combinatorics.WeightedReversal
+MemoryMax=4294967296 MemorySwapMax=0
+bounded Lean build: exact topological plan contains 6 modules
+bounded Lean build: dependency selection contains 1 modules
+bounded Lean build: [1/6] TetraStereo/Combinatorics/RationalGrid.lean
+ℹ [1697/1697] Built TetraStereo.Combinatorics.RationalGrid (5.9s)
+info: TetraStereo/Combinatorics/RationalGrid.lean:46:0: 'GridContinue.extend' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/RationalGrid.lean:144:0: 'Graviterra.RationalGrid.row_vanish' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/RationalGrid.lean:214:0: 'Graviterra.RationalGrid.disappear' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/RationalGrid.lean:259:0: 'Graviterra.RationalGrid.grid_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/RationalGrid.lean:279:0: 'Graviterra.RationalGrid.corner_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/RationalGrid.lean:340:0: 'Graviterra.RationalGrid.corner_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/RationalGrid.lean:341:0: 'Graviterra.RationalGrid.window_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/RationalGrid.lean:342:0: 'Graviterra.RationalGrid.many' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/RationalGrid.lean:401:0: 'Graviterra.RationalGrid.mix' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/RationalGrid.lean:402:0: 'Graviterra.RationalGrid.weight' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/RationalGrid.lean:424:0: 'Graviterra.RationalGrid.uniform_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/RationalGrid.lean:514:0: 'Graviterra.RationalGrid.two_rows' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/RationalGrid.lean:536:0: 'Graviterra.RationalGrid.at_most_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (1697 jobs).
+bounded Lean build: completed [1/6] modules
+replaying TetraStereo.Combinatorics.RationalGrid
+MemoryPeak=560705536 SwapPeak=0
+replaying TetraStereo.Combinatorics.RationalGrid
+MemoryMax=4294967296 MemorySwapMax=0
+bounded Lean build: exact topological plan contains 6 modules
+bounded Lean build: dependency selection contains 1 modules
+bounded Lean build: [1/6] TetraStereo/Combinatorics/RationalWitness.lean
+ℹ [1526/1526] Built TetraStereo.Combinatorics.RationalWitness (3.1s)
+info: TetraStereo/Combinatorics/RationalWitness.lean:116:0: 'Graviterra.RationalWitness.lattice_pass' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/RationalWitness.lean:164:0: 'Graviterra.RationalWitness.detect' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/RationalWitness.lean:165:0: 'Graviterra.RationalWitness.matrix_fails' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (1526 jobs).
+bounded Lean build: completed [1/6] modules
+replaying TetraStereo.Combinatorics.RationalWitness
+MemoryPeak=483115008 SwapPeak=0
+replaying TetraStereo.Combinatorics.RationalWitness
