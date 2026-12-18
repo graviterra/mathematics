@@ -7319,3 +7319,491 @@ theorem add_scores (w v : Fin 3 → ℝ) (m : ℕ) (x : Fin 3 × Fin m → Bool)
 #print axioms add_scores
 end
 end Graviterra.Exterior
+
+namespace Graviterra.Exterior
+open Filter SmallImage SmallImage.RankMetric SevenModel Seven.Independence
+noncomputable section
+variable (F : Ultrafilter ℕ) (hF : (F : Filter ℕ) ≤ atTop)
+
+def rankData : Data Pool (Regular Frames) where
+  F := F
+  tail := hF
+  b := size (Copies Frames)
+  pos := posR
+  gt := by
+    filter_upwards [hF (eventually_ge_atTop 1)] with n hn
+    unfold size SmallImage.Stage
+    rw [Nat.card_fun,Nat.card_zmod]
+    exact one_lt_pow₀ (one_lt_pow₀ (by decide) (by omega)) Nat.card_pos.ne'
+  a := 1
+  bound := by intro n; rw [pow_one]
+  many := fun U => ample (Copies Frames) hF 1 (by intro i; rw [pow_one]) U
+
+def levels (g : Frames) (w : Fin 3 → ℝ) (t : ℝ) : Family (Regular Frames) :=
+  fun i => blocks fun r : Frames => realizedCut w t (viewFrame (r⁻¹*g)).A i
+
+theorem group_levels (g : Frames) (w : Fin 3 → ℝ) (t : ℝ) :
+    group (rankData F hF) (levels g w t) = (model F hF g w t).toAddSubgroup := rfl
+
+end
+end Graviterra.Exterior
+
+namespace Graviterra.Exterior
+open Filter SmallImage SmallImage.RankMetric SevenModel
+noncomputable section
+abbrev Scope := ∀ n, Index n → Prop
+abbrev FieldFamily := Family (Regular Frames)
+
+def back (g : Frames) (i : ℕ) (x : Regular Frames i) (r : Frames) :=
+  ((viewFrame (r⁻¹*g)).isom i).symm (fun u => x (r,u))
+
+def mask (g : Frames) (P : Scope) : FieldFamily := fun i =>
+  { carrier := {x | ∀ r u, ¬ P i u → back g i x r u = 0}
+    zero_mem' := by
+      intro r u _
+      unfold back
+      change ((viewFrame (r⁻¹*g)).isom i).symm 0 u = 0
+      rw [map_zero]; rfl
+    add_mem' := by
+      intro x y hx hy r u h
+      have eq : back g i (x+y) r = back g i x r + back g i y r :=
+        map_add ((viewFrame (r⁻¹*g)).isom i).symm (fun u => x (r,u)) (fun u => y (r,u))
+      rw [eq,Pi.add_apply,hx r u h,hy r u h,zero_add]
+    neg_mem' := by
+      intro x hx r u h
+      have eq : back g i (-x) r = -back g i x r :=
+        map_neg ((viewFrame (r⁻¹*g)).isom i).symm (fun u => x (r,u))
+      rw [eq,Pi.neg_apply,hx r u h,neg_zero] }
+
+def passes (w : Fin 3 → ℝ) (t : ℝ) : Scope :=
+  fun i x => t ≤ SignLimits.score w (2*i^4) (axes _ x)
+
+theorem level_mask (g : Frames) (w : Fin 3 → ℝ) (t : ℝ) :
+    levels g w t = mask g (passes w t) := by
+  funext i
+  by_cases hi : 0 < i
+  · have hm : 0 < 2*i^4 := by positivity
+    have eq (u : Index i) :
+        ¬ passes w t i u ↔ score (weight w) u < cutoff w t (2*i^4) := by
+      rw [passes,not_le,score_axes,div_lt_iff₀ (Real.sqrt_pos.mpr (by exact_mod_cast hm))]
+      unfold cutoff
+      constructor <;> intro <;> linarith
+    ext x
+    change (∀ r : Frames, (fun y => x (r,y)) ∈
+      (weighted (weight w) (cutoff w t (2*i^4)) i (2*i^4)).map
+        ((viewFrame (r⁻¹*g)).isom i).toAddMonoidHom) ↔
+          ∀ r u, ¬ passes w t i u → back g i x r u = 0
+    simp only [AddSubgroup.mem_map_equiv,eq]
+    rfl
+  · have hi' : i = 0 := by omega
+    subst i
+    haveI : Subsingleton (R 0) := inferInstanceAs (Subsingleton (ZMod 1))
+    ext x
+    rw [Subsingleton.elim x 0]
+    exact iff_of_true (AddSubgroup.zero_mem _) (AddSubgroup.zero_mem _)
+
+theorem mask_le (g : Frames) {P Q : Scope} (h : ∀ i u, P i u → Q i u) :
+    mask g P ≤ mask g Q := by
+  intro i x hx r u hu
+  exact hx r u (mt (h i u) hu)
+
+theorem mask_inter (g : Frames) (P Q : Scope) :
+    mask g (fun i u => P i u ∧ Q i u) = mask g P ⊓ mask g Q := by
+  refine le_antisymm (le_inf (mask_le g (fun _ _ h => h.1))
+    (mask_le g (fun _ _ h => h.2))) ?_
+  intro i x hx r u hu
+  by_cases h : P i u
+  · exact hx.2 r u (fun q => hu ⟨h,q⟩)
+  · exact hx.1 r u h
+
+theorem cover_two (g : Frames) (P Q : Scope) :
+    mask g (fun i u => P i u ∨ Q i u) ≤ mask g P ⊔ mask g Q := by
+  classical
+  intro i x hx
+  let y : Regular Frames i := fun z => ((viewFrame (z.1⁻¹*g)).isom i)
+    (fun u => if P i u then back g i x z.1 u else 0) z.2
+  have hy (r : Frames) : back g i y r = fun u => if P i u then back g i x r u else 0 :=
+    ((viewFrame (r⁻¹*g)).isom i).symm_apply_apply (fun u => if P i u then back g i x r u else 0)
+  refine AddSubgroup.mem_sup.mpr ⟨y,?_,x-y,?_,add_sub_cancel _ _⟩
+  · intro r u h
+    simp only [hy,if_neg h]
+  · intro r u h
+    have eq : back g i (x-y) r = back g i x r - back g i y r :=
+      map_sub ((viewFrame (r⁻¹*g)).isom i).symm (fun u => x (r,u)) (fun u => y (r,u))
+    rw [eq,hy,Pi.sub_apply]
+    by_cases hu : P i u
+    · rw [if_pos hu,sub_self]
+    · rw [if_neg hu,hx r u (not_or.mpr ⟨hu,h⟩),sub_zero]
+
+variable {ι : Type}
+theorem cover_many (g : Frames) (P : Scope) (T : ι → Scope) (s : Finset ι) :
+    mask g (fun i u => P i u ∨ ∃ j ∈ s, T j i u) ≤ mask g P ⊔ s.sup (fun j => mask g (T j)) := by
+  classical
+  induction s using Finset.induction_on with
+  | empty => simp
+  | @insert j s hj ih =>
+    rw [Finset.sup_insert]
+    apply le_trans _ (sup_assoc _ _ _).le
+    rw [sup_right_comm]
+    refine le_trans (mask_le g ?_) ((cover_two g (fun i u => P i u ∨ ∃ j ∈ s, T j i u) (T j)).trans
+      (sup_le_sup ih le_rfl))
+    intro i u
+    simp only [Finset.mem_insert]
+    rintro (h|⟨k,h,hk⟩)
+    · exact .inl (.inl h)
+    rcases h with rfl|h
+    · exact .inr hk
+    · exact .inl (.inr ⟨k,h,hk⟩)
+end
+end Graviterra.Exterior
+
+namespace Graviterra.Exterior
+theorem rectangle_cover (K t δ : ℝ) (_hK : 0 < K) (hd : 0 < δ) :
+    ∃ s : Finset (ℚ × ℚ), (∀ p ∈ s, t-δ < (p.1:ℝ)+(p.2:ℝ)) ∧
+    ∀ x y : ℝ, -K ≤ x → x < K → t ≤ x+y → ∃ p ∈ s, (p.1:ℝ) ≤ x ∧ (p.2:ℝ) ≤ y := by
+  classical
+  let I := {p : ℚ × ℚ // t-δ < (p.1:ℝ)+(p.2:ℝ)}
+  let U (p : I) := Set.Ioo (p.val.1:ℝ) (t-p.val.2)
+  have cov : Set.Icc (-K) K ⊆ ⋃ p, U p := by
+    intro x _
+    obtain ⟨a,ha,ha'⟩ := exists_rat_btwn (show x-δ < x by linarith)
+    obtain ⟨b,hb,hb'⟩ := exists_rat_btwn (show t-δ-a < t-x by linarith)
+    exact Set.mem_iUnion.mpr ⟨⟨(a,b),show t-δ < (a:ℝ)+b by linarith⟩,
+      ha',show x < t-b by linarith⟩
+  obtain ⟨s,hs⟩ := isCompact_Icc.elim_finite_subcover U (fun _ => isOpen_Ioo) cov
+  refine ⟨s.image Subtype.val,?_,?_⟩
+  · intro p hp
+    obtain ⟨q,_,rfl⟩ := Finset.mem_image.mp hp
+    exact q.property
+  intro x y hx hx' h
+  obtain ⟨p,hp,hpx⟩ := Set.mem_iUnion₂.mp (hs (show x ∈ Set.Icc (-K) K from ⟨hx,hx'.le⟩))
+  have hb : x < t-p.val.2 := hpx.2
+  exact ⟨p.val,Finset.mem_image_of_mem _ hp,hpx.1.le,by linarith⟩
+end Graviterra.Exterior
+
+namespace Graviterra.Exterior
+open Filter SmallImage SmallImage.RankMetric SevenModel Finset Topology
+noncomputable section
+abbrev PairQ := ℚ × ℚ
+
+def rect (g : Frames) (w v : Fin 3 → ℝ) (p : PairQ) : FieldFamily :=
+  levels g w p.1 ⊓ levels g v p.2
+
+theorem rect_le (g : Frames) (w v : Fin 3 → ℝ) (p : PairQ)
+    (t : ℝ) (h : t < (p.1:ℝ) + (p.2:ℝ)) :
+    rect g w v p ≤ levels g (w+v) t := by
+  unfold rect
+  rw [level_mask,level_mask,level_mask,← mask_inter]
+  apply mask_le
+  intro i u hu
+  unfold passes at *
+  rw [add_scores]
+  exact h.le.trans (add_le_add hu.1 hu.2)
+
+theorem rect_window (g : Frames) (w v : Fin 3 → ℝ) (K t δ : ℝ) (hK : 0 < K) (hd : 0 < δ) :
+    ∃ s : Finset PairQ, (∀ p ∈ s, t-δ < (p.1:ℝ) + (p.2:ℝ)) ∧
+      levels g (w+v) t ⊓ levels g w (-K) ≤ levels g w K ⊔ s.sup (rect g w v) := by
+  obtain ⟨s,hs,h⟩ := rectangle_cover K t δ hK hd
+  refine ⟨s,hs,?_⟩
+  let T : PairQ → Scope := fun p i u => passes w p.1 i u ∧ passes v p.2 i u
+  have eq : rect g w v = fun p => mask g (T p) := by
+    funext p
+    unfold rect T
+    rw [level_mask,level_mask,mask_inter]
+  rw [eq,level_mask,level_mask,level_mask,← mask_inter]
+  refine le_trans (mask_le g ?_) (cover_many g (passes w K) T s)
+  intro i u hu
+  by_cases hi : passes w K i u
+  · exact Or.inl hi
+  apply Or.inr
+  have hx := hu.1
+  unfold passes at hx
+  rw [add_scores] at hx
+  obtain ⟨p,hp,h₁,h₂⟩ := h _ _ hu.2 (lt_of_not_ge hi) hx
+  exact ⟨p,hp,h₁,h₂⟩
+
+variable (D : Data Pool (Regular Frames))
+
+theorem union_group (U V : FieldFamily) :
+    group D (U ⊔ V) = group D U ⊔ group D V :=
+  SmallImage.join D.pos U V
+
+theorem inter_group (U V : FieldFamily) :
+    group D (U ⊓ V) = group D U ⊓ group D V :=
+  SmallImage.meet D.pos U V
+
+theorem finite_bound (s : Finset PairQ) (A : PairQ → FieldFamily) (U : FieldFamily)
+    (h : ∀ p ∈ s, group D (A p) ≤ group D U) :
+    group D (s.sup A) ≤ group D U := by
+  classical
+  induction s using Finset.induction_on with
+  | empty =>
+    rw [Finset.sup_empty]
+    exact group_mono D bot_le
+  | @insert p s hp ih =>
+    rw [Finset.sup_insert,union_group]
+    exact sup_le (h p (Finset.mem_insert_self _ _))
+      (ih fun j hj => h j (Finset.mem_insert_of_mem hj))
+
+/-- The only rank that can escape a finite window is in the two tails. -/
+theorem tail_bound (Z X Y U : FieldFamily) (full : rank D ⊤ = 1)
+    (h : group D (Z ⊓ X) ≤ group D (Y ⊔ U)) :
+    loss D Z U ≤ (1 - rank D X) + rank D Y := by
+  have h₀ := triangle D Z (Z ⊓ X) U
+  have h₁ := triangle D (Z ⊓ X) (Y ⊔ U) U
+  rw [(loss_zero D _ _).mpr h,sum_loss] at h₁
+  have h₂ := loss_mono D (show Z ≤ (⊤ : FieldFamily) from le_top) X
+  have h₃ := (dimension_bounds (point D (Y ⊓ U))).1
+  rw [dim_point] at h₃
+  unfold loss at *
+  rw [inf_eq_right.mpr inf_le_left] at h₀
+  rw [top_inf_eq,full] at h₂
+  linarith
+
+end
+end Graviterra.Exterior
+
+namespace Graviterra.Exterior
+open Filter SmallImage SmallImage.RankMetric SevenModel Finset Topology
+noncomputable section
+variable (F : Ultrafilter ℕ) (hF : (F : Filter ℕ) ≤ atTop)
+
+/-- An intrinsic description of a cut using just the ordered lattice and the
+two input flags. Intersections are taken at rational thresholds. The
+quantification over upper bounds expresses the join in the distinguished
+lattice without identifying it with an algebraic sum of infinitely many spaces. -/
+def gridBelow (X Y : ℝ → FieldFamily) (t : ℝ) (V : FieldFamily) : Prop :=
+  let D := rankData F hF
+  ∀ δ : ℝ, 0 < δ → ∀ U : FieldFamily,
+    (∀ p : PairQ, t-δ < (p.1:ℝ) + (p.2:ℝ) →
+      group D (X p.1) ⊓ group D (Y p.2) ≤ group D U) → group D V ≤ group D U
+
+set_option maxHeartbeats 1200000 in
+/-- The continuous upper-rectangle sum of two flags in a common frame
+is exactly the flag of their added weights, including atoms on the boundary. -/
+theorem grid_sum_of_limits (g : Frames) (w v : Fin 3 → ℝ) (t : ℝ) (V : FieldFamily)
+    (tails : Tendsto (fun K : ℝ => rank (rankData F hF) (levels g w K)) atTop (𝓝 0) ∧
+      Tendsto (fun K : ℝ => rank (rankData F hF) (levels g w (-K))) atTop (𝓝 1))
+    (left : Tendsto (fun d : ℝ => rank (rankData F hF) (levels g (w+v) (t-d))) (𝓝[>] 0)
+      (𝓝 (rank (rankData F hF) (levels g (w+v) t)))) :
+    group (rankData F hF) V ≤ (model F hF g (w+v) t).toAddSubgroup ↔
+      gridBelow F hF (levels g w) (levels g v) t V := by
+  let D := rankData F hF
+  let Z := levels g (w+v)
+  let X := levels g w
+  change group D V ≤ group D (Z t) ↔ _
+  constructor
+  · intro h δ hd U hu
+    apply h.trans
+    apply (loss_zero D _ _).mp
+    refine le_antisymm ?_ (loss_nonneg D _ _)
+    obtain ⟨hp,hn⟩ := tails
+    have lim : Tendsto (fun K : ℝ => 1 - rank D (X (-K)) + rank D (X K))
+        atTop (𝓝 0) := by
+      simpa only [sub_self,add_zero] using ((tendsto_const_nhds (x:=(1:ℝ))).sub hn).add hp
+    apply le_of_tendsto_of_tendsto tendsto_const_nhds lim
+    filter_upwards [eventually_gt_atTop (0:ℝ)] with K hK
+    apply tail_bound D _ _ _ _ (mass_one D (fun _ => rfl))
+    obtain ⟨s,hs,hcov⟩ := rect_window g w v K t δ hK hd
+    apply (group_mono D hcov).trans
+    rw [union_group,union_group]
+    apply sup_le_sup le_rfl
+    apply finite_bound
+    intro p hp
+    unfold rect
+    rw [inter_group]
+    exact hu p (hs p hp)
+  · intro h
+    apply (loss_zero D _ _).mp
+    refine le_antisymm ?_ (loss_nonneg D _ _)
+    have lim : Tendsto (fun δ : ℝ => rank D (Z (t-δ)) - rank D (Z t))
+        (𝓝[>] 0) (𝓝 0) := by
+      simpa only [D,Z,sub_self] using left.sub
+        (tendsto_const_nhds (x:=rank D (Z t)))
+    apply le_of_tendsto_of_tendsto tendsto_const_nhds lim
+    filter_upwards [self_mem_nhdsWithin] with δ hd
+    change 0 < δ at hd
+    have hV : group D V ≤ group D (Z (t-δ)) := by
+      apply h δ hd
+      intro p hp
+      rw [← inter_group]
+      exact group_mono D (rect_le g w v p _ hp)
+    have hZ : group D (Z t) ≤ group D (Z (t-δ)) :=
+      model_antitone F hF g (w+v) (sub_le_self _ hd.le)
+    have eq : rank D (Z (t-δ) ⊓ Z t) = rank D (Z t) := by
+      have e : group D (Z (t-δ) ⊓ Z t) = group D (Z t) := by
+        rw [inter_group,inf_eq_right.mpr hZ]
+      exact le_antisymm (rank_le D e.le) (rank_le D e.ge)
+    have a := triangle D V (Z (t-δ)) (Z t)
+    rw [(loss_zero D _ _).mpr hV,zero_add] at a
+    unfold loss at *
+    rw [eq] at a
+    exact a
+
+#print axioms grid_sum_of_limits
+end
+end Graviterra.Exterior
+
+namespace Graviterra.Exterior
+open Filter Topology SmallImage SmallImage.RankMetric SevenModel
+noncomputable section
+variable (F : Ultrafilter ℕ) (hF : (F : Filter ℕ) ≤ atTop)
+
+/-- Every summand carries the same number of retained words, even
+though its change of basis can differ. -/
+theorem level_rate (g : Frames) (w : Fin 3 → ℝ) (t : ℝ) (i : ℕ) :
+    rate (Nat.card (levels g w t i)) (Nat.card (Regular Frames i)) =
+      rate (Nat.card (realizedCut w t (viewFrame g).A i)) (Nat.card (Exterior.Stage i)) := by
+  let U := weighted (weight w) (cutoff w t (2*i^4)) i (2*i^4)
+  have e (c : Chart3) : Nat.card (realizedCut w t c.A i) = Nat.card U :=
+    (Nat.card_congr (U.equivMapOfInjective (actHom (c.A i) (2*i^4))
+      (c.isom i).injective).toEquiv).symm
+  exact together_rate (fun r : Frames => realizedCut w t (viewFrame (r⁻¹*g)).A i)
+    _ (fun r => (e _).trans (e _).symm)
+
+theorem level_limit (g : Frames) (w : Fin 3 → ℝ) (t : ℝ) :
+    Tendsto (fun i => rate (Nat.card (realizedCut w t (viewFrame g).A i))
+      (Nat.card (Exterior.Stage i))) F (𝓝 (rank (rankData F hF) (levels g w t))) :=
+  (limit_rank (rankData F hF) (levels g w t)).congr (level_rate g w t)
+
+theorem level_gaussian (g : Frames) (w : Fin 3 → ℝ) {σ : ℝ}
+    (hs : 0 < σ) (hw : ∑ i, (w i)^2 = σ^2) (t : ℝ) :
+    rank (rankData F hF) (levels g w t) = SignLimits.gauss (SignLimits.cut (t/σ)) :=
+  tendsto_nhds_unique (level_limit F hF g w t)
+    ((gaussian_lift g.val g.inv g.val_inv g.inv_val (viewFrame g).A
+      (fun _ hn => red_lift hn _) w hs hw t).mono_left hF)
+
+theorem level_zero (g : Frames) (t : ℝ) :
+    rank (rankData F hF) (levels g 0 t) = SignLimits.cut t 0 := by
+  apply tendsto_nhds_unique (level_limit F hF g 0 t)
+  apply tendsto_const_nhds.congr'
+  filter_upwards [hF (eventually_ge_atTop 1)] with i hi
+  obtain ⟨B,_,hB,_⟩ := inverse_available g.val g.inv g.val_inv g.inv_val (viewFrame g).A
+    (fun _ hn => red_lift hn _) i
+  have hm : 0 < 2*i^4 := by have : 0 < i := hi; positivity
+  exact (SignLimits.zero_rank (I := Fin 3) hi (2*i^4) t).symm.trans
+    (lifted_rank 0 t _ _ hB hm).symm
+
+theorem level_scale {w : Fin 3 → ℝ} (hw : w ≠ 0) :
+    ∃ σ : ℝ, 0 < σ ∧ ∑ i, (w i)^2 = σ^2 := by
+  obtain ⟨i,hi⟩ := Function.ne_iff.mp hw
+  have h : 0 < ∑ j, (w j)^2 :=
+    (sq_pos_of_ne_zero hi).trans_le (Finset.single_le_sum (f := fun k => (w k)^2)
+      (fun k _ => sq_nonneg _) (Finset.mem_univ i))
+  exact ⟨_,Real.sqrt_pos.mpr h,(Real.sq_sqrt h.le).symm⟩
+
+theorem level_tails (g : Frames) (w : Fin 3 → ℝ) :
+    Tendsto (fun K : ℝ => rank (rankData F hF) (levels g w K)) atTop (𝓝 0) ∧
+    Tendsto (fun K : ℝ => rank (rankData F hF) (levels g w (-K))) atTop (𝓝 1) := by
+  by_cases h : w = 0
+  · subst w
+    simp_rw [level_zero]
+    constructor
+    · apply tendsto_const_nhds.congr'
+      filter_upwards [eventually_gt_atTop (0:ℝ)] with K hK
+      simp [SignLimits.cut,hK.not_ge]
+    · apply tendsto_const_nhds.congr'
+      filter_upwards [eventually_gt_atTop (0:ℝ)] with K hK
+      simp [SignLimits.cut,hK.le]
+  obtain ⟨σ,hs,hw⟩ := level_scale h
+  simp_rw [level_gaussian F hF g w hs hw]
+  exact ⟨SignLimits.gauss_cut_top.comp (tendsto_id.atTop_div_const hs),
+    SignLimits.gauss_cut_bot.comp (tendsto_neg_atTop_atBot.atBot_div_const hs)⟩
+
+theorem level_left (g : Frames) (w : Fin 3 → ℝ) (t : ℝ) :
+    Tendsto (fun d : ℝ => rank (rankData F hF) (levels g w (t-d))) (𝓝[>] 0)
+      (𝓝 (rank (rankData F hF) (levels g w t))) := by
+  by_cases h : w = 0
+  · subst w
+    simp_rw [level_zero]
+    apply tendsto_const_nhds.congr'
+    rcases le_or_gt t 0 with ht | ht
+    · filter_upwards [self_mem_nhdsWithin] with d hd
+      have hpos : 0 < d := hd
+      simp [SignLimits.cut,ht,show t-d ≤ 0 by linarith]
+    · filter_upwards [mem_nhdsWithin_of_mem_nhds (gt_mem_nhds ht)] with d hd
+      have hlt : d < t := hd
+      simp [SignLimits.cut,ht.not_ge,show ¬ t-d ≤ 0 by linarith]
+  obtain ⟨σ,hs,hw⟩ := level_scale h
+  simp_rw [level_gaussian F hF g w hs hw]
+  have e : Tendsto (fun d : ℝ => t-d) (𝓝[>] 0) (𝓝 t) := by
+    have ht : Tendsto (fun d : ℝ => t-d) (𝓝 0) (𝓝 (t-0)) :=
+      (tendsto_const_nhds (x := t)).sub tendsto_id
+    rw [sub_zero] at ht
+    exact ht.mono_left nhdsWithin_le_nhds
+  exact (SignLimits.gauss_cut_cont.tendsto _).comp (e.div_const σ)
+
+#print axioms level_gaussian
+#print axioms level_zero
+#print axioms level_tails
+#print axioms level_left
+end
+end Graviterra.Exterior
+
+namespace Graviterra.Exterior
+open Filter SmallImage SmallImage.RankMetric SevenModel Finset Topology
+noncomputable section
+variable (F : Ultrafilter ℕ) (hF : (F : Filter ℕ) ≤ atTop)
+
+/-- Adding the weights realizes the full continuous rectangle formula. -/
+theorem continuous_sum (g : Frames) (w v : Fin 3 → ℝ) (t : ℝ) (V : FieldFamily) :
+    group (rankData F hF) V ≤ (model F hF g (w+v) t).toAddSubgroup ↔
+      gridBelow F hF (levels g w) (levels g v) t V :=
+  grid_sum_of_limits F hF g w v t V (level_tails F hF g w) (level_left F hF g (w+v) t)
+
+/-- The rectangle formula is intrinsic for every pair. The common basis
+is constructed from the inputs, and the characterization on the right
+only refers to the original cuts and the order on distinguished subspaces. -/
+theorem model_sum (g k : Frames) (w v : Fin 3 → ℝ) :
+    ∃ (u : Frames) (σ : Equiv.Perm (Fin 3)),
+      upperSpan w u.val = upperSpan w g.val ∧
+      upperSpan (v ∘ σ) u.val = upperSpan v k.val ∧
+      ∀ (t : ℝ) (V : FieldFamily),
+        group (rankData F hF) V ≤ (model F hF u (w + (v ∘ σ)) t).toAddSubgroup ↔
+          gridBelow F hF (levels g w) (levels k v) t V := by
+  obtain ⟨u,σ,he,he',_⟩ := model_pair F hF g k w v
+  refine ⟨u,σ,he,he',?_⟩
+  intro t V
+  rw [continuous_sum]
+  have e1 (t : ℝ) := model_congr F hF u g w w t he
+  have e2 (t : ℝ) := model_congr F hF u k (v ∘ σ) v t he'
+  simp only [gridBelow,group_levels,e1,e2]
+
+/-- The rectangle test has at most one answer at a given threshold. -/
+theorem sum_unique (X Y : ℝ → FieldFamily) (t : ℝ) (A B : FieldFamily)
+    (ha : ∀ V, group (rankData F hF) V ≤ group (rankData F hF) A ↔ gridBelow F hF X Y t V)
+    (hb : ∀ V, group (rankData F hF) V ≤ group (rankData F hF) B ↔ gridBelow F hF X Y t V) :
+    group (rankData F hF) A = group (rankData F hF) B :=
+  le_antisymm ((hb A).mpr ((ha A).mp le_rfl)) ((ha B).mpr ((hb B).mp le_rfl))
+
+/-- The same statement for two arbitrary successful changes of frame. -/
+theorem sum_congr (g k : Frames) (w v : Fin 3 → ℝ) (a b : Frames)
+    (x y z u : Fin 3 → ℝ) (t : ℝ)
+    (hx : upperSpan x a.val = upperSpan w g.val)
+    (hy : upperSpan y a.val = upperSpan v k.val)
+    (hz : upperSpan z b.val = upperSpan w g.val)
+    (hu : upperSpan u b.val = upperSpan v k.val) :
+    model F hF a (x+y) t = model F hF b (z+u) t := by
+  have e1 (r : ℝ) := model_congr F hF a g x w r hx
+  have e2 (r : ℝ) := model_congr F hF a k y v r hy
+  have e3 (r : ℝ) := model_congr F hF b g z w r hz
+  have e4 (r : ℝ) := model_congr F hF b k u v r hu
+  have eq := sum_unique F hF (levels g w) (levels k v) t
+    (levels a (x+y) t) (levels b (z+u) t)
+  have h : group (rankData F hF) (levels a (x+y) t) =
+      group (rankData F hF) (levels b (z+u) t) := by
+    apply eq
+    · intro V
+      rw [group_levels,continuous_sum]
+      simp only [gridBelow,group_levels,e1,e2]
+    · intro V
+      rw [group_levels,continuous_sum]
+      simp only [gridBelow,group_levels,e3,e4]
+  exact le_antisymm h.le h.ge
+
+#print axioms continuous_sum
+#print axioms model_sum
+#print axioms sum_unique
+#print axioms sum_congr
+end
+end Graviterra.Exterior

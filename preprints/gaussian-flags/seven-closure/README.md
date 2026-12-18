@@ -1,6 +1,6 @@
 # Seven Gaussian readings with exact independence
 
-**Graviterra · Research with ChatGPT Astra · 17 December 2026**
+**Graviterra · Research with ChatGPT Astra · 17–18 December 2026**
 
 **The seventh flag closes.** Three binary coordinates give seven nonzero linear readings. Two orders of changing coordinates have to produce the same seventh filtration. In the construction here they do, and a plane of readings and a separate coordinate satisfy the exact product rule for every rational matrix test.
 
@@ -29,7 +29,7 @@ These are results for binary **linear** partitions and compatible linear relabel
 
 ## Verification
 
-The [Lean proof map](FORMAL.md) follows one family of rational subspaces through the joint Gaussian law, exact matrix independence and the seventh threshold identity. The [main Lean source](lean/TetraStereo/Combinatorics/SevenModel.lean) proves all three for the same definition of a cut. The full argument about continuous flag addition and the larger extensions remains a written proof. The [finite lemmas](lean/TetraStereo/Combinatorics/SevenClosure.lean) and [earlier transport test](previous/lean/TetraStereo/Combinatorics/SevenTransport.lean) replay separately. See the [kernel report](evidence/lean.log).
+The [Lean proof map](FORMAL.md) follows one family of rational subspaces through the joint Gaussian law, exact matrix independence, the seventh threshold identity and the continuous sum of two flags. The [main Lean source](lean/TetraStereo/Combinatorics/SevenModel.lean) proves all four for the same definition of a cut. The metric midpoint inequality against arbitrary test flags and the larger extensions remain written proofs. The [finite lemmas](lean/TetraStereo/Combinatorics/SevenClosure.lean) and [earlier transport test](previous/lean/TetraStereo/Combinatorics/SevenTransport.lean) replay separately. See the [kernel report](evidence/lean.log).
 
 The [finite replay](check.py) checks all 168 binary frames over the ring modulo eight and compares 312 tensor thresholds with the length bound. Of these, 180 have nonzero finite discrepancy. For 42 cases it independently constructs the uncompressed exterior matrices. It also checks the length algorithm against all 256 two-by-two matrices modulo four. See the [finite log](evidence/finite.log).
 

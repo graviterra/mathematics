@@ -1,5 +1,9 @@
 # Edition history
 
+## 18 December 2026 · Continuous sums of Gaussian flags
+
+[The rectangle formula](preprints/gaussian-flags/seven-closure/FORMAL.md#what-determines-the-sum-of-two-continuous-flags) determines the sum of every pair of model flags, even when opposite scores cancel exactly. Lean checks existence and independence of the common basis. The metric inequality against arbitrary test flags remains a written proof. [The first release](https://github.com/graviterra/mathematics/tree/ce9cb771de605e954323f3133a7bb86808c1a24d/preprints/gaussian-flags/seven-closure) retains its original archive and logs.
+
 ## 17 December 2026 · Seven Gaussian readings
 
 [Seven readings with exact independence](preprints/gaussian-flags/seven-closure/) builds a rational limit from finite rings. The [proof map](preprints/gaussian-flags/seven-closure/FORMAL.md) distinguishes the kernel-checked quotient, action, adapted product and score limits from the written construction.

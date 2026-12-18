@@ -1,4 +1,4 @@
-7514cac3cf57b35a0b2e135f5c7af073667fe8776e98d8e883f5150fdaae9d8b  reproduction.zip
+a778167a7aad8359a347cfe8212ee32cc9af40567cc3cc0361a8f6c29d5476e6  reproduction.zip
 27 files verified on fresh extraction. Independent finite rerun matched evidence/finite.log.
 bounded Lean build: exact topological plan contains 2 modules
 bounded Lean build: dependency selection contains 1 modules
@@ -24,13 +24,13 @@ info: TetraStereo/Combinatorics/SevenClosure.lean:167:0: 'Graviterra.SevenClosur
 Build completed successfully (1210 jobs).
 bounded Lean build: completed [1/2] modules
 replaying TetraStereo.Combinatorics.SevenClosure
-MemoryPeak=426934272 SwapPeak=0
+MemoryPeak=431595520 SwapPeak=0
 replaying TetraStereo.Combinatorics.SevenClosure
 MemoryMax=4294967296 MemorySwapMax=0
 bounded Lean build: exact topological plan contains 2 modules
 bounded Lean build: dependency selection contains 1 modules
 bounded Lean build: [1/2] TetraStereo/Combinatorics/SevenModel.lean
-ℹ [2677/2677] Built TetraStereo.Combinatorics.SevenModel (66s)
+ℹ [2677/2677] Built TetraStereo.Combinatorics.SevenModel (72s)
 info: TetraStereo/Combinatorics/SevenModel.lean:839:0: 'Graviterra.SmallImage.RankMetric.count_split' depends on axioms: [propext, Classical.choice, Quot.sound]
 info: TetraStereo/Combinatorics/SevenModel.lean:840:0: 'Graviterra.SmallImage.RankMetric.loss_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
 info: TetraStereo/Combinatorics/SevenModel.lean:841:0: 'Graviterra.SmallImage.RankMetric.triangle' depends on axioms: [propext, Classical.choice, Quot.sound]
@@ -158,10 +158,19 @@ info: TetraStereo/Combinatorics/SevenModel.lean:7266:0: 'Graviterra.Exterior.mod
 info: TetraStereo/Combinatorics/SevenModel.lean:7317:0: 'Graviterra.Exterior.model_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
 info: TetraStereo/Combinatorics/SevenModel.lean:7318:0: 'Graviterra.Exterior.model_antitone' depends on axioms: [propext, Classical.choice, Quot.sound]
 info: TetraStereo/Combinatorics/SevenModel.lean:7319:0: 'Graviterra.Exterior.add_scores' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/SevenModel.lean:7643:0: 'Graviterra.Exterior.grid_sum_of_limits' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/SevenModel.lean:7736:0: 'Graviterra.Exterior.level_gaussian' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/SevenModel.lean:7737:0: 'Graviterra.Exterior.level_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/SevenModel.lean:7738:0: 'Graviterra.Exterior.level_tails' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/SevenModel.lean:7739:0: 'Graviterra.Exterior.level_left' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/SevenModel.lean:7804:0: 'Graviterra.Exterior.continuous_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/SevenModel.lean:7805:0: 'Graviterra.Exterior.model_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/SevenModel.lean:7806:0: 'Graviterra.Exterior.sum_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/SevenModel.lean:7807:0: 'Graviterra.Exterior.sum_congr' depends on axioms: [propext, Classical.choice, Quot.sound]
 Build completed successfully (2677 jobs).
 bounded Lean build: completed [1/2] modules
 replaying TetraStereo.Combinatorics.SevenModel
-MemoryPeak=1434554368 SwapPeak=0
+MemoryPeak=1483456512 SwapPeak=0
 replaying TetraStereo.Combinatorics.SevenModel
 bounded Lean build: exact topological plan contains 1 modules
 bounded Lean build: dependency selection contains 1 modules
@@ -170,7 +179,7 @@ MemoryMax=4294967296 MemorySwapMax=0
 bounded Lean build: exact topological plan contains 1 modules
 bounded Lean build: dependency selection contains 1 modules
 bounded Lean build: [1/1] TetraStereo/Combinatorics/SevenTransport.lean
-ℹ [842/842] Built TetraStereo.Combinatorics.SevenTransport (2.1s)
+ℹ [842/842] Built TetraStereo.Combinatorics.SevenTransport (2.0s)
 info: TetraStereo/Combinatorics/SevenTransport.lean:110:0: 'Graviterra.Seven.fixedD' does not depend on any axioms
 info: TetraStereo/Combinatorics/SevenTransport.lean:111:0: 'Graviterra.Seven.fixedG' does not depend on any axioms
 info: TetraStereo/Combinatorics/SevenTransport.lean:112:0: 'Graviterra.Seven.glue' depends on axioms: [propext]
@@ -186,5 +195,5 @@ info: TetraStereo/Combinatorics/SevenTransport.lean:182:0: 'Graviterra.Seven.ato
 Build completed successfully (842 jobs).
 bounded Lean build: completed [1/1] modules
 replaying TetraStereo.Combinatorics.SevenTransport
-MemoryPeak=423739392 SwapPeak=0
+MemoryPeak=432869376 SwapPeak=0
 replaying TetraStereo.Combinatorics.SevenTransport

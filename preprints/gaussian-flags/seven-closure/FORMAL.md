@@ -2,15 +2,29 @@
 
 Three binary coordinates have seven nonzero linear readings. Can two paths to the last reading agree at every threshold while separate groups of coordinates remain independent, even after rational matrix operations?
 
-The key point in the Lean proof is that **the same subspaces satisfy all three tests below**. Start at [`model`](lean/TetraStereo/Combinatorics/SevenModel.lean#L7111). Fix an ultrafilter on the natural numbers containing the tails. For each binary basis, weight vector and threshold, this definition returns an actual rational subspace. Each basis indexes a summand of the regular representation of the binary general linear group.
+The key point in the Lean proof is that **the same subspaces satisfy all four tests below**. Start at [`model`](lean/TetraStereo/Combinatorics/SevenModel.lean#L7111). Fix an ultrafilter on the natural numbers containing the tails. For each binary basis, weight vector and threshold, this definition returns an actual rational subspace. Each basis indexes a summand of the regular representation of the binary general linear group.
 
 | Test on that family | Checked conclusion |
 |---|---|
 | [Two paths](lean/TetraStereo/Combinatorics/SevenModel.lean#L7213) | `model_TG` proves that the image of the seventh cut under the swap equals the original seventh cut for every real threshold. The starting cut uses the first coordinate. The two maps come from the swap and shear matrices. |
 | [Joint Gaussian ranks](lean/TetraStereo/Combinatorics/SevenModel.lean#L7134) | `model_rank` gives the rank of the intersection of any nonempty finite family of cuts admitting a common binary frame. It allows independently chosen representatives, ties, zero weights and both signs. |
 | [Exact independence](lean/TetraStereo/Combinatorics/SevenModel.lean#L7244) | `model_product` proves that the rank of the array space is the product of the two ranks. It applies in any binary frame to a two-coordinate plane and the remaining coordinate. The plane inputs can each use a different invertible two-by-two binary change of basis. |
+| [Continuous sum](lean/TetraStereo/Combinatorics/SevenModel.lean#L7757) | For every pair, `model_sum` constructs an adapted frame in which adding the weights gives exactly the cut determined by all rational rectangles. [The cut is unique](lean/TetraStereo/Combinatorics/SevenModel.lean#L7780). |
 
 [The two-flag theorem](lean/TetraStereo/Combinatorics/SevenModel.lean#L7293) removes the common-frame assumption for every pair. It finds a frame and a permutation of the second weight list that work for all thresholds. In those coordinates the exact finite score covariance at every positive slot count is the dot product of the paired weights. The proof uses [simultaneous adaptation](lean/TetraStereo/Combinatorics/SevenModel.lean#L3062) and [invariance under changing representatives](lean/TetraStereo/Combinatorics/SevenModel.lean#L7115). An arbitrary larger family may lack a common frame.
+
+## What determines the sum of two continuous flags?
+
+The sum of two scores is easy to write down in coordinates. The difficulty is to recover its cuts using just the two input flags. A family of tests achieves that.
+
+Fix a real cutoff $t$. For every positive tolerance $\delta$, consider all rational pairs $(a,b)$ with $a+b>t-\delta$. Take the intersection of the first flag at $a$ with the second at $b$. Consider every distinguished subspace that contains all those rectangles for that tolerance. A distinguished test space lies below the sum at $t$ exactly when it lies in every such upper bound, for every tolerance. This characterizes a unique cut in the distinguished lattice. It avoids taking an infinite algebraic sum in the ambient vector space.
+
+[The formal test](lean/TetraStereo/Combinatorics/SevenModel.lean#L7575) makes no reference to the scores or the common frame. [The proof](lean/TetraStereo/Combinatorics/SevenModel.lean#L7584) has two parts.
+
+* In a bounded window for the first score, [finitely many rational rectangles](lean/TetraStereo/Combinatorics/SevenModel.lean#L7461) cover all score pairs with sum at least $t$. [Only the two tails](lean/TetraStereo/Combinatorics/SevenModel.lean#L7549) can escape. Their ranks go to zero.
+* Conversely, the sum cut at $t-\delta$ contains every rectangle for that tolerance. Left continuity recovers the inclusive cut at $t$. This also handles cancellation when the combined weights are all zero.
+
+[The conclusion for every pair](lean/TetraStereo/Combinatorics/SevenModel.lean#L7757) uses a common frame in the proof. Its order test uses the original two flags. Taking the output itself as the test space in both directions shows that different successful choices of frame produce the same sum.
 
 ## Why independence survives changing coordinates
 
@@ -27,8 +41,10 @@ The two tests are finite expressions built from cuts, zero, full space, sums, in
 
 ## Scope
 
-[The written proof](SEVEN.md) goes further. Lean checks addition of finite scores, monotonicity of threshold cuts, joint rank limits and finite covariance. The passage to the intrinsic continuous flag sum and the metric midpoint argument in §4 remain written arguments. The Gaussian mass calculation uses the explicit grid definition above. This package does not prove a separate identification with a named Mathlib multivariate Gaussian measure. The higher-dimensional extensions, replication, rigidity and shear examples have their own stated evidence.
+[The written proof](SEVEN.md) goes further. Lean checks the continuous rectangle formula, including its boundary convention. Identifying the resulting midpoint by the metric inequality against every external test flag in §4 remains a written argument. The Gaussian mass calculation uses the explicit grid definition above. This package does not prove a separate identification with a named Mathlib multivariate Gaussian measure. The higher-dimensional extensions, replication, rigidity and shear examples have their own stated evidence.
 
 The result concerns binary linear readings. It leaves finite-dimensional rational approximation and the additional axioms for an absolute shtuka open.
 
 [Replay instructions](README.md#verification) · [Kernel log](evidence/lean.log) · [Finite checks](evidence/finite.log)
+
+[First release and original kernel log](https://github.com/graviterra/mathematics/tree/ce9cb771de605e954323f3133a7bb86808c1a24d/preprints/gaussian-flags/seven-closure) · [First release archive](https://raw.githubusercontent.com/graviterra/mathematics/ce9cb771de605e954323f3133a7bb86808c1a24d/preprints/gaussian-flags/seven-closure/reproduction.zip)
