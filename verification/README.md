@@ -1,5 +1,8 @@
 # How to check a claim
 
+[**Clar numbers and spin measurements**](../preprints/clar-readout/2026-12-17/verification.md) · [Exact finite checks](../preprints/clar-readout/2026-12-17/check_clar_readout.py) · [Lean target hashes](../preprints/clar-readout/2026-12-17/lean/checked-targets.sha256)
+
+
 The original [Stereolib library](../preprints/library.csv) is pinned to revision `9419aa0`. Two 14 December development archives supply the local geometry extracts. The [studies in families 012–019](../preprints/) use a [second Stereolib revision](https://github.com/graviterra/stereolib/commit/a03da418a67a4122d98554c581d9f0e74ff4c3f0). The [manuscript archive](../manuscript/) includes the drafts and verification data. All [106 study packages](packages/) are available offline and covered by the edition manifest. Use the package checksums to verify each ZIP. Where the register describes remote sources it still refers to the historical pinned revision.
 
 [Gaussian filtrations](../preprints/gaussian-flags/) · [Two-bit replay](../preprints/gaussian-flags/absolute-filtration/#reproduction) · [Independence replay](../preprints/gaussian-flags/absolute-independence/#replay) · [Nested covariance](../preprints/gaussian-flags/nested-geometry/#verification) · [Archive checksums](records/gaussian-flags.sha256)

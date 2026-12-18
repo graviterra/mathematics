@@ -1,0 +1,18 @@
+bounded Lean build: exact topological plan contains 6730 modules
+bounded Lean build: dependency selection contains 16 modules
+  TetraStereo.KernelOnly
+  TetraStereo.Combinatorics.UniversalMolClarFiber
+  TetraStereo.Combinatorics.UniversalMolClarStripes
+  TetraStereo.Combinatorics.UniversalMolClarPacking
+  TetraStereo.Combinatorics.UniversalMolClarCube
+  TetraStereo.Combinatorics.UniversalMolClarBudget
+  TetraStereo.Combinatorics.UniversalMolClarCircle
+  TetraStereo.Combinatorics.UniversalMolClarExamples
+  TetraStereo.Combinatorics.UniversalMolClarInertia
+  TetraStereo.Combinatorics.UniversalMolClarReadout
+  TetraStereo.Combinatorics.UniversalMolClarSpan
+  TetraStereo.Combinatorics.UniversalMolClarOrthogonal
+  TetraStereo.Combinatorics.UniversalMolClarLaw
+  TetraStereo.Combinatorics.UniversalMolClarThreshold
+  TetraStereo.Combinatorics.UniversalMolResonancePhase
+  TetraStereo.Combinatorics.UniversalMolClarReadings

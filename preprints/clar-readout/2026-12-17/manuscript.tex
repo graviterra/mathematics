@@ -1,0 +1,637 @@
+\documentclass[11pt]{article}
+\usepackage[letterpaper,left=1.04in,right=1.04in,top=1.02in,bottom=1.03in,headheight=16pt]{geometry}
+\usepackage{amsmath,amsthm,amssymb,booktabs,mathtools,array}
+\usepackage{microtype,tikz,xcolor,graphicx,fancyhdr,enumitem}
+\usepackage{hyperref}
+\definecolor{sea}{HTML}{006A6B}
+\definecolor{ink}{HTML}{162940}
+\definecolor{rust}{HTML}{AE451B}
+\definecolor{fog}{HTML}{EAF4F2}
+\definecolor{grayline}{HTML}{A7B5C1}
+\hypersetup{colorlinks=true,urlcolor=sea,linkcolor=sea,citecolor=sea,
+pdftitle={How many phases can a benzenoid hide?},pdfauthor={Graviterra}}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\sffamily\small\color{sea}Clar covers and spin measurements}
+\fancyhead[R]{\sffamily\small\color{ink}Research draft}
+\fancyfoot[L]{\small\sffamily\color{ink}17 December 2026}
+\fancyfoot[R]{\small\sffamily\color{ink}\thepage}
+\renewcommand{\headrulewidth}{.32pt}
+\setlist{nosep,leftmargin=1.6em}
+\renewcommand{\arraystretch}{1.17}
+\setlength{\parskip}{3pt}
+\setlength{\parindent}{1.15em}
+\setlength{\emergencystretch}{2em}
+\raggedbottom
+\newtheoremstyle{result}{8pt}{6pt}{\itshape}{}{\color{sea}\bfseries}{.}{.45em}{}
+\theoremstyle{result}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{prop}[theorem]{Proposition}
+\newtheorem{cor}[theorem]{Corollary}
+\newcommand{\C}{\mathbb C}
+\newcommand{\R}{\mathbb R}
+\newcommand{\Z}{\mathbb Z}
+\newcommand{\vb}{\mathcal V}
+\newcommand{\M}{\mathcal M}
+\newcommand{\cl}{\operatorname{Cl}}
+\newcommand{\rank}{\operatorname{rank}}
+\newcommand{\tr}{\operatorname{tr}}
+\newcommand{\ket}[1]{\lvert #1\rangle}
+\newcommand{\bra}[1]{\langle #1\rvert}
+\newcommand{\inner}[2]{\langle #1\mid #2\rangle}
+\newcommand{\norm}[1]{\lVert #1\rVert}
+\newcommand{\ii}{\mathrm i}
+\newcommand{\one}{\mathbf 1}
+\newcommand{\XZ}{\mathsf{XZ}}
+\newcommand{\ZZ}{\mathsf Z}
+\newcommand{\wt}{\operatorname{wt}}
+\newcommand{\paper}[2]{\href{#1}{\textit{#2}}}
+\newcommand{\arxiv}[1]{\href{https://arxiv.org/abs/#1}{arXiv:#1}}
+\begin{document}
+\thispagestyle{empty}
+\noindent{\sffamily\small\bfseries\color{sea}MATHEMATICAL CHEMISTRY \enspace / \enspace QUANTUM INFORMATION}
+\hfill{\sffamily\small Graviterra \enspace 17 December 2026}
+\par\noindent{\color{sea}\rule{\linewidth}{1.1pt}}
+\vspace{8pt}
+
+{\noindent\huge\bfseries\color{ink}How many phases can a benzenoid hide?\par}
+\vspace{5pt}
+{\noindent\Large\color{sea}Clar covers, singlet measurements and state identification\par}
+\vspace{12pt}
+
+\noindent\textbf{Abstract.}
+Consider the span of nearest-neighbour singlet coverings of a finite hexagonal system with a perfect matching. Measure each spin along either of two fixed perpendicular axes, with the choice made independently at every site. We prove that the largest number of pure rays giving the same full probability tables is $2^{\cl(G)}$, where $\cl(G)$ is the Clar number. This many \emph{mutually orthogonal} states can give those tables. The proof relates factorization of the spin amplitude polynomial to disjoint alternating cycles. A pair of isolating spin strings for every occupied bond prevents a tensor factorization from cutting that bond.
+
+Restricting all sites to one common axis changes the answer. A 50-site hexagonal system of Clar number seven admits a continuous circle of distinct solutions, although a generic vector is determined up to conjugation on every hexagonal system. We give a sufficient condition for the finite formula to survive this restriction.
+
+Finally, fix a Clar cover with $k\ge1$ hexagons. To determine every state of rank at most $r$ supported on its covering space, even against arbitrary physical density operators, the exact order of reduced density matrices needed is
+\[
+\boxed{\displaystyle 2k+\min\{k,1+\lfloor\log_2 r\rfloor\}.}
+\]
+The proof uses the inertia of Pauli expansions with a minimum number of $Y$ factors and the two dimer ground states of a six-site ring.
+
+\medskip
+\noindent{\sffamily\bfseries\color{sea}Three experiments on the same graph}\par
+\noindent\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}>{\raggedright\arraybackslash}p{.26\linewidth}>{\raggedright\arraybackslash}p{.31\linewidth}>{\raggedright\arraybackslash}p{.36\linewidth}@{}}
+\toprule
+Data & Target family & What the data determine\\
+\midrule
+All local $X/Z$ choices & Pure matching states & At most $2^{\cl(G)}$ rays, sharply\\
+One common axis & Pure matching states & Generically up to conjugation, sometimes a continuum\\
+Marginals on up to $t$ sites & States of bounded rank on a fixed Clar cover & A unique state at the threshold above\\
+\bottomrule
+\end{tabular*}
+
+\vfill
+\noindent{\small\textbf{Scope.} All statements concern exact, labelled spin probabilities. A matching state here may be an arbitrary coherent superposition. A full table can require exponentially many entries. No preparation, Hamiltonian fit or experimental assignment for a hydrocarbon is assumed.}
+\newpage
+\section{The inverse problem}
+
+In a drawing of a benzenoid, replacing each of $k$ disjoint aromatic sextets by either alternation gives $2^k$ drawings. Klein explicitly described this count and considered linear combinations of the drawings \cite[Sec.~14]{klein}. The resonance graph records the same independent choices as a cube \cite[Thm.~2.8]{cube}. There is a different count to ask for once the drawings represent spin states. How many physically distinct pure states can one probability table represent? Even the two alternations of one hexagon overlap, so counting drawings does not answer this question.
+
+Let $G=(L\sqcup R,E)$ be a simple finite subgraph of the honeycomb lattice with a perfect matching. Write $|L|=|R|=m$ and let $\M$ be the set of perfect matchings. By a \emph{hexagonal system} we mean a finite 2-connected plane honeycomb graph with every bounded face a unit hexagon. We impose this more restrictive condition explicitly where needed. A \emph{Clar cover} is a spanning subgraph whose components are hexagonal faces and isolated edges. Its number of faces is at most the Clar number $\cl(G)$.
+
+A matching $P$ assigns to $j\in R$ a partner $P(j)\in L$. Use an ordered singlet on each edge, always left site first, and write
+\[
+ \ket P=\bigotimes_{j\in R}
+ \frac{\ket{0_{P(j)}1_j}-\ket{1_{P(j)}0_j}}{\sqrt2},
+ \qquad
+ \vb(G)=\operatorname{span}_{\C}\{\ket P:P\in\M\}.
+\]
+Tensor factors are reordered by site without signs. Rays identify unit vectors differing by an overall phase. We count conjugate rays separately whenever they are different. Conjugation is in the computational basis. All vectors in $\vb(G)$ are total singlets, invariant under every common $\mathrm{SU}(2)$ rotation.
+
+For a unit vector $\psi=\sum_P a_P\ket P$, consider two data sets.
+\begin{itemize}
+\item $\ZZ(\psi)$ consists of the probabilities of all labelled computational spin strings. Changing the common axis adds no information for singlets.
+\item $\XZ(\psi)$ consists of the joint outcome probabilities for every assignment of either Pauli $X$ or Pauli $Z$ to each site. This permits different choices on different sites in the same run.
+\end{itemize}
+Write $\mathcal F_D(\psi)$ for the pure rays in $\vb(G)$ with the same data $D$ as $\psi$. Later we specify when competitors can be taken from the full Hilbert space.
+
+For one axis let $z$ be the left bits and $w$ the \emph{complemented} right bits. Then
+\begin{equation}\label{eq:amp}
+ \inner{z,1-w}{\psi}=2^{-m/2}(-1)^{|z|}\sum_{P:w=z\circ P} a_P .
+\end{equation}
+Thus all compatible drawings contribute with the same basis sign. Two drawings together force the stored bits to be constant on each transition loop, including doubled edges. If their union has $c$ components, their inner product is $2^{c-m}$. These are the usual valence-bond rules \cite{beach,tang}. Normalization uses this Gram matrix.
+
+
+\subsection{What has to be proved}
+
+Let $a(G)$ be the maximum number of vertex-disjoint cycles alternating with respect to \emph{one} perfect matching. Equivalently, maximize the number of nontrivial loops of $P+Q$ over all pairs. One direction follows by taking the loop alternations, the other by flipping a disjoint family simultaneously. The graph theory input for hexagonal systems is
+\begin{equation}\label{eq:graph}
+ a(G)=\max_{P\in\M} f(G,P)=\cl(G),
+\end{equation}
+where the forcing number $f(G,P)$ is the fewest edges of $P$ that determine it uniquely. The first equality uses the planar bipartite minimax theorem \cite{pk}. For the second, Xu, Bian and Zhang state their Theorem 9 for elementary systems \cite{xu}. Zhou and Zhang's Theorems 1.3, 1.4 and 3.1 give the required scope including systems with fixed bonds \cite{zhou}. Their Theorem 3.1 alone with the minimax identity suffices, since a maximizing matching has that many disjoint alternating hexagons.
+
+The step needed for the inverse problem is to relate a product decomposition of a physical spin vector to its allowed edges. Linear independence of honeycomb dimer states was proved by Chayes, Chayes and Kivelson \cite[Thm.~B]{cck}, with extensions to other lattices by Wildeboer and Seidel \cite{ws}. Independence by itself would not show that tensor factors respect the bonds.
+
+\begin{theorem}[Two local axes]\label{thm:capacity}
+For any finite honeycomb subgraph as above, factor a nonzero $\psi\in\vb(G)$ into its finest tensor product over disjoint site sets. Let $b(\psi)$ count the factors that cannot be made real by an overall phase. Then
+\[
+ |\mathcal F_{\XZ}(\psi)|=2^{b(\psi)},\qquad
+ \max_\psi|\mathcal F_{\XZ}(\psi)|=2^{a(G)}.
+\]
+The first count remains exact among all pure physical competitors. A largest fiber can consist of mutually orthogonal rays. In particular, for a hexagonal system the largest count and the largest orthogonal count both equal $2^{\cl(G)}$.
+\end{theorem}
+
+\section{Spin strings that isolate a bond}
+
+Call $P$ active if $a_P\ne0$. An outcome isolates $P$ if its only compatible matching is $P$. The following strengthened form of isolation uses the geometry of the honeycomb.
+
+\begin{lemma}[Two witnesses for each edge]\label{lem:stripe}
+For each $P\in\M$ and $v\in L$ there are two outcomes isolating $P$ whose physical strings differ exactly at the endpoints of the matched edge through $v$.
+\end{lemma}
+\begin{proof}
+Identify left sites with a triangular lattice. After a translation and a rotation by a multiple of $120^\circ$, each right site has possible neighbours
+$(s,t),(s+1,t),(s,t+1)$, some possibly absent. Arrange that $v=(0,0)$ is the apex of its matched triangle, whose base lies in row $-1$.
+
+Contract the matching. At a left site $u$ draw arcs to the other available left neighbours of its matched right site. With $w=z\circ P$, a distinct compatible matching exists exactly when this directed graph has a monochromatic cycle. Indeed a second matching permutes the left sites along such cycles, and a single directed cycle suffices to change partners.
+
+Colour each left site by the parity of its row. A monochromatic arc stays in a row and joins consecutive sites. There is no directed digon because two left sites share at most one right neighbour. Thus each row is acyclic. Now flip the colour of $v$ alone and recalculate $w$. A new monochromatic cycle would have to leave $v$ for row $-1$. Incoming arcs to $v$ come from row $0$ or $1$, since the other triangles have $v$ on their base. A monochromatic return would have to come from row $1$. The rest of the path stays in row $-1$, an impossibility. The two strings therefore isolate $P$ and differ precisely as asserted.
+\end{proof}
+
+\begin{figure}[ht]
+\centering
+\begin{tikzpicture}[x=1.27cm,y=1cm,>=stealth]
+\foreach \shiftx/\changed/\labeltext in {0/0/Row parity,5.9/1/One flip}{
+\begin{scope}[xshift=\shiftx cm]
+ \fill[fog] (0,0)--(-.5,-1)--(.5,-1)--cycle;
+ \foreach \y in {-1,0,1}{
+  \foreach \j in {-1,0,1}{\draw[grayline] (\j+0.5*\y,\y)--++(1,0);}
+  \foreach \j in {-1,0,1,2}{
+   \ifnum\y=0 \def\clr{sea}\else\def\clr{rust}\fi
+   \fill[\clr] (\j+0.5*\y,\y) circle(3.5pt);
+  }
+ }
+ \foreach \x in {-.5,.5}{\draw[ink,thick,->,shorten >=5pt,shorten <=5pt] (0,0)--(\x,-1);}
+ \foreach \x/\y in {-1/0,1/0,-.5/1,.5/1}{\draw[grayline,->,shorten >=6pt,shorten <=5pt] (\x,\y)--(0,0);}
+ \ifnum\changed=1 \fill[rust] (0,0) circle(4pt);\else\fill[sea] (0,0) circle(4pt);\fi
+ \draw[ink] (0,0) circle (5.3pt);
+ \node[above right,inner sep=5pt] at (0,0) {$v$};
+ \node[font=\small\sffamily] at (.5,-1.42) {\labeltext};
+\end{scope}}
+\end{tikzpicture}
+\caption{Local possibilities after contraction. Dark arrows leave the marked vertex. Pale arrows mark possible incoming directions, which need not all occur. After the flip a monochromatic return path would have to change rows away from $v$.}
+\end{figure}
+
+Equation~\eqref{eq:amp} now isolates every coefficient in an amplitude and its modulus in a probability. This also proves linear independence directly. A stronger consequence is useful here.
+
+\begin{samepage}
+\begin{cor}[Cuts and products]\label{cor:cut}
+A set of sites $U$ has a constant number of up spins across all nonzero computational outcomes of $\psi$ exactly when no active matching crosses its boundary. In that case the number is $|U|/2$. Every tensor factorization of $\psi$ over site blocks respects all active edges.
+\end{cor}
+\end{samepage}
+\begin{proof}
+An active crossing edge would give two nonzero outcomes from Lemma~\ref{lem:stripe} whose counts in $U$ differ by one. Conversely, internal singlets contribute one up spin each. For a product state the computational support is a Cartesian product. Its total up count is fixed at $m$, so the count on each factor is fixed separately.
+\end{proof}
+
+The minimal nonempty constant-count sets are the components of the union of active edges. This statement allows arbitrary phases. Disconnected active edges need not give a tensor product, since coefficients on separate components can be correlated.
+
+\section{From probability tables to independent conjugations}
+
+\subsection{A polynomial for the physical spins}
+
+For any $N$-qubit vector, form the polynomial
+\[
+ B_\psi(u)=\sum_{x\in\{0,1\}^N}\psi_x\prod_{j=1}^N u_{j,x_j}.
+\]
+Each site has its own pair of variables. Write $\overline B$ for coefficient conjugation only. For real $u$, the product $B_\psi\overline B_\psi$ is the intensity of a real product probe, with the known norm factors left in place.
+
+\begin{lemma}[Factor choices]\label{lem:poly}
+Two unit vectors have the same $\XZ$ data if and only if their polynomials have the same product with their conjugates. The pure solutions up to phase are precisely the independent conjugations of the finest tensor factors.
+\end{lemma}
+\begin{proof}
+The product has homogeneous degree two at each site. The evaluations of a binary quadratic at $(1,0),(0,1),(1,1)/\sqrt2$ determine it. Taking tensor products gives the assertion, since these are outcomes of $Z$ and $X$. Conversely the product determines every such evaluation.
+
+Factor $B_\psi$ over $\C$. For any site, the minimum and maximum degrees in its variable pair add under multiplication, because the extreme homogeneous parts multiply without vanishing. Both degrees for the whole polynomial are one. Every factor is therefore homogeneous at that site and exactly one irreducible factor uses it. The factors partition the sites. Polynomial multiplication on disjoint site sets is tensor product, so these irreducibles give the unique finest decomposition up to rescaling and reordering.
+
+A nonconstant factor cannot be associated to another factor or its conjugate because the site sets are disjoint. Unique factorization of $B_\psi\overline B_\psi$ forces one member of each conjugate pair into any candidate polynomial, counting a factor proportional to its conjugate only once. Such a factor is real after rescaling. The global modulus is fixed. Conversely every choice gives the same product. This proves the claim, including the absence of additional continuous choices.
+\end{proof}
+
+This argument is closely related to Hayes' factorization of multidimensional Fourier ambiguities \cite{hayes,bee}. Substituting $(1+z_j,\ii(1-z_j))$ at each site gives real directions up to scalar on the unit circle. Reversing exponents in the unit box and conjugating coefficients fixes both linear forms. Thus the conjugate-reciprocal operation in Fourier coordinates becomes coefficient conjugation here. We give the direct proof to keep track of sites, including factors supported on individual sites. Conjugate phase retrieval with real measurement vectors is studied in \cite{evans}.
+
+\subsection{Counting the admissible choices}
+
+\begin{proof}[Proof of Theorem~\ref{thm:capacity}]
+Write the finest product as $\bigotimes_j\psi_j$ on site sets $U_j$. By Corollary~\ref{cor:cut}, every active drawing is a product of matchings internal to these sets. Thus $\psi$ lies in the tensor product of the spaces $\vb(G[U_j])$. Contracting against suitable linear functionals on the other factors shows $\psi_j\in\vb(G[U_j])$. Each space is closed under conjugation. All $2^{b(\psi)}$ choices in Lemma~\ref{lem:poly} therefore lie in the original span.
+
+Each factor that is nonreal up to phase needs at least two distinct matchings. Choose a reference matching in each factor. In each nonreal factor take a nontrivial cycle of its symmetric difference with another active matching. These cycles are disjoint and alternate with respect to the union of the references. Hence $b(\psi)\le a(G)$.
+
+For the converse choose $k=a(G)$ disjoint cycles alternating for a common matching. On one cycle of length $2\ell$ let $A,B$ be the two normalized dimer vectors. Their overlap is $s=2^{1-\ell}$, by \eqref{eq:amp}. Put
+\begin{equation}\label{eq:orth}
+ e_0=A,\qquad e_1=\frac{B-sA}{\sqrt{1-s^2}},\qquad
+ \xi_\pm=\frac{e_0\pm\ii e_1}{\sqrt2}.
+\end{equation}
+This real orthonormal basis gives two orthogonal conjugate vectors, indistinguishable by real product probes. Take their independent tensor products and keep the remaining matched edges fixed. The resulting $2^k$ rays are mutually orthogonal and have identical $\XZ$ data. Equation~\eqref{eq:graph} finishes the hexagonal case.
+\end{proof}
+
+In particular, the number of perfectly distinguishable classical bits lost to the specified readout is $\cl(G)$ in the worst case. An unrestricted measurement can distinguish the displayed orthogonal family. This claim uses only the stipulated readout and implies no protection against general local quantum operations. Merely taking $A\pm\ii B$ also gives identical readings but fails orthogonality when $s\ne0$.
+
+\subsection{The geometry of equality}
+
+\begin{samepage}
+\begin{cor}[Straight strips]\label{cor:acenes}
+In a hexagonal system, a state attaining the largest $\XZ$ fiber has precisely $\cl(G)$ components larger than a single edge in its active bond union. Each is the boundary of a straight chain of hexagons, possibly with some internal edges of that chain. The state factors over those components and the remaining dimers, with one genuinely complex factor per chain.
+\end{cor}
+\end{samepage}
+\begin{proof}
+Each component of the active union admits a perfect matching and each of its edges belongs to one. A connected component with more than two vertices is elementary. Its outer boundary is alternating for some perfect matching by the plane elementary graph theorem \cite{plane}. Choosing these matchings independently gives a simultaneous alternating family. There can be at most $\cl(G)$ such components. By the proof of Theorem~\ref{thm:capacity}, equality requires at least one per nonreal factor and no others. A component consisting of a single edge contributes a fixed tensor factor.
+
+The outer cycles now form a maximum packing for a matching of maximum forcing number. Zhou and Zhang \cite[Lemma 3.2]{zhou} show that their interiors are disjoint and that the graph on and inside each cycle in the ambient hexagonal system is a linear chain. All its sites are on the boundary. This gives the asserted form, without requiring every possible internal edge to be active.
+\end{proof}
+
+In particular a phase bit need not sit on one face. The two outer alternations of naphthalene give an example on a ten-cycle. Conversely a product of nonreal states on $\cl(G)$ disjoint such strips, with fixed remaining dimers, attains equality by Lemma~\ref{lem:poly} and the bound on $b$.
+
+
+\section{What fails when all sites use one axis}
+
+The $\ZZ$ experiment is simpler to specify. The following counterexample rules out an unconditional finite upper bound, even if the unknown state is confined to three drawings of a solid benzenoid.
+
+\begin{theorem}[A circle on 50 sites]\label{thm:circle}
+There exists a hexagonal system with $50$ vertices, $66$ edges, $680$ perfect matchings and Clar number seven for which a single $\ZZ$ fiber contains a circle of distinct pure rays. It includes two real rays.
+\end{theorem}
+\begin{proof}
+The coordinate and matching certificate is in Appendix~\ref{sec:cert}. Figure~\ref{fig:loops} shows three drawings $P,Q,R$ of this graph. Both $P+Q$ and $P+R$ form single spanning cycles. Consequently, whenever $P$ is compatible with a stored string, compatibility with $Q$ is equivalent to compatibility with $R$. Each requires the string to be constant on all sites. In the computational basis $\ket P$ and $\ket Q-\ket R$ have disjoint supports. Thus
+\[
+ \psi_\theta=\frac{\ket P+e^{\ii\theta}(\ket Q-\ket R)}{\sqrt{23/8}},
+ \qquad 0\le\theta<2\pi,
+\]
+has the same $\ZZ$ data for every $\theta$. The difference of $Q,R$ consists of two alternating hexagons, giving $\inner Q R=1/16$ and the indicated norm. The two summands are nonzero and orthogonal. Their ratio varies injectively with $e^{\ii\theta}$, even after passage to rays.
+\end{proof}
+
+\newcommand{\loopgraph}[2]{%
+\begin{tikzpicture}[x=.345cm,y=.59756cm,line cap=round,line join=round]
+\foreach \a/\b in {-2/0,-2/1,-2/2,-1/-1,-1/0,-1/1,-1/2,0/-1,0/0,0/1,0/2,1/-2,1/-1,1/0,1/1,2/-2,2/-1}{
+ \draw[grayline,line width=.5pt] (3*\a+2,\a+2*\b)--++(-1,1)--++(-2,0)--++(-1,-1)--++(1,-1)--++(2,0)--cycle;
+}
+\foreach \a/\b in {0/-1,1/0}{
+ \fill[rust!12] (3*\a+2,\a+2*\b)--++(-1,1)--++(-2,0)--++(-1,-1)--++(1,-1)--++(2,0)--cycle;
+}
+\foreach \x/\y [count=\j from 0] in {-7/-3,-7/-1,-7/1,-7/3,-4/-4,-4/-2,-4/0,-4/2,-4/4,-1/-3,-1/-1,-1/1,-1/3,-1/5,2/-4,2/-2,2/0,2/2,2/4,5/-3,5/-1,5/1,5/3,8/-2,8/0}
+ \coordinate (L\j) at (\x,\y);
+\foreach \x/\y [count=\j from 0] in {-8/-2,-8/0,-8/2,-5/-3,-5/-1,-5/1,-5/3,-2/-4,-2/-2,-2/0,-2/2,-2/4,1/-3,1/-1,1/1,1/3,1/5,4/-4,4/-2,4/0,4/2,4/4,7/-3,7/-1,7/1}
+ \coordinate (R\j) at (\x,\y);
+\foreach \v [count=\j from 0] in {0,1,2,4,6,7,3,9,5,10,12,8,14,16,11,17,13,19,15,20,22,18,23,24,21}
+ \draw[sea,line width=2.3pt] (R\j)--(L\v);
+\foreach \v [count=\j from 0] in {#1}
+ \draw[rust,line width=1.45pt] (R\j)--(L\v);
+\foreach \j in {0,...,24}{
+ \fill[ink] (L\j) circle (1.65pt);
+ \filldraw[draw=ink,fill=white,line width=.55pt] (R\j) circle (1.55pt);}
+\node[below] at (0,-4.3) {\sffamily #2};
+\end{tikzpicture}}
+\begin{figure}[ht]
+\centering
+\loopgraph{1,2,3,0,5,6,8,4,10,11,7,13,9,15,16,12,18,14,20,21,17,22,19,23,24}{$P+Q$}
+\hspace{.55cm}
+\loopgraph{1,2,3,0,5,6,8,4,9,11,7,13,15,10,17,12,18,14,20,16,21,22,19,23,24}{$P+R$}
+\caption{Two spanning loops share the thick teal matching $P$. Switching the thin orange matching on the two shaded faces preserves a single loop. Grey edges are unused. Tracing either loop verifies the obstruction without enumerating spin strings.}\label{fig:loops}
+\end{figure}
+
+This failure can be exposed with very limited extra access. Put $X$ only on the two sites of an edge used by $Q$ and by neither $P$ nor $R$, for example $R_8L_{10}$ in the certificate. Fix all other stored bits at zero. The only surviving stored pairs on that edge are $00$ and $11$, with signed amplitude numerators $1$ and $-e^{\ii\theta}$. The joint probability of these spectator outcomes and two positive $X$ results is
+\[
+ \frac{|1-e^{\ii\theta}|^2}{4\cdot 2^{25}\cdot(23/8)}.
+\]
+It determines $\cos\theta$ and therefore leaves just the conjugation ambiguity within this family. Changing one site alone cannot reveal this phase, because the total computational weight is fixed. Also, every two-spin reduction of the family is the same. A two-spin singlet-state marginal commutes with common rotations and is specified by the expectation of $Z\otimes Z$, already contained in $\ZZ$. Conditioning on the other 48 spins is substantive.
+
+\subsection{An exact test for finiteness}
+
+The mechanism producing the circle has a converse. This also distinguishes failure of linear inversion in \eqref{eq:C} below from genuine failure of finite recovery.
+
+\begin{prop}[Finite or continuous]\label{prop:finite}
+All pure $\ZZ$ fibers in $\vb(G)$ are finite if and only if the real matching span contains no two nonzero vectors of disjoint computational support. Equivalently, the one-axis readings identify every real vector up to sign. If finiteness fails, some fiber contains a circle.
+\end{prop}
+\begin{proof}
+Write $l_b$ for the real linear amplitude rows in \eqref{eq:amp}. Real vectors $x,y$ have equal intensities exactly when $l_b(x+y)l_b(x-y)=0$ for every $b$. This gives the real equivalence, also known as the complement property \cite[Thm.~2.8]{bce}. If $u,v$ are disjoint in this sense, normalize them separately. The rays of $(u+e^{\ii\theta}v)/\sqrt2$ give a circle. Conversely any disjoint pair over $\C$ gives a disjoint real pair by choosing a nonzero real or imaginary part of each.
+
+Suppose no such pair exists. In projective matrix space take the closed variety of rank-one matrices $xy^\top$ over $\C$. The linear forms $L_b(xy^\top)=l_b(x)l_b(y)$ have no common zero there. For a fixed nonzero probability vector $p$, impose the homogeneous linear equations $p_c L_b=p_b L_c$ with $p_c\ne0$. The resulting projective set avoids the hyperplane $L_c=0$, since a point there would be a common zero. It is finite by the projective dimension theorem, as every positive-dimensional projective component meets every hyperplane. Each physical solution gives a distinct point $[x\bar x^\top]$ in this set. This proves finiteness.
+\end{proof}
+
+\subsection{Generic recovery still holds}
+
+A missing coefficient can destroy the information in a phase comparison. For nonzero coefficients one can make many such comparisons directly.
+
+\begin{lemma}[A row for a flip]\label{lem:flip}
+For matchings $P,Q$ of a hexagonal system that differ on a single hexagonal face, a computational outcome is compatible with precisely $P$ and $Q$.
+\end{lemma}
+\begin{proof}
+Keep the face. Delete the common matched pairs in the following order. If any vertex remains outside the face, choose an extreme vertex outside its convex hull by maximizing a generic linear functional separating an outside vertex from the face. The three honeycomb edge vectors at a site sum to zero, so this vertex has at most two remaining neighbours. Delete it with its partner. Repeat. No additional lattice site lies in the closed facial hexagon.
+
+Give the six face sites one stored bit, then reinsert pairs in reverse order. Give both sites of a returning pair a bit opposite the lone alternative neighbour of the chosen extreme endpoint if that neighbour exists. In any compatible matching the restored pair is forced at that step. In forward deletion order each pair must therefore be present, and only the two facial choices remain.
+\end{proof}
+
+\begin{prop}[Generic recovery from at most $2n$ entries]\label{prop:generic}
+Let $n=|\M|$. For a hexagonal system a fixed set of at most $2n$ labelled outcome probabilities in $\ZZ$ determines a generic vector in $\vb(G)$ up to overall phase and conjugation. This statement holds outside a measure-zero exceptional set. Every vector with all $n$ coefficients nonzero has a finite $\ZZ$ fiber of size at most $2^{n-1}$.
+\end{prop}
+\begin{proof}
+The graph joining matchings by facial flips is connected \cite{flip,survey}. Select a spanning tree. Lemmas~\ref{lem:stripe} and~\ref{lem:flip} supply the $n$ moduli and the $n-1$ quantities $|a_P+a_Q|$ on its edges, up to the common known factor in \eqref{eq:amp}. When no coefficient vanishes, each edge angle has a known cosine. Fix the root phase. Taking either sign per edge yields at most $2^{n-1}$ solutions.
+
+One more entry, the all-zero stored string, gives $|\sum_P a_P|^2$. Write the original edge angles as $\delta_e$ and the moduli as $r_P$. Changing signs of a proper nonempty subset of tree edges changes this last trigonometric polynomial unless an exceptional equality holds. Indeed a pair of adjacent tree edges has different sign choices at some boundary of that subset. For the endpoints of this two-edge path the coefficient of $2r_P r_Q$ changes from $\cos(\delta_e+\delta_f)$ to $\cos(\delta_e-\delta_f)$ or the reverse, with path orientations absorbed in the angles. These functions differ. The finitely many proper changes therefore fail outside a finite union of proper real-analytic zero sets. Homogeneity permits the same conclusion on the physical unit sphere. Reversing every sign is conjugation. When $n\le2$ the proper changes do not arise.
+\end{proof}
+
+Thus the circle is an exceptional sparse family. Replacing generic uniqueness by uniform uniqueness would miss it. This reconstruction need not be efficient in $n$ and dividing by small moduli is poorly conditioned.
+
+\subsection{When the one-axis and two-axis fibers coincide}
+
+For an edge variable $t_e$, put $t^P=\prod_{e\in P}t_e$ and $F=\sum_P a_P t^P$. Let $D=P+Q$ range over distinct multisets of edges, retaining multiplicity. Define $C_{bD}$ to be one when the stored colouring $b=(z,w)$ is constant along each edge of $D$, zero otherwise. Expanding \eqref{eq:amp} yields
+\begin{equation}\label{eq:C}
+ 2^m p_b=\sum_D C_{bD}[t^D](F\overline F).
+\end{equation}
+After scaling each column by $2^{-c(D)}$ this is the fair partition-colouring operator of Forsström and Steif \cite{divide}, restricted to transition partitions and with possible repetitions. Their ambient rank calculation does not imply independence here. In Figure~\ref{fig:loops}, two distinct multisets have exactly the same column.
+
+\begin{prop}[A sufficient one-axis criterion]\label{prop:C}
+If $C$ has full column rank over $\R$, then $\mathcal F_\ZZ(\psi)=\mathcal F_\XZ(\psi)$ in the matching span for every pure $\psi$.
+\end{prop}
+\begin{proof}
+The data recover $F\overline F$. In $F$, the grading by edges incident to each vertex has degree one. As in Lemma~\ref{lem:poly}, each vertex belongs to precisely one irreducible factor. Each edge variable in a factor assigns both endpoints to it. Thus factors use disjoint sites, and each monomial of a factor matches those sites. Equality of $F\overline F$ permits only independent factor conjugations. The matching vector is the corresponding tensor product, so these conjugations preserve all $\XZ$ probabilities. The reverse inclusion holds because $\ZZ$ is a subset of $\XZ$.
+\end{proof}
+
+This condition holds for the 28-site example in Appendix~\ref{sec:cert}. It is also preserved when retaining an edge $uv$ and adding a fresh path $u,a,b,c,d,v$. Indeed, type zero drawings add $ab,cd$ to an old drawing. Type one replaces $uv$ by $ua,bc,dv$. Each new double drawing is determined by its old multiset and the number $h$ of type one members. In a linear relation, extend any old colouring by $a=b\ne u$, $c=d$ (letters denote bits here). This isolates $h=0$ and forces its coefficients to vanish by old independence. For $u=v$ choose $a=u,d=v,b=c\ne u$ to isolate $h=2$. Finally make all six bits equal to test $h=1$. For the latter two classes the old columns vanish on omitted rows with $u\ne v$ since they contain $uv$. This proves the extension claim. No necessity statement is used.
+
+
+\section{Exactly how local can the measurements be?}
+
+Fix a Clar cover $K$ containing $k\ge1$ disjoint hexagons. Freeze the other edges of $K$ as singlets. Allow an arbitrary vector or density operator on the tensor product
+\[
+ \mathcal H_K=\bigotimes_{j=1}^k\operatorname{span}\{A_j,B_j\}
+         \otimes\bigotimes_{e\text{ fixed}}\C\ket{s_e},
+\]
+where $A_j,B_j$ are the two normalized dimer vectors of hexagon $j$. This space has dimension $2^k$. Each hexagon encodes one logical qubit in the real orthonormal basis \eqref{eq:orth} with $s=1/4$. Coefficients may entangle different hexagons. Generally $\mathcal H_K$ is strictly smaller than $\vb(G)$.
+
+Knowledge of every reduced density matrix on at most $t$ sites is equivalent to knowledge of every Pauli expectation of weight at most $t$, where weight counts nonidentity factors. We call $t$ the \emph{order} of these data. The number of settings, sample cost and distances between sites are separate quantities.
+
+\begin{theorem}[Sharp order for a fixed cover]\label{thm:rank}
+For $1\le r\le 2^k$, the smallest order determining every density operator of rank at most $r$ supported on $\mathcal H_K$ among \emph{all} density operators on the physical sites is
+\begin{equation}\label{eq:order}
+ t(k,r)=2k+\min\{k,1+\lfloor\log_2 r\rfloor\}.
+\end{equation}
+For pure targets admitting real coefficients, the smallest order is $2k$.
+\end{theorem}
+
+For $k=4$ the orders are $9,10,11,12$ for ranks $1$, $2$--$3$, $4$--$7$, $8$--$16$, respectively. Real pure targets need eight. An individual product state may be much easier than the worst state of the same rank.
+
+\subsection{Inertia of a missing Pauli sector}
+
+For a Pauli word $W$ on $k$ logical qubits let $\nu(W)$ count its $Y$ factors. We first work without the physical encoding. An observable family is strictly complete at rank $r$ when it distinguishes every state of rank at most $r$ from every other state. The relevant kernel criterion counts eigenvalues of each sign \cite[Thm.~1(a)]{carmeli}, \cite{baldwin}. In the next lemma the number of imaginary Pauli factors controls those counts.
+
+\begin{lemma}[Inertia bound]\label{lem:inertia}
+Let $D$ be a nonzero Hermitian operator with no Pauli term having fewer than $m\ge1$ factors $Y$. It has at least $2^{m-1}$ strictly positive and at least $2^{m-1}$ strictly negative eigenvalues.
+\end{lemma}
+\begin{proof}
+Choose a term with the fewest $Y$ factors, on the set $S$ of size $d\ge m$. Compress all sites outside $S$ against a real product vector. Every term with a $Y$ outside $S$ vanishes. By minimality every remaining term has $Y$ at every site in $S$. Thus the compressed operator is a scalar times $Y^{\otimes d}$. The scalar is nonzero for some choice of the real product vector. Indeed the quadratic forms for $I,X,Z$ on a real pair are $a^2+b^2,2ab,a^2-b^2$, which are linearly independent, as are their tensor products. The selected term supplies a nonzero coefficient. The compression has $2^{d-1}$ eigenvalues of each sign. Restricting a Hermitian form cannot increase either inertia index.
+\end{proof}
+
+\begin{cor}[Logical measurement threshold]\label{cor:logical}
+All logical Pauli words with at most $w$ letters $Y$, $0\le w<k$, are strictly complete at rank $r$ exactly when $r<2^w$. All words with no $Y$ determine a real pure target even against arbitrary complex mixtures.
+\end{cor}
+\begin{proof}
+If $\rho$ has rank at most $r$ and $\sigma$ is a rival, then $D=\rho-\sigma$ is nonpositive on $\ker\rho$, so its positive index is at most $r$. Agreement on the stated words forces each nonzero term of $D$ to have at least $w+1$ letters $Y$. Lemma~\ref{lem:inertia} excludes a nonzero difference when $r<2^w$. At $r\ge2^w$ take the normalized positive and negative parts of $Y^{\otimes(w+1)}\otimes(\ket0\bra0)^{\otimes(k-w-1)}$. These have rank $2^w$ and give equal data.
+
+For the real case write the probe polynomial of the target as $B$, with real coefficients. Splitting the weighted ensemble amplitudes of a rival into real and imaginary parts gives $B^2=\sum_j A_j^2$ by the interpolation in Lemma~\ref{lem:poly}. Freeze all variables except one and write $B=u+vt$, $(A_j)_j=a+bt$. Comparing coefficients gives $\norm{ub-va}^2=0$. Thus $B\partial A_j-A_j\partial B=0$ for every variable, as polynomial identities over $\R$. Each rational function $A_j/B$ is constant in characteristic zero. All ensemble members lie on the target ray.
+\end{proof}
+
+The real conclusion is consistent with real local discriminability on pure states \cite[Lemma 17]{chiribella} and the random-$XZ$ real-pure reconstruction theorem of Teng et al.\ \cite[App.~D.2]{teng}. In the latter experiment the span of measured Pauli words has no $Y$. Hardy and Wootters \cite{hardy} studied the parity of imaginary local factors in real quantum theory. Here it is their minimum count in the unobserved part that gives the rank threshold. The criterion concerns a structured family and does not minimize the number of selected Pauli observables \cite{ma}.
+
+For a graph with independent columns in \eqref{eq:C}, the same real-pure conclusion holds for one-axis data against mixtures in $\vb(G)$. Indeed, absorb square roots of the weights into the ensemble coefficients. Linear inversion gives $F^2=\sum_s F_s\overline F_s$ for the real target, and the argument for $B$ applies to the multiaffine edge polynomial $F$. For the graph of Theorem~\ref{thm:circle} even two different real rays can agree.
+
+\subsection{What a physical hexagon can measure}
+
+Number sites $0,\ldots,5$ cyclically with the even sites on the left. Put singlets of $A$ on $01,23,45$ and of $B$ on $05,21,43$. Denote a physical swap by $S_{ij}$. A compressed operator means its matrix elements on $\operatorname{span}\{A,B\}$, expressed in the orthonormal basis when treated as a logical operator.
+
+\begin{lemma}[Local costs]\label{lem:cost}
+On one hexagon every one-site observable compresses to a scalar. Every Hermitian two-site observable compresses to a real symmetric matrix. With the identity, two-site observables span the real symmetric logical matrices. A three-site observable supplies the remaining logical $Y$ direction.
+\end{lemma}
+\begin{proof}
+The encoded space consists of total singlets. Averaging an observable under common rotations leaves its compression unchanged. The invariant one-site operators are scalar. The two-spin representation splits into spin zero and spin one with multiplicity one, so an averaged Hermitian operator is a real linear combination of identity and swap. These are real in the chosen basis.
+
+For the spanning claim, the arrays of inner products in the \emph{nonorthogonal} pair $(A,B)$ for $I,S_{01},S_{12}$ are respectively
+\[
+ \begin{pmatrix}1&1/4\\1/4&1\end{pmatrix},\qquad
+ \begin{pmatrix}-1&-1/4\\-1/4&1/2\end{pmatrix},\qquad
+ \begin{pmatrix}1/2&-1/4\\-1/4&-1\end{pmatrix}.
+\]
+They are independent. A swap on a paired bond gives $-1$, while the two sites on an unpaired bond in a single drawing are maximally mixed. For the last direction,
+\[
+ \bra A X_0Y_1Z_2\ket B=\ii/4 .
+\]
+To see the sign, the only input words of $B$ that become words of $A$ after flipping sites zero and one are $010101$ and $101010$ in site order. In both cases the singlet signs are opposite and the Pauli phase is $-\ii$, giving $\ii/8$ per word.
+The diagonal entries vanish since the operator is purely imaginary and the vectors are real. In the orthonormal logical basis the operator is $-Y/\sqrt{15}$.
+\end{proof}
+
+In particular, $\xi_+$ and $\xi_-$ in \eqref{eq:orth} have opposite expectations $\mp 1/\sqrt{15}$ on this triple. All their two-site marginals agree. The same three-axis pattern on one triple per face yields all $k$ signs of the orthogonal product example in one additional site-dependent setting, given exact expectations. Complex-conjugate singlets with opposite chirality are familiar on other clusters \cite{tsu}.
+
+\begin{lemma}[Excluding leakage]\label{lem:leak}
+All two-site marginals of a state supported on $\mathcal H_K$ force every agreeing density operator to be supported there as well.
+\end{lemma}
+\begin{proof}
+On each fixed bond the triplet projector must have expectation zero. On each hexagon sum the projectors onto spin $3/2$ on consecutive triples. Three times this sum is
+\[
+ T=\sum_{i\bmod 6}\bigl(2S_{i,i+1}+S_{i,i+2}\bigr).
+\]
+Indeed the symmetric projector on three qubits is one third the sum of their three swaps, as follows from total spin squared. Thus $T$ is positive and its expectation is fixed by two-site data. Both $A$ and $B$ lie in its kernel because each consecutive triple contains a singlet. The common kernel is exactly their span by the periodic Majumdar--Ghosh result \cite[Sec.~2]{mg}. A direct six-site rank certificate is given in Appendix~\ref{sec:cert}. Positivity forces every agreeing density operator into every one of these kernels. The local regions are disjoint, giving precisely the indicated tensor product.
+\end{proof}
+
+
+\subsection{Proof of the order formula}
+
+\begin{proof}[Proof of Theorem~\ref{thm:rank}]
+Let $w=\min\{k,1+\lfloor\log_2 r\rfloor\}$. With all marginals through order $2k+w$, first apply Lemma~\ref{lem:leak}. On the encoded space every logical Pauli string with at most $w$ letters $Y$ is a linear combination of compressed physical strings of weight at most $2k+w$ by Lemma~\ref{lem:cost}. The disjoint blocks allow independent multiplication of the local representatives. If $w<k$, use $r<2^w$ and Corollary~\ref{cor:logical}. If $w=k$, all logical Paulis are known. For real pure targets the same argument with $w=0$ suffices.
+
+To match the bound we need an undetectable difference supported on \emph{all} logical sites. For $\ell=k-w+1$ set
+\[
+ D_w=Y^{\otimes(w-1)}\otimes
+ \ii\bigl(\ket{0^\ell}\bra{1^\ell}-\ket{1^\ell}\bra{0^\ell}\bigr).
+\]
+Its nonzero eigenvalues are $+1$ and $-1$ each $2^{w-1}$ times. This is at most $r$. Each Pauli term of the last factor uses only $X,Y$ and contains an odd number of $Y$ letters, by expanding $\ket0\bra1=(X+\ii Y)/2$. Thus every term of $D_w$ has full support and at least $w$ letters $Y$.
+
+A physical Pauli word compresses block by block. To have a trace pairing with any of these terms it needs at least two sites per hexagon and a third on at least $w$ hexagons. Fixed edges can supply only scalar factors. Therefore the normalized positive and negative parts of $D_w$ agree on every marginal below order $2k+w$. For real pure targets take $(\ket{0^k}\pm\ket{1^k})/\sqrt2$ in the logical basis. Their difference of projectors has full logical support in every Pauli term, so order below $2k$ fails. These examples use the familiar GHZ coherence \cite{ghz} with a local cost imposed by the singlet encoding.
+\end{proof}
+
+\begin{figure}[ht]
+\centering
+\begin{tikzpicture}[x=.72cm,y=.78cm]
+ \foreach \row/\len/\txt in {4/1/1,3/2/{2--3},2/3/{4--7},1/4/{8--16}}{
+  \node[anchor=east,font=\small\sffamily] at (-.3,\row) {\txt};
+  \foreach \i in {0,...,7}{\fill[sea,rounded corners=1pt] (\i,\row-.26) rectangle ++(.92,.52);}
+  \foreach \i in {1,...,\len}{\fill[rust,rounded corners=1pt] (\i+7,\row-.26) rectangle ++(.92,.52);}
+  \node[anchor=west,font=\sffamily\bfseries] at (8.1+\len,\row) {\pgfmathparse{int(8+\len)}\pgfmathresult};
+ }
+ \node[anchor=east,font=\small\sffamily] at (-.3,4.85) {Rank};
+ \node[anchor=west,font=\small\sffamily,text=sea] at (0,4.85) {Two spins per hexagon};
+ \node[anchor=west,font=\small\sffamily,text=rust] at (8,4.85) {Extra spins};
+\end{tikzpicture}
+\caption{Sharp marginal orders for a fixed four-hexagon cover. The orange increment counts the number of logical $Y$ factors needed in the worst case. The bars represent orders of marginals, not measurement counts.}\label{fig:rank}
+\end{figure}
+
+\subsection{An exact one-axis statement without column independence}
+
+\begin{cor}\label{cor:restricted}
+For a pure target in $\mathcal H_K$, even a competing total singlet outside the matching span cannot have the same $\ZZ$ data unless it belongs to $\mathcal H_K$. Within that space the pure $\ZZ$ fiber consists of the independent conjugations of the finest logical tensor factors. Its maximum is $2^k$.
+\end{cor}
+\begin{proof}
+For a total singlet, $\langle S_{ij}\rangle=(1+3\langle Z_i Z_j\rangle)/2$. These values suffice for the leakage proof. Within each block the compressed $Z_iZ_j$ has the same compression as $(2S_{ij}-I)/3$, by rotation averaging. Products across different blocks therefore give all logical products of real symmetric probes using only $\ZZ$ outcomes. Apply Lemma~\ref{lem:poly} to the logical qubits. Conversely conjugation on separate logical factors preserves the physical probabilities because the encoding and the computational probes are real. Equation~\eqref{eq:orth} attains the bound.
+\end{proof}
+
+This separates three distinct statements. A particular maximum Clar cover always provides a one-axis example of exactly $2^{\cl(G)}$ pure solutions, even among singlets. That count need not bound other one-axis fibers on the same graph. It does bound \emph{every} pure fiber when all local $X/Z$ choices are available.
+
+\section{Consequences and limits}
+
+\paragraph{A fused-ring comparison.}
+For the benzo[$a$]coronene skeleton in Appendix~\ref{sec:cert}, $n=34$, $\cl(G)=4$ and the double-dimer columns are independent. Hence both protocols have maximum pure ambiguity 16. The fixed-cover space has dimension 16 inside the 34-dimensional matching span. The marginal orders in Figure~\ref{fig:rank} are guarantees for the former. For the 50-site patch the local-$X/Z$ maximum is 128, yet one common axis loses a continuous phase. The contrast comes from the transition partitions, even though both graphs have independent matching vectors.
+
+\paragraph{Complex phases and mixtures.}
+Every real measurement gives equal probabilities on a vector and its conjugate. Thus the mixture of two distinct conjugate rays reproduces the same data as either. Orthogonality of the hidden family does not imply that every superposition of it has the same observations. Indeed, a rank-one outcome compressed to a subspace of dimension at least two cannot be a nonzero scalar identity there, and the outcomes sum to the identity.
+
+\paragraph{Precision.}
+For a given nonzero probability one needs repeated preparations to estimate it. The spectator event in Theorem~\ref{thm:circle} has an explicit exponentially small prefactor. Even in finite examples with exact uniqueness, one may approach distinct observationally equivalent states by small perturbations with different data. We give no noise threshold or sample-complexity guarantee.
+
+\paragraph{Open problems.}
+Is there a graph-theoretic characterization of the complement property in Proposition~\ref{prop:finite}? In particular, can a finite one-axis fiber exceed the Clar bound when every fiber on that graph is finite? A second question is how few site-dependent settings attain the sharp two-axis count. Finally, extending the marginal order formula from a fixed cover to the entire matching span would require controlling coherence between different covers. Counting disjoint hexagons alone does not establish such a result.
+
+\appendix
+\section{Finite certificates and reproducibility}\label{sec:cert}
+
+\subsection{Coordinates for both skeletons}
+
+Use integer pairs $(x,y)$ for the Euclidean points $(x/2,\sqrt3\,y/2)$. The face at $(a,b)$ has centre $(3a,a+2b)$ in these integer coordinates. Its vertices are obtained by adding in order
+\[
+ (2,0),\ (1,1),\ (-1,1),\ (-2,0),\ (-1,-1),\ (1,-1).
+\]
+Take the union of the six boundary edges of each face. Set
+$D_h=\{(a,b)\in\Z^2:\max(|a|,|b|,|a+b|)\le h\}$.
+The two examples use
+\[
+ G_{28}:D_1\cup\{(2,0)\},\qquad
+ G_{50}:D_2\setminus\{(0,-2),(2,0)\}.
+\]
+The first is coronene with a further peripheral hexagon fused along one edge. The mathematical input is the specified graph. The second is an abstract benzenoid, with no assumption that it has been synthesized. For each patch the faces are connected by edge sharing, which gives 2-connectivity by successive unions along edges. Euler's count $E-V+1$ matches the number of selected faces, excluding holes.
+
+Sort sites on each side lexicographically, indexing from zero, with $L$ given by $x\equiv2\pmod 3$ and $R$ by $x\equiv1\pmod 3$. Each row below gives the left partner of right sites $0,\ldots,24$ in $G_{50}$.
+\begin{center}
+\small\ttfamily
+\begin{tabular}{@{}r@{\quad}l@{}}
+P & 0 1 2 4 6 7 3 9 5 10 12 8 14 16 11 17 13 19 15 20 22 18 23 24 21\\
+Q & 1 2 3 0 5 6 8 4 10 11 7 13 9 15 16 12 18 14 20 21 17 22 19 23 24\\
+R & 1 2 3 0 5 6 8 4 9 11 7 13 15 10 17 12 18 14 20 16 21 22 19 23 24
+\end{tabular}
+\end{center}
+Each row is a permutation following the edges. On the left sites $QP^{-1}$ and $RP^{-1}$ are 25-cycles. The only nontrivial cycles of $RQ^{-1}$ have length three and correspond to the faces $(0,-1)$ and $(1,0)$. These checks suffice for the circle independently of the census.
+
+\begin{center}
+\begin{tabular}{@{}lrrrrrr@{}}
+\toprule
+Patch & Faces & Edges & Matchings & Flip edges & Clar number & Stripe checks\\
+\midrule
+$G_{28}$ &8&35&34&67&4&578\\
+$G_{50}$ &17&66&680&2278&7&19040\\
+\bottomrule
+\end{tabular}
+\end{center}
+The search branches on a remaining right site of minimum available degree and tries all unmatched neighbours. For every matching it packs disjoint alternating faces by an exhaustive subset recurrence. This calculates the Clar number directly. It checks all three stripe orientations and one single-site modification per left site. For every flip edge the replay constructs an isolating outcome and checks its compatibility against every drawing. For $G_{50}$ it also compares the nontrivial cycle partitions of $QP^{-1}$ over all $Q$ for each $P$. There is one repetition beyond first occurrences, the displayed pair at fixed $P$. This is a search for this obstruction only.
+
+\subsection{Double drawings and local matrices}
+
+For $G_{28}$ the 595 unordered pairs with repetition yield 398 distinct doubled edge multisets. For each left string up to global flip, group matchings according to the right string they induce. Each nonempty group is an actual row and marks exactly the columns formed by two members. There are 473 distinct nonempty groups. Selecting columns that occur alone among the remaining unknowns in at least one row removes
+\[
+ 34,\quad82,\quad108,\quad90,\quad54,\quad24,\quad6
+\]
+in successive rounds. This is a unit triangular minor, proving full column rank by integer arithmetic.
+
+For the single-ring matrix $T$, index computational words by integers with site zero the least significant bit. Delete rows and columns 42 and 52. The resulting $62\times62$ determinant is 3 modulo 11. Since $A,B$ are independent kernel vectors, the rank is exactly 62. The replay also evaluates the swap and three-spin matrix elements by summing signed bits and checks the lower-bound Pauli supports for every $1\le w\le k\le5$.
+
+\paragraph{Reproduction.}
+Run \texttt{python3 -B check\_clar\_readout.py} in the source bundle with Python 3.10 or later. The script uses the standard library and assertions. The matching census, column pivots and six-site minor are separate from the Lean results below.
+
+\subsection{Independent certificates for the two patches}
+An upper bound can be proved without enumerating matchings or invoking \eqref{eq:graph}. Give the right vertices nonnegative integer prices in the order of the coordinate certificate. For $G_{28}$ use
+\[
+ (2,1,1,1,2,1,2,1,1,1,1,2,1,1).
+\]
+For $G_{50}$ use
+\[
+ (2,2,2,3,5,3,5,2,5,5,2,3,4,2,3,5,2,2,4,4,3,2,2,4,2).
+\]
+Every cycle costs at least 4 and 10 respectively. To check this, start at each right vertex, pay its price, and stop a branch when the target is met. Otherwise try every incident left neighbour except the one just used and every different right neighbour of that left vertex. Reject a return to any paid right vertex before reaching the target. Five payments suffice for both lists. The search succeeds in both cases. A cheaper simple cycle would follow a surviving branch all the way back to the start, a contradiction.
+
+The total prices are 18 and 78. Thus even a packing with no common matching requirement has size at most $\lfloor18/4\rfloor=4$ or $\lfloor78/10\rfloor=7$. Two perfect matchings on each graph give simultaneous alternating hexagons meeting these bounds. The resulting maxima of \emph{orthogonal} indistinguishable rays are 16 and 128. The very same adjacency table used for 128 also supports the one-axis circle.
+
+\subsection{Scope of formal verification}
+The \href{https://github.com/graviterra/mathematics/tree/main/preprints/clar-readout/2026-12-17}{proof package} uses Lean 4.28.0 with Mathlib. A fixed signed bit swap on the right turns each singlet into an equality tensor up to a common scale. Use local probes $((1-t)/2,(1+t)/2)$. The $Z$ corners are $t=\pm1$, the positive $X$ outcome uses $t=0$, and the negative one uses the half difference at the corners. Each $X$ site contributes a factor of two to the probability. This gives a multiaffine polynomial with one variable per site. A nonzero corner fixes a representative of each ray.
+
+The formal proof covers the pointwise count, the sharp packing law with orthogonal attainment, both concrete Clar numbers and the circle. The general passage from packings to Clar numbers on solid systems uses the published graph result as an explicit premise. The two patches discharge their bounds directly. For the rank problem the formal result covers the logical Pauli model with costs $0,2,3,2$ for $I,X,Y,Z$ and Gram bounds on the compressed matrices. The physical six-site encoding, exclusion of leakage, real-target statement, geometry of equality and auxiliary one-axis results retain their manuscript proofs. The repository guide specifies each endpoint.
+
+
+\begin{thebibliography}{99}
+\small\raggedright
+\setlength{\itemsep}{3pt}
+\bibitem{klein} D.~J. Klein.
+\paper{https://biochempress.com/Files/iejmd_2003_2_0814.pdf}{Graph theoretically formulated electronic--structure theory}.
+Internet Electron. J. Mol. Des. \textbf{2} (2003), 814--834.
+\bibitem{cube} H. Zhang, W.~C. Shiu and P.~K. Sun.
+\paper{https://match.pmf.kg.ac.rs/electronic_versions/Match70/n2/match70n2_477-492.pdf}{A relation between Clar covering polynomial and cube polynomial}.
+MATCH Commun. Math. Comput. Chem. \textbf{70} (2013), 477--492.
+\bibitem{beach} K.~S.~D. Beach and A.~W. Sandvik.
+\textit{Some formal results for the valence bond basis}. \arxiv{cond-mat/0605103}, in particular Eq.~45.
+\bibitem{tang} Y. Tang, A.~W. Sandvik and C.~L. Henley.
+\textit{Properties of resonating-valence-bond spin liquids and critical dimer models}.
+\arxiv{1010.6146}, Sec.~II.
+\bibitem{pk} L. Pachter and P. Kim.
+\paper{https://www.sciencedirect.com/science/article/pii/S0012365X97002665}{Forcing matchings on square grids}.
+Discrete Math. \textbf{190} (1998), 287--294.
+\bibitem{xu} L. Xu, H. Bian and F. Zhang.
+\paper{https://match.pmf.kg.ac.rs/electronic_versions/Match70/n2/match70n2_493-500.pdf}{Maximum forcing number of hexagonal systems}.
+MATCH Commun. Math. Comput. Chem. \textbf{70} (2013), 493--500.
+\bibitem{zhou} X. Zhou and H. Zhang.
+\paper{https://match.pmf.kg.ac.rs/electronic_versions/Match74/n1/match74n1_161-174.pdf}{Clar sets and maximum forcing numbers of hexagonal systems}.
+MATCH Commun. Math. Comput. Chem. \textbf{74} (2015), 161--174.
+\bibitem{cck} J.~T. Chayes, L. Chayes and S.~A. Kivelson.
+\paper{https://www.math.ucla.edu/~lchayes/lchayes_website_folder/v_old_publications_folder/rvb.pdf}{Valence bond ground states in a frustrated two-dimensional spin-1/2 Heisenberg antiferromagnet}.
+Commun. Math. Phys. \textbf{123} (1989), 53--83.
+\bibitem{ws} J. Wildeboer and A. Seidel.
+\textit{Linear independence of nearest-neighbor valence bond states in several two-dimensional lattices}.
+\arxiv{1101.1621}.
+\bibitem{hayes} M.~H. Hayes.
+\textit{The reconstruction of a multidimensional sequence from the phase or magnitude of its Fourier transform}.
+IEEE Trans. Acoust. Speech Signal Process. \textbf{30} (1982), 140--154.
+\bibitem{bee} T. Bendory, R. Beinert and Y.~C. Eldar.
+\textit{Fourier phase retrieval, uniqueness and algorithms}.
+\arxiv{1705.09590}, Thm.~3.21.
+\bibitem{evans} L. Evans and C.-K. Lai.
+\textit{Conjugate phase retrieval on $\C^M$ by real vectors}.
+\arxiv{1709.08836}.
+\bibitem{plane} H. Zhang and F. Zhang.
+\paper{https://www.sciencedirect.com/science/article/pii/S0166218X00002043}{Plane elementary bipartite graphs}.
+Discrete Appl. Math. \textbf{105} (2000), 291--311.
+\bibitem{bce} R. Balan, P. Casazza and D. Edidin.
+\textit{On signal reconstruction without noisy phase}. \arxiv{math/0412411}.
+\bibitem{flip} F. Zhang, X. Guo and R. Chen.
+\textit{The connectivity of Z-transformation graphs of perfect matchings of hexagonal systems}.
+Acta Math. Appl. Sinica \textbf{4} (1988), 131--135.
+\bibitem{survey} H. Zhang.
+\paper{https://match.pmf.kg.ac.rs/electronic_versions/Match56/n3/match56n3_457-476.pdf}{Z-transformation graphs of perfect matchings of plane bipartite graphs, a survey}.
+MATCH Commun. Math. Comput. Chem. \textbf{56} (2006), 457--476, Sec.~4.
+\bibitem{divide} M.~P. Forsstr\"om and J.~E. Steif.
+\textit{An analysis of the induced linear operators associated to divide and color models}.
+\arxiv{1911.00513}.
+\bibitem{carmeli} C. Carmeli, T. Heinosaari, J. Schultz and A. Toigo.
+\textit{Tasks and premises in quantum state determination}. \arxiv{1308.5502}.
+\bibitem{baldwin} C.~H. Baldwin, I.~H. Deutsch and A. Kalev.
+\textit{Strictly-complete measurements for bounded-rank quantum-state tomography}. \arxiv{1605.02109}.
+\bibitem{chiribella} G. Chiribella, G.~M. D'Ariano and P. Perinotti.
+\textit{Probabilistic theories with purification}. \arxiv{0908.1583}.
+\bibitem{teng} Y. Teng, R. Samajdar, K. Van Kirk, F. Wilde, S. Sachdev, J. Eisert, R. Sweke and K. Najafi.
+\textit{Learning topological states from randomized measurements using variational tensor network tomography}.
+PRX Quantum \textbf{6} (2025), 040303. \arxiv{2406.00193}.
+\bibitem{hardy} L. Hardy and W.~K. Wootters.
+\textit{Limited holism and real-vector-space quantum theory}. \arxiv{1005.4870}.
+\bibitem{ma} X. Ma et al.
+\textit{Pure state tomography with Pauli measurements}. \arxiv{1601.05379}.
+\bibitem{tsu} H. Tsunetsugu.
+\textit{Antiferromagnetic quantum spins on the pyrochlore lattice}. \arxiv{cond-mat/0103231}, Eq.~2.
+\bibitem{mg} W.~J. Caspers, K.~M. Emmett and W. Magnus.
+\paper{https://ris.utwente.nl/ws/files/7046773/majumdar.pdf}{The Majumdar--Ghosh chain. Twofold ground state and elementary excitations}.
+J. Phys. A \textbf{17} (1984), 2687--2696.
+\bibitem{ghz} S.~N. Walck and D.~W. Lyons.
+\textit{The parts determine the whole except for $n$-qubit Greenberger--Horne--Zeilinger states}.
+\arxiv{0808.0859}.
+\end{thebibliography}
+\end{document}

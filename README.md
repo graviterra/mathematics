@@ -6,6 +6,12 @@
 
 [**Results by subject**](#theorems-and-proofs-by-subject) · [**Lean proofs by name**](formalizations/THEOREMS.md) · [All 20 guides](CONTENTS.md) · [Papers and data](preprints/) · [Reproduce a result](verification/)
 
+## How many states can give exactly the same spin readings?
+
+On one 50-site graph, **128 mutually orthogonal states** can give identical joint probabilities for every independent choice of X or Z at each site. That is the exact maximum. Require one common axis and even three bond drawings can hide a continuous circle of states. The 28-site example has a two-axis maximum of **16**.
+
+[**Paper · 17 pages**](preprints/clar-readout/2026-12-17/manuscript.pdf) · [Results and proof scope](preprints/clar-readout/2026-12-17/) · [Lean theorem](preprints/clar-readout/2026-12-17/lean/TetraStereo/Combinatorics/UniversalMolClarLaw.lean) · [Download ZIP](preprints/clar-readout/2026-12-17/reproduction.zip)
+
 ## What can two readings tell us about a third?
 
 Read two independent bits and their parity. Two systems of nested subspaces can agree at the median and give identical Gaussian laws for every pair at every threshold. Keep the top quarter of each reading and the three-way spreads differ by **45/1024**. Both systems preserve exact independence from an outside bit, even after matrix operations.

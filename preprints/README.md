@@ -2,6 +2,12 @@
 
 [Table of 91 Stereolib entries](library.csv) · [Evidence and citations](../CITATION.md)
 
+## Clar numbers and spin readout · 17 December 2026
+
+On one 50-site graph, **128 mutually orthogonal states** can give identical joint probabilities for every independent choice of X or Z at each site. That is the exact maximum. Require one common axis and even three bond drawings can hide a continuous circle of states. The 28-site example has a two-axis maximum of **16**.
+
+[**Paper · 17 pages**](clar-readout/2026-12-17/manuscript.pdf) · [Results and proof scope](clar-readout/2026-12-17/) · [Lean theorem](clar-readout/2026-12-17/lean/TetraStereo/Combinatorics/UniversalMolClarLaw.lean) · [Download ZIP](clar-readout/2026-12-17/reproduction.zip)
+
 ## Gaussian filtrations and independence · 17 December 2026
 
 [**What can two readings tell us about a third?**](gaussian-flags/) · [Two-bit flags](gaussian-flags/absolute-filtration/) · [Independent readings and the geometry of their sums](gaussian-flags/absolute-independence/) · [Archive checksums](../verification/records/gaussian-flags.sha256)
