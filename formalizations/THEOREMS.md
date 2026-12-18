@@ -279,6 +279,22 @@ In any finite extension, local success implies a global arrangement on the same 
 [joint_bound](../preprints/zakharov/threshold-2026-12-16/lean/TetraStereo/Combinatorics/ShortExactResult.lean#L18) · [entry_bound](../preprints/zakharov/threshold-2026-12-16/lean/TetraStereo/Combinatorics/ShortExactResult.lean#L47) · [local_global_106](../preprints/zakharov/threshold-2026-12-16/lean/TetraStereo/Combinatorics/ShortExactResult.lean#L116)<br>
 The first two lemmas combine geometric exclusion with a bound of 126 labels. In the range 43–53, the normalized local and global existence tests coincide for *p* > T(106).
 
+## Zakharov’s conjecture in dimension six
+
+[Proof guide](../preprints/zakharov/six-2026-12-18/docs/papers/zakharov-descent/) · [Formal status](../preprints/zakharov/six-2026-12-18/docs/papers/zakharov-descent/FORMALIZATION.md) · [Reproduction](../preprints/zakharov/six-2026-12-18/#reproduction)
+
+[`Zakharov.Six.conjecture_six_iff`](../preprints/zakharov/six-2026-12-18/TetraStereo/Combinatorics/ZakharovSixWithFive.lean#L31)<br>
+The eventual equality in dimension six holds if and only if there is no critical array of size *L*(6) + 1. Lean supplies dimension five. Emptiness of the critical class is open.
+
+[`Zakharov.Six.exchange_one_line`](../preprints/zakharov/six-2026-12-18/TetraStereo/Combinatorics/ZakharovSixEscape.lean#L127) · [`exchange_binary_parent`](../preprints/zakharov/six-2026-12-18/TetraStereo/Combinatorics/ZakharovSixPyramidCover.lean#L58)<br>
+One exceptional line or a binary reading with two rational layers can coexist with a common covector on the other supports.
+
+[`Zakharov.Six.six_switching`](../preprints/zakharov/six-2026-12-18/TetraStereo/Combinatorics/ZakharovSixWithSwitching.lean#L74)<br>
+Matching rational rows whose transition factors multiply to one around cycles give the bound *L*(6) when the rows handle every exposed comparison.
+
+[`Pyramid.middle_card_le`](../preprints/zakharov/six-2026-12-18/TetraStereo/Combinatorics/ZakharovSixPyramidCover.lean#L230) · [`BinaryFaces.excluded_of_census`](../preprints/zakharov/six-2026-12-18/TetraStereo/Combinatorics/ZakharovSixBinaryFaces.lean#L566) · [`SimplexFour.labels_bound`](../preprints/zakharov/six-2026-12-18/TetraStereo/Combinatorics/ZakharovSixFourFacets.lean) · [`Signs.six_bound`](../preprints/zakharov/six-2026-12-18/TetraStereo/Combinatorics/ZakharovSixSigns.lean#L747)<br>
+These results use the local geometric or combinatorial inputs specified in each statement.
+
 ## Zakharov’s conjecture in dimension five
 
 Pick *p* vectors from a set in 𝔽<sub><i>p</i></sub><sup>5</sup>, allowing repetitions. Require that a zero sum forces all *p* picks to be equal. For every sufficiently large prime *p*, the maximum set size equals the maximum vertex count of a [hollow rational polytope](../preprints/zakharov/2026-12-15/) in dimension at most five.

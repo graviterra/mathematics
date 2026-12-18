@@ -80,6 +80,8 @@ A family brings together arguments, examples and checks that address the same qu
 
 ### Lattices and zero sums
 
+[**One exceptional direction in dimension six**](preprints/zakharov/six-2026-12-18/) · A coordinate replacement and an exact criterion for Zakharov’s conjecture. Dimension six remains open. [Checked results](preprints/zakharov/six-2026-12-18/docs/papers/zakharov-descent/FORMALIZATION.md) · [Replay](preprints/zakharov/six-2026-12-18/#reproduction)
+
 [**Stabilization in dimension five**](preprints/zakharov/2026-12-15/) · A geometric maximum governs zero sums over every sufficiently large prime field. [Proof and scope](preprints/zakharov/2026-12-15/zakharov/)
 
 [**An explicit prime cutoff in dimension five**](preprints/zakharov/threshold-2026-12-16/) · Both maxima agree above T(106). [Proof](preprints/zakharov/threshold-2026-12-16/PROOF.md) · [Replay](preprints/zakharov/threshold-2026-12-16/REPLAY.md)

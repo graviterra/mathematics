@@ -122,6 +122,10 @@ For [the 140 recorded products](../preprints/arithmetic/notes/mean-batches.csv),
 
 [Replay instructions](../preprints/arithmetic/notes/REPLAY.md) give the sampling, search and hashing conventions. The [experiment register](../preprints/arithmetic/notes/evidence.csv) records the populations, comparators and limitations. Some checks require additional mathematical software.
 
+## Zakharov’s conjecture in dimension six
+
+Verify `sha256sum -c verification/records/zakharov-six.sha256` before following the [replay instructions](../preprints/zakharov/six-2026-12-18/#reproduction). The [ledger](../preprints/zakharov/six-2026-12-18/docs/papers/zakharov-descent/FORMALIZATION.md) lists the assumptions in each Lean theorem. The [tetrahedron census](../preprints/zakharov/six-2026-12-18/validation/check_zakharov_binary_faces.py) is a separate Python check. The universal replacement step is open.
+
 ## Zakharov’s conjecture in dimension five
 
 The [explicit threshold proof](../preprints/zakharov/threshold-2026-12-16/) has 712 project modules. Verify `sha256sum -c verification/records/zakharov-threshold.sha256` before following its [replay guide](../preprints/zakharov/threshold-2026-12-16/REPLAY.md).

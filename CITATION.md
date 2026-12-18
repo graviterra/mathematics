@@ -50,6 +50,12 @@ For the three-bit construction cite Graviterra (2026, December 17), [*Seven Gaus
 
 Cite Graviterra (2026, December 17), [*What can two readings tell us about a third?*](preprints/gaussian-flags/), research with ChatGPT Astra. Identify the specific note, revision, and any [archive checksum](verification/records/gaussian-flags.sha256) used. Credit [Ulam.ai, §§4–5](https://www.ulam.ai/archive/shtukas-over-spec-z.pdf#page=11) and the [released Lean framework](https://github.com/AndrewVSutherland/alpoge-anon-claude/tree/91ea0fd91b5fa65ae27c3b5a743ea0b3a856fb14/projects/13-abc-number-fields) for the underlying definitions.
 
+### One exceptional direction in dimension six
+
+> Graviterra. (2026, December 18). [*One exceptional direction in Zakharov’s stabilization problem*](preprints/zakharov/six-2026-12-18/). Lean proofs, research notes and a finite census.
+
+Credit [Zakharov’s Conjecture 1.6](https://arxiv.org/pdf/2002.09892#page=4) for the question. Cite the [dimension-five proof](preprints/zakharov/2026-12-15/) for the lower-dimensional input. Include the [archive checksum](verification/records/zakharov-six.sha256) and the Git revision used. The dimension-six result is an equivalence and a family of sufficient conditions for replacement. The conjecture remains open in that dimension.
+
 ### Zakharov’s stabilization conjecture in dimension five
 
 For the upper bound of 124, cite Graviterra (2026, December 16), [*Why 125 vertices are impossible in dimension five*](preprints/zakharov/two-2026-12-16/), research with ChatGPT Astra. Include the revision, [`Zakharov.Lattice.interval_124`](preprints/zakharov/two-2026-12-16/lean/TetraStereo/Combinatorics/TwoBound.lean#L80) and [archive checksum](verification/records/zakharov-two.sha256). Credit [Wu and Peng, §4](https://doi.org/10.5281/zenodo.25068162) for the numerical upper bound and Edel for the lower bound.

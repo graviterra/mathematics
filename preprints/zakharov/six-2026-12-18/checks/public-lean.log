@@ -1,0 +1,10 @@
+Checking TetraStereo/Combinatorics/ZakharovSixWithFive.lean
+'Zakharov.Six.exceptional_six' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Zakharov.Six.conjecture_six_of_no_residual' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Zakharov.Six.conjecture_six_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking TetraStereo/Combinatorics/ZakharovSixWithSwitching.lean
+'Zakharov.Six.six_switching' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking TetraStereo/Combinatorics/ZakharovSix.lean
+'Zakharov.Six.failure_residual' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Zakharov.Six.six_paired_cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Zakharov.Six.stable_iff_no_critical' depends on axioms: [propext, Classical.choice, Quot.sound]

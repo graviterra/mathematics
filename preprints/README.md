@@ -18,6 +18,12 @@
 
 ## Lattices and zero sums
 
+### Zakharov’s conjecture in dimension six
+
+[One exceptional direction](zakharov/six-2026-12-18/) · [Proof guide](zakharov/six-2026-12-18/docs/papers/zakharov-descent/) · [Lean results and open steps](zakharov/six-2026-12-18/docs/papers/zakharov-descent/FORMALIZATION.md) · [Reproduction archive](zakharov/six-2026-12-18/reproduction.zip)
+
+A shared linear test can still give a new rational coordinate when one part of the configuration has its own exceptional direction. Lean verifies the replacement criterion and reduces stabilization to ruling out a critical array of size *L*(6) + 1. That last step remains open.
+
 ### Zakharov’s Conjecture 1.6 in dimension five
 
 [An explicit prime cutoff](zakharov/threshold-2026-12-16/) · [Proof guide](zakharov/threshold-2026-12-16/PROOF.md) · [Replay](zakharov/threshold-2026-12-16/REPLAY.md) · [Complete archive](zakharov/threshold-2026-12-16/reproduction.zip) · [Both inequalities in Lean](zakharov/threshold-2026-12-16/lean/TetraStereo/Combinatorics/ShortExactResult.lean#L103)

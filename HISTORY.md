@@ -1,5 +1,9 @@
 # Edition history
 
+## 18 December 2026 · One exceptional direction in dimension six
+
+[The dimension-six reduction](preprints/zakharov/six-2026-12-18/) connects the dimension-five theorem to an exact obstruction to stabilization. A replacement theorem permits one exceptional direction. The [verification ledger](preprints/zakharov/six-2026-12-18/docs/papers/zakharov-descent/FORMALIZATION.md) separates Lean proofs from geometric hypotheses and a finite tetrahedron census. The existence of a replacement for every critical array remains open.
+
 ## 18 December 2026 · Seven readings and the information a sum must hide
 
 [The entropy bound](preprints/gaussian-flags/four-frames/SHIFT12.md) is inverse polynomial in the number of score levels. For an atomless limit at vanishing error, [at least a quarter of pair observations](preprints/gaussian-flags/four-frames/MATCHING.md) belong to the diffuse part of the conditional law given their sum. [Four comparisons](preprints/gaussian-flags/four-frames/FOUR.md) prove sharpness of 1/2 for full exterior models with individually scored directions. [Six Lean modules](preprints/gaussian-flags/four-frames/#what-lean-checked) verify components. The finite rational approximation problem remains open.

@@ -1,0 +1,21 @@
+score   n=18..19   n=20..24
+   -8       7413       7083
+   -7       3936       7092
+   -6       1248       6506
+   -5        420       4398
+   -4        126       2877
+   -3          6       1870
+   -2          0        834
+   -1          0        360
+    0          0        221
+    1          0         42
+    2          0          6
+  >=3          0          0
+first edges=1584 adjacent pairs by score={-1: 125844, 0: 68965, 1: 11442, 2: 3090, 3: 252, 4: 36}
+first=(2, 4, 4, 4) maximum=3 second=(4, 4, 7, 3) third=(3, 6, 6, 2)
+first=(4, 4, 4, 2) maximum=3 second=(2, 6, 6, 3) third=(3, 7, 4, 4)
+first=(4, 4, 4, 4) maximum=4 second=(4, 4, 4, 6) third=(6, 4, 4, 4)
+pairs=2 scores=(-6, 2) ceiling=6 edges=((2, 4, 4, 4), (4, 4, 4, 4), (4, 4, 4, 2)) opposite=[[3], [6], [3]] intersection=empty
+pairs=2 scores=(-6, 2) ceiling=6 edges=((4, 4, 4, 2), (2, 4, 4, 4), (4, 4, 4, 4)) opposite=[[3], [3], [6]] intersection=empty
+pairs=2 scores=(-6, 2) ceiling=6 edges=((4, 4, 4, 4), (4, 4, 4, 2), (2, 4, 4, 4)) opposite=[[6], [3], [3]] intersection=empty
+Verified 6 surviving pairs, 3 rotations and no consistent opposite corner.

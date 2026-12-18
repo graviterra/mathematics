@@ -1,0 +1,75 @@
+bounded Lean build: exact topological plan contains 65 modules
+bounded Lean build: dependency selection contains 65 modules
+bounded Lean build: [1/65] cached TetraStereo/KernelOnly.lean
+bounded Lean build: [2/65] cached TetraStereo/Combinatorics/EmptySimplexPacking.lean
+bounded Lean build: [3/65] cached TetraStereo/Combinatorics/EmptySimplexContraction.lean
+bounded Lean build: [4/65] cached TetraStereo/ZakharovLower.lean
+bounded Lean build: [5/65] cached TetraStereo/ZakharovGlue.lean
+bounded Lean build: [6/65] cached TetraStereo/Combinatorics/PhaseCompare.lean
+bounded Lean build: [7/65] cached TetraStereo/Combinatorics/PhaseLift.lean
+bounded Lean build: [8/65] cached TetraStereo/Combinatorics/PhasePeak.lean
+bounded Lean build: [9/65] cached TetraStereo/Combinatorics/PhaseMean.lean
+bounded Lean build: [10/65] cached TetraStereo/Combinatorics/PhaseObstruction.lean
+bounded Lean build: [11/65] cached TetraStereo/Combinatorics/PhaseSpan.lean
+bounded Lean build: [12/65] cached TetraStereo/Combinatorics/ZakharovSixLower.lean
+bounded Lean build: [13/65] cached TetraStereo/Combinatorics/ZakharovSixDescent.lean
+bounded Lean build: [14/65] cached TetraStereo/Combinatorics/ZakharovSixUnit.lean
+bounded Lean build: [15/65] cached TetraStereo/Combinatorics/ZakharovSixDirections.lean
+bounded Lean build: [16/65] cached TetraStereo/Combinatorics/ZakharovSixPolynomial.lean
+bounded Lean build: [17/65] cached TetraStereo/Combinatorics/ZakharovSixFrame.lean
+bounded Lean build: [18/65] cached TetraStereo/Combinatorics/ZakharovSixThree.lean
+bounded Lean build: [19/65] cached TetraStereo/Combinatorics/ZakharovSixOverlap.lean
+bounded Lean build: [20/65] cached TetraStereo/Combinatorics/ZakharovSixCorrection.lean
+bounded Lean build: [21/65] cached TetraStereo/Combinatorics/ZakharovSixReadings.lean
+bounded Lean build: [22/65] cached TetraStereo/Combinatorics/ZakharovSixPromote.lean
+bounded Lean build: [23/65] cached TetraStereo/Combinatorics/ZakharovSixSpan.lean
+bounded Lean build: [24/65] cached TetraStereo/Combinatorics/ZakharovSixAffine.lean
+bounded Lean build: [25/65] cached TetraStereo/Combinatorics/ZakharovSixGlue.lean
+bounded Lean build: [26/65] cached TetraStereo/Combinatorics/ZakharovSixInteractions.lean
+bounded Lean build: [27/65] cached TetraStereo/Combinatorics/ZakharovSixIrrational.lean
+bounded Lean build: [28/65] cached TetraStereo/Combinatorics/ZakharovSixField.lean
+bounded Lean build: [29/65] cached TetraStereo/Combinatorics/ZakharovSixBinary.lean
+bounded Lean build: [30/65] cached TetraStereo/Combinatorics/ZakharovSixDouble.lean
+bounded Lean build: [31/65] cached TetraStereo/Combinatorics/ZakharovSixLiftRow.lean
+bounded Lean build: [32/65] cached TetraStereo/Combinatorics/ZakharovSixNoBinary.lean
+bounded Lean build: [33/65] cached TetraStereo/Combinatorics/ZakharovSixSegment.lean
+bounded Lean build: [34/65] cached TetraStereo/Combinatorics/ZakharovSixTransfer.lean
+bounded Lean build: [35/65] cached TetraStereo/Combinatorics/ZakharovSixUnsplit.lean
+bounded Lean build: [36/65] cached TetraStereo/Combinatorics/ZakharovSixFailure.lean
+bounded Lean build: [37/65] cached TetraStereo/Combinatorics/ZakharovSixFiniteRows.lean
+bounded Lean build: [38/65] cached TetraStereo/Combinatorics/ZakharovSixRecords.lean
+bounded Lean build: [39/65] cached TetraStereo/Combinatorics/ZakharovSixReverse.lean
+bounded Lean build: [40/65] cached TetraStereo/Combinatorics/ZakharovSixPack.lean
+bounded Lean build: [41/65] cached TetraStereo/Combinatorics/ZakharovSixTrace.lean
+bounded Lean build: [42/65] cached TetraStereo/Combinatorics/ZakharovSixMoments.lean
+bounded Lean build: [43/65] cached TetraStereo/Combinatorics/ZakharovSixResidual.lean
+bounded Lean build: [44/65] cached TetraStereo/Combinatorics/ZakharovSixQuotientLine.lean
+bounded Lean build: [45/65] cached TetraStereo/Combinatorics/ZakharovSixSilent.lean
+bounded Lean build: [46/65] cached TetraStereo/Combinatorics/ZakharovSixCritical.lean
+bounded Lean build: [47/65] cached TetraStereo/Combinatorics/ZakharovSixGluing.lean
+bounded Lean build: [48/65] cached TetraStereo/Combinatorics/ZakharovSixCommon.lean
+bounded Lean build: [49/65] cached TetraStereo/Combinatorics/ZakharovSixDirectional.lean
+bounded Lean build: [50/65] cached TetraStereo/Combinatorics/ZakharovSixFlats.lean
+bounded Lean build: [51/65] cached TetraStereo/Combinatorics/ZakharovSixExposure.lean
+bounded Lean build: [52/65] cached TetraStereo/Combinatorics/ZakharovSixPyramid.lean
+bounded Lean build: [53/65] cached TetraStereo/Combinatorics/ZakharovSixEscape.lean
+bounded Lean build: [54/65] cached TetraStereo/Combinatorics/ZakharovSixBinaryFaces.lean
+bounded Lean build: [55/65] cached TetraStereo/Combinatorics/ZakharovSixCube.lean
+bounded Lean build: [56/65] cached TetraStereo/Combinatorics/ZakharovSixFourFacets.lean
+bounded Lean build: [57/65] cached TetraStereo/Combinatorics/ZakharovSixPyramidCover.lean
+bounded Lean build: [58/65] cached TetraStereo/Combinatorics/ZakharovSixQuotient.lean
+bounded Lean build: [59/65] cached TetraStereo/Combinatorics/ZakharovSixRank.lean
+bounded Lean build: [60/65] cached TetraStereo/Combinatorics/ZakharovSixSection.lean
+bounded Lean build: [61/65] cached TetraStereo/Combinatorics/ZakharovSixSigns.lean
+bounded Lean build: [62/65] cached TetraStereo/Combinatorics/ZakharovSixSignRatios.lean
+bounded Lean build: [63/65] TetraStereo/Combinatorics/ZakharovSixSignSquare.lean
+✔ [1869/1869] Built TetraStereo.Combinatorics.ZakharovSixSignSquare (1.9s)
+Build completed successfully (1869 jobs).
+bounded Lean build: [64/65] cached TetraStereo/Combinatorics/ZakharovSixTetra.lean
+bounded Lean build: [65/65] TetraStereo/Combinatorics/ZakharovSix.lean
+ℹ [2324/2324] Built TetraStereo.Combinatorics.ZakharovSix (36s)
+info: TetraStereo/Combinatorics/ZakharovSix.lean:265:0: 'Zakharov.Six.failure_residual' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/ZakharovSix.lean:266:0: 'Zakharov.Six.six_paired_cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/ZakharovSix.lean:267:0: 'Zakharov.Six.stable_iff_no_critical' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (2324 jobs).
+bounded Lean build: completed [65/65] modules
