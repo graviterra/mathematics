@@ -1,0 +1,14 @@
+17 261 170 20
+17 3217 279 Counter({'tight': 18, 'left': 1, 'large': 1}) [(3772, 1, 99, 128)]
+19 805 662 31
+19 3637 277 Counter({'tight': 28, 'large': 2, 'left': 1}) [(19367, 1, 131, 162)]
+23 8385 8082 1
+23 4423 510 Counter({'large': 1}) []
+29 331185 330396 24476
+29 5657 228 Counter({'tight': 24472, 'large': 4}) []
+31 1155735 1154690 20669
+31 6091 185 Counter({'tight': 20666, 'large': 3}) []
+p 17 k 8 N 128 rank 99 deficit 29 rank slack -243 score 144 word multipliers [1] pair multipliers [1, 16] pair rank 6
+p 19 k 9 N 162 rank 131 deficit 31 rank slack -122 score 108 word multipliers [1] pair multipliers [1, 18] pair rank 7
+p 29 k 9 N 252 rank 252 deficit 0 rank slack 7056 score 158 word multipliers [1] pair multipliers [1, 12, 17, 28] pair rank 7
+All finite checks passed

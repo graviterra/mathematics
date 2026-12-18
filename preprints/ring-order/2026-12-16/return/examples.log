@@ -1,0 +1,22 @@
+profile 17 exception [5, 3, 3, 3, 3, 3, 5, 3] X**2 + 1 118 99
+corrected 17 old min -0.06989792531615398 bound min 0.022963551662780052 new min 0.0689918615693108 R1 108.4745499898983
+profile 17 control [4, 3, 3, 2, 4, 3, 5, 4] X**2 + 1 134 118
+profile 19 exception [4, 4, 3, 3, 4, 5, 5, 4, 4] X**2 + X + 1 151 131
+corrected 19 old min 0.05899527414960015 bound min 0.09929665919014152 new min 0.12054180083292908 R1 139.21880885166794
+profile 19 control [5, 6, 4, 4, 4, 4, 3, 2, 4] X**2 + X + 1 169 151
+dual root 3 cost 0.8525804896452167
+dual root 4 cost 0.8200465214478337
+dual root 6 cost 0.7988748838832986
+dual root 7 cost 0.8555272160772842
+dual root 9 cost 0.9011732448772005
+dual root 10 cost 0.8752266853902589
+dual root 11 cost 0.8430115496584407
+dual root 12 cost 0.8869010903379196
+dual root 13 cost 0.891547211344942
+dual root 14 cost 0.8777166146292412
+dual root 15 cost 0.8468154174727678
+dual root 16 cost 0.910178630343965
+dual root 17 cost 0.8545507282793875
+dual root 18 cost 0.7963383204280241
+29-site first-step upper estimate before rounding allowance 601.7263419507024
+All checks passed.

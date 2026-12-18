@@ -40,6 +40,23 @@ The names below are relative to `TetraStereo.Combinatorics.UniversalStereo.MolMi
 
 [Measurement model and paper](../preprints/ring-order/2026-12-16/) · Names here belong to `TetraStereo.Four`. The [Fourier supplement](../preprints/ring-order/2026-12-16/fourier/) discharges both reconstruction hypotheses.
 
+[**A quadratic decoder and its exact obstruction**](../preprints/ring-order/2026-12-16/return/) · [Proof replay](../preprints/ring-order/2026-12-16/return/REPLAY.md)
+
+- [`Law.Spectral.Closing.large_six`](../preprints/ring-order/2026-12-16/lean/TetraStereo/Combinatorics/FourLawVOrder.lean#L34) A bound on the multiplier symmetry order ensures reconstruction.
+- [`Law.Spectral.Anchor.six`](../preprints/ring-order/2026-12-16/lean/TetraStereo/Combinatorics/FourLawVWeighted.lean#L49) A positive rooted quadratic score forces a six-site reconstruction.
+- [`Law.Spectral.Anchor.local_iff`](../preprints/ring-order/2026-12-16/lean/TetraStereo/Combinatorics/FourLawVLocal.lean#L50) Under a rank bound, testing single exchanges suffices.
+- [`Law.Spectral.Anchor.Resolve.uncertainty_six`](../preprints/ring-order/2026-12-16/lean/TetraStereo/Combinatorics/FourLawUScore.lean#L60) A strict compressed variance bound suffices.
+- [`Law.Spectral.Anchor.Resolve.precise`](../preprints/ring-order/2026-12-16/lean/TetraStereo/Combinatorics/FourLawUExecute.lean#L24) The table-only decoder succeeds exactly when a quadratic score is positive in at least one color.
+- [`Law.Spectral.Anchor.Resolve.small_primes`](../preprints/ring-order/2026-12-16/lean/TetraStereo/Combinatorics/FourLawUExecute.lean#L32) Every prime length through thirteen has total decoder coverage.
+- [`Law.Spectral.Anchor.Resolve.five_everywhere`](../preprints/ring-order/2026-12-16/lean/TetraStereo/Combinatorics/FourLawUMultiplicity.lean#L49) Five marked sites suffice for a positive score at arbitrary prime length.
+- [`Law.Spectral.Anchor.Resolve.operations`](../preprints/ring-order/2026-12-16/lean/TetraStereo/Combinatorics/FourLawUMeter.lean#L78) Polynomial bound on rational elimination updates in the specified cost model.
+- [`Law.Spectral.Anchor.Resolve.Boost.fixed_seed`](../preprints/ring-order/2026-12-16/lean/TetraStereo/Combinatorics/FourLawWReturn.lean#L38) A prescribed initial row finds any available target witness.
+- [`Law.Spectral.Anchor.Resolve.Boost.dual_iff`](../preprints/ring-order/2026-12-16/lean/TetraStereo/Combinatorics/FourLawWOptimal.lean#L57) Signed reproductions of bounded cost characterize failure for a target.
+- [`Law.Spectral.Anchor.Resolve.Boost.uncertainty_product`](../preprints/ring-order/2026-12-16/lean/TetraStereo/Combinatorics/FourLawWProduct.lean#L26) Failure constrains the product of linear and quadratic uncertainty gaps.
+- [`Law.Spectral.Anchor.Resolve.Boost.log_convex`](../preprints/ring-order/2026-12-16/lean/TetraStereo/Combinatorics/FourLawWConvex.lean#L54) The combined return at two successive times controls the intermediate value.
+- [`Law.Spectral.Anchor.Resolve.Boost.dichotomy`](../preprints/ring-order/2026-12-16/lean/TetraStereo/Combinatorics/FourLawWResults.lean#L19) The combined return either never increases or eventually grows without bound.
+- [`Law.Spectral.Anchor.Resolve.Boost.sufficient`](../preprints/ring-order/2026-12-16/lean/TetraStereo/Combinatorics/FourLawWResults.lean#L40) Conditional reduction of the universal upper bound to an increase for each word.
+
 [**Selector supplement**](../preprints/ring-order/2026-12-16/selector/) · [Proof replay](../preprints/ring-order/2026-12-16/selector/REPLAY.md)
 
 - [`Law.Spectral.Select.obstruction`](../preprints/ring-order/2026-12-16/lean/TetraStereo/Combinatorics/FourLawQLaw.lean#L39) At every length, exactly which words lack a two-step selector.

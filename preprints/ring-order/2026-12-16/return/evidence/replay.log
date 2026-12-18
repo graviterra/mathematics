@@ -1,0 +1,16 @@
+Aggregate MemoryMax 5368709120, MemorySwapMax 0, scope /sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/app.slice/run-p42140-i74508.scope
+replaying TetraStereo.Combinatorics.FourLawWResults
+replaying TetraStereo.Combinatorics.FourLawWConvex
+replaying TetraStereo.Combinatorics.FourLawWBoth
+replaying TetraStereo.Combinatorics.FourLawWPairs
+replaying TetraStereo.Combinatorics.FourLawWProduct
+replaying TetraStereo.Combinatorics.FourLawWSharper
+replaying TetraStereo.Combinatorics.FourLawWSlope
+replaying TetraStereo.Combinatorics.FourLawWOptimal
+replaying TetraStereo.Combinatorics.FourLawWPenalty
+replaying TetraStereo.Combinatorics.FourLawWTotal
+replaying TetraStereo.Combinatorics.FourLawWReturn
+replaying TetraStereo.Combinatorics.FourLawWOrbit
+replaying TetraStereo.Combinatorics.FourLawWRise
+replaying TetraStereo.Combinatorics.FourLawWStep
+replaying TetraStereo.Combinatorics.FourLawWKernel

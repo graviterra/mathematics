@@ -1,5 +1,9 @@
 # How many sites determine a binary ring?
 
+[**When a six-site measurement forces a ring**](return/) · [471-module archive](return/reproduction.zip) · [Lean classification](lean/TetraStereo/Combinatorics/FourLawWResults.lean) · [Exact examples](return/EXAMPLES.md)
+
+The [rooted test](rooted/) tries to identify one marked presentation. The [executable decoder](decoder/) uses the six-offset parity table to find one whenever either color supports a positive quadratic certificate. The [return theorem](return/) gives an independent characterization of decoder success from the source word. Failure requires exact signed reproductions of every rooted presentation in both colors. A failure of this decoder would leave uniqueness undecided.
+
 [**Six sites at safe primes**](selector/) · [392-module archive](selector/reproduction.zip) · [Phase test](lean/TetraStereo/Combinatorics/FourLawQOrbitTest.lean#L55)
 
 [Prime bounds and eight-site test](prime/) · [350-module archive](prime/reproduction.zip) · [Unrestricted Fourier proof](fourier/) · [314-module archive](fourier/reproduction.zip) · [Original study package](reproduction.zip) · [Manuscript](ring-order-law.pdf) · [LaTeX](ring-order-law.tex) · [Lean entry point](lean/TetraStereo/Combinatorics/FourLawResults.lean) · [Census](census.txt) · [Verification](REPLAY.md)
