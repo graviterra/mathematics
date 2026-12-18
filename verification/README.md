@@ -1,5 +1,7 @@
 # How to check a claim
 
+[**Seven Gaussian readings**](../preprints/gaussian-flags/seven-closure/) · [Formal scope and replay instructions](../preprints/gaussian-flags/seven-closure/FORMAL.md) · [Kernel log](../preprints/gaussian-flags/seven-closure/fresh-replay.log) · [Archive checksums](records/gaussian-flags.sha256)
+
 [**Six-spin energy variance**](../preprints/v6-variance/2026-12-17/verification.md) · [Exact replay](../preprints/v6-variance/2026-12-17/check_v6_variance.py) · [Target hashes](../preprints/v6-variance/2026-12-17/lean/checked-targets.sha256) · [Release hashes](records/v6-variance.sha256)
 
 [**Clar numbers and spin measurements**](../preprints/clar-readout/2026-12-17/verification.md) · [Exact finite checks](../preprints/clar-readout/2026-12-17/check_clar_readout.py) · [Lean target hashes](../preprints/clar-readout/2026-12-17/lean/checked-targets.sha256)

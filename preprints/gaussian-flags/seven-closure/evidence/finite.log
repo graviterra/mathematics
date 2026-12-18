@@ -1,0 +1,8 @@
+Smith images checked by enumeration over Z/4 256
+binary frames with signed exterior and G,TG checks over Z/8 168
+nonzero actual-dual vs zero-one dual gaps 288 of 504
+tensor thresholds incl. endpoints for N=1..6, m=1..8 312
+direct full exterior checks 42 nonzero tensor losses 180
+N=2 m=1 k=1 directed length=2 symmetric rank=1/4
+N=3 m=2 k=1 directed length=24 symmetric rank=1/4
+N=3 m=8 k=4 directed length=5995008 symmetric rank=3903/16384

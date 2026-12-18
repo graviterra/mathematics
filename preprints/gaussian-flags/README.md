@@ -2,6 +2,8 @@
 
 **Graviterra · Research with ChatGPT Astra · 16–17 December 2026**
 
+[**Three coins give seven readings. Can they all fit?**](seven-closure/) The written construction gives one rational limit with nested Gaussian laws and exact independence on separate linear blocks. [Proof outline](seven-closure/SEVEN.md) · [Kernel-checked results](seven-closure/FORMAL.md)
+
 Take two fair bits. Read the first, the second, and whether they differ. Knowing any two readings tells you the third. What happens if you keep only information about pairs of the *spaces* attached to these readings?
 
 In the example below, each reading has a Gaussian score. Raising the score threshold leaves a smaller subspace. The resulting nested family is called a **filtration** or **flag**. At a given threshold, take the dimension of the sum of the three subspaces and subtract the dimension they all share. Divide by the ambient dimension. Call this number the **spread**.
@@ -25,6 +27,7 @@ This example concerns the seven positive linear readings of three fair bits. Pai
 1. **[An explicit construction on two bits](absolute-filtration/)** covers every partition of four outcomes. The [degree filtration](absolute-filtration/LEGACY.md) connects this question to the empty-simplex work. The [extension obstruction](absolute-filtration/GAP.md) explains why one cannot simply keep the same median geometry over the rationals on three bits.
 2. **[Exact independence](absolute-independence/)** can be achieved for the seven positive readings using a [128-dimensional block](absolute-independence/HISTORY.md). A [separate construction](absolute-independence/SIGNED.md) allows signed chains of linear partitions and preserves exact independence, but gives the wrong covariance between a reading and the larger collection containing it.
 3. **[Nested Gaussian covariance](nested-geometry/)** holds in an explicit construction after deleting any one point. [A finite obstruction](nested-geometry/LAYER.md) explains why all seven cannot coexist with independent frame scores and common sums in a nonconstant finite rational system. For Gaussian limits see [one scalar criterion](nested-geometry/CRITERION.md), [the exterior gap](nested-geometry/WEIGHTED.md) and [the transport obstruction](nested-geometry/TRANSPORT.md).
+4. **[All seven in a rational limit](seven-closure/)** uses finite rings of increasing depth. A change of lift affects only a shrinking band of scores. The quotient permits division by each fixed nonzero integer. Finite-dimensional rational approximation remains open.
 
 The [operation theorem](absolute-independence/REDUCTION.md) explains why the covariance matters. Given the prescribed Gaussian laws for paths along a common chain, addition on disjoint supports holds exactly when every disjoint pair has zero covariance. Full independence implies that last condition. These results concern explicit restricted constructions. They do not supply an unrestricted arithmetic object.
 
@@ -37,7 +40,8 @@ We use the terminology of Ulam.ai, [*Shtukas over Spec Z*, §§4–5](https://ww
 | [Two bits and extension tests](absolute-filtration/reproduction.zip) | [Proof map](absolute-filtration/#proof-map) | [Three modules](absolute-filtration/fresh-replay.log) |
 | [Independence and addition](absolute-independence/reproduction.zip) | [Verification scope](absolute-independence/#what-was-checked) | [Three modules](absolute-independence/fresh-replay.log) |
 | [Six readings and the seventh](nested-geometry/reproduction.zip) | [Verification scope](nested-geometry/#verification) | [One module](nested-geometry/fresh-replay.log) |
+| [Seven Gaussian readings](seven-closure/reproduction.zip) | [Proof map](seven-closure/FORMAL.md) | [Kernel replay](seven-closure/fresh-replay.log) |
 
 [Archive checksums](../../verification/records/gaussian-flags.sha256) · [How to cite this research](../../CITATION.md#gaussian-filtrations)
 
-Extract each ZIP into a separate directory. Follow the instructions in that directory's README. The three recorded replays use Lean 4.28.0 with one module per build. Check the build plans before running any Lean checks.
+Extract each ZIP into a separate directory. Follow the instructions in that directory's README. The four recorded replays use Lean 4.28.0 with one module per build. Check the build plans before running any Lean checks.

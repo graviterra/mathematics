@@ -1,5 +1,9 @@
 # Edition history
 
+## 17 December 2026 · Seven Gaussian readings
+
+[Seven readings with exact independence](preprints/gaussian-flags/seven-closure/) builds a rational limit from finite rings. The [proof map](preprints/gaussian-flags/seven-closure/FORMAL.md) distinguishes the kernel-checked quotient, action, adapted product and score limits from the written construction.
+
 ## 17 December 2026 · Four loops and one singlet
 
 [The six-spin study](preprints/v6-variance/2026-12-17/) derives a rank-three exchange covariance projector and the nearest balanced couplings. The package includes the historical comparison, a separate test of a displayed ket, 21 Lean targets and an exact replay.

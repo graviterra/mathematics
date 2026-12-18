@@ -1,0 +1,188 @@
+bounded Lean build: exact topological plan contains 2 modules
+bounded Lean build: dependency selection contains 1 modules
+  TetraStereo.Combinatorics.SevenClosure
+bounded Lean build: exact topological plan contains 2 modules
+bounded Lean build: dependency selection contains 1 modules
+  TetraStereo.Combinatorics.SevenModel
+MemoryMax=4294967296 MemorySwapMax=0
+bounded Lean build: exact topological plan contains 2 modules
+bounded Lean build: dependency selection contains 1 modules
+bounded Lean build: [1/2] TetraStereo/Combinatorics/SevenClosure.lean
+ℹ [1210/1210] Built TetraStereo.Combinatorics.SevenClosure (1.6s)
+info: TetraStereo/Combinatorics/SevenClosure.lean:111:0: 'Graviterra.SevenClosure.entryDivisibility' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/SevenClosure.lean:112:0: 'Graviterra.SevenClosure.vanishedEntry' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/SevenClosure.lean:113:0: 'Graviterra.SevenClosure.vanishedRows' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/SevenClosure.lean:114:0: 'Graviterra.SevenClosure.combineRange' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/SevenClosure.lean:115:0: 'Graviterra.SevenClosure.correct' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/SevenClosure.lean:116:0: 'Graviterra.SevenClosure.liftingDefect' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/SevenClosure.lean:117:0: 'Graviterra.SevenClosure.binMultiplication' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/SevenClosure.lean:165:0: 'Graviterra.SevenClosure.central' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/SevenClosure.lean:166:0: 'Graviterra.SevenClosure.scaledBin' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/SevenClosure.lean:167:0: 'Graviterra.SevenClosure.seventhLifts' depends on axioms: [propext, Quot.sound]
+Build completed successfully (1210 jobs).
+bounded Lean build: completed [1/2] modules
+replaying TetraStereo.Combinatorics.SevenClosure
+MemoryPeak=433733632 SwapPeak=0
+replaying TetraStereo.Combinatorics.SevenClosure
+MemoryMax=4294967296 MemorySwapMax=0
+bounded Lean build: exact topological plan contains 2 modules
+bounded Lean build: dependency selection contains 1 modules
+bounded Lean build: [1/2] TetraStereo/Combinatorics/SevenModel.lean
+ℹ [2677/2677] Built TetraStereo.Combinatorics.SevenModel (66s)
+info: TetraStereo/Combinatorics/SevenModel.lean:839:0: 'Graviterra.SmallImage.RankMetric.count_split' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/SevenModel.lean:840:0: 'Graviterra.SmallImage.RankMetric.loss_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/SevenModel.lean:841:0: 'Graviterra.SmallImage.RankMetric.triangle' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/SevenModel.lean:842:0: 'Graviterra.SmallImage.RankMetric.point_dist' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/SevenModel.lean:843:0: 'Graviterra.SmallImage.RankMetric.complete' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/SevenModel.lean:959:0: 'Graviterra.SmallImage.RankMetric.dimension_dist' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/SevenModel.lean:960:0: 'Graviterra.SmallImage.RankMetric.closed_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/SevenModel.lean:961:0: 'Graviterra.SmallImage.RankMetric.increasing' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/SevenModel.lean:962:0: 'Graviterra.SmallImage.RankMetric.decreasing' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/SevenModel.lean:1108:0: 'Graviterra.SmallImage.RankMetric.modular' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/SevenModel.lean:1109:0: 'Graviterra.SmallImage.RankMetric.dim_point' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/SevenModel.lean:1110:0: 'Graviterra.SmallImage.RankMetric.rank_nullity' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/SevenModel.lean:1111:0: 'Graviterra.SmallImage.RankMetric.meet_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/SevenModel.lean:1112:0: 'Graviterra.SmallImage.RankMetric.join_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/SevenModel.lean:1113:0: 'Graviterra.SmallImage.RankMetric.image_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/SevenModel.lean:1114:0: 'Graviterra.SmallImage.RankMetric.preimage_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/SevenModel.lean:1115:0: 'Graviterra.SmallImage.RankMetric.mass_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/SevenModel.lean:1116:0: 'Graviterra.SmallImage.RankMetric.dimension_strict' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/SevenModel.lean:2019:0: 'Graviterra.Exterior.seventhGap' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/SevenModel.lean:2020:0: 'Graviterra.Exterior.seventhEqual' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/SevenModel.lean:2021:0: 'Graviterra.Exterior.weightedEqual' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/SevenModel.lean:2022:0: 'Graviterra.Exterior.left_mul' depends on axioms: [propext, Quot.sound]
+info: TetraStereo/Combinatorics/SevenModel.lean:2023:0: 'Graviterra.Exterior.left_blocks' depends on axioms: [propext, Quot.sound]
+info: TetraStereo/Combinatorics/SevenModel.lean:2024:0: 'Graviterra.Exterior.regularEqual' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/SevenModel.lean:2068:0: 'Graviterra.SmallImage.scale_bijective' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/SevenModel.lean:2069:0: 'Graviterra.SmallImage.moduleRat' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/SevenModel.lean:2070:0: 'Graviterra.SmallImage.hat' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/SevenModel.lean:2071:0: 'Graviterra.SmallImage.meet' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/SevenModel.lean:2072:0: 'Graviterra.SmallImage.join' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/SevenModel.lean:2073:0: 'Graviterra.SmallImage.direct' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/SevenModel.lean:2074:0: 'Graviterra.SmallImage.inverse' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/SevenModel.lean:2075:0: 'Graviterra.SmallImage.inclusion' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/SevenModel.lean:2076:0: 'Graviterra.SmallImage.light_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/SevenModel.lean:2077:0: 'Graviterra.SmallImage.rank_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/SevenModel.lean:2078:0: 'Graviterra.SmallImage.exists_rank' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/SevenModel.lean:2079:0: 'Graviterra.SmallImage.torsion_rate' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/SevenModel.lean:2080:0: 'Graviterra.SevenModel.seventhHat' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/SevenModel.lean:2081:0: 'Graviterra.SevenModel.regularHat' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/SevenModel.lean:2159:0: 'Graviterra.SevenModel.equivariant' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/SevenModel.lean:2160:0: 'Graviterra.SevenModel.TG' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/SevenModel.lean:2240:0: 'Graviterra.Exterior.chart_equivalence' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/SevenModel.lean:2390:0: 'Graviterra.Exterior.lift_frame' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/SevenModel.lean:2454:0: 'Graviterra.Exterior.chart_binary' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/SevenModel.lean:2523:0: 'Graviterra.Exterior.weight_normalized' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/SevenModel.lean:2524:0: 'Graviterra.Exterior.relative_compatible' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/SevenModel.lean:2614:0: 'Graviterra.Exterior.normalized_signed' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/SevenModel.lean:2615:0: 'Graviterra.Exterior.normalize_nonzero' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/SevenModel.lean:2616:0: 'Graviterra.Exterior.cut_rescale' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/SevenModel.lean:2643:0: 'Graviterra.Exterior.adapted_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/SevenModel.lean:2688:0: 'Graviterra.Exterior.same_chain' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/SevenModel.lean:2730:0: 'Graviterra.Exterior.chain_independent' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/SevenModel.lean:2856:0: 'Graviterra.Exterior.permuted_chain' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/SevenModel.lean:2920:0: 'Graviterra.Exterior.same_weighted_flag' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/SevenModel.lean:3111:0: 'Graviterra.Exterior.common_basis' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/SevenModel.lean:3179:0: 'Graviterra.Exterior.together_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/SevenModel.lean:3180:0: 'Graviterra.Exterior.together_rate' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/SevenModel.lean:3478:0: 'Graviterra.Seven.Independence.preserve' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/SevenModel.lean:3479:0: 'Graviterra.Seven.Independence.scalarWitness' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/SevenModel.lean:3480:0: 'Graviterra.Seven.Independence.spectatorPivot' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/SevenModel.lean:3481:0: 'Graviterra.Seven.Independence.boxPivot' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/SevenModel.lean:3482:0: 'Graviterra.Seven.Independence.rankSum' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/SevenModel.lean:3483:0: 'Graviterra.Seven.Independence.independent' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/SevenModel.lean:3774:0: 'Graviterra.Seven.Independence.intEval_copies' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/SevenModel.lean:3775:0: 'Graviterra.Seven.Independence.countRestricted' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/SevenModel.lean:3776:0: 'Graviterra.Seven.Independence.copiedMass' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/SevenModel.lean:3777:0: 'Graviterra.Seven.Independence.splitAt' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/SevenModel.lean:3778:0: 'Graviterra.Seven.Independence.finiteRankSum' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/SevenModel.lean:3779:0: 'Graviterra.Seven.Independence.rankSumLimit' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/SevenModel.lean:3780:0: 'Graviterra.Seven.Independence.copiedMassLimit' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/SevenModel.lean:4357:0: 'Graviterra.Seven.Independence.scalarPresented' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/SevenModel.lean:4358:0: 'Graviterra.Seven.Independence.dichotomy' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/SevenModel.lean:4359:0: 'Graviterra.Seven.Independence.common' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/SevenModel.lean:4360:0: 'Graviterra.Seven.Independence.boxBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/SevenModel.lean:4361:0: 'Graviterra.Seven.Independence.boxLift' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/SevenModel.lean:4362:0: 'Graviterra.Seven.Independence.negligible' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/SevenModel.lean:4363:0: 'Graviterra.Seven.Independence.independentLimit' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/SevenModel.lean:4395:0: 'Graviterra.Seven.Independence.denominator_ne_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/SevenModel.lean:4396:0: 'Graviterra.Seven.Independence.clearDenoms_matrix' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/SevenModel.lean:4472:0: 'Graviterra.Seven.Independence.intEval_transport' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/SevenModel.lean:4473:0: 'Graviterra.Seven.Independence.intEval_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/SevenModel.lean:4474:0: 'Graviterra.Seven.Independence.intBox_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/SevenModel.lean:4686:0: 'Graviterra.Seven.Independence.tuple' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/SevenModel.lean:4687:0: 'Graviterra.Seven.Independence.tupleIntMat' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/SevenModel.lean:4688:0: 'Graviterra.Seven.Independence.tupleHat_eval' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/SevenModel.lean:4746:0: 'Graviterra.Seven.Independence.exactProduct' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/SevenModel.lean:4814:0: 'Graviterra.Seven.Independence.box_rep' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/SevenModel.lean:4915:0: 'Graviterra.Seven.Independence.HasRank.unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/SevenModel.lean:4916:0: 'Graviterra.Seven.Independence.rationalProduct' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/SevenModel.lean:5009:0: 'Graviterra.Seven.Independence.transportedProduct' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/SevenModel.lean:5113:0: 'Graviterra.Seven.Independence.blockEquiv' depends on axioms: [propext, Quot.sound]
+info: TetraStereo/Combinatorics/SevenModel.lean:5114:0: 'Graviterra.Seven.Independence.block_plane' depends on axioms: [propext, Quot.sound]
+info: TetraStereo/Combinatorics/SevenModel.lean:5115:0: 'Graviterra.Seven.Independence.block_spectator' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/SevenModel.lean:5116:0: 'Graviterra.Seven.Independence.blockProduct' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/SevenModel.lean:5547:0: 'Graviterra.SignLimits.ArrayLaw.threshold' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/SevenModel.lean:5652:0: 'Graviterra.SignLimits.linear_cut' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/SevenModel.lean:5766:0: 'Graviterra.SignLimits.linear_strip' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/SevenModel.lean:5820:0: 'Graviterra.SignLimits.score_cov' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/SevenModel.lean:5907:0: 'Graviterra.SignLimits.rank_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/SevenModel.lean:5908:0: 'Graviterra.SignLimits.rank_strip' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/SevenModel.lean:5909:0: 'Graviterra.SignLimits.zero_rank' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/SevenModel.lean:6012:0: 'Graviterra.SignLimits.independent_rows' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/SevenModel.lean:6013:0: 'Graviterra.SignLimits.box_rank_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/SevenModel.lean:6063:0: 'Graviterra.SignLimits.grid_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/SevenModel.lean:6358:0: 'Graviterra.SignLimits.joint_rank_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/SevenModel.lean:6382:0: 'Graviterra.SignLimits.intersection_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/SevenModel.lean:6470:0: 'Graviterra.Exterior.score_axes' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/SevenModel.lean:6471:0: 'Graviterra.Exterior.gaussian_lift' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/SevenModel.lean:6535:0: 'Graviterra.Exterior.joint_lift' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/SevenModel.lean:6611:0: 'Graviterra.Exterior.chosen_rank' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/SevenModel.lean:6744:0: 'Graviterra.Exterior.regular_rank' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/SevenModel.lean:6784:0: 'Graviterra.Exterior.plane_inverse' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/SevenModel.lean:6785:0: 'Graviterra.Exterior.planar_entry' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/SevenModel.lean:6845:0: 'Graviterra.Exterior.lift_product' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/SevenModel.lean:6846:0: 'Graviterra.Exterior.adapted_product' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/SevenModel.lean:6996:0: 'Graviterra.Exterior.plane_action' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/SevenModel.lean:6997:0: 'Graviterra.Exterior.adapted_plane' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/SevenModel.lean:6998:0: 'Graviterra.Exterior.axis_spectator' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/SevenModel.lean:7079:0: 'Graviterra.Exterior.readingProduct' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/SevenModel.lean:7147:0: 'Graviterra.Exterior.model_congr' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/SevenModel.lean:7148:0: 'Graviterra.Exterior.model_action' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/SevenModel.lean:7149:0: 'Graviterra.Exterior.model_rank' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/SevenModel.lean:7205:0: 'Graviterra.Exterior.seventh_span' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/SevenModel.lean:7265:0: 'Graviterra.Exterior.model_TG' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/SevenModel.lean:7266:0: 'Graviterra.Exterior.model_product' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/SevenModel.lean:7317:0: 'Graviterra.Exterior.model_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/SevenModel.lean:7318:0: 'Graviterra.Exterior.model_antitone' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/SevenModel.lean:7319:0: 'Graviterra.Exterior.add_scores' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (2677 jobs).
+bounded Lean build: completed [1/2] modules
+replaying TetraStereo.Combinatorics.SevenModel
+MemoryPeak=1467588608 SwapPeak=0
+replaying TetraStereo.Combinatorics.SevenModel
+bounded Lean build: exact topological plan contains 1 modules
+bounded Lean build: dependency selection contains 1 modules
+  TetraStereo.Combinatorics.SevenTransport
+MemoryMax=4294967296 MemorySwapMax=0
+bounded Lean build: exact topological plan contains 1 modules
+bounded Lean build: dependency selection contains 1 modules
+bounded Lean build: [1/1] TetraStereo/Combinatorics/SevenTransport.lean
+ℹ [842/842] Built TetraStereo.Combinatorics.SevenTransport (2.1s)
+info: TetraStereo/Combinatorics/SevenTransport.lean:110:0: 'Graviterra.Seven.fixedD' does not depend on any axioms
+info: TetraStereo/Combinatorics/SevenTransport.lean:111:0: 'Graviterra.Seven.fixedG' does not depend on any axioms
+info: TetraStereo/Combinatorics/SevenTransport.lean:112:0: 'Graviterra.Seven.glue' depends on axioms: [propext]
+info: TetraStereo/Combinatorics/SevenTransport.lean:113:0: 'Graviterra.Seven.singleTest' depends on axioms: [propext]
+info: TetraStereo/Combinatorics/SevenTransport.lean:114:0: 'Graviterra.Seven.separation' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/SevenTransport.lean:115:0: 'Graviterra.Seven.eighth' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/SevenTransport.lean:147:0: 'Graviterra.Seven.Control.rationalSeed' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/SevenTransport.lean:148:0: 'Graviterra.Seven.Control.testFails' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/SevenTransport.lean:179:0: 'Graviterra.Seven.tailCount' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/SevenTransport.lean:180:0: 'Graviterra.Seven.circularLoss' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/SevenTransport.lean:181:0: 'Graviterra.Seven.atomPolynomial' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/SevenTransport.lean:182:0: 'Graviterra.Seven.atomCeiling' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (842 jobs).
+bounded Lean build: completed [1/1] modules
+replaying TetraStereo.Combinatorics.SevenTransport
+MemoryPeak=425533440 SwapPeak=0
+replaying TetraStereo.Combinatorics.SevenTransport

@@ -22,7 +22,9 @@ On one 50-site graph, **128 mutually orthogonal states** can give identical join
 
 Read two independent bits and their parity. Two systems of nested subspaces can agree at the median and give identical Gaussian laws for every pair at every threshold. Keep the top quarter of each reading and the three-way spreads differ by **45/1024**. Both systems preserve exact independence from an outside bit, even after matrix operations.
 
-In three bits, **six of the seven readings** admit the required nested Gaussian limits on compatible supports. Requiring all seven in a finite rational model with independent frame splittings and identical pair sums on each line forces every score to be constant. [The decisive layer](preprints/gaussian-flags/nested-geometry/LAYER.md) · [What survives in the limit](preprints/gaussian-flags/nested-geometry/)
+**All seven readings of three bits fit one rational limit.** For each nonempty subset of the three coins, record whether the number of heads is odd. Two ways of reaching the seventh reading give different integer vectors. The difference is even, which lets the construction make every corresponding threshold cut agree. The [written proof](preprints/gaussian-flags/seven-closure/SEVEN.md) gives nested Gaussian covariance and exact independence on separate linear blocks. Lean checks the seventh threshold identity, joint Gaussian ranks and the exact matrix product rule on the same family of rational subspaces. The [finite obstruction](preprints/gaussian-flags/nested-geometry/LAYER.md) still applies to finite rational systems under its hypotheses.
+
+[**How the seven readings fit**](preprints/gaussian-flags/seven-closure/) · [Lean proof map](preprints/gaussian-flags/seven-closure/FORMAL.md) · [Reproduction package](preprints/gaussian-flags/seven-closure/reproduction.zip)
 
 [**See how the two systems differ**](preprints/gaussian-flags/) · [Proof](preprints/gaussian-flags/absolute-independence/HISTORY.md) · [What covariance adds](preprints/gaussian-flags/absolute-independence/REDUCTION.md) · [Verification](verification/records/gaussian-flags.sha256)
 
