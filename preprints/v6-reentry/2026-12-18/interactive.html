@@ -1,0 +1,495 @@
+<link rel=preconnect href=https://fonts.googleapis.com><link rel=preconnect href=https://fonts.gstatic.com crossorigin><link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,400;8..60,500;8..60,600&family=DM+Mono:wght@400;500&display=swap" rel=stylesheet>
+<style>
+body{margin:0;background:#f6f1e7}html{scroll-padding-top:20px}
+#return6{--ink:#252420;--soft:#5c544b;--ivory:#f6f1e7;--pine:#184f45;--rust:#984324;--light:#cfbfaa;--night:#181612;--serif:"Source Serif 4",Georgia,serif;--mono:"DM Mono",monospace;font:400 17px/1.55 system-ui,-apple-system,sans-serif;color:var(--ink);overflow-wrap:anywhere;text-align:left}
+#return6 *{box-sizing:border-box}
+#return6 [hidden]{display:none!important}
+#return6 :is(h1,h2,h3,p,figure,ul){margin:0}
+#return6 :is(h1,h2,h3){font:500 2rem/1.09 var(--serif);text-wrap:balance;letter-spacing:-.03em}
+#return6 a{color:inherit;text-decoration:underline;text-underline-offset:.22em;text-decoration-thickness:1px}
+#return6 a:hover{text-decoration-thickness:2px}
+#return6 :focus-visible{outline:3px solid #bf6233;outline-offset:3px}
+#return6 .shell{width:min(1160px,89%);margin:auto}
+#return6 .night{background:var(--night);color:var(--ivory)}
+#return6 header,#return6 nav,#return6 .links,#return6 .row,#return6 footer{display:flex;align-items:center;gap:1.6rem;flex-wrap:wrap}
+#return6 header,#return6 footer,#return6 .row{justify-content:space-between}
+#return6 header{min-height:84px;padding-block:1rem}
+#return6 nav{font-size:.92rem}
+#return6 .brand{font:500 1.75rem var(--serif);text-decoration:none;letter-spacing:-.04em}
+#return6 .skip{position:absolute;left:1em;top:-200px;background:white;color:var(--ink);padding:10px;z-index:5}
+#return6 .skip:focus{top:12px}
+#return6 .night a{color:#f4d7b4}
+#return6 .night .brand{color:var(--ivory)}
+#return6 .eyebrow{font:500 .78rem/1.5 var(--mono);letter-spacing:.085em;text-transform:uppercase;color:var(--rust)}
+#return6 .night .eyebrow{color:#efb18c}
+#return6 .intro{padding:clamp(2rem,3.8vw,3.5rem) 0 1.65rem;display:grid;grid-template-columns:1fr auto;align-items:end;gap:1rem}
+#return6 h1{font-size:clamp(3rem,4.85vw,4.75rem);letter-spacing:-.046em;margin:.16em 0 .24em}
+#return6 .lead{font:400 clamp(1.15rem,1.6vw,1.4rem)/1.43 var(--serif);max-width:58ch}
+#return6 .links{gap:.75rem 1.2rem;font-weight:550;font-size:.94rem;color:var(--pine);padding-bottom:.25rem}
+#return6 .small{font-size:.89rem;line-height:1.5;color:var(--soft)}
+#return6 button{cursor:pointer;color:inherit;font:inherit;border:1px solid var(--light);background:transparent;margin:0;padding:0;border-radius:4px;text-align:center;letter-spacing:normal;text-transform:none;line-height:1.35}
+#return6 button:hover:not(:disabled){background:#efe8d8;border-color:var(--pine)}
+#return6 button:disabled{cursor:default}
+
+#return6 .intro{padding-top:clamp(1.75rem,3.2vw,3.15rem)}
+#return6 .row{gap:.55rem}
+#return6 .lab{display:grid;grid-template-columns:1.45fr 1fr;background:#fffdf7;border:1px solid var(--light);border-radius:8px;box-shadow:0 12px 36px #32240a09;margin-bottom:clamp(2.8rem,5vw,4.8rem)}
+#return6 figure,#return6 .panel{min-width:0;display:flex;flex-direction:column;padding:clamp(1.4rem,2.4vw,2.15rem)}
+#return6 figure{border-right:1px solid var(--light);background:#faf7ee;border-radius:8px 0 0 8px}
+#return6 .legend{display:flex;gap:1.1rem;color:var(--soft);font-size:.88rem}
+#return6 .legend span{display:flex;align-items:center;gap:.4rem}
+#return6 .legend span::before{display:block;content:"";height:.82em;width:.82em;border:1px solid #c09e66;background:#f3daab;border-radius:2px}
+#return6 .legend span+span::before{background:#99cbbd;border-color:#598e80}
+#return6 .plot{display:block;overflow:visible;width:100%;margin:.4rem auto .35rem;cursor:crosshair;touch-action:pan-y;-webkit-user-select:none;user-select:none}
+#return6 .plot text{text-anchor:middle;fill:#352e24;font:400 16px var(--mono);pointer-events:none}
+#return6 .plot .tag{font:600 25px var(--serif)}
+#return6 .plot .axis{font:500 19px var(--serif)}
+#return6 .plot .grid{stroke:white;stroke-opacity:.58}
+#return6 .plot .line{stroke:#164a3e;stroke-width:3;fill:none;stroke-linejoin:round}
+#return6 .plot .guide{stroke:var(--rust);stroke-width:2;stroke-dasharray:7 5}
+#return6 .plot .cross{stroke:var(--rust);stroke-width:3;fill:#fffdf7}
+#return6 .plot .thin{stroke:var(--rust);stroke-dasharray:2.5 4;stroke-width:1.5}
+#return6 figcaption{margin-top:auto}
+#return6 .sequence{font-size:.91rem;font-weight:570}
+#return6 .caption{color:var(--soft);font-size:.87rem;line-height:1.36;margin-top:.25rem}
+#return6 .choices{display:flex;gap:.65rem;margin-top:.8rem}
+#return6 .choices button{flex:1;min-height:46px;font-size:.91rem;font-weight:560;color:var(--pine);padding:.65rem .45rem}
+#return6 .choices button span{font:400 .91rem var(--mono);display:inline-block;margin-left:.45em}
+#return6 .choices button[aria-pressed=true],#return6 .choices button[aria-pressed=true]:hover{background:#deeee7;box-shadow:inset 0 0 0 1px var(--pine);border-color:var(--pine)}
+#return6 .choices button:disabled{color:var(--soft);border-style:dashed}
+#return6 .result{border-bottom:1px solid var(--light);padding-bottom:1rem}
+#return6 .result .row{align-items:baseline}
+#return6 .reset{font-size:.9rem;text-decoration:underline;text-underline-offset:.22em;border:none;min-height:38px;color:var(--pine);margin-block:-.4rem;padding:.35rem .08rem}
+#return6 .result strong{display:block;font:500 clamp(2.8rem,4.25vw,4rem)/1.15 var(--serif);letter-spacing:-.052em;margin:.16em 0 .2em;color:var(--pine)}
+#return6 .result[data-type="singlet"] strong{color:#86511a}
+#return6 .result[data-type="tie"] strong{color:var(--rust)}
+#return6 .spin{font:500 clamp(1.1rem,1.6vw,1.35rem) var(--mono);color:var(--ink);white-space:nowrap}
+#return6 .explain{font-size:.97rem;min-height:3.1em;color:var(--soft);line-height:1.5}
+#return6 .params{margin:1.05rem 0}
+#return6 label{font-size:.99rem;font-weight:560;color:var(--ink);margin:0;line-height:1.5}
+#return6 label b{font-family:var(--serif);font-size:1.23rem;font-weight:600;white-space:nowrap;margin-right:.42rem}
+#return6 output{font:500 1.04rem var(--mono);color:var(--pine);padding:0}
+#return6 input[type=range]{display:block;width:100%;height:36px;margin:.18rem 0 0;min-width:0;accent-color:var(--pine);cursor:ew-resize;background:transparent}
+#return6 .param+.param{margin-top:.75rem}
+#return6 .focus{margin-block:auto}
+#return6 button.primary,#return6 button.primary:hover:not(:disabled){display:block;width:100%;padding:.88rem .75rem;font-weight:550;font-size:1rem;background:var(--pine);color:#fff;border:0}
+#return6 button.primary:hover:not(:disabled){background:#0f382f}
+#return6 .focus .small{margin-top:.65rem;font-size:.86rem}
+#return6 .proof,#return6 .sources{display:grid;grid-template-columns:1fr 1fr;gap:clamp(2.5rem,5.75vw,5.5rem);align-items:center;padding-block:clamp(2.8rem,5.5vw,4.75rem)}
+#return6 h2{font-size:clamp(2.25rem,3.6vw,3.18rem);letter-spacing:-.035em;margin:.28em 0}
+#return6 p+p{margin-top:.85rem}
+#return6 .proof p:not(.eyebrow){color:#e3dacb}
+#return6 .formula{font:500 clamp(1.2rem,2.2vw,1.84rem)/1.42 var(--serif);letter-spacing:-.01em;color:#eabd8e;border-block:1px solid #675f52;padding:1.1rem 0;margin-bottom:1rem;text-align:center}
+#return6 .proof details{margin-top:1.15rem;font-size:.93rem}
+#return6 summary{cursor:pointer;color:#edc4a2}
+#return6 details p{margin-top:.7rem}
+#return6 .levels{display:flex;gap:1rem;justify-content:center;margin-bottom:1.45rem}
+#return6 .levels span{text-align:center;font:400 .92rem/1.5 var(--mono);color:#f3daab}
+#return6 .levels span:last-child{color:#99cbbd}
+#return6 .levels b{display:flex;gap:.42rem;justify-content:center;border-bottom:1px solid currentColor;padding:.55rem 1rem .7rem;margin-bottom:.45rem}
+#return6 .levels i{display:block;width:1.55rem;height:1.55rem;border-radius:100%;background:currentColor}
+#return6 .sources{grid-template-columns:1.22fr .78fr}
+#return6 .sources ul{display:grid;align-content:start;list-style:none;padding:0}
+#return6 .sources li{margin:0}
+#return6 .sources li a{display:flex;justify-content:space-between;border-bottom:1px solid var(--light);padding:.86rem 0;color:var(--pine);font-weight:550}
+#return6 .sources li a:after{content:"↗";margin-left:10px}
+#return6 footer{padding-block:1.75rem;font-size:.88rem;gap:1rem}
+
+@media(max-width:1110px){
+#return6 .lab{grid-template-columns:1.38fr 1fr}
+#return6 figure,#return6 .panel{padding:1.25rem}
+#return6 .intro{grid-template-columns:1fr}
+#return6 .lead{max-width:62ch}
+#return6 .choices button span{display:block;margin:.28em 0 0}
+#return6 .explain{min-height:4.5em}
+#return6 label{font-size:.9rem}
+#return6 label b{font-size:1.08rem}
+#return6 output{font-size:.89rem}
+#return6 .plot{margin-block:auto}
+#return6 .legend{gap:.75rem}
+}
+@media(max-width:900px){
+#return6 .lab,#return6 .intro,#return6 .proof,#return6 .sources{grid-template-columns:1fr}
+#return6 .proof,#return6 .sources{gap:1.75rem}
+#return6 .shell{width:min(89%,650px)}
+#return6 header{gap:.65rem}
+#return6 nav{gap:1rem;font-size:.88rem}
+#return6 h1{font-size:clamp(2.65rem,8.5vw,4rem)}
+#return6 .intro{padding-block:1.6rem 1.2rem}
+#return6 .links{font-size:.9rem}
+#return6 figure{border:0;border-bottom:1px solid var(--light);border-radius:8px 8px 0 0}
+#return6 .plot{margin-block:.4rem}
+#return6 .choices button span{display:inline-block;margin:0 0 0 .45em}
+#return6 .explain{min-height:0}
+#return6 label{font-size:.98rem}
+#return6 output{font-size:1rem}
+}
+@media(max-width:560px){
+#return6 .shell{width:92%}
+#return6 nav{font-size:.82rem;gap:.82em}
+#return6 .intro{gap:.65rem}
+#return6 .lead{font-size:1.1rem}
+#return6 .links{gap:.7rem 1rem}
+#return6 .lab{margin-bottom:2rem}
+#return6 .eyebrow{font-size:.69rem}
+#return6 .legend{font-size:.76rem;gap:.62rem}
+#return6 figure,#return6 .panel{padding:1rem}
+#return6 .plot text{font-size:22px}
+#return6 .plot .axis{font-size:24px}
+#return6 .plot .tag{font-size:29px}
+#return6 .plot .line{stroke-width:4}
+#return6 .plot .guide{stroke-width:3}
+#return6 .sequence{font-size:.87rem}
+#return6 .caption{font-size:.8rem}
+#return6 .choices{gap:.5rem;margin-top:.65rem}
+#return6 .choices button{font-size:.83rem;padding:.5rem .35rem}
+#return6 .choices button span{display:block;margin:.18rem 0 0}
+#return6 .result{padding-bottom:.8rem}
+#return6 .explain{font-size:.9rem}
+#return6 .params{margin:.85rem 0}
+#return6 .levels i{width:1.35rem;height:1.35rem}
+#return6 .levels b{padding-inline:.75rem}
+#return6 label{font-size:.87rem}
+#return6 output{font-size:.86rem}
+}
+@media(max-width:390px){
+#return6 .legend{font-size:.69rem}
+#return6 .eyebrow{font-size:.65rem}
+#return6 nav{font-size:.77rem;gap:.66em}
+#return6 .row{gap:.3rem}
+#return6 .formula{font-size:1.03rem}
+#return6 figure,#return6 .panel{padding:.76rem}
+#return6 label{font-size:.8rem}
+#return6 label b{font-size:1rem;margin-right:.25rem}
+#return6 output{font-size:.82rem}
+#return6 .levels i{width:1rem;height:1rem}
+#return6 .levels span{font-size:.85rem}
+#return6 .levels b{padding-inline:.5rem}
+#return6 .result strong{font-size:2.4rem}
+#return6 .plot text{font-size:24px}
+#return6 .plot .tag{font-size:30px}
+}
+</style>
+<div id="return6">
+<a class="skip" href="#return6-main">Skip to the research</a>
+<div class="night"><header class="shell"><a href="/" class="brand">Graviterra</a><nav aria-label="Primary"><a href="/findings">Findings</a><a href="/mathematics">Mathematics</a><a href="/stereolib">Stereolib</a><a href="/discoveries">Discoveries</a></nav></header></div>
+<main id="return6-main">
+<section class="intro shell" aria-labelledby="return6-h">
+<div><p class="eyebrow">Mathematical chemistry · Six spins · Zero field</p>
+<h1 id="return6-h">When the singlet returns</h1>
+<p class="lead">Strengthen the exchange between two triangles. The six spins can leave a singlet, form a triplet and return to a different singlet.</p></div>
+<div class="links"><a href="https://github.com/graviterra/mathematics/blob/main/preprints/v6-reentry/2026-12-18/manuscript.pdf">Read the preprint ↗</a><a href="#return6-why">Why it returns ↓</a></div>
+</section>
+<noscript><p class="shell">At J₂/J₁ = 0.55 the triplet lies between J₃/J₁ ≈ 0.141297 and 0.334084. Enable JavaScript to explore the map or read the results below.</p></noscript>
+<section class="lab shell" id="return6-lab" hidden aria-label="Explore the ground state">
+<figure>
+<div class="row"><span class="eyebrow">Ground spin</span><div class="legend"><span>Singlet · S = 0</span><span>Triplet · S = 1</span></div></div>
+<svg class="plot" id="return6-plot" viewBox="0 0 632 405" role="img" aria-labelledby="return6-map-title return6-description" xmlns="http://www.w3.org/2000/svg">
+<title id="return6-map-title">Zero-field ground spin versus exchange ratios</title>
+<desc id="return6-description">The triplet region lies below a curve that rises from 0.5 to about 0.607835 and falls to zero. The singlet region lies above. Adjust either exchange ratio with the sliders.</desc>
+<rect x="80" y="22" width="528" height="300" fill="#f3daab"/>
+<path id="return6-lower" fill="#99cbbd"/>
+<g id="return6-grid"></g>
+<g aria-hidden="true">
+<text class="axis" x="344" y="391">J₃ / J₁</text>
+<text class="axis" transform="translate(18 172) rotate(-90)">J₂ / J₁</text>
+<text class="tag" id="return6-tag0" x="473" y="124">Singlet</text>
+<text class="tag" id="return6-tag1" x="211" y="241">Triplet</text>
+</g>
+<rect x="80" y="22" width="528" height="300" fill="none" stroke="#8e806c"/>
+<path class="line" d="M80 22V322" stroke-dasharray="6 5"/>
+<path id="return6-border" class="line"/>
+<circle r="5.5" cx="80" cy="134.5" fill="#fffdf7" stroke="#164a3e" stroke-width="2.5"/>
+<path id="return6-apex" d="M0 -8L8 0L0 8L-8 0Z" stroke="#fffdf7" stroke-width="2" fill="#184f45"/>
+<path class="guide" id="return6-cut"/>
+<path class="thin" id="return6-stem"/>
+<g id="return6-marks"></g>
+<g id="return6-point">
+<circle r="11.5" fill="#fffdf7" stroke="#352e24" stroke-width="2.5"/>
+<circle r="6" fill="#a23d19"/>
+</g>
+</svg>
+<figcaption>
+<div class="row"><span class="eyebrow">0 &lt; J₃/J₁ &lt; 1</span><span class="sequence" id="return6-sequence"></span></div>
+<p class="caption" id="return6-caption"></p>
+<div class="choices" id="return6-choices" aria-label="Visit a boundary crossing" role="group">
+<button type="button" id="return6-left">First crossing</button>
+<button type="button" id="return6-right">Second crossing</button>
+</div>
+</figcaption>
+</figure>
+<div class="panel">
+<div class="result" id="return6-result">
+<div class="row"><span class="eyebrow">At the selected point</span><button type="button" class="reset" id="return6-reset">Reset</button></div>
+<div role="status" aria-live="polite" aria-atomic="true">
+<div class="row"><strong id="return6-state"></strong><span class="spin" id="return6-spin"></span></div>
+<p class="explain" id="return6-explain"></p>
+</div>
+</div>
+<div class="params">
+<div class="param"><div class="row"><label for="return6-y"><b>J₂ / J₁</b> Within triangles</label><output for="return6-y" id="return6-yval">0.550</output></div>
+<input type="range" id="return6-y" min="0" max="0.8" step="any" value="0.55" aria-describedby="return6-control-note"></div>
+<div class="param"><div class="row"><label for="return6-z"><b>J₃ / J₁</b> Between triangles</label><output for="return6-z" id="return6-zval">0.220</output></div>
+<input type="range" id="return6-z" min="0" max="1" step="any" value="0.22" aria-describedby="return6-control-note"></div>
+</div>
+<div class="focus"><button type="button" id="return6-peak" class="primary">Go to the five-state peak</button>
+<p class="small" id="return6-control-note">Tap the map or use the sliders. The dashed line follows a fixed J₂/J₁ as J₃/J₁ increases.</p></div>
+</div>
+</section>
+<div class="night"><section class="shell proof" id="return6-why" aria-labelledby="return6-why-h">
+<div><p class="eyebrow">The exact window</p>
+<h2 id="return6-why-h">A return needs two crossings</h2>
+<p>At zero magnetic field, each colored region marks which total spin has the lowest energy. Follow a horizontal line from just to the right of zero. A singlet gives way to a triplet and another singlet takes over only in this open interval.</p>
+<p class="formula" role="math" aria-label="One half is less than J two over J one, which is less than the quantity five times the square root of eighty-five minus twenty-three, divided by thirty-eight">½ &lt; J₂/J₁ &lt; (5√85 − 23) / 38</p>
+<p>The upper limit is about 0.607835. At J₂/J₁ = 0.55 the two crossings occur at J₃/J₁ ≈ 0.141297 and 0.334084. At J₂/J₁ = 0.50 the system starts in the triplet for small positive J₃.</p>
+<p><strong>What the spin colors hide.</strong> On every return cut the two singlets exchange order twice. At J₂/J₁ = 0.55, the first swap at J₃/J₁ ≈ 0.330761 sits above a lower triplet. The second, at 1.679152 beyond the chart, changes the ground state while its spin stays zero. See page 9 of the paper.</p>
+</div>
+<div>
+<div class="levels" role="img" aria-label="The peak has two independent singlets and a triplet with three magnetic projections.">
+<span><b><i></i></b>Singlet</span><span><b><i></i></b>Singlet</span><span><b><i></i><i></i><i></i></b>Triplet</span>
+</div>
+<p>On the interior boundary, one singlet usually shares the ground energy with the triplet’s three magnetic projections. At the peak, <strong>both singlets</strong> share that energy. The ground space has five independent states.</p>
+<p>The peak lies at J₃/J₁ = (2√85 − 13) / 19. The four-to-five count applies to the curve with 0 &lt; J₃/J₁ &lt; 1.</p>
+<details><summary>How to read the edges and the controls</summary>
+<p>At J₃ = 0, the two triangles decouple. A singlet and triplet tie all along the dashed left edge. The open circle shows where the curved boundary approaches this edge.</p>
+<p>At the bottom right corner, two singlets and a triplet give five ground states. The singlet wins along the rest of the displayed right edge. At J₃/J₁ = 1 another five-state tie occurs at J₂/J₁ = (1 + √13) / 2, above the plot.</p>
+<p>Slider positions use integer arithmetic on a grid of 0.001. The crossing buttons select roots on the boundary and display rounded values. The peak button selects the exact meeting point. Position on the drawing is approximate.</p></details>
+</div>
+</section></div>
+<section class="shell sources" aria-labelledby="return6-paper-h">
+<div><p class="eyebrow">Research preprint · 18 December 2026</p>
+<h2 id="return6-paper-h">From six spins to a sign test</h2>
+<p>The <a href="https://arxiv.org/pdf/2011.12266v1#page=2">V₆ model of Torrico and Plascak</a> couples two triangles of spin-½ sites. The two equal sides in each triangle have exchange J₁ &gt; 0. The base has exchange J₂. Six links between the triangles have exchange J₃.</p>
+<p>The cubic singlet and quartic triplet energy equations both use the same quadratic expression. A single sign test then picks the winning spin at zero field. We verified the phase diagram in Lean and checked 754 exact parameter sets independently.</p>
+<p class="small">This is a zero-temperature result for an isotropic exchange model. A material may have additional interactions. The preprint has not been peer reviewed.</p>
+</div>
+<ul>
+<li><a href="https://github.com/graviterra/mathematics/blob/main/preprints/v6-reentry/2026-12-18/manuscript.pdf">Read the manuscript · PDF</a></li>
+<li><a href="https://github.com/graviterra/mathematics/tree/main/preprints/v6-reentry/2026-12-18">Research package and sources</a></li>
+<li><a href="https://github.com/graviterra/stereolib/blob/main/docs/research-notes/v6-reentry.md">Explore the Lean proofs</a></li>
+<li><a href="/v6-variance">Related work · Four loops, one singlet</a></li>
+</ul>
+</section>
+</main>
+<div class="night"><footer class="shell"><a href="/">Graviterra</a><a href="/stereolib-research">Research library</a><a href="#return6-main">Back to top ↑</a></footer></div>
+</div>
+<script>
+(function(){
+  'use strict';
+  const get = name => document.getElementById('return6-' + name);
+  const svg = get('plot'), yInput = get('y'), zInput = get('z');
+  if (!svg || !yInput || !zInput || typeof BigInt === 'undefined') return;
+  const turn = (2 * Math.sqrt(85) - 13) / 19, peak = (1 + 5 * turn) / 4;
+  const X = z => 80 + 528*z, Y = y => 322 - 375*y;
+  const point = (z,y) => X(z).toFixed(3) + ' ' + Y(y).toFixed(3);
+  const make = (parent, tag, props, label) => {
+    const el = document.createElementNS('http://www.w3.org/2000/svg',tag);
+    for (const [key,val] of Object.entries(props)) el.setAttribute(key,val);
+    if (label) el.textContent = label;
+    parent.append(el);
+    return el;
+  };
+
+  // Evaluate 16Q(max(0,ell)), with the scale 1000 for rational inputs.
+  // Only the sign is used. All ordinary slider positions are exact grid choices.
+  function signAt(y,z) {
+    const x = 1000n, v = BigInt(Math.round(y*1000)), w = BigInt(Math.round(z*1000));
+    if (!w) return 0;
+    if (w===x) return v===0n ? 0 : 1; // 0 <= y <= 0.8
+    const ell2=4n*v-x-5n*w, t=ell2>0n?ell2:0n, d=w*(x-w);
+    const R4=(t+4n*w)**2n-4n*((x-v)**2n+v*w);
+    const P8=(t+4n*(x-w)+2n*v)*R4+8n*d*(ell2-t);
+    const Q16=(t+x+2n*v+3n*w)*P8-4n*d*R4;
+    return Q16>0n ? 1 : Q16<0n ? -1 : 0;
+  }
+
+  // Bisection is for coordinates only. The rising branch uses the shared conic.
+  function falling(y,z) {
+    const d=z*(1-z), R=4*z*z-(1-y)**2-y*z;
+    const P=(2*(1-z)+y)*R+d*(4*y-1-5*z);
+    return (1+2*y+3*z)*P/2-d*R;
+  }
+  function zero(lo,hi,f) {
+    for(let j=0;j<52;j++){
+      const m=(lo+hi)/2;
+      if (f(m)<0) lo=m; else hi=m;
+    }
+    return (lo+hi)/2;
+  }
+  function boundary(z) {
+    if(z<=turn) return (3*z+Math.sqrt((3-z)**2+5*z*z))/6;
+    if(z>=1) return 0;
+    return zero(0,peak,y=>falling(y,z));
+  }
+  function cuts(y) {
+    if(y===0 || y>peak) return [];
+    if(y===peak) return [turn];
+    // The physical descending root has ell <= 0, so isolate from turn upward.
+    const end=zero(turn,1,z=>falling(y,z));
+    if(y<=0.5) return [end];
+    return [zero(0,turn,z=>boundary(z)-y),end];
+  }
+  function drawMap(){
+    const grid=get('grid');
+    for(let i=0;i<=5;i++){
+      const x=X(i/5);
+      if(i>0 && i<5) make(grid,'line',{class:'grid',x1:x,y1:22,x2:x,y2:322});
+      make(grid,'text',{x,y:352},String(i/5));
+    }
+    for(let i=0;i<=4;i++){
+      const y=Y(i/5);
+      if(i>0 && i<4) make(grid,'line',{class:'grid',x1:80,y1:y,x2:608,y2:y});
+      make(grid,'text',{x:51,y:y+6},String(i/5));
+    }
+    let path='M'+point(0,0.5);
+    for(let i=1;i<=400;i++){
+      const z=i<=120 ? turn*i/120 : turn+(1-turn)*(i-120)/280;
+      path+='L'+point(z,boundary(z));
+    }
+    get('border').setAttribute('d',path);
+    get('lower').setAttribute('d',path+'L80 322Z');
+    get('apex').setAttribute('transform','translate('+point(turn,peak)+')');
+  }
+  let y=0.55, z=0.22, snap=null, crossings=[];
+  // A snapped abscissa keeps its exact threshold when only the vertical ratio is edited.
+  function sign() {
+    if(snap) return Math.sign(y-snap.level);
+    if(y===peak) return z===0 ? 0 : 1;
+    return signAt(y,z);
+  }
+  function selectRoot(abscissa,level){
+    z=abscissa;
+    y=level;
+    snap={level};
+    render();
+  }
+  const format=(n,pinned)=>pinned?'≈ '+n.toFixed(6):n.toFixed(3);
+  function readout(value,atPeak) {
+    const triplet=value<0, singlet=value>0;
+    const fiveStates=atPeak || (z===1 && y===0);
+    const title=triplet?'Triplet':singlet?'Singlet':fiveStates?'Five states':'Spin tie';
+    const total=triplet?'1':singlet?'0':'0, 1';
+    let message;
+    if(triplet) message='The three magnetic projections of spin one share the lowest energy.';
+    else if(singlet) message='The lowest state has zero total spin. The triplet lies higher in energy.';
+    else if(z===0) message='The triangles are independent. Spin zero and spin one share the ground energy.';
+    else if(z===1) message='Two singlets and the three triplet projections meet at this corner.';
+    else if(atPeak) message='Two independent singlets and all three triplet projections have the same energy.';
+    else if(z<turn) message='Four states tie here. The first singlet and the three triplet projections meet.';
+    else message='Four states tie here. The triplet meets the singlet on the falling branch.';
+    get('result').dataset.type=triplet?'triplet':singlet?'singlet':'tie';
+    get('state').textContent=title;
+    get('spin').textContent='S = '+total;
+    get('explain').textContent=message;
+  }
+
+  function setButton(id,name,abscissa) {
+    const el=get(id);
+    el.textContent=name;
+    el.disabled=abscissa===undefined;
+    if(el.disabled) {
+      el.removeAttribute('aria-pressed');
+      el.onclick=null;
+      return;
+    }
+    const label=document.createElement('span');
+    label.textContent='≈ '+abscissa.toFixed(6);
+    el.append(' ',label);
+    el.setAttribute('aria-pressed',String(sign()===0 && Math.abs(abscissa-z)<1e-10));
+    el.onclick=()=>selectRoot(abscissa,y);
+  }
+  function sweep(){
+    let sequence,caption;
+    if(y===peak){
+      sequence='Singlet → tie → singlet';
+      caption='Only the peak touches the triplet region.';
+    } else if(y>peak){
+      sequence='Singlet throughout';
+      caption='This cut is above the entire curve.';
+    } else if(y>0.5){
+      sequence='Singlet → triplet → singlet';
+      caption='Visit either crossing on the dashed line.';
+    } else if(y===0){
+      sequence='Triplet throughout';
+      caption='The singlet joins at both endpoints.';
+    } else {
+      sequence='Triplet → singlet';
+      caption='This cut crosses the interior curve once.';
+    }
+    get('sequence').textContent=sequence;
+    get('caption').textContent=caption;
+    const pair=crossings.length===2;
+    setButton('left',pair?'First crossing':y===peak?'Peak':crossings.length?'Crossing':'No interior crossing',crossings[0]);
+    setButton('right','Second crossing',crossings[1]);
+    get('right').hidden=!pair;
+    get('marks').replaceChildren();
+    for(const cut of crossings) make(get('marks'),'circle',{class:'cross',cx:X(cut),cy:Y(y),r:7.5});
+  }
+  function render(){
+    crossings=cuts(y);
+    yInput.value=String(y); zInput.value=String(z);
+    for(const [key,val,pinned] of [['y',y,y===peak],['z',z,!!snap]]){
+      const display=format(val,pinned);
+      get(key+'val').textContent=display;
+      get(key).setAttribute('aria-valuetext',display.replace('≈','approximately'));
+    }
+    const value=sign(), atPeak=y===peak && z===turn && !!snap;
+    readout(value,atPeak);
+    sweep();
+    get('cut').setAttribute('d','M'+point(0,y)+'H608');
+    get('stem').setAttribute('d','M'+point(z,y)+'V322');
+    get('point').setAttribute('transform','translate('+point(z,y)+')');
+    get('description').textContent='The triplet is below the curve, the singlet above. With J2/J1 '+format(y,y===peak)+' and J3/J1 '+format(z,!!snap)+', the selection is '+get('state').textContent+'. Increasing J3/J1 between zero and one gives '+get('sequence').textContent+'.';
+    const clear=([cx,cy])=>Math.abs(Y(y)-cy)>29 && (Math.abs(X(z)-cx)>61 || Y(y)>cy+29);
+    for (const [name,positions] of [
+      ['tag0',[[481,152],[481,86],[357,66],[547,213]]],
+      ['tag1',[[265,239],[142,239],[265,177],[142,177]]]
+    ]){
+      const pos=positions.find(clear), label=get(name);
+      label.setAttribute('opacity',pos?'1':'0');
+      if(pos){label.setAttribute('x',pos[0]);label.setAttribute('y',pos[1]+9);}
+    }
+  }
+  function gridValue(n,max){
+    return Math.max(0,Math.min(max,Math.round(n*1000)/1000));
+  }
+  function adjust(el,val) {
+    if(el===yInput) y=gridValue(val,0.8);
+    else {z=gridValue(val,1);snap=null;}
+    render();
+  }
+  for(const el of [yInput,zInput]){
+    el.addEventListener('input',()=>adjust(el,el.valueAsNumber));
+    el.addEventListener('keydown',event=>{
+      const moves={ArrowLeft:-1,ArrowDown:-1,ArrowRight:1,ArrowUp:1};
+      if (Object.hasOwn(moves,event.key)){
+        event.preventDefault();
+        adjust(el,el.valueAsNumber+moves[event.key]*(event.shiftKey?0.01:0.001));
+      }
+    });
+  }
+  get('reset').onclick=()=>{y=0.55; z=0.22; snap=null; render();};
+  get('peak').onclick=()=>selectRoot(turn,peak);
+  svg.addEventListener('click',event=>{
+    const transform=svg.getScreenCTM();
+    if(!transform) return;
+    const p=new DOMPoint(event.clientX,event.clientY).matrixTransform(transform.inverse());
+    const d=(a,b)=>Math.hypot(p.x-X(a),p.y-Y(b));
+    const radius=10/transform.a;
+    if(p.x<80-radius || p.x>608+radius || p.y<22-radius || p.y>322+radius) return;
+    const edge=3/transform.a;
+    if(p.x>80+edge && p.x<608-edge) {
+      if(d(turn,peak)<radius) return selectRoot(turn,peak);
+      const near=crossings.find(v=>d(v,y)<radius);
+      if(near!==undefined) return selectRoot(near,y);
+    }
+    y=p.y>322-edge?0:p.y<22+edge?0.8:gridValue((322-p.y)/375,0.8);
+    z=p.x<80+edge?0:p.x>608-edge?1:gridValue((p.x-80)/528,1);
+    snap=null;
+    render();
+  });
+  drawMap();
+  render();
+  get('lab').hidden=false;
+})();
+</script>

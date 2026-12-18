@@ -1,0 +1,195 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="1110" viewBox="0 0 1440 1110" role="img" aria-labelledby="title desc">
+<title id="title">Ground spin of the V₆ Heisenberg model</title>
+<desc id="desc">Four numerical sections at J3 divided by J1 equal to 0, 0.3, 1 and 2. As the field increases, spin 1 and 2 have finite intervals for positive J3. At zero intertriangle coupling the spin 2 interval collapses to a crossing.</desc>
+<rect width="1440" height="1110" fill="#fffefa"/>
+<g font-family="Lato, Arial, sans-serif" fill="#17283b">
+<text x="72" y="45" font-size="16" text-anchor="start" letter-spacing="2.6" font-weight="bold" fill="#12786f">V₆    /    ISOTROPIC HEISENBERG MODEL</text>
+<text x="70" y="100" font-size="46" text-anchor="start" font-family="Georgia, serif">Ground spin as the field increases</text>
+<rect x="874" y="75" width="26" height="26" rx="3" fill="#f3d898"/>
+<text x="911" y="96" font-size="20" text-anchor="start" font-weight="bold">S = 0</text>
+<rect x="1006" y="75" width="26" height="26" rx="3" fill="#abdad1"/>
+<text x="1043" y="96" font-size="20" text-anchor="start" font-weight="bold">S = 1</text>
+<rect x="1138" y="75" width="26" height="26" rx="3" fill="#12786f"/>
+<text x="1175" y="96" font-size="20" text-anchor="start" font-weight="bold">S = 2</text>
+<rect x="1270" y="75" width="26" height="26" rx="3" fill="#293e62"/>
+<text x="1307" y="96" font-size="20" text-anchor="start" font-weight="bold">S = 3</text>
+<path d="M70 131L1370 131" fill="none" stroke="#bcbfba"/>
+<g transform="translate(105 207)">
+<text x="0" y="-25" font-size="23" text-anchor="start" font-weight="bold">(a)   J₃/J₁ = 0</text>
+<text x="555" y="-25" font-size="18" text-anchor="end" fill="#465971">Cut at J₂/J₁ = 1</text>
+<polygon fill="#abdad1" points="0.00,0.00 0.00,271.00 277.50,271.00 277.50,90.33 370.00,0.00"/>
+<polygon fill="#293e62" points="370.00,0.00 277.50,90.33 277.50,271.00 555.00,271.00 555.00,0.00"/>
+<polyline stroke="#17283b" stroke-width="1.8" fill="none" points="370.00,0.00 277.50,90.33 277.50,271.00"/>
+<rect width="555" height="271" fill="none" stroke="#17283b" stroke-width="1.8"/>
+<path d="M-6 271L0 271" fill="none" stroke="#17283b"/>
+<text x="-14" y="277" font-size="17" text-anchor="end" >0</text>
+<path d="M-6 180.667L0 180.667" fill="none" stroke="#17283b"/>
+<text x="-14" y="186.667" font-size="17" text-anchor="end" >0.5</text>
+<path d="M-6 90.3333L0 90.3333" fill="none" stroke="#17283b"/>
+<text x="-14" y="96.3333" font-size="17" text-anchor="end" >1</text>
+<path d="M-6 0L0 0" fill="none" stroke="#17283b"/>
+<text x="-14" y="6" font-size="17" text-anchor="end" >1.5</text>
+<text x="-62" y="135.5" font-size="20" text-anchor="middle" transform="rotate(-90 -62 135.5)">J₂/J₁</text>
+<path d="M0 271L0 277" fill="none" stroke="#17283b"/>
+<text x="0" y="297" font-size="17" text-anchor="middle" >0</text>
+<path d="M92.5 271L92.5 277" fill="none" stroke="#17283b"/>
+<text x="92.5" y="297" font-size="17" text-anchor="middle" >0.5</text>
+<path d="M185 271L185 277" fill="none" stroke="#17283b"/>
+<text x="185" y="297" font-size="17" text-anchor="middle" >1</text>
+<path d="M277.5 271L277.5 277" fill="none" stroke="#17283b"/>
+<text x="277.5" y="297" font-size="17" text-anchor="middle" >1.5</text>
+<path d="M370 271L370 277" fill="none" stroke="#17283b"/>
+<text x="370" y="297" font-size="17" text-anchor="middle" >2</text>
+<path d="M462.5 271L462.5 277" fill="none" stroke="#17283b"/>
+<text x="462.5" y="297" font-size="17" text-anchor="middle" >2.5</text>
+<path d="M555 271L555 277" fill="none" stroke="#17283b"/>
+<text x="555" y="297" font-size="17" text-anchor="middle" >3</text>
+<text x="277.5" y="325" font-size="20" text-anchor="middle" >B/J₁</text>
+<path d="M0 90.3333L555 90.3333" fill="none" stroke="#ffffff" stroke-width="2.5" stroke-dasharray="6 5" opacity=".85"/>
+<path d="M0 90.3333L555 90.3333" fill="none" stroke="#17283b" stroke-width="1" stroke-dasharray="6 5"/>
+<circle cx="277.500" cy="90.333" r="6" fill="#fffefa" stroke="#aa4118" stroke-width="3"/>
+<text x="144.3" y="201.313" font-size="26" text-anchor="middle" fill="#17283b" font-weight="bold">1</text>
+<text x="427.35" y="201.313" font-size="26" text-anchor="middle" fill="#ffffff" font-weight="bold">3</text>
+<text x="0" y="356" font-size="18" text-anchor="start" fill="#465971">Crossings along the cut</text>
+<text x="555" y="356" font-size="20" text-anchor="end" font-weight="bold" fill="#97390f">1.5</text>
+</g>
+<g transform="translate(809 207)">
+<text x="0" y="-25" font-size="23" text-anchor="start" font-weight="bold">(b)   J₃/J₁ = 0.3</text>
+<text x="555" y="-25" font-size="18" text-anchor="end" fill="#465971">Cut at J₂/J₁ = 0.5</text>
+<polygon fill="#f3d898" points="0.00,0.00 0.00,271.00 0.00,271.00 0.00,164.23 30.96,138.93 51.20,122.31 64.45,111.29 69.36,107.14 73.12,103.88 76.16,101.17 78.49,99.01 80.48,97.02 81.94,95.39 83.04,93.95 83.79,92.68 84.26,91.42 84.39,90.33 84.28,89.25 83.84,87.98 83.02,86.54 81.95,85.09 80.37,83.29 78.27,81.12 75.64,78.59 72.30,75.52 67.86,71.54 62.28,66.67 47.33,53.84 27.89,37.40 1.80,15.54 1.32,0.00"/>
+<polygon fill="#abdad1" points="1.32,0.00 1.80,15.54 27.89,37.40 47.33,53.84 62.28,66.67 67.86,71.54 72.30,75.52 75.64,78.59 78.27,81.12 80.37,83.29 81.95,85.09 83.02,86.54 83.84,87.98 84.28,89.25 84.39,90.33 84.26,91.42 83.79,92.68 83.04,93.95 81.94,95.39 80.48,97.02 78.49,99.01 76.16,101.17 73.12,103.88 69.36,107.14 64.45,111.29 51.20,122.31 30.96,138.93 0.00,164.23 0.00,271.00 341.95,271.00 342.09,168.02 342.21,141.28 342.39,123.58 342.67,112.01 342.86,107.68 343.10,104.24 343.40,101.35 343.76,99.01 344.21,97.02 344.74,95.39 345.42,93.95 346.23,92.68 347.31,91.42 348.51,90.33 348.62,89.25 349.06,87.98 349.76,86.72 350.81,85.27 352.36,83.47 354.45,81.30 357.07,78.77 360.40,75.70 365.86,70.82 372.70,64.86 381.33,57.45 391.74,48.60 417.71,26.74 449.77,0.00"/>
+<polygon fill="#12786f" points="449.77,0.00 417.71,26.74 391.74,48.60 381.33,57.45 372.70,64.86 365.86,70.82 360.40,75.70 357.07,78.77 354.45,81.30 352.36,83.47 350.81,85.27 349.76,86.72 349.06,87.98 348.62,89.25 348.51,90.33 347.31,91.42 346.23,92.68 345.42,93.95 344.74,95.39 344.21,97.02 343.76,99.01 343.40,101.35 343.10,104.24 342.86,107.68 342.67,112.01 342.39,123.58 342.21,141.28 342.09,168.02 341.95,271.00 432.90,271.00 432.90,90.33 543.90,0.00"/>
+<polygon fill="#293e62" points="543.90,0.00 432.90,90.33 432.90,271.00 555.00,271.00 555.00,0.00"/>
+<polyline stroke="#17283b" stroke-width="1.8" fill="none" points="1.32,0.00 1.80,15.54 27.89,37.40 47.33,53.84 62.28,66.67 67.86,71.54 72.30,75.52 75.64,78.59 78.27,81.12 80.37,83.29 81.95,85.09 83.02,86.54 83.84,87.98 84.28,89.25 84.39,90.33 84.26,91.42 83.79,92.68 83.04,93.95 81.94,95.39 80.48,97.02 78.49,99.01 76.16,101.17 73.12,103.88 69.36,107.14 64.45,111.29 51.20,122.31 30.96,138.93 0.00,164.23 0.00,271.00"/>
+<polyline stroke="#17283b" stroke-width="1.8" fill="none" points="449.77,0.00 417.71,26.74 391.74,48.60 381.33,57.45 372.70,64.86 365.86,70.82 360.40,75.70 357.07,78.77 354.45,81.30 352.36,83.47 350.81,85.27 349.76,86.72 349.06,87.98 348.62,89.25 348.51,90.33 347.31,91.42 346.23,92.68 345.42,93.95 344.74,95.39 344.21,97.02 343.76,99.01 343.40,101.35 343.10,104.24 342.86,107.68 342.67,112.01 342.39,123.58 342.21,141.28 342.09,168.02 341.95,271.00"/>
+<polyline stroke="#17283b" stroke-width="1.8" fill="none" points="543.90,0.00 432.90,90.33 432.90,271.00"/>
+<rect width="555" height="271" fill="none" stroke="#17283b" stroke-width="1.8"/>
+<path d="M-6 271L0 271" fill="none" stroke="#17283b"/>
+<text x="-14" y="277" font-size="17" text-anchor="end" >0</text>
+<path d="M-6 180.667L0 180.667" fill="none" stroke="#17283b"/>
+<text x="-14" y="186.667" font-size="17" text-anchor="end" >0.5</text>
+<path d="M-6 90.3333L0 90.3333" fill="none" stroke="#17283b"/>
+<text x="-14" y="96.3333" font-size="17" text-anchor="end" >1</text>
+<path d="M-6 0L0 0" fill="none" stroke="#17283b"/>
+<text x="-14" y="6" font-size="17" text-anchor="end" >1.5</text>
+<text x="-62" y="135.5" font-size="20" text-anchor="middle" transform="rotate(-90 -62 135.5)">J₂/J₁</text>
+<path d="M0 271L0 277" fill="none" stroke="#17283b"/>
+<text x="0" y="297" font-size="17" text-anchor="middle" >0</text>
+<path d="M111 271L111 277" fill="none" stroke="#17283b"/>
+<text x="111" y="297" font-size="17" text-anchor="middle" >0.5</text>
+<path d="M222 271L222 277" fill="none" stroke="#17283b"/>
+<text x="222" y="297" font-size="17" text-anchor="middle" >1</text>
+<path d="M333 271L333 277" fill="none" stroke="#17283b"/>
+<text x="333" y="297" font-size="17" text-anchor="middle" >1.5</text>
+<path d="M444 271L444 277" fill="none" stroke="#17283b"/>
+<text x="444" y="297" font-size="17" text-anchor="middle" >2</text>
+<path d="M555 271L555 277" fill="none" stroke="#17283b"/>
+<text x="555" y="297" font-size="17" text-anchor="middle" >2.5</text>
+<text x="277.5" y="325" font-size="20" text-anchor="middle" >B/J₁</text>
+<path d="M0 180.667L555 180.667" fill="none" stroke="#ffffff" stroke-width="2.5" stroke-dasharray="6 5" opacity=".85"/>
+<path d="M0 180.667L555 180.667" fill="none" stroke="#17283b" stroke-width="1" stroke-dasharray="6 5"/>
+<circle cx="342.054" cy="180.667" r="6" fill="#fffefa" stroke="#aa4118" stroke-width="3"/>
+<circle cx="432.900" cy="180.667" r="6" fill="#fffefa" stroke="#aa4118" stroke-width="3"/>
+<text x="31.08" y="103.753" font-size="26" text-anchor="middle" fill="#17283b" font-weight="bold">0</text>
+<text x="177.6" y="107.367" font-size="26" text-anchor="middle" fill="#17283b" font-weight="bold">1</text>
+<text x="390.72" y="107.367" font-size="26" text-anchor="middle" fill="#ffffff" font-weight="bold">2</text>
+<text x="488.4" y="107.367" font-size="26" text-anchor="middle" fill="#ffffff" font-weight="bold">3</text>
+<text x="0" y="356" font-size="18" text-anchor="start" fill="#465971">Crossings along the cut</text>
+<text x="555" y="356" font-size="20" text-anchor="end" font-weight="bold" fill="#97390f">1.54078   ·   1.95</text>
+</g>
+<g transform="translate(105 624)">
+<text x="0" y="-25" font-size="23" text-anchor="start" font-weight="bold">(c)   J₃/J₁ = 1</text>
+<text x="555" y="-25" font-size="18" text-anchor="end" fill="#465971">Cut at J₂/J₁ = 1</text>
+<polygon fill="#f3d898" points="0.00,0.00 0.00,271.00 0.00,271.00 138.75,90.33 134.78,80.40 130.36,70.10 125.49,59.44 120.17,48.42 114.39,37.04 108.06,25.11 101.28,12.83 93.95,0.00"/>
+<polygon fill="#abdad1" points="93.95,0.00 101.28,12.83 108.06,25.11 114.39,37.04 120.17,48.42 125.49,59.44 130.36,70.10 134.78,80.40 138.75,90.33 0.00,271.00 277.50,271.00 277.50,90.33 281.47,80.40 285.89,70.10 290.76,59.44 296.08,48.42 301.86,37.04 308.19,25.11 314.97,12.83 322.30,0.00"/>
+<polygon fill="#12786f" points="322.30,0.00 314.97,12.83 308.19,25.11 301.86,37.04 296.08,48.42 290.76,59.44 285.89,70.10 281.47,80.40 277.50,90.33 277.50,271.00 416.25,271.00 416.25,90.33 485.62,0.00"/>
+<polygon fill="#293e62" points="485.62,0.00 416.25,90.33 416.25,271.00 555.00,271.00 555.00,0.00"/>
+<polyline stroke="#17283b" stroke-width="1.8" fill="none" points="93.95,0.00 101.28,12.83 108.06,25.11 114.39,37.04 120.17,48.42 125.49,59.44 130.36,70.10 134.78,80.40 138.75,90.33 0.00,271.00"/>
+<polyline stroke="#17283b" stroke-width="1.8" fill="none" points="322.30,0.00 314.97,12.83 308.19,25.11 301.86,37.04 296.08,48.42 290.76,59.44 285.89,70.10 281.47,80.40 277.50,90.33 277.50,271.00"/>
+<polyline stroke="#17283b" stroke-width="1.8" fill="none" points="485.62,0.00 416.25,90.33 416.25,271.00"/>
+<rect width="555" height="271" fill="none" stroke="#17283b" stroke-width="1.8"/>
+<path d="M-6 271L0 271" fill="none" stroke="#17283b"/>
+<text x="-14" y="277" font-size="17" text-anchor="end" >0</text>
+<path d="M-6 180.667L0 180.667" fill="none" stroke="#17283b"/>
+<text x="-14" y="186.667" font-size="17" text-anchor="end" >0.5</text>
+<path d="M-6 90.3333L0 90.3333" fill="none" stroke="#17283b"/>
+<text x="-14" y="96.3333" font-size="17" text-anchor="end" >1</text>
+<path d="M-6 0L0 0" fill="none" stroke="#17283b"/>
+<text x="-14" y="6" font-size="17" text-anchor="end" >1.5</text>
+<text x="-62" y="135.5" font-size="20" text-anchor="middle" transform="rotate(-90 -62 135.5)">J₂/J₁</text>
+<path d="M0 271L0 277" fill="none" stroke="#17283b"/>
+<text x="0" y="297" font-size="17" text-anchor="middle" >0</text>
+<path d="M138.75 271L138.75 277" fill="none" stroke="#17283b"/>
+<text x="138.75" y="297" font-size="17" text-anchor="middle" >1</text>
+<path d="M277.5 271L277.5 277" fill="none" stroke="#17283b"/>
+<text x="277.5" y="297" font-size="17" text-anchor="middle" >2</text>
+<path d="M416.25 271L416.25 277" fill="none" stroke="#17283b"/>
+<text x="416.25" y="297" font-size="17" text-anchor="middle" >3</text>
+<path d="M555 271L555 277" fill="none" stroke="#17283b"/>
+<text x="555" y="297" font-size="17" text-anchor="middle" >4</text>
+<text x="277.5" y="325" font-size="20" text-anchor="middle" >B/J₁</text>
+<path d="M0 90.3333L555 90.3333" fill="none" stroke="#ffffff" stroke-width="2.5" stroke-dasharray="6 5" opacity=".85"/>
+<path d="M0 90.3333L555 90.3333" fill="none" stroke="#17283b" stroke-width="1" stroke-dasharray="6 5"/>
+<circle cx="138.750" cy="90.333" r="6" fill="#fffefa" stroke="#aa4118" stroke-width="3"/>
+<circle cx="277.500" cy="90.333" r="6" fill="#fffefa" stroke="#aa4118" stroke-width="3"/>
+<circle cx="416.250" cy="90.333" r="6" fill="#fffefa" stroke="#aa4118" stroke-width="3"/>
+<text x="52.725" y="159.76" font-size="26" text-anchor="middle" fill="#17283b" font-weight="bold">0</text>
+<text x="199.8" y="159.76" font-size="26" text-anchor="middle" fill="#17283b" font-weight="bold">1</text>
+<text x="345.488" y="159.76" font-size="26" text-anchor="middle" fill="#ffffff" font-weight="bold">2</text>
+<text x="485.625" y="159.76" font-size="26" text-anchor="middle" fill="#ffffff" font-weight="bold">3</text>
+<text x="0" y="356" font-size="18" text-anchor="start" fill="#465971">Crossings along the cut</text>
+<text x="555" y="356" font-size="20" text-anchor="end" font-weight="bold" fill="#97390f">1   ·   2   ·   3</text>
+</g>
+<g transform="translate(809 624)">
+<text x="0" y="-25" font-size="23" text-anchor="start" font-weight="bold">(d)   J₃/J₁ = 2</text>
+<text x="555" y="-25" font-size="18" text-anchor="end" fill="#465971">Cut at J₂/J₁ = 0.5</text>
+<polygon fill="#f3d898" points="0.00,0.00 0.00,271.00 102.24,271.00 103.45,216.26 103.97,188.80 104.26,166.03 104.27,147.60 104.16,138.75 103.97,130.62 103.69,123.03 103.34,115.99 102.88,109.12 102.32,102.62 101.68,96.48 100.91,90.33 102.52,84.91 103.95,79.67 105.29,74.25 106.45,69.01 107.47,63.78 108.36,58.54 109.14,53.12 109.79,47.70 110.32,42.10 110.72,36.49 111.00,30.71 111.16,24.75 111.19,18.79 111.10,12.65 110.88,6.32 110.55,0.00"/>
+<polygon fill="#abdad1" points="110.55,0.00 110.88,6.32 111.10,12.65 111.19,18.79 111.16,24.75 111.00,30.71 110.72,36.49 110.32,42.10 109.79,47.70 109.14,53.12 108.36,58.54 107.47,63.78 106.45,69.01 105.29,74.25 103.95,79.67 102.52,84.91 100.91,90.33 101.68,96.48 102.32,102.62 102.88,109.12 103.34,115.99 103.69,123.03 103.97,130.62 104.16,138.75 104.27,147.60 104.26,166.03 103.97,188.80 103.45,216.26 102.24,271.00 339.95,271.00 340.68,233.60 341.10,217.34 341.57,202.53 342.09,188.98 342.67,176.51 343.31,165.13 344.02,154.47 344.80,144.71 345.66,135.68 346.61,127.19 347.68,119.06 348.85,111.47 350.17,104.06 351.62,97.02 353.18,90.33 351.57,84.91 350.14,79.67 348.80,74.25 347.64,69.01 346.62,63.78 345.73,58.54 344.95,53.12 344.30,47.70 343.77,42.10 343.37,36.49 343.09,30.71 342.93,24.75 342.90,18.79 342.99,12.65 343.21,6.32 343.54,0.00"/>
+<polygon fill="#12786f" points="343.54,0.00 343.21,6.32 342.99,12.65 342.90,18.79 342.93,24.75 343.09,30.71 343.37,36.49 343.77,42.10 344.30,47.70 344.95,53.12 345.73,58.54 346.62,63.78 347.64,69.01 348.80,74.25 350.14,79.67 351.57,84.91 353.18,90.33 351.62,97.02 350.17,104.06 348.85,111.47 347.68,119.06 346.61,127.19 345.66,135.68 344.80,144.71 344.02,154.47 343.31,165.13 342.67,176.51 342.09,188.98 341.57,202.53 341.10,217.34 340.68,233.60 339.95,271.00 454.09,271.00 454.09,90.33 504.55,0.00"/>
+<polygon fill="#293e62" points="504.55,0.00 454.09,90.33 454.09,271.00 555.00,271.00 555.00,0.00"/>
+<polyline stroke="#17283b" stroke-width="1.8" fill="none" points="110.55,0.00 110.88,6.32 111.10,12.65 111.19,18.79 111.16,24.75 111.00,30.71 110.72,36.49 110.32,42.10 109.79,47.70 109.14,53.12 108.36,58.54 107.47,63.78 106.45,69.01 105.29,74.25 103.95,79.67 102.52,84.91 100.91,90.33 101.68,96.48 102.32,102.62 102.88,109.12 103.34,115.99 103.69,123.03 103.97,130.62 104.16,138.75 104.27,147.60 104.26,166.03 103.97,188.80 103.45,216.26 102.24,271.00"/>
+<polyline stroke="#17283b" stroke-width="1.8" fill="none" points="343.54,0.00 343.21,6.32 342.99,12.65 342.90,18.79 342.93,24.75 343.09,30.71 343.37,36.49 343.77,42.10 344.30,47.70 344.95,53.12 345.73,58.54 346.62,63.78 347.64,69.01 348.80,74.25 350.14,79.67 351.57,84.91 353.18,90.33 351.62,97.02 350.17,104.06 348.85,111.47 347.68,119.06 346.61,127.19 345.66,135.68 344.80,144.71 344.02,154.47 343.31,165.13 342.67,176.51 342.09,188.98 341.57,202.53 341.10,217.34 340.68,233.60 339.95,271.00"/>
+<polyline stroke="#17283b" stroke-width="1.8" fill="none" points="504.55,0.00 454.09,90.33 454.09,271.00"/>
+<rect width="555" height="271" fill="none" stroke="#17283b" stroke-width="1.8"/>
+<path d="M-6 271L0 271" fill="none" stroke="#17283b"/>
+<text x="-14" y="277" font-size="17" text-anchor="end" >0</text>
+<path d="M-6 180.667L0 180.667" fill="none" stroke="#17283b"/>
+<text x="-14" y="186.667" font-size="17" text-anchor="end" >0.5</text>
+<path d="M-6 90.3333L0 90.3333" fill="none" stroke="#17283b"/>
+<text x="-14" y="96.3333" font-size="17" text-anchor="end" >1</text>
+<path d="M-6 0L0 0" fill="none" stroke="#17283b"/>
+<text x="-14" y="6" font-size="17" text-anchor="end" >1.5</text>
+<text x="-62" y="135.5" font-size="20" text-anchor="middle" transform="rotate(-90 -62 135.5)">J₂/J₁</text>
+<path d="M0 271L0 277" fill="none" stroke="#17283b"/>
+<text x="0" y="297" font-size="17" text-anchor="middle" >0</text>
+<path d="M100.909 271L100.909 277" fill="none" stroke="#17283b"/>
+<text x="100.909" y="297" font-size="17" text-anchor="middle" >1</text>
+<path d="M201.818 271L201.818 277" fill="none" stroke="#17283b"/>
+<text x="201.818" y="297" font-size="17" text-anchor="middle" >2</text>
+<path d="M302.727 271L302.727 277" fill="none" stroke="#17283b"/>
+<text x="302.727" y="297" font-size="17" text-anchor="middle" >3</text>
+<path d="M403.636 271L403.636 277" fill="none" stroke="#17283b"/>
+<text x="403.636" y="297" font-size="17" text-anchor="middle" >4</text>
+<path d="M504.545 271L504.545 277" fill="none" stroke="#17283b"/>
+<text x="504.545" y="297" font-size="17" text-anchor="middle" >5</text>
+<path d="M555 271L555 277" fill="none" stroke="#17283b"/>
+<text x="555" y="297" font-size="17" text-anchor="middle" >5.5</text>
+<text x="277.5" y="325" font-size="20" text-anchor="middle" >B/J₁</text>
+<path d="M0 180.667L555 180.667" fill="none" stroke="#ffffff" stroke-width="2.5" stroke-dasharray="6 5" opacity=".85"/>
+<path d="M0 180.667L555 180.667" fill="none" stroke="#17283b" stroke-width="1" stroke-dasharray="6 5"/>
+<circle cx="104.098" cy="180.667" r="6" fill="#fffefa" stroke="#aa4118" stroke-width="3"/>
+<circle cx="342.467" cy="180.667" r="6" fill="#fffefa" stroke="#aa4118" stroke-width="3"/>
+<circle cx="454.091" cy="180.667" r="6" fill="#fffefa" stroke="#aa4118" stroke-width="3"/>
+<text x="50.4545" y="107.367" font-size="26" text-anchor="middle" fill="#17283b" font-weight="bold">0</text>
+<text x="227.045" y="107.367" font-size="26" text-anchor="middle" fill="#17283b" font-weight="bold">1</text>
+<text x="397.582" y="107.367" font-size="26" text-anchor="middle" fill="#ffffff" font-weight="bold">2</text>
+<text x="501.518" y="107.367" font-size="26" text-anchor="middle" fill="#ffffff" font-weight="bold">3</text>
+<text x="0" y="356" font-size="18" text-anchor="start" fill="#465971">Crossings along the cut</text>
+<text x="555" y="356" font-size="20" text-anchor="end" font-weight="bold" fill="#97390f">1.0316   ·   3.39382   ·   4.5</text>
+</g>
+<path d="M70 1003L1370 1003" fill="none" stroke="#bcbfba"/>
+<text x="70" y="1039" font-size="19" text-anchor="start" >Colors identify the sector of lowest energy. Shared boundaries mark ties. For J₃ = 0, spins 0 and 1 tie at zero field</text>
+<text x="70" y="1067" font-size="19" text-anchor="start" >and spins 1, 2 and 3 meet at saturation. Circles mark positive crossings at the parameters of Fig. 2 in arXiv:2011.12266v1.</text>
+<text x="70" y="1093" font-size="16" text-anchor="start" fill="#465971">Numerical sections of Eq. (1) on the axes of Fig. 3. Each curve samples 1,501 coupling ratios. Exchanges and field are in units of J₁.</text>
+</g>
+</svg>

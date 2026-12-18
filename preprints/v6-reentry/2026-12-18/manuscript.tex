@@ -1,0 +1,442 @@
+\documentclass[11pt]{article}
+\usepackage[letterpaper,left=1in,right=1in,top=.98in,bottom=1in,headheight=16pt]{geometry}
+\usepackage{amsmath,amssymb,amsthm,booktabs,microtype,xcolor,graphicx,tikz,fancyhdr,enumitem,hyperref}
+\definecolor{sea}{HTML}{006E67}
+\definecolor{ink}{HTML}{162940}
+\definecolor{rust}{HTML}{A73F1E}
+\definecolor{fog}{HTML}{E7F3F1}
+\definecolor{line}{HTML}{BBC9CA}
+\hypersetup{pdftitle={When the singlet returns in a six-spin magnet},pdfauthor={Graviterra},colorlinks=true,linkcolor=sea,citecolor=sea,urlcolor=sea}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\small\sffamily\color{sea}Graviterra\enspace / \enspace Mathematical chemistry}
+\fancyhead[R]{\small\sffamily\color{ink}When the singlet returns}
+\fancyfoot[L]{\small\sffamily\color{ink}Research preprint\enspace ·\enspace 18 December 2026}
+\fancyfoot[R]{\small\sffamily\color{ink}\thepage}
+\renewcommand{\headrulewidth}{.34pt}
+\setlength{\parindent}{0pt}\setlength{\parskip}{5pt}\setlength{\emergencystretch}{2em}
+\renewcommand{\arraystretch}{1.16}\raggedbottom
+\newcommand{\head}[2]{\newpage{\sffamily\bfseries\small\color{rust}#1\par}\vspace{-1pt}{\Large\bfseries\color{ink}#2\par}\vspace{3pt}}
+\newcommand{\sub}[1]{\par\smallskip{\large\color{sea}\bfseries #1\par}}
+\newcommand{\captext}[1]{{\sffamily\small\color{ink}#1\par}}
+\newcommand{\sg}{\boldsymbol S}
+\newcommand{\ket}[1]{\lvert #1\rangle}
+\newcommand{\V}{\operatorname{Var}}
+\newcommand{\R}{\mathbb R}
+\newcommand{\HH}{\mathcal H}
+\newcommand{\GG}{\mathcal G}
+\newcommand{\kb}{k_{\rm B}}
+\newcommand{\tagline}[1]{\par\smallskip\noindent\colorbox{fog}{\parbox{\dimexpr\linewidth-2\fboxsep\relax}{\vspace{3pt}\hspace{6pt}\parbox{\dimexpr\linewidth-12pt\relax}{\color{ink}#1}\vspace{3pt}}}\par}
+\newcommand{\paper}[2]{\href{#1}{#2}}
+
+\newcommand{\tm}{\operatorname{max}}
+\newcommand{\zstar}{z_{\ast}}
+\newcommand{\ystar}{y_{\ast}}
+\newcommand{\key}[1]{\textbf{\color{sea}#1.}\enspace}
+\newcommand{\refurl}{https://github.com/graviterra/mathematics/tree/main/preprints/v6-reentry/2026-12-18}
+\newcommand{\repo}[1]{\href{\refurl}{#1}}
+\setlength{\abovedisplayskip}{6pt}\setlength{\belowdisplayskip}{6pt}
+\begin{document}
+\thispagestyle{empty}
+{\sffamily\bfseries\small\color{sea}GRAVITERRA \enspace / \enspace TETRASTEREO\hfill RESEARCH PREPRINT}\par
+{\color{sea}\hrule height 1pt}\vspace{12pt}
+{\huge\bfseries\color{ink}When the singlet returns in a six-spin magnet\par}
+{\large\color{sea}An exact reentry window and a five-dimensional ground space\par}
+{\sffamily\small Graviterra\hfill 18 December 2026\par}
+\medskip
+\textbf{Abstract.} Consider two spin-$\tfrac12$ isosceles Heisenberg triangles with side exchange $J_1>0$, base exchange $J_2\ge0$ and six equal antiferromagnetic links $J_3$ between unlike sites. At zero field, increasing $J_3$ selects the exclusive ground spins $0,1,0$ in that order if and only if
+\[
+\boxed{\displaystyle \frac12<\frac{J_2}{J_1}<\frac{5\sqrt{85}-23}{38}.}
+\]
+The singlets at the two crossings have opposite permutation characters. They cross twice, once below the triplet and once above it. A shared quadratic reduces comparison of the singlet cubic and triplet quartic to one sign test. On the boundary $0<J_3<J_1$ the real ground space has dimension four, except at the maximum of the critical base exchange where it has dimension five. We also derive field intervals across all four spin sectors and identify a field at which a published expression reverses the level ordering. Lean checks the principal statements for the full 64-dimensional Hamiltonian.
+
+\begin{center}\includegraphics[width=\linewidth]{zero-field.pdf}\end{center}
+\captext{\textbf{Figure 1.} The two return crossings involve different singlets. The curve is plotted numerically from the algebraic test. The marked crossing intervals are certified on page 6.}
+\vfill
+{\small\sffamily\href{https://www.graviterra.org/v6-reentry}{Explore the diagram}\hfill\repo{Proofs, data and audit}\hfill Preprint, not peer reviewed\par}
+
+\head{01 \quad THE QUESTION}{Does the same singlet come back?}
+A magnetization measurement at zero field cannot distinguish two total-spin singlets. Even a perfect account of the ground spin might therefore conceal a change of state. We give an example in which a singlet loses to a triplet and a different singlet replaces the triplet. The distinction can be read from the action of two permutations of the sites.
+
+\sub{Model and conventions}
+Label the two triangles $A,B$ and their vertices $1,2,3$. Vertex 1 is the apex in each. Let $x=J_1$, $y=J_2$, $z=J_3$ and write $B$ for the field in energy units. With $\mathbf S=\boldsymbol\sigma/2$ and $\hbar=1$ the operator is
+\begin{align}
+ H={}&\sum_{\lambda=A,B}\big[x\,\sg_{1\lambda}\cdot(\sg_{2\lambda}+\sg_{3\lambda})
+    +y\,\sg_{2\lambda}\cdot\sg_{3\lambda}\big]\nonumber\\
+ &+z\sum_{i\ne j}\sg_{iA}\cdot\sg_{jB}
+   - B\sum_{i,\lambda} S^z_{i\lambda} .\label{ham}
+\end{align}
+The only missing edges join corresponding sites. Each of the twelve edges occurs once. In this convention a positive coupling is antiferromagnetic. The polarized energy is $x+y/2+3z/2-3B$. This checks the normalization against Eq.~(2) of Torrico and Plascak \cite{tp}.
+
+\sub{What was known}
+V$_6$ compounds motivated studies of two weakly coupled magnetic triangles \cite{luban,rous}. Kowalewska and Szałowski \cite{ks} used the graph in (\ref{ham}) with the opposite exchange sign convention. Their Appendix A identifies a fourth-order equation for the triplet and gives a weak-coupling approximation. Torrico and Plascak \cite{tp} investigated a wider range by exact diagonalization. Their Fig.~4 fixes $y/x$ at $0.5,0.8,1,1.5$. All four cuts miss the open reentry interval. Their work supplies the direct comparison for our field sweep.
+
+Exchange-driven singlet reentry has precedent in frustrated ladders \cite{giri}. Two singlets and a triplet can share the ground energy in a four-spin model \cite{kh}. The question here is which couplings force the return in (\ref{ham}), how the symmetry changes, and where the ground-space dimension increases.
+
+\tagline{\textbf{Interpretation.} A phase means a ground sector of a finite Hamiltonian. A spin wins if some ground state has that spin. We count ties explicitly. With $x,y$ fixed, reentry requires three strictly increasing \emph{positive} $z$ with exclusive ground spins $0,1,0$. The degeneracy at $z=0$ cannot provide the initial singlet.}
+
+\head{02 \quad SPECTRUM}{Fourteen exchange blocks suffice}
+Write $e_S$ for the least zero-field energy with total spin $S$. On six spin-$\tfrac12$ sites the multiplicity of spin $S$ is $\binom{6}{3-S}-\binom{6}{2-S}$, using zero for a negative lower index. This follows by subtracting adjacent projection counts. A global spin rotation leaves the exchange operator invariant, so each exchange block appears for every $M=-S,\ldots,S$.
+\begin{center}
+\begin{tabular}{clccc}
+\toprule
+$S$ & Block orders & Multiplets & Copies & States \\
+\midrule
+0 & $1,1,3$ & 5 & 1 & 5\\
+1 & $1,1,1,2,4$ & 9 & 3 & 27\\
+2 & $1,1,1,1,1$ & 5 & 5 & 25\\
+3 & $1$ & 1 & 7 & 7\\
+\bottomrule
+\end{tabular}
+\end{center}
+One construction starts with the kernel of total spin raising at each $M=S$. Split it by the simultaneous base flip and the exchange of the triangles. Resolve the intratriangle terms and group coordinates coupled by $z$. Lowering supplies the remaining magnetic copies. A separate check on page 14 uses the product basis directly.
+
+\sub{The two blocks that control reentry}
+Set $U=x+y/2$, $V=-2x+y/2$, $W=-3y/2$ and $L=(y-x)/2$. The singlet cubic and triplet quartic blocks, in orthogonal but unnormalized coordinates, are
+\begin{align}
+ H_P&=\operatorname{diag}(U,V,W)+\frac{z}{36}
+ \begin{pmatrix}-90&36&12\\18&0&6\\54&54&0\end{pmatrix},\nonumber\\
+ H_Q&=\operatorname{diag}(U,L,V,W)+\frac{z}{36}
+ \begin{pmatrix}-66&0&12&4\\0&-24&-12&4\\30&-48&0&-2\\90&144&-18&0\end{pmatrix}.\label{blocks}
+\end{align}
+The scalar singlet energies are $A=-U-3z/2$ and $A+z$. At $x,y\ge0,\ z>0$ and $E\le A$, all other triplet blocks can be eliminated. Their three scalar gaps above $A$ are $(x+2y+z)/2,(3x+z)/2,2z$. For the remaining order-two block, subtracting $AI$ gives trace $(3x+5z)/2$ and determinant $z(5x+z)/2$. Both are positive and the spectrum is real.
+
+The spin-2 and spin-3 sectors cannot minimize at zero field in this range, by the field bounds on page 11. We are left with $A$ and two determinants.
+
+\head{03 \quad A SIGN TEST}{Compare the levels without solving a quartic}
+Use $s=A-E$, so that increasing $s$ lowers the energy. Define
+\begin{align*}
+ d&=z(x-z), &a&=2(x-z)+y, &b&=(x+2y+3z)/2,\\
+ \ell&=(4y-x-5z)/2, &r&=4z^2-(x-y)^2-yz.
+\end{align*}
+The two determinants in (\ref{blocks}), evaluated as $\det(H_\bullet-(A-s)I)$, obey
+\begin{equation}
+\begin{aligned}
+ R(s)&=s^2+4zs+r,\\
+ P(s)&=(s+a)R(s)+2d(\ell-s),\\
+ Q(s)&=(s+b)P(s)-dR(s).
+\end{aligned}\label{rec}
+\end{equation}
+The common quadratic is the useful part of the calculation. It survives subtraction of the two characteristic polynomials after matching their leading terms.
+
+\tagline{\textbf{Theorem 1.} For $x,y\ge0,\ z>0$, the sign of $e_1-e_0$ is the sign of
+\[
+ T=\begin{cases}
+ Q(\max(0,\ell)) & z<x,\\
+ \max(0,yr) & z=x,\\
+ 1 & z>x .
+ \end{cases}
+\]
+Zero retains both spins. A positive sign selects the singlet.}
+
+\sub{Proof for $0<z<x$}
+Put $t=\max(0,\ell)$, $c(s)=s+a-d/(s+b)$. For $s\ge0$, $b>z$ and $c(s)>x-z>0$. The function $c$ increases strictly. From (\ref{rec}),
+\[
+ Q(s)/(s+b)=c(s)R(s)+2d(\ell-s).
+\]
+If $s\ge t$ and $Q(s)\ge0$, then $R(s)\ge0$. For $u>s$ we have $R(u)-R(s)\ge4z(u-s)$. Since $4zc(s)>2d$, it follows that $Q(u)>0$ and then $P(u)>0$.
+
+At any nonnegative quartic root, elimination of $R$ gives
+\begin{equation}
+ [(s+b)(s+a)-d]P(s)=2d^2(s-\ell).\label{root}
+\end{equation}
+If $Q(t)<0$, monicity gives a root $u>t$. Equation (\ref{root}) gives $P(u)>0$ and the preceding argument excludes any lower singlet. If $Q(t)=0$, the singlet at $s=0$ or $P(t)=0$ supplies the tie. If $Q(t)>0$, any competing quartic root satisfies $0\le s<t=\ell$. Then $P(s)<0$, so the cubic has a root at larger $s$. In each case the sign follows.
+
+\head{04 \quad SINGLE CROSSING}{Increasing the base exchange switches spin once}
+\key{Completion of Theorem 1} At $x=z$ the recurrences give $P=(s+y)R$ and $Q=(s+b)P$. Hence a nonnegative common root exists exactly when $y=0$ or $r\le0$. If it exists the two sectors have the same lowest energy. Otherwise $A$ wins.
+
+For $x<z$, consider a quartic root $s\ge0$. If $R(s)>0$ then $P(s)=dR(s)/(s+b)<0$. If $R(s)\le0$, necessarily $\ell>0$, since $\ell\le0$ would give $y\le3z/2$, $|x-y|\le3z/2$ and $r\ge z^2/4$. Now $y>z$ and
+\begin{equation}
+ -4R(\ell)=D=(3x+z)(x-z)-12y(y-z)<0.\label{D}
+\end{equation}
+Thus the increasing quadratic has a zero $u$ with $s\le u<\ell$, and $P(u)=2d(\ell-u)<0$. In both cases a singlet lies below the proposed triplet. \hfill$\square$
+
+\sub{The threshold in $y$}
+\key{Theorem 2} For $0<z<x$ there is exactly one $Y(z)\in(0,x)$ with $T=0$. Spin 1 alone wins below it and spin 0 alone above it, for $y\ge0$.
+
+\key{Proof} Set $v=(x+5z)/4$. For $y\ge v$, $\ell\ge0$ and the sign of $Q(\ell)$ is that of $-D$ because $(\ell+b)c(\ell)>0$. On this interval $D$ strictly decreases in $y$.
+
+For $y\le v$ the sign is that of
+\[
+ r(y)-4d(v-y)/c(0),\qquad c(0)=2(x-z)+y-d/b .
+\]
+Suppose it is nonnegative at $y<v$. Then $r(y)>0$ and also $r(v)>0$. Indeed $16r(v)=19z^2+26xz-9x^2$ is positive when $z<x\le3z$. If $x\ge3z$, the identity $r(v)-r(y)=(v-y)(2x-y-v-z)$ gives the claim. For $y<w\le v$, concavity gives
+\[
+ (v-y)r(w)>(v-w)r(y).
+\]
+As $c(0)$ increases with $y$, the test is strictly positive at $w$. Both tests agree at $v$, so after the first zero the sign stays positive.
+
+At $y=0$, $2T=-(x-z)(2x+z)(x^2+2xz-z^2)<0$. At $y=x$ the conic gives $D<0$ when $x\ge v$, and otherwise $2Q(0)=z^2(4x-z)(5x+z)>0$. Continuity finishes the proof. \hfill$\square$
+
+\head{05 \quad THE RETURN WINDOW}{Where the two boundaries meet}
+\key{Theorem 3} For fixed $x>0$, $Y(z)$ rises strictly from the limiting value $x/2$ to a unique maximum and then falls strictly to zero. The coordinates of the maximum are
+\begin{equation}
+ \frac{\zstar}{x}=\frac{2\sqrt{85}-13}{19},\qquad
+ \frac{\ystar}{x}=\frac{5\sqrt{85}-23}{38} .\label{apex}
+\end{equation}
+Consequently, for $y\ge0$, reentry occurs precisely for $x/2<y<\ystar$.
+
+\key{Proof} At $y=v$, $4D=9x^2-26xz-19z^2$. It vanishes at the unique positive $\zstar$ in (\ref{apex}), where $\ystar=v$. Theorem 2 places $Y$ above $v$ to the left of $\zstar$ and below $v$ to the right. On the rising branch, solving $D=0$ yields
+\[
+ Y(z)=\frac{3z+\sqrt{(3x-z)^2+5z^2}}6 .
+\]
+Its derivative is positive, and its limit at $z=0$ is $x/2$.
+
+On the other branch write $q=2Q(0)$, $u=x-z$. At fixed $x,y$,
+\begin{align*}
+ \partial_z q={}&(5z-2u)(3u^2/2+13uz/4+9z^2/8)+3z^3/8\\
+ &+y\,[19z^2+30uz+5u^2+(9z-u-y)y].
+\end{align*}
+This is positive for $\zstar\le z\le x$, $0\le y\le v$, since $u<5z/2$ and $v=(u+6z)/4$. Increasing $z$ keeps the old threshold in this domain and gives a positive sign there. Theorem 2 forces the new threshold lower. At $z=x$, $Q(0)=(2x+y)y(3x^2+xy-y^2)>0$ for $0<y\le\ystar$. Hence the limiting threshold is zero.
+
+Continuity of $Y$ follows from the strict signs on either side of its unique zero and continuity of $T$ in the open strip. A horizontal cut strictly between the initial height and the peak crosses twice. Lower cuts start in the triplet. Higher cuts never have a triplet alone. Theorem 1 excludes a triplet alone at $z\ge x$. \hfill$\square$
+
+\tagline{\textbf{The cut $y/x=11/20$.} For $w=z/x$, the lower root solves $100w^2-460w+63=0$, the upper $80000w^4+8000w^3-961000w^2+57510w+86751=0$. Exact signs and the branch order isolate them in
+\[
+ (0.141296685507,0.141296685508),\quad(0.334083663540,0.334083663541).
+\]}
+
+\head{06 \quad MULTIPLICITY AND SYMMETRY}{The spin returns. The singlet changes.}
+\key{Theorem 4} For $0<z<x$, $y\ge0$, on the curve $y=Y(z)$ the real ground eigenspace has dimension four except at $(z,y)=(\zstar,\ystar)$, where it has dimension five. The two singlets at the peak have opposite characters under exchange of the triangles and under simultaneous reversal of their bases.
+
+\sub{Counting independent states}
+At a tie, Theorem 1 gives energy $A-t$, $t=\max(0,\ell)$. If $\ell>0$ the scalar is higher and (\ref{root}) puts the singlet in $P$. If $\ell<0$, (\ref{root}) gives $P(0)>0$ and the scalar wins. For $\ell=0$ both singlets occur. In each case $Q(t)=0$. The two zero conditions at $\ell=0$ force $D=0$, hence (\ref{apex}).
+
+Each occupied determinant contributes exactly one vector per magnetic projection, up to scaling. For $P$ this follows from
+\[
+ P'(t)=R(t)+(t+a)(2t+4z)-2d>0,
+\]
+since $R(t)=0$ whenever the cubic is occupied, and $a\ge2(x-z)$. For the quartic, $R(t)\ge0$ and
+\[
+ \left.\frac{d}{ds}\frac{Q(s)}{s+b}\right|_{s=t}
+ =c'(t)R(t)+c(t)(2t+4z)-2d>0 .
+\]
+The formal proof obtains the same count by constructing a linear bijection from the full ground space to one coordinate per occupied magnetic copy. Thus the dimension is $1+3$ on each open branch and $1+1+3$ at the peak. \hfill$\square$
+
+\sub{A selection rule}
+Let $F=(2A\;3A)(2B\;3B)$ and $X=(1A\;1B)(2A\;2B)(3A\;3B)$. These site permutations preserve the edge classes. Applying each permutation to every column of the indicated blocks gives
+\begin{center}
+\begin{tabular}{lccc}
+\toprule
+ & Scalar singlet $A$ & Cubic singlet $P$ & Triplet $Q$\\
+\midrule
+$F$ & $-1$ & $+1$ & $+1$\\
+$X$ & $+1$ & $-1$ & $+1$\\
+\bottomrule
+\end{tabular}
+\end{center}
+For either permutation $U$, a real perturbation $K$ commuting with $U$ has $\langle u,Kv\rangle=\langle Uu,KUv\rangle=-\langle u,Kv\rangle$ between the two singlets. The matrix element vanishes. Such a perturbation can still move their energies. A five-dimensional eigenspace here does not imply spin two or a larger continuous symmetry.
+
+\head{07 \quad THE EQUAL-EXCHANGE LINE}{Two more ways to obtain five ground states}
+The peak is unique on the boundary in the open strip. Extending its uniqueness to every positive intertriangle coupling would fail. When $z=x>0$, the recurrence loses a term and the phase boundary changes character.
+
+\key{Theorem 5} Put $f=y(3x^2+xy-y^2)$, with $x=z>0$, $y\ge0$. The zero-field ground energy is
+\[
+ E_{\rm g}=\min\left\{ -\frac{5x+y}{2},\
+ -\frac{x+y}{2}-\sqrt{x^2-xy+y^2}\right\}.
+\]
+The real ground-space dimension is $1,5,4$ as $f$ is positive, zero, negative, respectively.
+
+\key{Proof} At $d=0$,
+\[
+ P(s)=(s+y)R(s),\quad Q(s)=(s+2x+y)P(s),\quad
+ R(s)=(s+2x)^2-(x^2-xy+y^2).
+\]
+At positive $f$ there is no root on $s\ge0$ and the scalar singlet wins. At $y=0$, $s=0$ is a simple root of $P$ owing to the first factor. At $y>0$ and $f=0$, it is a simple root owing to $R$. In both cases $Q$ has the same simple root, and the scalar singlet adds one more state. At $f<0$ the larger root of $R$ is positive and simple, giving only the common singlet and triplet. Taking the largest available $s$ yields the energy. \hfill$\square$
+
+\sub{Why this line is different}
+Each apex spin now couples equally to all four base spins. Write $\sg_{\rm a}$ for the sum of the two apex spins and $\sg_{\rm b}$ for the sum of the four base spins. The exchange operator is $x\,\sg_{\rm a}\cdot\sg_{\rm b}+H_{\rm base}$, where $H_{\rm base}$ is a four-site ring with alternating weights $x,y$. On a base singlet the two apex spins are free to form either a singlet or a triplet. Their shared energy can remain lowest on a full interval.
+
+\tagline{\textbf{Inventory at zero field.} For $x>0,\ y\ge0,\ z>0$, a five-dimensional ground space with coexisting spins zero and one occurs exactly at three normalized pairs $(z/x,y/x)$.
+\[
+ \left(\frac{2\sqrt{85}-13}{19},\frac{5\sqrt{85}-23}{38}\right),
+ \qquad (1,0),\qquad \left(1,\frac{1+\sqrt{13}}{2}\right).
+\]
+Only the first is the turning point of the return window.}
+
+\head{07B \quad BEYOND THE RETURN}{A third crossing hidden by the spin label}
+For a cut inside the return window the first two crossings change spin. The next crossing exchanges the two singlets. The energy ordering changes even though the magnetization remains zero.
+
+\key{Proposition} Fix $0<y<x$. There is exactly one $c\in(x,2x+y)$ with
+\[
+ p(c)=0,\qquad p(z)=P(0)=-3z^3+(4x+2y)z^2+(x-y)^2(z-2x-y).
+\]
+For $x<z<c$ the scalar singlet wins. At $c$ both singlets occur. For $z>c$ the cubic singlet wins. The ground spin is zero throughout.
+
+\key{Proof} We have $p(x)=y(3x^2+xy-y^2)>0$ and $p(2x+y)<0$. For $x\le z<w$,
+\begin{align*}
+ &(w-x)p(z)-(z-x)p(w)\\
+ &\qquad=(w-z)\big[p(x)+(z-x)(w-x)(3z+3w-x-2y)\big]>0 .
+\end{align*}
+Thus $p(z)/(z-x)$ decreases strictly for $z>x$. In $P(s)$ the quadratic coefficient is $2x+y+2z$ and the linear coefficient is
+\[
+ k(z)=z(6x+3y-2z)-(x-y)^2.
+\]
+Both are positive on $[x,2x+y]$, by concavity and the endpoint values for $k$. So $P$ has no nonnegative root before $c$ in this interval and a simple root at zero at $c$. Once $p(z)<0$ it has a positive root. Theorem 1 excludes a triplet throughout $z>x$. \hfill$\square$
+
+\sub{Following one cut from weak to strong exchange}
+Let $l,u$ be the spin crossings on a return cut. On $[0,x]$, $p'$ is concave and positive at both ends. At $l$, $R(\ell)=0$ and $p(l)=\ell[2d-a(\ell+4z)]<0$. At $u$, $Q(0)=0$ and $\ell<0$ give $p(u)>0$. Thus $p$ has exactly one zero $b_0$ between $l$ and $u$. To identify the competing singlets, use
+\[
+ 12(2x+y-z)k(z)=12p(z)+z\big[(12x+6y-7z)^2+11z^2\big].
+\]
+For $b_0\le z\le x$, $k(z)>0$, so no positive root of $P$ exists. For $0<z<b_0$ there is one. The scalar is therefore a lowest singlet exactly on $[b_0,c]$. Both singlets tie at each endpoint. Only at $c$ do they also minimize over all spins.
+
+\begin{center}
+\begin{tikzpicture}[x=1cm,y=1cm,font=\sffamily\small]
+\foreach \lo/\hi/\t/\cl in {0/2.8/Cubic singlet/sea,2.8/5.6/Triplet/rust,5.6/10/Scalar singlet/ink,10/13.1/Cubic singlet/sea}{
+\draw[line width=3pt,\cl] (\lo,0)--(\hi,0);
+\node[text=\cl] at ({(\lo+\hi)/2},.38) {\t};}
+\foreach \i/\t in {2.8/0.14130,5.6/0.33408,10/1.67915}{\draw[fill=white,ink,thick] (\i,0) circle (.082);\node[below=4pt] at (\i,0) {\t};}
+\end{tikzpicture}
+\end{center}
+\captext{Schematic sweep of $z/x$ at $y/x=11/20$. The markers give rounded ratios. Another root of $p$ near $0.33076$ is inside the triplet interval. It is an excited-level coincidence. Counting polynomial roots alone would give a spurious ground crossing.}
+\head{08 \quad THE LOWER ENDPOINT}{A cancellation at half the side exchange}
+For $x>0$ and fixed $0\le y<x$, the decoupled lowest singlet and triplet share the energy $E_*=-2x+y/2$. They arise from a pair of ground doublets. In reversed coordinates $s=x-y>0$. At $z=0$,
+\[
+ P=(s+2x+y)(s+x-y)(s-x+y),\qquad Q=(s+x/2+y)P.
+\]
+Differentiating at $E_*$ with respect to energy gives slopes $-6x(x-y)$ and $-9x^2(x-y)$. Both $z$ derivatives at fixed energy vanish. The implicit function theorem gives analytic branches which stay lowest in their sectors for sufficiently small $z$ by the strict gaps at zero.
+
+\sub{A perturbative check of the exact window}
+Insert $E=E_*+c z^2+k z^3$ and $s=A-E$ in (\ref{rec}). Cancelling the quadratic and cubic terms gives
+\begin{align*}
+ c_0&=-\frac{7x-4y}{24x(x-y)},&
+ k_0&=-\frac{2x-5y}{36x^2(x-y)},\\
+ c_1&=-\frac{29x-28y}{72x(x-y)},&
+ k_1&=-\frac{50x-61y}{324x^2(x-y)}.
+\end{align*}
+With these coefficients each determinant is exactly $z^4$ times a polynomial in $z$. The Lean file ending in \texttt{PhaseWeak} checks the residual identities, the trial-energy difference and its special value at $y=x/2$. Analytic continuation is a separate argument. In particular,
+\begin{equation}
+ e_1-e_0=\frac{2y-x}{9x(x-y)}z^2
+ -\frac{4(2x-y)}{81x^2(x-y)}z^3+O(z^4).\label{weak}
+\end{equation}
+
+\tagline{At $y=x/2$, both sectors receive the same second-order correction. The surviving term is $-4z^3/(27x^2)$. Thus the triplet already wins just to the right of zero. The endpoint is excluded even though the decoupled energies agree.}
+
+\sub{Reading the earlier approximation}
+After reversing the exchange sign convention, Eq.~(A.2) of \cite{ks} gives $-29z^2/(72x)$ for the leading correction to the triplet. Our result recovers that coefficient at $y=0$ and makes the $y$ dependence explicit. At the ratio $7/65$ used in that work, $xc_1=-563/1392$ versus $-29/72$. Their approximation is close there. Subtracting two nearly equal shifts in (\ref{weak}) asks a different question. The expansion is for fixed $y<x$ and loses uniformity near $y=x$.
+
+\head{09 \quad APPLIED FIELD}{Neither intermediate spin can be skipped}
+For arbitrary real exchanges the ground sectors minimize $e_S-h S$, $h=|B|$, among $S=0,1,2,3$. Each intercept is the least real zero among its blocks' determinants. The field selects $M=S\,\operatorname{sgn}B$ at $B\ne0$. All projections remain at zero. This comparison applies even if adjacent crossings are out of order.
+
+\key{Theorem 6} Let $x,y,z\ge0$, $g_{ij}=e_j-e_i$ and $L_0=x+y+z$. Then
+\begin{align*}
+ e_2&=\min\{(x-y)/2,(y-x)/2,x+y/2-z/2\},\\
+ e_3&=x+y/2+3z/2,\quad
+ g_{23}=\tfrac12\max\{x+2y+3z,3(x+z),4z\},\\
+ g_{12}&\ge 13L_0/28,\quad g_{12}-g_{01}\ge L_0/16,\quad g_{23}-g_{12}\ge z/6 .
+\end{align*}
+The allowed fields for spins $0,1,2,3$ are respectively $h\le g_{01}$, $g_{01}\le h\le g_{12}$, $g_{12}\le h\le g_{23}$ and $h\ge g_{23}$, always with $h\ge0$. For $z>0$ both middle intervals have positive length. At $z=0$, $e_0=e_1$ and $g_{12}=g_{23}=\max(3x/2,x/2+y)$.
+
+\sub{A finite certificate on the whole cone}
+The scalar spin-2 and spin-3 blocks give the first two formulas. Select an active expression $m=e_2$ in the order shown above. The resulting cones are generated by the following rays. For example 113 means $(1,1,3)$. Each row also gives a triplet trial expectation $U_1\ge e_1$.
+\begin{center}
+\begin{tabular}{cll}
+\toprule
+Choice & Generators & $U_1$\\\midrule
+1 & 010, 012, 113, 110 & $(3x-33y-33z)/32$\\
+2 & 100, 103, 113, 110 & $-10x/7+y/2-z$\\
+3 & 001, 103, 113, 012 & $x+y/2-11z/6$\\
+\bottomrule
+\end{tabular}
+\end{center}
+On these generators check $m-U_1\ge13L_0/28$, $m+e_0-2U_1\ge L_0/16$ and $e_3+e_1-2m\ge z/6$. The last two checks are positive semidefinite tests in the low-spin blocks. The proof sources give the trial vectors and rational squares. Each least energy is superadditive under addition of couplings, since it minimizes linear expectations on a fixed unit sphere. Hence the checks extend to every nonnegative combination. The ordered intervals now follow by pairwise comparison. Independent triangles give the identities at zero coupling. \hfill$\square$
+
+\head{10 \quad TESTING THE SPECTRUM}{A field that distinguishes the two predictions}
+\begin{center}\includegraphics[width=.98\linewidth]{phase-map.pdf}\end{center}
+\captext{\textbf{Figure 2.} The four exchange cuts of Fig.~3 in \cite{tp}, calculated independently. Colors group levels by total spin. Crossings of two copies of the same spin need not appear.}
+
+\sub{A test at $x=1$, $y=1/2$, $z=3/10$}
+In Fig.~2(b) of \cite{tp}, the printed FI1$_4$ expression and the FI2$_2$ line give the Table~I crossing $0.3+\sqrt{6.45}/2\simeq1.569843$. Isolating the lowest roots of the actual cubic and quartic gives $e_0\simeq-1.786385556$ and $e_1\simeq-1.790781781$. Since $e_2=-1/4$ and $e_3=17/10$, the true thresholds obey
+\[
+ 1.540781781155<g_{12}<1.540781781156,\qquad g_{23}=1.95 .
+\]
+At $B=1.55$, the printed triplet is below $-3.35$ and the true triplet is above it. The quintet wins alone at $-3.35$. This is a reversal of two levels. It does not determine which procedure produced a plotted curve.
+
+At $x=y=z=1$ and $B=2$, the quintuple point in Fig.~3(c) of \cite{tp} contains three spin-1 copies with $M=1$ and two spin-2 copies with $M=2$. The five states on page 8 have different spin content.
+
+\head{11 \quad THE PRINTED EXPRESSION}{A determinant obstruction and its sign}
+Use Eq.~(20) of arXiv:2011.12266v1 \cite{tp}, with the field term removed. Write
+\[
+ \Delta=\sqrt{9x^2-10xz+5z^2},\qquad p=(y-x)/2-z-\Delta/2 .
+\]
+Substitution in $H_Q$ gives
+\[
+ \det(H_Q-pI)=\frac{z(x-y)(x-z)(\Delta+3x-5z)}4.
+\]
+Since $\Delta^2-(3x-5z)^2=20z(x-z)$, membership in that block is equivalent to $z=0$, $x=y$ or $x=z$. Membership and minimality are separate tests.
+
+\tagline{\textbf{Theorem 7.} For $z>0$ and real $x,y$, the lowest triplet satisfies
+\[
+ \begin{aligned}
+ e_1<p&\iff x<y,\\
+ e_1=p&\iff x=y\ \text{or}\ (x=z\ \text{and}\ y\le x),\\
+ e_1>p&\iff y<x\ \text{and}\ x\ne z .
+ \end{aligned}
+\]}
+
+\sub{Proof}
+Put $w=p-E$. The determinants of the order-two and order-four triplet blocks are respectively $F(w+x-y)$ and
+$w(w+\Delta)F(w)+2(x-y)G(w)$, where
+\begin{align*}
+ F(w)&=w^2+\big(\Delta-3(x-z)/2\big)w
+     +3(x-z)(3x-z-\Delta)/4,\\
+ G(w)&=w^3+(3\Delta+z)w^2/2
+    +(2\Delta z+18x^2-19xz+9z^2)w/4\\
+ &\qquad+z(x-z)(\Delta+3x-5z)/8.
+\end{align*}
+For $z>0$ the auxiliary polynomials $F,G$ have nonnegative coefficients and are strictly positive at $w>0$. For the constants compare $\Delta^2$ with $(3x-z)^2$ and $(3x-5z)^2$, retaining the signs before squaring. For $y\le x$ these determinants exclude lower levels. The scalar triplets $L-z,-L-z,-U+z/2$ all exceed $p$ there. Equality is decided by the determinant at $w=0$.
+
+For $y>x$, $x\ne z$, the quartic determinant is negative at $p$ and positive far below it. For $x=z$, the quadratic determinant has a root at $w=y-x>0$. This proves both strict cases. \hfill$\square$
+
+At the parameters on page 12, $p=-(11+\sqrt{645})/20<-1.8$, below the entire zero-field spectrum. The earlier singlet study \cite{variance} tested individual candidate states. The present comparison uses every spin sector to decide the ground spin.
+
+\head{12 \quad EVIDENCE}{Three ways to check the result}
+\sub{Full-space verification in Lean}
+For six sites the pair exchange is $(2P_{ij}-I)/4$, where $P_{ij}$ swaps the two spins. The total spin squared is $\sum_{i<j}P_{ij}-3I$. Lean checks all 64 integer columns against the three exchange classes, magnetization and this Casimir. Nonzero norms, orthogonality and equal dimensions prove that synthesis is bijective. Thus every original eigenvalue has a block representative, and each block mode lifts to a physical state. For complex trial vectors the real and imaginary parts contribute additively to the real energy, with the imaginary part cancelling by symmetry. The minimum is attained and bounds the Rayleigh quotient on the entire space.
+
+The entry file \texttt{UniversalMolResonancePhaseResults.lean} audits the following groups. Paths share the prefix \texttt{UniversalMolResonancePhase}.
+\begin{center}\small
+\begin{tabular}{ll}
+\toprule
+Suffixes & Checked statements \\
+\midrule
+Diagram, Variational & All real couplings, complex trials and ties\\
+Zero, Threshold, Curve & Sign test and unique switch in $y$\\
+Cusp, Reentry, Window, Illustration & Peak, sharp window and root isolation\\
+Multiplicity, Parity, Seam & Dimensions, symmetry, equal exchanges\\
+Weak, Return, Sweep & Cubic residuals and both singlet switches\\
+Law, Obstruction, PanelB & Field widths and proposed-energy test\\
+\bottomrule
+\end{tabular}
+\end{center}
+The audit rejects project axioms, proof placeholders and native-evaluator axioms. Standard Lean logical axioms remain allowed. We used cached dependencies and an enforced 4 GiB build scope. This was a focused build of the research target.
+
+\sub{Independent computational checks}
+One replay constructs the full Pauli operator, projects onto each $(S,M)$ sector and isolates roots. Among 754 exact zero-field cases it found 645 singlet-only, 90 triplet-only and 19 tied cases, all matching Theorem 1. A second replay uses only fixed magnetization. Divide the characteristic polynomial at $M=S$ by the one at $M=S+1$ to retain one factor per spin-$S$ multiplet. Expanding below a candidate energy certifies the absence of lower roots by coefficient signs and counts multiplicity by the order of vanishing. Eleven selected ground energies were checked in this way.
+
+\tagline{\textbf{Scope.} Figures sample the analytic boundaries. Exact checks apply to the stated Hamiltonian. The correspondence with a paper, the analytic continuation in (\ref{weak}), the literature search and any assignment to a real compound require separate judgement.}
+
+\head{13 \quad DISCUSSION AND REFERENCES}{What the return identifies}
+At the return crossings the triplet separates two singlets that respond differently to the permutations of a molecular graph. A magnetization trace alone cannot identify that change. The two boundary equations and the extra state at their meeting point indicate which distinctions a future probe would need to resolve.
+
+The parameter set in \cite{ks} has $y/x=7/65$, outside the return interval. A meaningful experimental comparison would require independent evidence for the exchange ratios, the size of anisotropic terms and the resolution of the small gaps. We make no claim that a particular V$_6$ compound follows the illustrated sweep.
+
+The accompanying audits compare previous treatments of the same graph, reentrant singlets in other systems and earlier examples of the same spin content. We located no prior statement of this exact return interval together with its dimension law for (\ref{ham}). This search cannot establish priority.
+
+\sub{Contributions and availability}
+M. Reale directed the Graviterra research programme. The work used ChatGPT Astra and Codex agents for derivation, adversarial checks, formalization, literature review and writing. Claude Fable 5.2 independently obtained the saturation formula by a one-spin-flip Laplacian argument. The Lean proof uses the spectrum of all four sectors. Automated checks and model-assisted review do not substitute for peer review.
+
+The \repo{research package} contains source, both replays, the verification record and historical audits. The \href{https://www.graviterra.org/v6-reentry}{interactive diagram} allows a reader to vary the two exchange ratios. \href{https://github.com/graviterra/stereolib/blob/main/docs/research-notes/v6-reentry.md}{Stereolib} provides the proof guide.
+
+\begingroup\small
+\begin{thebibliography}{9}\setlength{\itemsep}{2pt}\setlength{\parskip}{0pt}
+\bibitem{tp} J. Torrico and J. A. Plascak, \paper{https://doi.org/10.1103/PhysRevE.102.062116}{Ground state and thermodynamic properties of spin-1/2 isosceles Heisenberg triangles for V$_6$-like magnetic molecules}, Phys. Rev. E \textbf{102}, 062116 (2020). Equation and figure references follow \href{https://arxiv.org/pdf/2011.12266v1}{arXiv:2011.12266v1}.
+\bibitem{luban} M. Luban et al., \paper{https://doi.org/10.1103/PhysRevB.66.054407}{Heisenberg spin triangles in \{V$_6$\}-type magnetic molecules: Experiment and theory}, Phys. Rev. B \textbf{66}, 054407 (2002).
+\bibitem{rous} I. Rousochatzakis et al., \paper{https://doi.org/10.1103/PhysRevLett.94.147204}{Hysteresis loops and adiabatic Landau--Zener--Stückelberg transitions in the magnetic molecule \{V$_6$\}}, Phys. Rev. Lett. \textbf{94}, 147204 (2005).
+\bibitem{ks} P. Kowalewska and K. Szałowski, \paper{https://doi.org/10.1016/j.jmmm.2019.165933}{Magnetocaloric properties of V$_6$ molecular magnet}, J. Magn. Magn. Mater. \textbf{496}, 165933 (2020). \href{https://arxiv.org/pdf/1909.00242\#page=11}{Appendix A}.
+\bibitem{giri} G. Giri et al., \paper{https://doi.org/10.1103/PhysRevB.95.224408}{Quantum phases of frustrated two-leg spin-$1/2$ ladders with skewed rungs}, Phys. Rev. B \textbf{95}, 224408 (2017).
+\bibitem{kh} Y. Kuramoto and S. Hoshino, \paper{https://doi.org/10.7566/JPSJ.83.061007}{Composite orders and Lifshitz transition of heavy electrons}, J. Phys. Soc. Jpn. \textbf{83}, 061007 (2014), \href{https://arxiv.org/pdf/1403.5634\#page=2}{Sec.~2}.
+\bibitem{variance} Graviterra, \paper{https://github.com/graviterra/mathematics/tree/main/preprints/v6-variance/2026-12-17}{Four loops and the energy variance of a six-spin singlet}, research preprint (17 December 2026).
+\end{thebibliography}
+\endgroup
+\end{document}

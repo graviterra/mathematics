@@ -1,0 +1,17 @@
+Multiplet counts by spin [5, 9, 5, 1]
+Cubic and quartic divide the corresponding spin polynomials.
+(1, -23/38 + 5*sqrt(85)/38, -13/19 + 2*sqrt(85)/19), B=0, orders (2, 1, 0, 0), dimension 5
+(43, 24, 7), B=0, orders (1, 1, 0, 0), dimension 4
+(1, 0, 1), B=0, orders (2, 1, 0, 0), dimension 5
+(1, 1/2 + sqrt(13)/2, 1), B=0, orders (2, 1, 0, 0), dimension 5
+(1, 3, 1), B=0, orders (1, 1, 0, 0), dimension 4
+(1, 1, 1), B=0, orders (1, 0, 0, 0), dimension 1
+(1, 1, 1), B=2, orders (0, 3, 2, 0), dimension 5
+(1, 1, 0), B=0, orders (4, 4, 0, 0), dimension 16
+(1, 1, 3), B=6, orders (0, 0, 3, 1), dimension 4
+(1, 1/2, 3/10), B=31/20, orders (0, 0, 1, 0), dimension 1
+(1, 1/2, 3/10), B=39/20, orders (0, 0, 1, 1), dimension 2
+Fig. 2(b), spin 0, -1786385555861/1000000000000 < minimum < -89319277793/50000000000
+Fig. 2(b), spin 1, -447695445289/250000000000 < minimum < -358156356231/200000000000
+Triplet minus singlet at z² and z³: -(x - 2*y)/(9*x*(x - y)), -4*(2*x - y)/(81*x**2*(x - y))
+All fixed-projection checks passed.

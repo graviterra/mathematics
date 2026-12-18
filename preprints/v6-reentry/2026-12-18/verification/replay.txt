@@ -1,0 +1,18 @@
+The 16 (S,M) blocks cover 64 states. Each spin polynomial repeats for every allowed M.
+S=0 -(2*E + 2*x + y + z)*(2*E + 2*x + y + 3*z)*(-8*E**3 - 8*E**2*x - 4*E**2*y - 20*E**2*z + 16*E*x**2 - 8*E*x*y - 40*E*x*z + 10*E*y**2 - 20*E*y*z + 10*E*z**2 + 24*x**2*y + 6*x*y**2 - 60*x*y*z + 6*x*z**2 - 3*y**3 + 15*y**2*z + 3*y*z**2 + 9*z**3)/32
+S=1 -(-2*E + x - y - 2*z)*(2*E + x - y + 2*z)*(2*E + 2*x + y - z)*(-4*E**2 - 2*E*x - 4*E*y - 2*E*z + 2*x**2 - x*y - 3*x*z - y**2 - y*z + 4*z**2)*(-16*E**4 - 24*E**3*x - 40*E**3*z + 24*E**2*x**2 - 12*E**2*x*y - 84*E**2*x*z + 24*E**2*y**2 - 20*E**2*y*z + 4*E**2*z**2 + 16*E*x**3 + 24*E*x**2*y - 8*E*x**2*z + 30*E*x*y**2 - 84*E*x*y*z - 26*E*x*z**2 - 16*E*y**3 + 50*E*y**2*z - 20*E*y*z**2 + 34*E*z**3 + 24*x**3*y - 18*x**2*y**2 - 12*x**2*y*z - 10*x**2*z**2 - 9*x*y**3 + 63*x*y**2*z - 75*x*y*z**2 + 29*x*z**3 + 3*y**4 - 15*y**3*z + 9*y**2*z**2 + 15*y*z**3 - 4*z**4)/512
+S=2 -(-2*E + x - y)*(2*E + x - y)*(-2*E + x - y + 2*z)*(-2*E + 2*x + y - z)*(2*E + x - y - 2*z)/32
+S=3 -(-2*E + 2*x + y + 3*z)/2
+Seven rays verified. For L=x+y+z and x,y,z>=0 the adjacent crossing fields
+satisfy B12 >= 13L/28, B12-B01 >= L/16 and B23-B12 >= z/6.
+Zero-field test agrees at 754 exact points. Singlet 645, triplet 90, ties 19.
+At y/x=0.55 the triplet interval has endpoints z/x ≈ 0.141296685508, 0.334083663541.
+Fig. 2(a)  y=1 z=0  E_min by spin -1.500000000 -1.500000000 0.000000000 1.500000000
+  Signed B01 B12 B23 0.000000000 1.500000000 1.500000000   multiplets per minimum 4 4 4 1
+Fig. 2(b)  y=1/2 z=3/10  E_min by spin -1.786385556 -1.790781781 -0.250000000 1.700000000
+  Signed B01 B12 B23 -0.004396225 1.540781781 1.950000000   multiplets per minimum 1 1 1 1
+Fig. 2(c)  y=1 z=1  E_min by spin -3.000000000 -2.000000000 0.000000000 3.000000000
+  Signed B01 B12 B23 1.000000000 2.000000000 3.000000000   multiplets per minimum 1 3 2 1
+Fig. 2(d)  y=1/2 z=2  E_min by spin -4.675422918 -3.643819629 -0.250000000 4.250000000
+  Signed B01 B12 B23 1.031603289 3.393819629 4.500000000   multiplets per minimum 1 1 1 1
+Numerical minimum -3.35000000000, spin(s) within 1.55e-10: [2]
