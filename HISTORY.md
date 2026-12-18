@@ -1,5 +1,9 @@
 # Edition history
 
+## 18 December 2026 · The sharp two-level limit is ½
+
+[Four comparisons](preprints/gaussian-flags/optimal-gap/POLAR.md) force a worst mean squared change of at least ½. [Rare switches](preprints/gaussian-flags/optimal-gap/RARE.md) approach ½ with exact independence as the common bias varies. The exterior realization is a written proof. [Lean](preprints/gaussian-flags/optimal-gap/lean/TetraStereo/Combinatorics/TiltBound.lean#L113) also checks the independent lower bound of 0.0226214 on the mean across 84 positive changes with arbitrary finite score levels. [Verification](preprints/gaussian-flags/optimal-gap/fresh-replay.log)
+
 ## 18 December 2026 · Seven readings have a uniform finite-dimensional gap
 
 [The mean gap proof](preprints/gaussian-flags/arithmetic-depth/GAP.md) shows that the finite signed rational stages cannot approach zero error. [Lean](preprints/gaussian-flags/arithmetic-depth/lean/TetraStereo/Combinatorics/FanoGap.lean#L1393) checks the strict 3/140 bound from real subspace data and complementary bases. The translation from the binary frame model is written. [The finite-ring limit](preprints/gaussian-flags/seven-closure/) remains valid. [Verification](preprints/gaussian-flags/arithmetic-depth/fresh-replay.log)

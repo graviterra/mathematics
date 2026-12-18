@@ -40,6 +40,8 @@ For [Family 020](families/020/), give the numbered note and section, the reposit
 
 ### Gaussian filtrations
 
+For the exact two-level infimum cite Graviterra (2026, December 18), [*Seven readings and a sharp two-level limit*](preprints/gaussian-flags/optimal-gap/), research with ChatGPT Astra. Cite the [lower bound](preprints/gaussian-flags/optimal-gap/POLAR.md) and [exterior realization](preprints/gaussian-flags/optimal-gap/RARE.md) together. The [arbitrary-score result](preprints/gaussian-flags/optimal-gap/TILT.md) is a separate lower bound.
+
 For the uniform finite-dimensional obstruction cite Graviterra (2026, December 18), [*Seven readings cannot agree arbitrarily closely in finite rational geometry*](preprints/gaussian-flags/arithmetic-depth/), research with ChatGPT Astra. Cite [the signed model application](preprints/gaussian-flags/arithmetic-depth/GAP.md) separately from [the theorem on complementary bases](preprints/gaussian-flags/arithmetic-depth/lean/TetraStereo/Combinatorics/FanoGap.lean#L1393).
 
 For the finite entropy bound and limiting-law restrictions cite Graviterra (2026, December 18), [*Seven readings and the information a sum must hide*](preprints/gaussian-flags/four-frames/), research with ChatGPT Astra. Distinguish the written theorems from the [six Lean modules](preprints/gaussian-flags/four-frames/#what-lean-checked).

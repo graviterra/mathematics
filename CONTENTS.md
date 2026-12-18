@@ -66,6 +66,8 @@ A family brings together arguments, examples and checks that address the same qu
 
 ### Gaussian filtrations
 
+[**What is the best possible two-level error?**](preprints/gaussian-flags/optimal-gap/) · [Four comparisons force ½](preprints/gaussian-flags/optimal-gap/POLAR.md) · [Rare switches approach ½](preprints/gaussian-flags/optimal-gap/RARE.md) · [The arbitrary-score bound](preprints/gaussian-flags/optimal-gap/TILT.md) · [Kernel replay](preprints/gaussian-flags/optimal-gap/fresh-replay.log)
+
 [**Why does the mean error exceed 3/140?**](preprints/gaussian-flags/arithmetic-depth/) · [Seven lines and 84 comparisons](preprints/gaussian-flags/arithmetic-depth/GAP.md) · [Metric argument](preprints/gaussian-flags/arithmetic-depth/MOMENT.md) · [Kernel replay](preprints/gaussian-flags/arithmetic-depth/fresh-replay.log)
 
 [**What information must a sum leave unresolved?**](preprints/gaussian-flags/four-frames/) · [Matching and the one-quarter bound](preprints/gaussian-flags/four-frames/MATCHING.md) · [The exponent 12](preprints/gaussian-flags/four-frames/SHIFT12.md) · [Ordered directions](preprints/gaussian-flags/four-frames/FOUR.md)

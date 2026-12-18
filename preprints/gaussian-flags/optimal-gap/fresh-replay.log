@@ -1,0 +1,1349 @@
+POLAR.md: OK
+RARE.md: OK
+README.md: OK
+TILT.md: OK
+evidence/lean.log: OK
+lean/TetraStereo/Combinatorics/ExactFrames.lean: OK
+lean/TetraStereo/Combinatorics/FanoGap.lean: OK
+lean/TetraStereo/Combinatorics/FourDirections.lean: OK
+lean/TetraStereo/Combinatorics/FrameGap.lean: OK
+lean/TetraStereo/Combinatorics/Minor.lean: OK
+lean/TetraStereo/Combinatorics/PolarAll.lean: OK
+lean/TetraStereo/Combinatorics/PolarFrames.lean: OK
+lean/TetraStereo/Combinatorics/PolarMean.lean: OK
+lean/TetraStereo/Combinatorics/PolarSquare.lean: OK
+lean/TetraStereo/Combinatorics/RareBound.lean: OK
+lean/TetraStereo/Combinatorics/RareLaw.lean: OK
+lean/TetraStereo/Combinatorics/RareModel.lean: OK
+lean/TetraStereo/Combinatorics/RareRanks.lean: OK
+lean/TetraStereo/Combinatorics/RationalFlags.lean: OK
+lean/TetraStereo/Combinatorics/Resolution.lean: OK
+lean/TetraStereo/Combinatorics/SignedFrames.lean: OK
+lean/TetraStereo/Combinatorics/Spectator.lean: OK
+lean/TetraStereo/Combinatorics/SpectatorBins.lean: OK
+lean/TetraStereo/Combinatorics/TiltBound.lean: OK
+lean/TetraStereo/Combinatorics/TiltGap.lean: OK
+lean/TetraStereo/Combinatorics/TiltVariation.lean: OK
+lean/lake-manifest.json: OK
+lean/lakefile.lean: OK
+lean/lean-toolchain: OK
+lean/replay.sh: OK
+/home/mercury/graviterra/graviterra_development/the_ensemble/stereochemistry_prover/TetraStereo/tools/build_lean_project_bounded.py: OK
+Isolated replay directory /home/mercury/graviterra/graviterra_development/the_ensemble/stereochemistry_prover/TetraStereo/tmp/optimal-replay.A3851R6I
+bounded Lean build: exact topological plan contains 21 modules
+bounded Lean build: dependency selection contains 1 modules
+  TetraStereo.Combinatorics.FanoGap
+bounded Lean build: exact topological plan contains 21 modules
+bounded Lean build: dependency selection contains 2 modules
+  TetraStereo.Combinatorics.FanoGap
+  TetraStereo.Combinatorics.Spectator
+bounded Lean build: exact topological plan contains 21 modules
+bounded Lean build: dependency selection contains 2 modules
+  TetraStereo.Combinatorics.FanoGap
+  TetraStereo.Combinatorics.Resolution
+bounded Lean build: exact topological plan contains 21 modules
+bounded Lean build: dependency selection contains 4 modules
+  TetraStereo.Combinatorics.FanoGap
+  TetraStereo.Combinatorics.Resolution
+  TetraStereo.Combinatorics.Spectator
+  TetraStereo.Combinatorics.SignedFrames
+bounded Lean build: exact topological plan contains 21 modules
+bounded Lean build: dependency selection contains 3 modules
+  TetraStereo.Combinatorics.FanoGap
+  TetraStereo.Combinatorics.Spectator
+  TetraStereo.Combinatorics.SpectatorBins
+bounded Lean build: exact topological plan contains 21 modules
+bounded Lean build: dependency selection contains 5 modules
+  TetraStereo.Combinatorics.FanoGap
+  TetraStereo.Combinatorics.Resolution
+  TetraStereo.Combinatorics.Spectator
+  TetraStereo.Combinatorics.SignedFrames
+  TetraStereo.Combinatorics.RationalFlags
+bounded Lean build: exact topological plan contains 21 modules
+bounded Lean build: dependency selection contains 7 modules
+  TetraStereo.Combinatorics.FanoGap
+  TetraStereo.Combinatorics.Resolution
+  TetraStereo.Combinatorics.Spectator
+  TetraStereo.Combinatorics.SignedFrames
+  TetraStereo.Combinatorics.RationalFlags
+  TetraStereo.Combinatorics.SpectatorBins
+  TetraStereo.Combinatorics.FrameGap
+bounded Lean build: exact topological plan contains 21 modules
+bounded Lean build: dependency selection contains 8 modules
+  TetraStereo.Combinatorics.FanoGap
+  TetraStereo.Combinatorics.Resolution
+  TetraStereo.Combinatorics.Spectator
+  TetraStereo.Combinatorics.SignedFrames
+  TetraStereo.Combinatorics.RationalFlags
+  TetraStereo.Combinatorics.SpectatorBins
+  TetraStereo.Combinatorics.FrameGap
+  TetraStereo.Combinatorics.ExactFrames
+bounded Lean build: exact topological plan contains 21 modules
+bounded Lean build: dependency selection contains 4 modules
+  TetraStereo.Combinatorics.FanoGap
+  TetraStereo.Combinatorics.Resolution
+  TetraStereo.Combinatorics.Spectator
+  TetraStereo.Combinatorics.Minor
+bounded Lean build: exact topological plan contains 21 modules
+bounded Lean build: dependency selection contains 2 modules
+  TetraStereo.Combinatorics.FanoGap
+  TetraStereo.Combinatorics.TiltGap
+bounded Lean build: exact topological plan contains 21 modules
+bounded Lean build: dependency selection contains 4 modules
+  TetraStereo.Combinatorics.FanoGap
+  TetraStereo.Combinatorics.Resolution
+  TetraStereo.Combinatorics.TiltGap
+  TetraStereo.Combinatorics.TiltVariation
+bounded Lean build: exact topological plan contains 21 modules
+bounded Lean build: dependency selection contains 12 modules
+  TetraStereo.Combinatorics.FanoGap
+  TetraStereo.Combinatorics.Resolution
+  TetraStereo.Combinatorics.Spectator
+  TetraStereo.Combinatorics.SignedFrames
+  TetraStereo.Combinatorics.RationalFlags
+  TetraStereo.Combinatorics.SpectatorBins
+  TetraStereo.Combinatorics.FrameGap
+  TetraStereo.Combinatorics.ExactFrames
+  TetraStereo.Combinatorics.Minor
+  TetraStereo.Combinatorics.TiltGap
+  TetraStereo.Combinatorics.TiltVariation
+  TetraStereo.Combinatorics.TiltBound
+bounded Lean build: exact topological plan contains 21 modules
+bounded Lean build: dependency selection contains 1 modules
+  TetraStereo.Combinatorics.PolarSquare
+bounded Lean build: exact topological plan contains 21 modules
+bounded Lean build: dependency selection contains 2 modules
+  TetraStereo.Combinatorics.PolarSquare
+  TetraStereo.Combinatorics.PolarFrames
+bounded Lean build: exact topological plan contains 21 modules
+bounded Lean build: dependency selection contains 1 modules
+  TetraStereo.Combinatorics.PolarMean
+bounded Lean build: exact topological plan contains 21 modules
+bounded Lean build: dependency selection contains 4 modules
+  TetraStereo.Combinatorics.PolarSquare
+  TetraStereo.Combinatorics.PolarFrames
+  TetraStereo.Combinatorics.PolarMean
+  TetraStereo.Combinatorics.PolarAll
+bounded Lean build: exact topological plan contains 21 modules
+bounded Lean build: dependency selection contains 1 modules
+  TetraStereo.Combinatorics.FourDirections
+bounded Lean build: exact topological plan contains 21 modules
+bounded Lean build: dependency selection contains 2 modules
+  TetraStereo.Combinatorics.PolarSquare
+  TetraStereo.Combinatorics.RareRanks
+bounded Lean build: exact topological plan contains 21 modules
+bounded Lean build: dependency selection contains 1 modules
+  TetraStereo.Combinatorics.RareLaw
+bounded Lean build: exact topological plan contains 21 modules
+bounded Lean build: dependency selection contains 1 modules
+  TetraStereo.Combinatorics.RareBound
+bounded Lean build: exact topological plan contains 21 modules
+bounded Lean build: dependency selection contains 5 modules
+  TetraStereo.Combinatorics.PolarSquare
+  TetraStereo.Combinatorics.RareBound
+  TetraStereo.Combinatorics.RareLaw
+  TetraStereo.Combinatorics.RareRanks
+  TetraStereo.Combinatorics.RareModel
+/home/mercury/graviterra/graviterra_development/the_ensemble/stereochemistry_prover/TetraStereo/tools/build_lean_project_bounded.py: OK
+Isolated replay directory /home/mercury/graviterra/graviterra_development/the_ensemble/stereochemistry_prover/TetraStereo/tmp/optimal-replay.n6muaOlC
+bounded Lean build: exact topological plan contains 21 modules
+bounded Lean build: dependency selection contains 1 modules
+  TetraStereo.Combinatorics.FanoGap
+bounded Lean build: exact topological plan contains 21 modules
+bounded Lean build: dependency selection contains 2 modules
+  TetraStereo.Combinatorics.FanoGap
+  TetraStereo.Combinatorics.Spectator
+bounded Lean build: exact topological plan contains 21 modules
+bounded Lean build: dependency selection contains 2 modules
+  TetraStereo.Combinatorics.FanoGap
+  TetraStereo.Combinatorics.Resolution
+bounded Lean build: exact topological plan contains 21 modules
+bounded Lean build: dependency selection contains 4 modules
+  TetraStereo.Combinatorics.FanoGap
+  TetraStereo.Combinatorics.Resolution
+  TetraStereo.Combinatorics.Spectator
+  TetraStereo.Combinatorics.SignedFrames
+bounded Lean build: exact topological plan contains 21 modules
+bounded Lean build: dependency selection contains 3 modules
+  TetraStereo.Combinatorics.FanoGap
+  TetraStereo.Combinatorics.Spectator
+  TetraStereo.Combinatorics.SpectatorBins
+bounded Lean build: exact topological plan contains 21 modules
+bounded Lean build: dependency selection contains 5 modules
+  TetraStereo.Combinatorics.FanoGap
+  TetraStereo.Combinatorics.Resolution
+  TetraStereo.Combinatorics.Spectator
+  TetraStereo.Combinatorics.SignedFrames
+  TetraStereo.Combinatorics.RationalFlags
+bounded Lean build: exact topological plan contains 21 modules
+bounded Lean build: dependency selection contains 7 modules
+  TetraStereo.Combinatorics.FanoGap
+  TetraStereo.Combinatorics.Resolution
+  TetraStereo.Combinatorics.Spectator
+  TetraStereo.Combinatorics.SignedFrames
+  TetraStereo.Combinatorics.RationalFlags
+  TetraStereo.Combinatorics.SpectatorBins
+  TetraStereo.Combinatorics.FrameGap
+bounded Lean build: exact topological plan contains 21 modules
+bounded Lean build: dependency selection contains 8 modules
+  TetraStereo.Combinatorics.FanoGap
+  TetraStereo.Combinatorics.Resolution
+  TetraStereo.Combinatorics.Spectator
+  TetraStereo.Combinatorics.SignedFrames
+  TetraStereo.Combinatorics.RationalFlags
+  TetraStereo.Combinatorics.SpectatorBins
+  TetraStereo.Combinatorics.FrameGap
+  TetraStereo.Combinatorics.ExactFrames
+bounded Lean build: exact topological plan contains 21 modules
+bounded Lean build: dependency selection contains 4 modules
+  TetraStereo.Combinatorics.FanoGap
+  TetraStereo.Combinatorics.Resolution
+  TetraStereo.Combinatorics.Spectator
+  TetraStereo.Combinatorics.Minor
+bounded Lean build: exact topological plan contains 21 modules
+bounded Lean build: dependency selection contains 2 modules
+  TetraStereo.Combinatorics.FanoGap
+  TetraStereo.Combinatorics.TiltGap
+bounded Lean build: exact topological plan contains 21 modules
+bounded Lean build: dependency selection contains 4 modules
+  TetraStereo.Combinatorics.FanoGap
+  TetraStereo.Combinatorics.Resolution
+  TetraStereo.Combinatorics.TiltGap
+  TetraStereo.Combinatorics.TiltVariation
+bounded Lean build: exact topological plan contains 21 modules
+bounded Lean build: dependency selection contains 12 modules
+  TetraStereo.Combinatorics.FanoGap
+  TetraStereo.Combinatorics.Resolution
+  TetraStereo.Combinatorics.Spectator
+  TetraStereo.Combinatorics.SignedFrames
+  TetraStereo.Combinatorics.RationalFlags
+  TetraStereo.Combinatorics.SpectatorBins
+  TetraStereo.Combinatorics.FrameGap
+  TetraStereo.Combinatorics.ExactFrames
+  TetraStereo.Combinatorics.Minor
+  TetraStereo.Combinatorics.TiltGap
+  TetraStereo.Combinatorics.TiltVariation
+  TetraStereo.Combinatorics.TiltBound
+bounded Lean build: exact topological plan contains 21 modules
+bounded Lean build: dependency selection contains 1 modules
+  TetraStereo.Combinatorics.PolarSquare
+bounded Lean build: exact topological plan contains 21 modules
+bounded Lean build: dependency selection contains 2 modules
+  TetraStereo.Combinatorics.PolarSquare
+  TetraStereo.Combinatorics.PolarFrames
+bounded Lean build: exact topological plan contains 21 modules
+bounded Lean build: dependency selection contains 1 modules
+  TetraStereo.Combinatorics.PolarMean
+bounded Lean build: exact topological plan contains 21 modules
+bounded Lean build: dependency selection contains 4 modules
+  TetraStereo.Combinatorics.PolarSquare
+  TetraStereo.Combinatorics.PolarFrames
+  TetraStereo.Combinatorics.PolarMean
+  TetraStereo.Combinatorics.PolarAll
+bounded Lean build: exact topological plan contains 21 modules
+bounded Lean build: dependency selection contains 1 modules
+  TetraStereo.Combinatorics.FourDirections
+bounded Lean build: exact topological plan contains 21 modules
+bounded Lean build: dependency selection contains 2 modules
+  TetraStereo.Combinatorics.PolarSquare
+  TetraStereo.Combinatorics.RareRanks
+bounded Lean build: exact topological plan contains 21 modules
+bounded Lean build: dependency selection contains 1 modules
+  TetraStereo.Combinatorics.RareLaw
+bounded Lean build: exact topological plan contains 21 modules
+bounded Lean build: dependency selection contains 1 modules
+  TetraStereo.Combinatorics.RareBound
+bounded Lean build: exact topological plan contains 21 modules
+bounded Lean build: dependency selection contains 5 modules
+  TetraStereo.Combinatorics.PolarSquare
+  TetraStereo.Combinatorics.RareBound
+  TetraStereo.Combinatorics.RareLaw
+  TetraStereo.Combinatorics.RareRanks
+  TetraStereo.Combinatorics.RareModel
+MemoryMax=4294967296 MemorySwapMax=0
+bounded Lean build: exact topological plan contains 21 modules
+bounded Lean build: dependency selection contains 1 modules
+bounded Lean build: [1/21] TetraStereo/Combinatorics/FanoGap.lean
+ℹ [2491/2491] Built TetraStereo.Combinatorics.FanoGap (22s)
+info: TetraStereo/Combinatorics/FanoGap.lean:143:0: 'Graviterra.GramVariation.variation' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FanoGap.lean:144:0: 'Graviterra.GramVariation.gram' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FanoGap.lean:145:0: 'Graviterra.GramVariation.factor' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FanoGap.lean:146:0: 'Graviterra.GramVariation.potential' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FanoGap.lean:278:0: 'Graviterra.VolumeBound.detBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FanoGap.lean:279:0: 'Graviterra.VolumeBound.factor' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FanoGap.lean:280:0: 'Graviterra.VolumeBound.lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FanoGap.lean:281:0: 'Graviterra.VolumeBound.weighted' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FanoGap.lean:439:0: 'Graviterra.CommonMetric.bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FanoGap.lean:440:0: 'Graviterra.CommonMetric.variation' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FanoGap.lean:441:0: 'Graviterra.CommonMetric.cont' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FanoGap.lean:442:0: 'Graviterra.CommonMetric.lowerBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FanoGap.lean:443:0: 'Graviterra.CommonMetric.totalDerivative' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FanoGap.lean:735:0: 'Graviterra.MomentBalance.balance' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FanoGap.lean:736:0: 'Graviterra.MomentBalance.logBalance' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FanoGap.lean:737:0: 'Graviterra.MomentBalance.matrixBalance' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FanoGap.lean:738:0: 'Graviterra.MomentBalance.curve' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FanoGap.lean:874:0: 'Graviterra.TraceCut.contractive' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FanoGap.lean:876:0: 'Graviterra.TraceCut.overlap' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FanoGap.lean:877:0: 'Graviterra.TraceCut.jumps_trace' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FanoGap.lean:878:0: 'Graviterra.TraceCut.symmetric' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FanoGap.lean:879:0: 'Graviterra.TraceCut.dominates' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FanoGap.lean:880:0: 'Graviterra.TraceCut.norm' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FanoGap.lean:976:0: 'Graviterra.TraceCut.meet_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FanoGap.lean:977:0: 'Graviterra.TraceCut.joint_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FanoGap.lean:978:0: 'Graviterra.TraceCut.joint_self' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FanoGap.lean:979:0: 'Graviterra.TraceCut.joint_contractive' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FanoGap.lean:1181:0: 'Graviterra.FanoGap.incDesign' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FanoGap.lean:1182:0: 'Graviterra.FanoGap.incidence' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FanoGap.lean:1183:0: 'Graviterra.FanoGap.line' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FanoGap.lean:1184:0: 'Graviterra.FanoGap.lines' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FanoGap.lean:1185:0: 'Graviterra.FanoGap.gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FanoGap.lean:1186:0: 'Graviterra.FanoGap.finiteObstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FanoGap.lean:1353:0: 'Graviterra.SignedRank.contract' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FanoGap.lean:1354:0: 'Graviterra.SignedRank.pointNorm' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FanoGap.lean:1355:0: 'Graviterra.SignedRank.pairNorm' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FanoGap.lean:1356:0: 'Graviterra.SignedRank.admissible' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FanoGap.lean:1357:0: 'Graviterra.SignedRank.alignBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FanoGap.lean:1358:0: 'Graviterra.SignedRank.costBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FanoGap.lean:1359:0: 'Graviterra.SignedRank.signedRankGap' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FanoGap.lean:1419:0: 'Graviterra.SignedRank.complementaryGap' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (2491 jobs).
+bounded Lean build: completed [1/21] modules
+replaying TetraStereo.Combinatorics.FanoGap
+MemoryPeak=803786752 SwapPeak=0
+replaying TetraStereo.Combinatorics.FanoGap
+MemoryMax=4294967296 MemorySwapMax=0
+bounded Lean build: exact topological plan contains 21 modules
+bounded Lean build: dependency selection contains 2 modules
+bounded Lean build: [1/21] cached TetraStereo/Combinatorics/FanoGap.lean
+bounded Lean build: [2/21] TetraStereo/Combinatorics/Spectator.lean
+ℹ [2491/2492] Replayed TetraStereo.Combinatorics.FanoGap
+info: TetraStereo/Combinatorics/FanoGap.lean:143:0: 'Graviterra.GramVariation.variation' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FanoGap.lean:144:0: 'Graviterra.GramVariation.gram' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FanoGap.lean:145:0: 'Graviterra.GramVariation.factor' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FanoGap.lean:146:0: 'Graviterra.GramVariation.potential' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FanoGap.lean:278:0: 'Graviterra.VolumeBound.detBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FanoGap.lean:279:0: 'Graviterra.VolumeBound.factor' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FanoGap.lean:280:0: 'Graviterra.VolumeBound.lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FanoGap.lean:281:0: 'Graviterra.VolumeBound.weighted' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FanoGap.lean:439:0: 'Graviterra.CommonMetric.bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FanoGap.lean:440:0: 'Graviterra.CommonMetric.variation' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FanoGap.lean:441:0: 'Graviterra.CommonMetric.cont' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FanoGap.lean:442:0: 'Graviterra.CommonMetric.lowerBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FanoGap.lean:443:0: 'Graviterra.CommonMetric.totalDerivative' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FanoGap.lean:735:0: 'Graviterra.MomentBalance.balance' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FanoGap.lean:736:0: 'Graviterra.MomentBalance.logBalance' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FanoGap.lean:737:0: 'Graviterra.MomentBalance.matrixBalance' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FanoGap.lean:738:0: 'Graviterra.MomentBalance.curve' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FanoGap.lean:874:0: 'Graviterra.TraceCut.contractive' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FanoGap.lean:876:0: 'Graviterra.TraceCut.overlap' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FanoGap.lean:877:0: 'Graviterra.TraceCut.jumps_trace' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FanoGap.lean:878:0: 'Graviterra.TraceCut.symmetric' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FanoGap.lean:879:0: 'Graviterra.TraceCut.dominates' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FanoGap.lean:880:0: 'Graviterra.TraceCut.norm' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FanoGap.lean:976:0: 'Graviterra.TraceCut.meet_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FanoGap.lean:977:0: 'Graviterra.TraceCut.joint_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FanoGap.lean:978:0: 'Graviterra.TraceCut.joint_self' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FanoGap.lean:979:0: 'Graviterra.TraceCut.joint_contractive' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FanoGap.lean:1181:0: 'Graviterra.FanoGap.incDesign' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FanoGap.lean:1182:0: 'Graviterra.FanoGap.incidence' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FanoGap.lean:1183:0: 'Graviterra.FanoGap.line' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FanoGap.lean:1184:0: 'Graviterra.FanoGap.lines' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FanoGap.lean:1185:0: 'Graviterra.FanoGap.gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FanoGap.lean:1186:0: 'Graviterra.FanoGap.finiteObstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FanoGap.lean:1353:0: 'Graviterra.SignedRank.contract' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FanoGap.lean:1354:0: 'Graviterra.SignedRank.pointNorm' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FanoGap.lean:1355:0: 'Graviterra.SignedRank.pairNorm' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FanoGap.lean:1356:0: 'Graviterra.SignedRank.admissible' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FanoGap.lean:1357:0: 'Graviterra.SignedRank.alignBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FanoGap.lean:1358:0: 'Graviterra.SignedRank.costBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FanoGap.lean:1359:0: 'Graviterra.SignedRank.signedRankGap' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FanoGap.lean:1419:0: 'Graviterra.SignedRank.complementaryGap' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2492/2492] Built TetraStereo.Combinatorics.Spectator (2.7s)
+info: TetraStereo/Combinatorics/Spectator.lean:108:0: 'Graviterra.Spectator.meet' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/Spectator.lean:109:0: 'Graviterra.Spectator.pairing' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/Spectator.lean:110:0: 'Graviterra.Spectator.distance' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/Spectator.lean:111:0: 'Graviterra.Spectator.cancel' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (2492 jobs).
+bounded Lean build: completed [2/21] modules
+replaying TetraStereo.Combinatorics.Spectator
+MemoryPeak=554721280 SwapPeak=0
+replaying TetraStereo.Combinatorics.Spectator
+MemoryMax=4294967296 MemorySwapMax=0
+bounded Lean build: exact topological plan contains 21 modules
+bounded Lean build: dependency selection contains 2 modules
+bounded Lean build: [1/21] cached TetraStereo/Combinatorics/FanoGap.lean
+bounded Lean build: [2/21] TetraStereo/Combinatorics/Resolution.lean
+ℹ [2491/2492] Replayed TetraStereo.Combinatorics.FanoGap
+info: TetraStereo/Combinatorics/FanoGap.lean:143:0: 'Graviterra.GramVariation.variation' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FanoGap.lean:144:0: 'Graviterra.GramVariation.gram' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FanoGap.lean:145:0: 'Graviterra.GramVariation.factor' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FanoGap.lean:146:0: 'Graviterra.GramVariation.potential' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FanoGap.lean:278:0: 'Graviterra.VolumeBound.detBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FanoGap.lean:279:0: 'Graviterra.VolumeBound.factor' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FanoGap.lean:280:0: 'Graviterra.VolumeBound.lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FanoGap.lean:281:0: 'Graviterra.VolumeBound.weighted' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FanoGap.lean:439:0: 'Graviterra.CommonMetric.bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FanoGap.lean:440:0: 'Graviterra.CommonMetric.variation' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FanoGap.lean:441:0: 'Graviterra.CommonMetric.cont' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FanoGap.lean:442:0: 'Graviterra.CommonMetric.lowerBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FanoGap.lean:443:0: 'Graviterra.CommonMetric.totalDerivative' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FanoGap.lean:735:0: 'Graviterra.MomentBalance.balance' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FanoGap.lean:736:0: 'Graviterra.MomentBalance.logBalance' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FanoGap.lean:737:0: 'Graviterra.MomentBalance.matrixBalance' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FanoGap.lean:738:0: 'Graviterra.MomentBalance.curve' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FanoGap.lean:874:0: 'Graviterra.TraceCut.contractive' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FanoGap.lean:876:0: 'Graviterra.TraceCut.overlap' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FanoGap.lean:877:0: 'Graviterra.TraceCut.jumps_trace' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FanoGap.lean:878:0: 'Graviterra.TraceCut.symmetric' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FanoGap.lean:879:0: 'Graviterra.TraceCut.dominates' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FanoGap.lean:880:0: 'Graviterra.TraceCut.norm' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FanoGap.lean:976:0: 'Graviterra.TraceCut.meet_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FanoGap.lean:977:0: 'Graviterra.TraceCut.joint_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FanoGap.lean:978:0: 'Graviterra.TraceCut.joint_self' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FanoGap.lean:979:0: 'Graviterra.TraceCut.joint_contractive' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FanoGap.lean:1181:0: 'Graviterra.FanoGap.incDesign' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FanoGap.lean:1182:0: 'Graviterra.FanoGap.incidence' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FanoGap.lean:1183:0: 'Graviterra.FanoGap.line' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FanoGap.lean:1184:0: 'Graviterra.FanoGap.lines' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FanoGap.lean:1185:0: 'Graviterra.FanoGap.gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FanoGap.lean:1186:0: 'Graviterra.FanoGap.finiteObstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FanoGap.lean:1353:0: 'Graviterra.SignedRank.contract' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FanoGap.lean:1354:0: 'Graviterra.SignedRank.pointNorm' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FanoGap.lean:1355:0: 'Graviterra.SignedRank.pairNorm' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FanoGap.lean:1356:0: 'Graviterra.SignedRank.admissible' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FanoGap.lean:1357:0: 'Graviterra.SignedRank.alignBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FanoGap.lean:1358:0: 'Graviterra.SignedRank.costBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FanoGap.lean:1359:0: 'Graviterra.SignedRank.signedRankGap' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FanoGap.lean:1419:0: 'Graviterra.SignedRank.complementaryGap' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2492/2492] Built TetraStereo.Combinatorics.Resolution (6.1s)
+info: TetraStereo/Combinatorics/Resolution.lean:216:0: 'Graviterra.Resolution.qr' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/Resolution.lean:217:0: 'Graviterra.Resolution.complementary' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/Resolution.lean:218:0: 'Graviterra.Resolution.invariant' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/Resolution.lean:219:0: 'Graviterra.Resolution.resolve' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/Resolution.lean:220:0: 'Graviterra.Resolution.rawGap' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (2492 jobs).
+bounded Lean build: completed [2/21] modules
+replaying TetraStereo.Combinatorics.Resolution
+MemoryPeak=598097920 SwapPeak=0
+replaying TetraStereo.Combinatorics.Resolution
+MemoryMax=4294967296 MemorySwapMax=0
+bounded Lean build: exact topological plan contains 21 modules
+bounded Lean build: dependency selection contains 4 modules
+bounded Lean build: [1/21] cached TetraStereo/Combinatorics/FanoGap.lean
+bounded Lean build: [2/21] cached TetraStereo/Combinatorics/Resolution.lean
+bounded Lean build: [3/21] cached TetraStereo/Combinatorics/Spectator.lean
+bounded Lean build: [4/21] TetraStereo/Combinatorics/SignedFrames.lean
+ℹ [2491/2494] Replayed TetraStereo.Combinatorics.FanoGap
+info: TetraStereo/Combinatorics/FanoGap.lean:143:0: 'Graviterra.GramVariation.variation' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FanoGap.lean:144:0: 'Graviterra.GramVariation.gram' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FanoGap.lean:145:0: 'Graviterra.GramVariation.factor' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FanoGap.lean:146:0: 'Graviterra.GramVariation.potential' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FanoGap.lean:278:0: 'Graviterra.VolumeBound.detBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FanoGap.lean:279:0: 'Graviterra.VolumeBound.factor' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FanoGap.lean:280:0: 'Graviterra.VolumeBound.lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FanoGap.lean:281:0: 'Graviterra.VolumeBound.weighted' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FanoGap.lean:439:0: 'Graviterra.CommonMetric.bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FanoGap.lean:440:0: 'Graviterra.CommonMetric.variation' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FanoGap.lean:441:0: 'Graviterra.CommonMetric.cont' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FanoGap.lean:442:0: 'Graviterra.CommonMetric.lowerBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FanoGap.lean:443:0: 'Graviterra.CommonMetric.totalDerivative' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FanoGap.lean:735:0: 'Graviterra.MomentBalance.balance' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FanoGap.lean:736:0: 'Graviterra.MomentBalance.logBalance' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FanoGap.lean:737:0: 'Graviterra.MomentBalance.matrixBalance' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FanoGap.lean:738:0: 'Graviterra.MomentBalance.curve' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FanoGap.lean:874:0: 'Graviterra.TraceCut.contractive' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FanoGap.lean:876:0: 'Graviterra.TraceCut.overlap' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FanoGap.lean:877:0: 'Graviterra.TraceCut.jumps_trace' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FanoGap.lean:878:0: 'Graviterra.TraceCut.symmetric' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FanoGap.lean:879:0: 'Graviterra.TraceCut.dominates' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FanoGap.lean:880:0: 'Graviterra.TraceCut.norm' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FanoGap.lean:976:0: 'Graviterra.TraceCut.meet_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FanoGap.lean:977:0: 'Graviterra.TraceCut.joint_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FanoGap.lean:978:0: 'Graviterra.TraceCut.joint_self' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FanoGap.lean:979:0: 'Graviterra.TraceCut.joint_contractive' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FanoGap.lean:1181:0: 'Graviterra.FanoGap.incDesign' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FanoGap.lean:1182:0: 'Graviterra.FanoGap.incidence' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FanoGap.lean:1183:0: 'Graviterra.FanoGap.line' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FanoGap.lean:1184:0: 'Graviterra.FanoGap.lines' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FanoGap.lean:1185:0: 'Graviterra.FanoGap.gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FanoGap.lean:1186:0: 'Graviterra.FanoGap.finiteObstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FanoGap.lean:1353:0: 'Graviterra.SignedRank.contract' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FanoGap.lean:1354:0: 'Graviterra.SignedRank.pointNorm' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FanoGap.lean:1355:0: 'Graviterra.SignedRank.pairNorm' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FanoGap.lean:1356:0: 'Graviterra.SignedRank.admissible' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FanoGap.lean:1357:0: 'Graviterra.SignedRank.alignBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FanoGap.lean:1358:0: 'Graviterra.SignedRank.costBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FanoGap.lean:1359:0: 'Graviterra.SignedRank.signedRankGap' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FanoGap.lean:1419:0: 'Graviterra.SignedRank.complementaryGap' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2492/2494] Replayed TetraStereo.Combinatorics.Resolution
+info: TetraStereo/Combinatorics/Resolution.lean:216:0: 'Graviterra.Resolution.qr' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/Resolution.lean:217:0: 'Graviterra.Resolution.complementary' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/Resolution.lean:218:0: 'Graviterra.Resolution.invariant' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/Resolution.lean:219:0: 'Graviterra.Resolution.resolve' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/Resolution.lean:220:0: 'Graviterra.Resolution.rawGap' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2493/2494] Replayed TetraStereo.Combinatorics.Spectator
+info: TetraStereo/Combinatorics/Spectator.lean:108:0: 'Graviterra.Spectator.meet' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/Spectator.lean:109:0: 'Graviterra.Spectator.pairing' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/Spectator.lean:110:0: 'Graviterra.Spectator.distance' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/Spectator.lean:111:0: 'Graviterra.Spectator.cancel' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2494/2494] Built TetraStereo.Combinatorics.SignedFrames (4.2s)
+info: TetraStereo/Combinatorics/SignedFrames.lean:196:0: 'Graviterra.SignedFrames.sameBin' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/SignedFrames.lean:197:0: 'Graviterra.SignedFrames.oppositeCuts' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/SignedFrames.lean:198:0: 'Graviterra.SignedFrames.split' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/SignedFrames.lean:199:0: 'Graviterra.SignedFrames.calculations' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/SignedFrames.lean:200:0: 'Graviterra.SignedFrames.pairGap' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (2494 jobs).
+bounded Lean build: completed [4/21] modules
+replaying TetraStereo.Combinatorics.SignedFrames
+MemoryPeak=582840320 SwapPeak=0
+replaying TetraStereo.Combinatorics.SignedFrames
+MemoryMax=4294967296 MemorySwapMax=0
+bounded Lean build: exact topological plan contains 21 modules
+bounded Lean build: dependency selection contains 3 modules
+bounded Lean build: [1/21] cached TetraStereo/Combinatorics/FanoGap.lean
+bounded Lean build: [2/21] cached TetraStereo/Combinatorics/Spectator.lean
+bounded Lean build: [3/21] TetraStereo/Combinatorics/SpectatorBins.lean
+ℹ [2491/2494] Replayed TetraStereo.Combinatorics.FanoGap
+info: TetraStereo/Combinatorics/FanoGap.lean:143:0: 'Graviterra.GramVariation.variation' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FanoGap.lean:144:0: 'Graviterra.GramVariation.gram' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FanoGap.lean:145:0: 'Graviterra.GramVariation.factor' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FanoGap.lean:146:0: 'Graviterra.GramVariation.potential' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FanoGap.lean:278:0: 'Graviterra.VolumeBound.detBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FanoGap.lean:279:0: 'Graviterra.VolumeBound.factor' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FanoGap.lean:280:0: 'Graviterra.VolumeBound.lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FanoGap.lean:281:0: 'Graviterra.VolumeBound.weighted' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FanoGap.lean:439:0: 'Graviterra.CommonMetric.bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FanoGap.lean:440:0: 'Graviterra.CommonMetric.variation' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FanoGap.lean:441:0: 'Graviterra.CommonMetric.cont' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FanoGap.lean:442:0: 'Graviterra.CommonMetric.lowerBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FanoGap.lean:443:0: 'Graviterra.CommonMetric.totalDerivative' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FanoGap.lean:735:0: 'Graviterra.MomentBalance.balance' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FanoGap.lean:736:0: 'Graviterra.MomentBalance.logBalance' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FanoGap.lean:737:0: 'Graviterra.MomentBalance.matrixBalance' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FanoGap.lean:738:0: 'Graviterra.MomentBalance.curve' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FanoGap.lean:874:0: 'Graviterra.TraceCut.contractive' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FanoGap.lean:876:0: 'Graviterra.TraceCut.overlap' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FanoGap.lean:877:0: 'Graviterra.TraceCut.jumps_trace' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FanoGap.lean:878:0: 'Graviterra.TraceCut.symmetric' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FanoGap.lean:879:0: 'Graviterra.TraceCut.dominates' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FanoGap.lean:880:0: 'Graviterra.TraceCut.norm' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FanoGap.lean:976:0: 'Graviterra.TraceCut.meet_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FanoGap.lean:977:0: 'Graviterra.TraceCut.joint_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FanoGap.lean:978:0: 'Graviterra.TraceCut.joint_self' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FanoGap.lean:979:0: 'Graviterra.TraceCut.joint_contractive' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FanoGap.lean:1181:0: 'Graviterra.FanoGap.incDesign' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FanoGap.lean:1182:0: 'Graviterra.FanoGap.incidence' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FanoGap.lean:1183:0: 'Graviterra.FanoGap.line' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FanoGap.lean:1184:0: 'Graviterra.FanoGap.lines' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FanoGap.lean:1185:0: 'Graviterra.FanoGap.gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FanoGap.lean:1186:0: 'Graviterra.FanoGap.finiteObstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FanoGap.lean:1353:0: 'Graviterra.SignedRank.contract' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FanoGap.lean:1354:0: 'Graviterra.SignedRank.pointNorm' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FanoGap.lean:1355:0: 'Graviterra.SignedRank.pairNorm' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FanoGap.lean:1356:0: 'Graviterra.SignedRank.admissible' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FanoGap.lean:1357:0: 'Graviterra.SignedRank.alignBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FanoGap.lean:1358:0: 'Graviterra.SignedRank.costBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FanoGap.lean:1359:0: 'Graviterra.SignedRank.signedRankGap' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FanoGap.lean:1419:0: 'Graviterra.SignedRank.complementaryGap' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2492/2494] Replayed TetraStereo.Combinatorics.Spectator
+info: TetraStereo/Combinatorics/Spectator.lean:108:0: 'Graviterra.Spectator.meet' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/Spectator.lean:109:0: 'Graviterra.Spectator.pairing' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/Spectator.lean:110:0: 'Graviterra.Spectator.distance' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/Spectator.lean:111:0: 'Graviterra.Spectator.cancel' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2494/2494] Built TetraStereo.Combinatorics.SpectatorBins (4.9s)
+info: TetraStereo/Combinatorics/SpectatorBins.lean:131:0: 'Graviterra.Spectator.adapted' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/SpectatorBins.lean:238:0: 'Graviterra.Spectator.withinBin' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/SpectatorBins.lean:239:0: 'Graviterra.Spectator.sample_shift' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/SpectatorBins.lean:306:0: 'Graviterra.Spectator.glue' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/SpectatorBins.lean:307:0: 'Graviterra.Spectator.makeBasis' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/SpectatorBins.lean:308:0: 'Graviterra.Spectator.display' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/SpectatorBins.lean:382:0: 'Graviterra.Spectator.common' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/SpectatorBins.lean:383:0: 'Graviterra.Spectator.cancelSeparate' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (2494 jobs).
+bounded Lean build: completed [3/21] modules
+replaying TetraStereo.Combinatorics.SpectatorBins
+MemoryPeak=591306752 SwapPeak=0
+replaying TetraStereo.Combinatorics.SpectatorBins
+MemoryMax=4294967296 MemorySwapMax=0
+bounded Lean build: exact topological plan contains 21 modules
+bounded Lean build: dependency selection contains 5 modules
+bounded Lean build: [1/21] cached TetraStereo/Combinatorics/FanoGap.lean
+bounded Lean build: [2/21] cached TetraStereo/Combinatorics/Resolution.lean
+bounded Lean build: [3/21] cached TetraStereo/Combinatorics/Spectator.lean
+bounded Lean build: [4/21] cached TetraStereo/Combinatorics/SignedFrames.lean
+bounded Lean build: [5/21] TetraStereo/Combinatorics/RationalFlags.lean
+ℹ [2491/2495] Replayed TetraStereo.Combinatorics.FanoGap
+info: TetraStereo/Combinatorics/FanoGap.lean:143:0: 'Graviterra.GramVariation.variation' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FanoGap.lean:144:0: 'Graviterra.GramVariation.gram' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FanoGap.lean:145:0: 'Graviterra.GramVariation.factor' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FanoGap.lean:146:0: 'Graviterra.GramVariation.potential' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FanoGap.lean:278:0: 'Graviterra.VolumeBound.detBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FanoGap.lean:279:0: 'Graviterra.VolumeBound.factor' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FanoGap.lean:280:0: 'Graviterra.VolumeBound.lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FanoGap.lean:281:0: 'Graviterra.VolumeBound.weighted' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FanoGap.lean:439:0: 'Graviterra.CommonMetric.bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FanoGap.lean:440:0: 'Graviterra.CommonMetric.variation' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FanoGap.lean:441:0: 'Graviterra.CommonMetric.cont' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FanoGap.lean:442:0: 'Graviterra.CommonMetric.lowerBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FanoGap.lean:443:0: 'Graviterra.CommonMetric.totalDerivative' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FanoGap.lean:735:0: 'Graviterra.MomentBalance.balance' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FanoGap.lean:736:0: 'Graviterra.MomentBalance.logBalance' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FanoGap.lean:737:0: 'Graviterra.MomentBalance.matrixBalance' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FanoGap.lean:738:0: 'Graviterra.MomentBalance.curve' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FanoGap.lean:874:0: 'Graviterra.TraceCut.contractive' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FanoGap.lean:876:0: 'Graviterra.TraceCut.overlap' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FanoGap.lean:877:0: 'Graviterra.TraceCut.jumps_trace' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FanoGap.lean:878:0: 'Graviterra.TraceCut.symmetric' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FanoGap.lean:879:0: 'Graviterra.TraceCut.dominates' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FanoGap.lean:880:0: 'Graviterra.TraceCut.norm' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FanoGap.lean:976:0: 'Graviterra.TraceCut.meet_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FanoGap.lean:977:0: 'Graviterra.TraceCut.joint_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FanoGap.lean:978:0: 'Graviterra.TraceCut.joint_self' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FanoGap.lean:979:0: 'Graviterra.TraceCut.joint_contractive' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FanoGap.lean:1181:0: 'Graviterra.FanoGap.incDesign' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FanoGap.lean:1182:0: 'Graviterra.FanoGap.incidence' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FanoGap.lean:1183:0: 'Graviterra.FanoGap.line' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FanoGap.lean:1184:0: 'Graviterra.FanoGap.lines' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FanoGap.lean:1185:0: 'Graviterra.FanoGap.gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FanoGap.lean:1186:0: 'Graviterra.FanoGap.finiteObstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FanoGap.lean:1353:0: 'Graviterra.SignedRank.contract' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FanoGap.lean:1354:0: 'Graviterra.SignedRank.pointNorm' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FanoGap.lean:1355:0: 'Graviterra.SignedRank.pairNorm' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FanoGap.lean:1356:0: 'Graviterra.SignedRank.admissible' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FanoGap.lean:1357:0: 'Graviterra.SignedRank.alignBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FanoGap.lean:1358:0: 'Graviterra.SignedRank.costBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FanoGap.lean:1359:0: 'Graviterra.SignedRank.signedRankGap' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FanoGap.lean:1419:0: 'Graviterra.SignedRank.complementaryGap' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2492/2495] Replayed TetraStereo.Combinatorics.Resolution
+info: TetraStereo/Combinatorics/Resolution.lean:216:0: 'Graviterra.Resolution.qr' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/Resolution.lean:217:0: 'Graviterra.Resolution.complementary' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/Resolution.lean:218:0: 'Graviterra.Resolution.invariant' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/Resolution.lean:219:0: 'Graviterra.Resolution.resolve' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/Resolution.lean:220:0: 'Graviterra.Resolution.rawGap' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2493/2495] Replayed TetraStereo.Combinatorics.Spectator
+info: TetraStereo/Combinatorics/Spectator.lean:108:0: 'Graviterra.Spectator.meet' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/Spectator.lean:109:0: 'Graviterra.Spectator.pairing' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/Spectator.lean:110:0: 'Graviterra.Spectator.distance' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/Spectator.lean:111:0: 'Graviterra.Spectator.cancel' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2494/2495] Replayed TetraStereo.Combinatorics.SignedFrames
+info: TetraStereo/Combinatorics/SignedFrames.lean:196:0: 'Graviterra.SignedFrames.sameBin' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/SignedFrames.lean:197:0: 'Graviterra.SignedFrames.oppositeCuts' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/SignedFrames.lean:198:0: 'Graviterra.SignedFrames.split' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/SignedFrames.lean:199:0: 'Graviterra.SignedFrames.calculations' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/SignedFrames.lean:200:0: 'Graviterra.SignedFrames.pairGap' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2495/2495] Built TetraStereo.Combinatorics.RationalFlags (4.1s)
+info: TetraStereo/Combinatorics/RationalFlags.lean:92:0: 'Graviterra.RationalFlags.size' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/RationalFlags.lean:93:0: 'Graviterra.RationalFlags.join' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/RationalFlags.lean:94:0: 'Graviterra.RationalFlags.meet' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/RationalFlags.lean:95:0: 'Graviterra.RationalFlags.cost_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/RationalFlags.lean:96:0: 'Graviterra.RationalFlags.transport' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (2495 jobs).
+bounded Lean build: completed [5/21] modules
+replaying TetraStereo.Combinatorics.RationalFlags
+MemoryPeak=560730112 SwapPeak=0
+replaying TetraStereo.Combinatorics.RationalFlags
+MemoryMax=4294967296 MemorySwapMax=0
+bounded Lean build: exact topological plan contains 21 modules
+bounded Lean build: dependency selection contains 7 modules
+bounded Lean build: [1/21] cached TetraStereo/Combinatorics/FanoGap.lean
+bounded Lean build: [2/21] cached TetraStereo/Combinatorics/Resolution.lean
+bounded Lean build: [3/21] cached TetraStereo/Combinatorics/Spectator.lean
+bounded Lean build: [4/21] cached TetraStereo/Combinatorics/SignedFrames.lean
+bounded Lean build: [5/21] cached TetraStereo/Combinatorics/RationalFlags.lean
+bounded Lean build: [6/21] cached TetraStereo/Combinatorics/SpectatorBins.lean
+bounded Lean build: [7/21] TetraStereo/Combinatorics/FrameGap.lean
+ℹ [2491/2498] Replayed TetraStereo.Combinatorics.FanoGap
+info: TetraStereo/Combinatorics/FanoGap.lean:143:0: 'Graviterra.GramVariation.variation' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FanoGap.lean:144:0: 'Graviterra.GramVariation.gram' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FanoGap.lean:145:0: 'Graviterra.GramVariation.factor' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FanoGap.lean:146:0: 'Graviterra.GramVariation.potential' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FanoGap.lean:278:0: 'Graviterra.VolumeBound.detBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FanoGap.lean:279:0: 'Graviterra.VolumeBound.factor' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FanoGap.lean:280:0: 'Graviterra.VolumeBound.lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FanoGap.lean:281:0: 'Graviterra.VolumeBound.weighted' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FanoGap.lean:439:0: 'Graviterra.CommonMetric.bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FanoGap.lean:440:0: 'Graviterra.CommonMetric.variation' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FanoGap.lean:441:0: 'Graviterra.CommonMetric.cont' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FanoGap.lean:442:0: 'Graviterra.CommonMetric.lowerBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FanoGap.lean:443:0: 'Graviterra.CommonMetric.totalDerivative' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FanoGap.lean:735:0: 'Graviterra.MomentBalance.balance' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FanoGap.lean:736:0: 'Graviterra.MomentBalance.logBalance' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FanoGap.lean:737:0: 'Graviterra.MomentBalance.matrixBalance' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FanoGap.lean:738:0: 'Graviterra.MomentBalance.curve' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FanoGap.lean:874:0: 'Graviterra.TraceCut.contractive' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FanoGap.lean:876:0: 'Graviterra.TraceCut.overlap' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FanoGap.lean:877:0: 'Graviterra.TraceCut.jumps_trace' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FanoGap.lean:878:0: 'Graviterra.TraceCut.symmetric' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FanoGap.lean:879:0: 'Graviterra.TraceCut.dominates' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FanoGap.lean:880:0: 'Graviterra.TraceCut.norm' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FanoGap.lean:976:0: 'Graviterra.TraceCut.meet_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FanoGap.lean:977:0: 'Graviterra.TraceCut.joint_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FanoGap.lean:978:0: 'Graviterra.TraceCut.joint_self' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FanoGap.lean:979:0: 'Graviterra.TraceCut.joint_contractive' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FanoGap.lean:1181:0: 'Graviterra.FanoGap.incDesign' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FanoGap.lean:1182:0: 'Graviterra.FanoGap.incidence' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FanoGap.lean:1183:0: 'Graviterra.FanoGap.line' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FanoGap.lean:1184:0: 'Graviterra.FanoGap.lines' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FanoGap.lean:1185:0: 'Graviterra.FanoGap.gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FanoGap.lean:1186:0: 'Graviterra.FanoGap.finiteObstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FanoGap.lean:1353:0: 'Graviterra.SignedRank.contract' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FanoGap.lean:1354:0: 'Graviterra.SignedRank.pointNorm' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FanoGap.lean:1355:0: 'Graviterra.SignedRank.pairNorm' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FanoGap.lean:1356:0: 'Graviterra.SignedRank.admissible' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FanoGap.lean:1357:0: 'Graviterra.SignedRank.alignBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FanoGap.lean:1358:0: 'Graviterra.SignedRank.costBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FanoGap.lean:1359:0: 'Graviterra.SignedRank.signedRankGap' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FanoGap.lean:1419:0: 'Graviterra.SignedRank.complementaryGap' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2492/2498] Replayed TetraStereo.Combinatorics.Resolution
+info: TetraStereo/Combinatorics/Resolution.lean:216:0: 'Graviterra.Resolution.qr' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/Resolution.lean:217:0: 'Graviterra.Resolution.complementary' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/Resolution.lean:218:0: 'Graviterra.Resolution.invariant' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/Resolution.lean:219:0: 'Graviterra.Resolution.resolve' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/Resolution.lean:220:0: 'Graviterra.Resolution.rawGap' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2493/2498] Replayed TetraStereo.Combinatorics.Spectator
+info: TetraStereo/Combinatorics/Spectator.lean:108:0: 'Graviterra.Spectator.meet' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/Spectator.lean:109:0: 'Graviterra.Spectator.pairing' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/Spectator.lean:110:0: 'Graviterra.Spectator.distance' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/Spectator.lean:111:0: 'Graviterra.Spectator.cancel' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2494/2498] Replayed TetraStereo.Combinatorics.SignedFrames
+info: TetraStereo/Combinatorics/SignedFrames.lean:196:0: 'Graviterra.SignedFrames.sameBin' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/SignedFrames.lean:197:0: 'Graviterra.SignedFrames.oppositeCuts' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/SignedFrames.lean:198:0: 'Graviterra.SignedFrames.split' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/SignedFrames.lean:199:0: 'Graviterra.SignedFrames.calculations' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/SignedFrames.lean:200:0: 'Graviterra.SignedFrames.pairGap' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2495/2498] Replayed TetraStereo.Combinatorics.RationalFlags
+info: TetraStereo/Combinatorics/RationalFlags.lean:92:0: 'Graviterra.RationalFlags.size' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/RationalFlags.lean:93:0: 'Graviterra.RationalFlags.join' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/RationalFlags.lean:94:0: 'Graviterra.RationalFlags.meet' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/RationalFlags.lean:95:0: 'Graviterra.RationalFlags.cost_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/RationalFlags.lean:96:0: 'Graviterra.RationalFlags.transport' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2497/2498] Replayed TetraStereo.Combinatorics.SpectatorBins
+info: TetraStereo/Combinatorics/SpectatorBins.lean:131:0: 'Graviterra.Spectator.adapted' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/SpectatorBins.lean:238:0: 'Graviterra.Spectator.withinBin' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/SpectatorBins.lean:239:0: 'Graviterra.Spectator.sample_shift' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/SpectatorBins.lean:306:0: 'Graviterra.Spectator.glue' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/SpectatorBins.lean:307:0: 'Graviterra.Spectator.makeBasis' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/SpectatorBins.lean:308:0: 'Graviterra.Spectator.display' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/SpectatorBins.lean:382:0: 'Graviterra.Spectator.common' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/SpectatorBins.lean:383:0: 'Graviterra.Spectator.cancelSeparate' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2498/2498] Built TetraStereo.Combinatorics.FrameGap (2.7s)
+info: TetraStereo/Combinatorics/FrameGap.lean:51:0: 'Graviterra.SignedFrames.frameMasks' depends on axioms: [propext]
+info: TetraStereo/Combinatorics/FrameGap.lean:52:0: 'Graviterra.SignedFrames.elementary_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FrameGap.lean:53:0: 'Graviterra.SignedFrames.elementaryGap' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (2498 jobs).
+bounded Lean build: completed [7/21] modules
+replaying TetraStereo.Combinatorics.FrameGap
+MemoryPeak=560574464 SwapPeak=0
+replaying TetraStereo.Combinatorics.FrameGap
+MemoryMax=4294967296 MemorySwapMax=0
+bounded Lean build: exact topological plan contains 21 modules
+bounded Lean build: dependency selection contains 8 modules
+bounded Lean build: [1/21] cached TetraStereo/Combinatorics/FanoGap.lean
+bounded Lean build: [2/21] cached TetraStereo/Combinatorics/Resolution.lean
+bounded Lean build: [3/21] cached TetraStereo/Combinatorics/Spectator.lean
+bounded Lean build: [4/21] cached TetraStereo/Combinatorics/SignedFrames.lean
+bounded Lean build: [5/21] cached TetraStereo/Combinatorics/RationalFlags.lean
+bounded Lean build: [6/21] cached TetraStereo/Combinatorics/SpectatorBins.lean
+bounded Lean build: [7/21] cached TetraStereo/Combinatorics/FrameGap.lean
+bounded Lean build: [8/21] TetraStereo/Combinatorics/ExactFrames.lean
+ℹ [2491/2499] Replayed TetraStereo.Combinatorics.FanoGap
+info: TetraStereo/Combinatorics/FanoGap.lean:143:0: 'Graviterra.GramVariation.variation' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FanoGap.lean:144:0: 'Graviterra.GramVariation.gram' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FanoGap.lean:145:0: 'Graviterra.GramVariation.factor' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FanoGap.lean:146:0: 'Graviterra.GramVariation.potential' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FanoGap.lean:278:0: 'Graviterra.VolumeBound.detBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FanoGap.lean:279:0: 'Graviterra.VolumeBound.factor' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FanoGap.lean:280:0: 'Graviterra.VolumeBound.lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FanoGap.lean:281:0: 'Graviterra.VolumeBound.weighted' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FanoGap.lean:439:0: 'Graviterra.CommonMetric.bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FanoGap.lean:440:0: 'Graviterra.CommonMetric.variation' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FanoGap.lean:441:0: 'Graviterra.CommonMetric.cont' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FanoGap.lean:442:0: 'Graviterra.CommonMetric.lowerBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FanoGap.lean:443:0: 'Graviterra.CommonMetric.totalDerivative' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FanoGap.lean:735:0: 'Graviterra.MomentBalance.balance' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FanoGap.lean:736:0: 'Graviterra.MomentBalance.logBalance' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FanoGap.lean:737:0: 'Graviterra.MomentBalance.matrixBalance' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FanoGap.lean:738:0: 'Graviterra.MomentBalance.curve' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FanoGap.lean:874:0: 'Graviterra.TraceCut.contractive' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FanoGap.lean:876:0: 'Graviterra.TraceCut.overlap' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FanoGap.lean:877:0: 'Graviterra.TraceCut.jumps_trace' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FanoGap.lean:878:0: 'Graviterra.TraceCut.symmetric' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FanoGap.lean:879:0: 'Graviterra.TraceCut.dominates' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FanoGap.lean:880:0: 'Graviterra.TraceCut.norm' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FanoGap.lean:976:0: 'Graviterra.TraceCut.meet_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FanoGap.lean:977:0: 'Graviterra.TraceCut.joint_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FanoGap.lean:978:0: 'Graviterra.TraceCut.joint_self' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FanoGap.lean:979:0: 'Graviterra.TraceCut.joint_contractive' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FanoGap.lean:1181:0: 'Graviterra.FanoGap.incDesign' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FanoGap.lean:1182:0: 'Graviterra.FanoGap.incidence' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FanoGap.lean:1183:0: 'Graviterra.FanoGap.line' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FanoGap.lean:1184:0: 'Graviterra.FanoGap.lines' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FanoGap.lean:1185:0: 'Graviterra.FanoGap.gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FanoGap.lean:1186:0: 'Graviterra.FanoGap.finiteObstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FanoGap.lean:1353:0: 'Graviterra.SignedRank.contract' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FanoGap.lean:1354:0: 'Graviterra.SignedRank.pointNorm' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FanoGap.lean:1355:0: 'Graviterra.SignedRank.pairNorm' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FanoGap.lean:1356:0: 'Graviterra.SignedRank.admissible' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FanoGap.lean:1357:0: 'Graviterra.SignedRank.alignBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FanoGap.lean:1358:0: 'Graviterra.SignedRank.costBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FanoGap.lean:1359:0: 'Graviterra.SignedRank.signedRankGap' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FanoGap.lean:1419:0: 'Graviterra.SignedRank.complementaryGap' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2492/2499] Replayed TetraStereo.Combinatorics.Resolution
+info: TetraStereo/Combinatorics/Resolution.lean:216:0: 'Graviterra.Resolution.qr' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/Resolution.lean:217:0: 'Graviterra.Resolution.complementary' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/Resolution.lean:218:0: 'Graviterra.Resolution.invariant' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/Resolution.lean:219:0: 'Graviterra.Resolution.resolve' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/Resolution.lean:220:0: 'Graviterra.Resolution.rawGap' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2493/2499] Replayed TetraStereo.Combinatorics.Spectator
+info: TetraStereo/Combinatorics/Spectator.lean:108:0: 'Graviterra.Spectator.meet' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/Spectator.lean:109:0: 'Graviterra.Spectator.pairing' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/Spectator.lean:110:0: 'Graviterra.Spectator.distance' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/Spectator.lean:111:0: 'Graviterra.Spectator.cancel' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2494/2499] Replayed TetraStereo.Combinatorics.SignedFrames
+info: TetraStereo/Combinatorics/SignedFrames.lean:196:0: 'Graviterra.SignedFrames.sameBin' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/SignedFrames.lean:197:0: 'Graviterra.SignedFrames.oppositeCuts' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/SignedFrames.lean:198:0: 'Graviterra.SignedFrames.split' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/SignedFrames.lean:199:0: 'Graviterra.SignedFrames.calculations' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/SignedFrames.lean:200:0: 'Graviterra.SignedFrames.pairGap' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2495/2499] Replayed TetraStereo.Combinatorics.RationalFlags
+info: TetraStereo/Combinatorics/RationalFlags.lean:92:0: 'Graviterra.RationalFlags.size' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/RationalFlags.lean:93:0: 'Graviterra.RationalFlags.join' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/RationalFlags.lean:94:0: 'Graviterra.RationalFlags.meet' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/RationalFlags.lean:95:0: 'Graviterra.RationalFlags.cost_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/RationalFlags.lean:96:0: 'Graviterra.RationalFlags.transport' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2497/2499] Replayed TetraStereo.Combinatorics.SpectatorBins
+info: TetraStereo/Combinatorics/SpectatorBins.lean:131:0: 'Graviterra.Spectator.adapted' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/SpectatorBins.lean:238:0: 'Graviterra.Spectator.withinBin' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/SpectatorBins.lean:239:0: 'Graviterra.Spectator.sample_shift' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/SpectatorBins.lean:306:0: 'Graviterra.Spectator.glue' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/SpectatorBins.lean:307:0: 'Graviterra.Spectator.makeBasis' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/SpectatorBins.lean:308:0: 'Graviterra.Spectator.display' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/SpectatorBins.lean:382:0: 'Graviterra.Spectator.common' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/SpectatorBins.lean:383:0: 'Graviterra.Spectator.cancelSeparate' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2498/2499] Replayed TetraStereo.Combinatorics.FrameGap
+info: TetraStereo/Combinatorics/FrameGap.lean:51:0: 'Graviterra.SignedFrames.frameMasks' depends on axioms: [propext]
+info: TetraStereo/Combinatorics/FrameGap.lean:52:0: 'Graviterra.SignedFrames.elementary_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FrameGap.lean:53:0: 'Graviterra.SignedFrames.elementaryGap' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2499/2499] Built TetraStereo.Combinatorics.ExactFrames (4.3s)
+info: TetraStereo/Combinatorics/ExactFrames.lean:131:0: 'Graviterra.RationalFlags.dualMasks' depends on axioms: [propext]
+info: TetraStereo/Combinatorics/ExactFrames.lean:132:0: 'Graviterra.RationalFlags.orthogonal' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/ExactFrames.lean:133:0: 'Graviterra.RationalFlags.mean_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/ExactFrames.lean:134:0: 'Graviterra.RationalFlags.mean_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/ExactFrames.lean:135:0: 'Graviterra.RationalFlags.rationalGap' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (2499 jobs).
+bounded Lean build: completed [8/21] modules
+replaying TetraStereo.Combinatorics.ExactFrames
+MemoryPeak=582864896 SwapPeak=0
+replaying TetraStereo.Combinatorics.ExactFrames
+MemoryMax=4294967296 MemorySwapMax=0
+bounded Lean build: exact topological plan contains 21 modules
+bounded Lean build: dependency selection contains 4 modules
+bounded Lean build: [1/21] cached TetraStereo/Combinatorics/FanoGap.lean
+bounded Lean build: [2/21] cached TetraStereo/Combinatorics/Resolution.lean
+bounded Lean build: [3/21] cached TetraStereo/Combinatorics/Spectator.lean
+bounded Lean build: [4/21] TetraStereo/Combinatorics/Minor.lean
+ℹ [2491/2495] Replayed TetraStereo.Combinatorics.FanoGap
+info: TetraStereo/Combinatorics/FanoGap.lean:143:0: 'Graviterra.GramVariation.variation' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FanoGap.lean:144:0: 'Graviterra.GramVariation.gram' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FanoGap.lean:145:0: 'Graviterra.GramVariation.factor' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FanoGap.lean:146:0: 'Graviterra.GramVariation.potential' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FanoGap.lean:278:0: 'Graviterra.VolumeBound.detBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FanoGap.lean:279:0: 'Graviterra.VolumeBound.factor' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FanoGap.lean:280:0: 'Graviterra.VolumeBound.lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FanoGap.lean:281:0: 'Graviterra.VolumeBound.weighted' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FanoGap.lean:439:0: 'Graviterra.CommonMetric.bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FanoGap.lean:440:0: 'Graviterra.CommonMetric.variation' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FanoGap.lean:441:0: 'Graviterra.CommonMetric.cont' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FanoGap.lean:442:0: 'Graviterra.CommonMetric.lowerBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FanoGap.lean:443:0: 'Graviterra.CommonMetric.totalDerivative' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FanoGap.lean:735:0: 'Graviterra.MomentBalance.balance' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FanoGap.lean:736:0: 'Graviterra.MomentBalance.logBalance' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FanoGap.lean:737:0: 'Graviterra.MomentBalance.matrixBalance' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FanoGap.lean:738:0: 'Graviterra.MomentBalance.curve' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FanoGap.lean:874:0: 'Graviterra.TraceCut.contractive' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FanoGap.lean:876:0: 'Graviterra.TraceCut.overlap' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FanoGap.lean:877:0: 'Graviterra.TraceCut.jumps_trace' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FanoGap.lean:878:0: 'Graviterra.TraceCut.symmetric' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FanoGap.lean:879:0: 'Graviterra.TraceCut.dominates' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FanoGap.lean:880:0: 'Graviterra.TraceCut.norm' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FanoGap.lean:976:0: 'Graviterra.TraceCut.meet_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FanoGap.lean:977:0: 'Graviterra.TraceCut.joint_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FanoGap.lean:978:0: 'Graviterra.TraceCut.joint_self' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FanoGap.lean:979:0: 'Graviterra.TraceCut.joint_contractive' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FanoGap.lean:1181:0: 'Graviterra.FanoGap.incDesign' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FanoGap.lean:1182:0: 'Graviterra.FanoGap.incidence' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FanoGap.lean:1183:0: 'Graviterra.FanoGap.line' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FanoGap.lean:1184:0: 'Graviterra.FanoGap.lines' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FanoGap.lean:1185:0: 'Graviterra.FanoGap.gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FanoGap.lean:1186:0: 'Graviterra.FanoGap.finiteObstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FanoGap.lean:1353:0: 'Graviterra.SignedRank.contract' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FanoGap.lean:1354:0: 'Graviterra.SignedRank.pointNorm' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FanoGap.lean:1355:0: 'Graviterra.SignedRank.pairNorm' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FanoGap.lean:1356:0: 'Graviterra.SignedRank.admissible' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FanoGap.lean:1357:0: 'Graviterra.SignedRank.alignBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FanoGap.lean:1358:0: 'Graviterra.SignedRank.costBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FanoGap.lean:1359:0: 'Graviterra.SignedRank.signedRankGap' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FanoGap.lean:1419:0: 'Graviterra.SignedRank.complementaryGap' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2492/2495] Replayed TetraStereo.Combinatorics.Resolution
+info: TetraStereo/Combinatorics/Resolution.lean:216:0: 'Graviterra.Resolution.qr' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/Resolution.lean:217:0: 'Graviterra.Resolution.complementary' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/Resolution.lean:218:0: 'Graviterra.Resolution.invariant' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/Resolution.lean:219:0: 'Graviterra.Resolution.resolve' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/Resolution.lean:220:0: 'Graviterra.Resolution.rawGap' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2493/2495] Replayed TetraStereo.Combinatorics.Spectator
+info: TetraStereo/Combinatorics/Spectator.lean:108:0: 'Graviterra.Spectator.meet' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/Spectator.lean:109:0: 'Graviterra.Spectator.pairing' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/Spectator.lean:110:0: 'Graviterra.Spectator.distance' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/Spectator.lean:111:0: 'Graviterra.Spectator.cancel' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2495/2495] Built TetraStereo.Combinatorics.Minor (5.5s)
+info: TetraStereo/Combinatorics/Minor.lean:96:0: 'Graviterra.Minor.restrict' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/Minor.lean:97:0: 'Graviterra.Minor.control' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/Minor.lean:98:0: 'Graviterra.Minor.triangular' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/Minor.lean:99:0: 'Graviterra.Minor.exactTotal' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/Minor.lean:163:0: 'Graviterra.Minor.columns' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/Minor.lean:164:0: 'Graviterra.Minor.bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/Minor.lean:165:0: 'Graviterra.Minor.weights' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (2495 jobs).
+bounded Lean build: completed [4/21] modules
+replaying TetraStereo.Combinatorics.Minor
+MemoryPeak=576610304 SwapPeak=0
+replaying TetraStereo.Combinatorics.Minor
+MemoryMax=4294967296 MemorySwapMax=0
+bounded Lean build: exact topological plan contains 21 modules
+bounded Lean build: dependency selection contains 2 modules
+bounded Lean build: [1/21] cached TetraStereo/Combinatorics/FanoGap.lean
+bounded Lean build: [2/21] TetraStereo/Combinatorics/TiltGap.lean
+ℹ [2491/2492] Replayed TetraStereo.Combinatorics.FanoGap
+info: TetraStereo/Combinatorics/FanoGap.lean:143:0: 'Graviterra.GramVariation.variation' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FanoGap.lean:144:0: 'Graviterra.GramVariation.gram' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FanoGap.lean:145:0: 'Graviterra.GramVariation.factor' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FanoGap.lean:146:0: 'Graviterra.GramVariation.potential' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FanoGap.lean:278:0: 'Graviterra.VolumeBound.detBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FanoGap.lean:279:0: 'Graviterra.VolumeBound.factor' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FanoGap.lean:280:0: 'Graviterra.VolumeBound.lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FanoGap.lean:281:0: 'Graviterra.VolumeBound.weighted' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FanoGap.lean:439:0: 'Graviterra.CommonMetric.bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FanoGap.lean:440:0: 'Graviterra.CommonMetric.variation' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FanoGap.lean:441:0: 'Graviterra.CommonMetric.cont' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FanoGap.lean:442:0: 'Graviterra.CommonMetric.lowerBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FanoGap.lean:443:0: 'Graviterra.CommonMetric.totalDerivative' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FanoGap.lean:735:0: 'Graviterra.MomentBalance.balance' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FanoGap.lean:736:0: 'Graviterra.MomentBalance.logBalance' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FanoGap.lean:737:0: 'Graviterra.MomentBalance.matrixBalance' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FanoGap.lean:738:0: 'Graviterra.MomentBalance.curve' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FanoGap.lean:874:0: 'Graviterra.TraceCut.contractive' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FanoGap.lean:876:0: 'Graviterra.TraceCut.overlap' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FanoGap.lean:877:0: 'Graviterra.TraceCut.jumps_trace' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FanoGap.lean:878:0: 'Graviterra.TraceCut.symmetric' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FanoGap.lean:879:0: 'Graviterra.TraceCut.dominates' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FanoGap.lean:880:0: 'Graviterra.TraceCut.norm' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FanoGap.lean:976:0: 'Graviterra.TraceCut.meet_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FanoGap.lean:977:0: 'Graviterra.TraceCut.joint_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FanoGap.lean:978:0: 'Graviterra.TraceCut.joint_self' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FanoGap.lean:979:0: 'Graviterra.TraceCut.joint_contractive' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FanoGap.lean:1181:0: 'Graviterra.FanoGap.incDesign' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FanoGap.lean:1182:0: 'Graviterra.FanoGap.incidence' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FanoGap.lean:1183:0: 'Graviterra.FanoGap.line' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FanoGap.lean:1184:0: 'Graviterra.FanoGap.lines' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FanoGap.lean:1185:0: 'Graviterra.FanoGap.gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FanoGap.lean:1186:0: 'Graviterra.FanoGap.finiteObstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FanoGap.lean:1353:0: 'Graviterra.SignedRank.contract' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FanoGap.lean:1354:0: 'Graviterra.SignedRank.pointNorm' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FanoGap.lean:1355:0: 'Graviterra.SignedRank.pairNorm' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FanoGap.lean:1356:0: 'Graviterra.SignedRank.admissible' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FanoGap.lean:1357:0: 'Graviterra.SignedRank.alignBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FanoGap.lean:1358:0: 'Graviterra.SignedRank.costBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FanoGap.lean:1359:0: 'Graviterra.SignedRank.signedRankGap' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FanoGap.lean:1419:0: 'Graviterra.SignedRank.complementaryGap' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2492/2492] Built TetraStereo.Combinatorics.TiltGap (4.9s)
+info: TetraStereo/Combinatorics/TiltGap.lean:142:0: 'Graviterra.TiltGap.gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/TiltGap.lean:143:0: 'Graviterra.TiltGap.finiteObstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/TiltGap.lean:185:0: 'Graviterra.TiltGap.matrixGap' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (2492 jobs).
+bounded Lean build: completed [2/21] modules
+replaying TetraStereo.Combinatorics.TiltGap
+MemoryPeak=676741120 SwapPeak=0
+replaying TetraStereo.Combinatorics.TiltGap
+MemoryMax=4294967296 MemorySwapMax=0
+bounded Lean build: exact topological plan contains 21 modules
+bounded Lean build: dependency selection contains 4 modules
+bounded Lean build: [1/21] cached TetraStereo/Combinatorics/FanoGap.lean
+bounded Lean build: [2/21] cached TetraStereo/Combinatorics/Resolution.lean
+bounded Lean build: [3/21] cached TetraStereo/Combinatorics/TiltGap.lean
+bounded Lean build: [4/21] TetraStereo/Combinatorics/TiltVariation.lean
+ℹ [2491/2494] Replayed TetraStereo.Combinatorics.FanoGap
+info: TetraStereo/Combinatorics/FanoGap.lean:143:0: 'Graviterra.GramVariation.variation' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FanoGap.lean:144:0: 'Graviterra.GramVariation.gram' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FanoGap.lean:145:0: 'Graviterra.GramVariation.factor' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FanoGap.lean:146:0: 'Graviterra.GramVariation.potential' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FanoGap.lean:278:0: 'Graviterra.VolumeBound.detBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FanoGap.lean:279:0: 'Graviterra.VolumeBound.factor' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FanoGap.lean:280:0: 'Graviterra.VolumeBound.lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FanoGap.lean:281:0: 'Graviterra.VolumeBound.weighted' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FanoGap.lean:439:0: 'Graviterra.CommonMetric.bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FanoGap.lean:440:0: 'Graviterra.CommonMetric.variation' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FanoGap.lean:441:0: 'Graviterra.CommonMetric.cont' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FanoGap.lean:442:0: 'Graviterra.CommonMetric.lowerBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FanoGap.lean:443:0: 'Graviterra.CommonMetric.totalDerivative' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FanoGap.lean:735:0: 'Graviterra.MomentBalance.balance' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FanoGap.lean:736:0: 'Graviterra.MomentBalance.logBalance' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FanoGap.lean:737:0: 'Graviterra.MomentBalance.matrixBalance' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FanoGap.lean:738:0: 'Graviterra.MomentBalance.curve' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FanoGap.lean:874:0: 'Graviterra.TraceCut.contractive' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FanoGap.lean:876:0: 'Graviterra.TraceCut.overlap' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FanoGap.lean:877:0: 'Graviterra.TraceCut.jumps_trace' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FanoGap.lean:878:0: 'Graviterra.TraceCut.symmetric' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FanoGap.lean:879:0: 'Graviterra.TraceCut.dominates' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FanoGap.lean:880:0: 'Graviterra.TraceCut.norm' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FanoGap.lean:976:0: 'Graviterra.TraceCut.meet_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FanoGap.lean:977:0: 'Graviterra.TraceCut.joint_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FanoGap.lean:978:0: 'Graviterra.TraceCut.joint_self' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FanoGap.lean:979:0: 'Graviterra.TraceCut.joint_contractive' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FanoGap.lean:1181:0: 'Graviterra.FanoGap.incDesign' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FanoGap.lean:1182:0: 'Graviterra.FanoGap.incidence' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FanoGap.lean:1183:0: 'Graviterra.FanoGap.line' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FanoGap.lean:1184:0: 'Graviterra.FanoGap.lines' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FanoGap.lean:1185:0: 'Graviterra.FanoGap.gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FanoGap.lean:1186:0: 'Graviterra.FanoGap.finiteObstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FanoGap.lean:1353:0: 'Graviterra.SignedRank.contract' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FanoGap.lean:1354:0: 'Graviterra.SignedRank.pointNorm' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FanoGap.lean:1355:0: 'Graviterra.SignedRank.pairNorm' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FanoGap.lean:1356:0: 'Graviterra.SignedRank.admissible' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FanoGap.lean:1357:0: 'Graviterra.SignedRank.alignBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FanoGap.lean:1358:0: 'Graviterra.SignedRank.costBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FanoGap.lean:1359:0: 'Graviterra.SignedRank.signedRankGap' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FanoGap.lean:1419:0: 'Graviterra.SignedRank.complementaryGap' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2492/2494] Replayed TetraStereo.Combinatorics.TiltGap
+info: TetraStereo/Combinatorics/TiltGap.lean:142:0: 'Graviterra.TiltGap.gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/TiltGap.lean:143:0: 'Graviterra.TiltGap.finiteObstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/TiltGap.lean:185:0: 'Graviterra.TiltGap.matrixGap' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2493/2494] Replayed TetraStereo.Combinatorics.Resolution
+info: TetraStereo/Combinatorics/Resolution.lean:216:0: 'Graviterra.Resolution.qr' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/Resolution.lean:217:0: 'Graviterra.Resolution.complementary' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/Resolution.lean:218:0: 'Graviterra.Resolution.invariant' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/Resolution.lean:219:0: 'Graviterra.Resolution.resolve' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/Resolution.lean:220:0: 'Graviterra.Resolution.rawGap' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2494/2494] Built TetraStereo.Combinatorics.TiltVariation (4.4s)
+info: TetraStereo/Combinatorics/TiltVariation.lean:151:0: 'Graviterra.TiltVariation.contTotal' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/TiltVariation.lean:152:0: 'Graviterra.TiltVariation.diffTotal' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/TiltVariation.lean:153:0: 'Graviterra.TiltVariation.rawGap' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (2494 jobs).
+bounded Lean build: completed [4/21] modules
+replaying TetraStereo.Combinatorics.TiltVariation
+MemoryPeak=564813824 SwapPeak=0
+replaying TetraStereo.Combinatorics.TiltVariation
+MemoryMax=4294967296 MemorySwapMax=0
+bounded Lean build: exact topological plan contains 21 modules
+bounded Lean build: dependency selection contains 12 modules
+bounded Lean build: [1/21] cached TetraStereo/Combinatorics/FanoGap.lean
+bounded Lean build: [2/21] cached TetraStereo/Combinatorics/Resolution.lean
+bounded Lean build: [3/21] cached TetraStereo/Combinatorics/Spectator.lean
+bounded Lean build: [4/21] cached TetraStereo/Combinatorics/SignedFrames.lean
+bounded Lean build: [5/21] cached TetraStereo/Combinatorics/RationalFlags.lean
+bounded Lean build: [6/21] cached TetraStereo/Combinatorics/SpectatorBins.lean
+bounded Lean build: [7/21] cached TetraStereo/Combinatorics/FrameGap.lean
+bounded Lean build: [8/21] cached TetraStereo/Combinatorics/ExactFrames.lean
+bounded Lean build: [9/21] cached TetraStereo/Combinatorics/Minor.lean
+bounded Lean build: [10/21] cached TetraStereo/Combinatorics/TiltGap.lean
+bounded Lean build: [11/21] cached TetraStereo/Combinatorics/TiltVariation.lean
+bounded Lean build: [12/21] TetraStereo/Combinatorics/TiltBound.lean
+ℹ [2491/2504] Replayed TetraStereo.Combinatorics.FanoGap
+info: TetraStereo/Combinatorics/FanoGap.lean:143:0: 'Graviterra.GramVariation.variation' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FanoGap.lean:144:0: 'Graviterra.GramVariation.gram' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FanoGap.lean:145:0: 'Graviterra.GramVariation.factor' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FanoGap.lean:146:0: 'Graviterra.GramVariation.potential' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FanoGap.lean:278:0: 'Graviterra.VolumeBound.detBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FanoGap.lean:279:0: 'Graviterra.VolumeBound.factor' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FanoGap.lean:280:0: 'Graviterra.VolumeBound.lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FanoGap.lean:281:0: 'Graviterra.VolumeBound.weighted' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FanoGap.lean:439:0: 'Graviterra.CommonMetric.bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FanoGap.lean:440:0: 'Graviterra.CommonMetric.variation' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FanoGap.lean:441:0: 'Graviterra.CommonMetric.cont' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FanoGap.lean:442:0: 'Graviterra.CommonMetric.lowerBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FanoGap.lean:443:0: 'Graviterra.CommonMetric.totalDerivative' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FanoGap.lean:735:0: 'Graviterra.MomentBalance.balance' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FanoGap.lean:736:0: 'Graviterra.MomentBalance.logBalance' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FanoGap.lean:737:0: 'Graviterra.MomentBalance.matrixBalance' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FanoGap.lean:738:0: 'Graviterra.MomentBalance.curve' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FanoGap.lean:874:0: 'Graviterra.TraceCut.contractive' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FanoGap.lean:876:0: 'Graviterra.TraceCut.overlap' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FanoGap.lean:877:0: 'Graviterra.TraceCut.jumps_trace' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FanoGap.lean:878:0: 'Graviterra.TraceCut.symmetric' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FanoGap.lean:879:0: 'Graviterra.TraceCut.dominates' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FanoGap.lean:880:0: 'Graviterra.TraceCut.norm' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FanoGap.lean:976:0: 'Graviterra.TraceCut.meet_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FanoGap.lean:977:0: 'Graviterra.TraceCut.joint_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FanoGap.lean:978:0: 'Graviterra.TraceCut.joint_self' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FanoGap.lean:979:0: 'Graviterra.TraceCut.joint_contractive' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FanoGap.lean:1181:0: 'Graviterra.FanoGap.incDesign' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FanoGap.lean:1182:0: 'Graviterra.FanoGap.incidence' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FanoGap.lean:1183:0: 'Graviterra.FanoGap.line' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FanoGap.lean:1184:0: 'Graviterra.FanoGap.lines' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FanoGap.lean:1185:0: 'Graviterra.FanoGap.gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FanoGap.lean:1186:0: 'Graviterra.FanoGap.finiteObstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FanoGap.lean:1353:0: 'Graviterra.SignedRank.contract' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FanoGap.lean:1354:0: 'Graviterra.SignedRank.pointNorm' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FanoGap.lean:1355:0: 'Graviterra.SignedRank.pairNorm' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FanoGap.lean:1356:0: 'Graviterra.SignedRank.admissible' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FanoGap.lean:1357:0: 'Graviterra.SignedRank.alignBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FanoGap.lean:1358:0: 'Graviterra.SignedRank.costBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FanoGap.lean:1359:0: 'Graviterra.SignedRank.signedRankGap' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FanoGap.lean:1419:0: 'Graviterra.SignedRank.complementaryGap' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2492/2504] Replayed TetraStereo.Combinatorics.Resolution
+info: TetraStereo/Combinatorics/Resolution.lean:216:0: 'Graviterra.Resolution.qr' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/Resolution.lean:217:0: 'Graviterra.Resolution.complementary' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/Resolution.lean:218:0: 'Graviterra.Resolution.invariant' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/Resolution.lean:219:0: 'Graviterra.Resolution.resolve' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/Resolution.lean:220:0: 'Graviterra.Resolution.rawGap' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2493/2504] Replayed TetraStereo.Combinatorics.Spectator
+info: TetraStereo/Combinatorics/Spectator.lean:108:0: 'Graviterra.Spectator.meet' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/Spectator.lean:109:0: 'Graviterra.Spectator.pairing' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/Spectator.lean:110:0: 'Graviterra.Spectator.distance' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/Spectator.lean:111:0: 'Graviterra.Spectator.cancel' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2494/2504] Replayed TetraStereo.Combinatorics.SignedFrames
+info: TetraStereo/Combinatorics/SignedFrames.lean:196:0: 'Graviterra.SignedFrames.sameBin' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/SignedFrames.lean:197:0: 'Graviterra.SignedFrames.oppositeCuts' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/SignedFrames.lean:198:0: 'Graviterra.SignedFrames.split' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/SignedFrames.lean:199:0: 'Graviterra.SignedFrames.calculations' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/SignedFrames.lean:200:0: 'Graviterra.SignedFrames.pairGap' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2495/2504] Replayed TetraStereo.Combinatorics.RationalFlags
+info: TetraStereo/Combinatorics/RationalFlags.lean:92:0: 'Graviterra.RationalFlags.size' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/RationalFlags.lean:93:0: 'Graviterra.RationalFlags.join' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/RationalFlags.lean:94:0: 'Graviterra.RationalFlags.meet' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/RationalFlags.lean:95:0: 'Graviterra.RationalFlags.cost_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/RationalFlags.lean:96:0: 'Graviterra.RationalFlags.transport' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2497/2504] Replayed TetraStereo.Combinatorics.SpectatorBins
+info: TetraStereo/Combinatorics/SpectatorBins.lean:131:0: 'Graviterra.Spectator.adapted' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/SpectatorBins.lean:238:0: 'Graviterra.Spectator.withinBin' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/SpectatorBins.lean:239:0: 'Graviterra.Spectator.sample_shift' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/SpectatorBins.lean:306:0: 'Graviterra.Spectator.glue' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/SpectatorBins.lean:307:0: 'Graviterra.Spectator.makeBasis' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/SpectatorBins.lean:308:0: 'Graviterra.Spectator.display' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/SpectatorBins.lean:382:0: 'Graviterra.Spectator.common' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/SpectatorBins.lean:383:0: 'Graviterra.Spectator.cancelSeparate' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2498/2504] Replayed TetraStereo.Combinatorics.FrameGap
+info: TetraStereo/Combinatorics/FrameGap.lean:51:0: 'Graviterra.SignedFrames.frameMasks' depends on axioms: [propext]
+info: TetraStereo/Combinatorics/FrameGap.lean:52:0: 'Graviterra.SignedFrames.elementary_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FrameGap.lean:53:0: 'Graviterra.SignedFrames.elementaryGap' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2499/2504] Replayed TetraStereo.Combinatorics.ExactFrames
+info: TetraStereo/Combinatorics/ExactFrames.lean:131:0: 'Graviterra.RationalFlags.dualMasks' depends on axioms: [propext]
+info: TetraStereo/Combinatorics/ExactFrames.lean:132:0: 'Graviterra.RationalFlags.orthogonal' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/ExactFrames.lean:133:0: 'Graviterra.RationalFlags.mean_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/ExactFrames.lean:134:0: 'Graviterra.RationalFlags.mean_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/ExactFrames.lean:135:0: 'Graviterra.RationalFlags.rationalGap' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2500/2504] Replayed TetraStereo.Combinatorics.TiltGap
+info: TetraStereo/Combinatorics/TiltGap.lean:142:0: 'Graviterra.TiltGap.gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/TiltGap.lean:143:0: 'Graviterra.TiltGap.finiteObstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/TiltGap.lean:185:0: 'Graviterra.TiltGap.matrixGap' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2501/2504] Replayed TetraStereo.Combinatorics.TiltVariation
+info: TetraStereo/Combinatorics/TiltVariation.lean:151:0: 'Graviterra.TiltVariation.contTotal' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/TiltVariation.lean:152:0: 'Graviterra.TiltVariation.diffTotal' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/TiltVariation.lean:153:0: 'Graviterra.TiltVariation.rawGap' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2503/2504] Replayed TetraStereo.Combinatorics.Minor
+info: TetraStereo/Combinatorics/Minor.lean:96:0: 'Graviterra.Minor.restrict' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/Minor.lean:97:0: 'Graviterra.Minor.control' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/Minor.lean:98:0: 'Graviterra.Minor.triangular' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/Minor.lean:99:0: 'Graviterra.Minor.exactTotal' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/Minor.lean:163:0: 'Graviterra.Minor.columns' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/Minor.lean:164:0: 'Graviterra.Minor.bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/Minor.lean:165:0: 'Graviterra.Minor.weights' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2504/2504] Built TetraStereo.Combinatorics.TiltBound (5.8s)
+info: TetraStereo/Combinatorics/TiltBound.lean:129:0: 'Graviterra.TiltBound.weighted' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/TiltBound.lean:130:0: 'Graviterra.TiltBound.three' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/TiltBound.lean:131:0: 'Graviterra.TiltBound.aggregate' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/TiltBound.lean:132:0: 'Graviterra.TiltBound.uniform' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/TiltBound.lean:133:0: 'Graviterra.TiltBound.defect' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (2504 jobs).
+bounded Lean build: completed [12/21] modules
+replaying TetraStereo.Combinatorics.TiltBound
+MemoryPeak=562515968 SwapPeak=0
+replaying TetraStereo.Combinatorics.TiltBound
+MemoryMax=4294967296 MemorySwapMax=0
+bounded Lean build: exact topological plan contains 21 modules
+bounded Lean build: dependency selection contains 1 modules
+bounded Lean build: [1/21] TetraStereo/Combinatorics/PolarSquare.lean
+ℹ [1527/1527] Built TetraStereo.Combinatorics.PolarSquare (3.4s)
+info: TetraStereo/Combinatorics/PolarSquare.lean:132:0: 'Graviterra.PolarSquare.polarSquare' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/PolarSquare.lean:369:0: 'Graviterra.PolarSquare.Cuts.half' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/PolarSquare.lean:448:0: 'Graviterra.PolarSquare.Cuts.two' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (1527 jobs).
+bounded Lean build: completed [1/21] modules
+replaying TetraStereo.Combinatorics.PolarSquare
+MemoryPeak=498843648 SwapPeak=0
+replaying TetraStereo.Combinatorics.PolarSquare
+MemoryMax=4294967296 MemorySwapMax=0
+bounded Lean build: exact topological plan contains 21 modules
+bounded Lean build: dependency selection contains 2 modules
+bounded Lean build: [1/21] cached TetraStereo/Combinatorics/PolarSquare.lean
+bounded Lean build: [2/21] TetraStereo/Combinatorics/PolarFrames.lean
+ℹ [1527/1528] Replayed TetraStereo.Combinatorics.PolarSquare
+info: TetraStereo/Combinatorics/PolarSquare.lean:132:0: 'Graviterra.PolarSquare.polarSquare' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/PolarSquare.lean:369:0: 'Graviterra.PolarSquare.Cuts.half' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/PolarSquare.lean:448:0: 'Graviterra.PolarSquare.Cuts.two' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [1528/1528] Built TetraStereo.Combinatorics.PolarFrames (1.9s)
+info: TetraStereo/Combinatorics/PolarFrames.lean:197:0: 'Graviterra.PolarSquare.Binary.Data.frameSum' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (1528 jobs).
+bounded Lean build: completed [2/21] modules
+replaying TetraStereo.Combinatorics.PolarFrames
+MemoryPeak=460464128 SwapPeak=0
+replaying TetraStereo.Combinatorics.PolarFrames
+MemoryMax=4294967296 MemorySwapMax=0
+bounded Lean build: exact topological plan contains 21 modules
+bounded Lean build: dependency selection contains 1 modules
+bounded Lean build: [1/21] TetraStereo/Combinatorics/PolarMean.lean
+ℹ [994/994] Built TetraStereo.Combinatorics.PolarMean (2.4s)
+info: TetraStereo/Combinatorics/PolarMean.lean:108:0: 'Graviterra.PolarMean.matching' depends on axioms: [propext]
+info: TetraStereo/Combinatorics/PolarMean.lean:109:0: 'Graviterra.PolarMean.twice' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/PolarMean.lean:110:0: 'Graviterra.PolarMean.half' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/PolarMean.lean:111:0: 'Graviterra.PolarMean.blocks' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/PolarMean.lean:133:0: 'Graviterra.PolarMean.six' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/PolarMean.lean:157:0: 'Graviterra.PolarMean.rigid' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/PolarMean.lean:203:0: 'Graviterra.PolarMean.orthogonal' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/PolarMean.lean:204:0: 'Graviterra.PolarMean.independent' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (994 jobs).
+bounded Lean build: completed [1/21] modules
+replaying TetraStereo.Combinatorics.PolarMean
+MemoryPeak=451792896 SwapPeak=0
+replaying TetraStereo.Combinatorics.PolarMean
+MemoryMax=4294967296 MemorySwapMax=0
+bounded Lean build: exact topological plan contains 21 modules
+bounded Lean build: dependency selection contains 4 modules
+bounded Lean build: [1/21] cached TetraStereo/Combinatorics/PolarSquare.lean
+bounded Lean build: [2/21] cached TetraStereo/Combinatorics/PolarFrames.lean
+bounded Lean build: [3/21] cached TetraStereo/Combinatorics/PolarMean.lean
+bounded Lean build: [4/21] TetraStereo/Combinatorics/PolarAll.lean
+ℹ [1527/1530] Replayed TetraStereo.Combinatorics.PolarSquare
+info: TetraStereo/Combinatorics/PolarSquare.lean:132:0: 'Graviterra.PolarSquare.polarSquare' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/PolarSquare.lean:369:0: 'Graviterra.PolarSquare.Cuts.half' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/PolarSquare.lean:448:0: 'Graviterra.PolarSquare.Cuts.two' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [1528/1530] Replayed TetraStereo.Combinatorics.PolarFrames
+info: TetraStereo/Combinatorics/PolarFrames.lean:197:0: 'Graviterra.PolarSquare.Binary.Data.frameSum' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [1529/1530] Replayed TetraStereo.Combinatorics.PolarMean
+info: TetraStereo/Combinatorics/PolarMean.lean:108:0: 'Graviterra.PolarMean.matching' depends on axioms: [propext]
+info: TetraStereo/Combinatorics/PolarMean.lean:109:0: 'Graviterra.PolarMean.twice' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/PolarMean.lean:110:0: 'Graviterra.PolarMean.half' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/PolarMean.lean:111:0: 'Graviterra.PolarMean.blocks' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/PolarMean.lean:133:0: 'Graviterra.PolarMean.six' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/PolarMean.lean:157:0: 'Graviterra.PolarMean.rigid' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/PolarMean.lean:203:0: 'Graviterra.PolarMean.orthogonal' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/PolarMean.lean:204:0: 'Graviterra.PolarMean.independent' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [1530/1530] Built TetraStereo.Combinatorics.PolarAll (2.0s)
+info: TetraStereo/Combinatorics/PolarAll.lean:77:0: 'Graviterra.PolarSquare.Binary.relabel' depends on axioms: [propext]
+info: TetraStereo/Combinatorics/PolarAll.lean:78:0: 'Graviterra.PolarSquare.Binary.slot' depends on axioms: [propext]
+info: TetraStereo/Combinatorics/PolarAll.lean:79:0: 'Graviterra.PolarSquare.Binary.Data.allSquares' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/PolarAll.lean:80:0: 'Graviterra.PolarSquare.Binary.Data.binaryMean' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/PolarAll.lean:81:0: 'Graviterra.PolarSquare.Binary.Data.equality' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/PolarAll.lean:82:0: 'Graviterra.PolarSquare.Binary.Data.divisible' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (1530 jobs).
+bounded Lean build: completed [4/21] modules
+replaying TetraStereo.Combinatorics.PolarAll
+MemoryPeak=615444480 SwapPeak=0
+replaying TetraStereo.Combinatorics.PolarAll
+MemoryMax=4294967296 MemorySwapMax=0
+bounded Lean build: exact topological plan contains 21 modules
+bounded Lean build: dependency selection contains 1 modules
+bounded Lean build: [1/21] TetraStereo/Combinatorics/FourDirections.lean
+ℹ [2/2] Built TetraStereo.Combinatorics.FourDirections (1.2s)
+info: TetraStereo/Combinatorics/FourDirections.lean:110:0: 'Graviterra.FourDirections.shapes' does not depend on any axioms
+info: TetraStereo/Combinatorics/FourDirections.lean:111:0: 'Graviterra.FourDirections.incidence' depends on axioms: [propext, Quot.sound]
+Build completed successfully (2 jobs).
+bounded Lean build: completed [1/21] modules
+replaying TetraStereo.Combinatorics.FourDirections
+MemoryPeak=467181568 SwapPeak=0
+replaying TetraStereo.Combinatorics.FourDirections
+MemoryMax=4294967296 MemorySwapMax=0
+bounded Lean build: exact topological plan contains 21 modules
+bounded Lean build: dependency selection contains 2 modules
+bounded Lean build: [1/21] cached TetraStereo/Combinatorics/PolarSquare.lean
+bounded Lean build: [2/21] TetraStereo/Combinatorics/RareRanks.lean
+ℹ [1527/1537] Replayed TetraStereo.Combinatorics.PolarSquare
+info: TetraStereo/Combinatorics/PolarSquare.lean:132:0: 'Graviterra.PolarSquare.polarSquare' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/PolarSquare.lean:369:0: 'Graviterra.PolarSquare.Cuts.half' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/PolarSquare.lean:448:0: 'Graviterra.PolarSquare.Cuts.two' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [1537/1537] Built TetraStereo.Combinatorics.RareRanks (2.8s)
+info: TetraStereo/Combinatorics/RareRanks.lean:115:0: 'Graviterra.RareRanks.tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/RareRanks.lean:116:0: 'Graviterra.RareRanks.empty' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/RareRanks.lean:117:0: 'Graviterra.RareRanks.one' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/RareRanks.lean:118:0: 'Graviterra.RareRanks.singleton' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/RareRanks.lean:119:0: 'Graviterra.RareRanks.cost_add' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/RareRanks.lean:120:0: 'Graviterra.RareRanks.numerator' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (1537 jobs).
+bounded Lean build: completed [2/21] modules
+replaying TetraStereo.Combinatorics.RareRanks
+MemoryPeak=457228288 SwapPeak=0
+replaying TetraStereo.Combinatorics.RareRanks
+MemoryMax=4294967296 MemorySwapMax=0
+bounded Lean build: exact topological plan contains 21 modules
+bounded Lean build: dependency selection contains 1 modules
+bounded Lean build: [1/21] TetraStereo/Combinatorics/RareLaw.lean
+ℹ [919/919] Built TetraStereo.Combinatorics.RareLaw (1.7s)
+info: TetraStereo/Combinatorics/RareLaw.lean:108:0: 'Graviterra.RareLaw.fiber' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/RareLaw.lean:109:0: 'Graviterra.RareLaw.degree' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/RareLaw.lean:110:0: 'Graviterra.RareLaw.high' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/RareLaw.lean:111:0: 'Graviterra.RareLaw.pieces' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/RareLaw.lean:112:0: 'Graviterra.RareLaw.tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/RareLaw.lean:113:0: 'Graviterra.RareLaw.high_add' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/RareLaw.lean:178:0: 'Graviterra.RareLaw.tensor' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/RareLaw.lean:179:0: 'Graviterra.RareLaw.supportTensor' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/RareLaw.lean:180:0: 'Graviterra.RareLaw.joint' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (919 jobs).
+bounded Lean build: completed [1/21] modules
+replaying TetraStereo.Combinatorics.RareLaw
+MemoryPeak=398798848 SwapPeak=0
+replaying TetraStereo.Combinatorics.RareLaw
+MemoryMax=4294967296 MemorySwapMax=0
+bounded Lean build: exact topological plan contains 21 modules
+bounded Lean build: dependency selection contains 1 modules
+bounded Lean build: [1/21] TetraStereo/Combinatorics/RareBound.lean
+ℹ [977/977] Built TetraStereo.Combinatorics.RareBound (1.9s)
+info: TetraStereo/Combinatorics/RareBound.lean:106:0: 'Graviterra.RareBound.variance' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/RareBound.lean:107:0: 'Graviterra.RareBound.rareBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/RareBound.lean:108:0: 'Graviterra.RareBound.approach' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (977 jobs).
+bounded Lean build: completed [1/21] modules
+replaying TetraStereo.Combinatorics.RareBound
+MemoryPeak=466894848 SwapPeak=0
+replaying TetraStereo.Combinatorics.RareBound
+MemoryMax=4294967296 MemorySwapMax=0
+bounded Lean build: exact topological plan contains 21 modules
+bounded Lean build: dependency selection contains 5 modules
+bounded Lean build: [1/21] cached TetraStereo/Combinatorics/PolarSquare.lean
+bounded Lean build: [2/21] cached TetraStereo/Combinatorics/RareBound.lean
+bounded Lean build: [3/21] cached TetraStereo/Combinatorics/RareLaw.lean
+bounded Lean build: [4/21] cached TetraStereo/Combinatorics/RareRanks.lean
+bounded Lean build: [5/21] TetraStereo/Combinatorics/RareModel.lean
+ℹ [918/934] Replayed TetraStereo.Combinatorics.RareLaw
+info: TetraStereo/Combinatorics/RareLaw.lean:108:0: 'Graviterra.RareLaw.fiber' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/RareLaw.lean:109:0: 'Graviterra.RareLaw.degree' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/RareLaw.lean:110:0: 'Graviterra.RareLaw.high' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/RareLaw.lean:111:0: 'Graviterra.RareLaw.pieces' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/RareLaw.lean:112:0: 'Graviterra.RareLaw.tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/RareLaw.lean:113:0: 'Graviterra.RareLaw.high_add' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/RareLaw.lean:178:0: 'Graviterra.RareLaw.tensor' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/RareLaw.lean:179:0: 'Graviterra.RareLaw.supportTensor' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/RareLaw.lean:180:0: 'Graviterra.RareLaw.joint' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [1005/1381] Replayed TetraStereo.Combinatorics.RareBound
+info: TetraStereo/Combinatorics/RareBound.lean:106:0: 'Graviterra.RareBound.variance' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/RareBound.lean:107:0: 'Graviterra.RareBound.rareBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/RareBound.lean:108:0: 'Graviterra.RareBound.approach' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [1553/1555] Replayed TetraStereo.Combinatorics.PolarSquare
+info: TetraStereo/Combinatorics/PolarSquare.lean:132:0: 'Graviterra.PolarSquare.polarSquare' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/PolarSquare.lean:369:0: 'Graviterra.PolarSquare.Cuts.half' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/PolarSquare.lean:448:0: 'Graviterra.PolarSquare.Cuts.two' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [1554/1555] Replayed TetraStereo.Combinatorics.RareRanks
+info: TetraStereo/Combinatorics/RareRanks.lean:115:0: 'Graviterra.RareRanks.tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/RareRanks.lean:116:0: 'Graviterra.RareRanks.empty' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/RareRanks.lean:117:0: 'Graviterra.RareRanks.one' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/RareRanks.lean:118:0: 'Graviterra.RareRanks.singleton' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/RareRanks.lean:119:0: 'Graviterra.RareRanks.cost_add' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/RareRanks.lean:120:0: 'Graviterra.RareRanks.numerator' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [1555/1555] Built TetraStereo.Combinatorics.RareModel (2.5s)
+info: TetraStereo/Combinatorics/RareModel.lean:86:0: 'Graviterra.RareModel.counts' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/RareModel.lean:87:0: 'Graviterra.RareModel.estimate' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/RareModel.lean:88:0: 'Graviterra.RareModel.highRatio' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/RareModel.lean:89:0: 'Graviterra.RareModel.uniformComparison' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (1555 jobs).
+bounded Lean build: completed [5/21] modules
+replaying TetraStereo.Combinatorics.RareModel
+MemoryPeak=483012608 SwapPeak=0
+replaying TetraStereo.Combinatorics.RareModel

@@ -52,6 +52,8 @@ The four supplements on six-site recovery share a nested set of Lean sources. Ea
 
 ## Gaussian filtrations
 
+[**Sharp two-level limit and uniform frame bound**](../preprints/gaussian-flags/optimal-gap/) · [21-module replay](../preprints/gaussian-flags/optimal-gap/fresh-replay.log) · [Archive](../preprints/gaussian-flags/optimal-gap/reproduction.zip) · [Checksums](records/gaussian-flags.sha256)
+
 [**The finite rational gap**](../preprints/gaussian-flags/arithmetic-depth/) · [Seven-module replay](../preprints/gaussian-flags/arithmetic-depth/fresh-replay.log) · [Archive](../preprints/gaussian-flags/arithmetic-depth/reproduction.zip) · [Checksums](records/gaussian-flags.sha256)
 
 [**Information and four comparisons**](../preprints/gaussian-flags/four-frames/) · [Six-module replay](../preprints/gaussian-flags/four-frames/fresh-replay.log) · [Archive](../preprints/gaussian-flags/four-frames/reproduction.zip) · [Checksums](records/gaussian-flags.sha256)

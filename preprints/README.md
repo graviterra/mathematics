@@ -132,9 +132,13 @@ On 1,470 sites two damaged patterns with different original prime periods agree 
 
 ### Gaussian filtrations and independence · 18 December 2026
 
+[**Seven readings and a sharp two-level limit**](gaussian-flags/optimal-gap/) · [Four comparisons](gaussian-flags/optimal-gap/POLAR.md) · [Rare switches](gaussian-flags/optimal-gap/RARE.md) · [Any number of levels](gaussian-flags/optimal-gap/TILT.md)
+
+For a common two-level law with variable bias, the infimum of the worst error is **½** with exact independence. The general mean bound is **0.0226214**. The unrestricted optimum remains open.
+
 [**A dimension-independent error in seven readings**](gaussian-flags/arithmetic-depth/) · [Proof](gaussian-flags/arithmetic-depth/GAP.md) · [Checked theorem](gaussian-flags/arithmetic-depth/lean/TetraStereo/Combinatorics/FanoGap.lean#L1393) · [Reproduction archive](gaussian-flags/arithmetic-depth/reproduction.zip)
 
-In the finite signed model the mean squared error over 84 elementary positive frame changes exceeds **3/140**. The result holds over the rationals and reals. The infimum of the worst error remains unknown.
+In the finite signed model the mean squared error over 84 elementary positive frame changes exceeds **3/140**. The result holds over the rationals and reals. The infimum of the worst error for unrestricted finite scores remains unknown.
 
 [**Seven readings and the information a sum must hide**](gaussian-flags/four-frames/) · [Entropy bound](gaussian-flags/four-frames/SHIFT12.md) · [Conditional uncertainty](gaussian-flags/four-frames/MATCHING.md) · [Kernel replay](gaussian-flags/four-frames/fresh-replay.log)
 
