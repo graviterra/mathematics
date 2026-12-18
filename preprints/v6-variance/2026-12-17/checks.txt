@@ -1,0 +1,10 @@
+Displayed support: rank(S+) = 12/12. Only 110010 raises to 110011.
+D = 1 001101 010011 011010 100110 101001 110100
+D = -1 001011 010110 011001 100101 101100 110010
+Matching rank: 5/8. Squared norm: 12.
+Eq. (24): all 75 entries of the three shifted singlet forms agree.
+J3/J1 = 3/10, zero field, Eq. (24) nullities M=-3..3: [0, 0, 0, 0, 0, 0, 0]
+J3/J1 = 2, zero field, Eq. (24) nullities M=-3..3: [0, 0, 1, 1, 1, 0, 0]
+Covariance: 144 exact entries, rank-3 orthogonal projection.
+Binary graphs: 19 ambiguous, 152 stationary, 7 both, 4096 total.
+Zero-field model: E/k_B = -1379/20 K, rank(H - E) = 63/64.

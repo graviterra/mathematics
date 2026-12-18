@@ -1,5 +1,9 @@
 # Edition history
 
+## 17 December 2026 · Four loops and one singlet
+
+[The six-spin study](preprints/v6-variance/2026-12-17/) derives a rank-three exchange covariance projector and the nearest balanced couplings. The package includes the historical comparison, a separate test of a displayed ket, 21 Lean targets and an exact replay.
+
 ## 17 December 2026 · Gaussian filtrations and independence
 
 [Two-bit flags](preprints/gaussian-flags/absolute-filtration/) give a restricted arithmetic construction. The [independence study](preprints/gaussian-flags/absolute-independence/) separates pairwise measurements from three-way geometry and characterizes disjoint addition under the prescribed nested Gaussian laws. The [research guide](preprints/gaussian-flags/) distinguishes written results, finite checks and Lean proofs.

@@ -6,6 +6,12 @@
 
 [**Results by subject**](#theorems-and-proofs-by-subject) · [**Lean proofs by name**](formalizations/THEOREMS.md) · [All 20 guides](CONTENTS.md) · [Papers and data](preprints/) · [Reproduce a result](verification/)
 
+## Four loops and the energy variance of a six-spin singlet
+
+Four different rings describe one singlet. When the twelve exchange strengths vary, **the energy variance equals the squared distance to the nearest choice that keeps this state an eigenstate**. The four alternating sums around the rings give both quantities directly.
+
+[**Paper · 13 pages**](preprints/v6-variance/2026-12-17/manuscript.pdf) · [Interactive experiment](https://www.graviterra.org/v6-variance) · [Proof guide](preprints/v6-variance/2026-12-17/verification.md) · [Historical precedent](preprints/v6-variance/2026-12-17/precedent.md) · [Reproduction package](https://raw.githubusercontent.com/graviterra/mathematics/main/preprints/v6-variance/2026-12-17/reproduction.zip)
+
 ## How many states can give exactly the same spin readings?
 
 On one 50-site graph, **128 mutually orthogonal states** can give identical joint probabilities for every independent choice of X or Z at each site. That is the exact maximum. Require one common axis and even three bond drawings can hide a continuous circle of states. The 28-site example has a two-axis maximum of **16**.

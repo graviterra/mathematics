@@ -1,0 +1,415 @@
+\documentclass[11pt]{article}
+\usepackage[letterpaper,left=1in,right=1in,top=.98in,bottom=1in,headheight=16pt]{geometry}
+\usepackage{amsmath,amssymb,amsthm,booktabs,microtype,xcolor,tikz,fancyhdr,enumitem,hyperref}
+\definecolor{sea}{HTML}{006E67}
+\definecolor{ink}{HTML}{162940}
+\definecolor{rust}{HTML}{A73F1E}
+\definecolor{fog}{HTML}{E7F3F1}
+\definecolor{line}{HTML}{BBC9CA}
+\hypersetup{pdftitle={Four loops and the energy variance of a six-spin singlet},pdfauthor={Graviterra},colorlinks=true,linkcolor=sea,citecolor=sea,urlcolor=sea}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\small\sffamily\color{sea}Graviterra\enspace / \enspace Mathematical chemistry}
+\fancyhead[R]{\small\sffamily\color{ink}Four loops and one singlet}
+\fancyfoot[L]{\small\sffamily\color{ink}Research preprint\enspace ·\enspace 17 December 2026}
+\fancyfoot[R]{\small\sffamily\color{ink}\thepage}
+\renewcommand{\headrulewidth}{.34pt}
+\setlength{\parindent}{0pt}\setlength{\parskip}{5pt}\setlength{\emergencystretch}{2em}
+\renewcommand{\arraystretch}{1.16}\raggedbottom
+\newcommand{\head}[2]{\newpage{\sffamily\bfseries\small\color{rust}#1\par}\vspace{-1pt}{\Large\bfseries\color{ink}#2\par}\vspace{3pt}}
+\newcommand{\sub}[1]{\par\smallskip{\large\color{sea}\bfseries #1\par}}
+\newcommand{\captext}[1]{{\sffamily\small\color{ink}#1\par}}
+\newcommand{\sg}{\boldsymbol S}
+\newcommand{\ket}[1]{\lvert #1\rangle}
+\newcommand{\V}{\operatorname{Var}}
+\newcommand{\R}{\mathbb R}
+\newcommand{\HH}{\mathcal H}
+\newcommand{\GG}{\mathcal G}
+\newcommand{\kb}{k_{\rm B}}
+\newcommand{\tagline}[1]{\par\smallskip\noindent\colorbox{fog}{\parbox{\dimexpr\linewidth-2\fboxsep\relax}{\vspace{3pt}\hspace{6pt}\parbox{\dimexpr\linewidth-12pt\relax}{\color{ink}#1}\vspace{3pt}}}\par}
+\newcommand{\paper}[2]{\href{#1}{#2}}
+\newcommand{\loopdraw}[7]{%
+\begin{tikzpicture}[baseline,scale=.95]
+\foreach \x [count=\i from 0] in {#2,#3,#4,#5,#6,#7}{\coordinate (s\i) at (90-60*\i:1.03);}
+\foreach \a/\b in {0/1,2/3,4/5}\draw[sea,line width=2.7pt] (s\a)--(s\b);
+\foreach \a/\b in {1/2,3/4,5/0}\draw[rust,densely dashed,line width=1.8pt] (s\a)--(s\b);
+\foreach \x [count=\i from 0] in {#2,#3,#4,#5,#6,#7}{\node[circle,draw=ink,fill=white,inner sep=2.6pt,font=\sffamily\small] at (s\i) {\x};}
+\node[ink] at (0,0){$\ell_{#1}$};
+\end{tikzpicture}}
+\begin{document}
+\thispagestyle{empty}
+{\sffamily\bfseries\small\color{sea}GRAVITERRA \enspace / \enspace TETRASTEREO\hfill RESEARCH PREPRINT}\par
+{\color{sea}\hrule height 1pt}\vspace{16pt}
+{\huge\bfseries\color{ink}Four loops and the energy variance\\[3pt]of a six-spin singlet\par}
+\vspace{5pt}
+{\large\color{sea}Exchange geometry, valence-bond ambiguity and the V$_6$ magnet\par}
+{\sffamily\small Graviterra\hfill 17 December 2026\par}
+\medskip
+\textbf{Abstract.} One six-spin singlet can be written as the difference between the two alternating dimer coverings of each of four hexagons. We consider the spin-$\tfrac12$ Heisenberg Hamiltonian on their union, an octahedron with twelve independent exchange strengths. Write $g_i$ for the difference of the two alternating sums of exchange strengths on loop $i$. In the normalized singlet $\widehat D$, we obtain
+\[
+\boxed{\displaystyle \V_D H(J)=\frac18\sum_{i=0}^3 g_i^2
+        =\min_{K:\, D\ \mathrm{is\ an\ eigenstate\ of}\ H(K)}
+                 \sum_{e=1}^{12}(J_e-K_e)^2 .}
+\]
+The exchange covariance is an orthogonal projector of rank three in these coordinates. An auxiliary directed tetrahedron gives the unique minimizing couplings. The loops also determine which edge deletions preserve a linear dependence of the permitted dimer products. Among 4,096 binary choices of edges, 152 keep this fixed state stationary, 19 admit signed ambiguity and seven have both properties.
+
+\begin{center}
+\loopdraw{0}{0}{1}{2}{3}{4}{5}\hspace{.29in}
+\loopdraw{1}{0}{1}{5}{3}{4}{2}\hspace{.29in}
+\loopdraw{2}{0}{2}{1}{3}{5}{4}\hspace{.29in}
+\loopdraw{3}{0}{4}{2}{3}{1}{5}
+\end{center}
+\captext{\textbf{Figure 1.} The labels denote the same six sites in all panels. The solid and dashed edges give the two matchings in each difference. Orient every singlet by increasing site label.}
+
+The vector agrees exactly with the hexagon state $\Psi_{38}$ of Deb and Ghosh \cite{deb}. For a model of the V$_6$ molecular magnet \cite{ks,tp}, it realizes the energy reported in Eq.~(22) of Ref.~\cite{tp}. We test the adjacent ket and give a replacement. The proposed AF$_2$ energy in Eq.~(24) can belong to a singlet only on four parameter planes. At the parameters of Fig.~2(d) of Ref.~\cite{tp} it belongs to a triplet at zero field. Lean proofs and independent exact calculations accompany the paper.
+
+\smallskip
+{\small\sffamily\href{https://www.graviterra.org/v6-variance}{Interactive experiment}\enspace ·\enspace
+\href{https://github.com/graviterra/mathematics/tree/main/preprints/v6-variance/2026-12-17}{Sources and verification}\enspace ·\enspace
+\href{https://github.com/graviterra/stereolib/blob/main/docs/research-notes/v6-variance.md}{Lean guide}}
+
+\head{01 \quad CONTEXT}{What is determined by a valence-bond drawing?}
+A list of pairings may describe one quantum state in several ways. The ambiguity can persist after every allowed pair has been required to be an edge of a specified graph. We ask how the relations between drawings constrain a second problem. Which choices of exchange interaction keep the state stationary?
+
+Consider six labelled spin-$\tfrac12$ sites. Two triangles, $012$ and $345$, have all their internal links. Between them include every pair except $03,14,25$. Write $E$ for the resulting twelve unordered pairs, represented with the smaller index first. The graph is $K_{2,2,2}$. We use the exchange convention
+\begin{equation}
+H(J)=\sum_{ij\in E}J_{ij}\,\sg_i\cdot\sg_j,\qquad
+ \hbar=1,\quad J\in\R^{12}.
+\end{equation}
+One coefficient multiplies each unordered pair exactly once. Positive $J$ means antiferromagnetic exchange. A zero coefficient is allowed. For the variance we fix the state even when some coefficients vanish.
+
+\sub{What was already known}
+Overcompleteness and recoupling of singlet products are classical features of the valence-bond language \cite{beach,wilde}. A difference of two Kekulé structures has appeared in chemical studies of excited benzene \cite{benz}. Our construction fixes the spin orbitals and a common tensor-product basis. A change of individually optimized orbitals could invalidate a spin-only identity.
+
+The uniform octahedron is exactly solvable by combining opposite spins \cite{schnack,karl}. Coupling each opposite pair to a triplet reduces the relevant singlet to the familiar spin-one trimer \cite{solyom}. Deb and Ghosh gave the very same vector for a hexagon with exchange strengths depending on separation \cite{deb}. Section 2 identifies their vector directly.
+
+The covariance method for finding Hamiltonians with a prescribed eigenstate is established \cite{qi,chertkov}. Schmidt's four-edge balance condition for a product of singlet dimers \cite{schmidt}, intertrimer balance \cite{richter} and covariance conditions for factorized clusters \cite{petrovich} are close antecedents. Our question concerns the twelve \emph{internal} couplings of one entangled cluster. The state crosses the boundaries of all three opposite pairs.
+
+\sub{Scope of the result}
+The specific contribution examined here is the four-loop factorization, its unit nonzero covariance eigenvalues in the coordinates of (1), and the connection to the dependence of the eight drawings. We claim no priority for the state, its symmetric-model energy or the general principle of vanishing variance.
+
+\head{02 \quad STATE IDENTIFICATION}{The same vector from four different loops}
+Represent a product-basis string by $s=(s_0,\ldots,s_5)\in\{0,1\}^6$ with $1$ up. Write $[ij](s)=s_j-s_i$ for $i<j$. Each matching contributes a product of three brackets, with squared norm eight before normalization. Write $P_i,N_i$ for the two products in row $i$ of Table 1. Read the site labels as digits, so $01$ denotes $[01]$.
+\begin{center}
+\begin{tabular}{@{}cllll@{}}
+\toprule
+$i$ & Loop order & $P_i$ & $N_i$ & Private string\\\midrule
+0 & 012345 & 01 · 23 · 45 & 05 · 12 · 34 & 010101\\
+1 & 015342 & 01 · 24 · 35 & 02 · 15 · 34 & 011100\\
+2 & 021354 & 02 · 13 · 45 & 04 · 12 · 35 & 001110\\
+3 & 042315 & 04 · 15 · 23 & 05 · 13 · 24 & 000111\\
+\bottomrule
+\end{tabular}
+\end{center}
+\captext{\textbf{Table 1.} The two entries in each row agree at its private string. Every product outside the row vanishes there. The matching enumeration uses increasing endpoints and lexicographic pair order.}
+
+\textbf{Proposition 1.} Put $a=s_0+s_3,\ b=s_1+s_4,\ c=s_2+s_5$. For each $i$,
+\begin{equation}
+ (P_i-N_i)(s)=D(s)=\tfrac12(a-b)(a-c)(b-c).
+\end{equation}
+\textit{Proof.} Substitute $[ij]=s_j-s_i$ in the two products of each row. Expand and reduce each $s_j^k$ to $s_j$ for $k>0$. The four differences all reduce to the right side, equivalently checked on the 64 strings. Distinct counts require one pair each of types $00$, $11$ and $01$ or $10$. This gives twelve entries of absolute value one. Thus $\langle D,D\rangle=12$ and we write $\widehat D=D/\sqrt{12}$.\hfill$\square$
+
+Each opposite pair is symmetric, so it carries spin one. Permuting the three pairs produces the sign of the permutation. This is the alternating three-triplet singlet. Direct action of $S^+_{\rm tot}, S^-_{\rm tot}, S^z_{\rm tot}$ gives zero.
+
+\sub{An earlier formula in the same coordinates}
+Let $T$ shift six bits one place to the right. With the seeds and sign order of Deb and Ghosh \cite[pp.~17, 21]{deb},
+\[
+ D=\sum_{r=0}^{5}T^r\big(\ket{101001}-\ket{110010}\big).
+\]
+Their normalized $\Psi_{38}$ therefore equals $\widehat D$. Opposite-site exchange acts by $+1/4$ on this vector. With couplings $A,B,C$ at distances one, two and three, respectively, we recover $-3(A+B)/2+3C/4$. Those classes differ from the molecular parameters in Section 7.
+
+\head{03 \quad MAIN RESULT}{A variance formula in the twelve physical couplings}
+For a matching $M$ write $c_J(M)=\sum_{e\in M}J_e$. Let $G$ be the $4\times12$ matrix with row $i$ equal to the indicator of $P_i$ minus that of $N_i$. Define
+\[
+ g_i=(GJ)_i=c_J(P_i)-c_J(N_i).
+\]
+These sums use the matching edges themselves, with no matrix elements or fitted normalizations. Throughout, means and variances use $\widehat D$.
+
+\textbf{Theorem 2.} For all real weights in (1),
+\begin{equation}
+  \langle H\rangle=-\frac14\sum_{e\in E}J_e,\qquad
+  \V_D H=\frac18\,\Vert GJ\Vert_2^2 .
+\end{equation}
+In particular $D$ is an eigenvector precisely when all four alternating sums vanish.
+
+\textit{Proof.} Let $U_{ij}=\mathrm{Swap}_{ij}D$, $X=U_{05}$, $Y=U_{15}$ and $Z=U_{04}$. The global interchange $(03)(14)(25)$ of opposite sites fixes $D$. More specifically the two swaps in each of the following edge pairs have opposite images on $D$,
+\begin{equation}
+(01,34),\ (02,35),\ (12,45),\ (04,13),\ (05,23),\ (15,24).
+\end{equation}
+The remaining reductions are
+\[
+ U_{01}=-X-Y,\quad U_{02}=-Z+Y,\quad U_{12}=Z+X.
+\]
+These identities can be checked by exchanging the corresponding two bits in (2). To make the argument reproducible, the other finite calculation needed here is the integer Gram matrix in order $D,X,Y,Z$,
+\[
+\begin{pmatrix}12&0&0&0\\0&12&-6&-6\\0&-6&12&6\\0&-6&6&12\end{pmatrix}.
+\]
+Its entries are obtained by summing the products of the two amplitudes over the 64 strings. Lean checks these identities exactly. Since $4\sg_i\cdot\sg_j=2\mathrm{Swap}_{ij}-I$,
+\begin{equation}
+ H D=-\tfrac14\Big(\sum_e J_e\Big)D-\tfrac12(g_0 X+g_1Y+g_2 Z).
+\end{equation}
+The second term is orthogonal to $D$. Its squared norm divided by twelve is
+\[
+ \tfrac14(g_0^2+g_1^2+g_2^2-g_0g_1-g_0g_2+g_1g_2).
+\]
+The edge table gives $g_3=g_0-g_1-g_2$, proving (3). The eigenstate assertion follows by positivity of the squared norm.\hfill$\square$
+
+\head{04 \quad GEOMETRY}{The closest Hamiltonian is an orthogonal projection}
+Define $\mathcal S=\{K\in\R^{12}:H(K)D\in\R D\}$. The covariance matrix used below is the real, symmetrized covariance of the twelve operators $\sg_i\cdot\sg_j$. Its quadratic form is the variance in (3).
+
+\textbf{Theorem 3.} The covariance $C=G^{\mathsf T}G/8$ is a rank-three orthogonal projector. The set $\mathcal S$ is nine-dimensional. For every $J$ the exchange vector
+\begin{equation}
+ J_* = J-\tfrac18G^{\mathsf T}GJ
+\end{equation}
+belongs to $\mathcal S$. For every $K\in\mathcal S$ one has
+\begin{equation}
+ \Vert J-K\Vert^2=\V_D H(J)+\Vert J_*-K\Vert^2.
+\end{equation}
+Thus $J_*$ is the unique minimizer over the twelve physical coordinates.
+
+\textit{Proof.} Put $n=(1,-1,-1,-1)^{\mathsf T}$. Row products from Table 1 give
+\[
+ GG^{\mathsf T}=
+ \begin{pmatrix}6&2&2&2\\2&6&-2&-2\\2&-2&6&-2\\2&-2&-2&6\end{pmatrix}
+ =8 I_4-2nn^{\mathsf T},\quad G^{\mathsf T}n=0.
+\]
+Consequently $C^2=C$, $C^{\mathsf T}=C$ and $\mathrm{tr}(C)=3$. Also $GC=G$. By Theorem 2, $\mathcal S=\ker G$, so $J_*\in\mathcal S$. The vector $CJ$ is orthogonal to every element of $\mathcal S$. Taking the squared norm of $CJ+(J_*-K)$ proves (7), since $\Vert CJ\Vert^2=J^{\mathsf T}CJ=\V_D H$.\hfill$\square$
+
+\sub{Why the metric matters}
+In the general covariance construction, nonzero eigenvalues weight distances to the kernel \cite{qi,chertkov}. Here they are all one. We count each bond once in the units of (1), and take the ordinary Euclidean metric on those coefficients. Rescaling the operators or weighting observations by their uncertainties changes this distance. Equation (6) can introduce an absent interaction or change a sign. Constraining couplings to be positive, to use a prescribed subset, or to remain equal within experimental classes defines a different optimization.
+
+\tagline{\textbf{Example.} Start at balanced $J$. Add $\epsilon$ to $J_{01}$. Only $g_0,g_1$ change, each by $\epsilon$. The variance becomes $\epsilon^2/4$ and the least Euclidean change restoring stationarity has length $|\epsilon|/2$. Changing $J_{34}$ by the same amount as $J_{01}$ keeps the original state's variance zero.}
+
+\head{05 \quad A DIRECTED TETRAHEDRON}{The four loops are the vertices of a second graph}
+Multiply the last three rows of $G$ by $-1$, giving $B=\operatorname{diag}(n)G$. Every column now contains one $+1$ and one $-1$. Draw the corresponding arc from the positive row to the negative row. Table 2 gives the full dictionary.
+
+\begin{center}
+\begin{minipage}{.39\linewidth}\centering
+\begin{tikzpicture}[scale=.94]
+\coordinate (a) at (0,3.1);\coordinate (b) at (-1.9,0);
+\coordinate (c) at (1.9,0);\coordinate (d) at (0,1.06);
+\foreach \p/\q in {a/b,a/c,a/d,b/c,b/d,c/d}{
+ \draw[<->,>=stealth,thick,sea,shorten <=9pt,shorten >=9pt] (\p)--(\q);}
+\foreach \p/\i in {a/0,b/1,c/2,d/3}{\node[circle,draw=ink,fill=fog,inner sep=3pt] at (\p) {$\ell_{\i}$};}
+\end{tikzpicture}
+\end{minipage}\hfill
+\begin{minipage}{.59\linewidth}\centering
+\begin{tabular}{ccc}
+\toprule
+Loops $i,j$ & $i\to j$ & $j\to i$\\\midrule
+0, 1 & 01 & 34\\
+0, 2 & 45 & 12\\
+0, 3 & 23 & 05\\
+1, 2 & 02 & 35\\
+1, 3 & 15 & 24\\
+2, 3 & 04 & 13\\\bottomrule
+\end{tabular}
+\end{minipage}
+\end{center}
+\captext{\textbf{Figure 2 and Table 2.} Vertices on the left are the four loops of Figure 1. Each double arrow represents two directed arcs with independent weights. Entries in the last two columns are physical edges of the octahedron.}
+
+The outgoing weight minus the incoming weight at a vertex is its divergence. Here the divergence is $BJ=(g_0,-g_1,-g_2,-g_3)^{\mathsf T}$. Thus stationary couplings are exactly the circulations on this directed graph. On an arc $i\to j$, (6) subtracts one eighth of the difference between the two divergences. This is also a direct way to perform the projection without fitting a spectrum.
+
+\sub{Binary exchange strengths}
+Select a subset of physical edges, giving weight one to selected edges and zero to all others. A balanced labelled directed graph on four vertices has 152 possibilities, a known count \cite{liskovets}. Here is a short derivation. Discard every pair of mutually reverse arcs. The remaining simple oriented graph is balanced. Its vertex degrees in the underlying graph can only be zero or two. It is empty, a directed triangle, or a directed four-cycle. On unused unordered pairs we can independently choose neither direction or both. Hence
+\[
+  2^6+4\cdot 2\cdot 2^3+3\cdot 2\cdot 2^2=152.
+\]
+The count includes the zero Hamiltonian. All cases refer to the \emph{same} fixed vector $D$. Removing edges may prevent the surviving dimer products from expressing this vector.
+
+\head{06 \quad EDGE DELETIONS}{When does the expansion cease to be unique?}
+A signed ambiguity means that two different real coefficient lists over the same permitted matchings give the same nonzero vector. The comparison combines repeated copies of a matching. Equality is vector equality, with no freedom to adjust a scale or phase separately.
+
+\textbf{Theorem 4.} A subfamily of the eight matchings is linearly dependent exactly when it contains both matchings from each of at least two rows of Table 1. A subgraph of the octahedron admits ambiguity precisely when every missing edge belongs to a single pair in (4).
+
+\textit{Proof.} Let $F=\sum_i(a_iP_i+b_iN_i)$. Evaluation on the private strings in Table 1 gives $a_i+b_i$ times $+1,+1,-1,+1$, respectively. Furthermore
+\[
+ F=\sum_i(a_i+b_i)N_i + \left(\sum_i a_i\right)D.
+\]
+The four evaluations determine the first term and $D$ is nonzero. The full kernel therefore consists of shifts $(a_i,b_i)\mapsto(a_i+t_i,b_i-t_i)$ with $\sum_i t_i=0$. It has dimension three. If a matching is absent, its row must have $t_i=0$. Two complete rows suffice by (2). For the edge statement, the union of two complete rows contains exactly ten edges. In Table 2 the two missing edges are the arcs between the two unused loop vertices. All six such choices occur.\hfill$\square$
+
+\sub{Nineteen graphs, seven stationary}
+There is one full graph, twelve ways to lose a single edge and six ways to lose the two edges of a single pair. Among these 19 graphs only the full graph and the six paired deletions are balanced. A single missing arc creates divergence. Combining this count with Section 5 gives the full table.
+\begin{center}
+\begin{tabular}{@{}lrrr@{}}
+\toprule
+Unit weights on surviving edges & Ambiguous & Independent & Total\\\midrule
+$D$ stationary & 7 & 145 & 152\\
+$D$ nonstationary & 12 & 3,932 & 3,944\\\midrule
+Total & 19 & 4,077 & 4,096\\\bottomrule
+\end{tabular}
+\end{center}
+\captext{\textbf{Table 3.} The empty matching family counts as independent. Stationarity is a property of the operator on the full six-spin space.}
+
+More generally, from any balanced starting point, changes $x,y$ on one opposite edge pair give variance $(x-y)^2/4$. This follows directly from the two reverse arcs. With all twelve initial weights nonzero, a single deletion preserves ambiguity and breaks stationarity. This separates the two questions even on one fixed set of sites.
+
+\head{07 \quad MOLECULAR INTERPRETATION}{The V$_6$ exchange model}
+Luban and colleagues studied polyoxovanadates containing two triangular groups of three V(IV) ions \cite{luban}. Each ion carries spin $\tfrac12$. Independent triangles give a useful first approximation, and the very small intertriangle couplings matter at low energies. Pulsed-field studies discuss anisotropic interactions \cite{rous}. Broadband resonance subsequently challenged a proposed low-field level scheme \cite{corti}. We therefore distinguish an exact solution of an isotropic model from a determination of all couplings in a particular sample.
+
+\sub{Matching the published Hamiltonian}
+Use the site order $1A,2A,3A,1B,2B,3B$ for $0,\ldots,5$. In Eq.~(1) of Kowalewska and Szałowski \cite{ks}, the exchange sign is the reverse of our convention. After conversion, the three classes and representative parameters are
+\begin{center}
+\begin{tabular}{@{}clrr@{}}
+\toprule
+Class & Interaction pairs & Count & $J/\kb$ (K)\\\midrule
+$J_1$ & 01, 02, 34, 35 & 4 & 65\\
+$J_2$ & 12, 45 & 2 & 7\\
+$J_3$ & 04, 05, 13, 15, 23, 24 & 6 & 0.3\\\bottomrule
+\end{tabular}
+\end{center}
+\captext{\textbf{Table 4.} These are magnetic exchange paths. The pairs need not be direct vanadium--vanadium bonds. The parameters are a representative choice, not twelve independent experimental measurements.}
+
+Each class assigns equal weights to reverse arcs of the auxiliary tetrahedron. Thus $g_i=0$ for every choice of the three real parameters. The field term $-B S^z_{\rm tot}$, with $B$ in energy units, annihilates the singlet. The energy is
+\begin{equation}
+ E_D=-J_1-\tfrac12 J_2-\tfrac32 J_3 .
+\end{equation}
+This agrees with Torrico and Plascak \cite[Eq.~(22)]{tp}. The preceding argument explains why the same vector works through the entire three-parameter family and gives the larger space on which it continues to work.
+
+\sub{A check on the physical interpretation}
+Table 4 gives $E_D/\kb=-68.95$ K. At zero field the normalized product $P_1/\sqrt8$ has energy expectation $-3(2J_1+J_3)/4$, or $-97.725\,\kb\,\mathrm K$. Indeed, each of its three bonds contributes $-3J_e/4$, and distinct singlets have zero cross correlation. This lower variational value excludes a ground-state assignment for $D$ here.
+
+If one neglects every weak link, (8) continues to hold with $J_3=0$. The two surviving triangles have odd sizes. No perfect matching is available on this reduced graph, even though the state remains stationary.
+
+\head{08 \quad A REPRODUCIBLE SUPPORT TEST}{A discrepancy in a displayed six-spin ket}
+We address one specific display in Torrico and Plascak \cite{tp}, arXiv:2011.12266v1, p.~4, Eq.~(23). We checked both the PDF and the corresponding TeX source. Our test concerns the stated $S=0$ assignment in a product $S^z$ basis. It uses neither the square brackets in the display nor the printed signs. We denote $+$ by 1.
+
+\textbf{One-row check.} For $S^+_{\rm tot}=\sum_i S_i^+$, consider the output string $110011$. Its only possible inputs are obtained by replacing one of the four ones with zero. Of $010011$, $100011$, $110001$, $110010$, only the last is listed. Its coefficient therefore appears unchanged in the raised vector. A singlet must be annihilated by $S^+_{\rm tot}$. No phase choice can cancel a single nonzero contribution. A permutation of the sites merely relabels this test.
+
+\sub{Even discarding terms is insufficient}
+Number the twelve entries in reading order, left to right and top to bottom. The table records the indices that contribute to selected rows of the raising operator restricted to these entries. Each row gives a sum of coefficients that must vanish.
+\begin{center}
+\begin{tabular}{ll@{\qquad}ll@{\qquad}ll}
+\toprule
+Output&Inputs&Output&Inputs&Output&Inputs\\\midrule
+110011&7 & 001111&12, 6 & 011110&6, 5, 10, 4\\
+111010&10, 8, 7 & 101110&6, 3, 8, 2 & 011101&11, 4\\
+101011&12, 8 & 101101&9, 2 & 010111&11, 5\\
+011011&12, 10 & 100111&9, 3 & 111100&4, 2, 1\\\bottomrule
+\end{tabular}
+\end{center}
+\captext{\textbf{Table 5.} Read down the columns of row pairs. The exact elimination works over real or complex amplitudes.}
+
+First coefficient 7 vanishes. The remaining three equations in the first column set all pair sums of coefficients 8, 10 and 12 to zero, so each is zero. The second column kills 6, then 2, 3 and 9 by the same argument. The last column kills 4, 5 and 11, then 1. The restricted raising map has full column rank. No nonzero singlet can be supported even on a subset of the displayed strings.
+
+\sub{A consistent replacement}
+Use a common factor $1/\sqrt{12}$ and the signs below for the energy in (8).
+\begin{center}\small\ttfamily
+\begin{tabular}{@{}cl@{}}
+$+$ & 001101 \quad 010011 \quad 011010 \quad 100110 \quad 101001 \quad 110100\\
+$-$ & 001011 \quad 010110 \quad 011001 \quad 100101 \quad 101100 \quad 110010
+\end{tabular}
+\end{center}
+This is $\widehat D$ and also $\Psi_{38}$ of Ref.~\cite{deb}. We make no inference about how the discrepancy arose or which vector entered computations.
+
+\head{09 \quad THE WHOLE SINGLET SECTOR}{A second energy and four exceptional planes}
+A support test can reject a ket even if the energy is correct. We therefore ask a different question about the adjacent AF$_2$ entry of Ref.~\cite{tp}. Could \emph{any} singlet have the energy in its Eq.~(24)? Write $x=J_1,\ y=J_2,\ z=J_3$ in Table 4. We use Eq.~(1) of that preprint, with $\sg=\boldsymbol{\sigma}/2$ as in its polarized energy. Set
+\[
+ e=-3y/2-z/2,\qquad A=H-BS^z_{\rm tot}-eI .
+\]
+
+\textbf{Theorem 5.} For all real $x,y,z,B$, there exists a nonzero singlet at energy $e$ if and only if
+\begin{equation}
+\boxed{\quad z=0\quad\text{or}\quad x=y\quad\text{or}\quad x-y+z=0
+ \quad\text{or}\quad x+2y-3z=0 .\quad}
+\end{equation}
+Every plane admits a witness made entirely from the ring pairs in Table 1.
+
+\textit{Proof.} Form the following five vectors before normalization,
+\[
+\begin{aligned}
+ q_0&=P_0-P_2, & q_1&=P_1-P_2, & q_2&=-P_0-N_2,\\
+ q_3&=D, & q_4&=-2P_0-N_1+2N_2-3N_3 .
+\end{aligned}
+\]
+Use the columns $W=(q_0,2q_1-q_2,q_2,q_3,q_4)$. Each is a singlet. Multiplying their integer amplitudes gives
+\[
+ S=W^{\mathsf T}W=
+ \begin{pmatrix}8&12&0&0&-24\\12&36&0&0&-36\\0&0&12&0&0\\
+ 0&0&0&12&0\\-24&-36&0&0&108\end{pmatrix},\qquad \det S=746496 .
+\]
+The singlet dimension is $\binom63-\binom64=5$ by spin addition. Equivalently the raising map from the twenty zero-magnetization strings has rank fifteen. These columns therefore span the sector.
+
+For each edge in (1) use $(2\,\mathrm{Swap}_{ij}-I)/4$. Summing separately for the three rows of Table 4 and subtracting $eS$ gives the diagonal form
+\begin{equation}
+ W^{\mathsf T} A W =
+ \operatorname{diag}\big(4z,\,36(y-x),\,12(y-x),\,12(y-x-z),\,36(x+2y-3z)\big).
+\end{equation}
+For example, the $q_1,q_2$ block before the column operation is $(y-x)\left(\begin{smallmatrix}12&6\\6&12\end{smallmatrix}\right)$. The subtraction eliminates its cross term. All other mixed entries vanish already. The supplied replay checks each of the three coefficient matrices entry by entry.
+
+The singlet space is invariant under every swap and the field vanishes there. Thus $AWc=0$ exactly when $W^{\mathsf T}AWc=0$. Each vanishing entry gives its column of $W$ as a witness. This proves both directions, including intersections. The real calculation suffices over $\mathbb C$ by taking real and imaginary parts. \hfill$\square$
+
+\head{10 \quad A SECTOR CHECK}{Why finding the number in the spectrum can mislead}
+Equation (10) is a change of basis for a quadratic form. Its diagonal entries are not generally energy shifts, since $S$ is not the identity. Write $H_0$ for the restriction of the Hamiltonian to singlets, including the field. The ordinary characteristic determinant at the proposed energy is
+\[
+ \det(eI-H_0)=\frac{\det(-W^{\mathsf T}AW)}{\det S}
+ =z(x-y)^2(x-y+z)(x+2y-3z).
+\]
+The signs of the five diagonal entries in (10) also count the singlet levels below, at and above $e$ by the law of inertia. For instance, with $x,z>0$, $e$ equals the \emph{lowest singlet energy} precisely when
+\[
+ y=\max\{x+z,\ (3z-x)/2\}.
+\]
+Indeed all five entries must be nonnegative with at least one zero. The two branches meet at $z=3x$, where the kernel has dimension two. Comparing other total spins is a separate ground-state question.
+
+\sub{Two checks at the paper's own parameters}
+Take $x=1$ as the unit and $B=0$. The parameter choices are from the caption of Fig.~2 of Ref.~\cite{tp}. The last column counts the dimensions of the eigenspaces at $e$ separately in increasing magnetization $M=-3,\ldots,3$.
+\begin{center}
+\begin{tabular}{@{}ccccc@{}}
+\toprule
+Panel & $(y,z)$ & $e$ & $\det(eI-H_0)$ & Nullities in the seven $M$ blocks\\\midrule
+(b) & $(1/2,3/10)$ & $-9/10$ & $33/500$ & $0,0,0,0,0,0,0$\\
+(d) & $(1/2,2)$ & $-7/4$ & $-5$ & $0,0,1,1,1,0,0$\\\bottomrule
+\end{tabular}
+\end{center}
+\captext{\textbf{Table 6.} The determinant uses the singlet sector alone. The nullities are an independent rational row reduction of the full spin Hamiltonian.}
+
+At zero field, spin rotation symmetry gives one state per $M=-S,\ldots,S$ in each spin-$S$ multiplet. The text following Fig.~2 of Ref.~\cite{tp} associates panel (d) with stability of AF$_2$. The entry in Eq.~(24) occurs there only as one triplet at zero field. The central component of that triplet also has $M=0$. Searching only that block for the energy would miss the problem. For every uniform field the known singlet $D$ already lies lower, at $-17/4$.
+
+One can recover the singlet energies in panel (d) without assigning a phase label. Taking $\det((E-e)S-W^{\mathsf T}AW)/\det S$ gives
+\[
+ \det(EI-H_0)=(4E+9)(4E+17)(64E^3+400E^2+364E-501)/1024 .
+\]
+The lowest singlet lies near $-4.675423$. This test distinguishes the printed energy from whatever state the authors intended to label. It cannot determine what was used to generate their figures.
+
+\head{11 \quad EVIDENCE AND LIMITS}{What the proofs check}
+The formal development uses Boolean configurations and integer amplitudes for the unnormalized vectors. The coefficients of the Hamiltonian range over the reals. Every matrix element in the spin calculation has explicit conventions, including the factor of four in the swap representation. The orthogonal projection is unique on the twelve designated edge coordinates. Function values outside these coordinates are irrelevant.
+
+\sub{Three independent ways to check the calculation}
+\textbf{Symbolic argument.} Equations (2)--(7) reduce the physical calculation to swap identities, a four-vector Gram matrix and four rows of signed edge incidence. This yields the variance and the Euclidean distance formula with no optimization routine.
+
+\textbf{Lean.} The supplied modules check the matching enumeration, signs, kernel and deletion law, singlet equations, variance, nearest balanced Hamiltonian, balanced flow and both graph counts. They also check the translation of the two seeds from Ref.~\cite{deb} and the obstruction in Table 5. For Theorem 5 they verify the real equivalence, construct witnesses and check the two bilinear forms before the column operation. The transcription of publications is external input. The formal proofs make no assertion about the experimental adequacy of the chosen Hamiltonian.
+
+\textbf{Exact replay.} A separate standard-library calculation constructs the $64\times64$ operators directly from the longitudinal and spin-flip terms. It compares all 144 covariance entries with the Gram formula, checks idempotence, runs exact rational elimination and enumerates the 4,096 subsets. It optionally parses the original arXiv source and requires the input hash. At the zero-field parameters of Table 4, the shifted matrix $H-E_D I$ has rank 63 by this calculation. Thus the replacement vector is unique up to scalar at that point. This rank and the sector nullities in Table 6 are computational checks. Degeneracy is possible elsewhere.
+
+\sub{Discussion}
+A state written in a redundant family has two types of constraints. Removing edges can destroy the redundancy. Changing the strength of an existing interaction can leave every drawing intact while moving the state away from stationarity. For this octahedron the distinction can be quantified without diagonalizing a new Hamiltonian. All four loop gaps together give the exact energy spread and the least adjustment to restore stationarity.
+
+The result does not identify a unique chemical resonance structure. Nor does it extend automatically to anisotropic exchange, variable orbital populations or further interactions. A useful extension would classify when a collection of recoupling relations yields a projector in physically fixed units. The eigenvalues need not all coincide for a general covariance matrix.
+
+\smallskip
+\tagline{\textbf{Availability.} The \href{https://github.com/graviterra/mathematics/tree/main/preprints/v6-variance/2026-12-17}{research package} contains this source, a precedent audit, Lean files and an exact replay. The \href{https://www.graviterra.org/v6-variance}{interactive experiment} varies individual exchange strengths. This preprint has not undergone journal peer review.}
+
+\newpage
+{\sffamily\bfseries\small\color{rust}12 \quad SOURCES\par}
+\renewcommand{\refname}{\color{ink}References and attribution}
+\small
+\begin{thebibliography}{99}
+\setlength{\itemsep}{3pt}\setlength{\parskip}{0pt}
+\bibitem{deb} M. Deb and A. K. Ghosh, \paper{https://doi.org/10.1140/epjd/e2017-80179-5}{Thermally stable multipartite entanglements in the frustrated Heisenberg hexagon}, Eur. Phys. J. D \textbf{71}, 173 (2017). See \href{https://arxiv.org/pdf/1706.08787\#page=17}{seeds, p.~17}, Tables I and II, state 38.
+\bibitem{ks} P. Kowalewska and K. Szałowski, \paper{https://doi.org/10.1016/j.jmmm.2019.165933}{Magnetocaloric properties of V$_6$ molecular magnet}, J. Magn. Magn. Mater. \textbf{496}, 165933 (2020). \href{https://arxiv.org/pdf/1909.00242\#page=3}{Eq.~(1) and parameters}.
+\bibitem{tp} J. Torrico and J. A. Plascak, \paper{https://doi.org/10.1103/PhysRevE.102.062116}{Ground state and thermodynamic properties of spin-1/2 isosceles Heisenberg triangles for V$_6$-like magnetic molecules}, Phys. Rev. E \textbf{102}, 062116 (2020). We checked \href{https://arxiv.org/pdf/2011.12266v1\#page=4}{arXiv:2011.12266v1, pp.~4--5}, Eqs.~(22)--(24) and Fig.~2.
+\bibitem{beach} K. S. D. Beach and A. W. Sandvik, \paper{https://arxiv.org/abs/cond-mat/0605103}{Some formal results for the valence bond basis}, Nucl. Phys. B \textbf{750}, 142--178 (2006), Eq.~(25).
+\bibitem{wilde} J. Wildeboer and A. Seidel, \paper{https://arxiv.org/abs/1101.1621}{Linear independence of nearest-neighbor valence-bond states in several two-dimensional lattices}, Phys. Rev. B \textbf{83}, 184430 (2011).
+\bibitem{benz} E. C. da Silva, J. Gerratt, D. L. Cooper and M. Raimondi, \paper{https://doi.org/10.1063/1.467505}{Study of the electronic states of the benzene molecule using spin-coupled valence bond theory}, J. Chem. Phys. \textbf{101}, 3866--3887 (1994).
+\bibitem{schnack} J. Schnack and M. Luban, \paper{https://arxiv.org/abs/cond-mat/0009330}{Rotational modes in molecular magnets with antiferromagnetic Heisenberg exchange}, Phys. Rev. B \textbf{63}, 014418 (2000), Eq.~(8).
+\bibitem{karl} K. Karľová, J. Strečka and J. Richter, \paper{https://arxiv.org/abs/1611.03281}{Enhanced magnetocaloric effect in a proximity of magnetization steps and jumps of spin-1/2 XXZ Heisenberg regular polyhedra}, arXiv:1611.03281, Eq.~(8).
+\bibitem{solyom} J. Sólyom and J. Zittartz, \paper{https://arxiv.org/abs/cond-mat/9910356}{Exact trimer ground states on a spin-1 chain}, Europhys. Lett. \textbf{50}, 389 (2000), Eq.~(4).
+\bibitem{qi} X.-L. Qi and D. Ranard, \paper{https://doi.org/10.22331/q-2019-07-08-159}{Determining a local Hamiltonian from a single eigenstate}, Quantum \textbf{3}, 159 (2019), Sec.~2.
+\bibitem{chertkov} E. Chertkov and B. K. Clark, \paper{https://doi.org/10.1103/PhysRevX.8.031029}{Computational inverse method for constructing spaces of quantum models from wave functions}, Phys. Rev. X \textbf{8}, 031029 (2018).
+\bibitem{schmidt} H.-J. Schmidt, \paper{https://doi.org/10.1088/0305-4470/38/10/005}{Spin systems with dimerized ground states}, J. Phys. A \textbf{38}, 2123--2143 (2005), Theorem 1 and Eq.~(50).
+\bibitem{richter} H.-J. Schmidt and J. Richter, \paper{https://doi.org/10.1088/1751-8113/43/40/405205}{Exact ground states for coupled spin trimers}, J. Phys. A \textbf{43}, 405205 (2010).
+\bibitem{petrovich} F. Petrovich, R. Rossignoli and N. Canosa, \paper{https://doi.org/10.1103/PhysRevA.110.052213}{Covariance-based method for eigenstate factorization and generalized singlets}, Phys. Rev. A \textbf{110}, 052213 (2024).
+\bibitem{liskovets} V. A. Liskovets, \paper{https://cs.uwaterloo.ca/journals/JIS/VOL3/LISK/Derseq.pdf\#page=12}{Some easily derivable integer sequences}, J. Integer Sequences \textbf{3} (2000), Sec.~4.1.7.
+\bibitem{luban} M. Luban et al., \paper{https://doi.org/10.1103/PhysRevB.66.054407}{Heisenberg spin triangles in V$_6$-type magnetic molecules. Experiment and theory}, Phys. Rev. B \textbf{66}, 054407 (2002).
+\bibitem{rous} I. Rousochatzakis et al., \paper{https://doi.org/10.1103/PhysRevLett.94.147204}{Hysteresis loops and adiabatic Landau--Zener--Stückelberg transitions in the magnetic molecule V$_6$}, Phys. Rev. Lett. \textbf{94}, 147204 (2005).
+\bibitem{corti} M. Corti et al., \paper{https://doi.org/10.1063/1.3545806}{Ground state of the magnetic molecule V$_6$ determined by broadband electron spin resonance at low frequency}, J. Appl. Phys. \textbf{109}, 07B104 (2011).
+\end{thebibliography}
+\end{document}
