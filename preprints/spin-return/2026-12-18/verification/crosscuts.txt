@@ -1,0 +1,8 @@
+All nine Pauli sector polynomials agree. Shifted degrees [3, 2, 5, 4, 3, 2, 1, 0, 0]
+t=1. 38 collisions. (ground, lowest singlet) [((0, -1), (0, -1))]
+t=3/2. 25 collisions. (ground, lowest singlet) [((1, 1), (0, -1)), ((1, 1), (0, 1))]
+  Singlet switch at 2k in (554487/476449, 721285/619772)
+t=2. 33 collisions. (ground, lowest singlet) [((0, -1), (0, -1)), ((0, 1), (0, 1))]
+  Singlet switch at 2k in (1201332/1010209, 177469/149235)
+Signed width central difference for ((1, 1), (0, 1), (0, -1)) rounds to +4.619664.
+Signed width central difference for ((0, -1), (1, 1), (0, 1)) rounds to -0.932221.

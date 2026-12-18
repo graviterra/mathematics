@@ -1,5 +1,9 @@
 # Edition history
 
+## 18 December 2026 · Which singlet comes back?
+
+[Permutation cycles and ground-state symmetry](preprints/spin-return/2026-12-18/) compares two eight-site rings, verifies a finite criterion in Lean and connects the traces to the marked decoder family. The edition includes five complementary replays, a literature review and a verification supplement.
+
 ## 18 December 2026 · A finite test for exact independence
 
 [One chain of subspaces](preprints/gaussian-flags/rational-approximation/) controls arbitrary rational matrix tests for a fixed finite arrangement with compatible projections. The release includes a four-dimensional counterexample to checking only sums and intersections, a separated-score inequality and two obstructions to polynomial constructions. General finite rational approximation remains open. [Six-module replay](preprints/gaussian-flags/rational-approximation/fresh-replay.log)

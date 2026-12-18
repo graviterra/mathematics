@@ -1,0 +1,17 @@
+Focused build with cached dependencies. Selected progress records.
+bounded Lean build: exact topological plan contains 5596 modules
+bounded Lean build: dependency selection contains 13 modules
+bounded Lean build: [1/5596] cached TetraStereo/KernelOnly.lean
+bounded Lean build: [2/5596] cached TetraStereo/Combinatorics/UniversalSpinFilter.lean
+bounded Lean build: [3/5596] cached TetraStereo/Combinatorics/UniversalSpinAnnihilator.lean
+bounded Lean build: [4/5596] cached TetraStereo/Combinatorics/UniversalSpinCharacter.lean
+bounded Lean build: [5/5596] cached TetraStereo/Combinatorics/UniversalSpinWords.lean
+bounded Lean build: [6/5596] cached TetraStereo/Combinatorics/UniversalSpinCriterion.lean
+bounded Lean build: [7/5596] cached TetraStereo/Combinatorics/UniversalSpinCrossing.lean
+bounded Lean build: [8/5596] cached TetraStereo/Combinatorics/UniversalSpinCycles.lean
+bounded Lean build: [9/5596] cached TetraStereo/Combinatorics/UniversalSpinUnitary.lean
+bounded Lean build: [10/5596] cached TetraStereo/Combinatorics/UniversalSpinGeneral.lean
+bounded Lean build: [11/5596] cached TetraStereo/Combinatorics/UniversalSpinMoments.lean
+bounded Lean build: [12/5596] cached TetraStereo/Combinatorics/UniversalSpinResults.lean
+bounded Lean build: [13/5596] TetraStereo/Combinatorics/UniversalSpinSeam.lean
+bounded Lean build: completed [13/5596] modules

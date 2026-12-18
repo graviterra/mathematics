@@ -1,0 +1,444 @@
+\documentclass[11pt]{article}
+\usepackage[letterpaper,left=1in,right=1in,top=.98in,bottom=1in,headheight=16pt]{geometry}
+\usepackage{amsmath,amssymb,amsthm,booktabs,microtype,xcolor,graphicx,tikz,fancyhdr,enumitem,hyperref}
+\definecolor{sea}{HTML}{006E67}
+\definecolor{ink}{HTML}{162940}
+\definecolor{rust}{HTML}{A73F1E}
+\definecolor{fog}{HTML}{E7F3F1}
+\definecolor{line}{HTML}{BBC9CA}
+\hypersetup{pdftitle={Permutation cycles and ground-state symmetry at a return in total spin},pdfauthor={Graviterra},colorlinks=true,linkcolor=sea,citecolor=sea,urlcolor=sea}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\small\sffamily\color{sea}Graviterra\enspace / \enspace Mathematical chemistry}
+\fancyhead[R]{\small\sffamily\color{ink}Which singlet comes back?}
+\fancyfoot[L]{\small\sffamily\color{ink}Research preprint\enspace ·\enspace 18 December 2026}
+\fancyfoot[R]{\small\sffamily\color{ink}\thepage}
+\renewcommand{\headrulewidth}{.34pt}
+\setlength{\parindent}{0pt}\setlength{\parskip}{5pt}\setlength{\emergencystretch}{2em}
+\renewcommand{\arraystretch}{1.16}\raggedbottom
+\newcommand{\head}[2]{\newpage{\sffamily\bfseries\small\color{rust}#1\par}\vspace{-1pt}{\Large\bfseries\color{ink}#2\par}\vspace{3pt}}
+\newcommand{\sub}[1]{\par\smallskip{\large\color{sea}\bfseries #1\par}}
+\newcommand{\captext}[1]{{\sffamily\small\color{ink}#1\par}}
+\newcommand{\sg}{\boldsymbol S}
+\newcommand{\ket}[1]{\lvert #1\rangle}
+\newcommand{\V}{\operatorname{Var}}
+\newcommand{\R}{\mathbb R}
+\newcommand{\HH}{\mathcal H}
+\newcommand{\GG}{\mathcal G}
+\newcommand{\kb}{k_{\rm B}}
+\newcommand{\tagline}[1]{\par\smallskip\noindent\colorbox{fog}{\parbox{\dimexpr\linewidth-2\fboxsep\relax}{\vspace{3pt}\hspace{6pt}\parbox{\dimexpr\linewidth-12pt\relax}{\color{ink}#1}\vspace{3pt}}}\par}
+\newcommand{\paper}[2]{\href{#1}{#2}}
+\newcommand{\Tr}{\operatorname{Tr}}
+\newcommand{\im}{\operatorname{im}}
+\newcommand{\Hom}{\operatorname{Hom}}
+\newcommand{\End}{\operatorname{End}}
+\newcommand{\bbC}{\mathbb C}
+\newcommand{\bbF}{\mathbb F}
+\newcommand{\refn}[3]{\par\hangindent=2em\noindent\makebox[2em][l]{\textcolor{sea}{[#1]}}\href{#2}{#3}}
+\newcommand{\key}[1]{\textbf{\color{sea}#1.}\enspace}
+\newcommand{\refurl}{https://github.com/graviterra/mathematics/tree/main/preprints/spin-return/2026-12-18}
+\newcommand{\repo}[1]{\href{\refurl}{#1}}
+\setlength{\abovedisplayskip}{6pt}\setlength{\belowdisplayskip}{6pt}
+\begin{document}
+\thispagestyle{empty}
+{\sffamily\bfseries\small\color{sea}GRAVITERRA \enspace / \enspace TETRASTEREO\hfill RESEARCH PREPRINT}\par
+{\color{sea}\hrule height 1pt}\vspace{12pt}
+{\huge\bfseries\color{ink}Permutation cycles and ground-state\\symmetry at a return in total spin\par}
+{\large\color{sea}An eight-site test of which singlet comes back\par}
+{\sffamily\small Graviterra\hfill 18 December 2026\par}
+\medskip
+\textbf{Abstract.} Two antiferromagnetic rings have the same sequence of ground spins as one bond is strengthened. Both begin in a singlet, pass through a triplet and return to a singlet. In one ring the returning singlet reverses its reflection parity. In the other it keeps it. Both rings have an odd number of coincidences between even and odd singlets. Only one coincidence exchanges the two lowest singlets, and it occurs while the triplet lies below both.
+
+\begin{center}
+\begin{tikzpicture}[x=10.2cm,y=1cm,font=\sffamily\small]
+\foreach \y/\k/\a/\b/\c/\col/\lab in {2.1/{1/2}/.388774/.680462/1/rust/{-},0/1/.223236/.605015/.301683/sea/{+}}{
+\node[anchor=east,font=\sffamily\bfseries] at (-.015,\y+.3) {$k=\k$};
+\node[anchor=east] at (-.015,\y-.26) {lowest singlet};
+\fill[rust] (0,\y) rectangle (\a,\y+.61);
+\fill[ink] (\a,\y) rectangle (\b,\y+.61);
+\fill[\col] (\b,\y) rectangle (1,\y+.61);
+\node[white] at (\a/2,\y+.3) {$0^-$};
+\node[white] at ({(\a+\b)/2},\y+.3) {$1^+$};
+\node[white] at ({(1+\b)/2},\y+.3) {$0^{\lab}$};
+\fill[rust] (0,\y-.34) rectangle (\c,\y-.18);
+\fill[sea] (\c,\y-.34) rectangle (1,\y-.18);
+\node at (\a,\y+.86) {\pgfmathparse{1+\a}\pgfmathprintnumber[precision=3,fixed zerofill]{\pgfmathresult}};
+\node at (\b,\y+.86) {\pgfmathparse{1+\b}\pgfmathprintnumber[precision=3,fixed zerofill]{\pgfmathresult}};}
+\draw[sea,thick] (.301683,-.33)--(.301683,-.69)--(.33,-.69);
+\node[anchor=west,sea] at (.33,-.69) {parity changes at $t\simeq1.301683$};
+\node at (0,-.69) {$t=1$};\node at (1,-.69) {$2$};
+\end{tikzpicture}
+\end{center}
+\captext{Figure 1. Thick bands show the ground spin and its reflection sign. Thin bands track the lowest singlet independently. Rust denotes odd parity, teal even singlet parity and navy the even triplet. The endpoints of each band are rounded.}
+
+For a fixed finite symmetry group we give an exact test from traces of exchange words. It recovers the representation on the entire ground space, including multiplicities, without choosing ground vectors. The same binary counts arise in a family of lattice quotients. We identify the coordinates needed for spin resolution and show what a single count loses.
+
+\tagline{Lean checks the general criteria and the reduced binary correspondence. Exact polynomial calculations certify the rings. The earlier lattice identification is a separate mathematical input.}
+\smallskip
+{\small\href{https://www.graviterra.org/spin-return}{Explore the two rings}\hfill \repo{Proofs, data and literature audits}\hfill \href{https://github.com/graviterra/stereolib/blob/main/docs/research-notes/spin-return.md}{Lean guide}}
+
+\head{01 \quad Physical model}{A reflection that survives every change of bond}
+Label eight distinguishable sites $0,\ldots,7$ cyclically. Each carries spin $\tfrac12$. Use units $\hbar=1$, zero applied field and unit exchange on the rim. Put $h_{ij}=\sg_i\cdot\sg_j$ and take
+\[
+ H(t,k)=\sum_{i=0}^7 h_{i,i+1\bmod 8}
+     +2(h_{02}+h_{06})+k h_{26}+t h_{35}.
+\]
+\begin{center}
+\begin{tikzpicture}[scale=.91,font=\sffamily]
+\foreach \i in {0,...,7}{\coordinate (p\i) at (90-\i*45:2.22);}
+\draw[line,densely dashed] (0,2.88)--(0,-2.88);
+\draw[ink,line width=1.2pt] (p0)--(p1)--(p2)--(p3)--(p4)--(p5)--(p6)--(p7)--cycle;
+\draw[ink,thick] (p6)--node[fill=white]{2}(p0)--node[fill=white]{2}(p2);
+\draw[sea,very thick] (p6)--node[fill=white]{$k$}(p2);
+\draw[rust,very thick] (p5)--node[fill=white]{$t$}(p3);
+\foreach \i in {0,...,7}{\node[circle,fill=ink,text=white,inner sep=3pt] at (p\i) {\i};}
+\node[anchor=west,text width=6.15cm,align=left] at (3,0) {\textbf{Figure 2.} The mirror fixes sites 0 and 4 and exchanges three pairs.\\[7pt]
+\textcolor{sea}{Hold $k$ at $1/2$ or $1$.}\\[3pt]\textcolor{rust}{Increase $t$ from $1$ to $2$.}\\[7pt]Every coupling is positive. The chords frustrate the alternating order favored by the rim.};
+\end{tikzpicture}
+\end{center}
+The reflection $R:i\mapsto-i\bmod 8$ preserves $H$ throughout. The degree-four vertices are $0,2,6$. Among them only $0$ has two degree-two neighbors. Once $0$ is fixed the other two may be exchanged. Fixing them individually fixes $1$ and $7$, then $3$ and $5$, then $4$. This proves the assertion even before the edge weights are used.
+
+\sub{What the readout distinguishes}
+A sector $S^\pm$ gives total spin and the eigenvalue of $R$. At $t=1,3/2,2$ the first run reads $0^-,1^+,0^-$ and the second $0^-,1^+,0^+$. In the second run the two endpoint singlets are orthogonal because they have different reflection signs. In the first run the signs agree. Their overlap is a separate question.
+
+The model describes localized spins. Its geometry specifies an exchange graph. It neither identifies a molecular compound nor predicts the symmetry of a molecular orbital. Earlier six-site calculations [1] motivate the return question. The added reflection label is what allows these two tests to disagree.
+
+\head{02 \quad Criterion}{What has to come back?}
+Let $\HH$ be a nonzero finite-dimensional complex Hilbert space. At three ordered controls $a,b,d$ let $H_x$ be Hermitian, $E_x$ its least eigenvalue and $V_x=\ker(H_x-E_x I)$. A fixed group action $U$ and a Hermitian observable $C$ commute with every $H_x$. For the ring take $C=(\sum_i\sg_i)^2$ and $s=S(S+1)$. Write $W_s=\ker(C-sI)$.
+
+\key{Definition}A return at $s$ means
+\[
+ V_a\subseteq W_s,\qquad V_b\cap W_s=\{0\},\qquad V_d\subseteq W_s .
+\]
+The intermediate ground space can carry several other spins. To test an endpoint use $CP_x=sP_x$, where $P_x$ is the ground projector. To test absence use $P_{W_s}P_b=0$. Commutation ensures the two projections at $b$ commute and their product projects onto the intersection.
+
+The return conceals a symmetry change when there is no single invertible $F:V_a\to V_d$ with $FU_a(g)=U_d(g)F$ for every $g\in G$. Here $U_x$ is the restricted action. We count all copies, compare the same group at both ends and allow arbitrary changes of basis.
+
+\tagline{\textbf{Theorem 1.} Given a return and a finite $G$, its ground symmetry changes exactly when some $g$ satisfies
+\[
+        \Tr(U(g)P_a)\ne\Tr(U(g)P_d).
+\]
+For a sum of site permutations with $G$ also acting by site permutations, the two sides can be obtained from weighted cycle counts by Theorem 2.}
+
+\key{Proof}Each restriction has the indicated trace, by decomposing $\HH$ into the range and kernel of its commuting projector. These traces are the characters of the two ground representations. Complex characters determine finite-group representations [2]. For example, averaging against each irreducible character extracts its multiplicity. Conversely, an intertwining isomorphism preserves all the traces. \hfill$\square$
+
+\sub{Two tempting shortcuts fail}
+At the five-state points below the reflection has trace $-1+1+3=3$, the same as on the even triplet alone. The identity separates dimensions five and three. Even at equal dimensions, checking just the generators can fail. For $C_2\times C_2$, the pairs of characters $(++)\oplus(--)$ and $(+-)\oplus(-+)$ agree on the two generators. Their traces on the product are $2$ and $-2$.
+
+\head{03 \quad From exchange words to traces}{Count the cycles of a product}
+Let $n$ sites have $D$ local states. On the product basis write $U(p)\ket{x}=\ket{x\circ p^{-1}}$ for a site permutation $p$. Use the same notation for a symmetry acting through a site permutation. Take
+\[
+ H=\sum_j w_j U(p_j),\quad H=H^\dagger,\qquad N=D^n .
+\]
+Each $p_j$ acts on the whole product basis. Individual terms need not preserve the weighted graph. The symmetry $g$ used to label a level must commute with $H$. For the ring, $h_{ij}=U((ij))/2-I/4$. On the symmetric and antisymmetric two-spin spaces the swap has signs $+1,-1$, giving energies $1/4,-3/4$ respectively. Include the scalar term in all moments.
+
+\key{Cycle recursion}Let $c(p)$ count cycles, including fixed points. Define
+\[
+ M_0(p)=D^{c(p)},\qquad
+ M_{\ell+1}(p)=\sum_j w_jM_\ell(pp_j).
+\]
+Then $M_\ell(p)=\Tr(U(p)H^\ell)$ for every $p$. At order zero the fixed basis strings have one free label per cycle. At the next order expand the leftmost factor of $H$ and use $U(p)U(p_j)=U(pp_j)$. This proves the identity by induction.
+
+\begin{center}
+\begin{tikzpicture}[font=\sffamily\small]
+\foreach \i/\c/\d in {0/sea/1,1/sea/2,2/sea/0,3/rust/3,6/sea/7,7/sea/6,8/rust/9,9/rust/8}{
+\node[circle,fill=\c,text=white,minimum size=6mm] at (\i,0) {\pgfmathparse{int(mod(\i,6)+1)}\pgfmathresult};
+\node[circle,draw=\c,minimum size=6mm] at (\i,-1.8) {\pgfmathparse{int(mod(\i,6)+1)}\pgfmathresult};
+\draw[\c,thick,->] (\i,-.32)--(\d,-1.47);}
+\node at (1.5,.68) {$(123)(4)$};
+\node at (7.5,.68) {$(12)(34)$};
+\node at (1.5,-2.48) {$(1+x^3)(1+x)$};
+\node at (7.5,-2.48) {$(1+x^2)^2$};
+\end{tikzpicture}
+\end{center}
+\captext{Figure 3. Each wiring has two cycles and trace four for binary labels. At exactly two down spins the traces are zero and two. The coefficients count fixed strings.}
+
+\sub{Which cycles matter?}
+The product $gp_{j_1}\cdots p_{j_\ell}$ supplies the cycles. Counting circuits of the exchange graph or tabulating the separate conjugacy classes of its bonds discards the order information. For instance $(12)(12)$ and $(12)(23)$ on three sites give traces eight and two. A swap splits or joins a cycle and hence doubles or halves a binary trace [3--5]. A signed linear combination can cancel many such contributions.
+
+\head{04 \quad Spectral selection}{A finite test that keeps every ground vector}
+Put $m_i=M_i(1)$ for the untwisted moments. At a candidate real energy $E$ let $q(z)=\sum_{j=0}^{N-1}q_jz^j$. Accept $q$ if
+\begin{align*}
+ q(E)&\ne0,\qquad \sum_j q_jm_j\ne0,\\
+ \sum_jq_j(m_{i+j+1}-E m_{i+j})&=0\qquad(0\le i<N).
+\end{align*}
+The second line is a shifted Hankel pencil applied to the coefficient vector, as in Prony methods [6]. The mass condition on the first line excludes a common kernel when the pencil is singular.
+
+\tagline{\textbf{Theorem 2.} An accepted polynomial exists precisely at the eigenvalues of $H$. At the least such $E$, for any accepted $q$,
+\[
+ \chi_0(g)=\Tr(U(g)P_0)=
+       \frac{\sum_j q_j M_j(g)}{q(E)} .
+\]
+Apply this separately at the two endpoints of Theorem 1. A difference at some $g$ is necessary and sufficient for a concealed change.}
+
+\key{Proof}Write the distinct eigenvalues as $\lambda$ with positive multiplicities $d_\lambda$. The residuals are
+\[
+ \sum_\lambda \lambda^i d_\lambda(\lambda-E)q(\lambda)=0 .
+\]
+The first as many equations as there are distinct eigenvalues form a Vandermonde system. Every coefficient vanishes, including at zero energy. Thus $q$ vanishes off $E$. Nonzero trace of $q(H)$ forces $E$ into the spectrum. Conversely, for an eigenvalue $E$, Lagrange interpolation gives a polynomial of degree below $N$ equal to one there and zero at the other eigenvalues. The spectral theorem now gives $q(H)=q(E)P_E$ for every accepted choice. Multiply by $U(g)$ and take traces. \hfill$\square$
+
+\sub{A failed filter and a shorter alternative}
+For $H=0$ on two dimensions, $E=1$ and $q(z)=z$, every residual vanishes although the candidate is absent. The mass test rejects it. At a multiple root one can remove the entire factor $(z-E)^{d_E}$ from the characteristic polynomial to obtain a valid filter.
+
+The certificate uses ordinary orders through $2N-1$ and twisted orders through $N-1$. Ordinary orders through $N$ already give the characteristic polynomial by Newton identities. With its distinct roots one may instead interpolate the projector directly [7]. The residual method tests one candidate without listing the others. Neither method guarantees numerical stability at large $N$.
+
+\head{05 \quad Resolving the spin}{Why the subtraction of adjacent weights works}
+For spin-$\tfrac12$ define
+\[
+ B_p(x)=\prod_{C\ {\rm cycle\ of}\ p}(1+x^{|C|}),\qquad
+ b_r(p)=[x^r]B_p(x),\qquad b_{-1}=0 .
+\]
+A fixed string with $r$ down spins selects whole cycles of total length $r$. This is the trace at magnetization $n/2-r$. For $0\le r\le n/2$, put $S=n/2-r$. Every multiplet of spin $T\ge S$ contributes one weight line at $S$, and those with $T>S$ contribute one at $S+1$. Site permutations commute with the global spin action, so the same multiplicity operator acts on both lines of a contributing copy. Subtraction leaves
+\[
+ f_S(p)=b_r(p)-b_{r-1}(p)=[x^r](1-x)B_p(x).
+\]
+This is the two-row character $\chi^{(n-r,r)}(p)$. Frobenius [8, §4, Eq. (10), p. 525] gives this very polynomial. The factor $1-x$ is the two-variable Vandermonde factor after specialization. Weighted permutation traces also occur in chemical spin statistics [9]. The multiplicity-space trace $f_S$ acquires a factor $2S+1$ on the entire spin sector.
+
+\sub{Project reflection after summing words}
+Let $M^{S}$ use the same recursion as before with initial data $f_S$. For an involutive site permutation $R$ commuting with $H$, the multiplicity-space moments in parity $\epsilon=\pm1$ are
+\[
+ m_\ell^{S,\epsilon}
+   =\tfrac12\big(M_\ell^{S}(1)+\epsilon M_\ell^{S}(R)\big).
+\]
+Indeed $(I+\epsilon U(R))/2$ projects to that sign. This identity holds after summation even if a particular bond breaks reflection.
+
+\begin{center}
+\begin{tabular}{lrrrrr}
+\toprule
+Eight sites & $S=0$ & $1$ & $2$ & $3$ & $4$\\\midrule
+Odd multiplicities &7&13&9&3&0\\
+Even multiplicities &7&15&11&4&1\\
+Total states &14&84&100&49&9\\\bottomrule
+\end{tabular}
+\end{center}
+\captext{Table 1. The reflection has cycle lengths $2,2,2,1,1$. The first two rows sum to 70 magnetic representatives. Restoring each spin degeneracy gives 256 states.}
+
+Theorem 1 needs only the full character once the spin return is established. This refinement makes it possible to determine the spin as well. It is part of the exact eight-site computation and the written argument. The Lean cycle theorem takes the return as a hypothesis.
+
+\head{06 \quad Arithmetic correspondence}{Which quotient is being counted?}
+A separate construction in sign systems [10,11] assigns a lattice quotient to each permutation of marked endpoints. Take $h=2^r\ge4$ vertices on each side of a bipartite graph and write $m=\lfloor(2h-3)/5\rfloor$. In the specified decoder family there are $m$ marked blocks and two reserved blocks. Permuting the right endpoints of the marks by $\pi$ merges the marked blocks along its cycles. The reserved blocks remain separate.
+
+Let $L_\pi$ be the integer points in the real span of the sign rows, and $\Gamma_\pi$ the lattice generated by half-differences of signed rows, including reversals. The earlier quotient theorem identifies $L_\pi/\Gamma_\pi$ with one bit per component subject to even totals on the two vertex sets, where a selected component contributes all its vertices. This identification is the arithmetic input here.
+
+\key{Proposition 3}Choose $m\ge n$ and extend a site permutation $p$ by $m-n$ fixed marks to $\widehat p$. Then
+\[
+ L_{\widehat p}/\Gamma_{\widehat p}\ \simeq\
+ \{x\in\bbF_2^n:x\circ p^{-1}=x\}\ \times\ \bbF_2^{m-n}.
+\]
+The two reserved blocks have independent parity columns. Once one assigns a bit to each cycle and each padding mark, the two parity equations have a unique solution in the reserved bits, linear in the assignments. Restriction to the marks and this extension are inverse. The identification respects any test on the $n$ physical bits. \hfill$\square$
+
+\tagline{Write $A(p)=2^{n-m}|L_{\widehat p}/\Gamma_{\widehat p}|$. The order after removing the padding factor is a trace, $A(p)=2^{c(p)}=\Tr U(p)$. Its base-two logarithm counts the cycles.}
+For eight sites take $h=32$, $m=12$. The raw count for identity is $4096$. For the reflection it is $512$. Dividing by 16 gives $256$ and $32$. Neither value yet refers to a particular energy.
+
+\sub{What Lean verifies}
+The reduced model starts with fixed physical bits, free padding and a prescribed function returning the two reserved bits. Lean proves the restriction equivalence for any predicate on physical bits and propagates the common factor through the entire moment recursion. The quotient theorem of [10,11] is used in writing. The sign graph and the physical exchange graph play different roles.
+
+\head{07 \quad Information in the counts}{How to recover the missing cycle lengths}
+One quotient order loses the distinction in Figure 3. A family of orders recovers it even if its individual classes are unavailable.
+
+\key{Corollary 4}For each $i$ put
+\[
+ d_i=1+\#\{j\ne i:A(p(ij))=2A(p)\}.
+\]
+Then $d_i$ is the length of the cycle containing $i$. In particular the orders for $p$ and at most $\binom{n}{2}$ modified permutations determine every magnetization trace.
+
+\key{Proof}Right multiplication by $(ij)$ exchanges two outgoing arrows. When the sites lie in the same cycle, following the arrows closes the two intervening arcs separately. The number of cycles increases by one. Otherwise the two original circuits concatenate and the number decreases by one [5]. The ratio therefore distinguishes exactly the other members of the cycle. If $a_j=\#\{i:d_i=j\}/j$, then
+\[
+               B_p(x)=\prod_{j=1}^n(1+x^j)^{a_j}.
+\]
+No orientation of a cycle is recovered or required. \hfill$\square$
+
+\sub{An exact way to see the connection}
+At either endpoint write $P_0=\sum_\ell u_\ell H^\ell$ with $u_\ell=q_\ell/q(E_0)$. For binary sites, substituting Proposition 3 into the recursion gives
+\[
+ \chi_0(g)=\sum_{\ell=0}^{N-1}u_\ell
+  \sum_{j_1,\ldots,j_\ell}
+  \left(\prod_{r=1}^{\ell}w_{j_r}\right)
+  A(gp_{j_1}\cdots p_{j_\ell}).
+\]
+The empty word contributes $u_0A(g)$. Thus the calculation samples many different quotients, combines their orders with exchange weights and selects the lowest energy. The symmetry of the ground space belongs to the sum. Identifying a single lattice quotient with that space would already fail for the identity example on the previous page.
+
+\sub{Independent arithmetic check}
+For every one of the $40\,320$ site permutations we built the 32-by-32 bipartite instance. A component enumeration tracked both parity bits and all nine Hamming weights. Its coefficients equalled 16 times the direct fixed-string counts. For one representative of each of the 22 cycle types, Smith forms of the $64\times124$ generator matrices also verified the indices. Reading the marked bits on integer representatives distinguished all $11\,936$ classes across these 22 tests.
+
+\head{08 \quad Exact experiment}{How we certified the two sweeps}
+Put $X=8E$, $A=2t$, $B=2k$, and $D_{ij}=\boldsymbol\sigma_i\cdot\boldsymbol\sigma_j=4h_{ij}$. In these variables
+\[
+ 8H=2\sum_i D_{i,i+1}+4(D_{02}+D_{06})+AD_{35}+BD_{26}.
+\]
+Use the nine nonempty sectors in Table 1. Write $P_{S,\epsilon}(X,A,B)$ for the monic characteristic polynomial per magnetic copy. At $B=1,2$ we divided adjacent fixed-magnetization determinants at each parity. For unrestricted $A,B$ we used kernels of the raising operator, and a third calculation projected the full Pauli system at zero magnetization using
+\[
+ \frac{I+\epsilon R}{2}
+ \prod_{r=0,\ r\ne S}^4\frac{C-r(r+1)I}{S(S+1)-r(r+1)} .
+\]
+On a nonorthogonal column basis $L$ of this image the matrix is $(L^*L)^{-1}L^*(8H)L$. These constructions agree over the rationals.
+
+\sub{A fourth calculation from cycles}
+We collected exchange words by their product in the permutation group. Spin and parity projection followed by Newton identities yielded characteristic polynomials. For example, writing $\det(XI-T)=\sum_{j=0}^d c_jX^{d-j}$ gives $c_0=1$ and $jc_j=-\sum_{i=1}^jc_{j-i}\Tr(T^i)$.
+
+For the interpolation test substitute $X+A+B$ for $X$. Each variable coupling now multiplies $I-D_{ij}=2(I-U((ij)))$ in the determinant. The ranks in order $0^-,0^+,1^-,1^+,2^-,2^+,3^-,3^+,4^+$ are
+\[
+                   3,\ 2,\ 5,\ 4,\ 3,\ 2,\ 1,\ 0,\ 0 .
+\]
+Indeed both variable swaps preserve each sector. Choosing more columns from either matrix than its rank gives a vanishing determinant term. Thus each coupling has separate degree at most five. The unshifted degree can reach 15.
+
+\tagline{Equality at $A,B\in\{1,\ldots,6\}$ means equality of all nine polynomials in $X,A,B$. Each of the 324 comparisons is a polynomial equality in $X$. The shift is essential to this grid argument.}
+
+At $A\in\{2,3,4\}$ and $B\in\{1,2\}$ we also compared 54 polynomials with the fixed-projection route. The cycle implementation aggregates a group of size $8!$. It is an independent finite check, with no claim of a general speed advantage.
+
+\head{09 \quad Energy ordering}{Odd intersection counts give opposite answers}
+For each fixed $k$, isolate the real zeros of all pairwise sector resultants on $1\le t\le2$. On these two cuts the discriminants do not vanish. All intersector events are simple, isolated and interior. The resultant is, up to sign, the product of cross-sector eigenvalue differences. Thus each simple zero exchanges exactly one pair of levels. Ordering the real roots at a rational point in each open cell determines the winner throughout that cell. At a ground crossing both adjacent sectors occur.
+
+\begin{center}
+\begin{tabular}{lcc}
+\toprule
+& $k=1/2$ & $k=1$\\\midrule
+All intersector events & 69 & 86\\
+Opposite-parity singlet events & 1 & 5\\
+Changes of lowest singlet & 0 & 1\\
+Triplet enters & 1.38877391 & 1.22323554\\
+Singlet switch above triplet & none & 1.30168262\\
+Triplet leaves & 1.68046202 & 1.60501476\\
+Final ground sector & $0^-$ & $0^+$\\\bottomrule
+\end{tabular}
+\end{center}
+\captext{Table 2. Intersections include excited levels. Positions are rounded. The rational isolator for the excited switch is $1183771/909416<t<486211/373525$.}
+
+The sign of the singlet resultant changes in both runs. This single sign tracks a product of 49 differences. In the first run the sole exchange occurs away from the bottom of the singlet spectrum. In the second, four of five exchanges leave the lowest singlet unchanged. The remaining one changes which singlet returns.
+
+\sub{Turn the control through ninety degrees}
+Hold $t$ fixed and increase $k$ from $1/2$ to $1$. We repeated the root isolation for three cuts. At $t=1$ there are 38 events and the odd singlet stays lowest. At $t=3/2$ there are 25 events. The lowest singlet changes sign at $k\simeq0.58189544$, while the even triplet stays below it. At $t=2$ there are 33 events and the switch at $k\simeq0.59459577$ occurs at ground level.
+
+\tagline{The pair of transverse cuts separates two questions experimentally within the model. Which singlet is lower? Is either singlet the ground state? Only the second question depends on comparison with the triplet.}
+
+These five cuts constrain a two-parameter diagram. They do not determine the connectivity of all its crossing curves.
+
+\head{10 \quad Local phase geometry}{Two ways for an interval to close}
+At two isolated controls both singlets and the even triplet occupy the ground space. Its dimension is $1+1+3=5$. Let $L,M,R$ denote these branches in descending order of $a_i=\partial_t E_i$, with $b_i=\partial_k E_i$. Each table entry denotes one certified point in the indicated neighborhood.
+
+\begin{center}
+\begin{tabular}{ccccc}
+\toprule
+$t_*$ & $k_*$ & $L,M,R$ & Middle wins near & Signed rate\\\midrule
+1.72338623 & 0.52371103 & $1^+,0^+,0^-$ & $k>k_*$ & $+4.620$\\
+0.97966637 & 1.92472147 & $0^-,1^+,0^+$ & $k<k_*$ & $-0.932$\\\bottomrule
+\end{tabular}
+\end{center}
+\captext{Table 3. Positions and rates are approximate. At fixed $k$ on the indicated side, increasing $t$ locally visits $L,M,R$. The second point is outside the two original runs.}
+
+\sub{Existence, separation and multiplicity}
+For $z=(X,A,B)$ use the cubes $\|10^{10}z-c_i\|_\infty\le1$ with centers in integer units
+\begin{align*}
+ c_1&=(-297620366268,34467724645,10474220630),\\
+ c_2&=(-302189098206,19593327441,38494429313).
+\end{align*}
+Let $F$ be the three occupied sector polynomials in the translated cube variable $u$. For $J=DF(0)$, the map $u-J^{-1}F(u)$ moves the origin by at most $1/2$ and has Lipschitz bound at most $1/4$ on each cube. The contraction principle isolates a unique common zero per cube. At that zero the coefficients of $(-1)^{\deg_X P}P(X-v,A,B)$ are positive apart from the three occupied constant terms, which vanish. This excludes every lower root for $v>0$ and proves simplicity per occupied magnetic copy.
+
+\sub{Which side opens?}
+Let $\Delta$ be the determinant with rows $(1,-4a_i,-4b_i)$ in order $L,M,R$. These are the energy-normalized derivative rows since $X=8E$ and $(A,B)=(2t,2k)$. Along a local tie, $t'_{ij}=-(b_i-b_j)/(a_i-a_j)$. Subtracting at $k=k_*$ gives
+\[
+ (t_{MR}-t_{LM})'=-\frac{\Delta}{16(a_L-a_M)(a_M-a_R)} .
+\]
+The signed difference is positive precisely when the middle branch wins on an interval locally. The strict slope order and determinant signs are certified by the bounds in the replay. Table 3 gives the numerical derivatives. We do not infer a global count of five-state points.
+
+\head{11 \quad Continuity}{Which symmetry changes force a crossing?}
+At a fixed spin suppose a finite nonempty set of symmetry labels has continuous lowest energies on a closed interval. Write $L_0,R_0$ for the sets of winning labels at its ends, retaining ties. Labels can denote symmetry types and ignore repeated copies. For the application the spatial group preserves each spin subspace.
+
+\tagline{\textbf{Theorem 5.} Every continuous interpolation of these endpoint energies contains a tie for the minimum at this spin in the open interval exactly when $L_0\cap R_0=\varnothing$.}
+
+\key{Proof}Suppose there is no interior tie. At each interior point a unique winner has positive gaps to all competitors. By continuity and finiteness it remains the winner in a neighborhood. The open interval is connected, so the winner is constant. Continuity places it in both endpoint sets. This contradicts disjointness.
+
+Conversely let $j$ be shared. Rescale the control to $u\in[0,1]$. Interpolate every energy linearly and add $u(1-u)$ to every label except $j$. The gaps above $j$ were nonnegative under linear interpolation. They now become strictly positive throughout the interior. \hfill$\square$
+
+\sub{The scope of the converse}
+The interpolation above ranges over independent continuous sector energies. Requiring them to arise from a specific exchange graph may prohibit that interpolation. Also, a symmetry change can consist of gaining a second copy or a further label at one endpoint. Then a shared winner can persist throughout. Theorem 1 detects changes in multiplicity even in this case.
+
+\sub{Where can the tie occur?}
+If this spin is absent from the global ground space throughout the open interval, all such ties are excited. A single intervening sample establishes no such location. In the $k=1$ run a unique odd winner at one end and a unique even winner at the other force a singlet tie somewhere. The exact ordering places it strictly inside the triplet interval. The sample at $t=3/2$ alone would have missed the location.
+
+\sub{Physical interpretation}
+At $t=1,3/2,2$ the ground spins agree in both runs. The transition positions differ. The ordered list of spins alone leaves the final parity undetermined. Distinguishing them requires information sensitive to the spatial action. This observation about the ideal Hamiltonian makes no assumption about an available spectroscopic probe or a material implementing the couplings.
+
+\head{12 \quad Arbitrary groups}{Measuring how much symmetry fails to return}
+Write $V=V_a$, $W=V_d$, $a'=\dim V$, $d'=\dim W$ and $\mathcal I=\Hom_G(V,W)$. With unitary representations of any group, finite or infinite, the following semisimple matrix-space equality [12] gives a quantitative version of the test.
+
+\tagline{\textbf{Theorem 6.} In finite complex dimension,
+\[
+ \min_{f\in\mathcal I}\dim\ker f
+  =\max_{\substack{X\le V,\ Y\le W\\ A X\subseteq Y\ \forall A\in\mathcal I}}
+   (\dim X-\dim Y).
+\]
+Symmetry changes exactly when the endpoint dimensions differ or the displayed deficit is positive.}
+
+\key{Proof}For any admissible pair $(X,Y)$, rank-nullity on $f|_X$ gives the lower bound on $\dim\ker f$. Choose $f$ of maximum rank and put $K=\ker f$. Any equivariant map $K\to(\im f)^\perp$ must vanish. Otherwise extending it by zero on $K^\perp$ and adding it to $f$ increases rank. The invariant orthogonal complements exist by unitarity. Hence $AK\subseteq\im f$ for every $A\in\mathcal I$.
+
+Let $d:W\to V$ invert $f$ from its image to $K^\perp$ and vanish on the orthogonal complement of that image. This map intertwines. Take
+\[
+ X=\operatorname{span}\{Bv:B\in\End_G(V),\ v\in K\},\qquad Y=fX .
+\]
+For $v\in K$, $ABv$ belongs to $\im f$ as $AB\in\mathcal I$. Thus $ABv=f(dAB)v\in Y$. This gives $AX\subseteq Y$. Since $K\subseteq X$, rank-nullity gives $\dim X-\dim Y=\dim K$. Equal dimensions and zero kernel give an isomorphism. \hfill$\square$
+
+\sub{The witness has a known name}
+Ivanyos, Karpinski, Qiao and Santha [12] treat homomorphisms of semisimple modules. Apply their result to the algebra spanned by the simultaneous action on $V\oplus W$. Even the first image in their second Wong sequence agrees with this witness. With spans understood, $fX\subseteq\mathcal I K$ since $fB$ intertwines. Conversely $Av=f(dA)v$ for $v\in K$, so $Y=\mathcal I K$. Then $f^{-1}(Y)=X$ and $\mathcal I X=Y$. The sequence has stabilized. We give the proof to identify what the formalization checks.
+
+\head{13 \quad Context}{What was already known}
+\sub{Exchange words and inserted operators}
+Handscomb developed a quantum Monte Carlo expansion and applied it to a Heisenberg ferromagnet [3]. Fukushima and Kuramoto [4] explicitly computed finite-cluster moments of powers of the Hamiltonian, including moments with an exchange inserted. Fukushima [5] gave the cycle trace and the split-or-join rule. These precedents supply the combinatorial mechanism in Sections 03 and 07. Signed exchange weights here need no probability interpretation.
+
+Chen and coauthors [13] used reflection inside a thermal trace. At fixed finite size,
+\[
+ e^{\beta E_0}\Tr(U(g)e^{-\beta H})
+ =\chi_0(g)+\sum_{E>E_0} e^{-\beta(E-E_0)}\Tr(U(g)P_E).
+\]
+Taking $\beta\to\infty$ therefore recovers the same character. Dividing by the ordinary partition function instead gives $\chi_0(g)/\dim V_0$ in the limit, which can lose multiplicities. Section 04 carries out exact selection at finite degree.
+
+\sub{Low levels in frustrated magnets}
+Kumar and Soos [14] followed the triplet gap and the energy of the lowest opposite-inversion singlet in frustrated systems with a singlet ground state. Our paired test lets the triplet become the ground sector. The lowest singlet can then switch its reflection sign without an accompanying ground crossing. Keeping both controls exposes the failure of the all-energy crossing count.
+
+\sub{Finite amounts of group information}
+At most $a'd'$ group elements suffice to impose all intertwining equations. Start with $\Hom(V,W)$ and add a violated equation whenever possible. Each step lowers dimension. This is an existence bound for arbitrary groups.
+
+For a finite group generated as a monoid by the chosen letters, characters need only be compared on words of length below $(a')^2+(d')^2$. Indeed, span the simultaneous pairs of endomorphisms reached by words of length at most $j$. Starting at the identity, this span grows until it stabilizes under right multiplication by every letter. The difference of traces is linear on it. This is also the weighted-automata argument in [15].
+
+\tagline{Our contribution is the combined test, its formal development, the explicit decoder correspondence and the paired ring calculations. We found direct precedents for the component methods. The search cannot establish historical priority for their combination.}
+
+\head{14 \quad Evidence and availability}{How to reproduce the result}
+\sub{Formal statements}
+The \href{https://github.com/graviterra/stereolib/blob/main/docs/research-notes/spin-return.md}{proof guide} links the 12 Lean modules. In the following list each suffix follows \texttt{UniversalSpin}. The modules share a local dependency, \texttt{KernelOnly}.
+\begin{itemize}[leftmargin=1.3em,itemsep=2pt,topsep=2pt]
+\item \texttt{Character}, \texttt{Words}, \texttt{Unitary} and \texttt{General} compare actions by characters, bounded words and the dimension deficit.
+\item \texttt{Filter}, \texttt{Annihilator} and \texttt{Moments} recover spectral projectors and traces. \texttt{Criterion} expresses spin return with commuting observables.
+\item \texttt{Cycles} and \texttt{Results} turn the finite test into the exchange recursion, conditional on a return. \texttt{Seam} treats the reduced selection model. \texttt{Crossing} proves the continuous interpolation criterion.
+\end{itemize}
+The bounded development builds used Lean 4.28.0, a 4 GiB aggregate memory limit and zero swap. Kernel-only checks cover 43 distinct declarations. They allow the usual principles of propositional extensionality, choice and quotient soundness. Dependencies were cached and the package manager reported local modifications. This record does not establish an independent clean rebuild.
+
+\sub{Computations and separate arguments}
+The \repo{reproduction package} contains five Python scripts with reference output, source hashes and build instructions. The calculations require SymPy. The two longitudinal cuts, three transverse cuts and local boxes are exact computational certificates. Rounded positions and finite-difference rates aid interpretation. The full arithmetic identification, Corollary 4, the fixed-weight reduction and the eight-site results are outside the Lean proof.
+
+The model assumes exact exchange symmetry and finite dimension. A perturbation that breaks reflection removes the parity distinction. The calculations do not show that all perturbed crossings are avoided. They also make no inference about a thermodynamic limit.
+
+\sub{Research record}
+Graviterra, TetraStereo project. Codex and collaborating agents developed the derivations, formal proofs, computations, literature audits and manuscript with AI assistance. Claude Fable 5.2 independently proposed the ground-character comparison and distinguished changed representations from disjoint support. Automated adversarial checks are recorded separately from external peer review.
+
+\tagline{To cite this version use Graviterra, \emph{Permutation cycles and ground-state symmetry at a return in total spin}, research preprint, 18 December 2026. The \repo{dated directory} contains the sources and the two literature supplements.}
+
+\head{15 \quad References}{Sources and related work}
+{\small
+Each reference links to its source. Page references to preprints use the linked version. The literature supplements contain further comparisons and source locations.
+\setlength{\parskip}{5pt}
+\refn{1}{https://github.com/graviterra/mathematics/tree/main/preprints/v6-reentry/2026-12-18}{Graviterra. \emph{When the singlet returns in a six-spin magnet}. TetraStereo research preprint (2026).}
+\refn{2}{https://math.mit.edu/~etingof/reprbook.pdf}{P. Etingof et al. \emph{Introduction to Representation Theory}. AMS, Student Mathematical Library 59 (2011), especially Theorem 3.6.2.}
+\refn{3}{https://doi.org/10.1017/S030500410003752X}{D. C. Handscomb. A Monte Carlo method applied to the Heisenberg ferromagnet. \emph{Proc. Cambridge Philos. Soc.} \textbf{60} (1964), 115--122.} See also \href{https://doi.org/10.1017/S0305004100040639}{the original 1962 method}.
+\refn{4}{https://arxiv.org/abs/cond-mat/0110550}{N. Fukushima and Y. Kuramoto. High Temperature Expansion for the SU($n$) Heisenberg Model in One Dimension. arXiv:cond-mat/0110550 (2001), after Eq. (6).}
+\refn{5}{https://arxiv.org/abs/cond-mat/0212123}{N. Fukushima. A New Method of the High Temperature Series Expansion. arXiv:cond-mat/0212123 (2002), Eq. (33) and following discussion.}
+\refn{6}{https://doi.org/10.1016/j.laa.2012.10.036}{D. Potts and M. Tasche. Parameter estimation for nonincreasing exponential sums by Prony-like methods. \emph{Linear Algebra Appl.} \textbf{439} (2013), 1024--1039, Eq. (2.6).}
+\refn{7}{https://arxiv.org/abs/1905.08109}{T.-C. Yen, R. A. Lang and A. F. Izmaylov. Exact and approximate symmetry projectors for the electronic structure problem on a quantum computer. arXiv:1905.08109 (2019), Eq. (8).}
+\refn{8}{https://faculty.fordham.edu/dswinarski/snchar/Frobenius1900.pdf}{G. Frobenius. Über die Charaktere der symmetrischen Gruppe. \emph{Sitzungsberichte der Königlich Preussischen Akademie der Wissenschaften} (1900), 516--534, p. 525.} See also \href{https://doi.org/10.1007/978-0-387-79852-3}{R. Goodman and N. R. Wallach, \emph{Symmetry, Representations, and Invariants} (2009), §9.1.3}.
+\refn{9}{https://doi.org/10.1063/1.441090}{K. Balasubramanian. A method for nuclear spin statistics in molecular spectroscopy. \emph{J. Chem. Phys.} \textbf{74} (1981), 6824--6829, §2.}
+\refn{10}{https://github.com/graviterra/stereolib/blob/main/docs/research-notes/seam-note.pdf}{Graviterra. \emph{Missing lattice classes in ring sign systems}. TetraStereo, §10.}
+\refn{11}{https://github.com/graviterra/stereolib/blob/main/docs/research-notes/one-decoder.pdf}{Graviterra. \emph{One binary decoder, every rank gap}. TetraStereo, pp. 2--4.}
+\refn{12}{https://doi.org/10.1016/j.jcss.2015.04.006}{G. Ivanyos, M. Karpinski, Y. Qiao and M. Santha. Generalized Wong sequences and their applications to Edmonds' problems. \emph{J. Comput. Syst. Sci.} (2015).} See \href{https://arxiv.org/pdf/1307.6429}{preprint §6.3.1}.
+\refn{13}{https://arxiv.org/abs/1708.04034}{L. Chen, H.-X. Wang, L. Wang and W. Li. Conformal Thermal Tensor Network and Universal Entropy on Topological Manifolds. arXiv:1708.04034 (2017), p. 2.}
+\refn{14}{https://arxiv.org/abs/1309.7542}{M. Kumar and Z. G. Soos. Decoupled phase of frustrated spin-1/2 antiferromagnetic chains with and without long range order in the ground state. arXiv:1309.7542 (2013), p. 2.}
+\refn{15}{https://arxiv.org/abs/2009.01217}{S. Kiefer. Notes on Equivalence and Minimization of Weighted Automata. arXiv:2009.01217 (2020), Theorem 2.3.}
+}
+\end{document}
