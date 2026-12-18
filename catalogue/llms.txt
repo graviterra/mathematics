@@ -1,0 +1,35 @@
+# Graviterra
+
+> Mathematics, molecular geometry and formal verification. Explore results, study assumptions, source files and reproduction packages.
+
+## Research guides
+
+- [Findings](https://www.graviterra.org/findings) gives selected results, assumptions and supporting evidence.
+- [Mathematics](https://www.graviterra.org/mathematics) includes study families, theorems and open questions.
+- [Papers and data](https://raw.githubusercontent.com/graviterra/mathematics/main/preprints/README.md) groups preprints by subject and links to dated editions.
+- [Stereolib research notes](https://raw.githubusercontent.com/graviterra/stereolib/main/docs/research-notes/README.md) connects molecular questions with studies, Lean sources and data.
+- [Proof index](https://raw.githubusercontent.com/graviterra/mathematics/main/formalizations/THEOREMS.md) identifies formal statements.
+- [Verification](https://raw.githubusercontent.com/graviterra/mathematics/main/verification/README.md) describes the checks available for each collection.
+
+## Structured data
+
+- [Question catalogue (CSV)](https://raw.githubusercontent.com/graviterra/mathematics/main/catalogue/questions.csv) contains questions, evidence types and review links from the original catalogue.
+- [Formalization register (JSON)](https://raw.githubusercontent.com/graviterra/mathematics/main/formalizations/manifest.json) records the original families and source revision.
+- [Selected declarations (CSV)](https://raw.githubusercontent.com/graviterra/mathematics/main/formalizations/endpoints.csv) lists formal names and source locations.
+- [Stereolib module inventory (JSON)](https://raw.githubusercontent.com/graviterra/stereolib/main/source-modules.json) lists Lean import paths. Module availability alone does not certify a proof.
+- [File hashes](https://raw.githubusercontent.com/graviterra/mathematics/main/verification/SHA256SUMS) cover the mathematics edition.
+- [Website sitemap](https://www.graviterra.org/sitemap.xml) lists public pages.
+
+## Examples
+
+- [Zero sums in five dimensions](https://www.graviterra.org/mathematics#zakharov) distinguishes the formal prime cutoff from the open exact maximum.
+- [Chemical records](https://www.graviterra.org/findings#records) reports a finite conversion test for a model cage.
+- [Spin measurements](https://www.graviterra.org/clar-number) distinguishes a measurement setting from the number of preparations.
+- [Interactive experiments](https://www.graviterra.org/discoveries) and [Stereolib](https://www.graviterra.org/stereolib) offer interactive illustrations. Use the text guides above for evidence without JavaScript.
+
+## Citation and scope
+
+- [Mathematics citation guide](https://raw.githubusercontent.com/graviterra/mathematics/main/CITATION.md) distinguishes individual papers, packages and software.
+- [Stereolib citation metadata](https://raw.githubusercontent.com/graviterra/stereolib/main/CITATION.cff) identifies the software.
+
+For a specific result, cite the paper or note, version, section or theorem, and repository revision. Resolve relative paths against the containing document. Replace main with the relevant commit for a reproducible reference. Report assumptions alongside the claim. Distinguish written arguments, checked Lean statements, finite tests and experimental observations. Preprint availability alone does not establish peer review.

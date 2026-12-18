@@ -2,6 +2,18 @@
 
 [Research highlights](../README.md) · [Questions and findings](../CONTENTS.md) · [Proof registers and build records](README.md) · [Offline checks](../verification/)
 
+Start with the [original family index](#find-a-result) for studies 001–020. The [machine-readable register](manifest.json) records that selection. Later papers have their own targets and hypotheses.
+
+| Subject | Statements and proof maps |
+|---|---|
+| Lattices and zero sums | [Prime cutoff](#an-explicit-prime-cutoff-in-dimension-five) · [Vertex bounds](#the-numerical-interval-in-dimension-five) · [Empty simplices](#family-001) |
+| Reconstruction | [Reversible moves](#universal-reconstruction-of-finite-systems-of-reversible-moves) · [Binary rings](#how-many-sites-determine-a-ring) · [Pooled counts](#joint-motion-and-pooled-observations) · [Prime periods](#three-counts-recover-the-prime-period-of-a-damaged-ring) |
+| Probability | [Seven readings](../preprints/gaussian-flags/seven-closure/FORMAL.md) · [Independence](../preprints/gaussian-flags/rational-approximation/lean/TetraStereo/Combinatorics/RationalSplit.lean#L1066) · [Transport gap](../preprints/gaussian-flags/transport-gap/lean/TetraStereo/Combinatorics/FlagCost.lean#L2457) |
+| Spin and resonance | [Clar readout](../preprints/clar-readout/2026-12-18/verification.md#clar-readout-proof-map) · [Eight-site symmetry](../preprints/spin-return/2026-12-18/docs/papers/spin-symmetry-return/README.md#verification) · [Singlet return](../preprints/v6-reentry/2026-12-18/verification.md) · [Energy variance](../preprints/v6-variance/2026-12-17/verification.md) · [Benzene](../preprints/resonance/2026-12-17/BUILDING.md) |
+| Ring geometry | [Four marks](#one-direction-and-four-marks) · [Stable readings](#one-exact-reading-two-stable-readings) · [Twelve cells](#ring-reconstruction) |
+| Constraints | [Feasibility](#when-does-a-single-rational-step-decide-feasibility) · [Collisions](#an-invisible-tilt-can-hide-a-real-difference) · [Rates](#a-test-for-proposed-recovery-exponents) · [Circuits](#two-rings-per-multiplication) |
+| Arithmetic | [Family 020](#family-020) · [Local statements](arithmetic/) |
+
 ## One exact reading, two stable readings
 
 [Transcendence criterion](../preprints/ring-readings/2026-12-16/lean/TetraStereo/Combinatorics/UniversalMolJointRenameThreshold.lean) · [Two evaluations](../preprints/ring-readings/2026-12-16/lean/TetraStereo/Combinatorics/UniversalMolJointRenamePolarPair.lean) · [Exact metric](../preprints/ring-readings/2026-12-16/lean/TetraStereo/Combinatorics/UniversalMolJointRenamePolarMetric.lean) · [Optimizer classification](../preprints/ring-readings/2026-12-16/lean/TetraStereo/Combinatorics/UniversalMolJointRenameOptimum.lean) · [Sharp bounds](../preprints/ring-readings/2026-12-16/lean/TetraStereo/Combinatorics/UniversalMolJointRenameLaw.lean) · [Isotope positions](../preprints/ring-readings/2026-12-16/lean/TetraStereo/Combinatorics/UniversalMolJointRenameGraphFourTransition.lean) · [Both manuscripts](../preprints/ring-readings/2026-12-16/)

@@ -1,29 +1,33 @@
 # How to check a claim
 
-[**Six signed comparisons**](../preprints/gaussian-flags/transport-gap/) · [Proof map](../preprints/gaussian-flags/transport-gap/PROOF.md) · [Archive](../preprints/gaussian-flags/transport-gap/reproduction.zip) · [Fresh kernel replay](../preprints/gaussian-flags/transport-gap/fresh-replay.log)
+[Offline checks](#start-with-the-offline-checks) · [Lean evidence](#read-the-lean-evidence) · [File hashes](SHA256SUMS) · [Source boundaries](#source-boundaries) · [Papers](../preprints/)
 
-[**Clar readout · 18 December 2026**](../preprints/clar-readout/2026-12-18/verification.md) · [Proof inputs](../preprints/clar-readout/2026-12-18/lean/replay.tsv) · [Three exact checks](../preprints/clar-readout/2026-12-18/)
+| Area | Reproduction guides |
+|---|---|
+| Finite geometry | [Zakharov](#zakharovs-conjecture-in-dimension-five) · [Empty simplices](#empty-lattice-simplices) |
+| Reconstruction | [Reversible moves](#reversible-moves) · [Binary rings](#binary-rings) · [Arithmetic](#check-the-arithmetic-in-family-020) |
+| Probability and physics | [Gaussian filtrations](#gaussian-filtrations) · [Spin and resonance](#spin-and-resonance) |
+| Geometry | [Rings](#ring-geometry) · [Constraints](#constraints-and-uncertainty) · [Rounded distances](#check-a-molecular-shape-after-rounding) · [Families 012–019](#study-packages) |
 
-[**Finite rational independence**](../preprints/gaussian-flags/rational-approximation/) · [Six Lean modules](../preprints/gaussian-flags/rational-approximation/lean/TetraStereo/Combinatorics/) · [Fresh kernel replay](../preprints/gaussian-flags/rational-approximation/fresh-replay.log) · [Archive checksums](records/gaussian-flags.sha256)
+## Start with the offline checks
 
-[**Seven Gaussian readings**](../preprints/gaussian-flags/seven-closure/) · [Integral midpoint theorem](../preprints/gaussian-flags/seven-closure/MIDPOINT.md) · [Formal scope and replay instructions](../preprints/gaussian-flags/seven-closure/FORMAL.md) · [Kernel log](../preprints/gaussian-flags/seven-closure/fresh-replay.log) · [Archive checksums](records/gaussian-flags.sha256)
+From the collection root, use Python 3.11 or newer with the standard library. In a Git checkout, use the original LF line endings.
 
-[**Six-spin energy variance**](../preprints/v6-variance/2026-12-17/verification.md) · [Exact replay](../preprints/v6-variance/2026-12-17/check_v6_variance.py) · [Target hashes](../preprints/v6-variance/2026-12-17/lean/checked-targets.sha256) · [Release hashes](records/v6-variance.sha256)
+```sh
+python3 -B verification/check.py
+```
 
-[**Clar numbers and spin measurements**](../preprints/clar-readout/2026-12-17/verification.md) · [Exact finite checks](../preprints/clar-readout/2026-12-17/check_clar_readout.py) · [Lean target hashes](../preprints/clar-readout/2026-12-17/lean/checked-targets.sha256)
-
+The checker verifies [file digests](SHA256SUMS), the paper and question indexes, [theorem names and links](../formalizations/THEOREMS.md) against the [register](../formalizations/manifest.json), local declaration lines and both listening files. It independently enumerates 256 projected words and counts the matches of the four-note stencils. For the original library it reads 87 package references. Match a downloaded ZIP to [the original checksums](records/stereolib-packages.sha256). For families 012–019 it checks the versioned paths in each guide against the [register](../formalizations/manifest.json) and totals the recorded assertion counts. The offline checker downloads nothing and does not verify remote files.
 
 The original [Stereolib library](../preprints/library.csv) is pinned to revision `9419aa0`. Two 14 December development archives supply the local geometry extracts. The [studies in families 012–019](../preprints/) use a [second Stereolib revision](https://github.com/graviterra/stereolib/commit/a03da418a67a4122d98554c581d9f0e74ff4c3f0). The [manuscript archive](../manuscript/) includes the drafts and verification data. All [106 study packages](packages/) are available offline and covered by the edition manifest. Use the package checksums to verify each ZIP. Where the register describes remote sources it still refers to the historical pinned revision.
 
-[Gaussian filtrations](../preprints/gaussian-flags/) · [Two-bit replay](../preprints/gaussian-flags/absolute-filtration/#reproduction) · [Independence replay](../preprints/gaussian-flags/absolute-independence/#replay) · [Nested covariance](../preprints/gaussian-flags/nested-geometry/#verification) · [Archive checksums](records/gaussian-flags.sha256)
-
-[Benzene and fused-ring checks](../preprints/resonance/2026-12-17/BUILDING.md) · [Checked target hashes](../preprints/resonance/2026-12-17/lean/checked-targets.sha256) · [PDF and proof package digests](records/resonance.sha256)
-
-[One base for every ring](../preprints/ring-readings/2026-12-16/one-base-for-every-ring.md) · [What an optimal reading must forget](../preprints/ring-readings/2026-12-16/what-an-optimal-reading-must-forget.md) · [Replay instructions](../preprints/ring-readings/2026-12-16/BUILDING.md) · [Checksums](records/ring-readings.sha256)
-
-[Four marked positions on a ring](../preprints/four-marks/2026-12-16/BUILDING.md) · [Independent finite replay](../preprints/four-marks/2026-12-16/verify.mjs) · [PDF and proof package digests](records/four-marks.sha256)
+## Reversible moves
 
 [Universal reconstruction of finite systems of reversible moves](../preprints/reversible-reconstruction/2026-12-16/verification.md) · [PDF](../preprints/reversible-reconstruction/2026-12-16/universal-reconstruction.pdf) · [Source archive](../preprints/reversible-reconstruction/2026-12-16/reproduction.zip) · [Checksums](records/reversible-reconstruction.sha256). Run `sha256sum --check verification/records/reversible-reconstruction.sha256` from the repository root. The [inspection guide](../preprints/reversible-reconstruction/2026-12-16/BUILDING.md) covers 36 checked targets and their local dependencies.
+
+## Binary rings
+
+[Exact order of binary ring measurements](../preprints/ring-order/2026-12-16/REPLAY.md) · [Three archive checksums](records/ring-order.sha256). The package contains 294 Lean modules, a separate replay for the 15 additions, an integer census through length 21 and a direct check through length 13.
 
 The four supplements on six-site recovery share a nested set of Lean sources. Each archive preserves its own build plan, kernel replay log and hash manifest.
 
@@ -40,11 +44,43 @@ The four supplements on six-site recovery share a nested set of Lean sources. Ea
 
 [Unrestricted ring bound](../preprints/ring-order/2026-12-16/fourier/REPLAY.md) · [Archive checksum](records/ring-order-fourier.sha256). The supplement contains 314 Lean modules. The 20 additions passed a separate kernel replay.
 
-[Exact order of binary ring measurements](../preprints/ring-order/2026-12-16/REPLAY.md) · [Three archive checksums](records/ring-order.sha256). The package contains 294 Lean modules, a separate replay for the 15 additions, an integer census through length 21 and a direct check through length 13.
-
 [Ring observations and motion](../preprints/ring-observations/2026-12-16/) · 15 source packages with [SHA-256 checksums](records/ring-observations.sha256). Run `sha256sum --check verification/records/ring-observations.sha256` from the repository root, then verify the enclosed manifests after extracting each ZIP separately. The [1,470-site verification](../preprints/ring-observations/2026-12-16/four-counts/) includes an exact calculation with a saved output.
 
 [Three counts recover the prime period of a damaged ring](../preprints/ring-witnesses/2026-12-16/REPLAY.md) · Separate kernel replay of 371 modules, 104 fixed-pair witnesses, a partial adaptive obstruction and six registered-site strategies. [Archive checksum](records/ring-witnesses.sha256)
+
+## Gaussian filtrations
+
+[Gaussian filtrations](../preprints/gaussian-flags/) · [Two-bit replay](../preprints/gaussian-flags/absolute-filtration/#reproduction) · [Independence replay](../preprints/gaussian-flags/absolute-independence/#replay) · [Nested covariance](../preprints/gaussian-flags/nested-geometry/#verification) · [Archive checksums](records/gaussian-flags.sha256)
+
+[**Seven Gaussian readings**](../preprints/gaussian-flags/seven-closure/) · [Integral midpoint theorem](../preprints/gaussian-flags/seven-closure/MIDPOINT.md) · [Formal scope and replay instructions](../preprints/gaussian-flags/seven-closure/FORMAL.md) · [Kernel log](../preprints/gaussian-flags/seven-closure/fresh-replay.log) · [Archive checksums](records/gaussian-flags.sha256)
+
+[**Finite rational independence**](../preprints/gaussian-flags/rational-approximation/) · [Six Lean modules](../preprints/gaussian-flags/rational-approximation/lean/TetraStereo/Combinatorics/) · [Fresh kernel replay](../preprints/gaussian-flags/rational-approximation/fresh-replay.log) · [Archive checksums](records/gaussian-flags.sha256)
+
+[**Six signed comparisons**](../preprints/gaussian-flags/transport-gap/) · [Proof map](../preprints/gaussian-flags/transport-gap/PROOF.md) · [Archive](../preprints/gaussian-flags/transport-gap/reproduction.zip) · [Fresh kernel replay](../preprints/gaussian-flags/transport-gap/fresh-replay.log)
+
+## Spin and resonance
+
+[**Clar readout · 18 December 2026**](../preprints/clar-readout/2026-12-18/verification.md) · [Proof inputs](../preprints/clar-readout/2026-12-18/lean/replay.tsv) · [Three exact checks](../preprints/clar-readout/2026-12-18/)
+
+[**Clar numbers and spin measurements**](../preprints/clar-readout/2026-12-17/verification.md) · [Exact finite checks](../preprints/clar-readout/2026-12-17/check_clar_readout.py) · [Lean target hashes](../preprints/clar-readout/2026-12-17/lean/checked-targets.sha256)
+
+[Benzene and fused-ring checks](../preprints/resonance/2026-12-17/BUILDING.md) · [Checked target hashes](../preprints/resonance/2026-12-17/lean/checked-targets.sha256) · [PDF and proof package digests](records/resonance.sha256)
+
+[Return of total spin on eight sites](../preprints/spin-return/2026-12-18/docs/papers/spin-symmetry-return/README.md#verification) · [Verification audit](../preprints/spin-return/2026-12-18/docs/papers/spin-symmetry-return/verification-audit.md)
+
+[Six-spin singlet return](../preprints/v6-reentry/2026-12-18/verification.md) · [Adversarial audit](../preprints/v6-reentry/2026-12-18/adversarial-audit.md)
+
+[**Six-spin energy variance**](../preprints/v6-variance/2026-12-17/verification.md) · [Exact replay](../preprints/v6-variance/2026-12-17/check_v6_variance.py) · [Target hashes](../preprints/v6-variance/2026-12-17/lean/checked-targets.sha256) · [Release hashes](records/v6-variance.sha256)
+
+## Ring geometry
+
+[One base for every ring](../preprints/ring-readings/2026-12-16/one-base-for-every-ring.md) · [What an optimal reading must forget](../preprints/ring-readings/2026-12-16/what-an-optimal-reading-must-forget.md) · [Replay instructions](../preprints/ring-readings/2026-12-16/BUILDING.md) · [Checksums](records/ring-readings.sha256)
+
+[Four marked positions on a ring](../preprints/four-marks/2026-12-16/BUILDING.md) · [Independent finite replay](../preprints/four-marks/2026-12-16/verify.mjs) · [PDF and proof package digests](records/four-marks.sha256)
+
+The [eight further geometry studies](../preprints/geometry/2026-12-15/) have a [separate assertion register](../preprints/geometry/2026-12-15/ASSERTIONS.md) and [distribution checksums](records/geometry-supplement.sha256). The [supplementary checks](../preprints/geometry/2026-12-15/#how-to-check-a-result) explain how to compare the source and assertion lines with the portable packages. The offline edition checker covers file integrity for these additions.
+
+## Constraints and uncertainty
 
 [When does a single rational step decide feasibility?](../preprints/closed-search/2026-12-15/REPLAY.md) · 60 modules in the kernel replay. [Archive checksum](records/closed-search.sha256)
 
@@ -62,21 +98,7 @@ The four supplements on six-site recovery share a nested set of Lean sources. Ea
 
 [Two rings per multiplication](../preprints/triene-circuits/2026-12-15/REPLAY.md) · 111 modules in the kernel replay. [Archive checksum](records/triene-circuits.sha256)
 
-[The sharp limit of local selection tests](../preprints/hollow-selection/2026-12-15/REPLAY.md) · 13 modules in the kernel replay. [Archive checksum](records/hollow-selection.sha256)
-
 [A single sum carries the entire measurement field](../preprints/radical-chain/2026-12-15/REPLAY.md) · 115 modules in the kernel replay. [Archive checksum](records/radical-chain.sha256)
-
-The [eight further geometry studies](../preprints/geometry/2026-12-15/) have a [separate assertion register](../preprints/geometry/2026-12-15/ASSERTIONS.md) and [distribution checksums](records/geometry-supplement.sha256). The [supplementary checks](../preprints/geometry/2026-12-15/#how-to-check-a-result) explain how to compare the source and assertion lines with the portable packages. The offline edition checker covers file integrity for these additions.
-
-## Start with the offline checks
-
-From the collection root, use Python 3.11 or newer with the standard library. In a Git checkout, use the original LF line endings.
-
-```sh
-python3 -B verification/check.py
-```
-
-The checker verifies [file digests](SHA256SUMS), the paper and question indexes, [theorem names and links](../formalizations/THEOREMS.md) against the [register](../formalizations/manifest.json), local declaration lines and both listening files. It independently enumerates 256 projected words and counts the matches of the four-note stencils. For the original library it reads 87 package references. Match a downloaded ZIP to [the original checksums](records/stereolib-packages.sha256). For families 012–019 it checks the versioned paths in each guide against the [register](../formalizations/manifest.json) and totals the recorded assertion counts. The offline checker downloads nothing and does not verify remote files.
 
 ## Check the arithmetic in family 020
 
@@ -93,6 +115,14 @@ For [the 140 recorded products](../preprints/arithmetic/notes/mean-batches.csv),
 [Replay instructions](../preprints/arithmetic/notes/REPLAY.md) give the sampling, search and hashing conventions. The [experiment register](../preprints/arithmetic/notes/evidence.csv) records the populations, comparators and limitations. Some checks require additional mathematical software.
 
 ## Zakharov’s conjecture in dimension five
+
+The [explicit threshold proof](../preprints/zakharov/threshold-2026-12-16/) has 712 project modules. Verify `sha256sum -c verification/records/zakharov-threshold.sha256` before following its [replay guide](../preprints/zakharov/threshold-2026-12-16/REPLAY.md).
+
+The [upper bounds of 123 and 33](../preprints/zakharov/endpoint-2026-12-16/) use 572 project modules, 479 matched to the preceding replay and 93 checked separately. [Archive checksum](records/zakharov-endpoint.sha256) · [Replay instructions](../preprints/zakharov/endpoint-2026-12-16/REPLAY.md)
+
+### Additional tests and prior bounds
+
+[The sharp limit of local selection tests](../preprints/hollow-selection/2026-12-15/REPLAY.md) · 13 modules in the kernel replay. [Archive checksum](records/hollow-selection.sha256)
 
 The [bounded tests supplement](../preprints/zakharov/bounded-tests-2026-12-15/) has its own [source archive](../preprints/zakharov/bounded-tests-2026-12-15/reproduction.zip), [replay](../preprints/zakharov/bounded-tests-2026-12-15/REPLAY.md) and checksums. Run `sha256sum -c verification/records/zakharov-bounded-tests.sha256` from the repository root.
 
@@ -114,8 +144,6 @@ The [private point bound](../preprints/zakharov/three-2026-12-16/) adds 24 modul
 
 The [one-exception theorem](../preprints/zakharov/interior-2026-12-16/) checks 41 additional modules after matching all 438 dependencies of the private point bound. [Archive checksum](records/zakharov-interior.sha256) · [Replay instructions](../preprints/zakharov/interior-2026-12-16/REPLAY.md)
 
-The [upper bounds of 123 and 33](../preprints/zakharov/endpoint-2026-12-16/) use 572 project modules, 479 matched to the preceding replay and 93 checked separately. [Archive checksum](records/zakharov-endpoint.sha256) · [Replay instructions](../preprints/zakharov/endpoint-2026-12-16/REPLAY.md)
-
 [The ternary cap classification](../preprints/zakharov/cap-2026-12-16/) includes a fast [eight-layout check](../preprints/zakharov/cap-2026-12-16/distinctions.py), a [full computational replay](../preprints/zakharov/cap-2026-12-16/replay.sh) and the [archive checksum](records/zakharov-cap.sha256). No Lean build is required.
 
 [Simultaneous lattice reflections](../preprints/zakharov/reflections-2026-12-16/) · 535 project modules, including 52 ternary modules with 179 kernel-only checks. The [replay guide](../preprints/zakharov/reflections-2026-12-16/REPLAY.md) separates the geometric assumptions and finite calculations from the formal proofs. [Archive checksum](records/zakharov-reflections.sha256) · [File checksums](../preprints/zakharov/reflections-2026-12-16/SHA256SUMS)
@@ -126,9 +154,9 @@ The [cubic separation theorem](../preprints/zakharov/ratio-2026-12-16/) has 19 m
 
 The [interval proof](../preprints/zakharov/lattice-2026-12-16/) uses 405 modules. Run `sha256sum -c verification/records/zakharov-lattice.sha256` before following the [replay instructions](../preprints/zakharov/lattice-2026-12-16/REPLAY.md).
 
-The [explicit threshold proof](../preprints/zakharov/threshold-2026-12-16/) has 712 project modules. Verify `sha256sum -c verification/records/zakharov-threshold.sha256` before following its [replay guide](../preprints/zakharov/threshold-2026-12-16/REPLAY.md).
-
 The [direct descent study](../preprints/zakharov/descent-2026-12-15/) has 652 modules. Verify `sha256sum -c verification/records/zakharov-descent.sha256` before following its [replay guide](../preprints/zakharov/descent-2026-12-15/REPLAY.md).
+
+### Qualitative stabilization
 
 Check the [standalone archive](../preprints/zakharov/2026-12-15/reproduction.zip) before extraction with the following command.
 
@@ -147,6 +175,8 @@ sha256sum -c verification/records/empty-simplices.sha256
 ```
 
 The [audit](../preprints/empty-simplices/2026-12-15/AUDIT.md) distinguishes unconditional results, formal arithmetic under explicit hypotheses and written arguments.
+
+<a name="study-packages"></a>
 
 ## Check a study from families 012–019
 
