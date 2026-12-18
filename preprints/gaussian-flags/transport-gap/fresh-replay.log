@@ -1,0 +1,102 @@
+0dc8092cf0eaa95e4f16ad27ac2cc02bbdda4add73550f37cb0e876930250477  reproduction.zip
+PROOF.md: OK
+README.md: OK
+evidence/lean.log: OK
+lean/TetraStereo/Combinatorics/FlagCost.lean: OK
+lean/TetraStereo/Combinatorics/SignedExterior.lean: OK
+lean/lake-manifest.json: OK
+lean/lakefile.lean: OK
+lean/lean-toolchain: OK
+lean/replay.sh: OK
+bounded Lean build: exact topological plan contains 2 modules
+bounded Lean build: dependency selection contains 1 modules
+  TetraStereo.Combinatorics.FlagCost
+bounded Lean build: exact topological plan contains 2 modules
+bounded Lean build: dependency selection contains 1 modules
+  TetraStereo.Combinatorics.SignedExterior
+MemoryMax=4294967296 MemorySwapMax=0
+bounded Lean build: exact topological plan contains 2 modules
+bounded Lean build: dependency selection contains 1 modules
+bounded Lean build: [1/2] TetraStereo/Combinatorics/FlagCost.lean
+ℹ [1549/1549] Built TetraStereo.Combinatorics.FlagCost (19s)
+info: TetraStereo/Combinatorics/FlagCost.lean:89:0: 'Graviterra.Simultaneous.preserve_order' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FlagCost.lean:90:0: 'Graviterra.Simultaneous.approximate' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FlagCost.lean:127:0: 'Graviterra.Simultaneous.natural' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FlagCost.lean:608:0: 'Graviterra.TransportLeak.triangle' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FlagCost.lean:609:0: 'Graviterra.TransportLeak.map_loss' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FlagCost.lean:610:0: 'Graviterra.TransportLeak.transport_leak' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FlagCost.lean:611:0: 'Graviterra.TransportLeak.transport_distance' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FlagCost.lean:612:0: 'Graviterra.TransportLeak.one_flag' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FlagCost.lean:613:0: 'Graviterra.TransportLeak.two_flags' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FlagCost.lean:614:0: 'Graviterra.TransportLeak.triangular' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FlagCost.lean:615:0: 'Graviterra.TransportLeak.rank_square' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FlagCost.lean:616:0: 'Graviterra.TransportLeak.perturbed' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FlagCost.lean:617:0: 'Graviterra.TransportLeak.transport' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FlagCost.lean:618:0: 'Graviterra.TransportLeak.movement' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FlagCost.lean:619:0: 'Graviterra.TransportLeak.transport_XY' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FlagCost.lean:620:0: 'Graviterra.TransportLeak.compare_layers' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FlagCost.lean:621:0: 'Graviterra.TransportLeak.associated_graded' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FlagCost.lean:622:0: 'Graviterra.TransportLeak.transport_loss' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FlagCost.lean:767:0: 'Graviterra.TransportLeak.nil_of_strict' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FlagCost.lean:768:0: 'Graviterra.TransportLeak.word_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FlagCost.lean:769:0: 'Graviterra.TransportLeak.single_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FlagCost.lean:770:0: 'Graviterra.TransportLeak.strict_add' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FlagCost.lean:913:0: 'Graviterra.TransportLeak.canonical_transport' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FlagCost.lean:949:0: 'Graviterra.TransportLeak.canonical_transport_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FlagCost.lean:1098:0: 'Graviterra.FlagCost.contract' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FlagCost.lean:1201:0: 'Graviterra.FlagCost.Flag.Near.plus' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FlagCost.lean:1202:0: 'Graviterra.FlagCost.Flag.isometry' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FlagCost.lean:1318:0: 'Graviterra.FlagCost.Reads.add' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FlagCost.lean:1319:0: 'Graviterra.FlagCost.Compare.bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FlagCost.lean:1430:0: 'Graviterra.FlagCost.Flag.transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FlagCost.lean:1516:0: 'Graviterra.FlagCost.Flag.paths' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FlagCost.lean:1517:0: 'Graviterra.FlagCost.Flag.bridge' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FlagCost.lean:1665:0: 'Graviterra.FlagCost.Flag.joint_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FlagCost.lean:1738:0: 'Graviterra.FlagCost.Flag.build' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FlagCost.lean:1739:0: 'Graviterra.FlagCost.Flag.Change.trial' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FlagCost.lean:1828:0: 'Graviterra.FlagCost.Flag.integer_obstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FlagCost.lean:1829:0: 'Graviterra.FlagCost.Flag.zero_rigid' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FlagCost.lean:1830:0: 'Graviterra.FlagCost.Flag.product_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FlagCost.lean:1831:0: 'Graviterra.FlagCost.Flag.half_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FlagCost.lean:1952:0: 'Graviterra.FlagCost.RealScores.ordered' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FlagCost.lean:1953:0: 'Graviterra.FlagCost.RealScores.stable' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FlagCost.lean:1954:0: 'Graviterra.FlagCost.RealScores.Side.read' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FlagCost.lean:2019:0: 'Graviterra.FlagCost.RealScores.Match.trial' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FlagCost.lean:2117:0: 'Graviterra.FlagCost.RealScores.Board.reduce' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FlagCost.lean:2199:0: 'Graviterra.FlagCost.RealScores.separate' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FlagCost.lean:2200:0: 'Graviterra.FlagCost.RealScores.Board.estimate' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FlagCost.lean:2201:0: 'Graviterra.FlagCost.RealScores.Board.crossing' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FlagCost.lean:2202:0: 'Graviterra.FlagCost.RealScores.Board.pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FlagCost.lean:2247:0: 'Graviterra.FlagCost.RealScores.variance_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FlagCost.lean:2248:0: 'Graviterra.FlagCost.RealScores.Board.variance_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FlagCost.lean:2249:0: 'Graviterra.FlagCost.RealScores.Board.normalized' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FlagCost.lean:2405:0: 'Graviterra.TensorGap.avg_prod' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FlagCost.lean:2406:0: 'Graviterra.TensorGap.cross_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FlagCost.lean:2407:0: 'Graviterra.TensorGap.weighted' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FlagCost.lean:2408:0: 'Graviterra.TensorGap.tensor_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FlagCost.lean:2409:0: 'Graviterra.TensorGap.six' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FlagCost.lean:2410:0: 'Graviterra.TensorGap.spacing' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FlagCost.lean:2470:0: 'Graviterra.FlagCost.RealScores.Block.witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FlagCost.lean:2471:0: 'Graviterra.FlagCost.RealScores.tensor_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (1549 jobs).
+bounded Lean build: completed [1/2] modules
+replaying TetraStereo.Combinatorics.FlagCost
+MemoryPeak=809615360 SwapPeak=0
+replaying TetraStereo.Combinatorics.FlagCost
+MemoryMax=4294967296 MemorySwapMax=0
+bounded Lean build: exact topological plan contains 2 modules
+bounded Lean build: dependency selection contains 1 modules
+bounded Lean build: [1/2] TetraStereo/Combinatorics/SignedExterior.lean
+ℹ [975/975] Built TetraStereo.Combinatorics.SignedExterior (3.3s)
+info: TetraStereo/Combinatorics/SignedExterior.lean:118:0: 'Graviterra.SignedExterior.separated' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/SignedExterior.lean:167:0: 'Graviterra.SignedExterior.independent_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/SignedExterior.lean:168:0: 'Graviterra.SignedExterior.peak_deficit' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/SignedExterior.lean:238:0: 'Graviterra.SignedExterior.positive_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/SignedExterior.lean:239:0: 'Graviterra.SignedExterior.negative_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/SignedExterior.lean:240:0: 'Graviterra.SignedExterior.signed_transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/SignedExterior.lean:241:0: 'Graviterra.SignedExterior.signed_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (975 jobs).
+bounded Lean build: completed [1/2] modules
+replaying TetraStereo.Combinatorics.SignedExterior
+MemoryPeak=462508032 SwapPeak=0
+replaying TetraStereo.Combinatorics.SignedExterior

@@ -1,5 +1,9 @@
 # Edition history
 
+## 18 December 2026 · When averaging cannot erase the error
+
+[Six signed comparisons](preprints/gaussian-flags/transport-gap/) give a dimension-independent obstruction at fixed score cardinality. A simultaneous rounding argument handles real scores, including ties. Independent weighted products preserve the obstruction when the level count per block is bounded. [Scope and proof](preprints/gaussian-flags/transport-gap/PROOF.md) · [Two-module replay](preprints/gaussian-flags/transport-gap/fresh-replay.log)
+
 ## 18 December 2026 · Which singlet comes back?
 
 [Permutation cycles and ground-state symmetry](preprints/spin-return/2026-12-18/) compares two eight-site rings, verifies a finite criterion in Lean and connects the traces to the marked decoder family. The edition includes five complementary replays, a literature review and a verification supplement.

@@ -2,6 +2,8 @@
 
 **Graviterra · Research with ChatGPT Astra · 16–18 December 2026**
 
+[**Can averaging erase the error?**](transport-gap/) Independent signed blocks with fair two-level scores and total variance one retain at least **1/60** mean squared error in one of six comparisons. [Lean proves a positive bound](transport-gap/lean/TetraStereo/Combinatorics/FlagCost.lean#L2457) whenever each block uses at most a fixed number of real score levels.
+
 [**A finite test for exact independence**](rational-approximation/) reduces unbounded rational matrix tests to compatible projections and at most one rank check per nonzero chain entry per bin. The [four-dimensional witness](rational-approximation/lean/TetraStereo/Combinatorics/RationalWitness.lean) shows why sums and intersections alone can miss a dependence. [Approximation bounds](rational-approximation/LIMITS.md) leave the general finite rational problem open.
 
 [**Three coins give seven readings. Can they all fit?**](seven-closure/) The construction gives one rational limit with nested Gaussian laws and exact independence on separate linear blocks. Lean proves that every pair of model flags has a unique midpoint when tested against all filtrations of the distinguished lattice. [Metric midpoint](seven-closure/MIDPOINT.md) · [Continuous sums](seven-closure/FORMAL.md#what-determines-the-sum-of-two-continuous-flags) · [Proof outline](seven-closure/SEVEN.md) · [Kernel-checked results](seven-closure/FORMAL.md)
@@ -42,9 +44,10 @@ We use the terminology of Ulam.ai, [*Shtukas over Spec Z*, §§4–5](https://ww
 | [Two bits and extension tests](absolute-filtration/reproduction.zip) | [Proof map](absolute-filtration/#proof-map) | [Three modules](absolute-filtration/fresh-replay.log) |
 | [Independence and addition](absolute-independence/reproduction.zip) | [Verification scope](absolute-independence/#what-was-checked) | [Three modules](absolute-independence/fresh-replay.log) |
 | [Six readings and the seventh](nested-geometry/reproduction.zip) | [Verification scope](nested-geometry/#verification) | [One module](nested-geometry/fresh-replay.log) |
+| [Six signed comparisons](transport-gap/reproduction.zip) | [Frame hypotheses and bounds](transport-gap/PROOF.md) | [Kernel replay](transport-gap/fresh-replay.log) |
 | [Finite rational independence](rational-approximation/reproduction.zip) | [Proof](rational-approximation/INDEPENDENCE.md) | [Kernel replay](rational-approximation/fresh-replay.log) |
 | [Seven Gaussian readings](seven-closure/reproduction.zip) | [Proof map](seven-closure/FORMAL.md) | [Kernel replay](seven-closure/fresh-replay.log) |
 
 [Archive checksums](../../verification/records/gaussian-flags.sha256) · [How to cite this research](../../CITATION.md#gaussian-filtrations)
 
-Extract each ZIP into a separate directory. Follow the instructions in that directory's README. The four recorded replays use Lean 4.28.0 with one module per build. Check the build plans before running any Lean checks.
+Extract each ZIP into a separate directory. Follow the instructions in that directory's README. The recorded replays use Lean 4.28.0 with one module per build. Check the build plans before running any Lean checks.

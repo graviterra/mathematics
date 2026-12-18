@@ -34,6 +34,8 @@ On one 50-site graph, **128 mutually orthogonal states** can give identical join
 
 ## Gaussian filtrations and independence · 18 December 2026
 
+[**Can averaging erase the error in seven readings?**](gaussian-flags/transport-gap/) · [Bounds for arbitrary real levels](gaussian-flags/transport-gap/PROOF.md) · [Kernel replay](gaussian-flags/transport-gap/fresh-replay.log)
+
 [**A finite test for exact independence**](gaussian-flags/rational-approximation/) · [Finite criterion](gaussian-flags/rational-approximation/INDEPENDENCE.md) · [Limits on approximation](gaussian-flags/rational-approximation/LIMITS.md) · [Reproduction package](gaussian-flags/rational-approximation/reproduction.zip)
 
 [**Seven Gaussian readings with exact independence**](gaussian-flags/seven-closure/) · [How the two scales work](gaussian-flags/seven-closure/DIGITS.md) · [Metric midpoint](gaussian-flags/seven-closure/MIDPOINT.md) · [Lean proof map](gaussian-flags/seven-closure/FORMAL.md) · [Reproduction package](gaussian-flags/seven-closure/reproduction.zip)

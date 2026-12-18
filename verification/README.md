@@ -1,5 +1,7 @@
 # How to check a claim
 
+[**Six signed comparisons**](../preprints/gaussian-flags/transport-gap/) · [Proof map](../preprints/gaussian-flags/transport-gap/PROOF.md) · [Archive](../preprints/gaussian-flags/transport-gap/reproduction.zip) · [Fresh kernel replay](../preprints/gaussian-flags/transport-gap/fresh-replay.log)
+
 [**Clar readout · 18 December 2026**](../preprints/clar-readout/2026-12-18/verification.md) · [Proof inputs](../preprints/clar-readout/2026-12-18/lean/replay.tsv) · [Three exact checks](../preprints/clar-readout/2026-12-18/)
 
 [**Finite rational independence**](../preprints/gaussian-flags/rational-approximation/) · [Six Lean modules](../preprints/gaussian-flags/rational-approximation/lean/TetraStereo/Combinatorics/) · [Fresh kernel replay](../preprints/gaussian-flags/rational-approximation/fresh-replay.log) · [Archive checksums](records/gaussian-flags.sha256)

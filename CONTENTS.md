@@ -1,5 +1,7 @@
 # Twenty questions from ring geometry to arithmetic
 
+[**Can averaging erase the error in seven readings?**](preprints/gaussian-flags/transport-gap/) · [Six comparisons](preprints/gaussian-flags/transport-gap/PROOF.md) · [Lean proof](preprints/gaussian-flags/transport-gap/lean/TetraStereo/Combinatorics/FlagCost.lean#L2457)
+
 [**Can a finite test certify independence?**](preprints/gaussian-flags/rational-approximation/) · [One chain for every bin](preprints/gaussian-flags/rational-approximation/INDEPENDENCE.md) · [Obstructions](preprints/gaussian-flags/rational-approximation/LIMITS.md)
 
 [**How do seven readings fit in one rational geometry?**](preprints/gaussian-flags/seven-closure/) · [Threshold equality](preprints/gaussian-flags/seven-closure/DIGITS.md) · [Exact independence](preprints/gaussian-flags/seven-closure/INDEPENDENCE.md) · [Metric midpoint](preprints/gaussian-flags/seven-closure/MIDPOINT.md) · [Formal scope](preprints/gaussian-flags/seven-closure/FORMAL.md)

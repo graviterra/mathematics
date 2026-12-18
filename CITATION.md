@@ -38,6 +38,8 @@ For [Family 020](families/020/), give the numbered note and section, the reposit
 
 ### Gaussian filtrations
 
+For the finite rational bounds cite Graviterra (2026, December 18), [*Can averaging erase the error in seven readings?*](preprints/gaussian-flags/transport-gap/), research with ChatGPT Astra. The [proof map](preprints/gaussian-flags/transport-gap/PROOF.md) specifies the six frame comparisons and independent product assumptions.
+
 For the three-bit construction cite Graviterra (2026, December 17), [*Seven Gaussian readings with exact independence*](preprints/gaussian-flags/seven-closure/), research with ChatGPT Astra. For the continuous sum and [metric midpoint](preprints/gaussian-flags/seven-closure/MIDPOINT.md), cite the 18 December revision containing `SevenDistance.lean`. Distinguish the [written theorem](preprints/gaussian-flags/seven-closure/SEVEN.md) from the [Lean results](preprints/gaussian-flags/seven-closure/FORMAL.md).
 
 Cite Graviterra (2026, December 17), [*What can two readings tell us about a third?*](preprints/gaussian-flags/), research with ChatGPT Astra. Identify the specific note, revision, and any [archive checksum](verification/records/gaussian-flags.sha256) used. Credit [Ulam.ai, §§4–5](https://www.ulam.ai/archive/shtukas-over-spec-z.pdf#page=11) and the [released Lean framework](https://github.com/AndrewVSutherland/alpoge-anon-claude/tree/91ea0fd91b5fa65ae27c3b5a743ea0b3a856fb14/projects/13-abc-number-fields) for the underlying definitions.
