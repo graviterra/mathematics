@@ -52,6 +52,8 @@ The four supplements on six-site recovery share a nested set of Lean sources. Ea
 
 ## Gaussian filtrations
 
+[**The finite rational gap**](../preprints/gaussian-flags/arithmetic-depth/) · [Seven-module replay](../preprints/gaussian-flags/arithmetic-depth/fresh-replay.log) · [Archive](../preprints/gaussian-flags/arithmetic-depth/reproduction.zip) · [Checksums](records/gaussian-flags.sha256)
+
 [**Information and four comparisons**](../preprints/gaussian-flags/four-frames/) · [Six-module replay](../preprints/gaussian-flags/four-frames/fresh-replay.log) · [Archive](../preprints/gaussian-flags/four-frames/reproduction.zip) · [Checksums](records/gaussian-flags.sha256)
 
 [**29 cycles and one equation**](../preprints/gaussian-flags/one-octagon/) · [Seven-module replay](../preprints/gaussian-flags/one-octagon/fresh-replay.log) · [Archive](../preprints/gaussian-flags/one-octagon/reproduction.zip) · [Four-direction matrix replay](../preprints/gaussian-flags/four-directions/fresh-replay.log) · [Matrix archive](../preprints/gaussian-flags/four-directions/reproduction.zip) · [Checksums](records/gaussian-flags.sha256)

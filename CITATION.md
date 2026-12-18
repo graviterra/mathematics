@@ -40,6 +40,8 @@ For [Family 020](families/020/), give the numbered note and section, the reposit
 
 ### Gaussian filtrations
 
+For the uniform finite-dimensional obstruction cite Graviterra (2026, December 18), [*Seven readings cannot agree arbitrarily closely in finite rational geometry*](preprints/gaussian-flags/arithmetic-depth/), research with ChatGPT Astra. Cite [the signed model application](preprints/gaussian-flags/arithmetic-depth/GAP.md) separately from [the theorem on complementary bases](preprints/gaussian-flags/arithmetic-depth/lean/TetraStereo/Combinatorics/FanoGap.lean#L1393).
+
 For the finite entropy bound and limiting-law restrictions cite Graviterra (2026, December 18), [*Seven readings and the information a sum must hide*](preprints/gaussian-flags/four-frames/), research with ChatGPT Astra. Distinguish the written theorems from the [six Lean modules](preprints/gaussian-flags/four-frames/#what-lean-checked).
 
 For the compatibility equation and orbit bound cite Graviterra (2026, December 18), [*Seven readings, 29 independent cycles, one equation*](preprints/gaussian-flags/one-octagon/), research with ChatGPT Astra. For the example cite [*Four directions per reading give error 1/2*](preprints/gaussian-flags/four-directions/FOUR.md), same date. Identify the [kernel-checked components](preprints/gaussian-flags/one-octagon/#what-the-kernel-verified) separately from the geometric arguments.

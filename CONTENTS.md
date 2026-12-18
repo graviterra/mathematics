@@ -66,6 +66,8 @@ A family brings together arguments, examples and checks that address the same qu
 
 ### Gaussian filtrations
 
+[**Why does the mean error exceed 3/140?**](preprints/gaussian-flags/arithmetic-depth/) · [Seven lines and 84 comparisons](preprints/gaussian-flags/arithmetic-depth/GAP.md) · [Metric argument](preprints/gaussian-flags/arithmetic-depth/MOMENT.md) · [Kernel replay](preprints/gaussian-flags/arithmetic-depth/fresh-replay.log)
+
 [**What information must a sum leave unresolved?**](preprints/gaussian-flags/four-frames/) · [Matching and the one-quarter bound](preprints/gaussian-flags/four-frames/MATCHING.md) · [The exponent 12](preprints/gaussian-flags/four-frames/SHIFT12.md) · [Ordered directions](preprints/gaussian-flags/four-frames/FOUR.md)
 
 [**Can all 29 independent cycles be checked at once?**](preprints/gaussian-flags/one-octagon/) · [Group equation](preprints/gaussian-flags/one-octagon/ONE.md) · [The 1/2 example](preprints/gaussian-flags/four-directions/FOUR.md) · [Quantitative symmetry obstruction](preprints/gaussian-flags/one-octagon/SQUARES.md)

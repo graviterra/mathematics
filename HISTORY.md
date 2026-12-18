@@ -1,5 +1,9 @@
 # Edition history
 
+## 18 December 2026 · Seven readings have a uniform finite-dimensional gap
+
+[The mean gap proof](preprints/gaussian-flags/arithmetic-depth/GAP.md) shows that the finite signed rational stages cannot approach zero error. [Lean](preprints/gaussian-flags/arithmetic-depth/lean/TetraStereo/Combinatorics/FanoGap.lean#L1393) checks the strict 3/140 bound from real subspace data and complementary bases. The translation from the binary frame model is written. [The finite-ring limit](preprints/gaussian-flags/seven-closure/) remains valid. [Verification](preprints/gaussian-flags/arithmetic-depth/fresh-replay.log)
+
 ## 18 December 2026 · One exceptional direction in dimension six
 
 [The dimension-six reduction](preprints/zakharov/six-2026-12-18/) connects the dimension-five theorem to an exact obstruction to stabilization. A replacement theorem permits one exceptional direction. The [verification ledger](preprints/zakharov/six-2026-12-18/docs/papers/zakharov-descent/FORMALIZATION.md) separates Lean proofs from geometric hypotheses and a finite tetrahedron census. The existence of a replacement for every critical array remains open.
