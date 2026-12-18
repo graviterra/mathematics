@@ -1,5 +1,9 @@
 # Edition history
 
+## 18 December 2026 · Seven readings and one compatibility equation
+
+[One octagon](preprints/gaussian-flags/one-octagon/) controls the 29 independent cycles under the stated local laws. A [finite rational model](preprints/gaussian-flags/four-directions/) with exact independence attains worst mean squared error 1/2. A [cube argument](preprints/gaussian-flags/one-octagon/SQUARES.md) proves sharpness for coordinate-invariant support rules. The unrestricted finite rational problem remains open.
+
 ## 18 December 2026 · From lattice quotients to ground-state symmetry · v2
 
 The [second edition](preprints/spin-return/2026-12-18-v2/manuscript.pdf) proves the lattice identification used in the [first edition](preprints/spin-return/2026-12-18/) and tests the spin return itself. For finite spin-½ exchange networks with a common finite group of site symmetries, Lean now connects the orders of labelled lattice quotients to the ground energy and the symmetry of the entire ground space. The [proof map](formalizations/THEOREMS.md#from-lattice-quotients-to-ground-state-symmetry) includes the eight-site ring. Six Python scripts check the examples.

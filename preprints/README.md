@@ -124,6 +124,8 @@ On 1,470 sites two damaged patterns with different original prime periods agree 
 
 ### Gaussian filtrations and independence · 18 December 2026
 
+[**Seven readings, 29 independent cycles, one equation**](gaussian-flags/one-octagon/) · [The rational example](gaussian-flags/four-directions/) · [The cube bound](gaussian-flags/one-octagon/SQUARES.md) · [Kernel replay](gaussian-flags/one-octagon/fresh-replay.log)
+
 For independent signed rational blocks with fair scores of −1 and +1 and squared weights summing to one, at least one of six comparisons has mean squared error ≥ 1/60. General finite rational approximation remains open.
 
 [**Can averaging erase the error in seven readings?**](gaussian-flags/transport-gap/) · [Bounds for arbitrary real levels](gaussian-flags/transport-gap/PROOF.md) · [Kernel replay](gaussian-flags/transport-gap/fresh-replay.log)

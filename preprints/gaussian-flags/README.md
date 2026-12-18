@@ -2,6 +2,8 @@
 
 **Graviterra · Research with ChatGPT Astra · 16–18 December 2026**
 
+[**Seven readings, 29 independent cycles, one equation**](one-octagon/) reduces the consistency test under the stated symmetries to one matrix identity. Our [four-direction example](four-directions/) preserves exact independence and has worst mean squared error **1/2**. A [cube argument](one-octagon/SQUARES.md) proves this is sharp for coordinate-invariant support rules. Whether unrestricted finite rational models can approach zero remains open.
+
 [**Can averaging erase the error?**](transport-gap/) Independent signed blocks with fair two-level scores and total variance one retain at least **1/60** mean squared error in one of six comparisons. [Lean proves a positive bound](transport-gap/lean/TetraStereo/Combinatorics/FlagCost.lean#L2457) whenever each block uses at most a fixed number of real score levels.
 
 [**A finite test for exact independence**](rational-approximation/) reduces unbounded rational matrix tests to compatible projections and at most one rank check per nonzero chain entry per bin. The [four-dimensional witness](rational-approximation/lean/TetraStereo/Combinatorics/RationalWitness.lean) shows why sums and intersections alone can miss a dependence. [Approximation bounds](rational-approximation/LIMITS.md) leave the general finite rational problem open.

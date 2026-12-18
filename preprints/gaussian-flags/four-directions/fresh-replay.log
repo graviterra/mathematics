@@ -1,0 +1,51 @@
+BOUNDARIES.md: OK
+FOUR.md: OK
+README.md: OK
+RESEARCH.md: OK
+check_bridge.py: OK
+four.py: OK
+line_fit.py: OK
+matrices.json: OK
+FourDirections.lean: OK
+replay.sh: OK
+four.log: OK
+fresh-kernel.log: OK
+kernel.log: OK
+line_fit.log: OK
+replay.log: OK
+Reconstructed matrices and both signed rank profiles match.
+frame distance layers [1, 6, 18, 3]
+omission counts [(1, 6), (2, 6), (3, 6), (4, 6), (5, 6), (6, 6), (7, 6)]
+positive rank-three omissions [7] independent lines [(1, 6, 7), (2, 5, 7), (3, 4, 7)]
+positive over 378 comparisons {'6/7': 84, '8/7': 42, '10/7': 210, '12/7': 42}
+positive adjacent cost 6/7 maximum 12/7
+original dual rank-three omissions [] independent lines [(1, 2, 3), (1, 4, 5), (1, 6, 7), (2, 4, 6), (2, 5, 7), (3, 4, 7), (3, 5, 6)]
+original dual over 378 comparisons {'2/7': 42, '2': 336}
+original dual adjacent cost 2 maximum 2
+balanced dual rank-three omissions [6] independent lines [(1, 6, 7), (2, 4, 6), (3, 5, 6)]
+balanced dual over 378 comparisons {'6/7': 84, '8/7': 42, '10/7': 210, '12/7': 42}
+balanced dual adjacent cost 6/7 maximum 12/7
+dimensions of the 216 pieces [(1, 64), (2, 96), (4, 48), (8, 8)]
+a=8, b=0, absolute cost=13/8
+a=24/7, b=8/7, absolute cost=45/56
+a=8/3, b=4/3, absolute cost=2/3
+a=8/5, b=8/5, absolute cost=29/40
+minimum 2/3
+bounded Lean build: exact topological plan contains 1 modules
+bounded Lean build: dependency selection contains 1 modules
+  TetraStereo.Combinatorics.FourDirections
+bounded Lean build: exact topological plan contains 1 modules
+bounded Lean build: dependency selection contains 1 modules
+  TetraStereo.Combinatorics.FourDirections
+MemoryMax=4294967296 MemorySwapMax=0
+bounded Lean build: exact topological plan contains 1 modules
+bounded Lean build: dependency selection contains 1 modules
+bounded Lean build: [1/1] TetraStereo/Combinatorics/FourDirections.lean
+ℹ [2/2] Built TetraStereo.Combinatorics.FourDirections (1.2s)
+info: TetraStereo/Combinatorics/FourDirections.lean:110:0: 'Graviterra.FourDirections.shapes' does not depend on any axioms
+info: TetraStereo/Combinatorics/FourDirections.lean:111:0: 'Graviterra.FourDirections.incidence' depends on axioms: [propext, Quot.sound]
+Build completed successfully (2 jobs).
+bounded Lean build: completed [1/1] modules
+replaying TetraStereo.Combinatorics.FourDirections
+MemoryPeak=487911424 SwapPeak=0
+replaying TetraStereo.Combinatorics.FourDirections

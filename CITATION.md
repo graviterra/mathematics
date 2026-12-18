@@ -38,6 +38,8 @@ For [Family 020](families/020/), give the numbered note and section, the reposit
 
 ### Gaussian filtrations
 
+For the compatibility equation and orbit bound cite Graviterra (2026, December 18), [*Seven readings, 29 independent cycles, one equation*](preprints/gaussian-flags/one-octagon/), research with ChatGPT Astra. For the example cite [*Four directions per reading give error 1/2*](preprints/gaussian-flags/four-directions/FOUR.md), same date. Identify the [kernel-checked components](preprints/gaussian-flags/one-octagon/#what-the-kernel-verified) separately from the geometric arguments.
+
 For the finite rational bounds cite Graviterra (2026, December 18), [*Can averaging erase the error in seven readings?*](preprints/gaussian-flags/transport-gap/), research with ChatGPT Astra. The [proof map](preprints/gaussian-flags/transport-gap/PROOF.md) specifies the six frame comparisons and independent product assumptions.
 
 For the three-bit construction cite Graviterra (2026, December 17), [*Seven Gaussian readings with exact independence*](preprints/gaussian-flags/seven-closure/), research with ChatGPT Astra. For the continuous sum and [metric midpoint](preprints/gaussian-flags/seven-closure/MIDPOINT.md), cite the 18 December revision containing `SevenDistance.lean`. Distinguish the [written theorem](preprints/gaussian-flags/seven-closure/SEVEN.md) from the [Lean results](preprints/gaussian-flags/seven-closure/FORMAL.md).

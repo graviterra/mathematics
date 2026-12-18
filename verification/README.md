@@ -50,6 +50,8 @@ The four supplements on six-site recovery share a nested set of Lean sources. Ea
 
 ## Gaussian filtrations
 
+[**29 cycles and one equation**](../preprints/gaussian-flags/one-octagon/) · [Seven-module replay](../preprints/gaussian-flags/one-octagon/fresh-replay.log) · [Archive](../preprints/gaussian-flags/one-octagon/reproduction.zip) · [Four-direction matrix replay](../preprints/gaussian-flags/four-directions/fresh-replay.log) · [Matrix archive](../preprints/gaussian-flags/four-directions/reproduction.zip) · [Checksums](records/gaussian-flags.sha256)
+
 [Gaussian filtrations](../preprints/gaussian-flags/) · [Two-bit replay](../preprints/gaussian-flags/absolute-filtration/#reproduction) · [Independence replay](../preprints/gaussian-flags/absolute-independence/#replay) · [Nested covariance](../preprints/gaussian-flags/nested-geometry/#verification) · [Archive checksums](records/gaussian-flags.sha256)
 
 [**Seven Gaussian readings**](../preprints/gaussian-flags/seven-closure/) · [Integral midpoint theorem](../preprints/gaussian-flags/seven-closure/MIDPOINT.md) · [Formal scope and replay instructions](../preprints/gaussian-flags/seven-closure/FORMAL.md) · [Kernel log](../preprints/gaussian-flags/seven-closure/fresh-replay.log) · [Archive checksums](records/gaussian-flags.sha256)

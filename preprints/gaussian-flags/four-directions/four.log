@@ -1,0 +1,5 @@
+determinants of the 49 pairings [(-1, 11), (0, 21), (1, 17)]
+positive line rank 9, frame rank 12, frame-pair costs {Fraction(1, 2): 378}
+negative line rank 9, frame rank 12, frame-pair costs {Fraction(1, 2): 378}
+28 complementary splittings, both polarities
+28 simultaneous frame splittings with one unused dimension

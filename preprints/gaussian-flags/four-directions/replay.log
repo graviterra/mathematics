@@ -1,0 +1,11 @@
+frame distance layers [1, 6, 18, 3]
+omission counts [(1, 6), (2, 6), (3, 6), (4, 6), (5, 6), (6, 6), (7, 6)]
+positive rank-three omissions [7] independent lines [(1, 6, 7), (2, 5, 7), (3, 4, 7)]
+positive over 378 comparisons {'6/7': 84, '8/7': 42, '10/7': 210, '12/7': 42}
+positive adjacent cost 6/7 maximum 12/7
+original dual rank-three omissions [] independent lines [(1, 2, 3), (1, 4, 5), (1, 6, 7), (2, 4, 6), (2, 5, 7), (3, 4, 7), (3, 5, 6)]
+original dual over 378 comparisons {'2/7': 42, '2': 336}
+original dual adjacent cost 2 maximum 2
+balanced dual rank-three omissions [6] independent lines [(1, 6, 7), (2, 4, 6), (3, 5, 6)]
+balanced dual over 378 comparisons {'6/7': 84, '8/7': 42, '10/7': 210, '12/7': 42}
+balanced dual adjacent cost 6/7 maximum 12/7

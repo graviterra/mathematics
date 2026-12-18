@@ -1,0 +1,6 @@
+dimensions of the 216 pieces [(1, 64), (2, 96), (4, 48), (8, 8)]
+a=8, b=0, absolute cost=13/8
+a=24/7, b=8/7, absolute cost=45/56
+a=8/3, b=4/3, absolute cost=2/3
+a=8/5, b=8/5, absolute cost=29/40
+minimum 2/3

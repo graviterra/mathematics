@@ -1,0 +1,15 @@
+bounded Lean build: exact topological plan contains 1 modules
+bounded Lean build: dependency selection contains 1 modules
+  TetraStereo.Combinatorics.FourDirections
+MemoryMax=4294967296 MemorySwapMax=0
+bounded Lean build: exact topological plan contains 1 modules
+bounded Lean build: dependency selection contains 1 modules
+bounded Lean build: [1/1] TetraStereo/Combinatorics/FourDirections.lean
+ℹ [2/2] Built TetraStereo.Combinatorics.FourDirections (1.1s)
+info: TetraStereo/Combinatorics/FourDirections.lean:110:0: 'Graviterra.FourDirections.shapes' does not depend on any axioms
+info: TetraStereo/Combinatorics/FourDirections.lean:111:0: 'Graviterra.FourDirections.incidence' depends on axioms: [propext, Quot.sound]
+Build completed successfully (2 jobs).
+bounded Lean build: completed [1/1] modules
+replaying TetraStereo.Combinatorics.FourDirections
+MemoryPeak=473034752 SwapPeak=0
+replaying TetraStereo.Combinatorics.FourDirections

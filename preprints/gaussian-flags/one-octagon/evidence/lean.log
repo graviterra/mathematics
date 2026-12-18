@@ -1,0 +1,124 @@
+/home/mercury/graviterra/graviterra_development/the_ensemble/stereochemistry_prover/TetraStereo/tools/build_lean_project_bounded.py: OK
+Isolated replay directory /home/mercury/graviterra/graviterra_development/the_ensemble/stereochemistry_prover/TetraStereo/tmp/octagon-replay.U7Sakgu4
+bounded Lean build: exact topological plan contains 6 modules
+bounded Lean build: dependency selection contains 1 modules
+  TetraStereo.Combinatorics.OneWord
+bounded Lean build: exact topological plan contains 6 modules
+bounded Lean build: dependency selection contains 1 modules
+  TetraStereo.Combinatorics.CycleGluing
+bounded Lean build: exact topological plan contains 6 modules
+bounded Lean build: dependency selection contains 1 modules
+  TetraStereo.Combinatorics.PlaneLoss
+bounded Lean build: exact topological plan contains 6 modules
+bounded Lean build: dependency selection contains 1 modules
+  TetraStereo.Combinatorics.TailRepair
+bounded Lean build: exact topological plan contains 6 modules
+bounded Lean build: dependency selection contains 1 modules
+  TetraStereo.Combinatorics.Thirteen
+bounded Lean build: exact topological plan contains 6 modules
+bounded Lean build: dependency selection contains 1 modules
+  TetraStereo.Combinatorics.FourCuts
+MemoryMax=4294967296 MemorySwapMax=0
+bounded Lean build: exact topological plan contains 6 modules
+bounded Lean build: dependency selection contains 1 modules
+bounded Lean build: [1/6] TetraStereo/Combinatorics/OneWord.lean
+ℹ [274/274] Built TetraStereo.Combinatorics.OneWord (11s)
+info: TetraStereo/Combinatorics/OneWord.lean:427:0: 'Graviterra.OneWord.repaired' depends on axioms: [propext, Quot.sound]
+info: TetraStereo/Combinatorics/OneWord.lean:503:0: 'Graviterra.OneWord.one_octagon' depends on axioms: [propext, Quot.sound]
+info: TetraStereo/Combinatorics/OneWord.lean:504:0: 'Graviterra.OneWord.one_word' depends on axioms: [propext, Quot.sound]
+info: TetraStereo/Combinatorics/OneWord.lean:505:0: 'Graviterra.OneWord.enumeration' depends on axioms: [propext, Quot.sound]
+Build completed successfully (274 jobs).
+bounded Lean build: completed [1/6] modules
+replaying TetraStereo.Combinatorics.OneWord
+MemoryPeak=2854891520 SwapPeak=0
+replaying TetraStereo.Combinatorics.OneWord
+MemoryMax=4294967296 MemorySwapMax=0
+bounded Lean build: exact topological plan contains 6 modules
+bounded Lean build: dependency selection contains 1 modules
+bounded Lean build: [1/6] TetraStereo/Combinatorics/CycleGluing.lean
+ℹ [298/298] Built TetraStereo.Combinatorics.CycleGluing (38s)
+info: TetraStereo/Combinatorics/CycleGluing.lean:191:0: 'Graviterra.CycleGluing.globalGauges' depends on axioms: [propext, Quot.sound]
+info: TetraStereo/Combinatorics/CycleGluing.lean:192:0: 'Graviterra.CycleGluing.counts' depends on axioms: [propext]
+info: TetraStereo/Combinatorics/CycleGluing.lean:499:0: 'Graviterra.CycleGluing.commonInvolution' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/CycleGluing.lean:500:0: 'Graviterra.CycleGluing.involutionExample' depends on axioms: [propext, Quot.sound]
+info: TetraStereo/Combinatorics/CycleGluing.lean:501:0: 'Graviterra.CycleGluing.markedGluing' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/CycleGluing.lean:502:0: 'Graviterra.CycleGluing.oneMoreTest' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (298 jobs).
+bounded Lean build: completed [1/6] modules
+replaying TetraStereo.Combinatorics.CycleGluing
+MemoryPeak=2377019392 SwapPeak=0
+replaying TetraStereo.Combinatorics.CycleGluing
+MemoryMax=4294967296 MemorySwapMax=0
+bounded Lean build: exact topological plan contains 6 modules
+bounded Lean build: dependency selection contains 1 modules
+bounded Lean build: [1/6] TetraStereo/Combinatorics/PlaneLoss.lean
+ℹ [1526/1526] Built TetraStereo.Combinatorics.PlaneLoss (1.7s)
+info: TetraStereo/Combinatorics/PlaneLoss.lean:55:0: 'Graviterra.PlaneLoss.rankIdentity' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (1526 jobs).
+bounded Lean build: completed [1/6] modules
+replaying TetraStereo.Combinatorics.PlaneLoss
+MemoryPeak=446930944 SwapPeak=0
+replaying TetraStereo.Combinatorics.PlaneLoss
+MemoryMax=4294967296 MemorySwapMax=0
+bounded Lean build: exact topological plan contains 6 modules
+bounded Lean build: dependency selection contains 1 modules
+bounded Lean build: [1/6] TetraStereo/Combinatorics/TailRepair.lean
+ℹ [1463/1463] Built TetraStereo.Combinatorics.TailRepair (3.1s)
+info: TetraStereo/Combinatorics/TailRepair.lean:324:0: 'Graviterra.TailRepair.adaptive' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/TailRepair.lean:325:0: 'Graviterra.HalfCayley.no_braid₄' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/TailRepair.lean:326:0: 'Graviterra.HalfCayley.no_exchange₄' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (1463 jobs).
+bounded Lean build: completed [1/6] modules
+replaying TetraStereo.Combinatorics.TailRepair
+MemoryPeak=549441536 SwapPeak=0
+replaying TetraStereo.Combinatorics.TailRepair
+MemoryMax=4294967296 MemorySwapMax=0
+bounded Lean build: exact topological plan contains 6 modules
+bounded Lean build: dependency selection contains 1 modules
+bounded Lean build: [1/6] TetraStereo/Combinatorics/Thirteen.lean
+ℹ [2/2] Built TetraStereo.Combinatorics.Thirteen (12s)
+info: TetraStereo/Combinatorics/Thirteen.lean:110:0: 'Graviterra.FourDirections.shapes' does not depend on any axioms
+info: TetraStereo/Combinatorics/Thirteen.lean:111:0: 'Graviterra.FourDirections.incidence' depends on axioms: [propext, Quot.sound]
+info: TetraStereo/Combinatorics/Thirteen.lean:257:0: 'Graviterra.FourDirections.invertible' depends on axioms: [propext]
+info: TetraStereo/Combinatorics/Thirteen.lean:258:0: 'Graviterra.FourDirections.braids' depends on axioms: [propext]
+info: TetraStereo/Combinatorics/Thirteen.lean:259:0: 'Graviterra.FourDirections.octagon' depends on axioms: [propext]
+info: TetraStereo/Combinatorics/Thirteen.lean:260:0: 'Graviterra.FourDirections.polarity' depends on axioms: [propext]
+info: TetraStereo/Combinatorics/Thirteen.lean:261:0: 'Graviterra.FourDirections.actionS' depends on axioms: [propext]
+info: TetraStereo/Combinatorics/Thirteen.lean:262:0: 'Graviterra.FourDirections.actionT' depends on axioms: [propext]
+info: TetraStereo/Combinatorics/Thirteen.lean:263:0: 'Graviterra.FourDirections.actionX' depends on axioms: [propext]
+info: TetraStereo/Combinatorics/Thirteen.lean:264:0: 'Graviterra.FourDirections.actionK' depends on axioms: [propext]
+Build completed successfully (2 jobs).
+bounded Lean build: completed [1/6] modules
+replaying TetraStereo.Combinatorics.Thirteen
+MemoryPeak=1342050304 SwapPeak=0
+replaying TetraStereo.Combinatorics.Thirteen
+MemoryMax=4294967296 MemorySwapMax=0
+bounded Lean build: exact topological plan contains 6 modules
+bounded Lean build: dependency selection contains 1 modules
+bounded Lean build: [1/6] TetraStereo/Combinatorics/FourCuts.lean
+ℹ [1535/1535] Built TetraStereo.Combinatorics.FourCuts (2.0s)
+info: TetraStereo/Combinatorics/FourCuts.lean:155:0: 'Graviterra.FourCuts.fourLoss' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FourCuts.lean:156:0: 'Graviterra.FourCuts.addSwap' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FourCuts.lean:157:0: 'Graviterra.FourCuts.half' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (1535 jobs).
+bounded Lean build: completed [1/6] modules
+replaying TetraStereo.Combinatorics.FourCuts
+MemoryPeak=499716096 SwapPeak=0
+replaying TetraStereo.Combinatorics.FourCuts
+bounded Lean build: exact topological plan contains 1 modules
+bounded Lean build: dependency selection contains 1 modules
+  TetraStereo.Combinatorics.OrbitCost
+MemoryMax=4294967296 MemorySwapMax=0
+bounded Lean build: exact topological plan contains 1 modules
+bounded Lean build: dependency selection contains 1 modules
+bounded Lean build: [1/1] TetraStereo/Combinatorics/OrbitCost.lean
+ℹ [833/833] Built TetraStereo.Combinatorics.OrbitCost (1.6s)
+info: TetraStereo/Combinatorics/OrbitCost.lean:79:0: 'Graviterra.OrbitCost.row' does not depend on any axioms
+info: TetraStereo/Combinatorics/OrbitCost.lean:110:0: 'Graviterra.OrbitCost.robust' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/OrbitCost.lean:111:0: 'Graviterra.OrbitCost.lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/OrbitCost.lean:153:0: 'Graviterra.OrbitCost.cube' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (833 jobs).
+bounded Lean build: completed [1/1] modules
+replaying TetraStereo.Combinatorics.OrbitCost
+MemoryPeak=409432064 SwapPeak=0
+replaying TetraStereo.Combinatorics.OrbitCost
