@@ -1,5 +1,9 @@
 # How many sites determine a binary ring?
 
+[**When decay turns into growth**](direction/) · [490-module archive](direction/reproduction.zip) · [Lean proof](lean/TetraStereo/Combinatorics/FourLawXResults.lean) · [29-site calculation](direction/TURN.md)
+
+**The universal six-site question for prime rings** asks whether the full table of six-offset parity counts determines every binary ring of prime length up to the allowed changes of coordinates and colors. [Eleven sites](four-site-recovery/ELEVEN.md) force the bound to be at least six. The [general prime bound](prime/) is 18. The new proof gives six for rings with enough symmetry about a center and for a family built from multiplicative cosets. The unrestricted question remains open.
+
 [**When a six-site measurement forces a ring**](return/) · [471-module archive](return/reproduction.zip) · [Lean classification](lean/TetraStereo/Combinatorics/FourLawWResults.lean) · [Exact examples](return/EXAMPLES.md)
 
 The [rooted test](rooted/) tries to identify one marked presentation. The [executable decoder](decoder/) uses the six-offset parity table to find one whenever either color supports a positive quadratic certificate. The [return theorem](return/) gives an independent characterization of decoder success from the source word. Failure requires exact signed reproductions of every rooted presentation in both colors. A failure of this decoder would leave uniqueness undecided.

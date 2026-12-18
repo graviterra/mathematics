@@ -17,13 +17,14 @@ The original [Stereolib library](../preprints/library.csv) is pinned to revision
 
 [Universal reconstruction of finite systems of reversible moves](../preprints/reversible-reconstruction/2026-12-16/verification.md) · [PDF](../preprints/reversible-reconstruction/2026-12-16/universal-reconstruction.pdf) · [Source archive](../preprints/reversible-reconstruction/2026-12-16/reproduction.zip) · [Checksums](records/reversible-reconstruction.sha256). Run `sha256sum --check verification/records/reversible-reconstruction.sha256` from the repository root. The [inspection guide](../preprints/reversible-reconstruction/2026-12-16/BUILDING.md) covers 36 checked targets and their local dependencies.
 
-The three supplements on six-site recovery share a nested set of Lean sources. Each archive preserves its own build plan, kernel replay log and hash manifest.
+The four supplements on six-site recovery share a nested set of Lean sources. Each archive preserves its own build plan, kernel replay log and hash manifest.
 
 | Study | Lean modules | Additions replayed | Archive checksum |
 |---|---:|---:|---|
 | [Rooted reconstruction](../preprints/ring-order/2026-12-16/rooted/REPLAY.md) | 421 | 29 | [SHA-256](records/ring-order-rooted.sha256) |
 | [Quadratic decoder](../preprints/ring-order/2026-12-16/decoder/REPLAY.md) | 456 | 35 | [SHA-256](records/ring-order-decoder.sha256) |
 | [Return and obstruction](../preprints/ring-order/2026-12-16/return/REPLAY.md) | 471 | 15 | [SHA-256](records/ring-order-return.sha256) |
+| [Direction selection and growth](../preprints/ring-order/2026-12-16/direction/REPLAY.md) | 490 | 19 | [SHA-256](records/ring-order-direction.sha256) |
 
 [Safe primes, selector failure and phase consistency](../preprints/ring-order/2026-12-16/selector/REPLAY.md) · [Archive checksum](records/ring-order-selector.sha256). The supplement contains 392 Lean modules. All 42 additions passed a separate kernel replay.
 

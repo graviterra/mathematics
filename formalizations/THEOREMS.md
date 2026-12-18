@@ -40,6 +40,21 @@ The names below are relative to `TetraStereo.Combinatorics.UniversalStereo.MolMi
 
 [Measurement model and paper](../preprints/ring-order/2026-12-16/) · Names here belong to `TetraStereo.Four`. The [Fourier supplement](../preprints/ring-order/2026-12-16/fourier/) discharges both reconstruction hypotheses.
 
+[**Direction selection and the onset of growth**](../preprints/ring-order/2026-12-16/direction/) · [Proof replay](../preprints/ring-order/2026-12-16/direction/REPLAY.md) · [Finite enclosures](../preprints/ring-order/2026-12-16/direction/TURN.md)
+
+- [`Law.Spectral.Anchor.Resolve.Boost.Direction.at_most_three`](../preprints/ring-order/2026-12-16/lean/TetraStereo/Combinatorics/FourLawXOrigins.lean#L41) With a nonzero mark count modulo the prime, at most three starting sites fail the two moment tests.
+- [`Law.Spectral.Anchor.Resolve.Boost.Direction.isolate`](../preprints/ring-order/2026-12-16/lean/TetraStereo/Combinatorics/FourLawXIsolate.lean#L30) At a good origin a quadratic test isolates the chosen step and vanishes on words with nontrivial rooted symmetry.
+- [`Law.Spectral.Anchor.Resolve.Boost.Direction.family_deadline`](../preprints/ring-order/2026-12-16/lean/TetraStereo/Combinatorics/FourLawXDeadline.lean#L48) For one class of nonsymmetric marked origins with 4 ≤ k < p, growth begins before p(m+1) when p < 2^m.
+- [`Law.Spectral.Anchor.Resolve.Boost.Direction.coset_six`](../preprints/ring-order/2026-12-16/lean/TetraStereo/Combinatorics/FourLawXRecovery.lean#L33) Six-site readings identify rings marked on one translated multiplicative coset, with either center bit.
+- [`Law.Spectral.Anchor.Resolve.Boost.Direction.competition`](../preprints/ring-order/2026-12-16/lean/TetraStereo/Combinatorics/FourLawXCompetition.lean#L58) Failure forces a competing origin outside the selected class at every good marked site.
+- [`Law.Spectral.Anchor.Resolve.Boost.Direction.quarter`](../preprints/ring-order/2026-12-16/lean/TetraStereo/Combinatorics/FourLawXResults.lean#L13) If more than a quarter of nonzero step changes preserve the pattern around one center, growth and six-site identification follow.
+- [`Law.Spectral.Anchor.Resolve.Boost.Direction.rank_forecast`](../preprints/ring-order/2026-12-16/lean/TetraStereo/Combinatorics/FourLawXForecast.lean#L52) A lower bound on the quadratic rank gives a lower bound on the return at every tick.
+- [`Law.Spectral.Anchor.Resolve.Boost.Direction.full_rank_exact`](../preprints/ring-order/2026-12-16/lean/TetraStereo/Combinatorics/FourLawXCeiling.lean#L44) At full row rank the one-color return follows an exact exponential law for safe steps.
+- [`Law.Spectral.Anchor.Resolve.Boost.Direction.braking`](../preprints/ring-order/2026-12-16/lean/TetraStereo/Combinatorics/FourLawXBrake.lean#L29) The maximum one-step loss is bounded in terms of the rank and elapsed time.
+- [`Law.Spectral.Anchor.Resolve.Boost.Direction.turn29`](../preprints/ring-order/2026-12-16/lean/TetraStereo/Combinatorics/FourLawXBrake.lean#L53) The specified 29-site ranks force a positive gain at tick six and thereafter.
+- [`Law.Spectral.Anchor.Resolve.Boost.Direction.reversal29`](../preprints/ring-order/2026-12-16/lean/TetraStereo/Combinatorics/FourLawXResults.lean#L55) Given the externally verified ranks and enclosures, the minimum is at tick one and the initial value is exceeded at tick three.
+- [`Law.Spectral.Anchor.Resolve.Boost.Direction.boundary`](../preprints/ring-order/2026-12-16/lean/TetraStereo/Combinatorics/FourLawXResults.lean#L40) Both colors of both rings in a six-site collision must satisfy the competing-origin constraints.
+
 [**A quadratic decoder and its exact obstruction**](../preprints/ring-order/2026-12-16/return/) · [Proof replay](../preprints/ring-order/2026-12-16/return/REPLAY.md)
 
 - [`Law.Spectral.Closing.large_six`](../preprints/ring-order/2026-12-16/lean/TetraStereo/Combinatorics/FourLawVOrder.lean#L34) A bound on the multiplier symmetry order ensures reconstruction.
