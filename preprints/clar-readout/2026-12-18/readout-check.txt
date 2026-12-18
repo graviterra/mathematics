@@ -1,0 +1,6 @@
+Six-site parent minor = 3 mod 11, <A|XYZ|B> = i/4
+All 15 rank witnesses for k = 1,...,5 passed
+V,E,matchings,Clar = (28, 35, 34, 4), 578 isolating patterns checked, 67 flip edges
+Benzo double-dimer pivots [34, 82, 108, 90, 54, 24, 6]
+V,E,matchings,Clar = (50, 66, 680, 7), 19040 isolating patterns checked, 2278 flip edges
+Circle verified, 1 repeated partitions beyond first occurrences

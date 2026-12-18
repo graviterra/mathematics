@@ -1,0 +1,14 @@
+28 sites: 35 edges, 34 drawings, 398 doubles, 398 Z partitions, nonsingletons (size: count) {}
+  no fixed-anchor collision
+  Z: 473 distinct nonzero rows, rank 398 mod 2 and over the reals
+38 sites: 49 edges, 136 drawings, 4839 doubles, 4838 Z partitions, nonsingletons (size: count) {2: 1}
+  no fixed-anchor collision
+  physical L4- R3+ (Z spectators L=1 R=0): sums (2, 1, 1, 1), (psi, phi) = (9, 5)/2^23, difference +1/2^21
+  physical L4+ R3+ (Z spectators L=1 R=0): sums (0, -1, -1, -1), (psi, phi) = (1, 5)/2^23, difference -1/2^21
+  Packed38: Z, 4838 distinct high pivots, rank 4838
+  Fixed38: X+ at R0 and R2, 4839 distinct low pivots, rank 4839
+50 sites: 66 edges, 680 drawings, 90086 doubles, 90047 Z partitions, nonsingletons (size: count) {2: 33, 3: 3}
+  unique fixed-anchor collision P with Q,R (zero-based indices 32, 615, 603)
+  Sweep50: Z, 90047 distinct low pivots, rank 90047
+  Fixed50: X+ at R12 and R19, 90086 distinct low pivots, rank 90086
+All exact finite checks passed.

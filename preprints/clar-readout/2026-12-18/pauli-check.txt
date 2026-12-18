@@ -1,0 +1,6 @@
+1 rings horizontal  64 outcomes  1 pairs  rank 4
+1 rings vertical  64 outcomes  1 pairs  rank 4
+2 rings horizontal  1024 outcomes  3 pairs  rank 9
+2 rings vertical  1024 outcomes  3 pairs  rank 9
+3 rings horizontal  16384 outcomes  6 pairs  rank 16
+3 rings vertical  16384 outcomes  6 pairs  rank 16

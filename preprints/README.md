@@ -2,6 +2,12 @@
 
 [Table of 91 Stereolib entries](library.csv) · [Evidence and citations](../CITATION.md)
 
+## One Pauli pattern reveals what two axes hide
+
+On 50 sites, **128 mutually orthogonal states** can agree on every X/Z experiment. For any finite honeycomb graph with a perfect matching, one fixed X/Y/Z pattern determines every density in the span of the matching singlets. Explore the three solid patches and see how the odds of guessing a hidden sign change with the number of copies.
+
+[**Expanded paper · 83 pages**](clar-readout/2026-12-18/manuscript.pdf) · [Experiment](https://www.graviterra.org/clar-number) · [Results and proof scope](clar-readout/2026-12-18/) · [Prior art](clar-readout/2026-12-18/novelty-audit.md) · [Download ZIP](clar-readout/2026-12-18/reproduction.zip)
+
 ## Four loops and the energy variance of a six-spin singlet
 
 Four different rings describe one singlet. When the twelve exchange strengths vary, **the energy variance equals the squared distance to the nearest choice that keeps this state an eigenstate**. The four alternating sums around the rings give both quantities directly.
