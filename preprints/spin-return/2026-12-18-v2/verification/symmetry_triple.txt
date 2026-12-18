@@ -1,0 +1,5 @@
+One five-state point with |10000000000 (8E, 2t, 2k) - (-297620366268, 34467724645, 10474220630)|∞ < 1
+  As t increases at k just above the point, (spin, parity) follows ((1, 1), (0, 1), (0, -1))
+One five-state point with |10000000000 (8E, 2t, 2k) - (-302189098206, 19593327441, 38494429313)|∞ < 1
+  As t increases at k just below the point, (spin, parity) follows ((0, -1), (1, 1), (0, 1))
+Both triple points verified.

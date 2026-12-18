@@ -1,5 +1,9 @@
 # Edition history
 
+## 18 December 2026 · From lattice quotients to ground-state symmetry · v2
+
+The [second edition](preprints/spin-return/2026-12-18-v2/manuscript.pdf) proves the lattice identification used in the [first edition](preprints/spin-return/2026-12-18/) and tests the spin return itself. For finite spin-½ exchange networks with a common finite group of site symmetries, Lean now connects the orders of labelled lattice quotients to the ground energy and the symmetry of the entire ground space. The [proof map](formalizations/THEOREMS.md#from-lattice-quotients-to-ground-state-symmetry) includes the eight-site ring. Six Python scripts check the examples.
+
 ## 18 December 2026 · When averaging cannot erase the error
 
 [Six signed comparisons](preprints/gaussian-flags/transport-gap/) give a dimension-independent obstruction at fixed score cardinality. A simultaneous rounding argument handles real scores, including ties. Independent weighted products preserve the obstruction when the level count per block is bounded. [Scope and proof](preprints/gaussian-flags/transport-gap/PROOF.md) · [Two-module replay](preprints/gaussian-flags/transport-gap/fresh-replay.log)

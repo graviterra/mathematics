@@ -1,0 +1,4 @@
+Pinned rows: 10 explicit, 14 from the equations alone
+Common span rank: 10. Witness bit at (0,0): 1
+Smith factors: [1, 1, 1, 1, 1, 1, 1, 1, 1, 2] -> [1, 1, 1, 1, 1, 1, 1, 1, 1, 1]
+Quotient order: 2 -> 1 after adding one row and its reversal

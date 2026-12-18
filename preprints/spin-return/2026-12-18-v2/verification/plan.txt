@@ -1,0 +1,30 @@
+bounded Lean build: exact topological plan contains 28 modules
+bounded Lean build: dependency selection contains 28 modules
+  TetraStereo.KernelOnly
+  TetraStereo.Combinatorics.UniversalSpinFilter
+  TetraStereo.Combinatorics.UniversalSpinAnnihilator
+  TetraStereo.Combinatorics.UniversalSpinCrossing
+  TetraStereo.Combinatorics.UniversalSpinCharacter
+  TetraStereo.Combinatorics.UniversalSpinWords
+  TetraStereo.Combinatorics.UniversalSpinCriterion
+  TetraStereo.Combinatorics.UniversalSpinUnitary
+  TetraStereo.Combinatorics.UniversalSpinGeneral
+  TetraStereo.Combinatorics.UniversalSpinCycles
+  TetraStereo.Combinatorics.UniversalSpinMoments
+  TetraStereo.Combinatorics.UniversalSpinResults
+  TetraStereo.Combinatorics.UniversalSpinSeam
+  TetraStereo.Combinatorics.UniversalSpinBinary
+  TetraStereo.Combinatorics.UniversalSpinQuotientBase
+  TetraStereo.Combinatorics.UniversalSpinBlocks
+  TetraStereo.Combinatorics.UniversalSpinJoint
+  TetraStereo.Combinatorics.UniversalSpinCasimir
+  TetraStereo.Combinatorics.UniversalSpinCoordinates
+  TetraStereo.Combinatorics.UniversalSpinDecoder32
+  TetraStereo.Combinatorics.UniversalSpinDecoderSize
+  TetraStereo.Combinatorics.UniversalSpinGround
+  TetraStereo.Combinatorics.UniversalSpinHalf
+  TetraStereo.Combinatorics.UniversalSpinIntegral
+  TetraStereo.Combinatorics.UniversalSpinQuotient
+  TetraStereo.Combinatorics.UniversalSpinReconstruction
+  TetraStereo.Combinatorics.UniversalSpinNetwork
+  TetraStereo.Combinatorics.UniversalSpinRing

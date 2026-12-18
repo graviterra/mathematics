@@ -1,0 +1,15 @@
+k=1/2. 69 collisions, 1 between singlets.
+  t in [261027/187955, 3293369/2371422] (≈1.3887739086)
+  (winner, lowest singlet) ((0, -1), (0, -1)) → ((1, 1), (0, -1))
+  t in [454649/270550, 2314418/1377251] (≈1.6804620218)
+  (winner, lowest singlet) ((1, 1), (0, -1)) → ((0, -1), (0, -1))
+  (spin, parity) at t=1, 3/2, 2 is [(0, -1), (1, 1), (0, -1)]
+k=1. 86 collisions, 5 between singlets.
+  t in [330358/270069, 960761/785426] (≈1.2232355435)
+  (winner, lowest singlet) ((0, -1), (0, -1)) → ((1, 1), (0, -1))
+  t in [1183771/909416, 486211/373525] (≈1.3016826183)
+  (winner, lowest singlet) ((1, 1), (0, -1)) → ((1, 1), (0, 1))
+  t in [1145552/713733, 2715181/1691686] (≈1.6050147604)
+  (winner, lowest singlet) ((1, 1), (0, 1)) → ((0, 1), (0, 1))
+  (spin, parity) at t=1, 3/2, 2 is [(0, -1), (1, 1), (0, 1)]
+Both eight-spin sweeps verified.

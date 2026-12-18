@@ -9,10 +9,20 @@ Start with the [original family index](#find-a-result) for studies 001–020. Th
 | Lattices and zero sums | [Prime cutoff](#an-explicit-prime-cutoff-in-dimension-five) · [Vertex bounds](#the-numerical-interval-in-dimension-five) · [Empty simplices](#family-001) |
 | Reconstruction | [Reversible moves](#universal-reconstruction-of-finite-systems-of-reversible-moves) · [Binary rings](#how-many-sites-determine-a-ring) · [Pooled counts](#joint-motion-and-pooled-observations) · [Prime periods](#three-counts-recover-the-prime-period-of-a-damaged-ring) |
 | Probability | [Seven readings](../preprints/gaussian-flags/seven-closure/FORMAL.md) · [Independence](../preprints/gaussian-flags/rational-approximation/lean/TetraStereo/Combinatorics/RationalSplit.lean#L1066) · [Transport gap](../preprints/gaussian-flags/transport-gap/lean/TetraStereo/Combinatorics/FlagCost.lean#L2457) |
-| Spin and resonance | [Clar readout](../preprints/clar-readout/2026-12-18/verification.md#clar-readout-proof-map) · [Eight-site symmetry](../preprints/spin-return/2026-12-18/docs/papers/spin-symmetry-return/README.md#verification) · [Singlet return](../preprints/v6-reentry/2026-12-18/verification.md) · [Energy variance](../preprints/v6-variance/2026-12-17/verification.md) · [Benzene](../preprints/resonance/2026-12-17/BUILDING.md) |
+| Spin and resonance | [Clar readout](../preprints/clar-readout/2026-12-18/verification.md#clar-readout-proof-map) · [Lattice quotients and spin symmetry](#from-lattice-quotients-to-ground-state-symmetry) · [Singlet return](../preprints/v6-reentry/2026-12-18/verification.md) · [Energy variance](../preprints/v6-variance/2026-12-17/verification.md) · [Benzene](../preprints/resonance/2026-12-17/BUILDING.md) |
 | Ring geometry | [Four marks](#one-direction-and-four-marks) · [Stable readings](#one-exact-reading-two-stable-readings) · [Twelve cells](#ring-reconstruction) |
 | Constraints | [Feasibility](#when-does-a-single-rational-step-decide-feasibility) · [Collisions](#an-invisible-tilt-can-hide-a-real-difference) · [Rates](#a-test-for-proposed-recovery-exponents) · [Circuits](#two-rings-per-multiplication) |
 | Arithmetic | [Family 020](#family-020) · [Local statements](arithmetic/) |
+
+## From lattice quotients to ground-state symmetry
+
+[Second edition · 18 December 2026](../preprints/spin-return/2026-12-18-v2/manuscript.pdf) · [Proof guide](../preprints/spin-return/2026-12-18-v2/docs/papers/spin-symmetry-return/lattice-reconstruction.md) · [Verification](../verification/#spin-and-resonance)
+
+- [`Cover.quotientIso`](../preprints/spin-return/2026-12-18-v2/TetraStereo/Combinatorics/UniversalSpinIntegral.lean#L169) identifies the integer lattice quotient with vertex bits that agree across edges and have even totals on each side of the bipartite graph. Both sides must be nonempty and every vertex must meet an edge.
+- [`Network.reconstruct_character`](../preprints/spin-return/2026-12-18-v2/TetraStereo/Combinatorics/UniversalSpinNetwork.lean#L67) recovers the ground energy and the trace of each site symmetry on the whole ground space from labelled quotient orders, real exchange weights and the site action.
+- [`Network.same_iff`](../preprints/spin-return/2026-12-18-v2/TetraStereo/Combinatorics/UniversalSpinNetwork.lean#L84) compares the resulting characters for a common finite group. They agree exactly when a single equivariant isomorphism identifies the ground spaces, even at different energies.
+- [`Network.all_sites`](../preprints/spin-return/2026-12-18-v2/TetraStereo/Combinatorics/UniversalSpinNetwork.lean#L113) tests three invariant coupling arrays on any finite spin-½ network. The first and last ground spaces must carry the proposed spin-square value throughout, the middle must lack it, and the endpoint symmetry representations must differ.
+- [`Ring.singlet_return`](../preprints/spin-return/2026-12-18-v2/TetraStereo/Combinatorics/UniversalSpinRing.lean#L67) specializes the equivalence to singlets and reflection on eight sites. The [crossing calculations](../preprints/spin-return/2026-12-18-v2/docs/papers/spin-symmetry-return/verification-audit.md) locate the changes in the examples.
 
 ## One exact reading, two stable readings
 

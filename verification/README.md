@@ -66,7 +66,9 @@ The four supplements on six-site recovery share a nested set of Lean sources. Ea
 
 [Benzene and fused-ring checks](../preprints/resonance/2026-12-17/BUILDING.md) · [Checked target hashes](../preprints/resonance/2026-12-17/lean/checked-targets.sha256) · [PDF and proof package digests](records/resonance.sha256)
 
-[Return of total spin on eight sites](../preprints/spin-return/2026-12-18/docs/papers/spin-symmetry-return/README.md#verification) · [Verification audit](../preprints/spin-return/2026-12-18/docs/papers/spin-symmetry-return/verification-audit.md)
+[**Lattice quotients and ground-state symmetry · v2**](../preprints/spin-return/2026-12-18-v2/) · [Proof map](../formalizations/THEOREMS.md#from-lattice-quotients-to-ground-state-symmetry) · [Verification audit](../preprints/spin-return/2026-12-18-v2/docs/papers/spin-symmetry-return/verification-audit.md) · [First edition](../preprints/spin-return/2026-12-18/)
+
+The [Lean sources](../preprints/spin-return/2026-12-18-v2/TetraStereo/) comprise 27 proof modules and a kernel checker. They cover the integer quotient, reconstruction for finite spin-½ exchange networks and the specialization to the eight-site ring. The [six Python checks](../preprints/spin-return/2026-12-18-v2/validation/) and [recorded outputs](../preprints/spin-return/2026-12-18-v2/verification/) cover finite examples, including the parameter sweeps and the two five-state points.
 
 [Six-spin singlet return](../preprints/v6-reentry/2026-12-18/verification.md) · [Adversarial audit](../preprints/v6-reentry/2026-12-18/adversarial-audit.md)
 

@@ -1,0 +1,4 @@
+40320 permutations. Component selections match 16 times the fixed
+spin strings at all nine weights and in total.
+22 Smith forms, one per cycle type. All 11936 lattice
+classes match the fixed strings with four independent padding bits.

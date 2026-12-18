@@ -7,7 +7,7 @@
 | [Lattices and zero sums](#lattices-and-zero-sums) | [Prime cutoff](zakharov/threshold-2026-12-16/) · [Vertex bounds](zakharov/endpoint-2026-12-16/) · [Empty simplices](empty-simplices/2026-12-15/) |
 | [Reconstruction](#reconstruction) | [Reversible moves](reversible-reconstruction/2026-12-16/) · [Binary rings](ring-order/2026-12-16/) · [Prime periods](ring-witnesses/2026-12-16/) |
 | [Probability](#probability) | [Gaussian filtrations](gaussian-flags/) · [Exact independence](gaussian-flags/rational-approximation/) |
-| [Spin and resonance](#spin-and-resonance) | [Pauli measurements](clar-readout/2026-12-18/) · [Spin symmetry](spin-return/2026-12-18/) · [Benzene](resonance/2026-12-17/) |
+| [Spin and resonance](#spin-and-resonance) | [Pauli measurements](clar-readout/2026-12-18/) · [Spin symmetry](spin-return/2026-12-18-v2/) · [Benzene](resonance/2026-12-17/) |
 | [Ring geometry and motion](#ring-geometry-and-motion) | [Spatial lifts](four-marks/2026-12-16/) · [Four-cycle](ring-readings/2026-12-16/) · [Motion and measurement](#motion-and-measurement) |
 | [Constraints and uncertainty](#constraints-and-uncertainty) | [Strict inequalities](closed-search/2026-12-15/) · [Recovery rates](uncertainty-exponents/2026-12-15/) · [Triene circuits](triene-circuits/2026-12-15/) |
 | [Arithmetic](#arithmetic) | [Family 020](../families/020/) · [Note index](arithmetic/notes/NOTE_INDEX.md) |
@@ -158,9 +158,11 @@ Two lists of spin pairings on benzene give the same state, amplitude for amplitu
 
 ### Permutation cycles and ground-state symmetry at a return in total spin
 
-Two eight-site rings have the same sequence of ground spins. Only one returns with opposite reflection parity. The difference is decided while a triplet lies below both singlets. Weighted counts of permutation cycles recover the symmetry of the full ground space.
+**18 December 2026 · Second edition.** In two runs on the same eight-site ring, a singlet gives way to a triplet and then a singlet returns. Only one run reverses the reflection parity. The decisive exchange between singlets happens while both lie above the triplet.
 
-[**Paper · 16 pages**](spin-return/2026-12-18/manuscript.pdf) · [Explore the rings](https://www.graviterra.org/spin-return) · [Proof guide](spin-return/2026-12-18/docs/papers/spin-symmetry-return/README.md) · [Spin precedents](spin-return/2026-12-18/docs/papers/spin-symmetry-return/loop-precedent.md) · [Mathematical precedents](spin-return/2026-12-18/docs/papers/spin-symmetry-return/math-precedent.md) · [Reproduction ZIP](https://raw.githubusercontent.com/graviterra/mathematics/main/preprints/spin-return/2026-12-18/reproduction.zip) · [Package and sources](spin-return/2026-12-18/)
+For any finite spin-½ exchange network, the orders of a labelled family of lattice quotients, the real exchange weights and a finite group action preserving them determine the ground energy and the symmetry representation of the full ground space, including multiplicities. Given three sets of weights with the same site action and a proposed spin, the Lean theorem tests whether that spin returns with changed symmetry. The crossing locations on the ring come from separate exact calculations.
+
+[**Paper · v2**](spin-return/2026-12-18-v2/manuscript.pdf) · [Explore the rings](https://www.graviterra.org/spin-return) · [Proof guide](spin-return/2026-12-18-v2/docs/papers/spin-symmetry-return/lattice-reconstruction.md) · [Spin precedents](spin-return/2026-12-18-v2/docs/papers/spin-symmetry-return/loop-precedent.md) · [Mathematical precedents](spin-return/2026-12-18-v2/docs/papers/spin-symmetry-return/math-precedent.md) · [Reproduction ZIP](https://raw.githubusercontent.com/graviterra/mathematics/main/preprints/spin-return/2026-12-18-v2/reproduction.zip) · [Package and sources](spin-return/2026-12-18-v2/) · [First edition](spin-return/2026-12-18/manuscript.pdf)
 
 ### When the singlet returns in a six-spin magnet
 

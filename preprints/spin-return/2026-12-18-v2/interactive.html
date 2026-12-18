@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Which singlet comes back? · Graviterra</title></head><body>
+<link rel=preconnect href=https://fonts.googleapis.com><link rel=preconnect href=https://fonts.gstatic.com crossorigin><link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,400;8..60,500;8..60,600&family=DM+Mono:wght@400;500&display=swap" rel=stylesheet>
+<style>
+body{margin:0;background:#f6f1e7}html{scroll-padding-top:20px}
+#ring8{--ink:#252420;--soft:#5c544b;--ivory:#f6f1e7;--pine:#184f45;--rust:#984324;--light:#cfbfaa;--night:#181612;--serif:"Source Serif 4",Georgia,serif;--mono:"DM Mono",monospace;font:400 17px/1.55 system-ui,-apple-system,sans-serif;color:var(--ink);overflow-wrap:anywhere;text-align:left}
+#ring8 *{box-sizing:border-box}
+#ring8 [hidden]{display:none!important}
+#ring8 :is(h1,h2,h3,p,figure,ul){margin:0}
+#ring8 :is(h1,h2,h3){font:500 2rem/1.09 var(--serif);text-wrap:balance;letter-spacing:-.03em}
+#ring8 a{color:inherit;text-decoration:underline;text-underline-offset:.22em;text-decoration-thickness:1px}
+#ring8 a:hover{text-decoration-thickness:2px}
+#ring8 :focus-visible{outline:3px solid #bf6233;outline-offset:3px}
+#ring8 .shell{width:min(1160px,89%);margin:auto}
+
+#ring8 .night{background:#171915;color:var(--ivory)}
+#ring8 header,#ring8 nav,#ring8 .links,#ring8 footer,#ring8 .pair{display:flex;align-items:center;flex-wrap:wrap;gap:12px 24px}
+#ring8 header,#ring8 footer{padding:24px 0;justify-content:space-between}
+#ring8 .brand{font:500 1.7rem var(--serif);letter-spacing:-.04em;text-decoration:none}
+#ring8 nav a,#ring8 footer a{font-size:.94rem;text-decoration:none}
+#ring8 nav a:hover,#ring8 footer a:hover{text-decoration:underline}
+#ring8 .tag{font:500 .78rem/1.5 var(--mono);letter-spacing:.085em;text-transform:uppercase;color:var(--pine)}
+#ring8 .night .tag{color:#a8d7c3}
+#ring8 h1{font-size:clamp(3.1rem,6.2vw,5.8rem);max-width:11em;line-height:.99;margin:.2em 0 .32em}
+#ring8 h2{font-size:clamp(2rem,4vw,3.38rem);margin:10px 0 19px}
+#ring8 .lead{font:400 clamp(1.28rem,2vw,1.55rem)/1.42 var(--serif);max-width:34em}
+#ring8 .split{display:grid;grid-template-columns:1.42fr 1fr;align-items:center;gap:4%}
+#ring8 section{padding:58px 0;border-top:1px solid var(--light)}
+#ring8 .intro{padding:56px 0 36px;border:0}
+#ring8 .links{margin-top:26px;font-size:1rem}
+#ring8 a.primary,#ring8 button{background:transparent;color:inherit;font:500 .92rem/1.38 system-ui,sans-serif;text-decoration:none;cursor:pointer;border:1px solid currentColor;border-radius:30px;padding:10px 18px}
+#ring8 .links .primary,#ring8 button[aria-pressed=true],#ring8 button:hover{background:var(--pine);color:white;border-color:var(--pine)}
+#ring8 .links .primary:hover{background:#103930}
+#ring8 svg{display:block;width:100%;max-width:380px;margin:auto;height:auto}
+#ring8 figcaption,#ring8 .note{font-size:.91rem;line-height:1.52;color:var(--soft)}
+#ring8 figcaption{text-align:center;margin:8px auto;max-width:25em}
+#ring8 .pair{justify-content:space-between;gap:10px}
+#ring8 .controls{padding:14px 0 20px;display:flex;flex-wrap:wrap;gap:8px}
+#ring8 .panel{background:#fffcf5;border:1px solid var(--light);padding:clamp(14px,3vw,40px);margin:26px 0 16px;border-radius:10px}
+#ring8 .panel h3{font-size:1.46rem}
+#ring8 .track{display:flex;position:relative;margin:16px 0 7px;height:42px;border-radius:4px;background:#f3ecd9}
+#ring8 .track.low{height:25px;margin:0}
+#ring8 .track span{font:500 .98rem var(--mono);display:grid;place-items:center;line-height:1;min-width:0;color:white}
+#ring8 .track .odd{background:#984324}
+#ring8 .track .even{background:#126354}
+#ring8 .track .trip{background:#273850}
+#ring8 .track i{position:absolute;top:-7px;bottom:-5px;width:2px;transform:translateX(-50%);background:#fff5d966;left:var(--pos);border-top:9px solid #171915;border-bottom:5px solid #171915}#ring8 .track i:after{position:absolute;top:-9px;left:-5px;content:'';border:6px solid transparent;border-top:7px solid #171915}#ring8 .track.low i{border-top:0;top:0}#ring8 .track.low i:after{display:none}
+#ring8 input[type=range]{display:block;accent-color:var(--pine);width:100%;height:35px;padding:0;margin:0;cursor:pointer}
+#ring8 .line{padding:22px 0 15px;border-top:1px solid #dacfbf}
+#ring8 .live{font-size:1.02rem;margin-top:14px}
+#ring8 .readings{display:flex;flex-wrap:wrap;gap:8px 20px;margin-top:10px;font:400 .86rem/1.45 var(--mono);color:var(--pine)}
+#ring8 .readings b{font-weight:500}
+#ring8 .readings span{border-bottom:1px solid var(--light);padding-bottom:3px}
+#ring8 .legend{font-size:.9rem;display:flex;flex-wrap:wrap;gap:10px 20px;margin:20px 0}
+#ring8 .legend b{font-family:var(--mono);margin-right:4px}
+#ring8 .dark{border:0;padding:64px 0}
+#ring8 .dark button:hover{background:#b5e3d0;color:#112b24}
+#ring8 .dark button{color:var(--ivory)}
+#ring8 .dark .note{color:#ddcfba}
+#ring8 .perm{display:grid;grid-template-columns:repeat(8,minmax(0,1fr));gap:5px;margin:18px auto}
+#ring8 .perm div{border-top:2px solid #a8d7c3;background:#232c25;text-align:center;padding:12px 0 16px;font:500 1.22rem/1 var(--mono)}
+#ring8 .perm span{display:block;color:#a8d7c3;font:400 1rem/2 var(--mono)}
+#ring8 .stats{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;padding:26px 0}
+#ring8 .stats div{border-top:1px solid #696451;padding-top:10px;font-size:.93rem}
+#ring8 .stats b{display:block;font:500 clamp(2.1rem,4vw,3.5rem) var(--serif);color:#b5e3d0}
+#ring8 .prose p+p{margin-top:15px}
+#ring8 .reading{align-items:start}
+#ring8 ul{padding-left:20px}
+#ring8 li{padding-bottom:10px}
+#ring8 .skip{position:absolute;top:-150px;left:8px}
+#ring8 .skip:focus{top:0;z-index:6;background:white;color:#222;padding:12px}
+@media(max-width:790px){#ring8 .split{display:block}#ring8 header{padding:16px 0}#ring8 nav{gap:8px 16px}#ring8 nav a{font-size:.86rem}#ring8 section,#ring8 .dark,#ring8 .intro{padding:34px 0}#ring8 .stats{grid-template-columns:1fr 1fr}#ring8 figure{margin-top:26px}#ring8 svg{max-width:265px}#ring8 .reading ul{margin-top:24px}#ring8 button{font-size:.875rem;padding:11px 13px}#ring8 .shell{width:91%}#ring8 .note{font-size:.87rem}}
+</style>
+<div id="ring8">
+<a class="skip" href="#ring8-main">Skip to the research</a>
+<div class="night"><header class="shell"><a href="https://www.graviterra.org/" class="brand">Graviterra</a><nav aria-label="Primary"><a href="https://www.graviterra.org/findings">Findings</a><a href="https://www.graviterra.org/mathematics">Mathematics</a><a href="https://www.graviterra.org/stereolib">Stereolib</a><a href="https://www.graviterra.org/discoveries">Discoveries</a></nav></header></div>
+<main id="ring8-main">
+<section class="intro split shell"><div><p class="tag">Mathematical chemistry · Second edition</p>
+<h1>Which singlet comes back?</h1>
+<p class="lead">Two rings begin in a singlet, pass through a triplet and return to a singlet. In just one of them, the returning state has the opposite reflection sign.</p>
+<div class="links"><a class="primary" href="https://github.com/graviterra/mathematics/blob/main/preprints/spin-return/2026-12-18-v2/manuscript.pdf">Read the second edition ↗</a><a href="#swap8">Count cycles ↓</a><a href="#sources8">Full reconstruction ↓</a></div></div>
+<figure><svg viewBox="0 0 340 326" role="img" aria-label="Eight unit-strength bonds form a ring. Site zero joins sites two and six with strength two. Bond two to six has strength k. Bond three to five has strength t. The reflection axis goes through zero and four." font-size="16" font-family="DM Mono,monospace" text-anchor="middle">
+<path stroke="#99866b" stroke-dasharray="5 5" d="M170 3V323"/><g stroke="#283850" stroke-width="2.4" fill="none"><path d="M170 30L264 69 303 163 264 257 170 296 76 257 37 163 76 69Z"/><path d="M37 163L170 30 303 163"/></g>
+<path stroke="#006d5c" stroke-width="4" d="M37 163H303"/><path stroke="#a64620" stroke-width="5" d="M76 257H264"/>
+<g fill="#f6f1e7"><rect x="97" y="150" width="146" height="26"/><rect x="109" y="244" width="122" height="26"/></g>
+<text x="170" y="169" fill="#005c4e">k = ½ or 1</text><text x="170" y="263" fill="#984324" id="r8bond">t = 1.500</text>
+<text x="118" y="108">2</text><text x="222" y="108">2</text><g transform="translate(170 30)"><circle r="16" fill="#283850"/><text fill="white" y="5">0</text></g><g transform="translate(264.0452018978108 68.95479810218917)"><circle r="16" fill="#283850"/><text fill="white" y="5">1</text></g><g transform="translate(303 163)"><circle r="16" fill="#283850"/><text fill="white" y="5">2</text></g><g transform="translate(264.04520189781084 257.0452018978108)"><circle r="16" fill="#283850"/><text fill="white" y="5">3</text></g><g transform="translate(170.00000000000003 296)"><circle r="16" fill="#283850"/><text fill="white" y="5">4</text></g><g transform="translate(75.95479810218919 257.04520189781084)"><circle r="16" fill="#283850"/><text fill="white" y="5">5</text></g><g transform="translate(37 163.00000000000003)"><circle r="16" fill="#283850"/><text fill="white" y="5">6</text></g><g transform="translate(75.95479810218916 68.9547981021892)"><circle r="16" fill="#283850"/><text fill="white" y="5">7</text></g></svg><figcaption>Reflect through sites 0 and 4. All rim exchanges are 1. The two runs differ only in the green bond.</figcaption></figure></section>
+<section class="shell" aria-labelledby="runs8"><p class="tag">01 &nbsp; / &nbsp; Two runs, one control</p>
+<h2 id="runs8">Follow the lowest singlet</h2>
+<p class="lead">Drag the slider to strengthen the bond between sites 3 and 5. The thick bands show the ground state. The thin bands keep tracking the lowest singlet even when it lies above the triplet.</p>
+<div class="panel"><div class="pair"><label for="r8t" class="tag">Exchange strength</label><h3 id="r8read">t = 1.500</h3></div>
+<input type="range" min="1000" max="2000" step="1" value="1500" id="r8t" aria-valuetext="1.500">
+<div class="pair note"><span>1.000</span><span>2.000</span></div>
+<div class="controls" id="r8steps"><button data-at="1000">Start</button><button data-at="switch">Hidden crossing</button><button data-at="1500" aria-pressed="true">Middle</button><button data-at="2000">Return</button></div>
+<div class="line"><div class="pair"><h3>k = ½</h3><div class="note">Triplet from 1.388774 to 1.680462</div></div>
+<div aria-hidden="true"><div class="track"><span class="odd" style="width:38.87739086%">0−</span><span class="trip" style="width:29.168811320000003%">1+</span><span class="odd" style="width:31.953797819999995%">0−</span><i></i></div>
+<div class="track low"><span class="odd" style="width:100%">−</span><i></i></div></div>
+<p class="live" id="r8out0" aria-live="polite">An even triplet is lowest. The lowest singlet is odd.</p><div class="readings" id="r8values0"><span>Ground states <b>3</b></span><span>Ground singlets <b>0</b></span><span>Mirror trace <b>+3</b></span></div></div><div class="line"><div class="pair"><h3>k = 1</h3><div class="note">Triplet from 1.223236 to 1.605015</div></div>
+<div aria-hidden="true"><div class="track"><span class="odd" style="width:22.32355435%">0−</span><span class="trip" style="width:38.177921690000005%">1+</span><span class="even" style="width:39.49852396%">0+</span><i></i></div>
+<div class="track low"><span class="odd" style="width:30.16826183%">−</span><span class="even" style="width:69.83173817%">+</span><i></i></div></div>
+<p class="live" id="r8out1" aria-live="polite">An even triplet is lowest. The lowest singlet is even.</p><div class="readings" id="r8values1"><span>Ground states <b>3</b></span><span>Ground singlets <b>0</b></span><span>Mirror trace <b>+3</b></span></div></div>
+<div class="legend"><span><b style="color:#984324">0−</b>Odd singlet</span><span><b style="color:#273850">1+</b>Even triplet</span><span><b style="color:#126354">0+</b>Even singlet</span></div>
+<p class="note">The band number gives total spin. The mirror trace sums reflection signs over the entire ground space. A minus sign means reflection reverses the sign of the state. At a boundary both neighboring sectors tie. The diagram uses rounded positions from exact polynomial tests.</p></div>
+<p>Try <strong>Start</strong>, <strong>Middle</strong> and <strong>Return</strong>. Both rings give 1, 3, 1 ground states and 1, 0, 1 ground singlets. Only the last mirror trace distinguishes the runs.</p><p style="margin-top:14px">Counting all coincidences between even and odd singlets gives an odd number in both runs, one and five. Only the second run has a coincidence that changes the lowest singlet. It happens near <strong>t = 1.301683</strong>, while the triplet holds the ground level.</p></section>
+<section class="night dark" id="swap8" aria-labelledby="swap8-h"><div class="shell">
+<p class="tag">02 &nbsp; / &nbsp; The counting rule</p><h2 id="swap8-h">Swap the ends of two arrows</h2>
+<p class="lead">Each site points to another site or to itself. Follow the arrows until you return. A fixed spin string puts the same spin on every site in that cycle, giving two choices per cycle.</p>
+<div class="controls" id="r8perms"><button data-p="10324567">(01)(23)</button><button data-p="12034567">(012)(3)</button><button data-p="07654321">Ring reflection</button><button data-p="01234567">Identity</button></div>
+<div class="perm" id="r8wire" aria-label="Site to destination"></div>
+<div class="pair"><p id="r8cycles" aria-live="polite"></p><button id="r8undo">Undo last swap</button></div>
+<div class="stats" aria-live="polite"><div><b id="r8count">6</b>Cycles</div><div><b id="r8strings">64</b>Fixed strings</div><div><b id="r8weight">8</b>With two down spins</div><div><b id="r8lattice">1,024</b>Lattice classes</div></div>
+<p>Choose a neighboring pair. Two arrows in one cycle split it and double the count. Arrows in different cycles join them and halve it.</p>
+<div class="controls" id="r8swaps"><button data-site="0" aria-label="Exchange destinations of 0 and 1">0 ↔ 1</button><button data-site="1" aria-label="Exchange destinations of 1 and 2">1 ↔ 2</button><button data-site="2" aria-label="Exchange destinations of 2 and 3">2 ↔ 3</button><button data-site="3" aria-label="Exchange destinations of 3 and 4">3 ↔ 4</button><button data-site="4" aria-label="Exchange destinations of 4 and 5">4 ↔ 5</button><button data-site="5" aria-label="Exchange destinations of 5 and 6">5 ↔ 6</button><button data-site="6" aria-label="Exchange destinations of 6 and 7">6 ↔ 7</button><button data-site="7" aria-label="Exchange destinations of 7 and 0">7 ↔ 0</button></div>
+<p id="r8why" aria-live="polite"></p>
+<p class="note" style="margin-top:16px">Try the first two presets. Both fix 64 strings. With exactly two down spins the counts are 8 and 10. Four auxiliary bits in the 32-by-32 decoder multiply the unrestricted count by 16. <a href="https://github.com/graviterra/stereolib/blob/main/docs/research-notes/one-decoder.pdf">Earlier decoder proof ↗</a></p>
+</div></section>
+<section class="split shell reading" id="sources8"><div class="prose"><p class="tag">03 &nbsp; / &nbsp; Full reconstruction</p><h2>From lattice classes to spin and symmetry</h2>
+<p>Start with integer points in the span of the signed rows. Treat two points as equivalent when their difference is a sum of half-differences of rows. A bit at each vertex labels the resulting classes. For the ring, removing the factor of 16 leaves the number of spin strings fixed by the permutation.</p>
+<p>Each sequence of exchanges gives a permutation. Combine its count with the bond weights, then use a polynomial to isolate the lowest energy. Insert a reflection before counting and the same filter gives the mirror trace.</p>
+<p>Use those counts again with total spin squared. The two filters together count the ground states of the requested spin. This tests whether the spin has returned, even if several levels tie. Comparing traces for every element of the chosen finite symmetry group then tells us whether its representation has changed.</p>
+<p class="note">Lean verifies the theorem for finite spin-½ exchange networks with a common group of site symmetries. The controls here display separate polynomial results for the eight-site model. Sections 06–11 give the proof and a five-by-five example where changing the row set removes a lattice class.</p></div>
+<ul><li><a href="https://github.com/graviterra/mathematics/blob/main/preprints/spin-return/2026-12-18-v2/manuscript.pdf">Paper · 20 pages ↗</a></li><li><a href="https://github.com/graviterra/mathematics/blob/main/preprints/spin-return/2026-12-18-v2/docs/papers/spin-symmetry-return/lattice-reconstruction.md">Reconstruction theorem and proof map</a></li><li><a href="https://github.com/graviterra/stereolib/blob/main/docs/research-notes/spin-return.md">Stereolib proof guide</a></li><li><a href="https://raw.githubusercontent.com/graviterra/mathematics/main/preprints/spin-return/2026-12-18-v2/reproduction.zip">Download reproducible study · ZIP</a></li><li><a href="https://github.com/graviterra/mathematics/blob/main/preprints/spin-return/2026-12-18-v2/docs/papers/spin-symmetry-return/loop-precedent.md">Exchange and spin precedents</a></li><li><a href="https://github.com/graviterra/mathematics/blob/main/preprints/spin-return/2026-12-18-v2/docs/papers/spin-symmetry-return/math-precedent.md">Mathematical precedents</a></li><li><a href="https://github.com/graviterra/mathematics/blob/main/preprints/spin-return/2026-12-18-v2/docs/papers/spin-symmetry-return/verification-audit.md">Adversarial checks</a></li><li><a href="https://github.com/graviterra/mathematics/tree/main/preprints/spin-return/2026-12-18-v2">Manuscript source and data</a></li><li><a href="https://github.com/graviterra/mathematics/blob/main/preprints/spin-return/2026-12-18/manuscript.pdf">First edition · 16 pages</a></li><li><a href="https://www.graviterra.org/v6-reentry">Earlier study · Six spins</a></li></ul></section></main>
+<div class="night"><footer class="shell"><a href="https://www.graviterra.org/">Graviterra</a><a href="https://www.graviterra.org/stereolib-research">Research library</a><a href="#ring8-main">Back to top ↑</a></footer></div></div>
+<script>
+(function(){
+'use strict';
+const el = key => document.getElementById('r8'+key);
+const t=el('t');
+function show(tick){
+  const at=tick==='switch', v=at?1.3016826183:Number(tick)/1000;
+  t.value=String(Math.round(v*1000));
+  const label=at?'t ≈ 1.301683':'t = '+v.toFixed(3);
+  el('read').textContent=el('bond').textContent=label;
+  t.setAttribute('aria-valuetext',at?'Hidden crossing near 1.301683':v.toFixed(3));
+  document.getElementById('ring8').style.setProperty('--pos',((v-1)*100)+'%');
+  for(const b of el('steps').children)b.setAttribute('aria-pressed',String(b.dataset.at===tick));
+  [[1.3887739086,1.6804620218],[1.2232355435,1.6050147604]].forEach(([a,b],i)=>{
+    const singlet=i&&v>1.3016826183?'even':'odd';
+    const result=i&&at?'The two lowest singlets tie above the even triplet.':
+      v>a&&v<b?'An even triplet is lowest. The lowest singlet is '+singlet+'.':
+      'The '+singlet+' singlet is the ground state.';
+    const out=el('out'+i), desc=(i?'k = 1. ':'k = ½. ')+result;
+    const triplet=v>a&&v<b;
+    const values=triplet?['3','0','+3']:['1','1',singlet==='even'?'+1':'−1'];
+    el('values'+i).querySelectorAll('b').forEach((cell,j)=>{cell.textContent=values[j]});
+    if(out.textContent!==desc)out.textContent=desc;
+  });
+}
+for(const b of el('steps').children)b.onclick=()=>show(b.dataset.at);
+t.oninput=()=>show(t.value);show(t.value);
+let p=[],last,trigger;
+function cycles(){
+ const seen=new Set(),parts=[];
+ for(let i=0;i<8;i++){
+   if(seen.has(i))continue;
+   const part=[];
+   for(let j=i;!seen.has(j);j=p[j]){seen.add(j);part.push(j)}
+   parts.push(part);
+ }
+ return parts;
+}
+function render(message){
+ const parts=cycles(),coeff=[1,0,0];
+ for(const c of parts)for(let i=2;i>=c.length;i--)coeff[i]+=coeff[i-c.length];
+ el('wire').replaceChildren(...p.map((v,i)=>{
+  const box=document.createElement('div'),source=document.createElement('span');
+  source.textContent=i+' ↓';box.append(source,String(v));return box;
+ }));
+ el('cycles').textContent=parts.map(c=>'('+c.join(' ')+')').join(' ');
+ el('count').textContent=String(parts.length);el('strings').textContent=String(2**parts.length);
+ el('weight').textContent=String(coeff[2]);el('lattice').textContent=(16*2**parts.length).toLocaleString('en-US');
+ el('why').textContent=message;el('undo').hidden=!last;
+ for(const b of el('perms').children)b.setAttribute('aria-pressed',String(b.dataset.p===p.join('')));
+}
+for(const b of el('perms').children)b.onclick=()=>{
+ p=Array.from(b.dataset.p,Number);last=null;render('Each one-site cycle contributes two choices as well.');
+};
+for(const b of el('swaps').children)b.onclick=()=>{
+ const i=Number(b.dataset.site),j=(i+1)%8,old=cycles().length;
+ trigger=b;last=p.slice();[p[i],p[j]]=[p[j],p[i]];
+ render(cycles().length>old?'One cycle split. Both unrestricted counts doubled.':'Two cycles joined. Both unrestricted counts halved.');
+};
+el('undo').onclick=()=>{if(last){p=last;last=null;render('The previous wiring is restored.');trigger.focus()}};
+el('perms').firstElementChild.click();
+})();
+</script>
+</body></html>
