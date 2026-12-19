@@ -1,0 +1,411 @@
+\documentclass[11pt]{article}
+\usepackage[letterpaper,margin=1.05in,headheight=14pt,headsep=16pt,footskip=29pt]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,amsthm,booktabs,graphicx,xcolor}
+\usepackage{hyperref}
+\definecolor{sea}{HTML}{006968}
+\definecolor{ink}{HTML}{172C42}
+\hypersetup{colorlinks=true,linkcolor=sea,urlcolor=sea,citecolor=sea,
+pdftitle={An exponential separation between two and three rounds of single-qubit measurements},pdfauthor={Michael Reale}}
+\pagestyle{myheadings}
+\markright{\sffamily\small\color{sea}Single-qubit measurements in two and three rounds}
+\setlength{\emergencystretch}{2em}
+\setlength{\parskip}{2.2pt}
+\setlength{\parindent}{1em}
+\raggedbottom
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{corollary}[theorem]{Corollary}
+\newcommand{\ket}[1]{\lvert #1\rangle}
+\newcommand{\ip}[2]{\langle #1\mid #2\rangle}
+\newcommand{\R}{\mathbb R}
+\newcommand{\E}{\mathbb E}
+\newcommand{\TV}{\operatorname{TV}}
+\newcommand{\tr}{\operatorname{tr}}
+\newcommand{\ii}{\mathrm i}
+\newcommand{\arx}[1]{\href{https://arxiv.org/abs/#1}{arXiv:#1}}
+\newcommand{\lead}[1]{\par\medskip\noindent{\bfseries\color{sea}#1.}\enspace}
+\begin{document}
+\thispagestyle{plain}
+\noindent{\sffamily\bfseries\small\color{sea}GRAVITERRA \quad / \quad QUANTUM INFORMATION}
+\par\noindent{\color{sea}\rule{\linewidth}{1pt}}\par\vspace{6pt}
+{\noindent\huge\color{ink}\bfseries An exponential separation between two and three rounds of single-qubit measurements\par}
+\medskip
+\noindent{\large Michael Reale, Ph.D.}\quad
+\href{https://www.graviterra.org/}{Graviterra}\hfill
+{\small\href{https://orcid.org/0009-0003-7377-4541}{ORCID 0009-0003-7377-4541}}\par
+\medskip
+\noindent\textbf{Abstract.}
+We give a pair of orthogonal pure states for which two rounds of single-qubit measurements require exponentially many copies, while three rounds suffice on one copy. The hypotheses have equal prior probabilities. A round measures any batch of previously unused qubits in parallel. For $n$ disjoint hexagons alternating in one perfect matching, a finite test limited to two rounds per copy needs at least $\eta^{-n}/3$ fresh copies in expectation under either hypothesis to reach success probability $2/3$, for a universal $0<\eta<1$. This holds for arbitrary finite one-qubit POVMs, feedback between copies and early stopping. Three rounds of projective measurements on one copy achieve success at least $(3+(3/5)^n)/4$ for the same pair. The states are real singlets. They occur on connected honeycomb patches with $50h$ spins and $n=7h$. The proof combines a six-spin obstruction to matching two outcome laws with a protocol that matches them and controls the remaining phase. We give a Lean 4 formalization.
+
+\section{The cost of one more round}
+Imagine receiving one of two known orthogonal states with equal probability. You can measure any number of spins at once, but each measurement acts on just one spin. After seeing the results you can choose how to measure the remaining spins. If allowed only one such opportunity to change course, how many copies will you need?
+
+The example here encodes a sign in the interference between two product branches. A measurement that reveals which branch was present can suppress the information about the sign. On a ring of six spins we show that every two-round protocol, after refining its outcomes, reveals some branch information. This loss compounds over many rings, even when the choice at one ring depends on outcomes across the entire system. A third round lets us balance the branch probabilities and preserve enough information to read the sign.
+
+\begin{center}
+\includegraphics[width=.93\linewidth]{protocol.pdf}
+\end{center}
+\noindent{\small\textbf{Figure 1.} The heavy edges give two products of singlets on the same six sites. In the protocol on the right the measured sites are fixed in advance. The real bases in rounds two and three depend on earlier outcomes. We use the local coordinates of Section~\ref{sec:readout}.}
+
+\section{States, observations and main result}\label{sec:result}
+Let a finite bipartite graph have a perfect matching and $n\ge1$ vertex-disjoint six-cycles alternating in that same matching. Each site carries a qubit. Orient every matched edge from left to right and place the singlet $(\ket{01}-\ket{10})/\sqrt2$ on it. On a marked cycle label the sites $0,\ldots,5$ cyclically with even sites on the left. Write $A$ for the product on $01,23,45$ and $B$ for the product on $05,21,43$. The two common alternating bit strings give $\ip AB=1/4$. Put
+\begin{equation}\label{eq:states}
+ U=\frac{A+B}{\sqrt{5/2}},\qquad V=\frac{A-B}{\sqrt{3/2}},\qquad
+ \Psi_\pm=\frac{U^{\otimes n}\pm V^{\otimes n}}{\sqrt2}\otimes W ,
+\end{equation}
+where $W$ is the product on the matching edges outside the marked cycles, or the scalar one if none remain. Since $U,V$ are orthonormal, so are the two real singlets $\Psi_+,\Psi_-$. Each lies in the span of perfect-matching singlets by expanding the products. We call $U^{\otimes n}\otimes W$ and $V^{\otimes n}\otimes W$ the \emph{branches}. The unknown label is the sign.
+
+\lead{Model}
+A round selects unused qubits and applies a product of finite one-qubit positive operator-valued measures (POVMs). Each local measure consists of positive semidefinite effects summing to the identity. All choices in a round precede its reports. Each site is measured at most once. The next round may use every preceding report. Unused sites can be completed with the single effect $I$, and zero effects pad unequal outcome alphabets. A test is a finite decision tree with finite classical randomization and early stopping. Each trial uses one fresh copy. The protocol finishes that trial before starting the next and can use all earlier classical data. No quantum information passes between trials. The copy cap is $K$, and $N_\pm$ are the expected numbers used under the two hypotheses.
+
+\begin{theorem}\label{thm:sep}
+There is an absolute $0<\eta<1$ with the following properties for the same pair \eqref{eq:states}.
+\begin{enumerate}
+\item In two rounds on one copy, the total variation distance of the sign laws is at most $\eta^n$. With at most two rounds per copy, equal-prior success at least $2/3$ implies
+\[
+  \min\{K,N_+,N_-\}\ \ge\ \eta^{-n}/3 .
+\]
+\item Three rounds of one-qubit projective measurements on a single copy admit a decision with equal-prior success at least
+\[
+  \frac{3+(3/5)^n}{4}>\frac34 .
+\]
+\end{enumerate}
+\end{theorem}
+
+\begin{corollary}\label{cor:cert}
+The same cost lower bound holds for a two-round-per-copy test accepting $\Psi_+$ with probability at least $2/3$ and accepting $\Psi_-$ with probability at most $1/3$.
+\end{corollary}
+\begin{proof}
+Interpret acceptance as guessing the plus sign. The mean of the two conditional success probabilities is at least $2/3$.
+\end{proof}
+
+A certifier required to reject every orthogonal alternative must in particular reject $\Psi_-$. The upper bound solves the specified binary test. Its decision rule may use both state descriptions.
+
+\begin{corollary}\label{cor:patch}
+For every integer $h\ge1$ there is a connected solid honeycomb patch on $50h$ sites with $n=7h$ in Theorem~\ref{thm:sep}. Thus the two-round cost can be exponential in the total number of spins.
+\end{corollary}
+\begin{proof}
+Use the chain of patches from \cite[Section 7]{clar}. Each copy of the 50-site patch carries seven simultaneously alternating disjoint faces. Consecutive copies are joined by two edges completing a bridging hexagon without adding vertices. Retaining the matching within every copy preserves all $7h$ marked faces. The formal graph construction verifies solidity, connectivity, vertex count and Clar number. Apply Theorem~\ref{thm:sep}.
+\end{proof}
+
+\section{Where the round restriction enters}\label{sec:history}
+Walgate, Short, Hardy and Vedral \cite{walgate} proved that any two orthogonal pure states admit perfect local discrimination on one copy with classical communication. A one-way chain of local observers can use many successive choices. Our rounds count parallel batches. The direction of communication alone does not determine their number. The use of a trace-zero matrix to choose a basis in local discrimination is classical \cite{walgate,george}.
+
+Round advantages in local discrimination predate the present example. Owari and Hayashi \cite[Section 5]{owari} compared three-step and two-step protocols for a bipartite pure state against white noise. Xin and Duan \cite[Theorem 9]{xin} gave round lower bounds for exact discrimination of families with many candidates. Chitambar and Hsieh \cite{chitambar} give a binary minimum-error advantage for two-way communication with a mixed alternative. Here the number of hypotheses is two, both are pure, and we allow bounded error.
+
+Gupta, He and O'Donnell \cite[Theorem 2 and Section 3]{gupta} proved an exponential lower bound for certification with a restricted number of adaptively measured qubits. Their last measurement may act jointly on a small linear fraction of the qubits, and their hard alternative is mixed. We borrow the interference and successive-trial ideas. In our model either batch may contain arbitrarily many sites and every measurement within it is local. Neither set of restrictions contains the other. Corollary~\ref{cor:cert} gives a restricted answer to their question about the amount of adaptivity required for certification. It concerns worst-case targets. For almost all targets, Coladangelo, Li and Slote \cite{generic} give efficient nonadaptive Pauli tests under their promise.
+
+Senge \cite{senge} reports a lower bound allowing interleaved copies. For each fixed finite alphabet of local bases, the construction can depend on that alphabet. Here the states and rate are uniform over finite one-qubit POVMs with no preassigned alphabet. Goldar and coauthors \cite{goldar,goldar2} show exponential advantages from adaptation between copies in quantum learning. Both sides of our comparison permit such adaptation. The difference is the number of batches \emph{within} a copy.
+
+The separation was given in Section 11 of the broader Graviterra preprint \cite{clar}. This article isolates its proof, gives explicit polynomial certificates and puts the cost, decision and certification statements together in Lean. We make no claim of historical priority.
+
+\section{A local obstruction on six spins}\label{sec:obstruction}
+For probability laws $P,Q$ on a common finite set write
+\[
+ \TV(P,Q)=\tfrac12\sum_z |P(z)-Q(z)|,\qquad
+ F(P,Q)=\sum_z\sqrt{P(z)Q(z)}.
+\]
+We first study the records of $U$ and $V$, separately, on one hexagon.
+
+\begin{lemma}\label{lem:gap}
+Fix the classical seed and retain the full outcome labels. For any two-round measurement of all six sites with rank-one local effects and a fixed first batch, the two branch laws $P_U,P_V$ obey $F(P_U,P_V)\le\eta$ for a universal $\eta<1$.
+\end{lemma}
+
+The rank-one qualification is essential. Recording the sole effect $I$ everywhere would give identical laws. We will pass a different inequality, about the signs, to coarse measurements in Section~\ref{sec:many}.
+
+\subsection{A contraction in local coordinates}
+Change coordinates by $Z$ on the left sites and $X$ on the right, where $X,Y,Z$ denote the Pauli matrices. This sends each oriented singlet to $(\ket{00}+\ket{11})/\sqrt2$. Adjacent bra rows now contract by the bilinear dot product, with no conjugation. The local change can be absorbed into the measurement bases.
+
+For an observed bra with entries in a column $a_i$, use the matrix $M_i=\overline{a_i}a_i^{\mathsf T}$ at even sites and its transpose at odd sites. These matrices sum to $I$ at each site. Define $H(B)=\Re\tr(B)/2$, $H_{ij}=H(M_iM_j)$, and
+\begin{equation}\label{eq:contract}
+ D(M)=2H(M_0M_1M_2M_3M_4M_5)
+          -H_{01}H_{23}H_{45}-H_{12}H_{34}H_{50}.
+\end{equation}
+For the actual matrices of any leaf $z$ of the measurement tree,
+\begin{equation}\label{eq:born}
+ D(M)=\tfrac{15}{4}\big(P_U(z)-P_V(z)\big).
+\end{equation}
+Indeed, let $a,b$ be the products of the three dot products on $A,B$, respectively. The two amplitudes before forming $U,V$ are $a/\sqrt8,b/\sqrt8$. The first term of \eqref{eq:contract} is $\Re(\bar a b)$ and the other terms subtract $(|a|^2+|b|^2)/8$. Substitution in \eqref{eq:states} proves \eqref{eq:born}.
+
+Write $M_i=w_i(I+L(u_i))$ with $L(u)=u_1X+u_2Y+u_3Z$, $\|u_i\|=1$ and $w_i=\tr(M_i)/2$. Zero weights may be discarded. At each setting the weights sum to one and the weighted directions sum to zero. For a set $T$ of sites let $D_T(u)$ evaluate \eqref{eq:contract} with $I+L(u_i)$ on $T$ and $I$ elsewhere. Let $S$ be the first batch.
+
+\begin{lemma}\label{lem:defect}
+For some $d>0$, uniformly over all $S$ and all six unit vectors,
+\[
+ \sum_{T\,:\,T\subseteq S\ \mathrm{or}\ S\subseteq T}|D_T(u)|\ \ge d .
+\]
+Each subset is counted once.
+\end{lemma}
+
+\begin{proof}
+The domain is a finite union of compact sets and the function is continuous. Suppose all the indicated values vanish. By multilinearity and subtraction, both families of moments below must vanish.
+\begin{itemize}
+\item all moments with $L(u_i)$ on any subset of $S$ and identities elsewhere,
+\item all moments with $I+L(u_i)$ on all of $S$, $L(u_i)$ on any subset of the remaining sites, and identities elsewhere.
+\end{itemize}
+For checking these equations one can use $L(u)L(v)=(u\cdot v)I+\ii L(u\times v)$, extended linearly to complex vectors in products. The real half-trace of an odd product vanishes. For an even product it is a polynomial in pairwise dot products, obtained by anticommuting the first matrix through the others and using cyclicity of trace. In particular, the two-site coefficient of $D$ is
+\[
+ d_{ij}\,u_i\cdot u_j,\qquad d_{ij}=1\ \text{on adjacent sites},\quad
+ d_{ij}=2\ \text{otherwise}.
+\]
+Thus the first directions are mutually perpendicular, so $|S|\le3$. If $S$ is empty, all six would have to be perpendicular. If $|S|=1$, the second-batch singleton and pair equations require five mutually perpendicular directions in a plane. Both cases are impossible.
+
+\lead{Reduction to two coordinates}
+Rotate the cycle and apply a common orthogonal change of coordinates. For $|S|=2$ or $3$, give the first sites, in increasing order $s_1,s_2,\ldots$, the first two or three coordinate directions. For each remaining site $i$ put
+\[
+ (a_i,b_i,c_i)=(d_{s_1 i},d_{s_2 i},d_{s_3 i}),
+\]
+using $c_i=0$ when $|S|=2$. The singleton equation says that $u_i$ is perpendicular to this vector. With three first sites, the possible four-spin term vanishes because every pairing contains two perpendicular first directions. Since $a_i\ne0$, write
+\begin{equation}\label{eq:pin}
+ u_i=(-b_i x_i-c_i y_i,\ a_i x_i,\ a_i y_i),\qquad
+ t_i=(x_i,y_i)^{\mathsf T}\ne0 .
+\end{equation}
+The pair equation for $i,j$ is now $t_i^{\mathsf T}M_{ij}t_j=0$, where $M_{ij}$ denotes a real coefficient matrix, distinct from the single-site matrices $M_i$.
+
+\lead{Two initial sites}
+The following entries give the diagonal of $M_{ij}$ for just the pairs needed. Both off-diagonal entries vanish. Strings such as $01$ denote sets of sites.
+\begin{center}
+\begin{tabular}{cl}
+\toprule
+$S$ & Pair $ij$ and diagonal entries\\
+\midrule
+$01$ & $23\ (2,4)\qquad24\ (8,8)\qquad34\ (8,4)$\\
+$02$ & $13\ (2,4)\qquad15\ (2,2)\qquad35\ (2,4)$\\
+$03$ & $12\ (2,2)\qquad15\ (2,2)\qquad24\ (2,8)\qquad45\ (2,2)\qquad14\ (-2,4)$\\
+\bottomrule
+\end{tabular}
+\end{center}
+In each of the first two rows the listed edges form a triangle. A zero coordinate at one vertex would place both neighbors on the other axis, violating their pair equation. Otherwise the ratios $y_i/x_i$ have pairwise negative products, which is impossible. In the last row every vertex belongs to a triangle with both diagonal coefficients nonzero on each edge. Thus all ratios again exist and are nonzero. Multiplying their products on $12,45$ gives $1$, whereas using $15,24$ gives $1/4$ for the same four factors.
+
+\lead{Three initial sites}
+The four cases below exhaust triples up to cyclic shifts. Let $i<j<k$ be the remaining sites and put $t_i=(x,y)^{\mathsf T}$. Define $J(a,b)=(-b,a)$. The pair equations allow us to replace the last two vectors by
+\[
+ t_j=J M_{ij}^{\mathsf T}t_i,\qquad t_k=J M_{ik}^{\mathsf T}t_i
+\]
+without changing the vanishing of the other moments. When the row is nonzero the new and old vectors lie on the same perpendicular line, so they are proportional. When the row is zero the new vector is zero. In either case the remaining equations persist by separate homogeneity.
+
+Let $P$ be the remaining pair moment on $j,k$ and $Q$ the triple moment on $i,j,k$ after substitution. For clarity, one way to reproduce any entry is to retain the factors $I+L$ on $S$ in \eqref{eq:contract}, insert $L$ on the sites of the moment and $I$ elsewhere, and use \eqref{eq:pin}. For example, for $013$ the first two pair matrices are
+\[
+ M_{24}=\begin{pmatrix}8&-2\\8&2\end{pmatrix},\qquad
+ M_{25}=\begin{pmatrix}6&2\\2&-2\end{pmatrix}.
+\]
+Taking the indicated quarter turns gives $t_4=(2x-2y,8x+8y)^{\mathsf T}$ and $t_5=(-2x+2y,6x+2y)^{\mathsf T}$.
+\begin{center}
+\small
+\begin{tabular}{cll}
+\toprule
+$S$ & $P$ & $Q$\\
+\midrule
+$012$ & $80xy$ & $32(4x-y)(4x^2+xy+y^2)$\\
+$013$ & $-8(3x^2-22xy-13y^2)$ & $-16(10x^3-3x^2y-24xy^2-15y^3)$\\
+$014$ & $-16(3x^2-4xy-12y^2)$ & $-32(5x^3+6x^2y+12xy^2+16y^3)$\\
+$024$ & $-32(x^2+2xy+3y^2)$ & $32y(3x^2+6xy+5y^2)$\\
+\bottomrule
+\end{tabular}
+\end{center}
+The following integer certificates make the contradiction checkable by multiplication. In each row,
+\begin{equation}\label{eq:quartic}
+ (a x^2+bxy+cy^2)P+(dx+ey)Q=f(x^2+y^2)^2 .
+\end{equation}
+\begin{center}
+\begin{tabular}{crrrrrr}
+\toprule
+$S$ & $a$ & $b$ & $c$ & $d$ & $e$ & $f$\\
+\midrule
+$012$&512&58&98&5&$-80$&2560\\
+$013$&564&254&$-914$&$-251$&507&26624\\
+$014$&830&$-98$&2180&$-353$&785&16640\\
+$024$&$-1$&2&3&0&2&32\\
+\bottomrule
+\end{tabular}
+\end{center}
+As $f>0$, the equations $P=Q=0$ contradict $t_i\ne0$. This exhausts the possibilities and proves the lemma.
+\end{proof}
+
+\subsection{A uniform gap for arbitrary numbers of outcomes}
+\begin{proof}[Proof of Lemma~\ref{lem:gap}]
+Specify the second settings for every first report, even one of zero Born probability. Sample each outcome with its weight $w_i$, independently within a batch and conditional on all earlier reports. Call this reference law $\mu$. Write $D_*$ for the full six-site value $D_T(u)$ with $T$ all sites. At a leaf $z$, multilinearity and \eqref{eq:born} give
+\[
+ \mu(z)D_*(z)=\tfrac{15}{4}\big(P_U(z)-P_V(z)\big).
+\]
+For $T\supseteq S$, conditioning on the reports in $T$ and averaging the omitted second-batch factors replaces them by identities, yielding $D_T$. For $T\subseteq S$, first average the whole second batch conditional on the first and then average the omitted first reports. Conditional Jensen therefore gives $\E_\mu|D_T|\le\E_\mu|D_*|$ for each term. Lemma~\ref{lem:defect} implies
+\[
+ d\le 64\,\E_\mu|D_*|=240\sum_z|P_U(z)-P_V(z)|.
+\]
+For any two laws, Cauchy--Schwarz on the difference and sum of their square roots gives $\|P-Q\|_1^2\le8(1-F(P,Q))$. Thus we can take
+\[
+ \eta=\max\{1/2,\ 1-(d/240)^2/8\}<1 .
+\]
+This compactness argument leaves the numerical size of the gap open.
+\end{proof}
+
+\section{From one hexagon to many adaptive trials}\label{sec:many}
+\begin{proof}[Proof of Theorem~\ref{thm:sep}, part 1]
+First fix any classical random seed. A positive one-qubit effect is a sum of at most two rank-one effects, with zero terms omitted. Record the summand as an extra outcome and let all later choices ignore it. This refinement preserves the original records upon forgetting the extra labels. Any omitted sites are first padded as in Section~\ref{sec:result}.
+
+\lead{Interference}
+At a refined leaf write $\alpha,\beta$ for the amplitudes of the two branches of \eqref{eq:states}. The sign probabilities are $P_\pm=|\alpha\pm\beta|^2/2$. Thus
+\[
+ \tfrac12|P_+-P_-|=|\Re(\bar\alpha\beta)|\le|\alpha|\,|\beta|.
+\]
+The sum on the right is the affinity between the two refined branch laws. We bound it without assuming independence of the final records on different hexagons.
+
+\lead{Feedback across hexagons}
+Fix the first batch. For a hexagon $j$ and a local first report $a$, let $B_j(a)$ be the supremum over rank-one product POVMs on all remaining local sites of
+\[
+ \sum_b \sqrt{P_{U,j}(a,b)P_{V,j}(a,b)} ,
+\]
+using joint, unnormalized prefix masses and summing over the local second report $b$. A setting may be chosen separately for every $a$. Pasting these choices, or arbitrarily close approximations, gives a valid local two-round test. Lemma~\ref{lem:gap} gives $\sum_a B_j(a)\le\eta$.
+
+Now fix the \emph{global} first report, including the spectator sites. All next settings are fixed. For each branch the Born weights factor over hexagons and the spectator system because the branch itself is a tensor product. Summing over all second reports at that prefix therefore gives an affinity contribution at most
+\[
+ P_W(a_W)\prod_{j=1}^n B_j(a_j),
+\]
+where $P_W$ is the common first-report law on spectators. This bound uses no division by a first-report probability. Summing over all first reports gives at most $\eta^n$.
+
+Consequently $\TV(P_+,P_-)\le\eta^n$ for the refined sign laws. Forgetting the extra labels can only reduce this distance. Finite classical randomization is covered by revealing a common random seed and averaging. Random choices at later nodes may be sampled in advance for every history.
+
+\lead{Many fresh copies}
+Set $\epsilon=\eta^n$. Couple the two trials at every common history by using the same coins and coupling the next reports with disagreement probability at most $\epsilon$. Such a coupling first matches the pointwise minimum of the two laws. The chance of a first disagreement is at most $\epsilon$ times the sum, over all copy-consuming nodes, of the probabilities of reaching that node together. This sum is bounded by each of $N_+,N_-$ and $K$. At a common stopping node the guesses can be identical. Hence the absolute difference in acceptance probabilities is at most $\epsilon\min\{K,N_+,N_-\}$. Equal-prior success $2/3$ or better needs a difference at least $1/3$.
+\end{proof}
+
+\section{Balancing the branches in three rounds}\label{sec:readout}
+\begin{proof}[Proof of Theorem~\ref{thm:sep}, part 2]
+Use the coordinates of Section~\ref{sec:obstruction} on every marked hexagon. A real quadratic form with trace zero in two variables vanishes on the two rows of some orthonormal basis. Indeed, taking the normalized sum and difference of two orthogonal unit eigenvectors produces such a basis. We use this fact twice.
+
+\lead{Round one}
+Measure sites $0,2$ in the $Z,X$ bases, respectively. Write $e,x$ for the observed real unit rows, so $c=e\cdot x$ satisfies $c^2=1/2$.
+
+\lead{Round two}
+At sites $1,4$ use the same real orthonormal basis. Choose its rows $f$ so that
+\[
+ (e\cdot f)(x\cdot f)=c/2.
+\]
+The form $(e\cdot f)(x\cdot f)-(c/2)\|f\|^2$ has trace zero. Let $f,g$ be the rows observed at $1,4$ and put $a=e\cdot f$, $b=x\cdot f$, $h=x\cdot g$. The Gram determinant of $e,x,f$ is zero, so
+\[
+ a^2+b^2=1-c^2+2cab=1,\qquad 8hab(e\cdot g)=1 .
+\]
+The second equality uses the same balance equation for $g$.
+
+\lead{Round three}
+At site $3$ use the $Y$ basis with conjugate rows $y=(1,\pm\ii)/\sqrt2$. At site $5$ choose real orthonormal rows $r$ satisfying
+\begin{equation}\label{eq:finish}
+ A_r^2+B_r^2=8h A_rB_r,\qquad
+ A_r=a(g\cdot r),\quad B_r=b(e\cdot r).
+\end{equation}
+The difference of the sides has trace $a^2+b^2-8hab(g\cdot e)=0$. The two measurements are simultaneous. In particular the basis at site $5$ does not use the outcome at site $3$.
+
+\lead{What survives}
+The amplitudes for the two dimer products are $p/\sqrt8$ and $q/\sqrt8$, where $p=A_r(x\cdot y)$ and $q=B_r(g\cdot y)$. The branch amplitudes are
+\[
+ \alpha=(p+q)/\sqrt{20},\qquad \beta=(p-q)/\sqrt{12}.
+\]
+Writing $s=A_r^2+B_r^2$, we have $|p|^2+|q|^2=s/2$ and $2\Re(\bar p q)=h A_rB_r=s/8$. Thus $|\alpha|^2=|\beta|^2=s/32$. For each fixed four-site prefix these masses sum over $r,y$ to $(a^2+b^2)/16=1/16$.
+
+Take expectations under this \emph{common branch law}. On its support define $\omega=\bar\alpha\beta/|\alpha|^2$, of modulus one. Leaves of zero common mass contribute zero. By \eqref{eq:finish} and $8hab(e\cdot g)=1$,
+\[
+ (\Re\omega)^2=
+ \frac{16}{15}\left(\frac{A_r^2-B_r^2}{s}\right)^2
+ =\frac{16-8(e\cdot g)^2}{15}.
+\]
+Indeed $4A_r^2B_r^2/s^2=1/(16h^2)$ and $h(e\cdot g)=c/2$. The two rows $g$ are equally likely for fixed $e,x$ under the prefix law, so the mean of $(e\cdot g)^2$ is $1/2$. Hence $\E[(\Re\omega)^2]=4/5$. The two $Y$ outcomes have equal mass and conjugate phases, giving $\E(\omega^2)=3/5$.
+
+\lead{Decision}
+Run the three batches in parallel on all marked cycles. Spectator dimers can be measured in any fixed product basis and ignored. Under the common branch law the local records are independent. Put $\Omega=\prod_{j=1}^n\omega_j$. The two sign densities relative to the common law are $1\pm\Re\Omega$. Guess plus when $\Re\Omega\ge0$ and minus otherwise. Then
+\[
+ \TV(P_+,P_-)=\E|\Re\Omega|\ge\E[(\Re\Omega)^2]
+ =\frac{1+\Re\E(\Omega^2)}2=\frac{1+(3/5)^n}2 .
+\]
+The likelihood decision succeeds with probability $(1+\TV(P_+,P_-))/2$. This proves the stated bound.
+\end{proof}
+
+\section{Verification and scope}
+The Lean formalization uses finite sums, explicit spin coordinates and finite test trees. The entry file \texttt{QuantumRoundSeparation.lean} combines the two protocols for a single pair. In the namespace \texttt{TetraStereo.Clar.Hidden.Paper}, the following names identify the statements.
+
+\begin{center}
+\small
+\begin{tabular}{ll}
+\toprule
+Declaration & Content\\
+\midrule
+\texttt{explicit\_pair} & The two signs of a specified layout\\
+\texttt{separation} & Theorem~\ref{thm:sep} for simultaneously alternating cycles\\
+\texttt{certification} & Completeness and soundness on the pair, Corollary~\ref{cor:cert}\\
+\texttt{connected\_patches} & The connected family, Corollary~\ref{cor:patch}\\
+\texttt{certificates} & The four polynomial identities in \eqref{eq:quartic}\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+The proof of the obstruction derives the conditional equations in local coordinates. The formal lower bound propagates common probability mass by induction on the test tree. The upper bound uses probability-weighted phase moments, so a zero-probability report never requires division. The \href{https://github.com/graviterra/mathematics/blob/3b516fcf89dd4256cd18ffbfb098e1f178f4e456/preprints/quantum-rounds/2026-12-19/VERIFICATION.md}{proof package and statement guide} include the selected source files and verification records for Lean 4.28.0. The bounded build reused 450 project modules with matching fingerprints and compiled one new entry module. A separate kernel replay covered all 451 project modules against the pinned imports. The entry file audits its six results for dependencies on axioms beyond the standard principles of propositional extensionality, classical choice and quotient soundness.
+
+\lead{Reading the proof files}
+The module names cited here carry the prefix \texttt{UniversalMolClar}. Start with \texttt{AffinityBatchNoEqual} for the obstruction and \texttt{AffinityBatchBound} for the uniform gap. The transition from refined measurements to arbitrary finite effects is in \texttt{HiddenBatchRecord}. The declarations in \texttt{HiddenBatchLower} give both conditional costs. For the constructive half, \texttt{AffinityTripleScheme} gives the three layers and their settings, and \texttt{HiddenTripleDecision} checks the likelihood rule.
+
+\lead{Limits}
+Formal checking concerns the encoded results. Interpreting the protocol as a physical experiment and comparing the literature require separate judgment.
+
+We have neither a numerical estimate of the optimal two-round rate nor a claim about arbitrary interleaving of partially measured copies. The model excludes joint measurements on multiple spins and repeated operations on the same spin. The singlet construction supplies mathematical states without requiring that a laboratory can prepare them as ground states.
+
+\lead{Provenance}
+Michael Reale, Ph.D.\ (Graviterra) directed the research and maintains the project. His review covered the main ideas, relevant literature and interest to the community. ChatGPT Astra carried out the original search and Lean formalization. Codex prepared this focused account from \cite{clar}, added the combined Lean statements and certificate checks, and assisted with critical review. The manuscript text was generated by AI.
+
+\clearpage
+\begin{thebibliography}{11}
+\bibitem{walgate}
+J.~Walgate, A.~J.~Short, L.~Hardy and V.~Vedral.
+Local distinguishability of multipartite orthogonal quantum states.
+\href{https://doi.org/10.1103/PhysRevLett.85.4972}{\emph{Phys.\ Rev.\ Lett.} \textbf{85} (2000), 4972--4975}.
+
+\bibitem{george}
+I.~George and M.~A.~Alhejji.
+Local distinguishability of multipartite orthogonal quantum states: generalized and simplified.
+\arx{2601.20074} (2026).
+
+\bibitem{owari}
+M.~Owari and M.~Hayashi.
+Two-way classical communication remarkably improves local distinguishability.
+\emph{New J.\ Phys.} \textbf{10} (2008), 013006. \arx{0708.3154}.
+
+\bibitem{xin}
+Y.~Xin and R.~Duan.
+Local distinguishability of orthogonal $2\otimes3$ pure states.
+\href{https://doi.org/10.1103/PhysRevA.77.012315}{\emph{Phys.\ Rev.\ A} \textbf{77} (2008), 012315}. \arx{0709.1651}.
+
+\bibitem{chitambar}
+E.~Chitambar and M.-H.~Hsieh. Asymptotic state discrimination and a strict hierarchy in distinguishability norms.
+\emph{J.\ Math.\ Phys.} \textbf{55} (2014), 112204. \arx{1311.1536}.
+
+\bibitem{gupta}
+M.~Gupta, W.~He and R.~O'Donnell.
+Few single-qubit measurements suffice to certify any quantum state.
+\href{https://doi.org/10.1145/3798129.3800726}{\emph{Proc.\ 58th ACM Symposium on Theory of Computing} (2026), 54--60}.
+Theorem numbering follows \arx{2506.11355}.
+
+\bibitem{generic}
+A.~Coladangelo, J.~Li and J.~Slote.
+Robust quantum state certification and uncertainty principles for total influence.
+\arx{2607.27184} (2026).
+
+\bibitem{senge}
+S.~Senge. LAIF: Autoresearch for the Rest of Us. A Framework for Open Computational Problems, with its Results of October and November 2026.
+\arx{2612.01141}, Section 10.30.56. See also the
+\href{https://github.com/ssenge/LAIF/blob/eed24c0d3138b37a92e6788444067fa6929f9f9c/laif/xyz-measurement-certification-lower-bound/README.md}{companion report on certification with restricted measurements}, Corollary 3.
+
+\bibitem{goldar}
+A.~Goldar, Z.~Qin, Z.~Zhu, Z.-X.~Gong and M.~B.~Wakin.
+An exponential advantage for adaptive tomography of structured states under Pauli basis measurements.
+\arx{2604.26043} (2026).
+
+\bibitem{goldar2}
+A.~Goldar, Z.~Qin, Z.~Zhu, Z.-X.~Gong and M.~B.~Wakin.
+Adaptive local measurements for quantum learning can exponentially outperform nonadaptive global measurements.
+\arx{2610.38922} (2026).
+
+\bibitem{clar}
+Graviterra.
+\href{https://github.com/graviterra/mathematics/blob/5e1db69080b609241215581f1b8e5a8196c648fb/preprints/clar-readout/2026-12-18/manuscript.pdf}{\emph{How many phases can a benzenoid hide? Clar covers and the cost of reading a quantum state}}.
+Expanded preprint, 18 December 2026, Sections 7 and 11. Adapted under \href{https://creativecommons.org/licenses/by/4.0/}{CC BY 4.0}.
+\end{thebibliography}
+\end{document}

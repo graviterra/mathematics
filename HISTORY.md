@@ -1,5 +1,9 @@
 # Edition history
 
+## 19 December 2026 · Two rounds versus three
+
+[The focused quantum measurement paper](preprints/quantum-rounds/2026-12-19/) presents the round separation from Section 11 of the larger Clar preprint, its certification consequence, and four polynomial certificates. Lean checks both bounds for the same pair. The bounded build reused 450 modules, compiled one new entry module and was followed by a kernel replay of the 451-module selection. Hexagon submission 2612.04507.
+
 ## 19 December 2026 · Median overlap is automatic
 
 [The selector proof](preprints/gaussian-flags/automatic-median/Proof.md) removes the extra median condition from the extension theorem for coherent equal-block models with exact disjoint matrix independence. [Lean](preprints/gaussian-flags/automatic-median/lean/TetraStereo/Combinatorics/AutomaticMedian.lean) checks the implication from the finite diagrams. Their derivation and the extension theorem are written proofs. [Reproduction archive](preprints/gaussian-flags/automatic-median/reproduction.zip)

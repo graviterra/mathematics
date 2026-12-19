@@ -164,6 +164,12 @@ Two constructions agree on every pair of positive readings and differ on triples
 
 ## Spin and resonance
 
+### One extra round of single-qubit measurements
+
+Two rounds need exponentially many fresh copies for the constructed pair of orthogonal states. Three rounds on one copy succeed with probability above 3/4. A [10-page paper](quantum-rounds/2026-12-19/quantum-rounds.pdf) isolates the measurement problem from the longer Clar preprint and gives a [Lean statement](quantum-rounds/2026-12-19/QuantumRoundSeparation.lean) for both bounds on the same pair.
+
+[**Results and assumptions**](quantum-rounds/2026-12-19/) · [Verification](quantum-rounds/2026-12-19/VERIFICATION.md) · [Lean archive](quantum-rounds/2026-12-19/lean-replay.zip)
+
 ### One Pauli pattern reveals what two axes hide
 
 On 50 sites, **128 mutually orthogonal states** can agree on every X/Z experiment. For any finite honeycomb graph with a perfect matching, one fixed X/Y/Z pattern determines every density in the span of the matching singlets. Explore the three solid patches and see how the odds of guessing a hidden sign change with the number of copies.
