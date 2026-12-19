@@ -2,7 +2,7 @@
 
 **Michael Reale, Ph.D.** · [Graviterra](https://www.graviterra.org/) · Research preprint · Revised 18 December 2026
 
-Submitted to Hexagon on 19 December 2026 as `hexagon:2612.04501`.
+[Hexagon 2612.04501](https://hexagonmath.org/2612.04501) · Version 1 · 19 December 2026
 
 [**Read the paper**](reversible-reconstruction.pdf) · [Theorem 1 in Lean](https://github.com/graviterra/mathematics/blob/f506b0b5c69a2ce70b2ea6345bb8c83ef7c8000e/Challenge.lean) · [Proof](https://github.com/graviterra/mathematics/blob/f506b0b5c69a2ce70b2ea6345bb8c83ef7c8000e/Solution.lean) · [Verification report](https://github.com/graviterra/mathematics/blob/f506b0b5c69a2ce70b2ea6345bb8c83ef7c8000e/VERIFICATION.md) · [TeX source](source/main.tex)
 
@@ -16,7 +16,7 @@ For a system of $n$ states with $1\le n\le 8{,}597$, compare every list of up to
 
 The [standalone Lean 4.37.1 project](https://github.com/graviterra/mathematics/tree/f506b0b5c69a2ce70b2ea6345bb8c83ef7c8000e) covers the three alternatives of Theorem 1 and gives a separate declaration for the five-word case. Local Comparator checks passed for both declarations with Lean, NanoDa and con-ron. The [replay record](https://github.com/graviterra/mathematics/blob/f506b0b5c69a2ce70b2ea6345bb8c83ef7c8000e/verification/comparator.json) records the kernel results. The [original proof archive](../2026-12-16/verification.md) also addresses other results, including the polynomial optimum, ring networks and computational costs.
 
-Palomar registered two Lean declarations on 19 December 2026 under [PALOMAR-2026-12-19-000304 v1](https://github.com/PalomarArchive/graviterra--mathematics--718fd175faf5/releases/tag/palomar%2FPALOMAR-2026-12-19-000304-v1%2Ff506b0b5c69a2ce70b2ea6345bb8c83ef7c8000e). The [verification run](https://github.com/PalomarRegistry/PalomarSubmission/actions/runs/50387955010) covers `Graviterra.Reversible.reconstruction` (Theorem 1) and `Graviterra.Reversible.five_bounded` (the five-word case through 8,597 states). The manuscript has not undergone independent peer review.
+Palomar registered two Lean declarations on 19 December 2026 under [PALOMAR-2026-12-19-000304 v1](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-19-000304&version=1) ([archive](https://github.com/PalomarArchive/graviterra--mathematics--718fd175faf5/releases/tag/palomar%2FPALOMAR-2026-12-19-000304-v1%2Ff506b0b5c69a2ce70b2ea6345bb8c83ef7c8000e)). The [verification run](https://github.com/PalomarRegistry/PalomarSubmission/actions/runs/50387955010) covers `Graviterra.Reversible.reconstruction` (Theorem 1) and `Graviterra.Reversible.five_bounded` (the five-word case through 8,597 states). The manuscript has not undergone independent peer review.
 
 ## Contributions and citation
 
