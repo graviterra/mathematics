@@ -86,6 +86,8 @@ The [Lean sources](../preprints/spin-return/2026-12-18-v2/TetraStereo/) comprise
 
 ## Ring geometry
 
+[Ring symmetry and observation](../preprints/ring-branching/2026-12-19/) · [Lean proof map](../formalizations/THEOREMS.md#when-an-observation-keeps-a-lost-symmetry) · [Reproduction archive](../preprints/ring-branching/2026-12-19/reproduction.zip). Follow the archive guide to check the source files and inspect the Lean build plan before replaying the proofs. For the hydroquinone calculation, the cutoff uses distance in Å and the independent errors apply to squared distances in Å². The bound describes the idealized model.
+
 [One base for every ring](../preprints/ring-readings/2026-12-16/one-base-for-every-ring.md) · [What an optimal reading must forget](../preprints/ring-readings/2026-12-16/what-an-optimal-reading-must-forget.md) · [Replay instructions](../preprints/ring-readings/2026-12-16/BUILDING.md) · [Checksums](records/ring-readings.sha256)
 
 [Four marked positions on a ring](../preprints/four-marks/2026-12-16/BUILDING.md) · [Independent finite replay](../preprints/four-marks/2026-12-16/verify.mjs) · [PDF and proof package digests](records/four-marks.sha256)

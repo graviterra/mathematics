@@ -8,7 +8,7 @@
 | [Reconstruction](#reconstruction) | [Reversible moves](reversible-reconstruction/2026-12-18/) · [Binary rings](ring-order/2026-12-16/) · [Prime periods](ring-witnesses/2026-12-16/) |
 | [Probability](#probability) | [Gaussian filtrations](gaussian-flags/) · [Exact independence](gaussian-flags/rational-approximation/) |
 | [Spin and resonance](#spin-and-resonance) | [Pauli measurements](clar-readout/2026-12-18/) · [Spin symmetry](spin-return/2026-12-18-v2/) · [Benzene](resonance/2026-12-17/) |
-| [Ring geometry and motion](#ring-geometry-and-motion) | [Spatial lifts](four-marks/2026-12-16/) · [Four-cycle](ring-readings/2026-12-16/) · [Motion and measurement](#motion-and-measurement) |
+| [Ring geometry and motion](#ring-geometry-and-motion) | [Symmetry and hydroquinone](ring-branching/2026-12-19/) · [Spatial lifts](four-marks/2026-12-16/) · [Four-cycle](ring-readings/2026-12-16/) · [Motion and measurement](#motion-and-measurement) |
 | [Constraints and uncertainty](#constraints-and-uncertainty) | [Strict inequalities](closed-search/2026-12-15/) · [Recovery rates](uncertainty-exponents/2026-12-15/) · [Triene circuits](triene-circuits/2026-12-15/) |
 | [Arithmetic](#arithmetic) | [Family 020](../families/020/) · [Note index](arithmetic/notes/NOTE_INDEX.md) |
 
@@ -197,6 +197,14 @@ Four different rings describe one singlet. When the twelve exchange strengths va
 [**Paper · 13 pages**](v6-variance/2026-12-17/manuscript.pdf) · [Interactive experiment](https://www.graviterra.org/v6-variance) · [Proof guide](v6-variance/2026-12-17/verification.md) · [Historical precedent](v6-variance/2026-12-17/precedent.md) · [Reproduction package](https://raw.githubusercontent.com/graviterra/mathematics/main/preprints/v6-variance/2026-12-17/reproduction.zip)
 
 ## Ring geometry and motion
+
+### When does an observation keep a symmetry the molecule has lost? · 19 December 2026
+
+A contact map records which pairs lie closer than a chosen cutoff. Can the map stay symmetric when the full table of distances loses every nonidentity symmetry of the bond graph? For arbitrary finite rings with fixed bond lengths, the answer depends on whether one algebraic component of the allowed distance tables permits all the losses together.
+
+In idealized hydroquinone, fixing the bond angles changes the answer at exactly one error radius. Near the symmetric reference, keeping the 2.90 Å contact map symmetric under all independent squared-distance errors up to 0.3127 Å² requires each hydroxyl hydrogen to be closer to both ring carbons adjoining its attachment carbon. Fixed angles conserve the sum of those two squared distances.
+
+[Study and hydroquinone model](ring-branching/2026-12-19/) · [Lean theorems](../formalizations/THEOREMS.md#when-an-observation-keeps-a-lost-symmetry) · [Sources and verification](ring-branching/2026-12-19/reproduction.zip)
 
 ### One direction and four marks determine a spatial ring · 16 December 2026
 

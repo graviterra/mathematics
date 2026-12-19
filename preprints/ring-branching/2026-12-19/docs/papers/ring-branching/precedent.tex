@@ -1,0 +1,137 @@
+\section{What information identifies a symmetry group?}
+\label{sec:precedent}
+
+\paragraph{Geometry, chemistry and the object of recovery.}
+The use of a distance table puts the problem in the setting of
+classical Euclidean distance geometry \citep{Schoenberg1935}.
+\citet{Balasubramanian1995} already formulated molecular symmetry in
+terms of automorphisms of a Euclidean graph with distance weights.
+\citet{GhorbaniGholami2006} applied this approach to pyrene and
+triphenylmethane. These results give a natural baseline. With the
+marking and $D$ in hand, one can compute $G_D$ directly by preserving
+the colours and the distances. The inverse question here concerns
+an observer who lacks the marking. Information about the marking enters
+through coincidences of readings on other tables.
+
+The distinction matters chemically. A reflection through the plane
+of a planar molecule acts trivially on all its sites. An inversion
+or an exchange between conformations can have a different significance
+in molecular spectroscopy. The molecular symmetry group of
+\citet{LonguetHiggins1963} involves feasible permutations and
+permutation-inversions of identical nuclei. The present observations
+determine site permutations at a given geometry. They supply no test
+of dynamical feasibility.
+
+\paragraph{Classical local degree and the constraint correction.}
+The role of $G_D$ in a small neighbourhood is the elementary finite-group
+instance of the local description of an action by a slice
+\citep{Palais1961}. The proof by separating the finitely many images of
+$D$ works directly on the admissible subspace. Taking the largest
+local fibre size then introduces the least stabilizer order recurring
+in that subspace. This explains why even a faithful sensor may have
+local degree one at a highly symmetric constrained framework.
+The neighbourhood formula for local degree is the one used by
+\citet[\S2.1]{HaissinskyPilgrim2009}. Their finite branched coverings
+also satisfy conservation identities weighted by local degree.
+
+The unweighted argument has a direct precedent in finite
+quasi-coverings. \citet[Lemmas~2.4 and~2.8]{BaroFernandoGamboa2022}
+separate the inputs over a value into neighbourhoods that persist
+over nearby values and characterize regular values by local
+constancy of fibre cardinality. Their separation hypothesis concerns
+only pairs in a common fibre. For our continuous open maps,
+injectivity on an open neighbourhood gives a homeomorphism onto its
+image, so the two meanings of regularity agree. Applying their
+maximum-cardinality argument \citep[Corollary~2.9]{BaroFernandoGamboa2022}
+inside each nonempty open set gives density under the uniform bound
+used here. The ring calculation then explains when all the local
+contributions are equal and determines the factor by which the count
+can change.
+
+\paragraph{From one local orbit to a permutation group.}
+\citet{MixonVose2026} address both abstract and concrete recovery of an
+unknown finite group of linear isometries from generic orbits in a
+Hilbert space. Their Gram graphs record inner products between orbit
+points. Their Example~2.4 distinguishes $C_4$ and $D_2\simeq V_4$
+using generic planar orbits. In our tetrahedral example the same two
+abstract groups have identical one-site orbits on a restricted family
+of distance tables. Here the candidate transformations belong to a known finite
+ambient action, simultaneous reindexing of two site indices. A table
+with trivial stabilizer in that action is a one-element base in the
+sense of permutation group theory \citep{Cameron1994}. Its image
+determines the transporting permutation uniquely. The geometric task
+is to extract the orbit of the \emph{central stabilizer} from a local
+measurement and to justify the existence of suitable probes among
+realizable tables. Generic points of the ambient space of arrays
+would not suffice for this argument.
+
+Two related recovery problems use different data.
+\citet{BoutinKemper2004} study congruence of point configurations given
+the distribution of pair distances. Pointwise distance distributions
+retain rows of ordered neighbour distances and their frequencies
+\citep[Definition~3.1]{WiddowsonKurlin2022}. The site tags used here take
+only the set of entries in one row and retain its site index. They
+serve to match copies of a common probe.
+\citet[\S4]{IKZ2010} show that the local finite linear group of a
+diffeological orbifold is determined up to conjugacy by the quotient
+diffeology. That structure specifies smooth parametrizations of the
+quotient. Here the input consists of labelled representatives or
+relations on representatives, and the admissible family can be
+disconnected or singular.
+
+\paragraph{Why pairs of copies carry more information.}
+The ordered-pair comparison has a classical algebraic interpretation.
+In a free transitive family, a comparison saying that the same
+left translation takes $a$ to $b$ and $c$ to $d$ records the graph of
+$d=ba^{-1}c$ in group coordinates. Equivalently, a single right
+translation takes $a$ to $c$ and $b$ to $d$, as in the joint reindexing
+of the geometric copies. This is the ternary operation
+studied by \citet{Certaine1943}. Choosing an origin recovers a group
+law on the underlying torsor \citep{BertramKinyon2010}. The role of
+the geometry is to justify which joint comparisons supply that
+operation.
+
+\paragraph{Individualizing two sites by displacement.}
+In a finite structure, one can distinguish the entries of a tuple by
+giving them individual labels. Two such labelled structures are
+isomorphic precisely when an automorphism of the original structure
+takes one tuple to the other. \citet[Lemma~14 in the preprint]{LichterSchweitzer2024}
+use this observation to obtain the orbits of ordered $k$-tuples from a
+complete invariant on individualized structures. At $k=2$ the
+permutations preserving every such orbit constitute the $2$-closure
+\citep{Wielandt1994}. Here $G_D$ is already $2$-closed because the site
+colours, directed bond colours and distances are unary or binary data.
+Orbits of distinct ordered pairs suffice since the orbit of a site is
+the first projection of any pair orbit starting there.
+
+The geometric question is how to individualize a pair when the observer
+cannot change the labels or query an invariant on enlarged structures.
+In an open window of placements, the unequal displacements of the two
+sites do this using the original sensor. The quadratic coefficients of
+the squared distances distinguish the two roles even for collinear
+placements. The four-site examples show why comparing probes that
+single out only one site at a time can lose the group.
+
+There is a chemical analogy with comparing the products obtained by
+replacing one group at a time \citep{MislowRaban1967}. Its limit is
+particularly clear for enantiotopic groups. The two replacements give
+enantiomers \citep[p.~2207]{Moss1996}, whereas reflected placements
+have identical squared distances. The displacements test site
+permutations of a fixed marked structure and leave the chemical
+identities unchanged.
+
+\paragraph{Explicit invariants and decisions.}
+The bivariate orbit product is precisely the construction in
+\citet[Theorem~3.1 and Remark~3.2]{Kemper2009} applied to table
+coordinates. We read the polynomial on an integer grid and add a
+size coordinate to control closedness. Likewise the single-mode
+coordinates $|z|^2$ and $\operatorname{Re}(z^d)$ occur explicitly for
+the dihedral reflection group with $d\geq3$ in
+\citet[\S3.4, Eq.~49]{SartoriValente1996}. The mixed readings address
+the additional requirement that all modes share a reversal.
+The decision procedures use the classical decidability of real
+algebraic conditions \citep{Tarski1951}. The specific reduction places
+admissibility and the choice of equivalent labels inside the
+arbitrarily small perturbation test. Taken together, these comparisons
+locate the contribution in the reconstruction from specified observations,
+its dependence on feasible perturbations and its formal verification.

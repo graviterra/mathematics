@@ -1,0 +1,34 @@
+Geometry verified for the triangle on R and tetrahedron on [-1,1].
+Centered triangle, spectral invariants and cubic discriminant verified.
+3 sites. Exact (energy, spin, dimension, mirror sign)
+-9*t**2/4 + 3*t/4 + 3/4 1/2 2 -1
+-9*t**2/4 - 3*t/4 + 3/4 1/2 2 1
+9*t**2/4 - 3/4 3/2 4 1
+Ground order A, C, B with ties at -1/2 and +1/2.
+ground t=-1 E=-9/4 filter=[1, 14/15, 8/45] rank=2 mirror=-2 target=2
+ground t=-2/3 E=-3/4 filter=[1, 1] rank=2 mirror=-2 target=2
+ground t=-1/2 E=-3/16 filter=[1, 4/3] rank=6 mirror=2 target=2
+ground t=0 E=-3/4 filter=[1, 2/3] rank=4 mirror=4 target=0
+ground t=1/2 E=-3/16 filter=[1, 4/3] rank=6 mirror=6 target=2
+ground t=2/3 E=-3/4 filter=[1, 1] rank=2 mirror=2 target=2
+ground t=1 E=-9/4 filter=[1, 14/15, 8/45] rank=2 mirror=2 target=2
+absent t=0 E=-1 filter=[1, 32/7, 16/7] rank=0 mirror=0 target=0
+excited t=0 E=3/4 filter=[1, -2/3] rank=4 mirror=0 target=4
+4 sites. Exact (energy, spin, dimension, mirror sign)
+-9*t**2/4 + 3*t/4 - 21/4 0 1 -1
+-9*t**2/4 - 3*t/4 - 21/4 0 1 1
+9*t**2/4 - 27/4 1 3 1
+-9*t**2/4 + 3*t/4 + 3/4 1 3 -1
+-9*t**2/4 - 3*t/4 + 3/4 1 3 1
+9*t**2/4 + 21/4 2 5 1
+Ground order A, C, B with ties at -1/2 and +1/2.
+ground t=-1 E=-33/4 filter=[1, 817/630, 2638/4725, 494/4725, 368/42525, 32/127575] rank=1 mirror=-1 target=1
+ground t=-2/3 E=-27/4 filter=[1, 757/546, 79/182, 9/182, 1/546] rank=1 mirror=-1 target=1
+ground t=-1/2 E=-99/16 filter=[1, 187/108, 377/648, 17/243, 2/729] rank=4 mirror=2 target=1
+ground t=0 E=-27/4 filter=[1, 53/60, 7/45, 1/135] rank=3 mirror=3 target=0
+ground t=1/2 E=-99/16 filter=[1, 187/108, 377/648, 17/243, 2/729] rank=4 mirror=4 target=1
+ground t=2/3 E=-27/4 filter=[1, 757/546, 79/182, 9/182, 1/546] rank=1 mirror=1 target=1
+ground t=1 E=-33/4 filter=[1, 817/630, 2638/4725, 494/4725, 368/42525, 32/127575] rank=1 mirror=1 target=1
+absent t=0 E=-7 filter=[1, 7264/1519, 34656/10633, 5632/10633, 256/10633] rank=0 mirror=0 target=0
+excited t=0 E=-21/4 filter=[1, -17/42, -10/63, -2/189] rank=2 mirror=0 target=2
+All exact checks passed.

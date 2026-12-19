@@ -1,0 +1,392 @@
+\section{Recovering the entire group from coincident readings}
+\label{sec:reconstruction}
+
+The group order alone cannot distinguish a quarter turn from two
+independent exchanges. We now withhold the marking and the group $G$
+from the observer. The available information is the equivalence of
+readings under a single unknown faithful $F$ as in \eqref{eq:faithful}.
+The placement and the addresses of the sites that can be moved are
+known. The numerical coordinates of the outputs play no role.
+
+\subsection{An experiment on ordered pairs}
+
+Fix an injective placement $p$ of $n\geq 3$ sites, write $D=D(p)$,
+and choose distinct $i,j$. With $d=p_i-p_j$, make a single perturbed
+placement $q^{ij}(t)$ by setting
+\begin{equation}
+ q_i^{ij}=p_i+td,\qquad q_j^{ij}=p_j-2td,\qquad
+ q_a^{ij}=p_a\quad(a\notin\{i,j\}).
+ \label{eq:move}
+\end{equation}
+Use the same $t>0$ for every ordered pair. Each placement produces one
+reading. Replace equal readings by equal symbols and distinct readings
+by distinct symbols to obtain the off-diagonal array
+$C_{ij}=F(D(q^{ij}(t)))$ up to renaming.
+The protocol uses sites whether or not there is a bond between them.
+In particular, it requires no graph as input.
+
+\begin{figure}[htbp]
+\centering
+\begin{tikzpicture}[x=1cm,y=1cm,>=Stealth,every node/.style={font=\small}]
+ \foreach \y/\s/\e/\nam in {1.65/-0.64/5.28/{(i,j)},0/-1.28/4.64/{(j,i)}} {
+   \node[anchor=east] at (-1.8,\y) {$\nam$};
+   \draw[gray!55,dashed] (-1.52,\y)--(5.55,\y);
+   \draw[deepblue,line width=1.25pt] (0,\y)--(4,\y);
+   \fill[deepblue] (0,\y) circle (2pt) (4,\y) circle (2pt);
+   \draw[seagreen,line width=1.1pt,->] (-.06,\y)--(\s,\y);
+   \draw[seagreen,line width=1.1pt,->] (4.06,\y)--(\e,\y);
+   \draw[gray,densely dotted] (\s,\y)--(1.5,\y+.84)--(\e,\y);
+   \node[above=3pt,fill=white,inner sep=1pt] at (0,\y) {$p_i$};
+   \node[above=3pt,fill=white,inner sep=1pt] at (4,\y) {$p_j$};
+   \fill[deepblue] (1.5,\y+.84) circle (2pt);
+   \node[above=1pt] at (1.5,\y+.84) {$p_k$};
+ }
+ \node[below=2pt,teal] at (-.38,1.65) {$s$};
+ \node[below=2pt,teal] at (4.64,1.65) {$2s$};
+ \node[below=2pt,teal] at (-.64,0) {$2s$};
+ \node[below=2pt,teal] at (4.38,0) {$s$};
+ \node[deepblue,anchor=west] at (6.0,1.65) {$C_{ij}$};
+ \node[deepblue,anchor=west] at (6.0,0) {$C_{ji}$};
+\end{tikzpicture}
+\caption{Two experiments on the same pair, with $s=t\|p_i-p_j\|$.
+Both increase the separation by $3s$. Distances to a stationary site
+can distinguish which endpoint moved farther. Several readings can
+nevertheless coincide under the hidden symmetries.}
+\label{fig:move}
+\end{figure}
+
+\begin{theorem}[Reconstruction by pair displacements]\label{thm:experiments}
+In every neighbourhood of $p$, for all sufficiently small positive
+$t$, the $n(n-1)$ placements in \eqref{eq:move} are in that neighbourhood
+and their equality pattern determines the full group as a subgroup of
+$\operatorname{Sym}(I)$. More precisely,
+\begin{equation}
+ G_D=\{\sigma\in\operatorname{Sym}(I):
+ C_{\sigma(i),\sigma(j)}=C_{ij}\ \text{for all }i\ne j\}.
+ \label{eq:decode}
+\end{equation}
+The conclusion holds at any positive scale passing the cell test
+below, provided those placements are available. It includes collinear
+and planar centres. It requires neither a preferred spatial frame nor
+a continuity assumption on $F$.
+\end{theorem}
+
+\begin{proof}
+Write $P_{ij}(t)=D(q^{ij}(t))$. The cell test uses an open set determined
+entirely by the central table,
+\[
+ W_D=\{E\in T:\ |E_u-D_u|<|E_u-D_v|
+       \ \text{whenever }u,v\in I^2,\ D_u\ne D_v\}.
+\]
+Require every $P_{ij}$ to lie in $W_D$. Each entry of a table in $W_D$
+has a unique nearest \emph{value} in $D$, even when that value occurs
+many times. Consequently for $E\in W_D$ and any permutation $g$,
+\begin{equation}
+ E^g\in W_D\quad\Longleftrightarrow\quad D^g=D.
+ \label{eq:cell}
+\end{equation}
+The forward implication follows by decoding each entry before and
+after relabelling. The reverse follows by substituting $D^g=D$ in
+the inequalities. The cell test and membership in the given
+neighbourhood hold simultaneously for all sufficiently small $t$,
+by continuity and finiteness.
+
+We also need the labelled tables $P_{ij}(t)$ for distinct
+ordered pairs to be distinct. To prove that this can be achieved, write
+$q^{ij}=p+tv^{ij}$. Every entry of $P_{ij}(t)$ is quadratic in $t$,
+with coefficient of $t^2$ given by the corresponding entry of $D(v^{ij})$.
+The largest squared relative speed is $9\|d\|^2>0$, attained only on
+the unordered pair $\{i,j\}$. Relative to any third site the squared
+speeds at $i$ and $j$ are $\|d\|^2$ and $4\|d\|^2$, respectively.
+Thus the coefficient table alone identifies the ordered pair. Two
+different experiments differ in at least one quadratic coefficient,
+so their tables are distinct for every sufficiently small positive
+$t$. Finitely many comparisons give one common interval of valid
+scales. This argument works even when some first derivatives vanish.
+
+In fact, the labelled table identifies both the ordered pair and the
+scale for \emph{every} $t>0$. Set $L=\|p_i-p_j\|$. Compare ordinary
+distances to their central values. The distance between $i$ and $j$
+increases by $3tL$. Every other increase is at most $2tL$ by the
+triangle inequality, so the largest increase identifies the endpoints
+and then $t$. To recover the order choose any third site $k$ and write
+$\Delta(E)=E_{ik}-E_{jk}$ using squared distances. Expansion gives
+\[
+ \Delta(P_{ji}(t))-\Delta(P_{ij}(t))=2t(1+3t)L^2>0.
+\]
+Thus only the cell test needs to be checked at a proposed positive
+scale.
+
+Now $D^g=D$ implies
+$P_{g(i),g(j)}^g=P_{ij}$, since an isometry realizing $g$ carries each
+displacement to the corresponding displacement. Suppose
+$F(P_{ab})=F(P_{ij})$. Faithfulness gives $g\in G$ with $P_{ab}^g=P_{ij}$.
+The cell test forces $g\in G_D$. Covariance and labelled uniqueness
+then give $(a,b)=(g(i),g(j))$. The converse follows from the same
+covariance. We have therefore measured the orbits on ordered pairs.
+The same argument with $P_{ab}(s)$ and $P_{ij}(t)$ in $W_D$ at
+possibly different positive scales gives equality of readings exactly
+when $s=t$ and the two pairs belong to the same $G_D$-orbit.
+
+Finally, suppose $\sigma$ passes \eqref{eq:decode}. For each $i\ne j$
+there is a $g_{ij}\in G_D$ agreeing with $\sigma$ at those two sites.
+It follows that $\sigma$ preserves the distance and the directed
+bond colour of every pair. Choosing a partner for each site also
+proves preservation of its atom colour and diagonal data. These are
+all defining relations of $G_D$. Hence $\sigma$ itself lies in $G_D$.
+This last step is the classical $2$-closure argument
+\citep{Wielandt1994}. The construction above realizes the required
+ordered-pair orbits by changing coordinates in the original space.
+\end{proof}
+
+\begin{corollary}[Local identifiability]\label{cor:germ}
+If two faithful sensors for possibly different markings induce the same
+equivalence relation on placements throughout any neighbourhood of $p$,
+the two stabilizers of $D(p)$ coincide as permutation groups.
+\end{corollary}
+\begin{proof}
+Choose the same calibrated experiments inside the neighbourhood.
+Their arrays agree up to renaming of entries, so \eqref{eq:decode}
+returns the same subgroup.
+\end{proof}
+
+The decoder is an automorphism computation on a coloured directed
+graph. The reference implementation filters a list of permutations,
+so the number of sensor readings is distinct from the computational
+cost of listing the group. Neither count is asserted to be optimal.
+The probe changes lengths and may leave a rigid linkage family.
+
+\subsection{What a one-site family can conceal}
+\label{sec:obstruction}
+
+Consider the four-cycle $0,1,2,3,0$ at the regular tetrahedron
+\[
+ (1,1,1),\quad(1,-1,-1),\quad(-1,1,-1),\quad(-1,-1,1).
+\]
+Every off-diagonal squared distance is 8. The two markings in
+Figure~\ref{fig:actions} have identical vertex colours and the same
+undirected skeleton. In the first, opposite directions around the
+cycle have different colours. In the second, the colours of the
+undirected edges alternate.
+
+\begin{figure}[htbp]
+\centering
+\begin{tikzpicture}[x=1cm,y=1cm,>=Stealth,
+  site/.style={circle,draw=deepblue,thick,fill=white,minimum size=5.8mm,
+  inner sep=1pt,font=\small\bfseries,text=deepblue}]
+  \foreach \x/\name in {0/C,6/K}{
+    \begin{scope}[shift={(\x,0)}]
+      \node[site] (\name0) at (0,2) {0};
+      \node[site] (\name1) at (2,2) {1};
+      \node[site] (\name2) at (2,0) {2};
+      \node[site] (\name3) at (0,0) {3};
+    \end{scope}
+  }
+  \foreach \a/\b in {0/1,1/2,2/3,3/0}{
+    \draw[->,seagreen,thick] (C\a) to[bend left=11] (C\b);
+    \draw[->,rust,thick] (C\b) to[bend left=11] (C\a);
+  }
+  \draw[seagreen,very thick] (K0)--(K1) (K2)--(K3);
+  \draw[rust,very thick,dashed] (K1)--(K2) (K3)--(K0);
+  \node at (1,-.7) {$C_4$};
+  \node at (7,-.7) {$C_2\times C_2$};
+  \node[align=center,font=\small,text=deepblue] at (4,1.02) {Same four\\radial copies};
+\end{tikzpicture}
+\caption{Two markings of the same ring skeleton. The drawings show the
+markings, not the three-dimensional placement. The arrows represent
+directed bond colours, without a claim that these colours are conventional
+chemical bond types.}
+\label{fig:actions}
+\end{figure}
+
+In the first case the allowed permutations are the translations of
+$\Z/4\Z$. In the second they are the translations of the two-bit
+vectors written $0,1,2,3$, with addition by exclusive or. To see
+exhaustiveness, the image of 0 fixes the destinations of its two
+differently coloured neighbours and then the fourth vertex. All
+four choices are realized in each marking. Both actions are regular,
+meaning there is exactly one group element taking any specified site
+to any other. Only the first contains an element of order four.
+All of these permutations stabilize the centre.
+
+\begin{proposition}[No reconstruction from equivariant one-site probes]
+\label{prop:unary}
+Let $Q_{\lambda,i}$ be any common family of table-valued probes indexed
+by one site $i$ and any additional parameter $\lambda$, with
+$Q_{\lambda,i}^{g}=Q_{\lambda,g^{-1}i}$ for every element of either
+group. The two actions give the same orbit sets for all these probes,
+even when one common permutation is used across all parameters at a
+given site. They also give the same products of arbitrary real weights
+over those orbits counted with permutation multiplicity. No decoder of
+these data can always distinguish the two groups.
+\end{proposition}
+
+\begin{proof}
+For either group and fixed $i$, the map $g\mapsto g^{-1}i$ is a
+bijection onto the site set. In particular the orbit of the block
+$(Q_{\lambda,i})_{\lambda}$ is precisely
+$\{(Q_{\lambda,j})_{\lambda}:j\in I\}$. Multiplying the weight of the
+block over permutations therefore gives the product over $j\in I$
+in either case, including repeated blocks. This also proves equality
+of all bivariate probe products of Section~\ref{sec:sensor}. A
+decoder applied to these identical records cannot return two
+nonisomorphic groups correctly.
+\end{proof}
+
+For a realizable example, move just $p_i$ to $(1+t^2)p_i$.
+The three incident squared distances are $8+8t^2+3t^4$ and the
+other three remain 8. The four tables at each $t\ne0$ coalesce at
+$t=0$. On the union of these curves both markings give the very same
+fibres as sets of labelled numerical tables. The local degree at
+the centre is four. Each individual perturbed table still permits
+all permutations of the remaining three sites as metric symmetries.
+The obstruction concerns the stated equivariance. It leaves open
+the use of an external direction or another source of labels.
+
+
+The ambiguity also occurs with undirected markings. Keep the
+alternating ring, and compare it with a ring in which every bond has
+the same colour. The uniform ring permits all eight rotations and
+reversals of the cycle. Both actions are transitive, so each gives
+the same set of four radial tables at each $t\ne0$. They have the
+same radial local degree, while the symmetry orders differ.
+At the centre the two orders are 8 and 4. Away from the centre
+they are 2 and 1, respectively, since the moving site must be fixed.
+The smallest recurring order in Theorem~\ref{thm:count} is therefore
+essential. Here only the fibre equivalences are compared. There is
+no assertion that the polynomial grids for groups of different size
+are identical.
+
+\subsection{Two readings that distinguish the examples}
+
+At the same tetrahedron use the radial scale
+$1+t^2{\bf 1}_{a=i}+2t^2{\bf 1}_{a=j}$ at site $a$.
+These placements are a second family, distinct from \eqref{eq:move}.
+Positive radii $r_a$ are determined by the distance table since
+the entry on $a\ne b$ is
+\[
+ 3r_a^2+2r_ar_b+3r_b^2.
+\]
+If a radius increases between two assignments with equal tables,
+strict monotonicity forces each of the three other radii to decrease.
+An entry between any two of those sites then decreases, a contradiction.
+The reverse comparison excludes decreases. For $t\ne0$ the two
+displacements identify the ordered pair. Equality of readings is
+therefore equivalent to membership in one ordered-pair orbit.
+
+Here are complete response arrays, with arbitrary integer symbols
+for the orbits. Dashes indicate the omitted diagonal.
+\begin{equation}
+ C_{\rm cyclic}=
+ \begin{pmatrix}
+ -&1&2&3\\3&-&1&2\\2&3&-&1\\1&2&3&-
+ \end{pmatrix},
+ \qquad
+ C_{\rm Klein}=
+ \begin{pmatrix}
+ -&1&2&3\\1&-&3&2\\2&3&-&1\\3&2&1&-
+ \end{pmatrix}.
+ \label{eq:matrices}
+\end{equation}
+Subtract the first index from the second in the corresponding group
+to obtain these entries. The readings for $(0,1)$ and $(1,2)$
+coincide in the cyclic case and differ in the Klein case. Thus
+two realizations and one equality comparison suffice to distinguish
+these two proposed explanations. The full arrays recover the
+permutation subgroups without such a shortlist.
+
+\subsection{Recovering the group from all copies of a single probe}
+
+There is a second observation model. Suppose that for a single nearby
+table $E$ we can collect \emph{all} the labelled tables with its reading
+in $W_D$ within the admissible family $S$. Denote this collection by
+\[
+ \mathcal C_E=\{P\in W_D\cap S:F(P)=F(E)\}.
+\]
+Acquiring this set is a stronger observation than the value $F(E)$.
+It need not be available in an experiment that returns a single number.
+
+\begin{proposition}[Concrete recovery from a free probe]\label{prop:copies}
+Suppose $E\in W_D$ has no nonidentity metric permutation among
+\emph{all} site permutations and $E^g\in S$ for every $g\in G_D$. Then
+\[
+ G_D=\{\sigma\in\operatorname{Sym}(I):E^\sigma\in\mathcal C_E\}.
+\]
+Such probes occur arbitrarily close to the centre in every open
+placement window with at least three sites.
+\end{proposition}
+\begin{proof}
+Faithfulness and \eqref{eq:cell} identify the collection with
+$\{E^g:g\in G_D\}$. If $E^\sigma=E^g$, the permutation $\sigma g^{-1}$
+fixes $E$, so $\sigma=g$. For existence, apply the generic perturbation
+and inverse-isometry argument of Theorem~\ref{thm:window} inside $W_D$.
+\end{proof}
+
+\subsection{The group on anonymous copies}
+
+Suppose the decoder receives exactly one anonymous token for each
+member of $\mathcal C_E$, covering all copies. At acquisition, let $P_a$ denote the table represented
+by token $a$. Retain a Boolean comparison of ordered pairs of tokens,
+\[
+ L(a,b,c,d)\quad\Longleftrightarrow\quad
+ \exists\sigma\in\operatorname{Sym}(I),\quad
+ P_a^\sigma=P_c,\quad P_b^\sigma=P_d.
+\]
+This comparison uses every simultaneous reindexing as a candidate.
+No marking is required. It differs from comparing the single readings,
+which agree for all these tokens.
+
+\begin{theorem}[Anonymous reconstruction]\label{thm:anonymous}
+Under the hypotheses of Proposition~\ref{prop:copies}, specify any
+token $e$. Set $a*b$ equal to the unique $d$ satisfying $L(e,a,b,d)$.
+The resulting group on the tokens is isomorphic to $G_D$. Any two
+explanations of the same records satisfying the hypotheses yield
+isomorphic groups, even on different site sets.
+\end{theorem}
+\begin{proof}
+For the proof only, write $P_a=E^{g_a}$. The correspondence
+$a\mapsto g_a$ is a bijection. Since $(E^g)^h=E^{gh}$ and $E$ is
+free, the required permutation is $g_a^{-1}g_c$. Consequently
+\[
+   L(a,b,c,d)\quad\Longleftrightarrow\quad g_d=g_b g_a^{-1}g_c.
+\]
+Completing any three entries thus has a unique answer. The map
+$a\mapsto g_a g_e^{-1}$ carries $*$ to multiplication and $e$ to
+the identity. Solving $L(a,e,e,d)$ gives the inverse. The multiplication
+is obtained by searching the list of tokens for a true comparison,
+so two explanations give the same multiplication on the tokens.
+This is the classical ternary group operation, also called a heap
+\citep{Certaine1943,BertramKinyon2010}. The issue here is how to
+obtain it from geometry.
+\end{proof}
+
+One can form these records without testing permutations for generic
+placements. Let $\tau_P(i)=\{P_{ij}:j\in I\}$ be the set of entries
+in a row. For each pair of copies retain
+\[
+ J(P,Q)=\{(\tau_P(i),\tau_Q(i)):i\in I\}.
+\]
+This step uses correspondence across the two columns before erasing
+site names. When the tags distinguish sites in $E$, equality
+$J(P_a,P_b)=J(P_c,P_d)$ is equivalent to $L(a,b,c,d)$.
+Indeed, the first column fixes a unique correspondence between sites
+in the two pairs, since $\tau_{E^g}(i)=\tau_E(g(i))$. The second
+column checks the very same correspondence. The pair profiles can
+then be reduced to their equality pattern alone.
+
+To see why these tags can be obtained arbitrarily close to any
+placement of at least three sites, take $i\ne j$ and a third site $k$.
+The distance $D_{ik}$ can agree with a specified entry of row $j$
+only on a closed set of empty interior. For an entry $D_{jl}$
+with $l\ne i$, vary $p_i$ while holding $p_k,p_j,p_l$ fixed.
+The equality puts $p_i$ on a sphere. When $l=i$, vary $p_k$
+instead. Avoiding the finite collection of coincidences gives
+distinct row tags. The tags then rule out every nonidentity metric
+permutation. This argument uses free Cartesian perturbations. It
+makes no genericity assertion inside an arbitrary linkage family.
+
+Together the observation models separate three tasks. Counts detect
+coalescence. Comparisons of pairs of complete copies recover an abstract
+group. Interventions addressed to ordered pairs of sites recover the
+concrete action on the original sites. An intervention can distinguish
+explanations that every available one-site reading leaves unresolved.

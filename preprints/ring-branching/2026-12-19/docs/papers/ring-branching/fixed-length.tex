@@ -1,0 +1,431 @@
+\documentclass[11pt,letterpaper]{article}
+\usepackage[margin=1.02in,headheight=14pt,headsep=18pt]{geometry}
+\usepackage{amsmath,amssymb,amsthm,booktabs,array,tabularx,microtype,fancyhdr,tikz}
+\usepackage{hyperref}
+\definecolor{ink}{HTML}{15374D}
+\definecolor{lagoon}{HTML}{006D63}
+\definecolor{ember}{HTML}{A2421F}
+\definecolor{fog}{HTML}{EAF3F1}
+\hypersetup{colorlinks=true,urlcolor=lagoon,linkcolor=ink,pdftitle={What fixed bond lengths reveal about ring symmetry},pdfauthor={Michael J Reale, Ph.D. and ChatGPT Astra}}
+\pagestyle{fancy}
+\fancyhf{}
+\lhead{\footnotesize\sffamily\color{lagoon} TETRASTEREO\quad / \quad MATHEMATICAL CHEMISTRY}
+\rhead{\footnotesize\sffamily\color{ink} RESEARCH NOTE}
+\lfoot{\footnotesize\sffamily\color{ink} REALE \enspace AND \enspace CHATGPT ASTRA}
+\rfoot{\small\sffamily\color{lagoon}\thepage}
+\renewcommand{\headrulewidth}{.3pt}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{5pt}
+\setlength{\emergencystretch}{2em}
+\newcommand{\topic}[1]{{\Large\bfseries\color{ink}#1\par}\vspace{.35em}}
+\newcommand{\lead}[1]{\textbf{\color{lagoon}#1}\quad}
+\newcommand{\tagline}[1]{\vfill{\footnotesize\color{ink}\sffamily Lean entry points\quad \texttt{#1}\par}}
+\newcommand{\Z}{\mathbb Z}
+\newcommand{\G}{\mathcal G}
+\newcommand{\R}{\mathbb R}
+\newcommand{\gen}[1]{\langle #1\rangle}
+\newcommand{\size}[1]{\lvert #1\rvert}
+\newcommand{\ex}[1]{\textsf{\color{ember}#1}}
+\begin{document}
+{\fontsize{25}{28}\selectfont\bfseries\color{ink} What fixed bond lengths reveal\\ about ring symmetry\par}
+\vspace{7pt}
+\begin{tabular}{@{}l@{\qquad\qquad}l}
+\textbf{Michael J Reale, Ph.D.} & \textbf{ChatGPT Astra}\\
+\small Graviterra &
+\end{tabular}
+
+\medskip
+A regular nine-site ring permits eighteen permutations before its chemical
+markings are specified. Six carefully chosen readings of a single deformed
+shape suffice to recover the entire marked symmetry group. One rotation is
+never compared directly, yet the readings decide whether it belongs. Five
+readings cannot always work in this observation model.
+
+\lead{Model} Place distinct sites $p_i\in\R^3$ in a known cyclic order.
+The squared-distance table is $D_{ij}=\|p_i-p_j\|^2$. A hidden marking
+assigns colours to vertices and ordered pairs, with nonzero pair colours
+exactly on the two directions of ring edges. Write $E^g_{ij}=E_{g(i),g(j)}$.
+We observe only which readings coincide. A faithful reading has the property
+\[
+ F(E)=F(E')\quad\Longleftrightarrow\quad
+ E'=E^g\ \text{for some marking-preserving permutation }g.
+\]
+The target $H$ consists of those marking-preserving permutations with
+$D^g=D$. These are exactly the site permutations induced by spatial
+isometries respecting the markings. Either orientation of space is allowed.
+
+\lead{Theorem} Let $n\ge5$. Suppose at least one site and its two neighbours
+are noncollinear. In every open neighbourhood of the placement one can keep
+all edge lengths exact and choose a single asymmetric shape, together with a
+fixed set of relabellings, before learning the marking. For each $n=mq$,
+at most $m+q$ readings suffice. A second bound valid for every $n$ is
+$3\lceil\sqrt n\rceil+2$. For $n=m^2$ the worst-case optimum is $2m$
+among fixed samples on one free orbit under the known candidate group.
+Equal edge lengths automatically guarantee the bend.
+
+\begin{center}
+\small
+\begin{tabular}{@{}lrrrr@{}}
+\toprule
+Sites & 9 & 16 & 36 & 100\\
+\midrule
+Earlier ordered-pair protocol in open space & 72 & 240 & 1,260 & 9,900\\
+Fixed-length protocol, worst-case optimum & 6 & 8 & 12 & 20\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+The rows use different access to the geometry. Here the skeleton is known
+and copies of a chosen shape must be addressable. The first row is a
+sufficient count from the companion manuscript [1]. Neither row counts
+search for a shape, computational effort or laboratory operations.
+
+\lead{What the observer receives} A fixed sample means a list of query
+addresses chosen before the readings arrive. A free orbit means the
+reference shape has no nonidentity site permutation preserving its
+table. The lower bound uses only whether two entries agree. A protocol
+which can exploit absolute signal values or combine other types of probes
+could have a different cost.
+\tagline{fixed\_ring, factored, square\_ring, sharp}
+\clearpage
+\topic{1\quad A single bend can unlock a cycle}
+\lead{The geometric task} We need an attainable table $E$ such that
+$E^g=E$ implies $g=1$ even among \emph{all} permutations of the sites.
+Moving endpoints independently, as in [1], could change locked lengths.
+Instead take a bent site $x$ between neighbours $a,b$ and move only $x$.
+
+\lead{Local motion} Put $X=x-a$ and $B=b-a$. Given a direction $C$ off
+the line spanned by $B$, choose $w\perp B$ having nonzero inner products
+with both $X$ and $C$. Two proper lines cannot cover $B^\perp$. Choose
+$u\ne0$ orthogonal to both $X$ and $B$. With $N=u+tw$, set
+\[
+ x'=x-2\frac{\langle N,X\rangle}{\langle N,N\rangle}N .
+\]
+This reflection in a plane through $a,b$ keeps both distances exact.
+For sufficiently small $t>0$, both $\langle N,X\rangle$ and
+$\langle N,C\rangle$ are nonzero, so $\langle C,x'-x\rangle\ne0$.
+The construction works at a stationary distance as well.
+
+\lead{First finite maximization} Work inside the prescribed open window,
+retaining injectivity and at least one bend. Maximize the set of
+noncollinear triples under inclusion. There are finitely many tests, so
+this needs no compactness. If a bent site $x$ still lies on a line through
+two other sites, choose $C\ne0$ perpendicular to that line and to $B$.
+The motion breaks collinearity, and a sufficiently small move preserves
+all earlier successes. This contradicts maximality. Every triple
+containing a bent site is therefore noncollinear. Its two neighbours
+must themselves be bent. Connectivity propagates this conclusion to
+the whole cycle.
+
+\lead{Second finite maximization} Now require all those triples to remain
+noncollinear. Consider a nonedge $ij$ and a different pair omitting $i$.
+Taking $x=p_i$ and $C=p_j-a$ changes the squared length of $ij$ because
+the squared distance to $a$ stays fixed. The other pair stays unchanged.
+Maximize the set of broken ties in the same way. Any two different
+unordered pairs, at least one a nonedge, can thus be separated
+simultaneously. For each nonedge use the endpoint absent from the
+comparison pair.
+
+At $n\ge5$ every site has at least two nonbonded partners. The sets of distances
+in different rows must now differ, since one can choose a distinctive
+nonedge missing the other site. The rows identify all vertices. Equal
+edges guarantee a starting bend at a site of maximum squared norm, since
+a straight equal-length continuation would put that site at the midpoint
+of two distinct neighbours with no greater norm. For unequal edges the
+bend hypothesis matters. A cycle with lengths $1,1,1,1,4$ is taut.
+
+\lead{What this proves} There is an asymmetric shape inside every such
+window. The proof supplies local changes and a finite maximality argument.
+It makes no assertion about moving from the original placement to that
+shape along a prescribed physical trajectory.
+\tagline{turn, Link.prepare, Link.separate, Link.tags, Link.seed}
+\clearpage
+\topic{2\quad Recovering a rotation we never compare}
+
+Let $K$ consist of the permutations preserving the uncoloured cycle and
+$D$. We can determine $K$ before obtaining any hidden readings.
+Every $a\in K$ is induced by an isometry of the original placement.
+Relabel a nearby probe and apply the inverse isometry to align it back
+near the centre. As the probe tends to the centre, this copy does too.
+Finiteness gives one neighbourhood working for all copies. Edge lengths
+stay fixed because $a$ preserves the skeleton and $D$.
+
+Choose a probe $E$ as in Section 1. Query at address $a$ by reading
+$E^{a^{-1}}$. Since the map $g\mapsto E^g$ is injective, faithfulness
+gives
+\[
+ \boxed{\ F(E^{a^{-1}})=F(E^{b^{-1}})\quad\Longleftrightarrow\quad
+ ab^{-1}\in H\quad(a,b\in K).\ }
+\]
+Indeed, equal readings give a permitted $g$ with
+$E^{a^{-1}g}=E^{b^{-1}}$. This forces $g=ab^{-1}$, which already
+preserves the central metric because $a,b\in K$. Conversely that
+permutation carries one queried table into the other.
+
+The geometry has turned equality into a test for membership. Classical
+difference bases [2] seek to test every group element directly. Pair
+queries of this form also appear in deterministic subgroup
+identification [3]. A collection of positive tests already certifies
+every product of their elements and inverses.
+
+\lead{Example} Write $r$ for a one-step rotation and $s$ for a reversal.
+At a regular nonagon choose the six addresses in the diagram. The nine
+cross pairs test all reflections. Within each row, tests supply the
+rotations needed to determine the entire rotation subgroup.
+\begin{center}
+\begin{tikzpicture}[x=1.6cm,y=.95cm]
+\foreach \i in {0,1,2} {
+  \foreach \j in {0,1,2} {\draw[lagoon!43,thick] (\i,0)--(\j,1.55);}
+}
+\foreach \i/\z in {0/0,1/{-1},2/{-2}} {
+  \node[fill=ink,text=white,rounded corners=2pt,minimum width=1.15cm,minimum height=.58cm] at (\i,1.55) {$r^{\z}$};
+}
+\foreach \i/\z in {0/0,1/3,2/6} {
+  \node[fill=lagoon,text=white,rounded corners=2pt,minimum width=1.15cm,minimum height=.58cm] at (\i,0) {$sr^{\z}$};
+}
+\node[anchor=west,align=left,text=ink] at (2.7,1.55) {\small Rotation addresses};
+\node[anchor=west,align=left,text=lagoon] at (2.7,0) {\small Reflection addresses};
+\end{tikzpicture}
+\end{center}
+
+\lead{A genuinely missing test} No pair has quotient $r^4$.
+Yet $r^4\in H$ exactly when $r\in H$. One direction uses fourth powers,
+the other uses $(r^4)^7=r$ in degree nine. Thus the six addresses
+suffice even though they miss elements. Banakh and Gavrylkiv report
+seven as the minimum for full difference coverage of the order-18
+dihedral group [2, Table 2]. The two tasks have different optima.
+The value seven here is a literature comparison. Our Lean proofs establish
+the six-reading optimum and the missing test directly.
+\tagline{Link.window, comparison, nine\_optimal, four\_missing, four\_inferred}
+\clearpage
+\topic{3\quad The sharp bound and its construction}
+
+\lead{Lower bound} At the regular $n$-gon every dihedral subgroup $H$
+is possible. Give the directed edges in the $H$-orbit of $(0,1)$ one
+colour and all remaining directed edges a second colour. A symmetry
+preserving the colours agrees with a member of $H$ on $(0,1)$. One
+directed edge determines a dihedral permutation, proving equality.
+This is a marking construction, without a chemical interpretation of
+the directed colours.
+
+To distinguish the trivial subgroup from each order-two reflection
+subgroup, every reflection must occur as a quotient. With $u$ rotation
+addresses and $v$ reflection addresses at most $uv$ distinct reflections
+can occur. Hence $uv\ge n$ and $u+v\ge2\sqrt n$.
+This argument compares fixed samples of one asymmetric shape at a
+regular centre. It places no such bound on arbitrary measurement types.
+
+\lead{Upper bound} Given $n=mq$, let $f:\Z/n\to\Z/m$ reduce exponents
+modulo $m$. For each residue $i$ choose $t_i$ in its fibre so that
+$t_i\in\gen{x}$ for \emph{every} $x$ in that fibre, using additive
+notation for cyclic groups. Section 5 explains why this simultaneous choice
+is possible. Query
+\[
+ \{r^{-t_i}:i\in\Z/m\}\ \cup\ \{sr^{mj}:0\le j<q\}.
+\]
+For any $x$, put $t=t_{f(x)}$ and $d=x-t$. Cross comparison of
+$sr^d$ with $r^{-t}$ tests $sr^x$. To test $r^x$, compare the rotation
+addresses $1,r^{-t}$ and the reflection addresses $s,sr^d$.
+These test $r^t$ and $r^d$. Both lie in $\gen{r^x}$ and their product
+is $r^x$, proving the two-way test. For $n=m^2$ this attains $2m$.
+For arbitrary $n\le wk$ one may instead use $r^i$ for $0\le i<w$
+and $r^{wj},sr^{wj}$ for $0\le j\le k$. Round each desired exponent
+up to the next multiple of $w$ to obtain a quotient.
+
+\lead{Irregular rings} Some addresses may lie outside $K$. Within each
+occupied right coset $Ka$ choose one sampled representative $b$ and
+replace each address $a'$ there by $a'b^{-1}$. All within-coset
+quotients survive. All discarded cross-coset quotients lay outside
+$K$ and hence outside $H$. This loses no distinguishing comparison.
+The decoder generates the subgroup of the surviving positive quotients.
+If that subgroup were smaller than $H$, it would give exactly the same
+sample, contradicting separation. A search with $2n$ steps of fuel
+suffices because the answer lies in the dihedral image.
+
+\lead{Counting correctly} For an irregular centre the upper bound may
+overcount. If the original sample meets $c$ right cosets of $K$, the new
+sample saves at least $c-1$ addresses because each chosen representative
+maps to the identity. The lower bound at the regular polygon is a
+worst-case statement.
+\tagline{ink\_iff, Square.correct, compress, recover\_sparse, generated\_answer, sharp}
+\clearpage
+\topic{4\quad Why two matching labels can beat four unique ones}
+
+At four sites of equal edge length a table has only the common edge
+entry and two diagonal entries in addition to its zero diagonal.
+Consider two markings on the same cycle. Colour the forward and
+backward directions differently to obtain the cyclic group $C_4$.
+Alternatively alternate the two undirected edge colours to obtain the
+Klein group $V_4$. Both groups keep or exchange the diagonal entries,
+with two lifts of either operation. The two actions agree on the
+entire family of tables, even for a common relabelling of a collection
+of shapes with permutation multiplicities retained.
+
+With unequal diagonals both stabilizers consist of the identity and
+$z=(02)(13)$. At equal diagonals the stabilizers become the full,
+nonisomorphic groups. A lift of diagonal exchange squares to $z$ in
+the cyclic group and to the identity in the Klein group. The missing
+information is the result of composing two exchanges on the sites.
+
+\lead{Change the allowed relabellings} Supply the same extra vertex
+labelling in both models. Require every permutation to preserve the
+labels. Ask which underlying marking was present, using coincidences
+across equilateral conformations. Take the sites in order around the
+squares below, starting at top left.
+
+\def\letterat#1#2{\getletter#1{#2}}
+\def\getletter#1#2#3#4#5{\ifcase#5\or#1\or#2\or#3\or#4\fi}
+\begin{center}
+\begin{tikzpicture}[x=.94cm,y=.94cm]
+\foreach \start/\pat/\txt/\col in {0/1000/ABBB/ink,2.85/1100/AABB/lagoon,5.7/1010/ABAB/ink,8.55/1234/ABCD/ink} {
+ \begin{scope}[xshift=\start cm]
+ \draw[line width=1pt,\col] (0,0) rectangle (1.35,1.35);
+ \foreach \i/\x/\y in {1/0/1.35,2/1.35/1.35,3/1.35/0,4/0/0}{
+  \pgfmathtruncatemacro{\ix}{\i-1}
+  \node[draw=\col,text=\col,fill=white,circle,inner sep=2.3pt,font=\sffamily\bfseries\small] at (\x,\y) {\strut\expandafter\letterat\expandafter{\txt}{\i}};
+ }
+ \end{scope}
+}
+\foreach \start/\str/\col in {0/one site/ink,2.85/adjacent pairs/lagoon,5.7/opposite pairs/ink,8.55/all distinct/ink}{
+ \begin{scope}[xshift=\start cm]
+ \node[font=\small\sffamily,text=\col] at (.675,-.58) {\str};
+ \end{scope}
+}
+\end{tikzpicture}
+\end{center}
+
+\lead{Exact criterion} A distinction is possible exactly for
+\textbf{AABB or ABBA}, up to renaming the two labels. In either case
+the cyclic marking loses every nonidentity motion. The alternating
+marking keeps an exchange of diagonals. With one exceptional label or
+all labels distinct both residual groups are trivial. With opposite
+pairs both retain the same half-turn. More generally the proof tests
+arbitrary vertex colours, including three-colour assignments.
+
+Two shapes suffice, chosen before the labels. Near the regular
+tetrahedron of squared edge length eight there is an explicit flex
+with diagonal squares $8(1+2t)^2/(1+2t^2)$ and $8$. For small $t>0$
+these differ. An aligned copy exchanges them inside the same open
+window. Their readings agree for the alternating marking alone
+exactly in the paired case. The labelling changes the equivalence
+relation itself. Retaining the original observations costs no information.
+
+\lead{Why the effect is nonmonotone} The two adjacent pairs allow
+the Klein permutation that reverses each pair while swapping the
+diagonals. Distinguishing the two members of either pair forbids
+that permutation. Assigning a separate identity to every site makes
+the residual groups of both models trivial.
+\tagline{Four.wall, Four.all\_products, Four.lift\_square, Four.probe\_protocol}
+\clearpage
+\topic{5\quad The common representative behind the bound}
+
+For a group $G$ write $\gen{x}$ for all integer powers of $x$.
+The following three assertions are equivalent, with no finiteness
+assumption on $G$.
+\begin{enumerate}
+\item Every finite family of pairwise-intersecting left cosets of
+subgroups has a common element.
+\item For any $N\le G$ and $xN=yN$ there is a
+$z\in xN\cap\gen{x}\cap\gen{y}$.
+\item Every two elements belong to a common cyclic subgroup.
+This is local cyclicity.
+\end{enumerate}
+
+\lead{Why three tests suffice} Apply the first assertion to
+$\gen{x},\gen{y},xN$. The pairwise witnesses are $1,x,y$.
+Conversely, suppose all but one of a finite family already meet.
+Translate a common witness to the identity. The translated constraints,
+except the last, are now subgroups. Each meets the remaining coset.
+Combine the witnesses two at a time using assertion 2. A power of a
+witness preserves every subgroup membership already obtained.
+
+\lead{Why cyclicity appears} For $N=\gen{x^{-1}y}$ the merge $z$
+commutes with $x$ and $y$. Both $x$ and $y$ are products of $z$ with
+powers of the same element $x^{-1}y$. They commute. In a finite group
+any two distinct subgroups of the same prime order would intersect only
+in the identity. For their generators the merge then puts both in the
+same cyclic subgroup, a contradiction. The finite proof counts roots
+of power maps to conclude cyclicity. For infinite groups the proof
+separates torsion pairs and the torsion-free case, where a nontrivial
+common power gives a coprime relation after cancellation. B\'ezout's
+identity then constructs a common generator. Conversely, writing two
+elements as powers of one generator yields coprime $a,b$ with
+$x^b=y^a$. Choose integers $u,v$ with $au+bv=1$. Then
+\[
+ z=x^{bv}y^{au},\qquad x^{-1}z=(x^{-1}y)^{au}.
+\]
+The first expression belongs to both cyclic subgroups and the
+second certifies the coset.
+
+\lead{One further quantifier} Requiring one representative of each
+coset to belong to \emph{every} subgroup meeting that coset is equivalent
+to local cyclicity plus finite order of every element. Choose a
+representative of least order, then merge it with any competitor.
+The generated subgroup cannot shrink further. For an infinite-order
+element $x$, consider the odd powers $x\gen{x^2}$. A putative universal
+representative $z$ must belong to $\gen{z^3}$ because $z^3$ is another
+odd power. This is impossible. Thus finite compatibility alone cannot
+justify the simultaneous choice in an infinite group.
+
+In $\Z/n$ the representatives needed in Section 3 exist. This is the
+precise point at which subgroup compatibility shortens the experiment.
+\tagline{helly\_iff\_locally\_cyclic, sections\_iff\_local\_torsion, Square.pick\_spec}
+\clearpage
+\topic{6\quad What can a family of measurements identify?}
+
+Let a known finite group $M$ act on an available state space $X$.
+The hidden subgroup $H$ reports its orbit partition. There are two
+different questions about the subgroup lattice.
+
+\lead{Choosing the family} The largest subgroup giving the same
+observations as $H$ is
+\[
+  \widehat H_X=\{g\in M:\ \forall x\in X,\ gx\in Hx\}.
+\]
+The operation is extensive, monotone and idempotent. Every subgroup
+is identifiable exactly when $\widehat L_X=L$ for each meet-irreducible
+$L$ (a proper subgroup with one immediate overgroup). Indeed every
+subgroup is an intersection of these. For each such $L$ a single
+$M$-orbit must already suffice to recover $L$ if recovery is possible,
+because the full test is an intersection of orbit tests. In an abelian
+ambient group the criterion reduces to finding, for each $L$, some
+$x$ with stabilizer contained in $L$.
+
+\lead{Choosing a sample} For addresses $B$ on one free orbit the dual
+test uses join-irreducibles (nontrivial subgroups with one immediate
+subgroup below). Every subgroup is identifiable exactly when each such
+$L$ is $\gen{ab^{-1}}$ for some $a,b\in B$. To see necessity, generate
+a subgroup from the positive tests inside $L$. It gives the same
+sample as $L$. Thus it must equal $L$, and one generator subgroup
+already suffices by irreducibility. Sufficiency follows by decomposing
+each subgroup as a join. These criteria quantify over \emph{all} hidden
+subgroups. The directed-edge construction in Section 3 realizes that
+quantifier at regular polygons.
+
+\lead{Scope and precedent} The results concern exact mathematical
+measurements and a fixed-length polygonal model. They supply neither
+an experimental sensor nor a physical path or energy bound. Locked
+angles, additional cycles and noisy readouts require separate analysis.
+The local choice of probe is existential. The finite comparison and
+group-generation procedures are executable. The coset intersection
+criterion belongs to the theory of Helly dimension. For example, [4,
+Corollary 2.3] already gives dimensions two and three for $C_4$ and
+$V_4$. We make no priority claim.
+
+\lead{Verification} The accompanying package maps 38 Lean modules to
+205 kernel-only assertions. The five verification targets jointly select
+155 local project modules, including dependencies. The counts cover
+this companion development. Literature comparisons and publication
+priority are outside Lean's scope.
+
+{\small
+\begin{enumerate}
+\setlength{\itemsep}{1pt}
+\item M. J. Reale and ChatGPT Astra. \emph{Recovering ring symmetry from
+the branching of distance measurements}. Companion manuscript.
+\item T. Banakh and V. Gavrylkiv. \href{https://arxiv.org/abs/1704.02472}{Difference bases in dihedral groups}. arXiv:1704.02472, Table 2.
+\item A. Nayak. \href{https://arxiv.org/abs/2104.14436}{Deterministic algorithms for the hidden subgroup problem}. arXiv:2104.14436, \S3.
+\item M. Domokos and E. Szab\'o. \href{https://doi.org/10.1112/jlms/jdq101}{Helly dimension of algebraic groups}. \emph{J. London Math. Soc.} 84 (2011), 19--34.
+\end{enumerate}}
+\tagline{identifies\_iff, one\_orbit\_iff, abelian\_iff, separates\_iff}
+\end{document}

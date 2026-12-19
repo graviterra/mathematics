@@ -1,5 +1,9 @@
 # Edition history
 
+## 19 December 2026 · When a contact map keeps a lost symmetry
+
+[Ring symmetry and observation](preprints/ring-branching/2026-12-19/) connects the reconstruction of site permutations from distance measurements to the question of which symmetries can break together at fixed bond lengths. The [Lean proofs](formalizations/THEOREMS.md#when-an-observation-keeps-a-lost-symmetry) distinguish possible from unavoidable survival and give an exact error bound for an idealized hydroquinone contact map.
+
 ## 18 December 2026 · The sharp two-level limit is ½
 
 [Four comparisons](preprints/gaussian-flags/optimal-gap/POLAR.md) force a worst mean squared change of at least ½. [Rare switches](preprints/gaussian-flags/optimal-gap/RARE.md) approach ½ with exact independence as the common bias varies. The exterior realization is a written proof. [Lean](preprints/gaussian-flags/optimal-gap/lean/TetraStereo/Combinatorics/TiltBound.lean#L113) also checks the independent lower bound of 0.0226214 on the mean across 84 positive changes with arbitrary finite score levels. [Verification](preprints/gaussian-flags/optimal-gap/fresh-replay.log)

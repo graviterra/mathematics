@@ -1,0 +1,958 @@
+\documentclass[11pt,letterpaper]{article}
+\usepackage[margin=1.03in]{geometry}
+\usepackage{microtype}
+\usepackage{amsmath,amssymb,amsthm,mathtools}
+\usepackage{booktabs,array,graphicx}
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta,calc}
+\usepackage[font=small,labelfont=bf,labelsep=period]{caption}
+\usepackage[numbers,sort&compress]{natbib}
+\definecolor{deepblue}{HTML}{173F5F}
+\definecolor{seagreen}{HTML}{006E64}
+\definecolor{rust}{HTML}{9B4024}
+\usepackage[colorlinks=true,linkcolor=deepblue,citecolor=seagreen,urlcolor=deepblue]{hyperref}
+\hypersetup{
+  pdftitle={Recovering ring symmetry from the branching of distance measurements},
+  pdfauthor={Michael J Reale, Ph.D. and ChatGPT Astra}
+}
+\setlength{\emergencystretch}{2em}
+\setlength{\parskip}{2pt}
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\newtheorem{example}[theorem]{Example}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+\newcommand{\R}{\mathbb R}
+\newcommand{\C}{\mathbb C}
+\newcommand{\Z}{\mathbb Z}
+\newcommand{\N}{\mathbb N}
+\newcommand{\id}{\mathrm{id}}
+\newcommand{\card}[1]{\lvert #1\rvert}
+\DeclareMathOperator{\ord}{ord}
+\DeclareMathOperator{\Fix}{Fix}
+\DeclareMathOperator{\inter}{int}
+
+\title{\bfseries Recovering ring symmetry from the\\ branching of distance measurements}
+\author{Michael J Reale, Ph.D.\\{\small Graviterra}\and ChatGPT Astra}
+\date{\small Research manuscript}
+
+\begin{document}
+\maketitle
+\begin{abstract}
+Can a measurement that forgets site names reveal which permutations
+a ring admits? We assume that equality of readings identifies exactly the
+squared-distance tables related by an unknown colour-preserving site
+permutation. For any injective placement of $n\geq3$ sites in three
+dimensions, the equality pattern of $n(n-1)$ nearby readings recovers
+the full colour-preserving spatial permutation group at that placement.
+Each experiment moves two sites by
+unequal amounts along their line of separation. The result requires
+access to the perturbed placements. Two markings of a tetrahedral
+four-cycle show why the choice of perturbations matters. Their groups
+are nonisomorphic, yet every common equivariant one-site family gives
+identical orbit data. Two joint displacements distinguish the markings.
+For arbitrary constrained families we prove a counting law relating the
+number of labelled representatives, local degree and the least symmetry
+order recurring nearby. We also recover multiplication on anonymous
+copies from paired distance records and derive a common reversal
+criterion for cycle harmonics. The reconstruction theorems, obstructions
+and decision procedures are formalized in Lean.
+\end{abstract}
+
+\section{Which boundary detects a new symmetry?}
+\label{sec:question}
+
+Consider four sites joined in cyclic order. Give all sites the same colour
+and all ring bonds the same colour. Record the four squared bond lengths
+and the two squared diagonal lengths, keeping the site indices for now.
+Allow squared bond lengths in $(80,123)$ and squared diagonal lengths in
+$(123,250)$, in arbitrary geometric units. Table~\ref{tab:examples} shows
+two realizations in this one open window.
+
+\begin{table}[htb]
+\centering
+\small
+\begin{tabular}{@{}lrrcc@{}}
+\toprule
+&\multicolumn{2}{c}{Squared distances}&\multicolumn{1}{c}{Position in $\R^6$}&Site swap\\
+\cmidrule(lr){2-3}
+Framework & $01,12,23,30$ & $02,13$ & of labelled report & possible\\
+\midrule
+Puckered square & $104,104,104,104$ & $200,200$ & Interior & Yes\\
+Planar quadrilateral & $100,81,85,122$ & $181,202$ & Frontier & No\\
+\bottomrule
+\end{tabular}
+\caption{The ordinary boundary gives the opposite answer in the two examples.
+All four sites are distinct and the polygonal bonds form an embedded cycle.
+The window is imposed on the six entries in the indicated order.}
+\label{tab:examples}
+\end{table}
+
+For the square take $(5,5,1),(-5,5,-1),(-5,-5,1),(5,-5,-1)$.
+Interchanging sites $1$ and $3$ preserves every distance. For the planar
+example take $(0,0),(10,0),(10,9),(1,11)$ in the plane of height zero.
+The sums of its four rows of squared distances are $403,383,347,409$.
+A permutation preserving the table must preserve every row sum and
+therefore fixes every site. The examples also illustrate the distinction
+between a spatial operation and its action on sites. Reflection through
+the plane of the second example fixes every site individually.
+
+There is a geometric reason for the mismatch. For four points, the
+ordinary boundary in six dimensions detects loss of affine independence.
+For five points in three dimensions, every attainable complete distance
+report is already on the ordinary boundary. Section~\ref{sec:ambient}
+gives both arguments.
+
+Consider instead an observer who treats two labelled tables as the same
+reading exactly when an allowed graph relabelling takes one to the other.
+The square gives one labelled table above its reading, while a typical
+small perturbation gives eight. All eight can be made arbitrarily close
+to the square's table. The planar example already gives eight distinct
+tables. Near any one of these, a sufficiently small perturbation
+contributes only one copy of any given reading.
+
+We first prove that the change in the number of copies detects a gain
+of symmetry. Section~\ref{sec:reconstruction} then asks how much of the
+group can be recovered by retaining the copies or relations between
+them. The graph may contain fused, bridged or spiro cycles, branches or
+disconnected components. Only the permitted site permutations and
+admissible placements enter the counting argument.
+
+\section{The counting law for constrained shapes}
+\label{sec:count}
+
+\subsection{What is measured}
+
+Let $I$ be a finite set of sites. Integer colours on $I$ distinguish atom
+types and any further marks, such as isotopic labels, that the protocol
+preserves. Integer colours on $I\times I$ encode directed bond data,
+including absence of a bond. Let $G$ be the group of all site permutations
+preserving these colours. Write $T=\R^{I\times I}$ with the maximum norm.
+For a placement $p\in(\R^3)^I$ let
+\[
+ D(p)_{ij}=\|p_i-p_j\|^2,\qquad (D^g)_{ij}=D_{g(i),g(j)}.
+\]
+With $gh=g\circ h$ we have $(D^g)^h=D^{gh}$. The subgroup
+$G_D=\{g\in G:D^g=D\}$ is the stabilizer. For a distance table it consists
+exactly of the allowed permutations realized by Euclidean isometries of the
+placement. This use of weighted graph automorphisms has a chemical
+precedent \citep{Balasubramanian1995,GhorbaniGholami2006}. Indeed, relative
+to any chosen site, the squared distances determine the Gram matrix of all
+displacement vectors by polarization. Matching Gram matrices give an
+isometry of their spans, which extends to an orthogonal map of $\R^3$. A
+translation aligns the chosen sites. This argument also applies to planar
+and collinear placements. The identity permutation is the only possibility
+on the empty site set.
+
+Let $S\subseteq T$ be a family of admissible labelled tables. Usually
+$S=\{D(p):p\in U\}$ for a set $U$ of placements. The counting argument
+also holds for arbitrary numerical tables. We call $F:T\to Y$ faithful if
+\begin{equation}
+ F(D)=F(E)\quad\Longleftrightarrow\quad E=D^g\text{ for some }g\in G.
+ \label{eq:faithful}
+\end{equation}
+A single permutation acts simultaneously on both indices of every entry.
+Sorting the individual distances discards this incidence information
+\citep{BoutinKemper2004}. Throughout the output-space results we assume
+$F$ is continuous and closed on $T$, meaning that images of closed
+subsets of $T$ are closed in $Y$. Section~\ref{sec:sensor} constructs
+such an $F$ with finitely many real coordinates.
+
+Write $M=F(S)$ for the attainable readings and give $M$ its relative
+topology. This means that every comparison with a nearby reading takes
+place within $M$. The family of representatives is
+\[
+ A=F^{-1}(M)=\{D^g:D\in S,\ g\in G\}.
+\]
+This operation, called saturation, leaves the readings unchanged. It
+matters when a constraint names one site and the observer regards that
+site as interchangeable with another. The observer then accepts a reading
+whenever at least one of its representatives satisfies the constraint.
+When the constraints already respect $G$, we have $A=S$.
+
+\subsection{Three numbers attached to a reading}
+
+Fix $D\in A$ and $y=F(D)$. The fibre of $y$ is the set of labelled tables
+giving $y$. Its cardinality
+\[
+ N(y)=\card{F^{-1}(y)}
+\]
+counts distinct tables once each, even when several permutations produce
+the same table. Define $R\subseteq M$ to be the set of readings at which
+$N$ is locally constant. Write $\partial_M R$ for its frontier in $M$.
+
+Let $a(D)$ be the smallest integer $a$ such that every neighbourhood of
+$D$ contains $E\in A$ with $\card{G_E}=a$. The centre counts. There are
+only finitely many possible orders, so all sufficiently close $E\in A$
+have order at least $a(D)$. For a neighbourhood $B$ of $D$ in $T$, put
+\begin{equation}
+ K_D(B)=\max_{z\in F(B\cap A)}\card{B\cap F^{-1}(z)},\qquad
+ k(D)=\inf_{B\ni D} K_D(B).
+ \label{eq:localdegree}
+\end{equation}
+The second number is the local degree in the neighbourhood sense
+of \citet[\S2.1, before Definition 2.1.1]{HaissinskyPilgrim2009}.
+All fibres are bounded by $\card G$. The integer maximum is attained,
+and the infimum is attained on every sufficiently small neighbourhood,
+by monotonicity under inclusion. The maximizing reading can change as
+the neighbourhood shrinks. In particular, the local degree cannot in
+general be obtained by always counting the copies of $y$ itself.
+
+\begin{theorem}[Counting and the relative frontier]\label{thm:count}
+Let $S$ be arbitrary and let $F$ be continuous, closed and faithful on
+$T$. For each $D\in A$ and $y=F(D)$,
+\begin{equation}
+ \boxed{\quad k(D)a(D)=\card{G_D},\qquad
+              N(y)\,k(D)a(D)=\card G.\quad}
+ \label{eq:law}
+\end{equation}
+The set $R$ is relatively open and dense in $M$. The following conditions
+are equivalent.
+\begin{enumerate}
+\item $y\in\partial_M R$.
+\item $k(D)>1$.
+\item Every neighbourhood of $D$ in $A$ contains distinct tables with
+      one common reading.
+\item Some $g\in G_D$ fails to fix tables arbitrarily close to $D$ in $A$.
+\end{enumerate}
+These conditions agree at every labelled representative above $y$.
+\end{theorem}
+
+\begin{proof}
+For each $g$, the set $\Fix(g)=\{E:E^g=E\}$ is closed. Thus $G_E\subseteq
+G_D$ for all sufficiently close $E$. A stronger separation also holds.
+For each $g\notin G_D$ choose disjoint neighbourhoods of $D$ and $D^g$.
+Continuity of relabelling and finiteness of $G$ give a single open
+neighbourhood $W$ of $D$ such that $E,E^g\in W$ forces $g\in G_D$.
+
+Fix any neighbourhood $B$ of $D$ inside $W$. Every $g\in G_D$ sends
+sufficiently close $E$ into $B$, and the finitely many requirements can
+be met together. Consequently for all $E\in A$ sufficiently close to $D$,
+with the required proximity depending on $B$,
+\begin{equation}
+ B\cap F^{-1}(F(E))=\{E^g:g\in G_D\},\qquad
+ b_D(E):=\card{B\cap F^{-1}(F(E))}=\frac{\card{G_D}}{\card{G_E}} .
+ \label{eq:copies}
+\end{equation}
+The last equality follows by counting permutations yielding the same
+table. There are $\card{G_E}$ of them in each class. For the entire
+orbit the same argument gives
+\begin{equation}
+ N(F(E))=\frac{\card G}{\card{G_E}}=N(y)\,b_D(E)
+ \quad\text{for all sufficiently close } E\in A .
+ \label{eq:ratio}
+\end{equation}
+
+Shrink $W$ so that $\card{G_E}\ge a(D)$ on $W\cap A$. For \emph{any}
+$E\in B\cap A$ its copies in $B$ form a subset of the right-hand set in
+\eqref{eq:copies}. Hence $K_D(B)\le\card{G_D}/a(D)$. Choose $E$ of order
+$a(D)$ sufficiently close that all those copies do lie in $B$. This
+attains the bound. Equation~\eqref{eq:law} now follows by counting the
+orbit of $D$.
+
+We next pass from the table space to the actual readings. The restriction
+$\pi=F|_A:A\to M$ is continuous, open and closed. For closed $C\subseteq T$,
+$\pi(C\cap A)=F(C)\cap M$, which proves closedness. For open $U\subseteq T$
+put $U^*=\bigcup_{g\in G}\{E:E^g\in U\}$. This set is open and is a union
+of whole fibres. Thus
+\[
+ \pi(U\cap A)=M\setminus F(T\setminus U^*),
+\]
+which proves openness. In particular every sufficiently close reading
+has a representative in any prescribed neighbourhood of $D$. Formula
+\eqref{eq:ratio} gives $N(y)\mid N(z)$ for every $z$ in some neighbourhood
+of $y$ in $M$.
+
+By continuity and openness of $\pi$, local constancy of $N$ at $y$
+is equivalent to local constancy of $\card{G_E}$ at $D$ in $A$. Since
+$G_E\subseteq G_D$ nearby, it is equivalent to local constancy of the
+whole stabilizer. The latter holds on an open dense set. Indeed, its
+complement is the finite union of the relative frontiers of the closed
+sets $\Fix(g)\cap A$. Each such frontier is closed with empty interior.
+The corresponding set $R$ is open by definition and dense by continuity
+and surjectivity of $\pi$. Hence $\partial_M R=M\setminus R$.
+
+Failure of local constancy means precisely that some member of $G_D$ is
+lost arbitrarily close to $D$. The same member can be chosen at all
+scales because $G_D$ is finite. Equivalently $a(D)<\card{G_D}$, which
+by \eqref{eq:law} means $k(D)>1$. The definition of $K_D$ identifies
+this last inequality with the third condition.
+\end{proof}
+
+\begin{corollary}[A recurring symmetry type]\label{cor:patch}
+At a boundary reading there exists a proper subgroup $H<G_D$ with
+\[
+ D\in\overline{\inter_A\{E\in A:G_E=H\}}^{\,A}.
+\]
+\end{corollary}
+\begin{proof}
+Arbitrarily close to $D$ there are tables with strictly smaller
+stabilizer order. This strict inequality defines an open subset, by
+the local subgroup inclusion just proved. It therefore meets the dense
+open set of locally constant stabilizers in every such neighbourhood.
+Only finitely many subgroups are possible. One of them occurs on open
+patches arbitrarily close to $D$.
+\end{proof}
+
+No connectedness assumption occurs in this argument. The patches need
+not lie on a continuous path through $D$. The number $a(D)$ is a minimum
+of recurring orders and need not be interpreted as the size of a subgroup
+common to all nearby tables. If $D$ is isolated in $A$, then
+$a(D)=\card{G_D}$ and $k(D)=1$ regardless of symmetry order.
+
+If distinguished site labels must be retained, apply the stabilizer
+argument directly in $S$. A symmetry is gained at $D\in S$ exactly when
+\begin{equation}
+ D\in\partial_S\{E\in S:\card{G_E}<\card{G_D}\}.
+ \label{eq:labelled}
+\end{equation}
+In fact the set on the right is open, excludes $D$, and accumulates there
+exactly when a member of $G_D$ fails arbitrarily close in $S$. The labelled
+test and the output test allow different perturbations when $S\ne A$.
+
+\subsection{Open windows of Cartesian placements}
+
+\begin{theorem}[Unconstrained local perturbations]\label{thm:window}
+Suppose $\card I\ge3$, $U\subseteq(\R^3)^I$ is open, $p\in U$,
+$S=D(U)$ and $D=D(p)$. Then $a(D)=1$ and $k(D)=\card{G_D}$.
+Even if the maximum in \eqref{eq:localdegree} counts only
+representatives in $B\cap S$, the eventual maximum is $\card{G_D}$.
+Thus $F(D)\in\partial_M R$ exactly when a nonidentity allowed site
+permutation is realized by a Euclidean isometry of $p$.
+\end{theorem}
+\begin{proof}
+Every nonidentity permutation moves an unordered pair when there are at
+least three sites. Equality of that pair's squared distance and its
+image's is a closed condition with empty interior. To see this, move an
+endpoint belonging only to the first pair, keeping all other coordinates
+fixed. The squared distance varies quadratically along any line through
+the endpoint, while the image distance stays fixed. Avoiding the finitely
+many equalities gives asymmetric placements arbitrarily close to $p$.
+This proves $a(D)=1$.
+
+For $g\in G_D$ choose a spatial isometry $L_g$ carrying $p_i$ to $p_{g(i)}$.
+As $q$ tends to $p$, the placement with entries $L_g^{-1}(q_{g(i)})$ tends
+to $p$ and has table $D(q)^g$. Openness of $U$ puts all these placements
+inside $U$ simultaneously for $q$ close enough. For an asymmetric such $q$
+the $\card{G_D}$ tables are distinct. They all lie in any prescribed
+neighbourhood of $D$ once $q$ is sufficiently close. The upper bound
+follows from the separation in \eqref{eq:copies}.
+\end{proof}
+
+An imposed equality of bond lengths can remove the perturbations used
+in this proof. Theorem~\ref{thm:count} still applies to the restricted
+family, with the factor $a(D)$ retained.
+
+\input{reconstruction}
+
+\section{Which parts of the counting argument use a group?}
+\label{sec:maps}
+
+Call $x$ a branch point of a map $f:X\to Y$ if no neighbourhood of $x$
+admits an injective restriction of $f$. The coincident readings witnessing
+this condition may vary with the neighbourhood. The distinction between
+\emph{some} and \emph{every} branch point over a given reading separates
+a general phenomenon from a consequence of the group action.
+When the target is restricted to the image, the local splitting and
+cardinality criterion are versions of the finite quasi-covering results
+of \citet[Lemmas~2.4 and~2.8]{BaroFernandoGamboa2022}. The uniform
+bound also gives a frontier formulation.
+
+\begin{proposition}[Splitting of finite fibres]\label{prop:split}
+Let $X$ be Hausdorff and $f$ continuous, open and closed. Suppose
+$n(y)=\card{f^{-1}(y)}$ has a finite uniform bound. The set of readings
+at which $n$ is locally constant is open and dense in $Y$. Its frontier
+consists exactly of the readings with at least one branch point above them.
+\end{proposition}
+\begin{proof}
+Choose disjoint open neighbourhoods $U_x$ of the finitely many points
+$x$ over $y$. Every $f(U_x)$ is a neighbourhood of $y$ by openness.
+The image of the closed complement of their union is closed and misses
+$y$. Thus for all sufficiently close $z$,
+\[
+ n(z)=\sum_{x\in f^{-1}(y)}\card{U_x\cap f^{-1}(z)},
+ \qquad \card{U_x\cap f^{-1}(z)}\ge1.
+\]
+This gives $n(z)\ge n(y)$ nearby, also when the fibre at $y$ is empty.
+In any nonempty open set choose a point with maximum $n$. The count is
+constant in a neighbourhood of that point within the set, proving
+density. Openness follows from the definition.
+
+If every input over $y$ has an injective neighbourhood, choose each
+$U_x$ inside one. All summands equal one nearby. Conversely, if $n$
+is constant near $y$, all summands equal one throughout a neighbourhood
+$V$ of $y$. Then $U_x\cap f^{-1}(V)$ is an injective neighbourhood of
+$x$ by continuity. Taking the complement of the open dense set proves
+the frontier assertion.
+\end{proof}
+
+For the map $\pi$ in Theorem~\ref{thm:count} all representatives of a
+given reading are related by relabelling homeomorphisms. Thus a branch
+at one forces a branch at every representative. The same symmetry of the
+pieces underlies divisibility in \eqref{eq:ratio}. Neither conclusion
+is forced by Proposition~\ref{prop:split} alone.
+
+\begin{example}[Two origins and three nearby inputs]
+Take $X=\R\sqcup[0,\infty)$ and $Y=[0,\infty)$. On the first component
+measure $|t|$ and on the second measure $t$. The absolute value map to
+the half-line is open and closed, as one sees by taking the union of
+a set and its reflection and restricting to the half-line. The same
+properties hold for the combined continuous map. The origin has two
+preimages and each positive value has three. Only the origin of the
+first component branches, and $2$ does not divide $3$.
+\end{example}
+
+For a continuous open first map $f$ and any second map $g$, branching of
+$g\circ f$ at $x$ is equivalent to branching of $f$ at $x$ or of $g$ at
+$f(x)$. Indeed, an injective neighbourhood for the composite restricts
+$f$ injectively and maps onto a neighbourhood on which $g$ is injective.
+Conversely, intersect an injective neighbourhood for $f$ with the
+preimage of one for $g$. This test can identify which stage of a
+measurement loses local distinguishability. The local degree used here
+is the unweighted count in \eqref{eq:localdegree}. We do not assume the
+additional degree identities required of finite branched coverings
+in \citet[Definition~2.1.1]{HaissinskyPilgrim2009}.
+
+\section{Ambient boundaries and what they measure}
+\label{sec:ambient}
+
+\subsection{Complete distance lists}
+
+Return to the six labelled coordinates of Table~\ref{tab:examples}.
+For a symmetric hollow table $D$ define
+\[
+ Q_D(v)=-\sum_{i,j} v_i v_jD_{ij}\qquad\text{on }\sum_i v_i=0.
+\]
+For actual distances $Q_D(v)=2\|\sum_i v_ip_i\|^2$. Hence $Q_D$ is
+positive semidefinite, and it is positive definite on this subspace
+exactly for affinely independent points. This is the quadratic-form
+criterion of Euclidean distance geometry \citep{Schoenberg1935}.
+
+For four sites, positive definiteness is open and suffices for a
+three-dimensional realization. Indeed, with site $0$ as origin the
+three-by-three matrix $(D_{0i}+D_{0j}-D_{ij})/2$ is positive definite
+and can be factored as a Gram matrix. Conversely, at any interior
+reading we can subtract the same small $t>0$ from every off-diagonal
+entry and remain realizable. The resulting quadratic form on the
+zero-sum subspace is $Q_D(v)-t\sum_i v_i^2$. Its nonnegativity implies
+strict positivity of $Q_D$ on nonzero vectors there. Thus at attainable
+readings inside any open six-coordinate window, the ambient frontier
+is exactly coplanarity.
+
+The subtraction argument still works if the report contains every
+squared pair distance on a subset of the sites together with other
+channels. At an interior point all channels can be decreased by a
+common small amount. This forces affine independence of that subset.
+No five points of $\R^3$ can satisfy this requirement, so every
+attainable reading of such a protocol with five or more completely
+measured sites lies on its ambient frontier.
+
+The window in Table~\ref{tab:examples} also excludes accidental crossings.
+If opposite bonds intersect, applying the triangle inequality through the
+intersection shows that the sum of the diagonal lengths is at most the
+sum of those two bond lengths. Each diagonal is longer than every bond.
+If three consecutive sites are collinear, the diagonal length would be
+the sum or the absolute difference of its two bond lengths. The sum is
+greater than $2\sqrt{80}>\sqrt{250}$ and the difference is smaller than
+$\sqrt{123}$. Neither is allowed. The same verification applies to the
+four-cycle in Section~\ref{sec:witness}.
+
+\subsection{A tetrahedral family with a symmetry boundary}
+\label{sec:tetra}
+
+Some specially chosen coordinates do have a useful ambient boundary.
+Take a tetrahedron in which a fourth site has squared distance $6$
+from each base site. Give the base squared edge lengths
+$\alpha+x,\alpha+y,\alpha+z$, with
+\[
+ x+y+z=0,\qquad m=\tfrac23(x^2+y^2+z^2),\qquad
+ \alpha=1+3m,\qquad 0\le m\le1.
+\]
+The centred product $c=-4xyz$ can be read from the squared ordinary
+volume $V^2$. The Gram determinant and the discriminant give
+\begin{align}
+ 144V^2&=18(\alpha^2-m)-\alpha^3+3\alpha m/4+c/4,\label{eq:volume}\\
+ m^3-c^2&=\tfrac{16}{27}(x-y)^2(y-z)^2(z-x)^2.\label{eq:cusp}
+\end{align}
+In particular equality $c^2=m^3$ means that two base edges coincide.
+An exchange of base vertices then preserves every distance while fixing
+the fourth site.
+
+Every point with $0\le m\le1$ and $c^2\le m^3$ is attained. The
+function $z\mapsto z(3m-4z^2)$ takes the endpoint values
+$\pm m^{3/2}$ on $[-\sqrt m/2,\sqrt m/2]$. Choose $z$ giving $c$ and
+take $x,y=(-z\pm\sqrt{3(m-z^2)})/2$. These values satisfy the centred
+equations. They give a noncoplanar tetrahedron. Indeed $x^2\le m$
+by $y+z=-x$, so the first squared length is positive. The squared
+base area is $3(\alpha^2-m)/16>0$. Finally the right side of
+\eqref{eq:volume} is at least $14\alpha^2-18m-1/4>0$ since
+$\alpha\le4$, $\alpha^2\ge1+6m$ and $\card c\le1$. These are the three
+successive positivity tests for the Gram matrix.
+
+\begin{figure}[htb]
+\centering
+\begin{tikzpicture}[x=5.3cm,y=1.45cm,>=Latex,font=\small]
+ \fill[seagreen!9] plot[domain=-1:1,samples=161] ({\x*\x},{\x*\x*\x}) -- cycle;
+ \draw[gray,->] (-.05,0)--(1.15,0) node[right] {$m$};
+ \draw[gray,->] (0,-1.15)--(0,1.2) node[above] {$c$};
+ \draw[seagreen,very thick] plot[domain=-1:1,samples=161] ({\x*\x},{\x*\x*\x});
+ \draw[rust,thick,dashed] (1,-1)--(1,1);
+ \draw[deepblue] (.62,.488)--(.48,1) node[above] {Repeated base length};
+ \draw[rust] (1,.45)--(1.13,.77) node[right] {Chosen cutoff};
+ \node[below left] at (0,0) {$0$};
+ \node[below right] at (1,0) {$1$};
+ \node[deepblue] at (.752,-.32) {Scalene};
+\end{tikzpicture}
+\caption{The tetrahedral coordinates. Every point in the shaded region,
+including both curved edges and the vertical segment, has a noncoplanar
+realization. The curved edges detect a base exchange. The open vertical
+segment comes from truncating the allowed scale parameter.}
+\label{fig:cusp}
+\end{figure}
+
+Figure~\ref{fig:cusp} separates two sources of an ambient boundary.
+The curved part records a repeated root. The vertical segment records
+the imposed restriction on $m$. This example suggests looking for a
+repeated-root condition on a single mode and then asking whether the
+different modes agree on the same symmetry.
+
+\section{A common reversal for the whole ring}
+\label{sec:fourier}
+
+\subsection{One complex amplitude}
+
+For an integer $d\ge1$ and $z\in\C$ put
+\[
+ h_d(z)=(m,c)=(|z|^2,\operatorname{Re} z^d).
+\]
+For $d\ge3$ these are classical dihedral invariant coordinates
+\citep[\S3.4, Eq.~49]{SartoriValente1996}. The exponent $3$ reproduces
+the shape of the curved part of \eqref{eq:cusp}. The cases $d=1,2$
+will also be needed.
+
+\begin{lemma}[Single-mode frontier]\label{lem:mode}
+The image of $h_d$ is $m\ge0$, $c^2\le m^d$. Its frontier in $\R^2$
+is $m\ge0$, $c^2=m^d$. Two amplitudes give the same reading exactly
+when one is obtained from the other by multiplication by a $d$th root
+of unity, possibly after complex conjugation. A reading is on the
+frontier exactly when $z=\eta\overline z$ for some $\eta^d=1$.
+\end{lemma}
+\begin{proof}
+We have $m^d-c^2=(\operatorname{Im}z^d)^2$. Conversely any $d$th root
+of $c+\mathrm i\sqrt{m^d-c^2}$ has the required modulus and reading.
+Strict inequality gives an interior point, and at equality a vertical
+perturbation increasing $|c|$ leaves the image. Equal readings determine
+$z^d$ up to conjugation, yielding the orbit description. Equality in
+the inequality says $z^d=\overline z^{\,d}$, which gives
+$\eta=z/\overline z$ for $z\ne0$. At zero any such $\eta$ works.
+\end{proof}
+
+\subsection{Synchronizing the modes}
+
+Suppose there are finitely many amplitudes $z_i$ with characters
+$\chi_i^n=1$ for a common $n\ge1$. Write $d_i=\ord(\chi_i)$. A reversal
+with index $k\in\Z/n\Z$ is required to satisfy
+\begin{equation}
+ \chi_i^k\overline{z_i}=z_i\qquad\text{for all }i.
+ \label{eq:fits}
+\end{equation}
+Testing each $h_{d_i}(z_i)$ separately only supplies an index for each
+$i$. For every pair $i,j$ choose positive exponents $a,b$ with
+\begin{equation}
+ \chi_i^a=\chi_j^b=\xi,\qquad \ord(\xi)=\gcd(d_i,d_j).
+ \label{eq:match}
+\end{equation}
+Such a choice exists because both cyclic subgroups of the complex roots
+of unity contain the subgroup of order $\gcd(d_i,d_j)$. One may choose
+$a\le d_i$ and $b\le d_j$.
+
+\begin{theorem}[Pairwise tests for one index]\label{thm:mixed}
+A common $k$ in \eqref{eq:fits} exists exactly when every single-mode
+reading lies on its own frontier and every mixed amplitude
+\[
+ w_{ij}=z_i^a\overline{z_j^{\,b}}
+\]
+is real, using the exponents of \eqref{eq:match}. Reality of $w_{ij}$
+is itself a frontier test for $h_1$.
+\end{theorem}
+\begin{proof}
+For each nonzero mode the single-mode test gives a solution $r_i$,
+since $\chi_i$ generates all $d_i$th roots. Its possible indices are
+exactly $k\equiv r_i\pmod{d_i}$. A zero mode allows all indices and
+its mixed products vanish. For two nonzero modes,
+\[
+ \frac{w_{ij}}{\overline{w_{ij}}}
+     =(\chi_i^{r_i})^a(\chi_j^{r_j})^{-b}
+     =\xi^{r_i-r_j}.
+\]
+Thus reality is equivalent to agreement of the residues modulo
+$\gcd(d_i,d_j)$. The generalized Chinese remainder theorem gives one
+index satisfying all congruences, and each modulus divides $n$.
+Conversely any common index gives all single and mixed tests.
+\end{proof}
+
+The sufficiency of pairwise compatibility here comes from the residue
+classes. An arbitrary collection of local geometric constraints need
+not have this structure.
+
+\subsection{Constructing the amplitudes from a marked graph}
+
+Let $(\tau_j)_{j\in\Z/n\Z}$ be a cyclic action on the sites and
+let $\sigma$ be any fixed permutation. Test the candidates
+$\rho_k=\sigma\tau_{-k}$. For the ordinary cycle, $\tau_j(i)=i+j$
+and $\sigma(i)=-i$, giving $\rho_k(i)=k-i$. A general action can move
+several rings simultaneously. It need not preserve the graph in advance.
+
+Use three panels $P_c(u,v)$, containing respectively the atom colour of
+$u$, the directed bond colour of $(u,v)$ and $D_{uv}$. For every channel
+$r=(c,u,v)$ form two real sequences and their complex combination
+\begin{align*}
+ A_r(j)&=P_c(\tau_j u,\tau_j v),&
+ B_r(j)&=P_c(\rho_j u,\rho_j v),\\
+ f_r(j)&=A_r(j)+B_r(j)+\mathrm i\bigl(A_r(j)-B_r(j)\bigr).
+\end{align*}
+The identity $\rho_{k-j}=\rho_k\tau_j$ shows that $\rho_k\in G_D$
+exactly when $B_r(k-j)=A_r(j)$ for every $r,j$. Necessity follows by
+substitution, and $j=0$ proves sufficiency. Exchanging $A_r,B_r$
+conjugates $f_r$, so the condition becomes
+$f_r(j)=\overline{f_r(k-j)}$.
+
+Set $\chi_\ell=\exp(-2\pi\mathrm i\ell/n)$ and
+$z_{r,\ell}=\sum_j\chi_\ell^j f_r(j)$. Replacing $j$ with $k-j$ in the
+sum transforms the reversed conjugate into
+$\chi_\ell^k\overline{z_{r,\ell}}$. Fourier inversion therefore gives
+exactly \eqref{eq:fits}, with the index $i$ there running over both
+channel and frequency. Theorem~\ref{thm:mixed} decides whether some
+candidate preserves the entire marked table.
+
+For a rotation $\tau_k$ use the transforms of $A_r$ alone. Translation by
+$k$ multiplies the coefficient at frequency $\ell$ by $\chi_\ell^{-k}$.
+All coefficients with $\chi_\ell^k\ne1$ must vanish, and this suffices.
+Vanishing is the point $m=c=0$ of that mode's frontier. For a cycle on
+$n\ge3$ sites whose only nonzero bond colours join consecutive neighbours
+in both directions, every allowed permutation is a rotation or reversal.
+The image of one vertex and the choice of its next neighbour determine
+the rest by following the cycle. A reversal or a nonzero rotation
+passing the panel tests therefore characterizes nontrivial site symmetry.
+By Theorem~\ref{thm:window} it also characterizes branching in an open
+placement window. On a graph with additional edges the counting theorem
+uses the entire group $G$, even when no single such cyclic search
+exhausts it.
+
+\subsection{A noncoplanar ring that passes every separate frequency test}
+\label{sec:witness}
+
+Take the same uniform four-cycle as in Section~\ref{sec:question} and the
+six squared distances
+\[
+ (104,102,103,103,\ 180,180).
+\]
+Twice the Gram matrix based at site $0$ is
+\[
+ \begin{pmatrix}208&182&27\\182&360&180\\27&180&206\end{pmatrix}.
+\]
+Its leading principal minors are $208$, $41756$ and $3369136$, so the
+points exist in three dimensions and are noncoplanar. The open window
+ensures embedding. Write $x_j=D_{j,j+1}$ with indices modulo four.
+A vertex reversal $i\mapsto k-i$ sends edge $j$ to edge $k-1-j$.
+The half-turn sum $x_j+x_{j+2}$ and difference $x_j-x_{j+2}$
+select respectively the even and odd frequencies up to a factor of two.
+
+\begin{table}[htb]
+\centering
+\small
+\begin{tabular}{@{}lccc@{}}
+\toprule
+Edge signal & Entries in cyclic order & Frequencies & Accepted $k$\\
+\midrule
+Half-turn sum & $(207,205,207,205)$ & $0,2$ & $1,3$\\
+Half-turn difference & $(1,-1,-1,1)$ & $1,3$ & $0$\\
+Original & $(104,102,103,103)$ & All & None\\
+\bottomrule
+\end{tabular}
+\caption{An accepted index preserves the entire indicated signal.
+Each frequency separately can be matched across all channels.
+The sets of indices for the two parts have empty intersection.}
+\label{tab:fourier}
+\end{table}
+
+Table~\ref{tab:fourier} follows by substituting $k-1-j$ for $j$.
+The two diagonals have the same value and all atom and bond colours
+are preserved by reversal. Thus $k=1$ works on the even part of every
+panel and $k=0$ works on the odd part of every panel. The half-turn
+commutes with reversal modulo four, so the same statements hold for
+the packed Fourier tests. Yet any reversal of the entire table would
+have to fix both edge $0$ of value $104$ and edge $1$ of value $102$.
+These require $k=1$ and $k=3$, respectively. No reversal survives.
+This is a geometric obstruction to dropping the mixed tests even when
+all channels have been checked together at each individual frequency.
+
+\section{Explicit finite measurements}
+\label{sec:sensor}
+
+\subsection{A closed sensor separating exactly the allowed orbits}
+
+Write $d=\card I^2$ and $p=\card G$. Order the $d$ table entries once,
+and denote by $x_{g,j}$ entry $j$ of $D^g$, starting at zero. Use
+the orbit product from separating invariant theory
+\citep[Theorem~3.1 and Remark~3.2]{Kemper2009},
+\[
+ P_g(D,t)=\sum_{j=0}^{d-1}x_{g,j}t^j,\qquad
+ \mathcal Q_D(s,t)=\prod_{g\in G}\bigl(s-P_g(D,t)\bigr).
+\]
+Let $d'=\max(d-1,0)$. Our sensor is
+\begin{equation}
+ F_*(D)=
+ \left(\|D\|_\infty,
+       \bigl(\mathcal Q_D(s,t)\bigr)_{\substack{0\le s\le p,\ 0\le t\le pd'\\s,t\in\Z}}\right).
+ \label{eq:sensor}
+\end{equation}
+For an empty table the norm and each row polynomial are zero. The grid
+is an existence construction, with $1+(p+1)(pd'+1)$ real coordinates.
+
+\begin{proposition}\label{prop:sensor}
+The map $F_*$ is continuous, closed and faithful on $T$.
+\end{proposition}
+\begin{proof}
+Every permitted relabelling permutes the factors and preserves the norm.
+Conversely, equality of the grid samples for $D$ and $E$ first implies
+equality of the degree-$p$ polynomials in $s$ at each sampled $t$.
+Substitute $s=P_{\id}(D,t)$. The product
+\[
+ \prod_{g\in G}\bigl(P_{\id}(D,t)-P_g(E,t)\bigr)
+\]
+vanishes at $pd'+1$ distinct values of $t$ and has degree at most $pd'$.
+It vanishes identically. Some factor is the zero polynomial since
+$\R[t]$ is an integral domain. Equality of the ordered coefficients
+gives $D=E^g$. The argument permits repeated rows at symmetric tables.
+
+Continuity follows from the finite polynomial evaluations and the norm.
+For a closed set $C\subseteq T$ and a convergent sequence of readings
+$F_*(D_j)$ with $D_j\in C$, the first coordinate bounds the tables.
+A subsequence converges in finite dimensions to a point of $C$ with
+the prescribed limiting reading. Thus $F_*(C)$ is closed.
+\end{proof}
+
+\subsection{Counting by scalar boundaries when scale is free}
+
+A different measurement answers only the order question. With all ordered
+pairs measured and $p=\card G$, define
+\[
+ L_g(q)=\sum_{i,j}\left(D(q)_{g(i),g(j)}-D(q)_{ij}\right)^2,
+ \qquad
+ T_j(q)=\sum_{\substack{B\subseteq G\\ |B|=p+1-j}}
+                  \prod_{g\in B}L_g(q),\quad 1\le j\le p .
+\]
+The losses are nonnegative and vanish exactly for the surviving
+permutations. If at least $j$ losses vanish, every product contains
+one of them. Otherwise $p+1-j$ positive factors can be chosen. Hence
+$T_j(q)=0$ exactly when $\card{G_{D(q)}}\ge j$.
+
+Suppose every dilation $tq$ for $t$ in a neighbourhood of $1$ belongs to
+the allowed placement family $U$. Then
+$T_j(tq)=t^{4(p+1-j)}T_j(q)$. A positive value lies in the interior of
+$T_j(U)$ by the intermediate value theorem. Zero lies on its ambient
+frontier because no negative value occurs. Consequently
+\[
+ \#\{j:T_j(q)\in\partial_{\R} T_j(U)\}=\card{G_{D(q)}} .
+\]
+These are separate one-dimensional frontiers. In an open Cartesian
+window with at least three sites their count agrees with the local
+degree of the full faithful sensor. The dilation hypothesis is essential
+to this proof and can fail under fixed-length constraints.
+
+The losses can also be restricted to a symmetric selection of pairs.
+In that case they test preservation of the selected lengths. For any
+finite candidate set, placements excluding every nonidentity candidate
+by this test form an open dense set exactly when each such candidate
+moves some selected unordered pair of distinct sites. Necessity follows
+because a permutation fixing every such pair preserves those lengths
+identically. Sufficiency follows by the endpoint perturbation in the
+proof of Theorem~\ref{thm:window}. On an ordinary cycle with at least
+three sites the two incident edges determine each site, so measuring
+the ring edges meets this condition. At a particular placement, however,
+agreement on selected lengths alone need not supply the full metric
+agreement used in \eqref{eq:faithful}.
+
+\section{Exact decisions under geometric constraints}
+\label{sec:decision}
+
+The topological theorem uses an arbitrary set $S$. A decision procedure
+needs a finite description. We use a list of constraints on a common
+injective placement of the sites in $\R^3$. The formal language includes
+distance intervals for bonded and nonbonded pairs, dot products, angle
+bounds, signs of oriented volumes, geometric alkene tests and disjointness
+of specified closed bond segments. Site names in these tests are fixed.
+The site list must cover $I$ and may contain repetitions.
+
+Let $\Phi(q)$ mean that $q$ is injective and satisfies the entire list.
+The exact geometric predicates have real polynomial formulations in
+the implementation. For example, disjointness of two segments says
+there are no parameters $s,t\in[0,1]$ for which the corresponding affine
+combinations agree. Define
+\begin{align*}
+ P_S(D)&\ \Longleftrightarrow\
+   \exists q\ \Bigl(\Phi(q)\ \land\
+    \bigwedge_{i,j} D_{ij}=\|q_i-q_j\|^2\Bigr),\\
+ P_A(D)&\ \Longleftrightarrow\ \bigvee_{g\in G}P_S(D^g).
+\end{align*}
+The first formula demands one realization of all entries. The second is
+exactly membership in $A$ by \eqref{eq:faithful}. It is enough to test
+all allowed permutations because the inverse of each also belongs to
+$G$.
+
+For either predicate $P$, define the following formula on table variables.
+\begin{equation}
+\begin{split}
+ \mathcal B_P(D)\ \Longleftrightarrow\ &
+ P(D)\ \land\ \bigvee_{g\in G}\Bigl[ D^g=D\ \land{}\\
+ &\forall \varepsilon>0\ \exists E\ \bigl(
+    P(E)\ \land\ E^g\ne E\ \land\ \|E-D\|_\infty<\varepsilon\bigr)\Bigr].
+\end{split}
+\label{eq:decision}
+\end{equation}
+The strict norm comparison is a finite conjunction of strict inequalities.
+The disjunction chooses one permutation before the radius is quantified.
+The placement producing $E$ may vary with the radius. The construction
+therefore requires convergence of the reports alone. In particular it
+does not require convergence to one specified Cartesian lift of $D$.
+
+\begin{theorem}[Boundary queries]\label{thm:decision}
+For a constraint list in the stated language, $\mathcal B_{P_S}(D)$ is
+equivalent to $D\in S$ and the labelled gain test \eqref{eq:labelled}.
+For any continuous closed faithful $F$, $\mathcal B_{P_A}(D)$ is
+equivalent to $F(D)\in\partial_M R$. Both tests admit Boolean decisions
+for a supplied rational table. Existential quantification over all real
+tables decides whether any such point exists in each case.
+\end{theorem}
+\begin{proof}
+Inside the disjunction in \eqref{eq:decision}, the approximation condition
+places $D$ in the closure of tables satisfying $P$ that lose $g$. The
+initial $P(D)$ places the centre itself in the family, even if strict
+constraints exclude some of its limit points. For $P_S$ this is precisely
+the gain test in $S$. For $P_A$ the same argument applies in $A$, where
+Theorem~\ref{thm:count} gives the output statement. Every attainable
+reading has a representative, so existential quantification over $D$
+covers the entire output frontier. The resulting formulas are first-order
+over the reals with rational data and can be decided by real quantifier
+elimination \citep{Tarski1951}. The Lean implementation proves that the
+Booleans returned by its elimination procedures satisfy these equivalences.
+\end{proof}
+
+The rational input is a representative table. The test does not require
+inverting an arbitrary vector of sensor outputs. The existence query
+allows irrational tables, and both queries allow real placements and
+real perturbations. Neither query needs to expand the grid of
+\eqref{eq:sensor}. For the empty site list covering an empty set, the
+implementation directly returns false for a symmetry gain.
+
+\input{precedent}
+
+\section{Interpretation and limits}
+\label{sec:limits}
+
+A chemist applying the counting law first has to specify which site
+exchanges the measurement identifies. Atom and bond colours restrict
+the group. The placement constraints specify which perturbations can
+actually occur in the geometric model. Finally, the measurement specifies
+which of those placements are distinguishable. Interchanging these roles
+can change the question. For instance, enforcing an equality throughout
+a family can turn an apparent symmetry gain into a symmetry present
+throughout the neighbourhood.
+
+For the square of Table~\ref{tab:examples}, all eight graph symmetries
+preserve the distance table. In the stated window the three numbers
+$(N,k,a)$ are $(1,8,1)$. Restricting the admissible family to that
+single table leaves the reading and its stabilizer unchanged, but
+$(N,k,a)$ becomes $(1,1,8)$. This is why a report of high instantaneous
+symmetry alone cannot certify a boundary in a constrained family.
+For the asymmetric planar example the open-window numbers are $(8,1,1)$.
+
+The results concern the finite action induced on the sites. Distances
+identify mirror images and admit isometries of either orientation. A
+handedness constraint can restrict the Cartesian realizations in
+$\Phi$, but it does not give a distance-only sensor a handedness channel.
+Nor does the local closure test supply a physically accessible exchange
+path, a rate or an energy barrier. Feasible dynamical permutations of
+a non-rigid molecule require further physical input
+\citep{LonguetHiggins1963}. We make no identification of the constructed
+sensor with a spectrometer, no inference of chemical stability or
+nomenclature, and no claim of robustness to measurement error. The size
+of the group, polynomial degrees and real quantifier elimination can all
+be substantial. Correctness of the decision procedures gives no practical
+runtime bound for large ring systems.
+
+\section*{Formal results and reproducibility}
+
+The supporting Lean sources are under
+\texttt{TetraStereo/Combinatorics/}. Table~\ref{tab:lean} identifies the
+entry points by module suffix. The formal statements quantify the input
+families and map assumptions explicitly. The proofs in the text present
+the mathematical arguments, sometimes in different coordinates from
+the formal development. For example, the interior test for four sites
+can use either an anchored Gram matrix or a quadratic form on zero-sum
+vectors. The tetrahedral comparison uses the separate modules
+\texttt{UniversalSpinMirrorInverse}, \texttt{UniversalSpinMirrorGeometry}
+and \texttt{UniversalSpinMirrorInterior}.
+
+For the reconstruction results, use the prefix
+\texttt{UniversalRingReconstruction} with the following suffixes.
+The displacement experiment is in \texttt{Velocity}, \texttt{Flight},
+\texttt{Pair} and \texttt{Decoder} (\texttt{experiment},
+\texttt{scan\_spatial}, \texttt{germ\_unique}). The all-scale separation and the
+comparison of calibrated readings at different scales are in
+\texttt{Scale} (\texttt{probe\_scale\_unique}, \texttt{pair\_scale\_orbit}).
+The two matrices are in \texttt{Replay}. The examples and one-site obstruction are in
+\texttt{Obstruction}, its geometry, profile, pair and radial modules,
+\texttt{Undirected} and \texttt{Unary}. The anonymous reconstruction is in
+\texttt{Cell}, \texttt{Records}, \texttt{Joint}, \texttt{Tags} and
+\texttt{Profile} (\texttt{profile\_reconstruction}).
+
+\begin{table}[htb]
+\centering\small
+\begin{tabular}{@{}p{.33\linewidth}p{.62\linewidth}@{}}
+\toprule
+Result & Lean module suffix and selected theorem names\\
+\midrule
+Counting and local degree &
+\texttt{Law} (\texttt{reconstruction}, \texttt{ring\_law}, \texttt{open\_law}),
+\texttt{LocalDegree} (\texttt{constrained\_degree}), \texttt{Index} (\texttt{index\_eq})\\
+Fibre and recurrence &
+\texttt{Fiber} (\texttt{local\_fiber}), \texttt{Labels} (\texttt{locally\_ratio}),
+\texttt{Regular} (\texttt{emerges\_one\_type})\\
+Output frontier &
+\texttt{Projection} (\texttt{project\_open}), \texttt{Range} (\texttt{unlabelled\_iff}),
+\texttt{Bridge} (\texttt{some\_iff\_every})\\
+General measurements &
+\texttt{Map} (\texttt{compose}), \texttt{Degree} (\texttt{splitting}, \texttt{frontier\_iff}),
+\texttt{Asymmetric} (\texttt{not\_eventually\_divides})\\
+Ambient distance frontier &
+\texttt{Counter} (\texttt{frontier\_iff}, \texttt{interior\_symmetric},
+\texttt{frontier\_asymmetric}, \texttt{clique\_frontier})\\
+Common reversal &
+\texttt{HarmonicCross} (\texttt{common\_frontiers\_iff}), \texttt{Registration}
+(\texttt{frontiers\_iff}), \texttt{Scan} (\texttt{passes\_iff})\\
+Cycle and counterexample &
+\texttt{Cycle} (\texttt{cycle\_iff}), \texttt{HarmonicWitness} (\texttt{separate},
+\texttt{witness}), \texttt{System} (\texttt{cycle\_branch})\\
+Sensors &
+\texttt{Probes} (\texttt{faithful}, \texttt{continuous\_read}), \texttt{Output}
+(\texttt{sized\_closed}), \texttt{System} (\texttt{hits\_count})\\
+Labelled and unlabelled decisions &
+\texttt{Decision} and \texttt{Query} (each has \texttt{check\_iff} and
+\texttt{exists\_iff}), \texttt{Query} (\texttt{exists\_output\_iff})\\
+\bottomrule
+\end{tabular}
+\caption{Formal entry points. Prepend \texttt{UniversalRingBoundary}
+to each module suffix and append \texttt{.lean}.}
+\label{tab:lean}
+\end{table}
+
+\clearpage
+\bibliographystyle{plainnat}
+\bibliography{references}
+\end{document}

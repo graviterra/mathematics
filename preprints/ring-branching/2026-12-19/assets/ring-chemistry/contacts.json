@@ -1,0 +1,17 @@
+{
+  "rdkit": "2025.09.6",
+  "seed": 101682,
+  "converged": 64,
+  "words_identity_A_B_AB": {
+    "FNFN": 14,
+    "FNNF": 14,
+    "NFFN": 22,
+    "NFNF": 14
+  },
+  "cutoff_A": 2.9,
+  "minimum_contact_margin_A": 0.6276179712343453,
+  "match_tolerance_A": 1e-05,
+  "maximum_matching_residual_A": 1.1501887087206342e-07,
+  "minimum_nonmatching_residual_A": 1.2620593111180614,
+  "maximum_change_in_any_one_bond_length_A": 0.0025879272716895496
+}

@@ -1,0 +1,504 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<link rel="icon" href="data:,">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hydroquinone · Two poses, two isotope patterns | Graviterra</title>
+<style>
+:root {
+  --ink:#123344; --muted:#496573; --line:#cbd9d8; --paper:#f7f7f2;
+  --u:#006e67; --v:#514792; --mark:#bc501c; --mono:ui-monospace,Consolas,monospace;
+}
+* { box-sizing:border-box }
+body { margin:0; color:var(--ink); background:var(--paper); font:16px/1.45 Lato,Arial,sans-serif }
+main { width:min(1130px,93%); margin:0 auto; padding:21px 0 28px }
+h1,h2,p,figure { margin:0 }
+h1,h2 { font:normal 44px/1.1 Georgia,"Liberation Serif",serif; letter-spacing:-.025em }
+h1 { font-size:clamp(30px,4.3vw,48px); margin:19px 0 8px }
+h2 { font-size:26px }
+b { font-weight:750 }
+button, input { cursor:pointer; font:inherit; color:inherit }
+button { padding:7px 13px; background:#fff; border:1px solid var(--line); border-radius:6px; white-space:nowrap; font-size:14px; font-weight:700 }
+button:hover { background:#e7f1ef }
+button[aria-pressed=true] { background:var(--ink); color:#fff; border-color:var(--ink) }
+:focus-visible { outline:3px solid #cb7339; outline-offset:3px }
+.mast,.spread,.tools,.controls,.targets,.metric { display:flex; align-items:center; gap:12px }
+.mast,.spread,.tools,.metric { justify-content:space-between }
+.mast,.label { font:700 12px/1.4 var(--mono); letter-spacing:.075em; text-transform:uppercase }
+.mast { padding-bottom:11px; border-bottom:1px solid var(--line); color:var(--u) }
+.mast span:last-child { color:var(--ink) }
+.lead { color:var(--muted); font-size:17px }
+.panel { background:white; border:1px solid var(--line); border-radius:13px; margin-top:18px; overflow:hidden }
+.pair { display:grid; grid-template-columns:1fr 1fr }
+figure { position:relative; color:var(--u); min-width:0; padding:12px 17px 11px }
+figure + figure { color:var(--v); border-left:1px solid var(--line) }
+canvas { display:block; width:100%; height:clamp(260px,24vw,301px); cursor:grab; touch-action:none; background:radial-gradient(#e9efef .8px, transparent .95px); background-size:17px 17px }
+canvas:active { cursor:grabbing }
+figcaption { margin-bottom:4px }
+figcaption .label { font-size:12px; text-transform:none }
+.annot { font-size:14px; font-variant-numeric:tabular-nums; color:var(--muted) }
+.metric { border-top:1px solid #e2ebe9; padding-top:9px; font-weight:700; font-size:15px; font-variant-numeric:tabular-nums }
+.metric small { color:var(--muted); font-size:14px; font-weight:normal }
+.tools { padding:10px 17px; gap:14px; border-top:1px solid var(--line); background:#f0f5f4; flex-wrap:wrap }
+.controls { font-size:14px; font-weight:700 }
+.controls output { width:3.1em; font-variant-numeric:tabular-nums }
+.controls input { margin:0; width:135px; accent-color:var(--u) }
+.tools button { padding:5px 11px }
+.question { margin:20px 0 5px }
+.targets { gap:6px }
+.targets button { min-width:44px }
+.results { display:grid; grid-template-columns:minmax(0,1.72fr) minmax(270px,1fr); align-items:stretch; gap:16px }
+table { width:100%; border-collapse:collapse; font-size:15px; font-variant-numeric:tabular-nums }
+thead th { color:var(--muted); font-weight:700; font-size:13px; padding:6px }
+td,tbody th { padding:11px 7px; border-top:1px solid var(--line) }
+td { text-align:center; font-family:var(--mono); font-size:14px }
+th[scope=row],thead th:first-child { text-align:left; padding-left:1px }
+td:last-child { font-weight:700; font-size:15px }
+.mark { color:var(--mark) }
+.conclusion { background:#e6f1ee; border-left:3px solid var(--u); padding:12px 16px; border-radius:0 8px 8px 0; font-size:15px }
+.conclusion strong { color:var(--u); display:block; font-size:17px; margin-bottom:4px }
+
+details { padding:10px 0; border-top:1px solid var(--line); font-size:14px }
+details table { max-width:660px; margin-top:10px }
+.probe { display:grid; grid-template-columns:1.25fr 1fr; gap:24px; padding:19px; margin:12px 0; border:1px solid var(--line); border-radius:12px; background:white }
+.probe p { margin-top:9px; font-size:15px; color:var(--muted) }
+.probe label { margin-top:12px; display:flex; align-items:center; gap:10px; font-weight:bold; font-size:14px }
+.probe input { flex:1; min-width:66px; accent-color:var(--u) }
+.probe output { min-width:5em; text-align:right; font-variant-numeric:tabular-nums }
+.probe th,.probe td { padding:7px 4px }
+.probe .near { color:var(--u) }
+.probe .far { color:var(--v) }
+.probe tr[aria-current=true] { background:#e6f1ee; font-weight:bold }
+.probe td { font:14px/1.35 Lato,Arial,sans-serif }
+.probe button { padding:4px 9px }
+summary { cursor:pointer; font-weight:700 }
+details p { margin-top:10px; max-width:86ch }
+code { font:14px/1.65 var(--mono) }
+@media(max-width:880px) {
+  .probe { grid-template-columns:1fr; gap:14px; padding:14px }
+  .results { grid-template-columns:1fr }
+  .tools { justify-content:center }
+
+  figcaption { flex-wrap:wrap; gap:3px }
+  .annot { font-size:12px }
+  .metric { flex-direction:column; gap:3px }
+  .question { flex-direction:column; align-items:flex-start }
+  .panel { margin-top:12px }
+  figure { padding:10px }
+}
+@media(max-width:640px) {
+  main { width:94%; padding:12px 0 18px }
+  .mast { font-size:10px; letter-spacing:.03em }
+  .mast span:last-child { text-align:right }
+  .lead { font-size:15px }
+  .pair { grid-template-columns:1fr }
+  canvas { height:clamp(180px,50vw,245px) }
+  figure + figure { border:0; border-top:1px solid var(--line) }
+  .metric { flex-direction:row; flex-wrap:wrap }
+  .tools,.controls { gap:8px }
+  .controls input { width:30vw; min-width:65px }
+  .controls button { padding:5px 7px }
+  h2 { font-size:24px }
+  .targets { flex-wrap:wrap }
+  .targets button { min-width:34px; padding:6px 9px }
+  thead th,td,tbody th { font-size:13px; padding:8px 4px }
+  td { font-size:12px }
+  .results { gap:10px }
+}
+@media print { .tools,details { display:none } main { width:100%; padding:0 } }
+
+.choices { display:inline-flex; gap:5px }
+.choices button { padding:6px 10px }
+.brief { font-size:15px; color:var(--muted); margin-bottom:12px }
+tr.selected { background:#fef1e6 }
+tbody th[scope=row] { padding-left:9px }
+tr.selected th { color:#994522 }
+.caveat { font-size:14px; margin:14px 0; color:var(--muted) }
+.hint { font-size:13px; color:var(--muted) }
+@media(max-width:1000px) {
+  .controls { gap:7px }
+  .tools { gap:9px }
+  .annot { font-size:13px }
+}
+@media(max-width:760px) {
+  .tools { flex-direction:column }
+  .controls { flex-wrap:wrap; justify-content:center }
+  .controls input { width:112px }
+}
+@media(max-width:640px) {
+  .metric small,.annot { font-size:12px }
+  .controls { font-size:13px }
+  .metric { font-size:14px }
+  .controls output { width:2.2em }
+  .controls input { width:80px }
+  .targets button { font-size:13px; padding:6px 7px }
+  td:last-child { font-size:13px }
+  tbody th[scope=row] { padding-left:4px }
+  h2 { font-size:23px }
+}
+</style>
+</head>
+<body>
+<main>
+  <div class="mast"><span>Graviterra &nbsp; / &nbsp; Ring symmetry</span><span>Hydroquinone &nbsp;·&nbsp; C₆H₆O₂</span></div>
+  <h1>Two poses reveal an isotope pattern</h1>
+  <p class="lead">Both models have two ¹³C labels and the same 14 bond lengths. Can one relabelling explain what we see in both poses?</p>
+  <div class="panel">
+    <div class="pair">
+      <figure>
+        <figcaption class="spread"><span class="label" id="first-title">01 &nbsp;·&nbsp; cis</span><span class="annot" id="first-note">OH hydrogens on the same side</span></figcaption>
+        <canvas id="first" tabindex="0" aria-label="First hydroquinone pose. Drag or use arrow keys to rotate both views." aria-describedby="first-match"></canvas>
+        <div class="metric"><span id="first-match"></span><small id="first-ops"></small></div>
+      </figure>
+      <figure>
+        <figcaption class="spread"><span class="label">02 &nbsp;·&nbsp; trans</span><span class="annot">OH hydrogens on opposite sides</span></figcaption>
+        <canvas id="second" tabindex="0" aria-label="Trans hydroquinone. Drag or use arrow keys to rotate both views." aria-describedby="second-match"></canvas>
+        <div class="metric"><span id="second-match"></span><small id="second-ops"></small></div>
+      </figure>
+    </div>
+    <div class="tools">
+      <div class="controls"><span class="mark">¹³C labels</span>
+        <div class="choices" role="group" aria-label="Isotope positions shown">
+          <button data-iso="0" aria-pressed="false">1,4</button>
+          <button data-iso="1" aria-pressed="true">2,6</button>
+        </div>
+      </div>
+      <div class="controls">
+        <label for="torsion">Twist one OH in pose 1</label>
+        <input type="range" id="torsion" min="0" max="75" value="0">
+        <output id="angle" for="torsion">0°</output>
+        <button id="twist">Try 60°</button>
+      </div>
+      <div class="controls"><span class="hint">Drag to rotate</span><button id="reset">Reset view</button></div>
+    </div>
+  </div>
+  <div class="spread question">
+    <h2>Does a matching relabelling exist?</h2>
+    <div class="targets" role="group" aria-label="Requested relabelling">
+      <button data-g="0" aria-pressed="false">1 · Identity</button>
+      <button data-g="1" aria-pressed="false">A · Flip sides</button>
+      <button data-g="2" aria-pressed="true">B · Swap ends</button>
+      <button data-g="3" aria-pressed="false">AB · Both</button>
+    </div>
+  </div>
+  <p class="brief">The observer receives only yes or no. A match preserves isotopes and reproduces all 91 pair distances of the requested copy.</p>
+  <div class="results" aria-live="polite">
+    <table aria-label="Isotope-preserving matches for the requested relabelling">
+      <thead><tr><th scope="col">¹³C sites</th><th scope="col">Pose 1</th><th scope="col">Pose 2</th><th scope="col">Shared match</th></tr></thead>
+      <tbody>
+        <tr><th scope="row">1,4</th><td></td><td></td><td></td></tr>
+        <tr><th scope="row">2,6</th><td></td><td></td><td></td></tr>
+      </tbody>
+    </table>
+    <div class="conclusion"><strong id="headline"></strong><span id="explain"></span></div>
+  </div>
+  <p class="caveat">The model assumes isotope-independent geometry and uses simulated distances. The shared test asks if one relabelling works in both poses.</p>
+  <details>
+    <summary>Show the matching permutations hidden from the observer</summary>
+    <p>These lists explain the test results. Seeing the identities or counts of matches would give extra information. The shared list is the intersection of the first two.</p>
+    <table aria-label="Explanatory matches for the two isotope patterns">
+      <thead><tr><th scope="col">¹³C sites</th><th scope="col">Pose 1</th><th scope="col">Pose 2</th><th scope="col">Shared match</th></tr></thead>
+      <tbody id="witnesses">
+        <tr><th scope="row">1,4</th><td></td><td></td><td></td></tr>
+        <tr><th scope="row">2,6</th><td></td><td></td><td></td></tr>
+      </tbody>
+    </table>
+  </details>
+  <section class="probe" aria-labelledby="probe-title">
+    <div>
+      <h2 id="probe-title">One H···H distance in each planar pose</h2>
+      <p>This separate demonstration always uses planar cis and trans. After each relabelling, measure from the OH hydrogen at position 1 to the ring hydrogen at position 2. Below <b>2.90 Å</b> counts as near.</p>
+      <p>Each relabelling has its own pair of answers. Each distance can be off by up to 0.60 Å in either direction and the four pairs stay distinct.</p>
+      <label>Cis error <input type="range" id="cis-error" min="-60" max="60" value="0"><output id="cis-read" for="cis-error"></output></label>
+      <label>Trans error <input type="range" id="trans-error" min="-60" max="60" value="0"><output id="trans-read" for="trans-error"></output></label>
+    </div>
+    <div>
+      <table aria-label="H to H distances after relabelling, for planar poses only">
+        <thead><tr><th scope="col">Test</th><th scope="col">Cis</th><th scope="col">Trans</th></tr></thead>
+        <tbody id="contacts"></tbody>
+      </table>
+      <p>Use the buttons to change the request above. The distances identify the relabelling alone. The observer only learns whether an isotope-preserving match exists.</p>
+    </div>
+  </section>
+  <details>
+    <summary>Geometry, site numbering and limits</summary>
+    <p>The six carbons form a regular aromatic ring. Position 1 is the OH-bearing carbon on the right in the starting view. Positions 2 and 6 are its neighbours. The amber symbols show which two carbon nuclei are ¹³C. Other carbons are ¹²C. All six hydrogens are explicit.</p>
+    <p>The labels 1, A, B and AB denote the four permutations of the scaffold that preserve connectivity. Distance-preserving permutations ignore isotope labels. In the starting view A exchanges the upper and lower sides of the ring. B exchanges the left and right ends, including the two OH groups. AB does both. The 1,4 pattern permits all four, and 2,6 permits only 1 and A.</p>
+    <p>In ångströms the bond lengths are C–C 1.40, C–H 1.08, C–O 1.39 and O–H 0.96. Bond angles are fixed. The OH hydrogens lie at <code>x = ±3.11</code> and <code>y² + z² = 0.8192</code> in the molecular frame. Rotate the view to inspect the first pose after twisting its right-hand OH group.</p>
+    <p>The exact two-pose distinction here concerns the planar cis and trans families. Unequal absolute in-plane projections of the two OH hydrogens allow a single pose to distinguish these isotope patterns. The program compares squared distances in Å² within 10⁻¹⁰. It does not estimate conformer energies, lifetimes or isotope shifts.</p>
+  </details>
+</main>
+<script>
+'use strict';
+const byId = id => document.getElementById(id);
+const canvases = [byId('first'),byId('second')];
+const targets = document.querySelectorAll('[data-g]');
+const patterns = document.querySelectorAll('[data-iso]');
+const input = byId('torsion');
+const operations = ['1','A','B','AB'];
+const hues = ['#007970','#55499a'];
+// Zero-based order: C1–C6, O1, O4, OH hydrogens at 1,4, ring hydrogens at 2,3,5,6.
+const A = [0,5,4,3,2,1,6,7,8,9,13,12,11,10];
+const B = [3,2,1,0,5,4,7,6,9,8,11,10,13,12];
+const permutations = [A.map((_,k)=>k),A,B,B.map(k=>A[k])];
+const isotopes = [[0,3],[1,5]];
+const all = [0,1,2,3];
+const allowed = isotopes.map(sites => all.filter(g =>
+  sites.every(i => sites.includes(permutations[g][i]))));
+const bars = [
+  [0,1],[1,2],[2,3],[3,4],[4,5],[5,0],[0,6],[3,7],
+  [6,8],[7,9],[1,10],[2,11],[4,12],[5,13]
+];
+const pairs = A.flatMap((_,i)=>A.slice(i+1).map((_,j)=>[i,i+j+1]));
+let query = 2, selected = 1, poses;
+function shapes(angle) {
+  const t = angle*Math.PI/180;
+  const m = Math.sqrt(3), radius = Math.sqrt(.8192);
+  return [1,-1].map((side,i) => {
+    const tilt = i===0 ? t : 0;
+    return [
+      [1.4,0,0],[.7,.7*m,0],[-.7,.7*m,0],[-1.4,0,0],[-.7,-.7*m,0],[.7,-.7*m,0],
+      [2.79,0,0],[-2.79,0,0],[3.11,radius*Math.cos(tilt),radius*Math.sin(tilt)],[-3.11,side*radius,0],
+      [1.24,1.24*m,0],[-1.24,1.24*m,0],[-1.24,-1.24*m,0],[1.24,-1.24*m,0]
+    ];
+  });
+}
+function squared(p,i,j) {
+  return p[i].reduce((total,x,k) => total + (x-p[j][k])**2,0);
+}
+function table(p,g) {
+  const perm = permutations[g];
+  return pairs.map(([i,j]) => squared(p,perm[i],perm[j]));
+}
+function matches(p,goal,candidates) {
+  const reference = table(p,goal);
+  return candidates.filter(g => table(p,g).every((x,i) => Math.abs(x-reference[i]) < 1e-10));
+}
+function display(ids) {
+  return ids.map(i => operations[i]).join(', ') || 'None';
+}
+// Compute the contact code only on the two planar representatives.
+const contactTable = byId('contacts');
+const planar = shapes(0);
+const contacts = permutations.map((perm,g) => {
+  const row = contactTable.insertRow();
+  const head = document.createElement('th');
+  head.scope = 'row';
+  const button = document.createElement('button');
+  button.textContent = operations[g];
+  button.addEventListener('click',()=>targets[g].click());
+  row.append(head);
+  head.append(button);
+  const values = planar.map(p => ({
+    cell:row.insertCell(), distance:Math.sqrt(squared(p,perm[8],perm[10]))
+  }));
+  return {row,button,values};
+});
+function readContacts() {
+  const errors = ['cis','trans'].map(name=>{
+    const slider = byId(name+'-error');
+    const value = Number(slider.value)/100;
+    const text = (value>0?'+':'')+value.toFixed(2)+' Å';
+    byId(name+'-read').value = text;
+    slider.setAttribute('aria-valuetext',text);
+    return value;
+  });
+  contacts.forEach(({row,button,values},g)=>{
+    row.setAttribute('aria-current',String(g===query));
+    button.setAttribute('aria-pressed',String(g===query));
+    values.forEach(({cell,distance},i)=>{
+      const reading = distance + errors[i];
+      cell.className = reading < 2.90 ? 'near' : 'far';
+      cell.textContent = reading.toFixed(3)+' Å · '+cell.className;
+    });
+  });
+}
+for (const slider of document.querySelectorAll('.probe input')) slider.addEventListener('input',readContacts);
+function update() {
+  const degrees = Number(input.value);
+  poses = shapes(degrees);
+  byId('angle').value = degrees+'°';
+  byId('twist').textContent = degrees ? 'Flatten' : 'Try 60°';
+  byId('first-title').textContent = degrees ? '01 · twisted' : '01 · cis';
+  byId('first-note').textContent = degrees ? 'One OH rotates out of plane' : 'OH hydrogens on the same side';
+  for (const [i,pattern] of allowed.entries()) {
+    const [left,right] = poses.map(p => matches(p,query,pattern));
+    const shared = left.filter(h => right.includes(h));
+    const row = document.querySelectorAll('.results tbody tr')[i];
+    const explanation = byId('witnesses').rows[i].querySelectorAll('td');
+    row.classList.toggle('selected',selected===i);
+    const cells = row.querySelectorAll('td');
+    [left,right,shared].forEach((set,k) => {
+      cells[k].textContent = set.length ? 'Yes' : 'No';
+      explanation[k].textContent = display(set);
+      cells[k].classList.toggle('mark',!set.length);
+    });
+    if (selected===i) {
+      const sites = i ? '2,6' : '1,4';
+      ['first','second'].forEach((id,k) => {
+        byId(id+'-match').textContent = sites+' match for '+operations[query]+'  ·  '+((k?right:left).length?'Yes':'No');
+        byId(id+'-ops').textContent = 'Distance-preserving permutations · '+display(matches(poses[k],0,all));
+      });
+    }
+    if (i===1) {
+      let title,detail;
+      if (!left.length) {
+        title = 'One twisted pose now suffices';
+        detail = 'Pose 1 can only match '+operations[query]+' with that very operation. The 1,4 pattern permits it. The 2,6 pattern does not.';
+      } else if (!shared.length) {
+        title = 'The separate matches disagree';
+        detail = 'With 2,6 labels, every match for cis fails for trans. Only the 1,4 pattern can match '+operations[query]+' in both poses at once.';
+      } else {
+        title = 'Both patterns pass this test';
+        detail = operations[query]+' preserves both sets of isotope labels. Try B or AB to distinguish the two patterns.';
+      }
+      byId('headline').textContent = title;
+      byId('explain').textContent = detail;
+    }
+  }
+  readContacts();
+  draw();
+}
+
+// Rotate the whole molecular frame, independently of the internal OH torsion.
+const initialView = {yaw:0, pitch:0};
+let view = {...initialView};
+function project([x,y,z]) {
+  const c = Math.cos(view.yaw), s = Math.sin(view.yaw);
+  const ct = Math.cos(view.pitch), st = Math.sin(view.pitch);
+  const d = z*c-x*s;
+  const depth = ct*d+st*y;
+  const scale = 22/(22-depth);
+  return {x:(c*x+s*z)*scale,y:(st*d-ct*y)*scale,z:depth};
+}
+function draw() {
+  if (!poses) return;
+  const clouds = poses.map(p=>p.map(project));
+  const xSpan = Math.max(6.5,...clouds.flat().map(p => 2*Math.abs(p.x)));
+  const ySpan = Math.max(4.38,...clouds.flat().map(p => 2*Math.abs(p.y)));
+  canvases.forEach((canvas,index) => {
+    const width = canvas.clientWidth, height = canvas.clientHeight;
+    const density = Math.min(3,Math.max(2,window.devicePixelRatio));
+    canvas.width = width*density;
+    canvas.height = height*density;
+    const ctx = canvas.getContext('2d');
+    ctx.scale(density,density);
+    const size = Math.min((width-42)/xSpan,(height-38)/ySpan);
+    const screen = p => ({x:width/2+p.x*size,y:height/2+p.y*size,z:p.z});
+    const point = clouds[index].map(screen);
+    const color = hues[index];
+    const radius = Math.max(9.5,Math.min(15.5,size*.26));
+    function label(text,p,fontSize,ink) {
+      ctx.textAlign = 'center';
+      ctx.textBaseline = 'middle';
+      ctx.fillStyle = ink;
+      ctx.font = 'bold '+fontSize+'px Lato,Arial,sans-serif';
+      ctx.fillText(text,p.x,p.y);
+    }
+    function segment(p,q,thick,ink) {
+      ctx.lineWidth = thick;
+      ctx.strokeStyle = ink;
+      ctx.beginPath();
+      ctx.moveTo(p.x,p.y);
+      ctx.lineTo(q.x,q.y);
+      ctx.stroke();
+    }
+    function disc(p,r,fill,border) {
+      ctx.beginPath();
+      ctx.arc(p.x,p.y,r,0,2*Math.PI);
+      ctx.fillStyle = fill;
+      ctx.fill();
+      ctx.strokeStyle = border;
+      ctx.lineWidth = 1.5;
+      ctx.stroke();
+    }
+    const sorted = bars.map(([i,j]) => ({p:point[i],q:point[j],ring:j<6,oh:j===8||j===9}))
+      .sort((a,b)=>a.p.z+a.q.z-b.p.z-b.q.z);
+    ctx.lineCap='round';
+    for (const {p,q,ring,oh} of sorted) {
+      const thick = ring || oh ? 3.5 : 2.4;
+      segment(p,q,thick+2.7,'white');
+      segment(p,q,thick,oh?color:ring?'#36596a':'#738e98');
+    }
+    ctx.beginPath();
+    for (let j=0;j<=96;j++) {
+      const t = j*Math.PI/48;
+      const p = screen(project([.56*Math.cos(t),.56*Math.sin(t),0]));
+      ctx.lineTo(p.x,p.y);
+    }
+    ctx.strokeStyle='#6b8893';
+    ctx.lineWidth=1.8;
+    ctx.stroke();
+    // Number the ring only while the carbon positions are well separated.
+    if (Math.abs(Math.cos(view.yaw)*Math.cos(view.pitch)) > .68) {
+      for (let i=0;i<6;i++) {
+        const p = screen(project(poses[index][i].map(x=>.586*x)));
+        label(String(i+1),p,Math.max(9,radius*.78),'#446270');
+      }
+    }
+    const order = point.map((_,i)=>i).sort((a,b)=>point[a].z-point[b].z);
+    for (const id of order) {
+      const p=point[id];
+      const carbon=id<6, oxygen=id===6||id===7, tail=id===8||id===9, heavy=isotopes[selected].includes(id);
+      const ink = heavy?'#9e4510':carbon?'#173e50':oxygen?'#b43638':tail?color:'#637c8a';
+      const r = radius*(heavy ? 1.16 : carbon||oxygen ? 1 : .80);
+      const fill = carbon||oxygen||tail;
+      if (heavy) disc(p,r+3,'#f9ddaa','#fff');
+      if (tail) disc(p,r+3,color+'22','#fff');
+      disc(p,r,fill?ink:'#fff',fill?'#fff':ink);
+      label(heavy?'¹³C':carbon?'C':oxygen?'O':'H',p,radius*(heavy ? .91 : carbon||oxygen ? 1.01 : .86),fill?'white':ink);
+    }
+  });
+}
+function rotate(dx,dy) {
+  view.yaw += dx;
+  view.pitch = Math.max(-1.53,Math.min(1.53,view.pitch+dy));
+  draw();
+}
+for (const canvas of canvases) {
+  let last;
+  canvas.addEventListener('pointerdown',e => {
+    if (!e.isPrimary || e.button !== 0) return;
+    canvas.setPointerCapture(e.pointerId);
+    last = [e.clientX,e.clientY];
+  });
+  canvas.addEventListener('pointermove',e => {
+    if (!last || !canvas.hasPointerCapture(e.pointerId)) return;
+    rotate((e.clientX-last[0])*.009,(e.clientY-last[1])*.009);
+    last = [e.clientX,e.clientY];
+  });
+  canvas.addEventListener('lostpointercapture',() => { last = null; });
+  canvas.addEventListener('keydown',e => {
+    const delta = {
+      ArrowLeft:[-.12,0],ArrowRight:[.12,0],
+      ArrowUp:[0,-.12],ArrowDown:[0,.12]
+    }[e.key];
+    if (delta) { e.preventDefault(); rotate(...delta); }
+  });
+}
+input.addEventListener('input',update);
+byId('twist').addEventListener('click',() => {
+  input.value = input.value==='0'?'60':'0';
+  update();
+});
+byId('reset').addEventListener('click',() => {
+  view = {...initialView};
+  draw();
+});
+function choose(buttons,select) {
+  for (const button of buttons) {
+    button.addEventListener('click',() => {
+      select(button);
+      for (const target of buttons) target.setAttribute('aria-pressed',String(target===button));
+      update();
+    });
+  }
+}
+choose(targets,button=>{ query=Number(button.dataset.g); });
+choose(patterns,button=>{ selected=Number(button.dataset.iso); });
+new ResizeObserver(draw).observe(canvases[0]);
+update();
+</script>
+</body>
+</html>

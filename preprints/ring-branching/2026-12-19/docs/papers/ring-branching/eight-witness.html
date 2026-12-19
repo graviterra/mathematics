@@ -1,0 +1,392 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<link rel="icon" href="data:,">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Two shapes reveal a hidden swap | Graviterra</title>
+<style>
+:root {
+  --ink:#123344; --muted:#496573; --line:#cbd9d8; --paper:#f7f7f2;
+  --u:#006e67; --v:#514792; --mark:#bc501c; --mono:ui-monospace,Consolas,monospace;
+}
+* { box-sizing:border-box }
+body { margin:0; color:var(--ink); background:var(--paper); font:16px/1.45 Lato,Arial,sans-serif }
+main { width:min(1130px,93%); margin:0 auto; padding:21px 0 28px }
+h1,h2,p,figure { margin:0 }
+h1,h2 { font:normal 44px/1.1 Georgia,"Liberation Serif",serif; letter-spacing:-.025em }
+h1 { font-size:clamp(30px,4.3vw,48px); margin:19px 0 8px }
+h2 { font-size:28px }
+b { font-weight:750 }
+button, input { cursor:pointer; font:inherit; color:inherit }
+button { padding:7px 13px; background:#fff; border:1px solid var(--line); border-radius:6px; white-space:nowrap; font-size:14px; font-weight:700 }
+button:hover { background:#e7f1ef }
+button[aria-pressed=true] { background:var(--ink); color:#fff; border-color:var(--ink) }
+:focus-visible { outline:3px solid #cb7339; outline-offset:3px }
+.mast,.spread,.tools,.controls,.key,.targets,.metric { display:flex; align-items:center; gap:12px }
+.mast,.spread,.tools,.metric { justify-content:space-between }
+.mast,.label { font:700 12px/1.4 var(--mono); letter-spacing:.075em; text-transform:uppercase }
+.mast { padding-bottom:11px; border-bottom:1px solid var(--line); color:var(--u) }
+.mast span:last-child { color:var(--ink) }
+.lead { color:var(--muted); font-size:17px }
+.panel { background:white; border:1px solid var(--line); border-radius:13px; margin-top:18px; overflow:hidden }
+.pair { display:grid; grid-template-columns:1fr 1fr }
+figure { position:relative; color:var(--u); min-width:0; padding:12px 17px 11px }
+figure + figure { color:var(--v); border-left:1px solid var(--line) }
+canvas { display:block; width:100%; height:clamp(260px,24vw,301px); cursor:grab; touch-action:none; background:radial-gradient(#e9efef .8px, transparent .95px); background-size:17px 17px }
+canvas:active { cursor:grabbing }
+figcaption { margin-bottom:4px }
+figcaption .label { font-size:12px; text-transform:none }
+.annot { font-size:14px; font-variant-numeric:tabular-nums; color:var(--muted) }
+.metric { border-top:1px solid #e2ebe9; padding-top:8px; font-weight:700; font-size:15px; font-variant-numeric:tabular-nums }
+.metric small { color:var(--muted); font-size:13px; font-weight:normal }
+.tools { padding:10px 17px; border-top:1px solid var(--line); background:#f0f5f4; flex-wrap:wrap }
+.controls { font-size:14px; font-weight:700 }
+.controls output { width:3.1em; font-variant-numeric:tabular-nums }
+.controls input { margin:0; width:clamp(140px,16vw,205px); accent-color:var(--u) }
+.tools button { padding:5px 11px }
+.key { color:var(--muted); font-size:14px; gap:8px }
+.swatch { width:22px; height:0; border-top:3px solid var(--mark) }
+.dashed { margin-left:8px; border-top:2px dashed var(--u) }
+.question { margin:20px 0 12px }
+.targets { gap:6px }
+.targets button { min-width:44px }
+.results { display:grid; grid-template-columns:minmax(0,1.72fr) minmax(270px,1fr); align-items:stretch; gap:16px }
+table { width:100%; border-collapse:collapse; font-size:15px; font-variant-numeric:tabular-nums }
+thead th { color:var(--muted); font-weight:700; font-size:13px; padding:6px }
+td,tbody th { padding:11px 7px; border-top:1px solid var(--line) }
+td { text-align:center; font-family:var(--mono); font-size:14px }
+th[scope=row],thead th:first-child { text-align:left; padding-left:1px }
+td:last-child { font-weight:700 }
+.mark { color:var(--mark) }
+.conclusion { background:#e6f1ee; border-left:3px solid var(--u); padding:12px 16px; border-radius:0 8px 8px 0; font-size:15px }
+.conclusion strong { color:var(--u); display:block; font-size:17px; margin-bottom:4px }
+.notes { margin:15px 0; font-size:15px; color:var(--muted) }
+details { padding:10px 0; border-top:1px solid var(--line); font-size:14px }
+details table { max-width:660px; margin-top:10px }
+summary { cursor:pointer; font-weight:700 }
+details p { margin-top:10px; max-width:86ch }
+code { font:14px/1.65 var(--mono) }
+@media(max-width:880px) {
+  .results { grid-template-columns:1fr }
+  .tools { justify-content:center }
+  .key { display:none }
+  figcaption { flex-wrap:wrap; gap:3px }
+  .annot { font-size:12px }
+  .metric { flex-direction:column; gap:3px }
+  .question { flex-direction:column; align-items:flex-start }
+  .panel { margin-top:12px }
+  figure { padding:10px }
+}
+@media(max-width:640px) {
+  main { width:94%; padding:12px 0 18px }
+  .mast { font-size:10px; letter-spacing:.03em }
+  .mast span:last-child { text-align:right }
+  .lead { font-size:15px }
+  .pair { grid-template-columns:1fr }
+  canvas { height:clamp(180px,50vw,245px) }
+  figure + figure { border:0; border-top:1px solid var(--line) }
+  .metric { flex-direction:row; flex-wrap:wrap }
+  .tools,.controls { gap:8px }
+  .controls input { width:30vw; min-width:65px }
+  .controls button { padding:5px 7px }
+  h2 { font-size:24px }
+  .targets { flex-wrap:wrap }
+  .targets button { min-width:34px; padding:6px 9px }
+  thead th,td,tbody th { font-size:13px; padding:8px 4px }
+  td { font-size:12px }
+  .results { gap:10px }
+}
+@media print { .tools,details { display:none } main { width:100%; padding:0 } }
+</style>
+</head>
+<body>
+<main>
+  <div class="mast"><span>Graviterra &nbsp; / &nbsp; Ring symmetry</span><span>8 sites &nbsp;·&nbsp; 18 fixed bars</span></div>
+  <h1>Two shapes reveal a hidden swap</h1>
+  <p class="lead">Move <b>u</b> in one shape and <b>v</b> in the other. All 18 bars keep their lengths. Can the same relabelling explain both?</p>
+  <div class="panel">
+    <div class="pair">
+      <figure>
+        <figcaption class="spread"><span class="label" id="u-caption">01 &nbsp;·&nbsp; u moves</span><span class="annot" id="u-survives"></span></figcaption>
+        <canvas id="u-view" tabindex="0" aria-label="First realization. Drag or use the arrow keys to rotate both views." aria-describedby="u-readings"></canvas>
+        <div class="metric"><span id="u-readings"></span><small>Squared distances</small></div>
+      </figure>
+      <figure>
+        <figcaption class="spread"><span class="label" id="v-caption">02 &nbsp;·&nbsp; v moves</span><span class="annot" id="v-survives"></span></figcaption>
+        <canvas id="v-view" tabindex="0" aria-label="Second realization. Drag or use the arrow keys to rotate both views." aria-describedby="v-readings"></canvas>
+        <div class="metric"><span id="v-readings"></span><small>Squared distances</small></div>
+      </figure>
+    </div>
+    <div class="tools">
+      <div class="controls">
+        <label for="swing">Swing</label>
+        <input type="range" id="swing" min="0" max="100" value="100">
+        <output id="percent" for="swing">100%</output>
+        <button id="rest">At rest</button>
+      </div>
+      <div class="key"><span class="swatch"></span>Marked bars<span class="swatch dashed"></span>Measured gaps</div>
+      <div class="controls"><span class="annot">Drag to rotate</span><button id="reset">Reset view</button></div>
+    </div>
+  </div>
+  <div class="spread question">
+    <h2>Does a matching relabelling exist?</h2>
+    <div class="targets" role="group" aria-label="Test a relabelling">
+      <button data-g="0" aria-pressed="false">1 · No swap</button>
+      <button data-g="1" aria-pressed="true">A · a ↔ b</button>
+      <button data-g="2" aria-pressed="false">B · c ↔ d</button>
+      <button data-g="3" aria-pressed="false">AB · Both</button>
+    </div>
+  </div>
+  <p class="notes">The observer gets a yes or no for each test. A shared match must use the same relabelling in both shapes.</p>
+  <div class="results" aria-live="polite">
+    <table aria-label="Allowed matches for the selected relabelling">
+      <thead><tr><th scope="col">Bar colours</th><th scope="col">Shape 1</th><th scope="col">Shape 2</th><th scope="col">Shared match</th></tr></thead>
+      <tbody>
+        <tr><th scope="row">All alike</th><td></td><td></td><td></td></tr>
+        <tr><th scope="row" class="mark">ac, bd marked</th><td></td><td></td><td></td></tr>
+      </tbody>
+    </table>
+    <div class="conclusion"><strong id="headline"></strong><span id="explain"></span></div>
+  </div>
+  <p class="notes">The orange bars <b>ac</b> and <b>bd</b> have a special colour only in the second row. A valid match preserves colours and reproduces all 28 pair distances after the requested swap.</p>
+  <details>
+    <summary>Show the matching permutations hidden from the observer</summary>
+    <p>These lists explain the yes or no answers. The observer never sees which matches work or how many there are. The shared list is the intersection of the first two. <b>1</b> leaves every label in place.</p>
+    <table aria-label="Explanatory matches for the two colourings">
+      <thead><tr><th scope="col">Bar colours</th><th scope="col">Shape 1</th><th scope="col">Shape 2</th><th scope="col">Shared match</th></tr></thead>
+      <tbody id="witnesses">
+        <tr><th scope="row">All alike</th><td></td><td></td><td></td></tr>
+        <tr><th scope="row" class="mark">ac, bd marked</th><td></td><td></td><td></td></tr>
+      </tbody>
+    </table>
+  </details>
+  <details>
+    <summary>Coordinates, exact motions and scope</summary>
+    <p>This is a mathematical framework of straight bars. It demonstrates a symmetry test, without assigning atom types, chemical valences or energy. Lengths are in arbitrary units. Projected bars can appear to cross. Drag either view or focus it and use the arrow keys.</p>
+    <p>Fixed sites are <code>a=(1,0,0), b=(−1,0,0), c=(0,2,3), d=(0,−2,3), r=(0,0,−1), s=(0,0,−2)</code>. The rest positions of <code>u</code> and <code>v</code> are <code>(0,0,0)</code> and <code>(0,0,3)</code>. The 18 bars are <code>ac, ad, bc, bd, uc, ud, va, vb, uv, rs, ra, rb, rc, rd, sa, sb, sc, sd</code>. The dashed gaps are unbonded.</p>
+    <p>Let <code>f</code> be the fraction of full swing. In shape 1, set <code>t=0.036f</code> and <code>u=(6t,0,6t²)/(1+t²)</code>. In shape 2, set <code>t=0.018f</code> and <code>v=(0,6t,3−3t²)/(1+t²)</code>. The two motions keep each squared distance closer to its own rest value than to any other distinct rest value. Calculations use unrounded coordinates with a numerical tolerance of 10⁻¹⁰. The display rounds to four decimal places.</p>
+    <p>For any placement of distinct points with the other 17 bars fixed, the squared distances E obey <code>(Eua + Eub − 2)(Evc + Evd − 8) = 72(Euv − 9)</code>. Locking <code>uv</code> at length 3 forces one factor to vanish. One of the two sites must stay at its midpoint.</p>
+  </details>
+</main>
+<script>
+'use strict';
+const byId = id => document.getElementById(id);
+const rest = {
+  a:[1,0,0], b:[-1,0,0], c:[0,2,3], d:[0,-2,3],
+  u:[0,0,0], v:[0,0,3], r:[0,0,-1], s:[0,0,-2]
+};
+const names = Object.keys(rest);
+const bars = 'ac ad bc bd uc ud va vb uv rs ra rb rc rd sa sb sc sd'.split(' ');
+const gaps = [['au','ub'],['cv','vd']];
+const pairs = names.flatMap((i,k) => names.slice(k+1).map(j => i+j));
+const operations = ['1','A','B','AB'];
+const hues = ['#007970','#55499a'];
+const canvases = [byId('u-view'),byId('v-view')];
+const input = byId('swing');
+const targets = document.querySelectorAll('[data-g]');
+let query = 1;
+let poses;
+function squared(p, pair) {
+  const [i,j] = pair;
+  return p[i].reduce((total,x,k) => total + (x-p[j][k])**2,0);
+}
+function rename(site, g) {
+  if (g & 1) {
+    if (site === 'a') return 'b';
+    if (site === 'b') return 'a';
+  }
+  if (g & 2) {
+    if (site === 'c') return 'd';
+    if (site === 'd') return 'c';
+  }
+  return site;
+}
+function table(p,g) {
+  return pairs.map(([i,j]) => squared(p,rename(i,g)+rename(j,g)));
+}
+function matches(p, goal, candidates) {
+  const reference = table(p,goal);
+  return candidates.filter(g => table(p,g).every((x,i) => Math.abs(x-reference[i]) < 1e-10));
+}
+function shapes(f) {
+  const t = .036*f, w = .018*f;
+  const u = [6*t,0,6*t*t].map(x => x/(1+t*t));
+  const v = [0,6*w,3-3*w*w].map(x => x/(1+w*w));
+  return [{...rest,u},{...rest,v}];
+}
+function display(ids) {
+  return ids.map(i => operations[i]).join(', ') || 'None';
+}
+function update() {
+  const f = Number(input.value)/100;
+  poses = shapes(f);
+  byId('percent').value = input.value+'%';
+  byId('rest').textContent = f ? 'At rest' : 'Full swing';
+  const all = [0,1,2,3];
+  poses.forEach((p,i) => {
+    const site = i ? 'v' : 'u';
+    byId(site+'-caption').textContent = 'SHAPE '+(i+1)+'   /   '+site+(f ? ' moves' : ' at rest');
+    byId(site+'-survives').textContent = f ? (i ? 'a ↔ b' : 'c ↔ d')+' still preserves all distances' : 'All swaps preserve all distances';
+    byId(site+'-readings').textContent = gaps[i]
+      .map(pair => pair+' = '+squared(p,pair).toFixed(4)).join('    ·    ');
+  });
+  // The reference group of the unmarked frame contains all four operations.
+  // Marking ac and bd leaves exactly the identity and simultaneous flip.
+  for (const [i,allowed] of [all,[0,3]].entries()) {
+    const [left,right] = poses.map(p => matches(p,query,allowed));
+    const shared = left.filter(h => right.includes(h));
+    const cells = document.querySelectorAll('.results tbody tr')[i].querySelectorAll('td');
+    const explanation = byId('witnesses').rows[i].querySelectorAll('td');
+    [left,right,shared].forEach((set,k) => {
+      cells[k].textContent = set.length ? 'Yes' : 'No';
+      explanation[k].textContent = display(set);
+      cells[k].classList.toggle('mark',!set.length);
+    });
+    if (i === 1) {
+      let title,detail;
+      if (!f) {
+        title = 'The shapes coincide at rest';
+        detail = 'Every candidate keeps the distances unchanged. Increase the swing to distinguish the two motions.';
+      } else if (!shared.length) {
+        title = 'Two separate matches, no shared match';
+        detail = 'The marked frame passes each test separately. Every relabelling that works in the first shape fails in the second.';
+      } else {
+        title = 'One match works for both shapes';
+        detail = operations[query]+' preserves the marked pair. Both colourings pass the joint test. Try A or B alone to tell the colourings apart.';
+      }
+      byId('headline').textContent = title;
+      byId('explain').textContent = detail;
+    }
+  }
+  draw();
+}
+
+const initialView = {yaw:0.58, pitch:0.45};
+let view = {...initialView};
+
+// A pinhole camera with z vertical. Use the same transform for both shapes.
+function project([x,y,z]) {
+  const c = Math.cos(view.yaw), s = Math.sin(view.yaw);
+  const ct = Math.cos(view.pitch), st = Math.sin(view.pitch);
+  const d = y*c-x*s;
+  const depth = ct*d+st*(z-.5);
+  const scale = 24/(24-depth);
+  return {x:(ct*(z-.5)-st*d)*scale,y:(c*x+s*y)*scale,z:depth};
+}
+function draw() {
+  const clouds = poses.map(p => Object.fromEntries(names.map(i => [i,project(p[i])])));
+  const all = clouds.flatMap(Object.values);
+  const xs = all.map(q => q.x), ys = all.map(q => q.y);
+  const cx = (Math.max(...xs)+Math.min(...xs))/2;
+  const cy = (Math.max(...ys)+Math.min(...ys))/2;
+  canvases.forEach((canvas,index) => {
+    const width = canvas.clientWidth, height = canvas.clientHeight;
+    const density = Math.min(3,Math.max(2,window.devicePixelRatio));
+    canvas.width = width*density;
+    canvas.height = height*density;
+    const ctx = canvas.getContext('2d');
+    ctx.scale(density,density);
+    const size = Math.min((width-50)/(Math.max(...xs)-Math.min(...xs)),(height-42)/(Math.max(...ys)-Math.min(...ys)));
+    const color = hues[index], moving = index ? 'v' : 'u';
+    const point = {};
+    for (const id of names) {
+      const q = clouds[index][id];
+      point[id] = {x:width/2+(q.x-cx)*size,y:height/2+(q.y-cy)*size,z:q.z};
+    }
+    const segment = (p,q,width,stroke) => {
+      ctx.lineWidth = width;
+      ctx.strokeStyle = stroke;
+      ctx.beginPath();
+      ctx.moveTo(p.x,p.y);
+      ctx.lineTo(q.x,q.y);
+      ctx.stroke();
+    };
+    const disc = (p,r,fill,border) => {
+      ctx.beginPath();
+      ctx.arc(p.x,p.y,r,0,2*Math.PI);
+      ctx.fillStyle = fill;
+      ctx.fill();
+      ctx.strokeStyle = border;
+      ctx.lineWidth = 1.7;
+      ctx.stroke();
+    };
+    // Depth cues at projected crossings. The labels are drawn last.
+    const sorted = bars.map(([i,j]) => ({
+      p:point[i],q:point[j],mark:i+j==='ac'||i+j==='bd',
+      active:i===moving||j===moving
+    })).sort((a,b) => a.p.z+a.q.z-b.p.z-b.q.z);
+    ctx.lineCap='round';
+    for (const {p,q,mark,active} of sorted) {
+      const thick = mark ? 3.7 : active ? 2.7 : 1.8;
+      const stroke = mark ? '#bf5521' : active ? color : p.z+q.z < 0 ? '#8ca3ad' : '#5a7989';
+      segment(p,q,thick+2.7,'#ffffffef');
+      segment(p,q,thick,stroke);
+    }
+    for (const [i,j] of gaps[index]) {
+      const p = point[i], q = point[j];
+      segment(p,q,4.6,'white');
+      ctx.setLineDash([3,4]);
+      segment(p,q,1.7,color);
+      ctx.setLineDash([]);
+    }
+    for (const id of [...names].sort((i,j) => point[i].z-point[j].z)) {
+      const p = point[id], active = id === moving;
+      const r = active ? 14 : 11;
+      if (active) disc(p,r+5,color+'25','#ffffffbe');
+      disc(p,r,active?color:'#fff',active?'white':'#29485a');
+      ctx.textAlign = 'center';
+      ctx.textBaseline = 'middle';
+      ctx.fillStyle = active ? 'white' : '#183443';
+      ctx.font = 'bold '+(active?17:15)+'px Lato,Arial,sans-serif';
+      ctx.fillText(id,p.x,p.y-1);
+    }
+  });
+}
+function rotate(dx,dy) {
+  view.yaw += dy;
+  view.pitch = Math.max(-1.52,Math.min(1.52,view.pitch-dx));
+  draw();
+}
+for (const canvas of canvases) {
+  let last;
+  canvas.addEventListener('pointerdown',e => {
+    if (!e.isPrimary || e.button !== 0) return;
+    canvas.setPointerCapture(e.pointerId);
+    last = [e.clientX,e.clientY];
+  });
+  canvas.addEventListener('pointermove',e => {
+    if (!last || !canvas.hasPointerCapture(e.pointerId)) return;
+    rotate((e.clientX-last[0])*.009,(e.clientY-last[1])*.009);
+    last = [e.clientX,e.clientY];
+  });
+  canvas.addEventListener('lostpointercapture',() => { last = null; });
+  canvas.addEventListener('keydown',e => {
+    const delta = {
+      ArrowLeft:[-.12,0],ArrowRight:[.12,0],
+      ArrowUp:[0,-.12],ArrowDown:[0,.12]
+    }[e.key];
+    if (delta) { e.preventDefault(); rotate(...delta); }
+  });
+}
+input.addEventListener('input',update);
+byId('rest').addEventListener('click',() => {
+  input.value = input.value === '0' ? '100' : '0';
+  update();
+});
+byId('reset').addEventListener('click',() => {
+  view = {...initialView};
+  draw();
+});
+for (const button of targets) {
+  button.addEventListener('click',() => {
+    query = Number(button.dataset.g);
+    for (const target of targets) target.setAttribute('aria-pressed',String(target===button));
+    update();
+  });
+}
+new ResizeObserver(draw).observe(canvases[0]);
+update();
+</script>
+</body>
+</html>
