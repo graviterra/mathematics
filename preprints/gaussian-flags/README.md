@@ -1,6 +1,12 @@
 # What can two readings tell us about a third?
 
-**Graviterra · Research with ChatGPT Astra · 16–18 December 2026**
+**Graviterra · Research with ChatGPT Astra · 16–19 December 2026**
+
+[**Can one threshold determine every cut?**](threshold/) Given a coherent model on every equal-block experiment with exact independence, [one test on the top halves](threshold/Median.md) characterizes extension to arbitrary paths. The test rules on a *given* model. Constructing a starting model that passes remains open here. [392 partitions around one split](threshold/Arithmetic.md) · [Written extension proof](threshold/Extension.md) · [Lean checks](threshold/evidence/kernel.log)
+
+[**Four bits force a loss of at least one sixth**](conditional-grid/FourBits.md) In a single-subspace representation, a question can depend on just three bits yet fail to fit inside their combined span. The seven possible error ranks have an [exact classification](conditional-grid/FourBits.md#exactly-which-seven-ranks-can-occur) for a fixed fourth bit.
+
+[**Where the seven errors go**](conditional-grid/) The doubled group determines the best possible worst line error in the finite abelian setting. Two groups with the same size and minimum total error have [worst errors of two and eight bits](conditional-grid/Packing.md). [72-rank obstruction](conditional-grid/Obstruction.md) · [Lean checks](conditional-grid/evidence/kernel.log)
 
 [**The best possible two-level error is ½ in the limit**](optimal-gap/) Four changes of questions [force the lower bound](optimal-gap/POLAR.md). Giving each reading [four rare chances to score high](optimal-gap/RARE.md) approaches it while keeping exact independence. The bias may vary. For unrestricted finite scores [Lean proves](optimal-gap/lean/TetraStereo/Combinatorics/TiltBound.lean#L113) the average squared change exceeds **0.0226214**. [How the proof works](optimal-gap/TILT.md) · [Reproduction archive](optimal-gap/reproduction.zip)
 

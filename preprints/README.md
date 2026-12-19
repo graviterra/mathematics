@@ -130,7 +130,11 @@ On 1,470 sites two damaged patterns with different original prime periods agree 
 
 ## Probability
 
-### Gaussian filtrations and independence · 18 December 2026
+### Gaussian filtrations and independence · 19 December 2026
+
+[**The median criterion**](gaussian-flags/threshold/) · [Hidden copy argument](gaussian-flags/threshold/Median.md) · [Extension and uniqueness](gaussian-flags/threshold/Extension.md) · [Conditional thresholds](gaussian-flags/threshold/Geometry.md) · [Six checked modules](gaussian-flags/threshold/evidence/kernel.log)
+
+[**Seven lines in a finite abelian group**](gaussian-flags/conditional-grid/) · [Sharp packing formula](gaussian-flags/conditional-grid/Packing.md) · [Uniform eight-point construction](gaussian-flags/conditional-grid/Uniform.md) · [Four-bit classification](gaussian-flags/conditional-grid/FourBits.md) · [Seven checked modules](gaussian-flags/conditional-grid/evidence/kernel.log)
 
 [**Seven readings and a sharp two-level limit**](gaussian-flags/optimal-gap/) · [Four comparisons](gaussian-flags/optimal-gap/POLAR.md) · [Rare switches](gaussian-flags/optimal-gap/RARE.md) · [Any number of levels](gaussian-flags/optimal-gap/TILT.md)
 

@@ -1,0 +1,44 @@
+MemoryMax=4294967296 MemorySwapMax=0
+info: TetraStereo/Combinatorics/QuarterTest.lean:90:0: 'Graviterra.Quarter.entropy_strict' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/QuarterTest.lean:91:0: 'Graviterra.Quarter.necessary' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/QuarterTest.lean:92:0: 'Graviterra.Quarter.strict_energy' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying TetraStereo.Combinatorics.QuarterTest
+MemoryPeak=504467456 SwapPeak=0
+MemoryMax=4294967296 MemorySwapMax=0
+info: TetraStereo/Combinatorics/QuarterTest.lean:90:0: 'Graviterra.Quarter.entropy_strict' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/QuarterTest.lean:91:0: 'Graviterra.Quarter.necessary' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/QuarterTest.lean:92:0: 'Graviterra.Quarter.strict_energy' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/QuarterRank.lean:102:0: 'Graviterra.QuarterRank.formula' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/QuarterRank.lean:103:0: 'Graviterra.QuarterRank.two_atoms' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/QuarterRank.lean:104:0: 'Graviterra.QuarterRank.incompatible' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying TetraStereo.Combinatorics.QuarterRank
+MemoryPeak=509964288 SwapPeak=0
+MemoryMax=4294967296 MemorySwapMax=0
+info: TetraStereo/Combinatorics/QuarterTest.lean:90:0: 'Graviterra.Quarter.entropy_strict' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/QuarterTest.lean:91:0: 'Graviterra.Quarter.necessary' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/QuarterTest.lean:92:0: 'Graviterra.Quarter.strict_energy' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/BalancedScalar.lean:33:0: 'Graviterra.BalancedScalar.four_signs' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/BalancedScalar.lean:34:0: 'Graviterra.BalancedScalar.ceiling' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/BalancedScalar.lean:35:0: 'Graviterra.BalancedScalar.no_balance' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/BalancedScalar.lean:36:0: 'Graviterra.BalancedScalar.gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying TetraStereo.Combinatorics.BalancedScalar
+MemoryPeak=498872320 SwapPeak=0
+MemoryMax=4294967296 MemorySwapMax=0
+info: TetraStereo/Combinatorics/EqualBins.lean:72:0: 'Graviterra.EqualBins.local_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/EqualBins.lean:73:0: 'Graviterra.EqualBins.variation' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/EqualBins.lean:74:0: 'Graviterra.EqualBins.refinement' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/EqualBins.lean:75:0: 'Graviterra.EqualBins.cut_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying TetraStereo.Combinatorics.EqualBins
+MemoryPeak=515846144 SwapPeak=0
+MemoryMax=4294967296 MemorySwapMax=0
+info: TetraStereo/Combinatorics/Median.lean:79:0: 'Graviterra.Median.spectator' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/Median.lean:80:0: 'Graviterra.Median.chord' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/Median.lean:81:0: 'Graviterra.Median.criterion' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying TetraStereo.Combinatorics.Median
+MemoryPeak=527990784 SwapPeak=0
+MemoryMax=4294967296 MemorySwapMax=0
+info: TetraStereo/Combinatorics/Sparse.lean:55:0: 'Graviterra.Sparse.hidden' depends on axioms: [propext]
+info: TetraStereo/Combinatorics/Sparse.lean:56:0: 'Graviterra.Sparse.cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/Sparse.lean:57:0: 'Graviterra.Sparse.loss' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying TetraStereo.Combinatorics.Sparse
+MemoryPeak=480858112 SwapPeak=0

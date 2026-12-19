@@ -52,6 +52,10 @@ The four supplements on six-site recovery share a nested set of Lean sources. Ea
 
 ## Gaussian filtrations
 
+[**One median test**](../preprints/gaussian-flags/threshold/#replay) · [Six kernel replays](../preprints/gaussian-flags/threshold/evidence/kernel.log) · [392 partitions](../preprints/gaussian-flags/threshold/evidence/finite.log) · [Archive](../preprints/gaussian-flags/threshold/reproduction.zip)
+
+[**Seven line errors and the conditional grid**](../preprints/gaussian-flags/conditional-grid/#verification-and-scope) · [Seven kernel replays](../preprints/gaussian-flags/conditional-grid/evidence/kernel.log) · [Finite tables](../preprints/gaussian-flags/conditional-grid/evidence/finite.log) · [Archive](../preprints/gaussian-flags/conditional-grid/reproduction.zip)
+
 [**Sharp two-level limit and uniform frame bound**](../preprints/gaussian-flags/optimal-gap/) · [21-module replay](../preprints/gaussian-flags/optimal-gap/fresh-replay.log) · [Archive](../preprints/gaussian-flags/optimal-gap/reproduction.zip) · [Checksums](records/gaussian-flags.sha256)
 
 [**The finite rational gap**](../preprints/gaussian-flags/arithmetic-depth/) · [Seven-module replay](../preprints/gaussian-flags/arithmetic-depth/fresh-replay.log) · [Archive](../preprints/gaussian-flags/arithmetic-depth/reproduction.zip) · [Checksums](records/gaussian-flags.sha256)

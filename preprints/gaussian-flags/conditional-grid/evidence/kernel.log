@@ -1,0 +1,41 @@
+MemoryMax=4294967296 MemorySwapMax=0
+info: TetraStereo/Combinatorics/FanoDecoder.lean:91:0: 'Graviterra.FanoDecoder.recover' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FanoDecoder.lean:92:0: 'Graviterra.FanoDecoder.factor' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying TetraStereo.Combinatorics.FanoDecoder
+MemoryPeak=381231104 SwapPeak=0
+MemoryMax=4294967296 MemorySwapMax=0
+info: TetraStereo/Combinatorics/FanoEquality.lean:55:0: 'Graviterra.FanoEquality.split_double' depends on axioms: [propext]
+info: TetraStereo/Combinatorics/FanoEquality.lean:56:0: 'Graviterra.FanoEquality.seven_patterns' does not depend on any axioms
+replaying TetraStereo.Combinatorics.FanoEquality
+MemoryPeak=417771520 SwapPeak=0
+MemoryMax=4294967296 MemorySwapMax=0
+info: TetraStereo/Combinatorics/FanoLength.lean:177:0: 'Graviterra.FanoLength.double_good' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FanoLength.lean:178:0: 'Graviterra.FanoLength.double_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FanoLength.lean:179:0: 'Graviterra.FanoLength.ambient' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying TetraStereo.Combinatorics.FanoLength
+MemoryPeak=539598848 SwapPeak=0
+MemoryMax=4294967296 MemorySwapMax=0
+info: TetraStereo/Combinatorics/GridDefect.lean:138:0: 'Graviterra.GridDefect.grid_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying TetraStereo.Combinatorics.GridDefect
+MemoryPeak=491384832 SwapPeak=0
+MemoryMax=4294967296 MemorySwapMax=0
+info: TetraStereo/Combinatorics/GridMetric.lean:43:0: 'Graviterra.GridMetric.side' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/GridMetric.lean:44:0: 'Graviterra.GridMetric.rectangle' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/GridMetric.lean:45:0: 'Graviterra.GridMetric.forced_overlap' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/GridMetric.lean:46:0: 'Graviterra.GridMetric.normalized_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying TetraStereo.Combinatorics.GridMetric
+MemoryPeak=406941696 SwapPeak=0
+MemoryMax=4294967296 MemorySwapMax=0
+info: TetraStereo/Combinatorics/GridDefect.lean:138:0: 'Graviterra.GridDefect.grid_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FourBits.lean:93:0: 'Graviterra.FourBits.align' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FourBits.lean:94:0: 'Graviterra.FourBits.project' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FourBits.lean:95:0: 'Graviterra.FourBits.six_leaks' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FourBits.lean:96:0: 'Graviterra.FourBits.impossible' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying TetraStereo.Combinatorics.FourBits
+MemoryPeak=456200192 SwapPeak=0
+MemoryMax=4294967296 MemorySwapMax=0
+info: TetraStereo/Combinatorics/SevenRanks.lean:59:0: 'Graviterra.SevenRanks.lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/SevenRanks.lean:60:0: 'Graviterra.SevenRanks.total' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/SevenRanks.lean:61:0: 'Graviterra.SevenRanks.optimal' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying TetraStereo.Combinatorics.SevenRanks
+MemoryPeak=415043584 SwapPeak=0

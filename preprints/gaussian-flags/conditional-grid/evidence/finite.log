@@ -1,0 +1,4 @@
+GF(64) verified. Transverse charts and majority frame verified.
+35 bits, 105 matchings, 840 unordered frames, 3675 bit-plane tests.
+All 5460 distinct plane pairs intersect in binary dimension 6 of 18.
+72 neighbor tests indexed (72 distinct). All 630 neighbors in one orbit.
