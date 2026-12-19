@@ -1,0 +1,27 @@
+MemoryMax=4294967296 MemorySwapMax=0
+info: TetraStereo/Combinatorics/Median.lean:79:0: 'Graviterra.Median.spectator' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/Median.lean:80:0: 'Graviterra.Median.chord' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/Median.lean:81:0: 'Graviterra.Median.criterion' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying TetraStereo.Combinatorics.Median
+MemoryPeak=533114880 SwapPeak=0
+MemoryMax=4294967296 MemorySwapMax=0
+info: TetraStereo/Combinatorics/Median.lean:79:0: 'Graviterra.Median.spectator' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/Median.lean:80:0: 'Graviterra.Median.chord' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/Median.lean:81:0: 'Graviterra.Median.criterion' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/Selector.lean:105:0: 'Graviterra.Selector.separation' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/Selector.lean:106:0: 'Graviterra.Selector.doubling' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying TetraStereo.Combinatorics.Selector
+MemoryPeak=546107392 SwapPeak=0
+MemoryMax=4294967296 MemorySwapMax=0
+info: TetraStereo/Combinatorics/Median.lean:79:0: 'Graviterra.Median.spectator' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/Median.lean:80:0: 'Graviterra.Median.chord' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/Median.lean:81:0: 'Graviterra.Median.criterion' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/Selector.lean:105:0: 'Graviterra.Selector.separation' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/Selector.lean:106:0: 'Graviterra.Selector.doubling' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/AutomaticMedian.lean:146:0: 'Graviterra.Selector.cancel' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/AutomaticMedian.lean:147:0: 'Graviterra.Selector.iterate' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/AutomaticMedian.lean:148:0: 'Graviterra.Selector.bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/AutomaticMedian.lean:149:0: 'Graviterra.Selector.allowed' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/AutomaticMedian.lean:150:0: 'Graviterra.Selector.automatic' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying TetraStereo.Combinatorics.AutomaticMedian
+MemoryPeak=558788608 SwapPeak=0

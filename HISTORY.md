@@ -1,5 +1,9 @@
 # Edition history
 
+## 19 December 2026 · Median overlap is automatic
+
+[The selector proof](preprints/gaussian-flags/automatic-median/Proof.md) removes the extra median condition from the extension theorem for coherent equal-block models with exact disjoint matrix independence. [Lean](preprints/gaussian-flags/automatic-median/lean/TetraStereo/Combinatorics/AutomaticMedian.lean) checks the implication from the finite diagrams. Their derivation and the extension theorem are written proofs. [Reproduction archive](preprints/gaussian-flags/automatic-median/reproduction.zip)
+
 ## 19 December 2026 · One threshold and the cost of seven lines
 
 [The median test](preprints/gaussian-flags/threshold/) characterizes extension from a coherent uniform model with exact matrix independence. [The finite abelian theorem](preprints/gaussian-flags/conditional-grid/Packing.md) gives the exact optimum for seven line errors. [Four bits](preprints/gaussian-flags/conditional-grid/FourBits.md) give an exact classification of seven containment errors under the frame and XOR assumptions. The general arguments are written. [Six](preprints/gaussian-flags/threshold/evidence/kernel.log) and [seven](preprints/gaussian-flags/conditional-grid/evidence/kernel.log) Lean modules check specific components.

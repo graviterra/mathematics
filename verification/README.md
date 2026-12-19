@@ -52,6 +52,8 @@ The four supplements on six-site recovery share a nested set of Lean sources. Ea
 
 ## Gaussian filtrations
 
+[**Automatic median overlap**](../preprints/gaussian-flags/automatic-median/#verification) · [Three kernel replays](../preprints/gaussian-flags/automatic-median/evidence/kernel.log) · [Archive](../preprints/gaussian-flags/automatic-median/reproduction.zip)
+
 [**One median test**](../preprints/gaussian-flags/threshold/#replay) · [Six kernel replays](../preprints/gaussian-flags/threshold/evidence/kernel.log) · [392 partitions](../preprints/gaussian-flags/threshold/evidence/finite.log) · [Archive](../preprints/gaussian-flags/threshold/reproduction.zip)
 
 [**Seven line errors and the conditional grid**](../preprints/gaussian-flags/conditional-grid/#verification-and-scope) · [Seven kernel replays](../preprints/gaussian-flags/conditional-grid/evidence/kernel.log) · [Finite tables](../preprints/gaussian-flags/conditional-grid/evidence/finite.log) · [Archive](../preprints/gaussian-flags/conditional-grid/reproduction.zip)

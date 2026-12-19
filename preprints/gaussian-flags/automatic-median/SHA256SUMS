@@ -1,0 +1,10 @@
+2c927276a187f5887c0aae95030df041f648725069549b5ab03f72a3289d4a42  ./Proof.md
+b3ce0816928b13623a0a8c54f4cd84aaeb3a04f6df8384a0fd53ed2dea58308b  ./README.md
+20c6f3cc1dd2a43266bd1b199f53437b7aabb9009dbe0ee2722ab2d9538d4c90  ./evidence/kernel.log
+be09066f88d94378400eae89fe0f0ae7aac8662e6ed00668f3380ed820e33d14  ./lean/TetraStereo/Combinatorics/AutomaticMedian.lean
+d8116744da32d058b98df3e95070a1aa2179a9f7e8a42fc17104d7a007298a23  ./lean/TetraStereo/Combinatorics/Median.lean
+df67934ec33607275ec554a774de703a42fecf6f97b2225a082ddbcf6244fca5  ./lean/TetraStereo/Combinatorics/Selector.lean
+8a785a9ad029b21f8b5622d54b9acbaa0f4b50bbc254d836ca57aad5728963c3  ./lean/lake-manifest.json
+ec728adc074279a6ba7ab6ca3d929fb3d10c198d8a230bf00c366cdcd378aae3  ./lean/lakefile.lean
+db7bb24b756d745bbde83fe92718b51bd3625dae3701ba0f598d0eedcd3f3028  ./lean/lean-toolchain
+3411c2dce149644e9ed7c5dcea742b2f2d9fce14afb69cbbd1a351cd97dd84ce  ./lean/replay.sh

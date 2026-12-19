@@ -66,7 +66,7 @@ A family brings together arguments, examples and checks that address the same qu
 
 ### Gaussian filtrations
 
-[**Can one threshold decide every cut?**](preprints/gaussian-flags/threshold/) · [The median criterion](preprints/gaussian-flags/threshold/Median.md) · [Eight outcomes](preprints/gaussian-flags/threshold/Arithmetic.md) · [Exact cost of seven lines](preprints/gaussian-flags/conditional-grid/Packing.md)
+[**Why is median overlap automatic?**](preprints/gaussian-flags/automatic-median/) · [The median criterion](preprints/gaussian-flags/threshold/Median.md) · [Eight outcomes](preprints/gaussian-flags/threshold/Arithmetic.md) · [Exact cost of seven lines](preprints/gaussian-flags/conditional-grid/Packing.md)
 
 [**What is the best possible two-level error?**](preprints/gaussian-flags/optimal-gap/) · [Four comparisons force ½](preprints/gaussian-flags/optimal-gap/POLAR.md) · [Rare switches approach ½](preprints/gaussian-flags/optimal-gap/RARE.md) · [The arbitrary-score bound](preprints/gaussian-flags/optimal-gap/TILT.md) · [Kernel replay](preprints/gaussian-flags/optimal-gap/fresh-replay.log)
 

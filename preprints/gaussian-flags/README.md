@@ -2,7 +2,9 @@
 
 **Graviterra · Research with ChatGPT Astra · 16–19 December 2026**
 
-[**Can one threshold determine every cut?**](threshold/) Given a coherent model on every equal-block experiment with exact independence, [one test on the top halves](threshold/Median.md) characterizes extension to arbitrary paths. The test rules on a *given* model. Constructing a starting model that passes remains open here. [392 partitions around one split](threshold/Arithmetic.md) · [Written extension proof](threshold/Extension.md) · [Lean checks](threshold/evidence/kernel.log)
+[**Median overlap is automatic**](automatic-median/) Every coherent equal-block model satisfying the restricted Gaussian path laws and exact disjoint matrix independence extends to arbitrary paths. [A selector and two controls](automatic-median/Proof.md) force the [median condition](threshold/Median.md). Constructing a coherent starting model remains open here. [Kernel checks](automatic-median/evidence/kernel.log)
+
+[**What the small models miss**](threshold/) [392 partitions around one split](threshold/Arithmetic.md) · [Written extension proof](threshold/Extension.md) · [Lean checks](threshold/evidence/kernel.log)
 
 [**Four bits force a loss of at least one sixth**](conditional-grid/FourBits.md) In a single-subspace representation, a question can depend on just three bits yet fail to fit inside their combined span. The seven possible error ranks have an [exact classification](conditional-grid/FourBits.md#exactly-which-seven-ranks-can-occur) for a fixed fourth bit.
 
