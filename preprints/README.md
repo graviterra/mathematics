@@ -198,6 +198,12 @@ Four different rings describe one singlet. When the twelve exchange strengths va
 
 ## Ring geometry and motion
 
+### The information in failed permutations · 19 December 2026
+
+The most frequent relative permutations among failed trials recover the surviving subgroup. Pooling these within-structure counts recovers the common subgroup. A second result gives the exact coincidence tests needed to recover arbitrary populations and a fixed-length geometric construction that realizes the sharp case.
+
+[Note and proof guide](ring-branching/2026-12-19-counts/) · [Reproduction archive](ring-branching/2026-12-19-counts/reproduction.zip)
+
 ### When does an observation keep a symmetry the molecule has lost? · 19 December 2026
 
 A contact map records which pairs lie closer than a chosen cutoff. Can the map stay symmetric when the full table of distances loses every nonidentity symmetry of the bond graph? For arbitrary finite rings with fixed bond lengths, the answer depends on whether one algebraic component of the allowed distance tables permits all the losses together.

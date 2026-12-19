@@ -1,0 +1,14 @@
+12 new modules, 71 kernel-only assertions
+
+  6  TetraStereo/Combinatorics/UniversalRingNetworkSensorAdaptive.lean
+  6  TetraStereo/Combinatorics/UniversalRingNetworkSensorCounts.lean
+  6  TetraStereo/Combinatorics/UniversalRingNetworkSensorDesign.lean
+ 11  TetraStereo/Combinatorics/UniversalRingNetworkSensorFailure.lean
+ 15  TetraStereo/Combinatorics/UniversalRingNetworkSensorKlein.lean
+  3  TetraStereo/Combinatorics/UniversalRingNetworkSensorLower.lean
+  5  TetraStereo/Combinatorics/UniversalRingNetworkSensorPool.lean
+  2  TetraStereo/Combinatorics/UniversalRingNetworkSensorRealized.lean
+  4  TetraStereo/Combinatorics/UniversalRingNetworkSensorRegular.lean
+  4  TetraStereo/Combinatorics/UniversalRingNetworkSensorRegularRank.lean
+  7  TetraStereo/Combinatorics/UniversalRingNetworkSensorShatter.lean
+  2  TetraStereo/Combinatorics/UniversalRingNetworkSensorShort.lean

@@ -1,5 +1,9 @@
 # Edition history
 
+## 19 December 2026 · Failure counts and the subgroup lattice
+
+[The companion note](preprints/ring-branching/2026-12-19-counts/) proves a recovery formula for relative permutations of failed tests, sharp population bounds including adaptive tests, and a fixed-length contact experiment. The 12 new Lean modules passed kernel replay.
+
 ## 19 December 2026 · When a contact map keeps a lost symmetry
 
 [Ring symmetry and observation](preprints/ring-branching/2026-12-19/) connects the reconstruction of site permutations from distance measurements to the question of which symmetries can break together at fixed bond lengths. The [Lean proofs](formalizations/THEOREMS.md#when-an-observation-keeps-a-lost-symmetry) distinguish possible from unavoidable survival and give an exact error bound for an idealized hydroquinone contact map.

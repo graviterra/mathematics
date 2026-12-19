@@ -16,6 +16,8 @@ Start with the [original family index](#find-a-result) for studies 001–020. Th
 
 ## When an observation keeps a lost symmetry
 
+[Companion on failed permutations](../preprints/ring-branching/2026-12-19-counts/) · [Pooled relative counts](../preprints/ring-branching/2026-12-19-counts/TetraStereo/Combinatorics/UniversalRingNetworkSensorPool.lean#L30) · [Exact design](../preprints/ring-branching/2026-12-19-counts/TetraStereo/Combinatorics/UniversalRingNetworkSensorDesign.lean#L43) · [Fixed-length sharpness](../preprints/ring-branching/2026-12-19-counts/TetraStereo/Combinatorics/UniversalRingNetworkSensorRealized.lean#L41)
+
 [Research notes · 19 December 2026](../preprints/ring-branching/2026-12-19/) · [Reproduction package](../preprints/ring-branching/2026-12-19/reproduction.zip)
 
 - [`Joint.ring_groups`](../preprints/ring-branching/2026-12-19/TetraStereo/Combinatorics/UniversalRingNetworkSensorJoint.lean#L174) tests every exact surviving group using one ideal formed before imposing any symmetry requirement. The [quotient identity](../preprints/ring-branching/2026-12-19/TetraStereo/Combinatorics/UniversalRingNetworkSensorJoint.lean#L42) shows why one multiplication suffices.
