@@ -2,7 +2,9 @@
 
 **Graviterra · Research with ChatGPT Astra · 16–20 December 2026**
 
-[**A six-way choice and two ways to flip it**](alphabet-routes/) A coin and a dial give six outcomes. After binary encoding, the local and global coin flips differ at every stage, yet their agreement tends to one. [Lean proves both statements together](alphabet-routes/lean/TetraStereo/Combinatorics/RadixSix.lean#L65). The construction also gives exact composition of changes of presentation for arbitrary finite alphabets. The comparison of Gaussian path values remains open.
+[**Different finite maps, one Gaussian reading**](bit-stability/) The two coin flips yield exactly the same limiting reading even though their finite maps always differ. Lean derives [a dimension-independent error bound](bit-stability/lean/TetraStereo/Combinatorics/StableReadings.lean#L14) from the signed table and proves [agreement on finite products](bit-stability/lean/TetraStereo/Combinatorics/StableReadings.lean#L30) for schedules with bounded original and translated energies. The external starting model remains open.
+
+[**A six-way choice and two ways to flip it**](alphabet-routes/) A coin and a dial give six outcomes. After binary encoding, the local and global coin flips differ at every stage, yet their agreement tends to one. [Lean proves both statements together](alphabet-routes/lean/TetraStereo/Combinatorics/RadixSix.lean#L65). The construction also gives exact composition of changes of presentation for arbitrary finite alphabets. The path comparison above covers equal-cell paths on the encoded binary blocks.
 
 [**A continuum of Gaussian readings from countably many bits**](rank-limits/) Give each finite prefix of an infinite binary string its own bit position. Each reading moves by √2 at every step, yet each pair of distinct streams eventually stabilizes at distance √2. From a table satisfying the signed tests, Lean constructs one complete metric image for all bounded sequences. [Any split into two colors](rank-limits/#what-survives-an-arbitrary-split) yields exact matrix independence between the metric closures generated on the two sides. [The selected limit](rank-limits/#the-general-theorem) · [Open steps](rank-limits/#what-remains-open) · [246-module package](rank-limits/reproduction.zip)
 
@@ -73,6 +75,7 @@ We use the terminology of Ulam.ai, [*Shtukas over Spec Z*, §§4–5](https://ww
 
 | Package | Sources and scope | Recorded Lean replay |
 |---|---|---|
+| [Different maps, one Gaussian reading](bit-stability/reproduction.zip) | [Scope and replay](bit-stability/#verification) | [55 additional modules](bit-stability/evidence/kernel.log) |
 | [Two ways to flip a six-way choice](alphabet-routes/reproduction.zip) | [Scope and replay](alphabet-routes/#verification) | [11 additional modules](alphabet-routes/evidence/kernel.log) |
 | [A continuum of Gaussian readings](rank-limits/reproduction.zip) | [Scope and replay](rank-limits/#verification) | [60 additional modules](rank-limits/evidence/kernel.log) |
 | [Equal-cell paths and Gaussian limits](uniform-paths/reproduction.zip) | [Scope and replay](uniform-paths/#verification) | [24 additional modules](uniform-paths/evidence/kernel.log) |

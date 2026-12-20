@@ -132,7 +132,9 @@ On 1,470 sites two damaged patterns with different original prime periods agree 
 
 ### Gaussian filtrations and independence · 20 December 2026
 
-[**A six-way choice and two ways to flip it**](gaussian-flags/alphabet-routes/) A coin and a dial give six outcomes. After binary encoding, the local and global coin flips differ at every stage, yet their agreement tends to one. [Lean proves both statements together](gaussian-flags/alphabet-routes/lean/TetraStereo/Combinatorics/RadixSix.lean#L65). The construction also gives exact composition of changes of presentation for arbitrary finite alphabets. The comparison of Gaussian path values remains open.
+[**Different finite maps, one Gaussian reading**](gaussian-flags/bit-stability/) The two coin flips yield exactly the same limiting reading even though their finite maps always differ. Lean derives [a dimension-independent error bound](gaussian-flags/bit-stability/lean/TetraStereo/Combinatorics/StableReadings.lean#L14) from the signed table and proves [agreement on finite products](gaussian-flags/bit-stability/lean/TetraStereo/Combinatorics/StableReadings.lean#L30) for schedules with bounded original and translated energies. The external starting model remains open.
+
+[**A six-way choice and two ways to flip it**](gaussian-flags/alphabet-routes/) A coin and a dial give six outcomes. After binary encoding, the local and global coin flips differ at every stage, yet their agreement tends to one. [Lean proves both statements together](gaussian-flags/alphabet-routes/lean/TetraStereo/Combinatorics/RadixSix.lean#L65). The construction also gives exact composition of changes of presentation for arbitrary finite alphabets. The path comparison above covers equal-cell paths on the encoded binary blocks.
 
 [**A continuum of Gaussian readings from countably many bits**](gaussian-flags/rank-limits/) Every trajectory moves by √2 at every step. Every pair of distinct streams eventually holds the same distance. [Exact independence after an arbitrary split](gaussian-flags/rank-limits/#what-survives-an-arbitrary-split) · [Scope](gaussian-flags/rank-limits/#what-remains-open)
 

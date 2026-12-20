@@ -1,5 +1,9 @@
 # Edition history
 
+## 20 December 2026 · Different finite maps, one Gaussian reading
+
+[The continuity theorem](preprints/gaussian-flags/bit-stability/) derives a fourth-power distance bound from the signed table using a single split and two controls. A weighted comparison yields exact equality of limiting readings for the local and global product actions, including [the coin flip that differs at every stage](preprints/gaussian-flags/bit-stability/lean/TetraStereo/Combinatorics/StableReadings.lean#L37). The comparison covers bounded schedules on encoded blocks. The [external represented input](preprints/gaussian-flags/bit-stability/#the-separate-existence-question) and the full path laws remain separate obligations.
+
 ## 20 December 2026 · Exact composition across finite alphabets
 
 [The alphabet construction](preprints/gaussian-flags/alphabet-routes/) assigns exactly additive bit counts to finite products without extra padding. Changes of presentation compose on all bit strings. For a fixed product, separate relabelings agree with their whole-alphabet implementations on a single set whose fraction tends to one. On [six outcomes](preprints/gaussian-flags/alphabet-routes/lean/TetraStereo/Combinatorics/RadixSix.lean#L65) the two implementations of a binary flip still differ at every stage. Passing from this word agreement to metric agreement of arbitrary paths remains open.
