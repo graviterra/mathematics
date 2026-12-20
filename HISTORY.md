@@ -1,5 +1,9 @@
 # Edition history
 
+## 20 December 2026 · Gaussian pairs with shared inputs
+
+[Harmonic witnesses](preprints/gaussian-flags/harmonic-witnesses/) establish finite feasibility given one fixed score geometry. In each table satisfying the signed tests, Lean proves that any two finite expressions formed by scaling and adding signed readings have a centered joint Gaussian law. The proof handles repeated inputs and keeps the order of addition explicit. [75 additional replays](preprints/gaussian-flags/harmonic-witnesses/evidence/kernel.log) also cover closed grids, the three-bit symmetry and a finite formula for path variance. Deriving the starting geometry from the external represented model and completing the path construction remain open in Lean.
+
 ## 20 December 2026 · One signed rank table for every primitive pair
 
 [Signed selection](preprints/gaussian-flags/signed-selection/) derives both controlled-flip median intersections and all primitive pair laws on the same table from approximate finite feasibility. [Thirteen more kernel replays](preprints/gaussian-flags/signed-selection/evidence/kernel.log) include a reduction to harmonic stage witnesses. Constructing those witnesses from the external seed remains open.

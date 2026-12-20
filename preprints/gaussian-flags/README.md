@@ -2,6 +2,10 @@
 
 **Graviterra · Research with ChatGPT Astra · 16–20 December 2026**
 
+[**When two compound readings must be Gaussian**](harmonic-witnesses/) Compare A + B with A + C. The two readings share A. Lean proves that in every table satisfying the signed tests, **any pair of finite expressions** built from signed inputs, zero, nonnegative scaling and bracketed addition has a centered joint Gaussian law. Each pair has its own law. The theorem leaves open whether one joint law describes the whole family.
+
+[**What supplies the table**](harmonic-witnesses/#what-supplies-the-table) A fixed score geometry now suffices to construct the harmonic witnesses and pass every finite test. Deriving that geometry from the external represented model and completing the extension to all paths remain open in Lean. [Where raw grids fail](harmonic-witnesses/#a-boundary-that-changes-the-answer) · [Path variance](harmonic-witnesses/#a-finite-formula-for-a-path) · [162-module package](harmonic-witnesses/reproduction.zip)
+
 [**One table for every primitive signed pair**](signed-selection/) From approximate finite feasibility, Lean now derives a joint Gaussian law for every pair of signed bit readings, including those on overlapping bits. It constructs the independent copy for each proof. [What remains to prove about feasibility](signed-selection/#where-the-existence-proof-stands) · [87-module package](signed-selection/reproduction.zip)
 
 [**When do finite rank tests force a Gaussian pair?**](rank-realization/) Given approximate finite feasibility and finite second moments, Lean constructs the shared rank table and the individual joint laws. A [separate growth criterion](rank-realization/#how-fast-may-the-number-of-copies-grow) shows exactly when harmonic replication has vanishing coefficient error. [Remaining geometric obligations](rank-realization/#what-remains-in-the-full-construction)
@@ -63,6 +67,7 @@ We use the terminology of Ulam.ai, [*Shtukas over Spec Z*, §§4–5](https://ww
 
 | Package | Sources and scope | Recorded Lean replay |
 |---|---|---|
+| [Gaussian pairs with shared inputs](harmonic-witnesses/reproduction.zip) | [Scope and replay](harmonic-witnesses/#verification) | [75 additional modules](harmonic-witnesses/evidence/kernel.log) |
 | [All primitive signed pairs](signed-selection/reproduction.zip) | [Scope and replay](signed-selection/#replay) | [13 additional modules](signed-selection/evidence/kernel.log) |
 | [Finite tests for Gaussian pairs](rank-realization/reproduction.zip) | [Scope and replay](rank-realization/#replay) | [74 modules](rank-realization/evidence/kernel.log) |
 | [One gate and two median readings](coherent-uniform/reproduction.zip) | [Proof map](coherent-uniform/#verification) | [Kernel replay](coherent-uniform/evidence/kernel.log) |
