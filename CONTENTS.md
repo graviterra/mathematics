@@ -106,6 +106,8 @@ A family brings together arguments, examples and checks that address the same qu
 
 ### Lattices and zero sums
 
+[**The largest maximal hollow lattice polytope**](preprints/averkov/2026-12-20/) · The sharp volume bound in every positive dimension and the unique equality class in Averkov’s Conjecture 8. [Paper](preprints/averkov/2026-12-20/Averkov.pdf) · [Proof guide](preprints/averkov/2026-12-20/lean/)
+
 [**One exceptional direction in dimension six**](preprints/zakharov/six-2026-12-18/) · A coordinate replacement and an exact criterion for Zakharov’s conjecture. Dimension six remains open. [Checked results](preprints/zakharov/six-2026-12-18/docs/papers/zakharov-descent/FORMALIZATION.md) · [Replay](preprints/zakharov/six-2026-12-18/#reproduction)
 
 [**Stabilization in dimension five**](preprints/zakharov/2026-12-15/) · A geometric maximum governs zero sums over every sufficiently large prime field. [Proof and scope](preprints/zakharov/2026-12-15/zakharov/)

@@ -1,0 +1,171 @@
+memory.max=19327352832 memory.swap.max=0
+Sun Dec 20 22:26:44 UTC 2026
+Lean (version 4.28.0, x86_64-unknown-linux-gnu, commit 7e01a1bf5c70fc6167d49c345d3bf80596e9a79b, Release)
+Matched sources, build fingerprints and artifact presence for 140 modules
+TetraStereo.KernelOnly  0 theorem entries
+TetraStereo.HollowRestart  42 theorem entries
+TetraStereo.HollowBarycentric  20 theorem entries
+TetraStereo.HollowDetBudget  15 theorem entries
+TetraStereo.HollowBox  26 theorem entries
+TetraStereo.HollowShear  16 theorem entries
+TetraStereo.HollowSimplex  14 theorem entries
+TetraStereo.HollowWalls  6 theorem entries
+TetraStereo.HollowAttainment  44 theorem entries
+TetraStereo.HollowProjection  14 theorem entries
+TetraStereo.HollowCut  18 theorem entries
+TetraStereo.HollowEnvelope  15 theorem entries
+TetraStereo.HollowFacet  26 theorem entries
+TetraStereo.HollowFacetPyramid  4 theorem entries
+TetraStereo.HollowDeterminant  3 theorem entries
+TetraStereo.HollowAffine  10 theorem entries
+TetraStereo.HollowChord  10 theorem entries
+TetraStereo.HollowChordLift  6 theorem entries
+TetraStereo.HollowChordRadius  6 theorem entries
+TetraStereo.HollowChordCover  5 theorem entries
+TetraStereo.HollowIntegral  5 theorem entries
+TetraStereo.HollowIntegralMoment  9 theorem entries
+TetraStereo.HollowIntegralFour  18 theorem entries
+TetraStereo.HollowClipped  21 theorem entries
+TetraStereo.HollowClippedFeedback  13 theorem entries
+TetraStereo.HollowIntegralFeedback  15 theorem entries
+TetraStereo.HollowIntegralTail  40 theorem entries
+TetraStereo.HollowClippedDescent  39 theorem entries
+TetraStereo.HollowClippedLevels  10 theorem entries
+TetraStereo.HollowDescentTests  21 theorem entries
+TetraStereo.HollowDescent  26 theorem entries
+TetraStereo.HollowDescentWide  17 theorem entries
+TetraStereo.HollowDiameterFinite  18 theorem entries
+TetraStereo.HollowDiameterGrid  17 theorem entries
+TetraStereo.HollowDiameterCells  7 theorem entries
+TetraStereo.HollowDiameter  7 theorem entries
+TetraStereo.HollowChordPlane  7 theorem entries
+TetraStereo.HollowFubini  7 theorem entries
+TetraStereo.HollowFubiniCone  5 theorem entries
+TetraStereo.HollowDescentGeometry  29 theorem entries
+TetraStereo.HollowDiameterPeak  7 theorem entries
+TetraStereo.HollowDiameterAdapt  27 theorem entries
+TetraStereo.HollowDiameterSplit  33 theorem entries
+TetraStereo.HollowDescentChain  24 theorem entries
+TetraStereo.HollowDescentConclusion  8 theorem entries
+TetraStereo.HollowHighCheckBounds  1 theorem entries
+TetraStereo.HollowDiameterFlag  34 theorem entries
+TetraStereo.HollowSlices  14 theorem entries
+TetraStereo.HollowBandSum  12 theorem entries
+TetraStereo.HollowBrunn  5 theorem entries
+TetraStereo.HollowBrunnChord  4 theorem entries
+TetraStereo.HollowConcreteLevels  6 theorem entries
+TetraStereo.HollowPlaneReflection  2 theorem entries
+TetraStereo.HollowProjections  10 theorem entries
+TetraStereo.HollowUnitChord  4 theorem entries
+TetraStereo.HollowSmallRanks  9 theorem entries
+TetraStereo.HollowScale  7 theorem entries
+TetraStereo.HollowHighCheckPlanar  2 theorem entries
+TetraStereo.HollowHighCheckSize  16 theorem entries
+TetraStereo.HollowHighCheck  12 theorem entries
+TetraStereo.HollowHighCheckLift  4 theorem entries
+TetraStereo.HollowBerwald  15 theorem entries
+TetraStereo.HollowFacetSupport  11 theorem entries
+TetraStereo.HollowFacetCone  19 theorem entries
+TetraStereo.HollowFacetExact  3 theorem entries
+TetraStereo.HollowBrunnCaps  9 theorem entries
+TetraStereo.HollowRoof  2 theorem entries
+TetraStereo.HollowMarkedSection  12 theorem entries
+TetraStereo.HollowMarkedLift  2 theorem entries
+TetraStereo.HollowMarkedInterior  4 theorem entries
+TetraStereo.HollowHeightsGeneric  4 theorem entries
+TetraStereo.HollowContacts  5 theorem entries
+TetraStereo.HollowIntegerPlane  7 theorem entries
+TetraStereo.HollowLargeImages  3 theorem entries
+TetraStereo.HollowLatticeImages  3 theorem entries
+TetraStereo.HollowIntegerSimplex  12 theorem entries
+TetraStereo.HollowMassAddition  3 theorem entries
+TetraStereo.HollowIntegralVolume  2 theorem entries
+TetraStereo.HollowPivot  4 theorem entries
+TetraStereo.HollowUniversal  7 theorem entries
+TetraStereo.HollowAppended  8 theorem entries
+TetraStereo.HollowInverse  9 theorem entries
+TetraStereo.HollowDenominator  4 theorem entries
+TetraStereo.HollowWeightEquality  15 theorem entries
+TetraStereo.HollowBaseMap  10 theorem entries
+TetraStereo.HollowSplitGrid  14 theorem entries
+TetraStereo.HollowContactSimplex  7 theorem entries
+TetraStereo.HollowTightProjection  2 theorem entries
+TetraStereo.HollowSectionGap  2 theorem entries
+TetraStereo.HollowGapWidth  10 theorem entries
+TetraStereo.HollowAverkovReduction  3 theorem entries
+TetraStereo.HollowMaximalMark  4 theorem entries
+TetraStereo.HollowWideSection  7 theorem entries
+TetraStereo.HollowChartExtensions  3 theorem entries
+TetraStereo.HollowHalfGeometry  1 theorem entries
+TetraStereo.HollowHalfLow  13 theorem entries
+TetraStereo.HollowHalfTail  35 theorem entries
+TetraStereo.HollowHalfConclusion  15 theorem entries
+TetraStereo.HollowOneSection  4 theorem entries
+TetraStereo.HollowRealAppend  12 theorem entries
+TetraStereo.HollowStrictMark  5 theorem entries
+TetraStereo.HollowSubgraph  9 theorem entries
+TetraStereo.HollowMarkedTransfer  5 theorem entries
+TetraStereo.HollowCenter  2 theorem entries
+TetraStereo.HollowMove  7 theorem entries
+TetraStereo.HollowTwo  28 theorem entries
+TetraStereo.HollowTerminal  9 theorem entries
+TetraStereo.HollowAverkovBound  13 theorem entries
+TetraStereo.HollowEquivalence  6 theorem entries
+TetraStereo.HollowLiftExample  3 theorem entries
+TetraStereo.HollowSimplexMean  14 theorem entries
+TetraStereo.HollowPeakHeight  15 theorem entries
+TetraStereo.HollowContactEquality  8 theorem entries
+TetraStereo.HollowPivotRigidity  7 theorem entries
+TetraStereo.HollowTerminalIntegral  8 theorem entries
+TetraStereo.HollowUnitExclusion  3 theorem entries
+TetraStereo.HollowClassification  5 theorem entries
+TetraStereo.HollowAverkov  2 theorem entries
+TetraStereo.HollowChordShear  2 theorem entries
+TetraStereo.HollowLattice  10 theorem entries
+TetraStereo.HollowCircuit  1 theorem entries
+TetraStereo.HollowClippedWide  22 theorem entries
+TetraStereo.HollowDenominatorSection  7 theorem entries
+TetraStereo.HollowEqualityChart  2 theorem entries
+TetraStereo.HollowFactor  2 theorem entries
+TetraStereo.HollowTransfer  11 theorem entries
+TetraStereo.HollowFlag  25 theorem entries
+TetraStereo.HollowHalfSection  11 theorem entries
+TetraStereo.HollowHeights  9 theorem entries
+TetraStereo.HollowIntegralDescent  5 theorem entries
+TetraStereo.HollowIntegralWide  22 theorem entries
+TetraStereo.HollowIntegralLevels  2 theorem entries
+TetraStereo.HollowLiteral  17 theorem entries
+TetraStereo.HollowSharpProjection  12 theorem entries
+TetraStereo.HollowStripCap  2 theorem entries
+TetraStereo.HollowStripVolume  11 theorem entries
+TetraStereo.HollowStripLift  12 theorem entries
+TetraStereo.HollowStripDichotomy  3 theorem entries
+TetraStereo.HollowTwoMoment  1 theorem entries
+TetraStereo.HollowWide  9 theorem entries
+1524 local theorem entries, 1523 distinct
+checking Hollow.averkov_conjecture_eight
+1 theorem roots, transitive axioms #[propext, Quot.sound, Classical.choice]
+checking AverkovLiteral.conjecture_eight
+1 theorem roots, transitive axioms #[propext, Quot.sound, Classical.choice]
+checking Hollow.sharp_projection
+1 theorem roots, transitive axioms #[propext, Quot.sound, Classical.choice]
+checking Hollow.maximal_not_projects
+1 theorem roots, transitive axioms #[propext, Quot.sound, Classical.choice]
+1524 theorem roots, transitive axioms #[propext, Quot.sound, Classical.choice]
+replaying 4712 modules including imports into a fresh environment
+1524 theorem roots, transitive axioms #[propext, Quot.sound, Classical.choice]
+fresh replay and theorem audit passed
+
+real	6m46.799s
+user	6m44.975s
+sys	0m1.840s
+theorem audit and fresh kernel replay exit status 0
+memory.peak=4906418176
+low 0
+high 0
+max 0
+oom 0
+oom_kill 0
+oom_group_kill 0
+sock_throttled 0
+Sun Dec 20 22:33:31 UTC 2026

@@ -4,7 +4,7 @@
 
 | Subject | Start with |
 |---|---|
-| [Lattices and zero sums](#lattices-and-zero-sums) | [Prime cutoff](zakharov/threshold-2026-12-16/) · [Vertex bounds](zakharov/endpoint-2026-12-16/) · [Empty simplices](empty-simplices/2026-12-15/) |
+| [Lattices and zero sums](#lattices-and-zero-sums) | [Averkov’s volume bound](averkov/2026-12-20/) · [Prime cutoff](zakharov/threshold-2026-12-16/) · [Vertex bounds](zakharov/endpoint-2026-12-16/) · [Empty simplices](empty-simplices/2026-12-15/) |
 | [Reconstruction](#reconstruction) | [Reversible moves](reversible-reconstruction/2026-12-18/) · [Binary rings](ring-order/2026-12-16/) · [Prime periods](ring-witnesses/2026-12-16/) |
 | [Probability](#probability) | [Gaussian filtrations](gaussian-flags/) · [Exact independence](gaussian-flags/rational-approximation/) |
 | [Spin and resonance](#spin-and-resonance) | [Pauli measurements](clar-readout/2026-12-18/) · [Spin symmetry](spin-return/2026-12-18-v2/) · [Benzene](resonance/2026-12-17/) |
@@ -17,6 +17,12 @@
 <!-- Add a dated study under its subject. Link the paper, its scope, proof sources and replay, and keep earlier editions accessible. Include an interactive example when available. -->
 
 ## Lattices and zero sums
+
+### Averkov’s Conjecture 8
+
+Among full-dimensional hollow lattice polytopes maximal under inclusion, the largest normalized volume in dimension $d\ge 1$ is $(s_d-1)^2$, where $s_d$ denotes term $d$ of the Sylvester sequence. The maximizing simplex is unique up to affine lattice equivalence. The [paper](averkov/2026-12-20/Averkov.pdf) also establishes the sharp threshold for a hollow projection of codimension one.
+
+[**Result and assumptions**](averkov/2026-12-20/) · [Lean statement](averkov/2026-12-20/lean/TetraStereo/HollowLiteral.lean#L99) · [Verification](averkov/2026-12-20/lean/verification/) · [Replay archive](averkov/2026-12-20/lean-replay.zip)
 
 ### Zakharov’s conjecture in dimension six
 

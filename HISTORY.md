@@ -1,5 +1,9 @@
 # Edition history
 
+## 20 December 2026 · Averkov’s Conjecture 8
+
+[The maximum volume of maximal hollow lattice polytopes](preprints/averkov/2026-12-20/) gives the sharp bound and equality classification in every positive dimension. The [Lean 4.28.0 verification report](preprints/averkov/2026-12-20/lean/verification/) covers a clean rebuild of the original 137 modules and their dependencies, three further modules built on that foundation and a combined kernel replay. The paper’s application to reverse Chvátal–Gomory rank uses an external result.
+
 ## 20 December 2026 · What survives when you copy the whole experiment?
 
 [Matrix replication](preprints/gaussian-flags/replication/) holds for equal-cell readings on disjoint finite alphabet blocks, including expressions mixing several blocks before taking real cuts. Every block may have its own positive copy count. [The sign criterion](preprints/gaussian-flags/replication/lean/TetraStereo/Combinatorics/LossRerouteSharp.lean#L84) explains why a transfer of signed schedules must account for the complement. The proof starts from a signed table. Identifying mixed sums with readings of the corresponding product paths remains open.

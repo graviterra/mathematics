@@ -1,0 +1,1441 @@
+memory.max=19327352832 memory.swap.max=0
+Sun Dec 20 22:26:15 UTC 2026
+Lean (version 4.28.0, x86_64-unknown-linux-gnu, commit 7e01a1bf5c70fc6167d49c345d3bf80596e9a79b, Release)
+bounded Lean build: exact topological plan contains 140 modules
+bounded Lean build: dependency selection contains 116 modules
+bounded Lean build: [1/140] cached TetraStereo/KernelOnly.lean
+bounded Lean build: [2/140] cached TetraStereo/HollowRestart.lean
+bounded Lean build: [3/140] cached TetraStereo/HollowBarycentric.lean
+bounded Lean build: [4/140] cached TetraStereo/HollowBox.lean
+bounded Lean build: [5/140] cached TetraStereo/HollowShear.lean
+bounded Lean build: [6/140] cached TetraStereo/HollowSimplex.lean
+bounded Lean build: [7/140] cached TetraStereo/HollowWalls.lean
+bounded Lean build: [8/140] cached TetraStereo/HollowAttainment.lean
+bounded Lean build: [9/140] cached TetraStereo/HollowProjection.lean
+bounded Lean build: [10/140] cached TetraStereo/HollowFacet.lean
+bounded Lean build: [11/140] cached TetraStereo/HollowFacetPyramid.lean
+bounded Lean build: [12/140] cached TetraStereo/HollowChord.lean
+bounded Lean build: [13/140] cached TetraStereo/HollowChordLift.lean
+bounded Lean build: [14/140] cached TetraStereo/HollowChordRadius.lean
+bounded Lean build: [15/140] cached TetraStereo/HollowChordCover.lean
+bounded Lean build: [16/140] cached TetraStereo/HollowIntegral.lean
+bounded Lean build: [17/140] cached TetraStereo/HollowIntegralMoment.lean
+bounded Lean build: [18/140] cached TetraStereo/HollowIntegralFour.lean
+bounded Lean build: [19/140] cached TetraStereo/HollowClipped.lean
+bounded Lean build: [20/140] cached TetraStereo/HollowClippedFeedback.lean
+bounded Lean build: [21/140] cached TetraStereo/HollowIntegralFeedback.lean
+bounded Lean build: [22/140] cached TetraStereo/HollowIntegralTail.lean
+bounded Lean build: [23/140] cached TetraStereo/HollowClippedDescent.lean
+bounded Lean build: [24/140] cached TetraStereo/HollowClippedLevels.lean
+bounded Lean build: [25/140] cached TetraStereo/HollowDescentTests.lean
+bounded Lean build: [26/140] cached TetraStereo/HollowDescent.lean
+bounded Lean build: [27/140] cached TetraStereo/HollowDescentWide.lean
+bounded Lean build: [28/140] cached TetraStereo/HollowDiameterFinite.lean
+bounded Lean build: [29/140] cached TetraStereo/HollowDiameterGrid.lean
+bounded Lean build: [30/140] cached TetraStereo/HollowDiameterCells.lean
+bounded Lean build: [31/140] cached TetraStereo/HollowDiameter.lean
+bounded Lean build: [32/140] cached TetraStereo/HollowChordPlane.lean
+bounded Lean build: [33/140] cached TetraStereo/HollowFubini.lean
+bounded Lean build: [34/140] cached TetraStereo/HollowFubiniCone.lean
+bounded Lean build: [35/140] cached TetraStereo/HollowDescentGeometry.lean
+bounded Lean build: [36/140] cached TetraStereo/HollowDiameterPeak.lean
+bounded Lean build: [37/140] cached TetraStereo/HollowDiameterAdapt.lean
+bounded Lean build: [38/140] cached TetraStereo/HollowDiameterSplit.lean
+bounded Lean build: [39/140] cached TetraStereo/HollowDescentChain.lean
+bounded Lean build: [40/140] cached TetraStereo/HollowDescentConclusion.lean
+bounded Lean build: [41/140] cached TetraStereo/HollowHighCheckBounds.lean
+bounded Lean build: [42/140] cached TetraStereo/HollowDiameterFlag.lean
+bounded Lean build: [43/140] cached TetraStereo/HollowSlices.lean
+bounded Lean build: [44/140] cached TetraStereo/HollowBandSum.lean
+bounded Lean build: [45/140] cached TetraStereo/HollowBrunn.lean
+bounded Lean build: [46/140] cached TetraStereo/HollowBrunnChord.lean
+bounded Lean build: [47/140] cached TetraStereo/HollowConcreteLevels.lean
+bounded Lean build: [48/140] cached TetraStereo/HollowPlaneReflection.lean
+bounded Lean build: [49/140] cached TetraStereo/HollowProjections.lean
+bounded Lean build: [50/140] cached TetraStereo/HollowUnitChord.lean
+bounded Lean build: [51/140] cached TetraStereo/HollowSmallRanks.lean
+bounded Lean build: [52/140] cached TetraStereo/HollowScale.lean
+bounded Lean build: [53/140] cached TetraStereo/HollowHighCheckPlanar.lean
+bounded Lean build: [54/140] cached TetraStereo/HollowHighCheckSize.lean
+bounded Lean build: [55/140] cached TetraStereo/HollowHighCheck.lean
+bounded Lean build: [56/140] cached TetraStereo/HollowHighCheckLift.lean
+bounded Lean build: [57/140] cached TetraStereo/HollowBerwald.lean
+bounded Lean build: [58/140] cached TetraStereo/HollowFacetSupport.lean
+bounded Lean build: [59/140] cached TetraStereo/HollowFacetCone.lean
+bounded Lean build: [60/140] cached TetraStereo/HollowFacetExact.lean
+bounded Lean build: [61/140] cached TetraStereo/HollowBrunnCaps.lean
+bounded Lean build: [62/140] cached TetraStereo/HollowRoof.lean
+bounded Lean build: [63/140] cached TetraStereo/HollowMarkedSection.lean
+bounded Lean build: [64/140] cached TetraStereo/HollowMarkedLift.lean
+bounded Lean build: [65/140] cached TetraStereo/HollowMarkedInterior.lean
+bounded Lean build: [66/140] cached TetraStereo/HollowHeightsGeneric.lean
+bounded Lean build: [67/140] cached TetraStereo/HollowContacts.lean
+bounded Lean build: [68/140] cached TetraStereo/HollowIntegerPlane.lean
+bounded Lean build: [69/140] cached TetraStereo/HollowLargeImages.lean
+bounded Lean build: [70/140] cached TetraStereo/HollowLatticeImages.lean
+bounded Lean build: [71/140] cached TetraStereo/HollowIntegerSimplex.lean
+bounded Lean build: [72/140] cached TetraStereo/HollowMassAddition.lean
+bounded Lean build: [73/140] cached TetraStereo/HollowIntegralVolume.lean
+bounded Lean build: [74/140] cached TetraStereo/HollowPivot.lean
+bounded Lean build: [75/140] cached TetraStereo/HollowUniversal.lean
+bounded Lean build: [76/140] cached TetraStereo/HollowAppended.lean
+bounded Lean build: [77/140] cached TetraStereo/HollowInverse.lean
+bounded Lean build: [78/140] cached TetraStereo/HollowDenominator.lean
+bounded Lean build: [79/140] cached TetraStereo/HollowWeightEquality.lean
+bounded Lean build: [80/140] cached TetraStereo/HollowBaseMap.lean
+bounded Lean build: [81/140] cached TetraStereo/HollowSplitGrid.lean
+bounded Lean build: [82/140] cached TetraStereo/HollowContactSimplex.lean
+bounded Lean build: [83/140] cached TetraStereo/HollowTightProjection.lean
+bounded Lean build: [84/140] cached TetraStereo/HollowSectionGap.lean
+bounded Lean build: [85/140] cached TetraStereo/HollowGapWidth.lean
+bounded Lean build: [86/140] cached TetraStereo/HollowAverkovReduction.lean
+bounded Lean build: [87/140] cached TetraStereo/HollowMaximalMark.lean
+bounded Lean build: [88/140] cached TetraStereo/HollowWideSection.lean
+bounded Lean build: [89/140] cached TetraStereo/HollowChartExtensions.lean
+bounded Lean build: [90/140] cached TetraStereo/HollowHalfGeometry.lean
+bounded Lean build: [91/140] cached TetraStereo/HollowHalfLow.lean
+bounded Lean build: [92/140] cached TetraStereo/HollowHalfTail.lean
+bounded Lean build: [93/140] cached TetraStereo/HollowHalfConclusion.lean
+bounded Lean build: [94/140] cached TetraStereo/HollowOneSection.lean
+bounded Lean build: [95/140] cached TetraStereo/HollowRealAppend.lean
+bounded Lean build: [96/140] cached TetraStereo/HollowStrictMark.lean
+bounded Lean build: [97/140] cached TetraStereo/HollowSubgraph.lean
+bounded Lean build: [98/140] cached TetraStereo/HollowMarkedTransfer.lean
+bounded Lean build: [99/140] cached TetraStereo/HollowCenter.lean
+bounded Lean build: [100/140] cached TetraStereo/HollowMove.lean
+bounded Lean build: [101/140] cached TetraStereo/HollowTwo.lean
+bounded Lean build: [102/140] cached TetraStereo/HollowTerminal.lean
+bounded Lean build: [103/140] cached TetraStereo/HollowAverkovBound.lean
+bounded Lean build: [104/140] cached TetraStereo/HollowEquivalence.lean
+bounded Lean build: [105/140] cached TetraStereo/HollowLiftExample.lean
+bounded Lean build: [106/140] cached TetraStereo/HollowSimplexMean.lean
+bounded Lean build: [107/140] cached TetraStereo/HollowPeakHeight.lean
+bounded Lean build: [108/140] cached TetraStereo/HollowContactEquality.lean
+bounded Lean build: [109/140] cached TetraStereo/HollowPivotRigidity.lean
+bounded Lean build: [110/140] cached TetraStereo/HollowTerminalIntegral.lean
+bounded Lean build: [111/140] cached TetraStereo/HollowUnitExclusion.lean
+bounded Lean build: [112/140] cached TetraStereo/HollowClassification.lean
+bounded Lean build: [113/140] cached TetraStereo/HollowAverkov.lean
+bounded Lean build: [114/140] TetraStereo/HollowFactor.lean
+ℹ [2704/2827] Replayed TetraStereo.HollowFacet
+info: TetraStereo/HollowFacet.lean:215:0: 'Hollow.Facet.moment' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2705/2827] Replayed TetraStereo.HollowSimplex
+info: TetraStereo/HollowSimplex.lean:144:0: 'Hollow.Simplex.volume_region' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2706/2827] Replayed TetraStereo.HollowSlices
+info: TetraStereo/HollowSlices.lean:137:0: 'Hollow.Slicing.band_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2707/2827] Replayed TetraStereo.HollowBandSum
+info: TetraStereo/HollowBandSum.lean:147:0: 'Hollow.Slicing.product_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2709/2827] Replayed TetraStereo.HollowBrunn
+info: TetraStereo/HollowBrunn.lean:83:0: 'Hollow.Slicing.brunn_minkowski' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowBrunn.lean:84:0: 'Hollow.Slicing.weighted' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2710/2827] Replayed TetraStereo.HollowChord
+info: TetraStereo/HollowChord.lean:154:0: 'Hollow.Chord.level_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowChord.lean:156:0: 'Hollow.Chord.level_mix' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowChord.lean:158:0: 'Hollow.Chord.level_convex' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowChord.lean:160:0: 'Hollow.Chord.homothety' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowChord.lean:162:0: 'Hollow.Chord.integer_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowChord.lean:164:0: 'Hollow.Chord.common_shear' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowChord.lean:166:0: 'Hollow.Chord.asymmetric' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowChord.lean:168:0: 'Hollow.Chord.diameter' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2711/2827] Replayed TetraStereo.HollowChordLift
+info: TetraStereo/HollowChordLift.lean:130:0: 'Hollow.Chord.level_interior' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowChordLift.lean:132:0: 'Hollow.Chord.blocks' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowChordLift.lean:134:0: 'Hollow.Chord.interior_blocks' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowChordLift.lean:136:0: 'Hollow.Chord.hollow_level' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2712/2827] Replayed TetraStereo.HollowChordRadius
+info: TetraStereo/HollowChordRadius.lean:133:0: 'Hollow.Chord.periodic_grid' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowChordRadius.lean:135:0: 'Hollow.Chord.scales_nonempty' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowChordRadius.lean:137:0: 'Hollow.Chord.radius_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowChordRadius.lean:139:0: 'Hollow.Chord.hollow_translate' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowChordRadius.lean:141:0: 'Hollow.Chord.interior_cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowChordRadius.lean:143:0: 'Hollow.Chord.hollow_radius' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2713/2827] Replayed TetraStereo.HollowChordCover
+info: TetraStereo/HollowChordCover.lean:105:0: 'Hollow.Chord.multiple_lift' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowChordCover.lean:107:0: 'Hollow.Chord.radius_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowChordCover.lean:109:0: 'Hollow.Chord.hollow_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowChordCover.lean:111:0: 'Hollow.Chord.integer_periodic' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2714/2827] Replayed TetraStereo.HollowChordPlane
+info: TetraStereo/HollowChordPlane.lean:86:0: 'Hollow.Chord.clipped' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowChordPlane.lean:183:0: 'Hollow.Chord.compact_level' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowChordPlane.lean:185:0: 'Hollow.Chord.planar_profile' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowChordPlane.lean:211:0: 'Hollow.Chord.planar_measure_profile' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2715/2827] Replayed TetraStereo.HollowFubini
+info: TetraStereo/HollowFubini.lean:142:0: 'Hollow.Chord.compact_compressed' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowFubini.lean:144:0: 'Hollow.Chord.exists_longest' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowFubini.lean:146:0: 'Hollow.Chord.volume_compressed' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowFubini.lean:148:0: 'Hollow.Chord.volume_profile' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowFubini.lean:195:0: 'Hollow.Chord.short_area' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowFubini.lean:197:0: 'Hollow.Chord.planar_area' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2716/2827] Replayed TetraStereo.HollowFubiniCone
+info: TetraStereo/HollowFubiniCone.lean:87:0: 'Hollow.Chord.cylinder_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowFubiniCone.lean:89:0: 'Hollow.Chord.cone_profile' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowFubiniCone.lean:91:0: 'Hollow.Chord.cone_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2717/2827] Replayed TetraStereo.HollowBrunnChord
+info: TetraStereo/HollowBrunnChord.lean:115:0: 'Hollow.Chord.finite_integral' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2718/2827] Replayed TetraStereo.HollowIntegral
+info: TetraStereo/HollowIntegral.lean:100:0: 'Hollow.Integral.rank_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2719/2827] Replayed TetraStereo.HollowIntegralMoment
+info: TetraStereo/HollowIntegralMoment.lean:111:0: 'Hollow.Integral.fiber_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowIntegralMoment.lean:112:0: 'Hollow.Integral.small_image' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2720/2827] Replayed TetraStereo.HollowIntegralFour
+info: TetraStereo/HollowIntegralFour.lean:123:0: 'Hollow.Integral.hollow_four' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowIntegralFour.lean:124:0: 'Hollow.Integral.rank_four' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowIntegralFour.lean:125:0: 'Hollow.Integral.projection_four' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2721/2827] Replayed TetraStereo.HollowClipped
+info: TetraStereo/HollowClipped.lean:67:0: 'Hollow.Integral.Clipped.middle' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowClipped.lean:162:0: 'Hollow.Integral.Clipped.Slice.low' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowClipped.lean:203:0: 'Hollow.Integral.Clipped.four' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowClipped.lean:204:0: 'Hollow.Integral.Clipped.projected_four' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2722/2827] Replayed TetraStereo.HollowClippedFeedback
+info: TetraStereo/HollowClippedFeedback.lean:99:0: 'Hollow.Integral.Clipped.Window.impossible' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2723/2827] Replayed TetraStereo.HollowIntegralFeedback
+info: TetraStereo/HollowIntegralFeedback.lean:116:0: 'Hollow.Integral.Window.feedback' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2724/2827] Replayed TetraStereo.HollowRestart
+info: TetraStereo/HollowRestart.lean:172:0: 'Hollow.Laws.extremal' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowRestart.lean:173:0: 'Hollow.Laws.bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2725/2827] Replayed TetraStereo.HollowIntegralTail
+info: TetraStereo/HollowIntegralTail.lean:140:0: 'Hollow.Integral.Tail.j_five' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2726/2827] Replayed TetraStereo.HollowClippedDescent
+info: TetraStereo/HollowClippedDescent.lean:193:0: 'Hollow.Integral.Clipped.descent' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2727/2827] Replayed TetraStereo.HollowClippedLevels
+info: TetraStereo/HollowClippedLevels.lean:138:0: 'Hollow.Integral.Clipped.Levels.slice' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowClippedLevels.lean:139:0: 'Hollow.Integral.Clipped.Levels4.at_scale' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2728/2827] Replayed TetraStereo.HollowConcreteLevels
+info: TetraStereo/HollowConcreteLevels.lean:70:0: 'Hollow.Integral.Clipped.levels_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowConcreteLevels.lean:71:0: 'Hollow.Integral.Clipped.levels_four' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2730/2827] Replayed TetraStereo.HollowDiameterFinite
+info: TetraStereo/HollowDiameterFinite.lean:141:0: 'Hollow.Diameter.average' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2731/2827] Replayed TetraStereo.HollowDiameterGrid
+info: TetraStereo/HollowDiameterGrid.lean:87:0: 'Hollow.Diameter.finite_estimate' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2732/2827] Replayed TetraStereo.HollowDiameterCells
+info: TetraStereo/HollowDiameterCells.lean:116:0: 'Hollow.Diameter.mesh_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2733/2827] Replayed TetraStereo.HollowDiameter
+info: TetraStereo/HollowDiameter.lean:128:0: 'Hollow.Diameter.volume_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowDiameter.lean:129:0: 'Hollow.Diameter.torus' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2734/2827] Replayed TetraStereo.HollowDiameterPeak
+info: TetraStereo/HollowDiameterPeak.lean:107:0: 'Hollow.Diameter.peak' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowDiameterPeak.lean:144:0: 'Hollow.Diameter.reflection' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2735/2827] Replayed TetraStereo.HollowPlaneReflection
+info: TetraStereo/HollowPlaneReflection.lean:63:0: 'Hollow.Chord.plane_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2736/2827] Replayed TetraStereo.HollowDiameterAdapt
+info: TetraStereo/HollowDiameterAdapt.lean:142:0: 'Hollow.Diameter.adapt' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowDiameterAdapt.lean:222:0: 'Hollow.Diameter.Integral.mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowDiameterAdapt.lean:223:0: 'Hollow.Diameter.coordinate_peak' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2737/2827] Replayed TetraStereo.HollowDiameterSplit
+info: TetraStereo/HollowDiameterSplit.lean:145:0: 'Hollow.Diameter.split' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowDiameterSplit.lean:205:0: 'Hollow.Diameter.Split.pull' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowDiameterSplit.lean:206:0: 'Hollow.Diameter.Split.projection' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowDiameterSplit.lean:207:0: 'Hollow.Diameter.Split.radius' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2738/2827] Replayed TetraStereo.HollowProjections
+info: TetraStereo/HollowProjections.lean:111:0: 'Hollow.Diameter.planar' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2744/2827] Replayed TetraStereo.HollowRoof
+info: TetraStereo/HollowRoof.lean:86:0: 'Hollow.Roof.ceiling' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2746/2827] Replayed TetraStereo.HollowHeightsGeneric
+info: TetraStereo/HollowHeightsGeneric.lean:93:0: 'Hollow.Diameter.generic_heights_finset' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowHeightsGeneric.lean:94:0: 'Hollow.Diameter.relation_affine' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowHeightsGeneric.lean:95:0: 'Hollow.Diameter.generic_heights' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowHeightsGeneric.lean:96:0: 'Hollow.Diameter.generic_contacts' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2747/2827] Replayed TetraStereo.HollowContacts
+info: TetraStereo/HollowContacts.lean:95:0: 'Hollow.Roof.cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2750/2827] Replayed TetraStereo.HollowAttainment
+info: TetraStereo/HollowAttainment.lean:193:0: 'Hollow.Simplex.maximal' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowAttainment.lean:267:0: 'Hollow.Simplex.attainment' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2751/2827] Replayed TetraStereo.HollowIntegerSimplex
+info: TetraStereo/HollowIntegerSimplex.lean:77:0: 'Hollow.Diameter.edge_vertex' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowIntegerSimplex.lean:79:0: 'Hollow.Diameter.edge_hull' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowIntegerSimplex.lean:81:0: 'Hollow.Diameter.simplex_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowIntegerSimplex.lean:83:0: 'Hollow.Diameter.integer_simplex' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2753/2827] Replayed TetraStereo.HollowMassAddition
+info: TetraStereo/HollowMassAddition.lean:91:0: 'Hollow.Diameter.integer_independent_hull' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowMassAddition.lean:92:0: 'Hollow.Diameter.hull_mass_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowMassAddition.lean:93:0: 'Hollow.Diameter.mass_addition' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2754/2827] Replayed TetraStereo.HollowProjection
+info: TetraStereo/HollowProjection.lean:144:0: 'Hollow.Simplex.MaximalPoly.projection' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2755/2827] Replayed TetraStereo.HollowIntegerPlane
+info: TetraStereo/HollowIntegerPlane.lean:130:0: 'Hollow.Diameter.lattice_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowIntegerPlane.lean:131:0: 'Hollow.Diameter.Split.integer_gap_lt_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowIntegerPlane.lean:132:0: 'Hollow.Diameter.integer_plane_width' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowIntegerPlane.lean:133:0: 'Hollow.Diameter.integer_plane' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2756/2827] Replayed TetraStereo.HollowDiameterFlag
+info: TetraStereo/HollowDiameterFlag.lean:96:0: 'Hollow.Diameter.Split.shrink' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowDiameterFlag.lean:97:0: 'Hollow.Diameter.Split.base_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowDiameterFlag.lean:98:0: 'Hollow.Diameter.Split.volume_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowDiameterFlag.lean:99:0: 'Hollow.Diameter.Split.cone' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowDiameterFlag.lean:221:0: 'Hollow.Diameter.stage' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowDiameterFlag.lean:222:0: 'Hollow.Diameter.chain' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowDiameterFlag.lean:223:0: 'Hollow.Diameter.Chain.length' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowDiameterFlag.lean:274:0: 'Hollow.Diameter.Chain.projected' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowDiameterFlag.lean:275:0: 'Hollow.Diameter.Chain.drop' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowDiameterFlag.lean:276:0: 'Hollow.Diameter.Chain.shrink' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2757/2827] Replayed TetraStereo.HollowUnitChord
+info: TetraStereo/HollowUnitChord.lean:76:0: 'Hollow.Diameter.Split.unit_images' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2758/2827] Replayed TetraStereo.HollowDescentTests
+info: TetraStereo/HollowDescentTests.lean:143:0: 'Hollow.Integral.Descent.Three.toChord3' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowDescentTests.lean:145:0: 'Hollow.Integral.Descent.Three.by_length' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowDescentTests.lean:147:0: 'Hollow.Integral.Descent.Window.ceiling' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowDescentTests.lean:149:0: 'Hollow.Integral.Descent.Window.small' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowDescentTests.lean:151:0: 'Hollow.Integral.Descent.Window.bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowDescentTests.lean:153:0: 'Hollow.Integral.Descent.Window.testR' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowDescentTests.lean:155:0: 'Hollow.Integral.Descent.Window.testP' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowDescentTests.lean:157:0: 'Hollow.Integral.Descent.Window.first' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowDescentTests.lean:159:0: 'Hollow.Integral.Descent.Window.second' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowDescentTests.lean:161:0: 'Hollow.Integral.Descent.Window.third' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowDescentTests.lean:163:0: 'Hollow.Integral.Descent.Window.feedback' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2759/2827] Replayed TetraStereo.HollowDescent
+info: TetraStereo/HollowDescent.lean:168:0: 'Hollow.Integral.Descent.Projections.tail_chord' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowDescent.lean:170:0: 'Hollow.Integral.Descent.Projections.tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowDescent.lean:172:0: 'Hollow.Integral.Descent.Projections.size_five' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowDescent.lean:174:0: 'Hollow.Integral.Descent.Projections.size_six' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowDescent.lean:176:0: 'Hollow.Integral.Descent.Projections.six' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowDescent.lean:178:0: 'Hollow.Integral.Descent.Projections.five' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowDescent.lean:180:0: 'Hollow.Integral.Descent.Projections.hollow99' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowDescent.lean:182:0: 'Hollow.Integral.Descent.Projections.impossible' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2760/2827] Replayed TetraStereo.HollowDescentWide
+info: TetraStereo/HollowDescentWide.lean:155:0: 'Hollow.Integral.Descent.three_of_levels' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowDescentWide.lean:157:0: 'Hollow.Integral.Descent.Flag.jump' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowDescentWide.lean:159:0: 'Hollow.Integral.Descent.Flag.top' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowDescentWide.lean:161:0: 'Hollow.Integral.Descent.Flag.projected' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowDescentWide.lean:163:0: 'Hollow.Integral.Descent.Flag.large_flag' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowDescentWide.lean:165:0: 'Hollow.Integral.Descent.Flag.wide' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowDescentWide.lean:167:0: 'Hollow.Integral.Descent.Flag.strict' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2761/2827] Replayed TetraStereo.HollowDescentGeometry
+info: TetraStereo/HollowDescentGeometry.lean:151:0: 'Hollow.Integral.Descent.Available.unit' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowDescentGeometry.lean:153:0: 'Hollow.Integral.Descent.Available.shrink' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowDescentGeometry.lean:155:0: 'Hollow.Integral.Descent.Available.move' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowDescentGeometry.lean:157:0: 'Hollow.Integral.Descent.Available.project' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowDescentGeometry.lean:159:0: 'Hollow.Integral.Descent.Chart.bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowDescentGeometry.lean:161:0: 'Hollow.Integral.Descent.Chart.vertical_max' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowDescentGeometry.lean:163:0: 'Hollow.Integral.Descent.Chart.cylinder' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowDescentGeometry.lean:165:0: 'Hollow.Integral.Descent.Chart.length' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowDescentGeometry.lean:167:0: 'Hollow.Integral.Descent.Chart.contract' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowDescentGeometry.lean:221:0: 'Hollow.Integral.Descent.Charts.projections' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowDescentGeometry.lean:223:0: 'Hollow.Integral.Descent.Charts.obstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2762/2827] Replayed TetraStereo.HollowSmallRanks
+info: TetraStereo/HollowSmallRanks.lean:74:0: 'Hollow.Diameter.rank_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowSmallRanks.lean:75:0: 'Hollow.Diameter.rank_four' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2763/2827] Replayed TetraStereo.HollowDescentChain
+info: TetraStereo/HollowDescentChain.lean:154:0: 'Hollow.Integral.Descent.Image.self' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowDescentChain.lean:156:0: 'Hollow.Integral.Descent.Image.trans' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowDescentChain.lean:158:0: 'Hollow.Integral.Descent.Chart.image' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowDescentChain.lean:160:0: 'Hollow.Integral.Descent.Body.exists_length' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowDescentChain.lean:162:0: 'Hollow.Integral.Descent.Body.step' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowDescentChain.lean:164:0: 'Hollow.Integral.Descent.chain' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowDescentChain.lean:166:0: 'Hollow.Integral.Descent.Chain.charts' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2764/2827] Replayed TetraStereo.HollowDescentConclusion
+info: TetraStereo/HollowDescentConclusion.lean:62:0: 'Hollow.Integral.Descent.LargeImages.square' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowDescentConclusion.lean:64:0: 'Hollow.Integral.Descent.high_rank' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2765/2827] Replayed TetraStereo.HollowScale
+info: TetraStereo/HollowScale.lean:89:0: 'Hollow.Diameter.scaled_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowScale.lean:90:0: 'Hollow.Diameter.scaled_four' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2766/2827] Replayed TetraStereo.HollowLargeImages
+info: TetraStereo/HollowLargeImages.lean:60:0: 'Hollow.three_strict' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowLargeImages.lean:61:0: 'Hollow.four_strict' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowLargeImages.lean:62:0: 'Hollow.large_images_strict' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2767/2827] Replayed TetraStereo.HollowLatticeImages
+info: TetraStereo/HollowLatticeImages.lean:63:0: 'Hollow.NoSmallImage.width' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2768/2827] Replayed TetraStereo.HollowIntegralVolume
+info: TetraStereo/HollowIntegralVolume.lean:43:0: 'Hollow.normalized_integer' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2770/2827] Replayed TetraStereo.HollowFacetPyramid
+info: TetraStereo/HollowFacetPyramid.lean:138:0: 'Hollow.Facet.pyramid_moment' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2771/2827] Replayed TetraStereo.HollowFacetSupport
+info: TetraStereo/HollowFacetSupport.lean:102:0: 'Hollow.Facet.supported' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2772/2827] Replayed TetraStereo.HollowFacetCone
+info: TetraStereo/HollowFacetCone.lean:190:0: 'Hollow.Facet.from_cones' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2773/2827] Replayed TetraStereo.HollowFacetExact
+info: TetraStereo/HollowFacetExact.lean:105:0: 'Hollow.Facet.pyramid_chord' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowFacetExact.lean:106:0: 'Hollow.Facet.chord_of_nested' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2774/2827] Replayed TetraStereo.HollowBerwald
+info: TetraStereo/HollowBerwald.lean:176:0: 'Hollow.Facet.factorial_comparison' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowBerwald.lean:182:0: 'Hollow.Facet.berwald' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2775/2827] Replayed TetraStereo.HollowBrunnCaps
+info: TetraStereo/HollowBrunnCaps.lean:48:0: 'Hollow.Facet.concrete_moment' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2776/2827] Replayed TetraStereo.HollowMarkedSection
+info: TetraStereo/HollowMarkedSection.lean:172:0: 'Hollow.Marked.normal' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2777/2827] Replayed TetraStereo.HollowHighCheckBounds
+info: TetraStereo/HollowHighCheckBounds.lean:78:0: 'Hollow.HighCheck.exclude' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2778/2827] Replayed TetraStereo.HollowHighCheckPlanar
+info: TetraStereo/HollowHighCheckPlanar.lean:40:0: 'Hollow.HighCheck.rank_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowHighCheckPlanar.lean:42:0: 'Hollow.HighCheck.rank_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2779/2827] Replayed TetraStereo.HollowHighCheckSize
+info: TetraStereo/HollowHighCheckSize.lean:127:0: 'Hollow.HighCheck.growth' depends on axioms: [propext, Quot.sound]
+info: TetraStereo/HollowHighCheckSize.lean:129:0: 'Hollow.HighCheck.pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowHighCheckSize.lean:131:0: 'Hollow.HighCheck.triple' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowHighCheckSize.lean:133:0: 'Hollow.HighCheck.budget_succ' depends on axioms: [propext]
+info: TetraStereo/HollowHighCheckSize.lean:135:0: 'Hollow.HighCheck.long_size' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowHighCheckSize.lean:137:0: 'Hollow.HighCheck.diameter' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowHighCheckSize.lean:139:0: 'Hollow.HighCheck.fourth_size' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowHighCheckSize.lean:141:0: 'Hollow.HighCheck.later_size' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2780/2827] Replayed TetraStereo.HollowHighCheck
+info: TetraStereo/HollowHighCheck.lean:115:0: 'Hollow.HighCheck.tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowHighCheck.lean:117:0: 'Hollow.HighCheck.at_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowHighCheck.lean:119:0: 'Hollow.HighCheck.wide' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2781/2827] Replayed TetraStereo.HollowHighCheckLift
+info: TetraStereo/HollowHighCheckLift.lean:77:0: 'Hollow.HighCheck.coefficient' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowHighCheckLift.lean:79:0: 'Hollow.HighCheck.new_mark' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowHighCheckLift.lean:81:0: 'Hollow.HighCheck.restart' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2782/2827] Replayed TetraStereo.HollowMarkedLift
+info: TetraStereo/HollowMarkedLift.lean:63:0: 'Hollow.Marked.lift' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2783/2827] Replayed TetraStereo.HollowPivot
+info: TetraStereo/HollowPivot.lean:115:0: 'Hollow.Marked.negative_row' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowPivot.lean:117:0: 'Hollow.Marked.pivot_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowPivot.lean:119:0: 'Hollow.Marked.pivot' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2784/2827] Replayed TetraStereo.HollowUniversal
+info: TetraStereo/HollowUniversal.lean:127:0: 'Hollow.Marked.universal' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowUniversal.lean:191:0: 'Hollow.Marked.universal_at' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2785/2827] Replayed TetraStereo.HollowMarkedInterior
+info: TetraStereo/HollowMarkedInterior.lean:63:0: 'Hollow.Marked.fibre_interior' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2786/2827] Replayed TetraStereo.HollowAppended
+info: TetraStereo/HollowAppended.lean:112:0: 'Hollow.Marked.appended_restart' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowAppended.lean:118:0: 'Hollow.Marked.appended_at' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowAppended.lean:119:0: 'Hollow.Marked.appended' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2787/2827] Replayed TetraStereo.HollowDenominator
+info: TetraStereo/HollowDenominator.lean:77:0: 'Hollow.Diameter.integral_edge_relation' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowDenominator.lean:79:0: 'Hollow.Diameter.integral_height' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowDenominator.lean:81:0: 'Hollow.Diameter.marked_height_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2788/2827] Replayed TetraStereo.HollowTightProjection
+info: TetraStereo/HollowTightProjection.lean:66:0: 'Hollow.Roof.contact_span' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2789/2827] Replayed TetraStereo.HollowContactSimplex
+info: TetraStereo/HollowContactSimplex.lean:116:0: 'Hollow.Diameter.marked_projected_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowContactSimplex.lean:120:0: 'Hollow.Diameter.contact_denominator' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowContactSimplex.lean:123:0: 'Hollow.Diameter.marked_contact_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowContactSimplex.lean:124:0: 'Hollow.Diameter.marked_contact_bound_below' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2790/2827] Replayed TetraStereo.HollowSectionGap
+info: TetraStereo/HollowSectionGap.lean:65:0: 'Hollow.Marked.fibre_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2791/2827] Replayed TetraStereo.HollowGapWidth
+info: TetraStereo/HollowGapWidth.lean:124:0: 'Hollow.Marked.narrow' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowGapWidth.lean:126:0: 'Hollow.Marked.single_interval' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowGapWidth.lean:128:0: 'Hollow.Marked.narrow_interval' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowGapWidth.lean:151:0: 'Hollow.Marked.strict_new_mark' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowGapWidth.lean:213:0: 'Hollow.Marked.singleton_image' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowGapWidth.lean:215:0: 'Hollow.Marked.singleton_primitive' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowGapWidth.lean:217:0: 'Hollow.Marked.singleton_volume' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowGapWidth.lean:219:0: 'Hollow.Marked.narrow_extension' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2792/2827] Replayed TetraStereo.HollowAverkovReduction
+info: TetraStereo/HollowAverkovReduction.lean:53:0: 'Hollow.strict_of_no_small_image' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowAverkovReduction.lean:54:0: 'Hollow.averkov_reduction' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2793/2827] Replayed TetraStereo.HollowMaximalMark
+info: TetraStereo/HollowMaximalMark.lean:56:0: 'Hollow.Marked.marked_reduction' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2794/2827] Replayed TetraStereo.HollowWideSection
+info: TetraStereo/HollowWideSection.lean:87:0: 'Hollow.Marked.forced_interval' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2796/2827] Replayed TetraStereo.HollowHalfLow
+info: TetraStereo/HollowHalfLow.lean:135:0: 'Hollow.Half.rank_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2797/2827] Replayed TetraStereo.HollowHalfTail
+info: TetraStereo/HollowHalfTail.lean:147:0: 'Hollow.Half.Tail.improve' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2798/2827] Replayed TetraStereo.HollowHalfConclusion
+info: TetraStereo/HollowHalfConclusion.lean:151:0: 'Hollow.Half.obstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowHalfConclusion.lean:168:0: 'Hollow.Half.small_image' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2799/2827] Replayed TetraStereo.HollowOneSection
+info: TetraStereo/HollowOneSection.lean:50:0: 'Hollow.Marked.one_narrow' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2800/2827] Replayed TetraStereo.HollowStrictMark
+info: TetraStereo/HollowStrictMark.lean:66:0: 'Hollow.HighCheck.strict_slice' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowStrictMark.lean:94:0: 'Hollow.Marked.eligible_of_interval' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2801/2827] Replayed TetraStereo.HollowRealAppend
+info: TetraStereo/HollowRealAppend.lean:110:0: 'Hollow.Marked.realAppend_base' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowRealAppend.lean:112:0: 'Hollow.Marked.realAppend_fibre' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowRealAppend.lean:114:0: 'Hollow.Marked.realAppend_grid' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowRealAppend.lean:116:0: 'Hollow.Marked.realMap_surjective' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowRealAppend.lean:118:0: 'Hollow.Marked.realAppend_compact' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowRealAppend.lean:120:0: 'Hollow.Marked.realAppend_convex' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowRealAppend.lean:122:0: 'Hollow.Marked.realAppend_full' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowRealAppend.lean:124:0: 'Hollow.Marked.realAppend_interior' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowRealAppend.lean:126:0: 'Hollow.Marked.realAppend_mark' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowRealAppend.lean:189:0: 'Hollow.Marked.join_integral' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowRealAppend.lean:191:0: 'Hollow.Marked.realAppend_join_grid' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowRealAppend.lean:193:0: 'Hollow.Marked.realAppend_strict' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2802/2827] Replayed TetraStereo.HollowSubgraph
+info: TetraStereo/HollowSubgraph.lean:123:0: 'Hollow.Marked.graphBody_volume' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowSubgraph.lean:124:0: 'Hollow.Marked.graphBody_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2803/2827] Replayed TetraStereo.HollowMarkedTransfer
+info: TetraStereo/HollowMarkedTransfer.lean:54:0: 'Hollow.Marked.transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowMarkedTransfer.lean:119:0: 'Hollow.Marked.advance' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2804/2827] Replayed TetraStereo.HollowSplitGrid
+info: TetraStereo/HollowSplitGrid.lean:100:0: 'Hollow.Marked.primitive_kernel' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowSplitGrid.lean:102:0: 'Hollow.Marked.cut_preserves' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowSplitGrid.lean:104:0: 'Hollow.Marked.cut_grid' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowSplitGrid.lean:106:0: 'Hollow.Marked.split_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowSplitGrid.lean:199:0: 'Hollow.Marked.peel' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowSplitGrid.lean:201:0: 'Hollow.Marked.split_grid' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowSplitGrid.lean:203:0: 'Hollow.Marked.split_projection' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowSplitGrid.lean:241:26: Try this:
+  [apply] abel_nf
+info: TetraStereo/HollowSplitGrid.lean:284:0: 'Hollow.Marked.split_origin' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2805/2827] Replayed TetraStereo.HollowChartExtensions
+info: TetraStereo/HollowChartExtensions.lean:42:0: 'Hollow.Marked.chart_extensions' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2806/2827] Replayed TetraStereo.HollowCenter
+info: TetraStereo/HollowCenter.lean:56:0: 'Hollow.Marked.Eligible.zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2807/2827] Replayed TetraStereo.HollowMove
+info: TetraStereo/HollowMove.lean:61:0: 'Hollow.Marked.move_back' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2808/2827] Replayed TetraStereo.HollowTwo
+info: TetraStereo/HollowTwo.lean:165:0: 'Hollow.Two.hollow_interval' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowTwo.lean:166:0: 'Hollow.Two.refined_interval' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowTwo.lean:167:0: 'Hollow.Two.Bounds.estimates' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowTwo.lean:168:0: 'Hollow.Two.Bounds.bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowTwo.lean:169:0: 'Hollow.Two.Bounds.rigid' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowTwo.lean:170:0: 'Hollow.Two.Bounds.strict' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowTwo.lean:234:0: 'Hollow.Two.one_level' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowTwo.lean:323:0: 'Hollow.Two.two_levels' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2809/2827] Replayed TetraStereo.HollowTerminal
+info: TetraStereo/HollowTerminal.lean:94:0: 'Hollow.Marked.terminal_at' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowTerminal.lean:95:0: 'Hollow.Marked.terminal' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowTerminal.lean:161:0: 'Hollow.Marked.terminal_saturation' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowTerminal.lean:226:0: 'Hollow.Marked.terminal_rigid' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowTerminal.lean:257:0: 'Hollow.Marked.terminal_base' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2810/2827] Replayed TetraStereo.HollowAverkovBound
+info: TetraStereo/HollowAverkovBound.lean:124:0: 'Hollow.averkov_maximum' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowAverkovBound.lean:129:0: 'Hollow.averkov_volume' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2811/2827] Replayed TetraStereo.HollowEquivalence
+info: TetraStereo/HollowEquivalence.lean:78:0: 'Hollow.Marked.standard_of_inclusion' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2812/2827] Replayed TetraStereo.HollowLiftExample
+info: TetraStereo/HollowLiftExample.lean:89:0: 'Hollow.Marked.lift_example' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2813/2827] Replayed TetraStereo.HollowBarycentric
+info: TetraStereo/HollowBarycentric.lean:165:0: 'Hollow.Bary.sharp' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2814/2827] Replayed TetraStereo.HollowBox
+info: TetraStereo/HollowBox.lean:222:0: 'Hollow.Box.rigidity' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2816/2827] Replayed TetraStereo.HollowWeightEquality
+info: TetraStereo/HollowWeightEquality.lean:114:0: 'Hollow.Marked.weight_interior' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowWeightEquality.lean:116:0: 'Hollow.Marked.weight_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowWeightEquality.lean:170:0: 'Hollow.Marked.weight_sorted' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowWeightEquality.lean:172:0: 'Hollow.Marked.weight_rigidity' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowWeightEquality.lean:265:0: 'Hollow.Marked.apex_coefficients' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowWeightEquality.lean:267:0: 'Hollow.Marked.apex_rigidity' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2817/2827] Replayed TetraStereo.HollowInverse
+info: TetraStereo/HollowInverse.lean:89:0: 'Hollow.Shear.lin_back' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2818/2827] Replayed TetraStereo.HollowBaseMap
+info: TetraStereo/HollowBaseMap.lean:143:0: 'Hollow.Marked.standardShift_grid' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowBaseMap.lean:145:0: 'Hollow.Marked.contact_grid' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowBaseMap.lean:147:0: 'Hollow.Marked.standardShift_apex' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowBaseMap.lean:149:0: 'Hollow.Marked.standardShift_axis' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowBaseMap.lean:151:0: 'Hollow.Marked.lattice_bijective' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowBaseMap.lean:153:0: 'Hollow.Marked.base_map' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2819/2827] Replayed TetraStereo.HollowContactEquality
+info: TetraStereo/HollowContactEquality.lean:189:0: 'Hollow.Marked.universal_integral' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowContactEquality.lean:194:0: 'Hollow.Marked.contact_equality' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowContactEquality.lean:195:0: 'Hollow.Marked.universal_simplex' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowContactEquality.lean:234:0: 'Hollow.Marked.terminal_simplex' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowContactEquality.lean:282:0: 'Hollow.Marked.universal_cap_integral' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2820/2827] Replayed TetraStereo.HollowPivotRigidity
+info: TetraStereo/HollowPivotRigidity.lean:89:0: 'Hollow.Marked.mark_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowPivotRigidity.lean:215:0: 'Hollow.Marked.simplex_rigid' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowPivotRigidity.lean:261:0: 'Hollow.Marked.terminal_pivot' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2821/2827] Replayed TetraStereo.HollowTerminalIntegral
+info: TetraStereo/HollowTerminalIntegral.lean:108:0: 'Hollow.Marked.terminal_integral' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowTerminalIntegral.lean:109:0: 'Hollow.Marked.terminal_height_cases' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowTerminalIntegral.lean:197:0: 'Hollow.Marked.terminal_not_flat' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowTerminalIntegral.lean:198:0: 'Hollow.Marked.split_rank_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowTerminalIntegral.lean:235:0: 'Hollow.Marked.terminal_triangle' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2822/2827] Replayed TetraStereo.HollowUnitExclusion
+info: TetraStereo/HollowUnitExclusion.lean:70:0: 'Hollow.Marked.unit_exclusion' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2823/2827] Replayed TetraStereo.HollowSimplexMean
+info: TetraStereo/HollowSimplexMean.lean:125:0: 'Hollow.Marked.simplex_mean' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2824/2827] Replayed TetraStereo.HollowPeakHeight
+info: TetraStereo/HollowPeakHeight.lean:85:0: 'Hollow.Marked.peak_height' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2825/2827] Replayed TetraStereo.HollowClassification
+info: TetraStereo/HollowClassification.lean:153:0: 'Hollow.Marked.classify' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2826/2827] Replayed TetraStereo.HollowAverkov
+info: TetraStereo/HollowAverkov.lean:35:0: 'Hollow.averkov_conjecture_eight' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowAverkov.lean:36:0: Hollow.averkov_conjecture_eight (k : ℕ) :
+  Hollow.Simplex.MaximalPoly 1 (Hollow.Simplex.exampleBody 1 k) ∧
+    ↑(k + 1).factorial * volume.real (Hollow.Simplex.exampleBody 1 k) = ↑(Hollow.f 1 k) ^ 2 ∧
+      ∀ (P : Set (Hollow.Diameter.Space (k + 1))),
+        Hollow.Simplex.MaximalPoly 1 P →
+          ↑(k + 1).factorial * volume.real P ≤ ↑(Hollow.f 1 k) ^ 2 ∧
+            (↑(k + 1).factorial * volume.real P = ↑(Hollow.f 1 k) ^ 2 →
+              ∃ A,
+                ⇑A '' Hollow.Diameter.Lattice (k + 1) = Hollow.Diameter.Lattice (k + 1) ∧
+                  ⇑A '' Hollow.Simplex.exampleBody 1 k = P)
+ℹ [2827/2827] Built TetraStereo.HollowFactor (2.5s)
+info: TetraStereo/HollowFactor.lean:43:0: 'Hollow.factor_image' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (2827 jobs).
+bounded Lean build: [115/140] TetraStereo/HollowLiteral.lean
+ℹ [2704/2827] Replayed TetraStereo.HollowFacet
+info: TetraStereo/HollowFacet.lean:215:0: 'Hollow.Facet.moment' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2705/2827] Replayed TetraStereo.HollowSimplex
+info: TetraStereo/HollowSimplex.lean:144:0: 'Hollow.Simplex.volume_region' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2706/2827] Replayed TetraStereo.HollowSlices
+info: TetraStereo/HollowSlices.lean:137:0: 'Hollow.Slicing.band_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2707/2827] Replayed TetraStereo.HollowBandSum
+info: TetraStereo/HollowBandSum.lean:147:0: 'Hollow.Slicing.product_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2709/2827] Replayed TetraStereo.HollowBrunn
+info: TetraStereo/HollowBrunn.lean:83:0: 'Hollow.Slicing.brunn_minkowski' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowBrunn.lean:84:0: 'Hollow.Slicing.weighted' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2710/2827] Replayed TetraStereo.HollowChord
+info: TetraStereo/HollowChord.lean:154:0: 'Hollow.Chord.level_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowChord.lean:156:0: 'Hollow.Chord.level_mix' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowChord.lean:158:0: 'Hollow.Chord.level_convex' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowChord.lean:160:0: 'Hollow.Chord.homothety' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowChord.lean:162:0: 'Hollow.Chord.integer_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowChord.lean:164:0: 'Hollow.Chord.common_shear' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowChord.lean:166:0: 'Hollow.Chord.asymmetric' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowChord.lean:168:0: 'Hollow.Chord.diameter' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2711/2827] Replayed TetraStereo.HollowChordLift
+info: TetraStereo/HollowChordLift.lean:130:0: 'Hollow.Chord.level_interior' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowChordLift.lean:132:0: 'Hollow.Chord.blocks' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowChordLift.lean:134:0: 'Hollow.Chord.interior_blocks' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowChordLift.lean:136:0: 'Hollow.Chord.hollow_level' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2712/2827] Replayed TetraStereo.HollowChordRadius
+info: TetraStereo/HollowChordRadius.lean:133:0: 'Hollow.Chord.periodic_grid' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowChordRadius.lean:135:0: 'Hollow.Chord.scales_nonempty' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowChordRadius.lean:137:0: 'Hollow.Chord.radius_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowChordRadius.lean:139:0: 'Hollow.Chord.hollow_translate' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowChordRadius.lean:141:0: 'Hollow.Chord.interior_cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowChordRadius.lean:143:0: 'Hollow.Chord.hollow_radius' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2713/2827] Replayed TetraStereo.HollowChordCover
+info: TetraStereo/HollowChordCover.lean:105:0: 'Hollow.Chord.multiple_lift' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowChordCover.lean:107:0: 'Hollow.Chord.radius_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowChordCover.lean:109:0: 'Hollow.Chord.hollow_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowChordCover.lean:111:0: 'Hollow.Chord.integer_periodic' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2714/2827] Replayed TetraStereo.HollowChordPlane
+info: TetraStereo/HollowChordPlane.lean:86:0: 'Hollow.Chord.clipped' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowChordPlane.lean:183:0: 'Hollow.Chord.compact_level' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowChordPlane.lean:185:0: 'Hollow.Chord.planar_profile' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowChordPlane.lean:211:0: 'Hollow.Chord.planar_measure_profile' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2715/2827] Replayed TetraStereo.HollowFubini
+info: TetraStereo/HollowFubini.lean:142:0: 'Hollow.Chord.compact_compressed' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowFubini.lean:144:0: 'Hollow.Chord.exists_longest' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowFubini.lean:146:0: 'Hollow.Chord.volume_compressed' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowFubini.lean:148:0: 'Hollow.Chord.volume_profile' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowFubini.lean:195:0: 'Hollow.Chord.short_area' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowFubini.lean:197:0: 'Hollow.Chord.planar_area' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2716/2827] Replayed TetraStereo.HollowFubiniCone
+info: TetraStereo/HollowFubiniCone.lean:87:0: 'Hollow.Chord.cylinder_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowFubiniCone.lean:89:0: 'Hollow.Chord.cone_profile' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowFubiniCone.lean:91:0: 'Hollow.Chord.cone_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2717/2827] Replayed TetraStereo.HollowBrunnChord
+info: TetraStereo/HollowBrunnChord.lean:115:0: 'Hollow.Chord.finite_integral' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2718/2827] Replayed TetraStereo.HollowIntegral
+info: TetraStereo/HollowIntegral.lean:100:0: 'Hollow.Integral.rank_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2719/2827] Replayed TetraStereo.HollowIntegralMoment
+info: TetraStereo/HollowIntegralMoment.lean:111:0: 'Hollow.Integral.fiber_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowIntegralMoment.lean:112:0: 'Hollow.Integral.small_image' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2720/2827] Replayed TetraStereo.HollowIntegralFour
+info: TetraStereo/HollowIntegralFour.lean:123:0: 'Hollow.Integral.hollow_four' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowIntegralFour.lean:124:0: 'Hollow.Integral.rank_four' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowIntegralFour.lean:125:0: 'Hollow.Integral.projection_four' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2721/2827] Replayed TetraStereo.HollowClipped
+info: TetraStereo/HollowClipped.lean:67:0: 'Hollow.Integral.Clipped.middle' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowClipped.lean:162:0: 'Hollow.Integral.Clipped.Slice.low' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowClipped.lean:203:0: 'Hollow.Integral.Clipped.four' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowClipped.lean:204:0: 'Hollow.Integral.Clipped.projected_four' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2722/2827] Replayed TetraStereo.HollowClippedFeedback
+info: TetraStereo/HollowClippedFeedback.lean:99:0: 'Hollow.Integral.Clipped.Window.impossible' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2723/2827] Replayed TetraStereo.HollowIntegralFeedback
+info: TetraStereo/HollowIntegralFeedback.lean:116:0: 'Hollow.Integral.Window.feedback' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2724/2827] Replayed TetraStereo.HollowRestart
+info: TetraStereo/HollowRestart.lean:172:0: 'Hollow.Laws.extremal' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowRestart.lean:173:0: 'Hollow.Laws.bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2725/2827] Replayed TetraStereo.HollowIntegralTail
+info: TetraStereo/HollowIntegralTail.lean:140:0: 'Hollow.Integral.Tail.j_five' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2726/2827] Replayed TetraStereo.HollowClippedDescent
+info: TetraStereo/HollowClippedDescent.lean:193:0: 'Hollow.Integral.Clipped.descent' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2727/2827] Replayed TetraStereo.HollowClippedLevels
+info: TetraStereo/HollowClippedLevels.lean:138:0: 'Hollow.Integral.Clipped.Levels.slice' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowClippedLevels.lean:139:0: 'Hollow.Integral.Clipped.Levels4.at_scale' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2728/2827] Replayed TetraStereo.HollowConcreteLevels
+info: TetraStereo/HollowConcreteLevels.lean:70:0: 'Hollow.Integral.Clipped.levels_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowConcreteLevels.lean:71:0: 'Hollow.Integral.Clipped.levels_four' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2730/2827] Replayed TetraStereo.HollowDiameterFinite
+info: TetraStereo/HollowDiameterFinite.lean:141:0: 'Hollow.Diameter.average' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2731/2827] Replayed TetraStereo.HollowDiameterGrid
+info: TetraStereo/HollowDiameterGrid.lean:87:0: 'Hollow.Diameter.finite_estimate' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2732/2827] Replayed TetraStereo.HollowDiameterCells
+info: TetraStereo/HollowDiameterCells.lean:116:0: 'Hollow.Diameter.mesh_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2733/2827] Replayed TetraStereo.HollowDiameter
+info: TetraStereo/HollowDiameter.lean:128:0: 'Hollow.Diameter.volume_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowDiameter.lean:129:0: 'Hollow.Diameter.torus' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2734/2827] Replayed TetraStereo.HollowDiameterPeak
+info: TetraStereo/HollowDiameterPeak.lean:107:0: 'Hollow.Diameter.peak' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowDiameterPeak.lean:144:0: 'Hollow.Diameter.reflection' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2735/2827] Replayed TetraStereo.HollowPlaneReflection
+info: TetraStereo/HollowPlaneReflection.lean:63:0: 'Hollow.Chord.plane_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2736/2827] Replayed TetraStereo.HollowDiameterAdapt
+info: TetraStereo/HollowDiameterAdapt.lean:142:0: 'Hollow.Diameter.adapt' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowDiameterAdapt.lean:222:0: 'Hollow.Diameter.Integral.mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowDiameterAdapt.lean:223:0: 'Hollow.Diameter.coordinate_peak' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2737/2827] Replayed TetraStereo.HollowDiameterSplit
+info: TetraStereo/HollowDiameterSplit.lean:145:0: 'Hollow.Diameter.split' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowDiameterSplit.lean:205:0: 'Hollow.Diameter.Split.pull' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowDiameterSplit.lean:206:0: 'Hollow.Diameter.Split.projection' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowDiameterSplit.lean:207:0: 'Hollow.Diameter.Split.radius' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2738/2827] Replayed TetraStereo.HollowProjections
+info: TetraStereo/HollowProjections.lean:111:0: 'Hollow.Diameter.planar' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2744/2827] Replayed TetraStereo.HollowRoof
+info: TetraStereo/HollowRoof.lean:86:0: 'Hollow.Roof.ceiling' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2746/2827] Replayed TetraStereo.HollowHeightsGeneric
+info: TetraStereo/HollowHeightsGeneric.lean:93:0: 'Hollow.Diameter.generic_heights_finset' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowHeightsGeneric.lean:94:0: 'Hollow.Diameter.relation_affine' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowHeightsGeneric.lean:95:0: 'Hollow.Diameter.generic_heights' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowHeightsGeneric.lean:96:0: 'Hollow.Diameter.generic_contacts' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2747/2827] Replayed TetraStereo.HollowContacts
+info: TetraStereo/HollowContacts.lean:95:0: 'Hollow.Roof.cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2750/2827] Replayed TetraStereo.HollowAttainment
+info: TetraStereo/HollowAttainment.lean:193:0: 'Hollow.Simplex.maximal' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowAttainment.lean:267:0: 'Hollow.Simplex.attainment' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2751/2827] Replayed TetraStereo.HollowIntegerSimplex
+info: TetraStereo/HollowIntegerSimplex.lean:77:0: 'Hollow.Diameter.edge_vertex' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowIntegerSimplex.lean:79:0: 'Hollow.Diameter.edge_hull' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowIntegerSimplex.lean:81:0: 'Hollow.Diameter.simplex_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowIntegerSimplex.lean:83:0: 'Hollow.Diameter.integer_simplex' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2753/2827] Replayed TetraStereo.HollowMassAddition
+info: TetraStereo/HollowMassAddition.lean:91:0: 'Hollow.Diameter.integer_independent_hull' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowMassAddition.lean:92:0: 'Hollow.Diameter.hull_mass_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowMassAddition.lean:93:0: 'Hollow.Diameter.mass_addition' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2754/2827] Replayed TetraStereo.HollowProjection
+info: TetraStereo/HollowProjection.lean:144:0: 'Hollow.Simplex.MaximalPoly.projection' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2755/2827] Replayed TetraStereo.HollowIntegerPlane
+info: TetraStereo/HollowIntegerPlane.lean:130:0: 'Hollow.Diameter.lattice_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowIntegerPlane.lean:131:0: 'Hollow.Diameter.Split.integer_gap_lt_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowIntegerPlane.lean:132:0: 'Hollow.Diameter.integer_plane_width' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowIntegerPlane.lean:133:0: 'Hollow.Diameter.integer_plane' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2756/2827] Replayed TetraStereo.HollowDiameterFlag
+info: TetraStereo/HollowDiameterFlag.lean:96:0: 'Hollow.Diameter.Split.shrink' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowDiameterFlag.lean:97:0: 'Hollow.Diameter.Split.base_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowDiameterFlag.lean:98:0: 'Hollow.Diameter.Split.volume_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowDiameterFlag.lean:99:0: 'Hollow.Diameter.Split.cone' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowDiameterFlag.lean:221:0: 'Hollow.Diameter.stage' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowDiameterFlag.lean:222:0: 'Hollow.Diameter.chain' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowDiameterFlag.lean:223:0: 'Hollow.Diameter.Chain.length' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowDiameterFlag.lean:274:0: 'Hollow.Diameter.Chain.projected' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowDiameterFlag.lean:275:0: 'Hollow.Diameter.Chain.drop' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowDiameterFlag.lean:276:0: 'Hollow.Diameter.Chain.shrink' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2757/2827] Replayed TetraStereo.HollowUnitChord
+info: TetraStereo/HollowUnitChord.lean:76:0: 'Hollow.Diameter.Split.unit_images' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2758/2827] Replayed TetraStereo.HollowDescentTests
+info: TetraStereo/HollowDescentTests.lean:143:0: 'Hollow.Integral.Descent.Three.toChord3' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowDescentTests.lean:145:0: 'Hollow.Integral.Descent.Three.by_length' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowDescentTests.lean:147:0: 'Hollow.Integral.Descent.Window.ceiling' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowDescentTests.lean:149:0: 'Hollow.Integral.Descent.Window.small' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowDescentTests.lean:151:0: 'Hollow.Integral.Descent.Window.bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowDescentTests.lean:153:0: 'Hollow.Integral.Descent.Window.testR' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowDescentTests.lean:155:0: 'Hollow.Integral.Descent.Window.testP' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowDescentTests.lean:157:0: 'Hollow.Integral.Descent.Window.first' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowDescentTests.lean:159:0: 'Hollow.Integral.Descent.Window.second' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowDescentTests.lean:161:0: 'Hollow.Integral.Descent.Window.third' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowDescentTests.lean:163:0: 'Hollow.Integral.Descent.Window.feedback' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2759/2827] Replayed TetraStereo.HollowDescent
+info: TetraStereo/HollowDescent.lean:168:0: 'Hollow.Integral.Descent.Projections.tail_chord' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowDescent.lean:170:0: 'Hollow.Integral.Descent.Projections.tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowDescent.lean:172:0: 'Hollow.Integral.Descent.Projections.size_five' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowDescent.lean:174:0: 'Hollow.Integral.Descent.Projections.size_six' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowDescent.lean:176:0: 'Hollow.Integral.Descent.Projections.six' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowDescent.lean:178:0: 'Hollow.Integral.Descent.Projections.five' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowDescent.lean:180:0: 'Hollow.Integral.Descent.Projections.hollow99' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowDescent.lean:182:0: 'Hollow.Integral.Descent.Projections.impossible' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2760/2827] Replayed TetraStereo.HollowDescentWide
+info: TetraStereo/HollowDescentWide.lean:155:0: 'Hollow.Integral.Descent.three_of_levels' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowDescentWide.lean:157:0: 'Hollow.Integral.Descent.Flag.jump' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowDescentWide.lean:159:0: 'Hollow.Integral.Descent.Flag.top' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowDescentWide.lean:161:0: 'Hollow.Integral.Descent.Flag.projected' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowDescentWide.lean:163:0: 'Hollow.Integral.Descent.Flag.large_flag' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowDescentWide.lean:165:0: 'Hollow.Integral.Descent.Flag.wide' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowDescentWide.lean:167:0: 'Hollow.Integral.Descent.Flag.strict' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2761/2827] Replayed TetraStereo.HollowDescentGeometry
+info: TetraStereo/HollowDescentGeometry.lean:151:0: 'Hollow.Integral.Descent.Available.unit' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowDescentGeometry.lean:153:0: 'Hollow.Integral.Descent.Available.shrink' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowDescentGeometry.lean:155:0: 'Hollow.Integral.Descent.Available.move' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowDescentGeometry.lean:157:0: 'Hollow.Integral.Descent.Available.project' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowDescentGeometry.lean:159:0: 'Hollow.Integral.Descent.Chart.bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowDescentGeometry.lean:161:0: 'Hollow.Integral.Descent.Chart.vertical_max' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowDescentGeometry.lean:163:0: 'Hollow.Integral.Descent.Chart.cylinder' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowDescentGeometry.lean:165:0: 'Hollow.Integral.Descent.Chart.length' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowDescentGeometry.lean:167:0: 'Hollow.Integral.Descent.Chart.contract' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowDescentGeometry.lean:221:0: 'Hollow.Integral.Descent.Charts.projections' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowDescentGeometry.lean:223:0: 'Hollow.Integral.Descent.Charts.obstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2762/2827] Replayed TetraStereo.HollowSmallRanks
+info: TetraStereo/HollowSmallRanks.lean:74:0: 'Hollow.Diameter.rank_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowSmallRanks.lean:75:0: 'Hollow.Diameter.rank_four' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2763/2827] Replayed TetraStereo.HollowDescentChain
+info: TetraStereo/HollowDescentChain.lean:154:0: 'Hollow.Integral.Descent.Image.self' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowDescentChain.lean:156:0: 'Hollow.Integral.Descent.Image.trans' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowDescentChain.lean:158:0: 'Hollow.Integral.Descent.Chart.image' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowDescentChain.lean:160:0: 'Hollow.Integral.Descent.Body.exists_length' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowDescentChain.lean:162:0: 'Hollow.Integral.Descent.Body.step' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowDescentChain.lean:164:0: 'Hollow.Integral.Descent.chain' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowDescentChain.lean:166:0: 'Hollow.Integral.Descent.Chain.charts' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2764/2827] Replayed TetraStereo.HollowDescentConclusion
+info: TetraStereo/HollowDescentConclusion.lean:62:0: 'Hollow.Integral.Descent.LargeImages.square' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowDescentConclusion.lean:64:0: 'Hollow.Integral.Descent.high_rank' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2765/2827] Replayed TetraStereo.HollowScale
+info: TetraStereo/HollowScale.lean:89:0: 'Hollow.Diameter.scaled_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowScale.lean:90:0: 'Hollow.Diameter.scaled_four' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2766/2827] Replayed TetraStereo.HollowLargeImages
+info: TetraStereo/HollowLargeImages.lean:60:0: 'Hollow.three_strict' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowLargeImages.lean:61:0: 'Hollow.four_strict' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowLargeImages.lean:62:0: 'Hollow.large_images_strict' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2767/2827] Replayed TetraStereo.HollowLatticeImages
+info: TetraStereo/HollowLatticeImages.lean:63:0: 'Hollow.NoSmallImage.width' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2768/2827] Replayed TetraStereo.HollowIntegralVolume
+info: TetraStereo/HollowIntegralVolume.lean:43:0: 'Hollow.normalized_integer' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2770/2827] Replayed TetraStereo.HollowFacetPyramid
+info: TetraStereo/HollowFacetPyramid.lean:138:0: 'Hollow.Facet.pyramid_moment' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2771/2827] Replayed TetraStereo.HollowFacetSupport
+info: TetraStereo/HollowFacetSupport.lean:102:0: 'Hollow.Facet.supported' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2772/2827] Replayed TetraStereo.HollowFacetCone
+info: TetraStereo/HollowFacetCone.lean:190:0: 'Hollow.Facet.from_cones' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2773/2827] Replayed TetraStereo.HollowFacetExact
+info: TetraStereo/HollowFacetExact.lean:105:0: 'Hollow.Facet.pyramid_chord' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowFacetExact.lean:106:0: 'Hollow.Facet.chord_of_nested' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2774/2827] Replayed TetraStereo.HollowBerwald
+info: TetraStereo/HollowBerwald.lean:176:0: 'Hollow.Facet.factorial_comparison' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowBerwald.lean:182:0: 'Hollow.Facet.berwald' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2775/2827] Replayed TetraStereo.HollowBrunnCaps
+info: TetraStereo/HollowBrunnCaps.lean:48:0: 'Hollow.Facet.concrete_moment' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2776/2827] Replayed TetraStereo.HollowMarkedSection
+info: TetraStereo/HollowMarkedSection.lean:172:0: 'Hollow.Marked.normal' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2777/2827] Replayed TetraStereo.HollowHighCheckBounds
+info: TetraStereo/HollowHighCheckBounds.lean:78:0: 'Hollow.HighCheck.exclude' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2778/2827] Replayed TetraStereo.HollowHighCheckPlanar
+info: TetraStereo/HollowHighCheckPlanar.lean:40:0: 'Hollow.HighCheck.rank_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowHighCheckPlanar.lean:42:0: 'Hollow.HighCheck.rank_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2779/2827] Replayed TetraStereo.HollowHighCheckSize
+info: TetraStereo/HollowHighCheckSize.lean:127:0: 'Hollow.HighCheck.growth' depends on axioms: [propext, Quot.sound]
+info: TetraStereo/HollowHighCheckSize.lean:129:0: 'Hollow.HighCheck.pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowHighCheckSize.lean:131:0: 'Hollow.HighCheck.triple' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowHighCheckSize.lean:133:0: 'Hollow.HighCheck.budget_succ' depends on axioms: [propext]
+info: TetraStereo/HollowHighCheckSize.lean:135:0: 'Hollow.HighCheck.long_size' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowHighCheckSize.lean:137:0: 'Hollow.HighCheck.diameter' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowHighCheckSize.lean:139:0: 'Hollow.HighCheck.fourth_size' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowHighCheckSize.lean:141:0: 'Hollow.HighCheck.later_size' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2780/2827] Replayed TetraStereo.HollowHighCheck
+info: TetraStereo/HollowHighCheck.lean:115:0: 'Hollow.HighCheck.tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowHighCheck.lean:117:0: 'Hollow.HighCheck.at_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowHighCheck.lean:119:0: 'Hollow.HighCheck.wide' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2781/2827] Replayed TetraStereo.HollowHighCheckLift
+info: TetraStereo/HollowHighCheckLift.lean:77:0: 'Hollow.HighCheck.coefficient' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowHighCheckLift.lean:79:0: 'Hollow.HighCheck.new_mark' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowHighCheckLift.lean:81:0: 'Hollow.HighCheck.restart' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2782/2827] Replayed TetraStereo.HollowMarkedLift
+info: TetraStereo/HollowMarkedLift.lean:63:0: 'Hollow.Marked.lift' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2783/2827] Replayed TetraStereo.HollowPivot
+info: TetraStereo/HollowPivot.lean:115:0: 'Hollow.Marked.negative_row' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowPivot.lean:117:0: 'Hollow.Marked.pivot_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowPivot.lean:119:0: 'Hollow.Marked.pivot' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2784/2827] Replayed TetraStereo.HollowUniversal
+info: TetraStereo/HollowUniversal.lean:127:0: 'Hollow.Marked.universal' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowUniversal.lean:191:0: 'Hollow.Marked.universal_at' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2785/2827] Replayed TetraStereo.HollowMarkedInterior
+info: TetraStereo/HollowMarkedInterior.lean:63:0: 'Hollow.Marked.fibre_interior' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2786/2827] Replayed TetraStereo.HollowAppended
+info: TetraStereo/HollowAppended.lean:112:0: 'Hollow.Marked.appended_restart' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowAppended.lean:118:0: 'Hollow.Marked.appended_at' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowAppended.lean:119:0: 'Hollow.Marked.appended' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2787/2827] Replayed TetraStereo.HollowDenominator
+info: TetraStereo/HollowDenominator.lean:77:0: 'Hollow.Diameter.integral_edge_relation' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowDenominator.lean:79:0: 'Hollow.Diameter.integral_height' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowDenominator.lean:81:0: 'Hollow.Diameter.marked_height_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2788/2827] Replayed TetraStereo.HollowTightProjection
+info: TetraStereo/HollowTightProjection.lean:66:0: 'Hollow.Roof.contact_span' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2789/2827] Replayed TetraStereo.HollowContactSimplex
+info: TetraStereo/HollowContactSimplex.lean:116:0: 'Hollow.Diameter.marked_projected_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowContactSimplex.lean:120:0: 'Hollow.Diameter.contact_denominator' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowContactSimplex.lean:123:0: 'Hollow.Diameter.marked_contact_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowContactSimplex.lean:124:0: 'Hollow.Diameter.marked_contact_bound_below' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2790/2827] Replayed TetraStereo.HollowSectionGap
+info: TetraStereo/HollowSectionGap.lean:65:0: 'Hollow.Marked.fibre_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2791/2827] Replayed TetraStereo.HollowGapWidth
+info: TetraStereo/HollowGapWidth.lean:124:0: 'Hollow.Marked.narrow' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowGapWidth.lean:126:0: 'Hollow.Marked.single_interval' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowGapWidth.lean:128:0: 'Hollow.Marked.narrow_interval' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowGapWidth.lean:151:0: 'Hollow.Marked.strict_new_mark' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowGapWidth.lean:213:0: 'Hollow.Marked.singleton_image' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowGapWidth.lean:215:0: 'Hollow.Marked.singleton_primitive' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowGapWidth.lean:217:0: 'Hollow.Marked.singleton_volume' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowGapWidth.lean:219:0: 'Hollow.Marked.narrow_extension' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2792/2827] Replayed TetraStereo.HollowAverkovReduction
+info: TetraStereo/HollowAverkovReduction.lean:53:0: 'Hollow.strict_of_no_small_image' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowAverkovReduction.lean:54:0: 'Hollow.averkov_reduction' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2793/2827] Replayed TetraStereo.HollowMaximalMark
+info: TetraStereo/HollowMaximalMark.lean:56:0: 'Hollow.Marked.marked_reduction' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2794/2827] Replayed TetraStereo.HollowWideSection
+info: TetraStereo/HollowWideSection.lean:87:0: 'Hollow.Marked.forced_interval' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2796/2827] Replayed TetraStereo.HollowHalfLow
+info: TetraStereo/HollowHalfLow.lean:135:0: 'Hollow.Half.rank_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2797/2827] Replayed TetraStereo.HollowHalfTail
+info: TetraStereo/HollowHalfTail.lean:147:0: 'Hollow.Half.Tail.improve' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2798/2827] Replayed TetraStereo.HollowHalfConclusion
+info: TetraStereo/HollowHalfConclusion.lean:151:0: 'Hollow.Half.obstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowHalfConclusion.lean:168:0: 'Hollow.Half.small_image' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2799/2827] Replayed TetraStereo.HollowOneSection
+info: TetraStereo/HollowOneSection.lean:50:0: 'Hollow.Marked.one_narrow' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2800/2827] Replayed TetraStereo.HollowStrictMark
+info: TetraStereo/HollowStrictMark.lean:66:0: 'Hollow.HighCheck.strict_slice' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowStrictMark.lean:94:0: 'Hollow.Marked.eligible_of_interval' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2801/2827] Replayed TetraStereo.HollowRealAppend
+info: TetraStereo/HollowRealAppend.lean:110:0: 'Hollow.Marked.realAppend_base' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowRealAppend.lean:112:0: 'Hollow.Marked.realAppend_fibre' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowRealAppend.lean:114:0: 'Hollow.Marked.realAppend_grid' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowRealAppend.lean:116:0: 'Hollow.Marked.realMap_surjective' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowRealAppend.lean:118:0: 'Hollow.Marked.realAppend_compact' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowRealAppend.lean:120:0: 'Hollow.Marked.realAppend_convex' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowRealAppend.lean:122:0: 'Hollow.Marked.realAppend_full' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowRealAppend.lean:124:0: 'Hollow.Marked.realAppend_interior' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowRealAppend.lean:126:0: 'Hollow.Marked.realAppend_mark' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowRealAppend.lean:189:0: 'Hollow.Marked.join_integral' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowRealAppend.lean:191:0: 'Hollow.Marked.realAppend_join_grid' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowRealAppend.lean:193:0: 'Hollow.Marked.realAppend_strict' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2802/2827] Replayed TetraStereo.HollowSubgraph
+info: TetraStereo/HollowSubgraph.lean:123:0: 'Hollow.Marked.graphBody_volume' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowSubgraph.lean:124:0: 'Hollow.Marked.graphBody_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2803/2827] Replayed TetraStereo.HollowMarkedTransfer
+info: TetraStereo/HollowMarkedTransfer.lean:54:0: 'Hollow.Marked.transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowMarkedTransfer.lean:119:0: 'Hollow.Marked.advance' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2804/2827] Replayed TetraStereo.HollowSplitGrid
+info: TetraStereo/HollowSplitGrid.lean:100:0: 'Hollow.Marked.primitive_kernel' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowSplitGrid.lean:102:0: 'Hollow.Marked.cut_preserves' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowSplitGrid.lean:104:0: 'Hollow.Marked.cut_grid' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowSplitGrid.lean:106:0: 'Hollow.Marked.split_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowSplitGrid.lean:199:0: 'Hollow.Marked.peel' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowSplitGrid.lean:201:0: 'Hollow.Marked.split_grid' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowSplitGrid.lean:203:0: 'Hollow.Marked.split_projection' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowSplitGrid.lean:241:26: Try this:
+  [apply] abel_nf
+info: TetraStereo/HollowSplitGrid.lean:284:0: 'Hollow.Marked.split_origin' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2805/2827] Replayed TetraStereo.HollowChartExtensions
+info: TetraStereo/HollowChartExtensions.lean:42:0: 'Hollow.Marked.chart_extensions' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2806/2827] Replayed TetraStereo.HollowCenter
+info: TetraStereo/HollowCenter.lean:56:0: 'Hollow.Marked.Eligible.zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2807/2827] Replayed TetraStereo.HollowMove
+info: TetraStereo/HollowMove.lean:61:0: 'Hollow.Marked.move_back' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2808/2827] Replayed TetraStereo.HollowTwo
+info: TetraStereo/HollowTwo.lean:165:0: 'Hollow.Two.hollow_interval' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowTwo.lean:166:0: 'Hollow.Two.refined_interval' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowTwo.lean:167:0: 'Hollow.Two.Bounds.estimates' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowTwo.lean:168:0: 'Hollow.Two.Bounds.bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowTwo.lean:169:0: 'Hollow.Two.Bounds.rigid' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowTwo.lean:170:0: 'Hollow.Two.Bounds.strict' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowTwo.lean:234:0: 'Hollow.Two.one_level' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowTwo.lean:323:0: 'Hollow.Two.two_levels' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2809/2827] Replayed TetraStereo.HollowTerminal
+info: TetraStereo/HollowTerminal.lean:94:0: 'Hollow.Marked.terminal_at' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowTerminal.lean:95:0: 'Hollow.Marked.terminal' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowTerminal.lean:161:0: 'Hollow.Marked.terminal_saturation' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowTerminal.lean:226:0: 'Hollow.Marked.terminal_rigid' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowTerminal.lean:257:0: 'Hollow.Marked.terminal_base' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2810/2827] Replayed TetraStereo.HollowAverkovBound
+info: TetraStereo/HollowAverkovBound.lean:124:0: 'Hollow.averkov_maximum' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowAverkovBound.lean:129:0: 'Hollow.averkov_volume' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2811/2827] Replayed TetraStereo.HollowEquivalence
+info: TetraStereo/HollowEquivalence.lean:78:0: 'Hollow.Marked.standard_of_inclusion' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2812/2827] Replayed TetraStereo.HollowLiftExample
+info: TetraStereo/HollowLiftExample.lean:89:0: 'Hollow.Marked.lift_example' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2813/2827] Replayed TetraStereo.HollowBarycentric
+info: TetraStereo/HollowBarycentric.lean:165:0: 'Hollow.Bary.sharp' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2814/2827] Replayed TetraStereo.HollowBox
+info: TetraStereo/HollowBox.lean:222:0: 'Hollow.Box.rigidity' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2816/2827] Replayed TetraStereo.HollowWeightEquality
+info: TetraStereo/HollowWeightEquality.lean:114:0: 'Hollow.Marked.weight_interior' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowWeightEquality.lean:116:0: 'Hollow.Marked.weight_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowWeightEquality.lean:170:0: 'Hollow.Marked.weight_sorted' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowWeightEquality.lean:172:0: 'Hollow.Marked.weight_rigidity' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowWeightEquality.lean:265:0: 'Hollow.Marked.apex_coefficients' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowWeightEquality.lean:267:0: 'Hollow.Marked.apex_rigidity' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2817/2827] Replayed TetraStereo.HollowInverse
+info: TetraStereo/HollowInverse.lean:89:0: 'Hollow.Shear.lin_back' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2818/2827] Replayed TetraStereo.HollowBaseMap
+info: TetraStereo/HollowBaseMap.lean:143:0: 'Hollow.Marked.standardShift_grid' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowBaseMap.lean:145:0: 'Hollow.Marked.contact_grid' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowBaseMap.lean:147:0: 'Hollow.Marked.standardShift_apex' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowBaseMap.lean:149:0: 'Hollow.Marked.standardShift_axis' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowBaseMap.lean:151:0: 'Hollow.Marked.lattice_bijective' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowBaseMap.lean:153:0: 'Hollow.Marked.base_map' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2819/2827] Replayed TetraStereo.HollowContactEquality
+info: TetraStereo/HollowContactEquality.lean:189:0: 'Hollow.Marked.universal_integral' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowContactEquality.lean:194:0: 'Hollow.Marked.contact_equality' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowContactEquality.lean:195:0: 'Hollow.Marked.universal_simplex' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowContactEquality.lean:234:0: 'Hollow.Marked.terminal_simplex' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowContactEquality.lean:282:0: 'Hollow.Marked.universal_cap_integral' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2820/2827] Replayed TetraStereo.HollowPivotRigidity
+info: TetraStereo/HollowPivotRigidity.lean:89:0: 'Hollow.Marked.mark_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowPivotRigidity.lean:215:0: 'Hollow.Marked.simplex_rigid' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowPivotRigidity.lean:261:0: 'Hollow.Marked.terminal_pivot' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2821/2827] Replayed TetraStereo.HollowTerminalIntegral
+info: TetraStereo/HollowTerminalIntegral.lean:108:0: 'Hollow.Marked.terminal_integral' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowTerminalIntegral.lean:109:0: 'Hollow.Marked.terminal_height_cases' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowTerminalIntegral.lean:197:0: 'Hollow.Marked.terminal_not_flat' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowTerminalIntegral.lean:198:0: 'Hollow.Marked.split_rank_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowTerminalIntegral.lean:235:0: 'Hollow.Marked.terminal_triangle' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2822/2827] Replayed TetraStereo.HollowUnitExclusion
+info: TetraStereo/HollowUnitExclusion.lean:70:0: 'Hollow.Marked.unit_exclusion' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2823/2827] Replayed TetraStereo.HollowSimplexMean
+info: TetraStereo/HollowSimplexMean.lean:125:0: 'Hollow.Marked.simplex_mean' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2824/2827] Replayed TetraStereo.HollowPeakHeight
+info: TetraStereo/HollowPeakHeight.lean:85:0: 'Hollow.Marked.peak_height' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2825/2827] Replayed TetraStereo.HollowClassification
+info: TetraStereo/HollowClassification.lean:153:0: 'Hollow.Marked.classify' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2826/2827] Replayed TetraStereo.HollowAverkov
+info: TetraStereo/HollowAverkov.lean:35:0: 'Hollow.averkov_conjecture_eight' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowAverkov.lean:36:0: Hollow.averkov_conjecture_eight (k : ℕ) :
+  Hollow.Simplex.MaximalPoly 1 (Hollow.Simplex.exampleBody 1 k) ∧
+    ↑(k + 1).factorial * volume.real (Hollow.Simplex.exampleBody 1 k) = ↑(Hollow.f 1 k) ^ 2 ∧
+      ∀ (P : Set (Hollow.Diameter.Space (k + 1))),
+        Hollow.Simplex.MaximalPoly 1 P →
+          ↑(k + 1).factorial * volume.real P ≤ ↑(Hollow.f 1 k) ^ 2 ∧
+            (↑(k + 1).factorial * volume.real P = ↑(Hollow.f 1 k) ^ 2 →
+              ∃ A,
+                ⇑A '' Hollow.Diameter.Lattice (k + 1) = Hollow.Diameter.Lattice (k + 1) ∧
+                  ⇑A '' Hollow.Simplex.exampleBody 1 k = P)
+ℹ [2827/2827] Built TetraStereo.HollowLiteral (4.0s)
+info: TetraStereo/HollowLiteral.lean:129:0: 'AverkovLiteral.conjecture_eight' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowLiteral.lean:130:0: AverkovLiteral.conjecture_eight (k : ℕ) :
+  AverkovLiteral.maximalPoly (AverkovLiteral.simplex k) ∧
+    volume.real (AverkovLiteral.simplex k) = (↑(AverkovLiteral.sylvester k) - 1) ^ 2 / ↑(k + 1).factorial ∧
+      ∀ (P : Set (Fin (k + 1) → ℝ)),
+        AverkovLiteral.maximalPoly P →
+          volume.real P ≤ volume.real (AverkovLiteral.simplex k) ∧
+            (volume.real P = volume.real (AverkovLiteral.simplex k) →
+              ∃ A, ⇑A '' AverkovLiteral.grid (k + 1) = AverkovLiteral.grid (k + 1) ∧ ⇑A '' AverkovLiteral.simplex k = P)
+Build completed successfully (2827 jobs).
+bounded Lean build: [116/140] TetraStereo/HollowSharpProjection.lean
+ℹ [2704/2828] Replayed TetraStereo.HollowFacet
+info: TetraStereo/HollowFacet.lean:215:0: 'Hollow.Facet.moment' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2705/2828] Replayed TetraStereo.HollowSimplex
+info: TetraStereo/HollowSimplex.lean:144:0: 'Hollow.Simplex.volume_region' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2706/2828] Replayed TetraStereo.HollowSlices
+info: TetraStereo/HollowSlices.lean:137:0: 'Hollow.Slicing.band_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2707/2828] Replayed TetraStereo.HollowBandSum
+info: TetraStereo/HollowBandSum.lean:147:0: 'Hollow.Slicing.product_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2709/2828] Replayed TetraStereo.HollowBrunn
+info: TetraStereo/HollowBrunn.lean:83:0: 'Hollow.Slicing.brunn_minkowski' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowBrunn.lean:84:0: 'Hollow.Slicing.weighted' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2710/2828] Replayed TetraStereo.HollowChord
+info: TetraStereo/HollowChord.lean:154:0: 'Hollow.Chord.level_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowChord.lean:156:0: 'Hollow.Chord.level_mix' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowChord.lean:158:0: 'Hollow.Chord.level_convex' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowChord.lean:160:0: 'Hollow.Chord.homothety' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowChord.lean:162:0: 'Hollow.Chord.integer_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowChord.lean:164:0: 'Hollow.Chord.common_shear' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowChord.lean:166:0: 'Hollow.Chord.asymmetric' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowChord.lean:168:0: 'Hollow.Chord.diameter' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2711/2828] Replayed TetraStereo.HollowChordLift
+info: TetraStereo/HollowChordLift.lean:130:0: 'Hollow.Chord.level_interior' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowChordLift.lean:132:0: 'Hollow.Chord.blocks' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowChordLift.lean:134:0: 'Hollow.Chord.interior_blocks' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowChordLift.lean:136:0: 'Hollow.Chord.hollow_level' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2712/2828] Replayed TetraStereo.HollowChordRadius
+info: TetraStereo/HollowChordRadius.lean:133:0: 'Hollow.Chord.periodic_grid' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowChordRadius.lean:135:0: 'Hollow.Chord.scales_nonempty' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowChordRadius.lean:137:0: 'Hollow.Chord.radius_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowChordRadius.lean:139:0: 'Hollow.Chord.hollow_translate' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowChordRadius.lean:141:0: 'Hollow.Chord.interior_cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowChordRadius.lean:143:0: 'Hollow.Chord.hollow_radius' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2713/2828] Replayed TetraStereo.HollowChordCover
+info: TetraStereo/HollowChordCover.lean:105:0: 'Hollow.Chord.multiple_lift' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowChordCover.lean:107:0: 'Hollow.Chord.radius_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowChordCover.lean:109:0: 'Hollow.Chord.hollow_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowChordCover.lean:111:0: 'Hollow.Chord.integer_periodic' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2714/2828] Replayed TetraStereo.HollowChordPlane
+info: TetraStereo/HollowChordPlane.lean:86:0: 'Hollow.Chord.clipped' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowChordPlane.lean:183:0: 'Hollow.Chord.compact_level' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowChordPlane.lean:185:0: 'Hollow.Chord.planar_profile' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowChordPlane.lean:211:0: 'Hollow.Chord.planar_measure_profile' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2715/2828] Replayed TetraStereo.HollowFubini
+info: TetraStereo/HollowFubini.lean:142:0: 'Hollow.Chord.compact_compressed' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowFubini.lean:144:0: 'Hollow.Chord.exists_longest' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowFubini.lean:146:0: 'Hollow.Chord.volume_compressed' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowFubini.lean:148:0: 'Hollow.Chord.volume_profile' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowFubini.lean:195:0: 'Hollow.Chord.short_area' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowFubini.lean:197:0: 'Hollow.Chord.planar_area' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2716/2828] Replayed TetraStereo.HollowFubiniCone
+info: TetraStereo/HollowFubiniCone.lean:87:0: 'Hollow.Chord.cylinder_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowFubiniCone.lean:89:0: 'Hollow.Chord.cone_profile' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowFubiniCone.lean:91:0: 'Hollow.Chord.cone_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2717/2828] Replayed TetraStereo.HollowBrunnChord
+info: TetraStereo/HollowBrunnChord.lean:115:0: 'Hollow.Chord.finite_integral' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2718/2828] Replayed TetraStereo.HollowIntegral
+info: TetraStereo/HollowIntegral.lean:100:0: 'Hollow.Integral.rank_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2719/2828] Replayed TetraStereo.HollowIntegralMoment
+info: TetraStereo/HollowIntegralMoment.lean:111:0: 'Hollow.Integral.fiber_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowIntegralMoment.lean:112:0: 'Hollow.Integral.small_image' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2720/2828] Replayed TetraStereo.HollowIntegralFour
+info: TetraStereo/HollowIntegralFour.lean:123:0: 'Hollow.Integral.hollow_four' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowIntegralFour.lean:124:0: 'Hollow.Integral.rank_four' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowIntegralFour.lean:125:0: 'Hollow.Integral.projection_four' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2721/2828] Replayed TetraStereo.HollowClipped
+info: TetraStereo/HollowClipped.lean:67:0: 'Hollow.Integral.Clipped.middle' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowClipped.lean:162:0: 'Hollow.Integral.Clipped.Slice.low' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowClipped.lean:203:0: 'Hollow.Integral.Clipped.four' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowClipped.lean:204:0: 'Hollow.Integral.Clipped.projected_four' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2722/2828] Replayed TetraStereo.HollowClippedFeedback
+info: TetraStereo/HollowClippedFeedback.lean:99:0: 'Hollow.Integral.Clipped.Window.impossible' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2723/2828] Replayed TetraStereo.HollowIntegralFeedback
+info: TetraStereo/HollowIntegralFeedback.lean:116:0: 'Hollow.Integral.Window.feedback' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2724/2828] Replayed TetraStereo.HollowRestart
+info: TetraStereo/HollowRestart.lean:172:0: 'Hollow.Laws.extremal' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowRestart.lean:173:0: 'Hollow.Laws.bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2725/2828] Replayed TetraStereo.HollowIntegralTail
+info: TetraStereo/HollowIntegralTail.lean:140:0: 'Hollow.Integral.Tail.j_five' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2726/2828] Replayed TetraStereo.HollowClippedDescent
+info: TetraStereo/HollowClippedDescent.lean:193:0: 'Hollow.Integral.Clipped.descent' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2727/2828] Replayed TetraStereo.HollowClippedLevels
+info: TetraStereo/HollowClippedLevels.lean:138:0: 'Hollow.Integral.Clipped.Levels.slice' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowClippedLevels.lean:139:0: 'Hollow.Integral.Clipped.Levels4.at_scale' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2728/2828] Replayed TetraStereo.HollowConcreteLevels
+info: TetraStereo/HollowConcreteLevels.lean:70:0: 'Hollow.Integral.Clipped.levels_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowConcreteLevels.lean:71:0: 'Hollow.Integral.Clipped.levels_four' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2730/2828] Replayed TetraStereo.HollowDiameterFinite
+info: TetraStereo/HollowDiameterFinite.lean:141:0: 'Hollow.Diameter.average' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2731/2828] Replayed TetraStereo.HollowDiameterGrid
+info: TetraStereo/HollowDiameterGrid.lean:87:0: 'Hollow.Diameter.finite_estimate' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2732/2828] Replayed TetraStereo.HollowDiameterCells
+info: TetraStereo/HollowDiameterCells.lean:116:0: 'Hollow.Diameter.mesh_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2733/2828] Replayed TetraStereo.HollowDiameter
+info: TetraStereo/HollowDiameter.lean:128:0: 'Hollow.Diameter.volume_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowDiameter.lean:129:0: 'Hollow.Diameter.torus' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2734/2828] Replayed TetraStereo.HollowDiameterPeak
+info: TetraStereo/HollowDiameterPeak.lean:107:0: 'Hollow.Diameter.peak' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowDiameterPeak.lean:144:0: 'Hollow.Diameter.reflection' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2735/2828] Replayed TetraStereo.HollowPlaneReflection
+info: TetraStereo/HollowPlaneReflection.lean:63:0: 'Hollow.Chord.plane_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2736/2828] Replayed TetraStereo.HollowDiameterAdapt
+info: TetraStereo/HollowDiameterAdapt.lean:142:0: 'Hollow.Diameter.adapt' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowDiameterAdapt.lean:222:0: 'Hollow.Diameter.Integral.mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowDiameterAdapt.lean:223:0: 'Hollow.Diameter.coordinate_peak' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2737/2828] Replayed TetraStereo.HollowDiameterSplit
+info: TetraStereo/HollowDiameterSplit.lean:145:0: 'Hollow.Diameter.split' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowDiameterSplit.lean:205:0: 'Hollow.Diameter.Split.pull' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowDiameterSplit.lean:206:0: 'Hollow.Diameter.Split.projection' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowDiameterSplit.lean:207:0: 'Hollow.Diameter.Split.radius' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2738/2828] Replayed TetraStereo.HollowProjections
+info: TetraStereo/HollowProjections.lean:111:0: 'Hollow.Diameter.planar' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2744/2828] Replayed TetraStereo.HollowRoof
+info: TetraStereo/HollowRoof.lean:86:0: 'Hollow.Roof.ceiling' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2746/2828] Replayed TetraStereo.HollowHeightsGeneric
+info: TetraStereo/HollowHeightsGeneric.lean:93:0: 'Hollow.Diameter.generic_heights_finset' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowHeightsGeneric.lean:94:0: 'Hollow.Diameter.relation_affine' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowHeightsGeneric.lean:95:0: 'Hollow.Diameter.generic_heights' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowHeightsGeneric.lean:96:0: 'Hollow.Diameter.generic_contacts' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2747/2828] Replayed TetraStereo.HollowContacts
+info: TetraStereo/HollowContacts.lean:95:0: 'Hollow.Roof.cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2750/2828] Replayed TetraStereo.HollowAttainment
+info: TetraStereo/HollowAttainment.lean:193:0: 'Hollow.Simplex.maximal' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowAttainment.lean:267:0: 'Hollow.Simplex.attainment' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2751/2828] Replayed TetraStereo.HollowIntegerSimplex
+info: TetraStereo/HollowIntegerSimplex.lean:77:0: 'Hollow.Diameter.edge_vertex' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowIntegerSimplex.lean:79:0: 'Hollow.Diameter.edge_hull' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowIntegerSimplex.lean:81:0: 'Hollow.Diameter.simplex_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowIntegerSimplex.lean:83:0: 'Hollow.Diameter.integer_simplex' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2753/2828] Replayed TetraStereo.HollowMassAddition
+info: TetraStereo/HollowMassAddition.lean:91:0: 'Hollow.Diameter.integer_independent_hull' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowMassAddition.lean:92:0: 'Hollow.Diameter.hull_mass_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowMassAddition.lean:93:0: 'Hollow.Diameter.mass_addition' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2754/2828] Replayed TetraStereo.HollowProjection
+info: TetraStereo/HollowProjection.lean:144:0: 'Hollow.Simplex.MaximalPoly.projection' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2755/2828] Replayed TetraStereo.HollowIntegerPlane
+info: TetraStereo/HollowIntegerPlane.lean:130:0: 'Hollow.Diameter.lattice_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowIntegerPlane.lean:131:0: 'Hollow.Diameter.Split.integer_gap_lt_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowIntegerPlane.lean:132:0: 'Hollow.Diameter.integer_plane_width' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowIntegerPlane.lean:133:0: 'Hollow.Diameter.integer_plane' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2756/2828] Replayed TetraStereo.HollowDiameterFlag
+info: TetraStereo/HollowDiameterFlag.lean:96:0: 'Hollow.Diameter.Split.shrink' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowDiameterFlag.lean:97:0: 'Hollow.Diameter.Split.base_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowDiameterFlag.lean:98:0: 'Hollow.Diameter.Split.volume_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowDiameterFlag.lean:99:0: 'Hollow.Diameter.Split.cone' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowDiameterFlag.lean:221:0: 'Hollow.Diameter.stage' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowDiameterFlag.lean:222:0: 'Hollow.Diameter.chain' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowDiameterFlag.lean:223:0: 'Hollow.Diameter.Chain.length' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowDiameterFlag.lean:274:0: 'Hollow.Diameter.Chain.projected' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowDiameterFlag.lean:275:0: 'Hollow.Diameter.Chain.drop' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowDiameterFlag.lean:276:0: 'Hollow.Diameter.Chain.shrink' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2757/2828] Replayed TetraStereo.HollowUnitChord
+info: TetraStereo/HollowUnitChord.lean:76:0: 'Hollow.Diameter.Split.unit_images' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2758/2828] Replayed TetraStereo.HollowDescentTests
+info: TetraStereo/HollowDescentTests.lean:143:0: 'Hollow.Integral.Descent.Three.toChord3' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowDescentTests.lean:145:0: 'Hollow.Integral.Descent.Three.by_length' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowDescentTests.lean:147:0: 'Hollow.Integral.Descent.Window.ceiling' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowDescentTests.lean:149:0: 'Hollow.Integral.Descent.Window.small' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowDescentTests.lean:151:0: 'Hollow.Integral.Descent.Window.bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowDescentTests.lean:153:0: 'Hollow.Integral.Descent.Window.testR' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowDescentTests.lean:155:0: 'Hollow.Integral.Descent.Window.testP' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowDescentTests.lean:157:0: 'Hollow.Integral.Descent.Window.first' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowDescentTests.lean:159:0: 'Hollow.Integral.Descent.Window.second' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowDescentTests.lean:161:0: 'Hollow.Integral.Descent.Window.third' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowDescentTests.lean:163:0: 'Hollow.Integral.Descent.Window.feedback' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2759/2828] Replayed TetraStereo.HollowDescent
+info: TetraStereo/HollowDescent.lean:168:0: 'Hollow.Integral.Descent.Projections.tail_chord' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowDescent.lean:170:0: 'Hollow.Integral.Descent.Projections.tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowDescent.lean:172:0: 'Hollow.Integral.Descent.Projections.size_five' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowDescent.lean:174:0: 'Hollow.Integral.Descent.Projections.size_six' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowDescent.lean:176:0: 'Hollow.Integral.Descent.Projections.six' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowDescent.lean:178:0: 'Hollow.Integral.Descent.Projections.five' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowDescent.lean:180:0: 'Hollow.Integral.Descent.Projections.hollow99' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowDescent.lean:182:0: 'Hollow.Integral.Descent.Projections.impossible' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2760/2828] Replayed TetraStereo.HollowDescentWide
+info: TetraStereo/HollowDescentWide.lean:155:0: 'Hollow.Integral.Descent.three_of_levels' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowDescentWide.lean:157:0: 'Hollow.Integral.Descent.Flag.jump' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowDescentWide.lean:159:0: 'Hollow.Integral.Descent.Flag.top' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowDescentWide.lean:161:0: 'Hollow.Integral.Descent.Flag.projected' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowDescentWide.lean:163:0: 'Hollow.Integral.Descent.Flag.large_flag' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowDescentWide.lean:165:0: 'Hollow.Integral.Descent.Flag.wide' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowDescentWide.lean:167:0: 'Hollow.Integral.Descent.Flag.strict' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2761/2828] Replayed TetraStereo.HollowDescentGeometry
+info: TetraStereo/HollowDescentGeometry.lean:151:0: 'Hollow.Integral.Descent.Available.unit' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowDescentGeometry.lean:153:0: 'Hollow.Integral.Descent.Available.shrink' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowDescentGeometry.lean:155:0: 'Hollow.Integral.Descent.Available.move' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowDescentGeometry.lean:157:0: 'Hollow.Integral.Descent.Available.project' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowDescentGeometry.lean:159:0: 'Hollow.Integral.Descent.Chart.bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowDescentGeometry.lean:161:0: 'Hollow.Integral.Descent.Chart.vertical_max' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowDescentGeometry.lean:163:0: 'Hollow.Integral.Descent.Chart.cylinder' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowDescentGeometry.lean:165:0: 'Hollow.Integral.Descent.Chart.length' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowDescentGeometry.lean:167:0: 'Hollow.Integral.Descent.Chart.contract' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowDescentGeometry.lean:221:0: 'Hollow.Integral.Descent.Charts.projections' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowDescentGeometry.lean:223:0: 'Hollow.Integral.Descent.Charts.obstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2762/2828] Replayed TetraStereo.HollowSmallRanks
+info: TetraStereo/HollowSmallRanks.lean:74:0: 'Hollow.Diameter.rank_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowSmallRanks.lean:75:0: 'Hollow.Diameter.rank_four' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2763/2828] Replayed TetraStereo.HollowDescentChain
+info: TetraStereo/HollowDescentChain.lean:154:0: 'Hollow.Integral.Descent.Image.self' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowDescentChain.lean:156:0: 'Hollow.Integral.Descent.Image.trans' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowDescentChain.lean:158:0: 'Hollow.Integral.Descent.Chart.image' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowDescentChain.lean:160:0: 'Hollow.Integral.Descent.Body.exists_length' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowDescentChain.lean:162:0: 'Hollow.Integral.Descent.Body.step' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowDescentChain.lean:164:0: 'Hollow.Integral.Descent.chain' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowDescentChain.lean:166:0: 'Hollow.Integral.Descent.Chain.charts' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2764/2828] Replayed TetraStereo.HollowDescentConclusion
+info: TetraStereo/HollowDescentConclusion.lean:62:0: 'Hollow.Integral.Descent.LargeImages.square' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowDescentConclusion.lean:64:0: 'Hollow.Integral.Descent.high_rank' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2765/2828] Replayed TetraStereo.HollowScale
+info: TetraStereo/HollowScale.lean:89:0: 'Hollow.Diameter.scaled_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowScale.lean:90:0: 'Hollow.Diameter.scaled_four' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2766/2828] Replayed TetraStereo.HollowLargeImages
+info: TetraStereo/HollowLargeImages.lean:60:0: 'Hollow.three_strict' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowLargeImages.lean:61:0: 'Hollow.four_strict' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowLargeImages.lean:62:0: 'Hollow.large_images_strict' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2767/2828] Replayed TetraStereo.HollowLatticeImages
+info: TetraStereo/HollowLatticeImages.lean:63:0: 'Hollow.NoSmallImage.width' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2768/2828] Replayed TetraStereo.HollowIntegralVolume
+info: TetraStereo/HollowIntegralVolume.lean:43:0: 'Hollow.normalized_integer' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2770/2828] Replayed TetraStereo.HollowFacetPyramid
+info: TetraStereo/HollowFacetPyramid.lean:138:0: 'Hollow.Facet.pyramid_moment' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2771/2828] Replayed TetraStereo.HollowFacetSupport
+info: TetraStereo/HollowFacetSupport.lean:102:0: 'Hollow.Facet.supported' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2772/2828] Replayed TetraStereo.HollowFacetCone
+info: TetraStereo/HollowFacetCone.lean:190:0: 'Hollow.Facet.from_cones' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2773/2828] Replayed TetraStereo.HollowFacetExact
+info: TetraStereo/HollowFacetExact.lean:105:0: 'Hollow.Facet.pyramid_chord' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowFacetExact.lean:106:0: 'Hollow.Facet.chord_of_nested' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2774/2828] Replayed TetraStereo.HollowBerwald
+info: TetraStereo/HollowBerwald.lean:176:0: 'Hollow.Facet.factorial_comparison' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowBerwald.lean:182:0: 'Hollow.Facet.berwald' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2775/2828] Replayed TetraStereo.HollowBrunnCaps
+info: TetraStereo/HollowBrunnCaps.lean:48:0: 'Hollow.Facet.concrete_moment' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2776/2828] Replayed TetraStereo.HollowMarkedSection
+info: TetraStereo/HollowMarkedSection.lean:172:0: 'Hollow.Marked.normal' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2777/2828] Replayed TetraStereo.HollowHighCheckBounds
+info: TetraStereo/HollowHighCheckBounds.lean:78:0: 'Hollow.HighCheck.exclude' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2778/2828] Replayed TetraStereo.HollowHighCheckPlanar
+info: TetraStereo/HollowHighCheckPlanar.lean:40:0: 'Hollow.HighCheck.rank_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowHighCheckPlanar.lean:42:0: 'Hollow.HighCheck.rank_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2779/2828] Replayed TetraStereo.HollowHighCheckSize
+info: TetraStereo/HollowHighCheckSize.lean:127:0: 'Hollow.HighCheck.growth' depends on axioms: [propext, Quot.sound]
+info: TetraStereo/HollowHighCheckSize.lean:129:0: 'Hollow.HighCheck.pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowHighCheckSize.lean:131:0: 'Hollow.HighCheck.triple' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowHighCheckSize.lean:133:0: 'Hollow.HighCheck.budget_succ' depends on axioms: [propext]
+info: TetraStereo/HollowHighCheckSize.lean:135:0: 'Hollow.HighCheck.long_size' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowHighCheckSize.lean:137:0: 'Hollow.HighCheck.diameter' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowHighCheckSize.lean:139:0: 'Hollow.HighCheck.fourth_size' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowHighCheckSize.lean:141:0: 'Hollow.HighCheck.later_size' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2780/2828] Replayed TetraStereo.HollowHighCheck
+info: TetraStereo/HollowHighCheck.lean:115:0: 'Hollow.HighCheck.tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowHighCheck.lean:117:0: 'Hollow.HighCheck.at_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowHighCheck.lean:119:0: 'Hollow.HighCheck.wide' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2781/2828] Replayed TetraStereo.HollowHighCheckLift
+info: TetraStereo/HollowHighCheckLift.lean:77:0: 'Hollow.HighCheck.coefficient' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowHighCheckLift.lean:79:0: 'Hollow.HighCheck.new_mark' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowHighCheckLift.lean:81:0: 'Hollow.HighCheck.restart' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2782/2828] Replayed TetraStereo.HollowMarkedLift
+info: TetraStereo/HollowMarkedLift.lean:63:0: 'Hollow.Marked.lift' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2783/2828] Replayed TetraStereo.HollowPivot
+info: TetraStereo/HollowPivot.lean:115:0: 'Hollow.Marked.negative_row' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowPivot.lean:117:0: 'Hollow.Marked.pivot_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowPivot.lean:119:0: 'Hollow.Marked.pivot' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2784/2828] Replayed TetraStereo.HollowUniversal
+info: TetraStereo/HollowUniversal.lean:127:0: 'Hollow.Marked.universal' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowUniversal.lean:191:0: 'Hollow.Marked.universal_at' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2785/2828] Replayed TetraStereo.HollowMarkedInterior
+info: TetraStereo/HollowMarkedInterior.lean:63:0: 'Hollow.Marked.fibre_interior' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2786/2828] Replayed TetraStereo.HollowAppended
+info: TetraStereo/HollowAppended.lean:112:0: 'Hollow.Marked.appended_restart' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowAppended.lean:118:0: 'Hollow.Marked.appended_at' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowAppended.lean:119:0: 'Hollow.Marked.appended' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2787/2828] Replayed TetraStereo.HollowDenominator
+info: TetraStereo/HollowDenominator.lean:77:0: 'Hollow.Diameter.integral_edge_relation' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowDenominator.lean:79:0: 'Hollow.Diameter.integral_height' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowDenominator.lean:81:0: 'Hollow.Diameter.marked_height_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2788/2828] Replayed TetraStereo.HollowTightProjection
+info: TetraStereo/HollowTightProjection.lean:66:0: 'Hollow.Roof.contact_span' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2789/2828] Replayed TetraStereo.HollowContactSimplex
+info: TetraStereo/HollowContactSimplex.lean:116:0: 'Hollow.Diameter.marked_projected_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowContactSimplex.lean:120:0: 'Hollow.Diameter.contact_denominator' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowContactSimplex.lean:123:0: 'Hollow.Diameter.marked_contact_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowContactSimplex.lean:124:0: 'Hollow.Diameter.marked_contact_bound_below' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2790/2828] Replayed TetraStereo.HollowSectionGap
+info: TetraStereo/HollowSectionGap.lean:65:0: 'Hollow.Marked.fibre_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2791/2828] Replayed TetraStereo.HollowGapWidth
+info: TetraStereo/HollowGapWidth.lean:124:0: 'Hollow.Marked.narrow' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowGapWidth.lean:126:0: 'Hollow.Marked.single_interval' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowGapWidth.lean:128:0: 'Hollow.Marked.narrow_interval' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowGapWidth.lean:151:0: 'Hollow.Marked.strict_new_mark' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowGapWidth.lean:213:0: 'Hollow.Marked.singleton_image' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowGapWidth.lean:215:0: 'Hollow.Marked.singleton_primitive' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowGapWidth.lean:217:0: 'Hollow.Marked.singleton_volume' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowGapWidth.lean:219:0: 'Hollow.Marked.narrow_extension' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2792/2828] Replayed TetraStereo.HollowAverkovReduction
+info: TetraStereo/HollowAverkovReduction.lean:53:0: 'Hollow.strict_of_no_small_image' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowAverkovReduction.lean:54:0: 'Hollow.averkov_reduction' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2793/2828] Replayed TetraStereo.HollowMaximalMark
+info: TetraStereo/HollowMaximalMark.lean:56:0: 'Hollow.Marked.marked_reduction' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2794/2828] Replayed TetraStereo.HollowWideSection
+info: TetraStereo/HollowWideSection.lean:87:0: 'Hollow.Marked.forced_interval' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2796/2828] Replayed TetraStereo.HollowHalfLow
+info: TetraStereo/HollowHalfLow.lean:135:0: 'Hollow.Half.rank_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2797/2828] Replayed TetraStereo.HollowHalfTail
+info: TetraStereo/HollowHalfTail.lean:147:0: 'Hollow.Half.Tail.improve' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2798/2828] Replayed TetraStereo.HollowHalfConclusion
+info: TetraStereo/HollowHalfConclusion.lean:151:0: 'Hollow.Half.obstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowHalfConclusion.lean:168:0: 'Hollow.Half.small_image' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2799/2828] Replayed TetraStereo.HollowOneSection
+info: TetraStereo/HollowOneSection.lean:50:0: 'Hollow.Marked.one_narrow' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2800/2828] Replayed TetraStereo.HollowStrictMark
+info: TetraStereo/HollowStrictMark.lean:66:0: 'Hollow.HighCheck.strict_slice' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowStrictMark.lean:94:0: 'Hollow.Marked.eligible_of_interval' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2801/2828] Replayed TetraStereo.HollowRealAppend
+info: TetraStereo/HollowRealAppend.lean:110:0: 'Hollow.Marked.realAppend_base' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowRealAppend.lean:112:0: 'Hollow.Marked.realAppend_fibre' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowRealAppend.lean:114:0: 'Hollow.Marked.realAppend_grid' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowRealAppend.lean:116:0: 'Hollow.Marked.realMap_surjective' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowRealAppend.lean:118:0: 'Hollow.Marked.realAppend_compact' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowRealAppend.lean:120:0: 'Hollow.Marked.realAppend_convex' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowRealAppend.lean:122:0: 'Hollow.Marked.realAppend_full' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowRealAppend.lean:124:0: 'Hollow.Marked.realAppend_interior' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowRealAppend.lean:126:0: 'Hollow.Marked.realAppend_mark' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowRealAppend.lean:189:0: 'Hollow.Marked.join_integral' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowRealAppend.lean:191:0: 'Hollow.Marked.realAppend_join_grid' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowRealAppend.lean:193:0: 'Hollow.Marked.realAppend_strict' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2802/2828] Replayed TetraStereo.HollowSubgraph
+info: TetraStereo/HollowSubgraph.lean:123:0: 'Hollow.Marked.graphBody_volume' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowSubgraph.lean:124:0: 'Hollow.Marked.graphBody_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2803/2828] Replayed TetraStereo.HollowMarkedTransfer
+info: TetraStereo/HollowMarkedTransfer.lean:54:0: 'Hollow.Marked.transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowMarkedTransfer.lean:119:0: 'Hollow.Marked.advance' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2804/2828] Replayed TetraStereo.HollowSplitGrid
+info: TetraStereo/HollowSplitGrid.lean:100:0: 'Hollow.Marked.primitive_kernel' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowSplitGrid.lean:102:0: 'Hollow.Marked.cut_preserves' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowSplitGrid.lean:104:0: 'Hollow.Marked.cut_grid' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowSplitGrid.lean:106:0: 'Hollow.Marked.split_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowSplitGrid.lean:199:0: 'Hollow.Marked.peel' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowSplitGrid.lean:201:0: 'Hollow.Marked.split_grid' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowSplitGrid.lean:203:0: 'Hollow.Marked.split_projection' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowSplitGrid.lean:241:26: Try this:
+  [apply] abel_nf
+info: TetraStereo/HollowSplitGrid.lean:284:0: 'Hollow.Marked.split_origin' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2805/2828] Replayed TetraStereo.HollowChartExtensions
+info: TetraStereo/HollowChartExtensions.lean:42:0: 'Hollow.Marked.chart_extensions' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2806/2828] Replayed TetraStereo.HollowCenter
+info: TetraStereo/HollowCenter.lean:56:0: 'Hollow.Marked.Eligible.zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2807/2828] Replayed TetraStereo.HollowMove
+info: TetraStereo/HollowMove.lean:61:0: 'Hollow.Marked.move_back' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2808/2828] Replayed TetraStereo.HollowTwo
+info: TetraStereo/HollowTwo.lean:165:0: 'Hollow.Two.hollow_interval' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowTwo.lean:166:0: 'Hollow.Two.refined_interval' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowTwo.lean:167:0: 'Hollow.Two.Bounds.estimates' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowTwo.lean:168:0: 'Hollow.Two.Bounds.bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowTwo.lean:169:0: 'Hollow.Two.Bounds.rigid' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowTwo.lean:170:0: 'Hollow.Two.Bounds.strict' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowTwo.lean:234:0: 'Hollow.Two.one_level' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowTwo.lean:323:0: 'Hollow.Two.two_levels' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2809/2828] Replayed TetraStereo.HollowTerminal
+info: TetraStereo/HollowTerminal.lean:94:0: 'Hollow.Marked.terminal_at' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowTerminal.lean:95:0: 'Hollow.Marked.terminal' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowTerminal.lean:161:0: 'Hollow.Marked.terminal_saturation' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowTerminal.lean:226:0: 'Hollow.Marked.terminal_rigid' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowTerminal.lean:257:0: 'Hollow.Marked.terminal_base' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2810/2828] Replayed TetraStereo.HollowAverkovBound
+info: TetraStereo/HollowAverkovBound.lean:124:0: 'Hollow.averkov_maximum' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowAverkovBound.lean:129:0: 'Hollow.averkov_volume' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2811/2828] Replayed TetraStereo.HollowEquivalence
+info: TetraStereo/HollowEquivalence.lean:78:0: 'Hollow.Marked.standard_of_inclusion' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2812/2828] Replayed TetraStereo.HollowLiftExample
+info: TetraStereo/HollowLiftExample.lean:89:0: 'Hollow.Marked.lift_example' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2813/2828] Replayed TetraStereo.HollowBarycentric
+info: TetraStereo/HollowBarycentric.lean:165:0: 'Hollow.Bary.sharp' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2814/2828] Replayed TetraStereo.HollowBox
+info: TetraStereo/HollowBox.lean:222:0: 'Hollow.Box.rigidity' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2816/2828] Replayed TetraStereo.HollowWeightEquality
+info: TetraStereo/HollowWeightEquality.lean:114:0: 'Hollow.Marked.weight_interior' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowWeightEquality.lean:116:0: 'Hollow.Marked.weight_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowWeightEquality.lean:170:0: 'Hollow.Marked.weight_sorted' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowWeightEquality.lean:172:0: 'Hollow.Marked.weight_rigidity' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowWeightEquality.lean:265:0: 'Hollow.Marked.apex_coefficients' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowWeightEquality.lean:267:0: 'Hollow.Marked.apex_rigidity' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2817/2828] Replayed TetraStereo.HollowInverse
+info: TetraStereo/HollowInverse.lean:89:0: 'Hollow.Shear.lin_back' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2818/2828] Replayed TetraStereo.HollowBaseMap
+info: TetraStereo/HollowBaseMap.lean:143:0: 'Hollow.Marked.standardShift_grid' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowBaseMap.lean:145:0: 'Hollow.Marked.contact_grid' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowBaseMap.lean:147:0: 'Hollow.Marked.standardShift_apex' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowBaseMap.lean:149:0: 'Hollow.Marked.standardShift_axis' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowBaseMap.lean:151:0: 'Hollow.Marked.lattice_bijective' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowBaseMap.lean:153:0: 'Hollow.Marked.base_map' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2819/2828] Replayed TetraStereo.HollowContactEquality
+info: TetraStereo/HollowContactEquality.lean:189:0: 'Hollow.Marked.universal_integral' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowContactEquality.lean:194:0: 'Hollow.Marked.contact_equality' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowContactEquality.lean:195:0: 'Hollow.Marked.universal_simplex' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowContactEquality.lean:234:0: 'Hollow.Marked.terminal_simplex' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowContactEquality.lean:282:0: 'Hollow.Marked.universal_cap_integral' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2820/2828] Replayed TetraStereo.HollowPivotRigidity
+info: TetraStereo/HollowPivotRigidity.lean:89:0: 'Hollow.Marked.mark_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowPivotRigidity.lean:215:0: 'Hollow.Marked.simplex_rigid' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowPivotRigidity.lean:261:0: 'Hollow.Marked.terminal_pivot' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2821/2828] Replayed TetraStereo.HollowTerminalIntegral
+info: TetraStereo/HollowTerminalIntegral.lean:108:0: 'Hollow.Marked.terminal_integral' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowTerminalIntegral.lean:109:0: 'Hollow.Marked.terminal_height_cases' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowTerminalIntegral.lean:197:0: 'Hollow.Marked.terminal_not_flat' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowTerminalIntegral.lean:198:0: 'Hollow.Marked.split_rank_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowTerminalIntegral.lean:235:0: 'Hollow.Marked.terminal_triangle' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2822/2828] Replayed TetraStereo.HollowUnitExclusion
+info: TetraStereo/HollowUnitExclusion.lean:70:0: 'Hollow.Marked.unit_exclusion' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2823/2828] Replayed TetraStereo.HollowSimplexMean
+info: TetraStereo/HollowSimplexMean.lean:125:0: 'Hollow.Marked.simplex_mean' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2824/2828] Replayed TetraStereo.HollowPeakHeight
+info: TetraStereo/HollowPeakHeight.lean:85:0: 'Hollow.Marked.peak_height' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2825/2828] Replayed TetraStereo.HollowClassification
+info: TetraStereo/HollowClassification.lean:153:0: 'Hollow.Marked.classify' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2826/2828] Replayed TetraStereo.HollowAverkov
+info: TetraStereo/HollowAverkov.lean:35:0: 'Hollow.averkov_conjecture_eight' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowAverkov.lean:36:0: Hollow.averkov_conjecture_eight (k : ℕ) :
+  Hollow.Simplex.MaximalPoly 1 (Hollow.Simplex.exampleBody 1 k) ∧
+    ↑(k + 1).factorial * volume.real (Hollow.Simplex.exampleBody 1 k) = ↑(Hollow.f 1 k) ^ 2 ∧
+      ∀ (P : Set (Hollow.Diameter.Space (k + 1))),
+        Hollow.Simplex.MaximalPoly 1 P →
+          ↑(k + 1).factorial * volume.real P ≤ ↑(Hollow.f 1 k) ^ 2 ∧
+            (↑(k + 1).factorial * volume.real P = ↑(Hollow.f 1 k) ^ 2 →
+              ∃ A,
+                ⇑A '' Hollow.Diameter.Lattice (k + 1) = Hollow.Diameter.Lattice (k + 1) ∧
+                  ⇑A '' Hollow.Simplex.exampleBody 1 k = P)
+ℹ [2827/2828] Replayed TetraStereo.HollowFactor
+info: TetraStereo/HollowFactor.lean:43:0: 'Hollow.factor_image' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2828/2828] Built TetraStereo.HollowSharpProjection (8.4s)
+info: TetraStereo/HollowSharpProjection.lean:155:0: 'Hollow.sharp_projection' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowSharpProjection.lean:156:0: Hollow.sharp_projection {k : ℕ} {P : Set (Hollow.Diameter.Space (k + 1))} (hk : 1 ≤ k)
+  (p : Hollow.Simplex.LatticePolytope P) (full : (interior P).Nonempty)
+  (hol : Disjoint (Hollow.Diameter.Lattice (k + 1)) (interior P))
+  (big : ↑(Hollow.f 1 k) ^ 2 ≤ ↑(k + 1).factorial * volume.real P) :
+  (∃ h,
+      ⇑h '' Hollow.Diameter.Lattice (k + 1) = Hollow.Diameter.Lattice k ∧
+        Disjoint (Hollow.Diameter.Lattice k) (interior (⇑h '' P))) ∨
+    Hollow.Simplex.MaximalPoly 1 P ∧
+      ↑(k + 1).factorial * volume.real P = ↑(Hollow.f 1 k) ^ 2 ∧
+        ∃ A,
+          ⇑A '' Hollow.Diameter.Lattice (k + 1) = Hollow.Diameter.Lattice (k + 1) ∧
+            ⇑A '' Hollow.Simplex.exampleBody 1 k = P
+Build completed successfully (2828 jobs).
+bounded Lean build: completed [116/140] modules
+Matched sources, build fingerprints and artifact presence for 140 modules
+supplemental modules compiled successfully
+low 0
+high 0
+max 0
+oom 0
+oom_kill 0
+oom_group_kill 0
+sock_throttled 0
+Sun Dec 20 22:26:35 UTC 2026

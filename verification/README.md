@@ -4,7 +4,7 @@
 
 | Area | Reproduction guides |
 |---|---|
-| Finite geometry | [Zakharov](#zakharovs-conjecture-in-dimension-five) · [Empty simplices](#empty-lattice-simplices) |
+| Lattice and finite geometry | [Averkov](#averkovs-conjecture-8) · [Zakharov](#zakharovs-conjecture-in-dimension-five) · [Empty simplices](#empty-lattice-simplices) |
 | Reconstruction | [Reversible moves](#reversible-moves) · [Binary rings](#binary-rings) · [Arithmetic](#check-the-arithmetic-in-family-020) |
 | Probability and physics | [Gaussian filtrations](#gaussian-filtrations) · [Spin and resonance](#spin-and-resonance) |
 | Geometry | [Rings](#ring-geometry) · [Constraints](#constraints-and-uncertainty) · [Rounded distances](#check-a-molecular-shape-after-rounding) · [Families 012–019](#study-packages) |
@@ -147,6 +147,10 @@ The offline checker also checks the [notebook manifest](../preprints/arithmetic/
 For [the 140 recorded products](../preprints/arithmetic/notes/mean-batches.csv), the checker takes the two supplied factors, constructs all 125 grouped products per input and checks the 31 directions. It verifies the 4,340 integer identities and compares the 140 reference digests in the `averages` column. This tests the reference outputs. The search transcript in `digest`, the time bounds and the other trials require separate review.
 
 [Replay instructions](../preprints/arithmetic/notes/REPLAY.md) give the sampling, search and hashing conventions. The [experiment register](../preprints/arithmetic/notes/evidence.csv) records the populations, comparators and limitations. Some checks require additional mathematical software.
+
+## Averkov’s Conjecture 8
+
+Compare the [ordinary-volume statement](../preprints/averkov/2026-12-20/lean/TetraStereo/HollowLiteral.lean) with [Averkov’s conjecture](https://arxiv.org/pdf/1803.04852#page=10). The [report](../preprints/averkov/2026-12-20/lean/verification/) records the Lean 4.28.0 source build and the fresh replay of the combined environment. To reproduce it, extract the [standalone archive](../preprints/averkov/2026-12-20/lean-replay.zip) outside any Git checkout, verify its checksums and follow the [bounded build instructions](../preprints/averkov/2026-12-20/lean/REPLAY.md).
 
 ## Zakharov’s conjecture in dimension six
 

@@ -1,0 +1,11 @@
+Exact replay coverage of 140 local modules
+Exact compilation coverage of all 140 local modules, split into 137 original and 3 additional
+Matched sources, build fingerprints and artifact presence for 137 modules
+clean matched all 137 original .olean hashes and nine dependency revisions with clean worktrees
+Matched sources, build fingerprints and artifact presence for 137 modules
+bridge matched all 137 original .olean hashes and nine dependency revisions with clean worktrees
+Matched sources, build fingerprints and artifact presence for 140 modules
+690 explicit axiom checks
+2835
+compiler jobs in the clean build (including the external package modules)
+Sun Dec 20 22:32:26 UTC 2026

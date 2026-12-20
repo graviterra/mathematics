@@ -1,0 +1,5 @@
+memory.max=19327352832 memory.swap.max=0
+Sun Dec 20 21:01:39 UTC 2026
+Lean (version 4.28.0, x86_64-unknown-linux-gnu, commit 7e01a1bf5c70fc6167d49c345d3bf80596e9a79b, Release)
+✔ [6/6] Built proofwidgets/widgetJsAll (39s)
+Build completed successfully (6 jobs).

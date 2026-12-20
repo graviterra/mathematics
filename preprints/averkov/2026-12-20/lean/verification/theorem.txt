@@ -1,0 +1,36 @@
+info: TetraStereo/HollowAverkov.lean:35:0: 'Hollow.averkov_conjecture_eight' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowAverkov.lean:36:0: Hollow.averkov_conjecture_eight (k : ℕ) :
+  Hollow.Simplex.MaximalPoly 1 (Hollow.Simplex.exampleBody 1 k) ∧
+    ↑(k + 1).factorial * volume.real (Hollow.Simplex.exampleBody 1 k) = ↑(Hollow.f 1 k) ^ 2 ∧
+      ∀ (P : Set (Hollow.Diameter.Space (k + 1))),
+        Hollow.Simplex.MaximalPoly 1 P →
+          ↑(k + 1).factorial * volume.real P ≤ ↑(Hollow.f 1 k) ^ 2 ∧
+            (↑(k + 1).factorial * volume.real P = ↑(Hollow.f 1 k) ^ 2 →
+              ∃ A,
+                ⇑A '' Hollow.Diameter.Lattice (k + 1) = Hollow.Diameter.Lattice (k + 1) ∧
+                  ⇑A '' Hollow.Simplex.exampleBody 1 k = P)
+Build completed successfully (2826 jobs).
+info: TetraStereo/HollowLiteral.lean:129:0: 'AverkovLiteral.conjecture_eight' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowLiteral.lean:130:0: AverkovLiteral.conjecture_eight (k : ℕ) :
+  AverkovLiteral.maximalPoly (AverkovLiteral.simplex k) ∧
+    volume.real (AverkovLiteral.simplex k) = (↑(AverkovLiteral.sylvester k) - 1) ^ 2 / ↑(k + 1).factorial ∧
+      ∀ (P : Set (Fin (k + 1) → ℝ)),
+        AverkovLiteral.maximalPoly P →
+          volume.real P ≤ volume.real (AverkovLiteral.simplex k) ∧
+            (volume.real P = volume.real (AverkovLiteral.simplex k) →
+              ∃ A, ⇑A '' AverkovLiteral.grid (k + 1) = AverkovLiteral.grid (k + 1) ∧ ⇑A '' AverkovLiteral.simplex k = P)
+Build completed successfully (2827 jobs).
+info: TetraStereo/HollowSharpProjection.lean:155:0: 'Hollow.sharp_projection' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/HollowSharpProjection.lean:156:0: Hollow.sharp_projection {k : ℕ} {P : Set (Hollow.Diameter.Space (k + 1))} (hk : 1 ≤ k)
+  (p : Hollow.Simplex.LatticePolytope P) (full : (interior P).Nonempty)
+  (hol : Disjoint (Hollow.Diameter.Lattice (k + 1)) (interior P))
+  (big : ↑(Hollow.f 1 k) ^ 2 ≤ ↑(k + 1).factorial * volume.real P) :
+  (∃ h,
+      ⇑h '' Hollow.Diameter.Lattice (k + 1) = Hollow.Diameter.Lattice k ∧
+        Disjoint (Hollow.Diameter.Lattice k) (interior (⇑h '' P))) ∨
+    Hollow.Simplex.MaximalPoly 1 P ∧
+      ↑(k + 1).factorial * volume.real P = ↑(Hollow.f 1 k) ^ 2 ∧
+        ∃ A,
+          ⇑A '' Hollow.Diameter.Lattice (k + 1) = Hollow.Diameter.Lattice (k + 1) ∧
+            ⇑A '' Hollow.Simplex.exampleBody 1 k = P
+Build completed successfully (2828 jobs).

@@ -1,0 +1,1 @@
+./.lake/packages/proofwidgets/widget/package-lock.json.trace
