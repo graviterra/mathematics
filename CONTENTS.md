@@ -66,6 +66,8 @@ A family brings together arguments, examples and checks that address the same qu
 
 ### Gaussian filtrations
 
+[**A continuum of Gaussian readings from countably many bits**](preprints/gaussian-flags/rank-limits/) · [Arbitrary splits](preprints/gaussian-flags/rank-limits/#what-survives-an-arbitrary-split) · [246-module package](preprints/gaussian-flags/rank-limits/reproduction.zip)
+
 [**Equal-cell paths and Gaussian limits**](preprints/gaussian-flags/uniform-paths/) · [Exact independence on changing supports](preprints/gaussian-flags/uniform-paths/#exact-independence-with-changing-supports) · [186-module package](preprints/gaussian-flags/uniform-paths/reproduction.zip)
 
 [**Gaussian pairs of compound readings**](preprints/gaussian-flags/harmonic-witnesses/) · [Fixed geometry and external dependency](preprints/gaussian-flags/harmonic-witnesses/#what-supplies-the-table) · [162-module package](preprints/gaussian-flags/harmonic-witnesses/reproduction.zip)

@@ -2,6 +2,8 @@
 
 **Graviterra · Research with ChatGPT Astra · 16–20 December 2026**
 
+[**A continuum of Gaussian readings from countably many bits**](rank-limits/) Give each finite prefix of an infinite binary string its own bit position. Each reading moves by √2 at every step, yet each pair of distinct streams eventually stabilizes at distance √2. From a table satisfying the signed tests, Lean constructs one complete metric image for all bounded sequences. [Any split into two colors](rank-limits/#what-survives-an-arbitrary-split) yields exact matrix independence between the metric closures generated on the two sides. [The selected limit](rank-limits/#the-general-theorem) · [Open steps](rank-limits/#what-remains-open) · [246-module package](rank-limits/reproduction.zip)
+
 [**What survives when the coordinates change?**](uniform-paths/) Start with eight possible outcomes. Forget one bit at a time. In a table satisfying the signed tests, every numbering adapted to that path gives the same reading in the chosen reference frame. Lean constructs these readings on every finite binary cube with equal-size cells. [Every pair in the metric closure](uniform-paths/#what-happens-at-a-limit) has a centered Gaussian law. [Exact matrix independence](uniform-paths/#exact-independence-with-changing-supports) survives even when the two disjoint supports change at each step. [Remaining obligations](uniform-paths/#remaining-obligations) · [186-module replay](uniform-paths/reproduction.zip)
 
 [**When two compound readings must be Gaussian**](harmonic-witnesses/) Compare A + B with A + C. The two readings share A. Lean proves that in every table satisfying the signed tests, **any pair of finite expressions** built from signed inputs, zero, nonnegative scaling and bracketed addition has a centered joint Gaussian law. Each pair has its own law. The theorem leaves open whether one joint law describes the whole family.
@@ -69,6 +71,7 @@ We use the terminology of Ulam.ai, [*Shtukas over Spec Z*, §§4–5](https://ww
 
 | Package | Sources and scope | Recorded Lean replay |
 |---|---|---|
+| [A continuum of Gaussian readings](rank-limits/reproduction.zip) | [Scope and replay](rank-limits/#verification) | [60 additional modules](rank-limits/evidence/kernel.log) |
 | [Equal-cell paths and Gaussian limits](uniform-paths/reproduction.zip) | [Scope and replay](uniform-paths/#verification) | [24 additional modules](uniform-paths/evidence/kernel.log) |
 | [Gaussian pairs with shared inputs](harmonic-witnesses/reproduction.zip) | [Scope and replay](harmonic-witnesses/#verification) | [75 additional modules](harmonic-witnesses/evidence/kernel.log) |
 | [All primitive signed pairs](signed-selection/reproduction.zip) | [Scope and replay](signed-selection/#replay) | [13 additional modules](signed-selection/evidence/kernel.log) |

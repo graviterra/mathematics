@@ -1,5 +1,9 @@
 # Edition history
 
+## 20 December 2026 · Gaussian readings indexed by infinite binary strings
+
+[The bounded sequence construction](preprints/gaussian-flags/rank-limits/) realizes a complete metric ultrapower of the generated Gaussian hull from one signed table. It preserves distances between all finite metric expressions along the selected filter. [Prefix readings](preprints/gaussian-flags/rank-limits/lean/TetraStereo/Combinatorics/PassageStreams.lean) move by √2 at every step. Distinct streams eventually remain √2 apart. [Exact matrix independence](preprints/gaussian-flags/rank-limits/lean/TetraStereo/Combinatorics/PassageSeparate.lean#L60) holds between metric closures of expressions from disjoint colors under any coloring into natural numbers. The external seed and general unequal-cell placements remain open.
+
 ## 20 December 2026 · Equal-cell paths and Gaussian limits
 
 [The path construction](preprints/gaussian-flags/uniform-paths/) realizes the signed Euclidean charts and padded actions for paths of equal-size cells on a binary cube, given a table satisfying the signed tests. The metric closure of generated readings is complete, with a centered Gaussian law for every pair. [Matrix independence](preprints/gaussian-flags/uniform-paths/lean/TetraStereo/Combinatorics/GridMovingProduct.lean#L66) persists for limits of two families with supports disjoint at corresponding stages. The [24 additional replays](preprints/gaussian-flags/uniform-paths/evidence/kernel.log) leave the external seed and general unequal-cell construction open.
