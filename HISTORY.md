@@ -1,5 +1,9 @@
 # Edition history
 
+## 19 December 2026 · One gate and two median readings
+
+[The construction](preprints/gaussian-flags/coherent-uniform/) specifies a coherent rank model for all finite alphabets, using [an external representation theorem](preprints/gaussian-flags/coherent-uniform/Consistency.md) for consistency. Two three-bit median equations force full cube symmetry of the signed totals under the stated global laws. [Four local modules](preprints/gaussian-flags/coherent-uniform/evidence/kernel.log) check the gate argument, rank selection and limit estimates. The full construction is a written proof.
+
 ## 19 December 2026 · Two rounds versus three
 
 [The focused quantum measurement paper](preprints/quantum-rounds/2026-12-19/) presents the round separation from Section 11 of the larger Clar preprint, its certification consequence, and four polynomial certificates. Lean checks both bounds for the same pair. The bounded build reused 450 modules, compiled one new entry module and was followed by a kernel replay of the 451-module selection. Hexagon submission 2612.04507.

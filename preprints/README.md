@@ -132,6 +132,8 @@ On 1,470 sites two damaged patterns with different original prime periods agree 
 
 ### Gaussian filtrations and independence · 19 December 2026
 
+[**One gate and two median readings**](gaussian-flags/coherent-uniform/) · [Rank selection](gaussian-flags/coherent-uniform/Selection.md) · [Source dependency](gaussian-flags/coherent-uniform/Consistency.md) · [All alphabets](gaussian-flags/coherent-uniform/Alphabets.md)
+
 [**Median overlap is automatic**](gaussian-flags/automatic-median/) · [Proof](gaussian-flags/automatic-median/Proof.md) · [Checked theorem](gaussian-flags/automatic-median/lean/TetraStereo/Combinatorics/AutomaticMedian.lean)
 
 [**The median criterion**](gaussian-flags/threshold/) · [Hidden copy argument](gaussian-flags/threshold/Median.md) · [Extension and uniqueness](gaussian-flags/threshold/Extension.md) · [Conditional thresholds](gaussian-flags/threshold/Geometry.md) · [Six checked modules](gaussian-flags/threshold/evidence/kernel.log)

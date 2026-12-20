@@ -2,7 +2,9 @@
 
 **Graviterra · Research with ChatGPT Astra · 16–19 December 2026**
 
-[**Median overlap is automatic**](automatic-median/) Every coherent equal-block model satisfying the restricted Gaussian path laws and exact disjoint matrix independence extends to arbitrary paths. [A selector and two controls](automatic-median/Proof.md) force the [median condition](threshold/Median.md). Constructing a coherent starting model remains open here. [Kernel checks](automatic-median/evidence/kernel.log)
+[**One gate and two median readings**](coherent-uniform/) We specify a coherent model by choosing ranks for two signed bit orbits. A three-bit flip tests the symmetry of both totals. [External existence](coherent-uniform/Consistency.md) supplies consistency. [Four Lean checks](coherent-uniform/#verification) cover parts of the written construction.
+
+[**Median overlap is automatic**](automatic-median/) Every coherent equal-block model satisfying the restricted Gaussian path laws and exact disjoint matrix independence extends to arbitrary paths. [A selector and two controls](automatic-median/Proof.md) force the [median condition](threshold/Median.md). [Kernel checks](automatic-median/evidence/kernel.log)
 
 [**What the small models miss**](threshold/) [392 partitions around one split](threshold/Arithmetic.md) · [Written extension proof](threshold/Extension.md) · [Lean checks](threshold/evidence/kernel.log)
 
@@ -57,6 +59,7 @@ We use the terminology of Ulam.ai, [*Shtukas over Spec Z*, §§4–5](https://ww
 
 | Package | Sources and scope | Recorded Lean replay |
 |---|---|---|
+| [One gate and two median readings](coherent-uniform/reproduction.zip) | [Proof map](coherent-uniform/#verification) | [Kernel replay](coherent-uniform/evidence/kernel.log) |
 | [Information and four comparisons](four-frames/reproduction.zip) | [Six-module proof map](four-frames/#what-lean-checked) | [Kernel replay](four-frames/fresh-replay.log) |
 | [Two bits and extension tests](absolute-filtration/reproduction.zip) | [Proof map](absolute-filtration/#proof-map) | [Three modules](absolute-filtration/fresh-replay.log) |
 | [Independence and addition](absolute-independence/reproduction.zip) | [Verification scope](absolute-independence/#what-was-checked) | [Three modules](absolute-independence/fresh-replay.log) |

@@ -1,0 +1,28 @@
+MemoryMax=4294967296 MemorySwapMax=0
+info: TetraStereo/Combinatorics/BorrowedBit.lean:108:0: 'Graviterra.BorrowedBit.restore' depends on axioms: [propext, Quot.sound]
+info: TetraStereo/Combinatorics/BorrowedBit.lean:109:0: 'Graviterra.BorrowedBit.removeControl' depends on axioms: [propext, Quot.sound]
+info: TetraStereo/Combinatorics/BorrowedBit.lean:110:0: 'Graviterra.BorrowedBit.allControls' depends on axioms: [propext, Quot.sound]
+replaying TetraStereo.Combinatorics.BorrowedBit
+MemoryPeak=347619328 SwapPeak=0
+MemoryMax=4294967296 MemorySwapMax=0
+info: TetraStereo/Combinatorics/BorrowedBit.lean:108:0: 'Graviterra.BorrowedBit.restore' depends on axioms: [propext, Quot.sound]
+info: TetraStereo/Combinatorics/BorrowedBit.lean:109:0: 'Graviterra.BorrowedBit.removeControl' depends on axioms: [propext, Quot.sound]
+info: TetraStereo/Combinatorics/BorrowedBit.lean:110:0: 'Graviterra.BorrowedBit.allControls' depends on axioms: [propext, Quot.sound]
+info: TetraStereo/Combinatorics/TwoMedians.lean:79:0: 'Graviterra.TwoMedians.zeroDistance' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/TwoMedians.lean:80:0: 'Graviterra.TwoMedians.edge' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying TetraStereo.Combinatorics.TwoMedians
+MemoryPeak=485113856 SwapPeak=0
+MemoryMax=4294967296 MemorySwapMax=0
+info: TetraStereo/Combinatorics/RankBranch.lean:96:0: 'Graviterra.RankBranch.Search.stabilizes' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/RankBranch.lean:97:0: 'Graviterra.RankBranch.Search.survives' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/RankBranch.lean:98:0: 'Graviterra.RankBranch.Search.consistent' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/RankBranch.lean:99:0: 'Graviterra.RankBranch.Search.least' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying TetraStereo.Combinatorics.RankBranch
+MemoryPeak=322453504 SwapPeak=0
+MemoryMax=4294967296 MemorySwapMax=0
+info: TetraStereo/Combinatorics/RankLimit.lean:59:0: 'Graviterra.RankLimit.balance' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/RankLimit.lean:60:0: 'Graviterra.RankLimit.converges' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/RankLimit.lean:61:0: 'Graviterra.RankLimit.error' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/RankLimit.lean:62:0: 'Graviterra.RankLimit.exactBox' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying TetraStereo.Combinatorics.RankLimit
+MemoryPeak=427233280 SwapPeak=0
