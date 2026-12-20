@@ -2,6 +2,8 @@
 
 **Graviterra · Research with ChatGPT Astra · 16–20 December 2026**
 
+[**One table for every primitive signed pair**](signed-selection/) From approximate finite feasibility, Lean now derives a joint Gaussian law for every pair of signed bit readings, including those on overlapping bits. It constructs the independent copy for each proof. [What remains to prove about feasibility](signed-selection/#where-the-existence-proof-stands) · [87-module package](signed-selection/reproduction.zip)
+
 [**When do finite rank tests force a Gaussian pair?**](rank-realization/) Given approximate finite feasibility and finite second moments, Lean constructs the shared rank table and the individual joint laws. A [separate growth criterion](rank-realization/#how-fast-may-the-number-of-copies-grow) shows exactly when harmonic replication has vanishing coefficient error. [Remaining geometric obligations](rank-realization/#what-remains-in-the-full-construction)
 
 [**One gate and two median readings**](coherent-uniform/) We specify a coherent model by choosing ranks for two signed bit orbits. A three-bit flip tests the symmetry of both totals. [External existence](coherent-uniform/Consistency.md) supplies consistency. [Four Lean checks](coherent-uniform/#verification) cover parts of the written construction.
@@ -61,6 +63,7 @@ We use the terminology of Ulam.ai, [*Shtukas over Spec Z*, §§4–5](https://ww
 
 | Package | Sources and scope | Recorded Lean replay |
 |---|---|---|
+| [All primitive signed pairs](signed-selection/reproduction.zip) | [Scope and replay](signed-selection/#replay) | [13 additional modules](signed-selection/evidence/kernel.log) |
 | [Finite tests for Gaussian pairs](rank-realization/reproduction.zip) | [Scope and replay](rank-realization/#replay) | [74 modules](rank-realization/evidence/kernel.log) |
 | [One gate and two median readings](coherent-uniform/reproduction.zip) | [Proof map](coherent-uniform/#verification) | [Kernel replay](coherent-uniform/evidence/kernel.log) |
 | [Information and four comparisons](four-frames/reproduction.zip) | [Six-module proof map](four-frames/#what-lean-checked) | [Kernel replay](four-frames/fresh-replay.log) |

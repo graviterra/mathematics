@@ -1,5 +1,9 @@
 # Edition history
 
+## 20 December 2026 · One signed rank table for every primitive pair
+
+[Signed selection](preprints/gaussian-flags/signed-selection/) derives both controlled-flip median intersections and all primitive pair laws on the same table from approximate finite feasibility. [Thirteen more kernel replays](preprints/gaussian-flags/signed-selection/evidence/kernel.log) include a reduction to harmonic stage witnesses. Constructing those witnesses from the external seed remains open.
+
 ## 20 December 2026 · Finite tests for Gaussian pairs
 
 [The formal companion](preprints/gaussian-flags/rank-realization/) constructs a joint law from rational ranks and one-dimensional marginals. Approximate feasibility of every finite test prefix gives a single table with exact specified products and renamings, and a Gaussian law for each covered pair of finite second moment. The [74-module replay](preprints/gaussian-flags/rank-realization/evidence/kernel.log) also checks the growth threshold for harmonic replication. The full signed model still requires a simultaneous feasibility argument and geometric identifications.

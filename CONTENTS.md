@@ -66,6 +66,8 @@ A family brings together arguments, examples and checks that address the same qu
 
 ### Gaussian filtrations
 
+[**One signed table for every primitive pair**](preprints/gaussian-flags/signed-selection/) · [Harmonic stage hypotheses](preprints/gaussian-flags/signed-selection/#where-the-existence-proof-stands) · [Replay](preprints/gaussian-flags/signed-selection/reproduction.zip)
+
 [**What forces a Gaussian pair?**](preprints/gaussian-flags/rank-realization/) · [Joint law from ranks](preprints/gaussian-flags/rank-realization/lean/TetraStereo/Combinatorics/JointCuts.lean) · [How fast may the number of copies grow?](preprints/gaussian-flags/rank-realization/#how-fast-may-the-number-of-copies-grow)
 
 [**How do we construct a coherent model?**](preprints/gaussian-flags/coherent-uniform/) · [The two gate tests](preprints/gaussian-flags/coherent-uniform/Construction.md) · [Selecting the ranks](preprints/gaussian-flags/coherent-uniform/Selection.md) · [External input](preprints/gaussian-flags/coherent-uniform/Consistency.md)

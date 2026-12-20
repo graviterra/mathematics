@@ -132,6 +132,8 @@ On 1,470 sites two damaged patterns with different original prime periods agree 
 
 ### Gaussian filtrations and independence · 19 December 2026
 
+[**All primitive signed pairs**](gaussian-flags/signed-selection/) One feasibility premise gives exact independent products, two gate intersections and a Gaussian law for every primitive pair. [Remaining obligations](gaussian-flags/signed-selection/#where-the-existence-proof-stands) · [Combined archive](gaussian-flags/signed-selection/reproduction.zip)
+
 [**When do finite rank tests force a Gaussian pair?**](gaussian-flags/rank-realization/) One joint law per tested pair follows from approximate finite feasibility with finite second moments. [Scope and remaining work](gaussian-flags/rank-realization/#what-remains-in-the-full-construction) · [74 Lean replays](gaussian-flags/rank-realization/evidence/kernel.log) · [Archive](gaussian-flags/rank-realization/reproduction.zip)
 
 [**One gate and two median readings**](gaussian-flags/coherent-uniform/) · [Rank selection](gaussian-flags/coherent-uniform/Selection.md) · [Source dependency](gaussian-flags/coherent-uniform/Consistency.md) · [All alphabets](gaussian-flags/coherent-uniform/Alphabets.md)
