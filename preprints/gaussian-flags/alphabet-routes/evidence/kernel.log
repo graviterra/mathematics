@@ -1,0 +1,76 @@
+MemoryMax=4294967296 MemorySwapMax=0
+info: TetraStereo/Combinatorics/RadixClock.lean:68:0: 'Graviterra.Radix.exists_clock' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying TetraStereo.Combinatorics.RadixClock
+MemoryPeak=486240256 SwapPeak=0
+MemoryMax=4294967296 MemorySwapMax=0
+info: TetraStereo/Combinatorics/RadixWidth.lean:65:0: 'Graviterra.Radix.Clock.two' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/RadixWidth.lean:66:0: 'Graviterra.Radix.Clock.mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/RadixWidth.lean:67:0: 'Graviterra.Radix.Clock.discrepancy' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/RadixWidth.lean:68:0: 'Graviterra.Radix.Clock.ratio' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying TetraStereo.Combinatorics.RadixWidth
+MemoryPeak=497213440 SwapPeak=0
+MemoryMax=4294967296 MemorySwapMax=0
+info: TetraStereo/Combinatorics/RadixCore.lean:79:0: 'Graviterra.Radix.trim' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/RadixCore.lean:80:0: 'Graviterra.Radix.core_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/RadixCore.lean:81:0: 'Graviterra.Radix.Core.act' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/RadixCore.lean:82:0: 'Graviterra.Radix.Core.on_word' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/RadixCore.lean:83:0: 'Graviterra.Radix.Core.outside' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying TetraStereo.Combinatorics.RadixCore
+MemoryPeak=388583424 SwapPeak=0
+MemoryMax=4294967296 MemorySwapMax=0
+info: TetraStereo/Combinatorics/RadixAction.lean:91:0: 'Graviterra.Radix.Clock.equivariant' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/RadixAction.lean:92:0: 'Graviterra.Radix.Clock.count' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/RadixAction.lean:93:0: 'Graviterra.Radix.Clock.word_density' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/RadixAction.lean:94:0: 'Graviterra.Radix.Clock.cube_density' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying TetraStereo.Combinatorics.RadixAction
+MemoryPeak=493559808 SwapPeak=0
+MemoryMax=4294967296 MemorySwapMax=0
+info: TetraStereo/Combinatorics/RadixView.lean:119:0: 'Graviterra.Radix.Clock.width_pi' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/RadixView.lean:120:0: 'Graviterra.Radix.Clock.product' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/RadixView.lean:121:0: 'Graviterra.Radix.View.pull' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying TetraStereo.Combinatorics.RadixView
+MemoryPeak=492118016 SwapPeak=0
+MemoryMax=4294967296 MemorySwapMax=0
+info: TetraStereo/Combinatorics/RadixRoutes.lean:58:0: 'Graviterra.Radix.View.alignment' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/RadixRoutes.lean:59:0: 'Graviterra.Radix.View.id_route' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/RadixRoutes.lean:60:0: 'Graviterra.Radix.View.chain' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/RadixRoutes.lean:61:0: 'Graviterra.Radix.View.reverse' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/RadixRoutes.lean:62:0: 'Graviterra.Radix.View.correct' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying TetraStereo.Combinatorics.RadixRoutes
+MemoryPeak=484106240 SwapPeak=0
+MemoryMax=4294967296 MemorySwapMax=0
+info: TetraStereo/Combinatorics/RadixAgreement.lean:117:0: 'Graviterra.Radix.Full.inter' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/RadixAgreement.lean:118:0: 'Graviterra.Radix.Full.all' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/RadixAgreement.lean:119:0: 'Graviterra.Radix.View.stable' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/RadixAgreement.lean:120:0: 'Graviterra.Radix.View.commute' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/RadixAgreement.lean:121:0: 'Graviterra.Radix.View.common_full' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/RadixAgreement.lean:122:0: 'Graviterra.Radix.View.fraction' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying TetraStereo.Combinatorics.RadixAgreement
+MemoryPeak=498434048 SwapPeak=0
+MemoryMax=4294967296 MemorySwapMax=0
+info: TetraStereo/Combinatorics/RadixLayout.lean:60:0: 'Graviterra.Radix.layout' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/RadixLayout.lean:61:0: 'Graviterra.Radix.copy' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/RadixLayout.lean:62:0: 'Graviterra.Radix.presentations' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/RadixLayout.lean:63:0: 'Graviterra.Radix.reads' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/RadixLayout.lean:64:0: 'Graviterra.Radix.valid_fraction' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying TetraStereo.Combinatorics.RadixLayout
+MemoryPeak=564604928 SwapPeak=0
+MemoryMax=4294967296 MemorySwapMax=0
+info: TetraStereo/Combinatorics/RadixRemainder.lean:65:0: 'Graviterra.Radix.Clock.divides' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/RadixRemainder.lean:66:0: 'Graviterra.Radix.Clock.unused' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/RadixRemainder.lean:67:0: 'Graviterra.Radix.Clock.global_fixed' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying TetraStereo.Combinatorics.RadixRemainder
+MemoryPeak=487579648 SwapPeak=0
+MemoryMax=4294967296 MemorySwapMax=0
+info: TetraStereo/Combinatorics/RadixFactors.lean:59:0: 'Graviterra.Radix.Clock.together' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/RadixFactors.lean:60:0: 'Graviterra.Radix.Clock.size_shared' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/RadixFactors.lean:61:0: 'Graviterra.Radix.Clock.shared_density' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying TetraStereo.Combinatorics.RadixFactors
+MemoryPeak=484507648 SwapPeak=0
+MemoryMax=4294967296 MemorySwapMax=0
+info: TetraStereo/Combinatorics/RadixSix.lean:76:0: 'Graviterra.Radix.Clock.no_fixed' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/RadixSix.lean:77:0: 'Graviterra.Radix.Clock.distinct' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/RadixSix.lean:78:0: 'Graviterra.Radix.Clock.six_outcomes' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/RadixSix.lean:79:0: 'Graviterra.Radix.Clock.six_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying TetraStereo.Combinatorics.RadixSix
+MemoryPeak=477671424 SwapPeak=0

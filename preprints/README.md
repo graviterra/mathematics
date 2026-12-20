@@ -130,7 +130,9 @@ On 1,470 sites two damaged patterns with different original prime periods agree 
 
 ## Probability
 
-### Gaussian filtrations and independence · 19 December 2026
+### Gaussian filtrations and independence · 20 December 2026
+
+[**A six-way choice and two ways to flip it**](gaussian-flags/alphabet-routes/) A coin and a dial give six outcomes. After binary encoding, the local and global coin flips differ at every stage, yet their agreement tends to one. [Lean proves both statements together](gaussian-flags/alphabet-routes/lean/TetraStereo/Combinatorics/RadixSix.lean#L65). The construction also gives exact composition of changes of presentation for arbitrary finite alphabets. The comparison of Gaussian path values remains open.
 
 [**A continuum of Gaussian readings from countably many bits**](gaussian-flags/rank-limits/) Every trajectory moves by √2 at every step. Every pair of distinct streams eventually holds the same distance. [Exact independence after an arbitrary split](gaussian-flags/rank-limits/#what-survives-an-arbitrary-split) · [Scope](gaussian-flags/rank-limits/#what-remains-open)
 

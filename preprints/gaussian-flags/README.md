@@ -2,6 +2,8 @@
 
 **Graviterra · Research with ChatGPT Astra · 16–20 December 2026**
 
+[**A six-way choice and two ways to flip it**](alphabet-routes/) A coin and a dial give six outcomes. After binary encoding, the local and global coin flips differ at every stage, yet their agreement tends to one. [Lean proves both statements together](alphabet-routes/lean/TetraStereo/Combinatorics/RadixSix.lean#L65). The construction also gives exact composition of changes of presentation for arbitrary finite alphabets. The comparison of Gaussian path values remains open.
+
 [**A continuum of Gaussian readings from countably many bits**](rank-limits/) Give each finite prefix of an infinite binary string its own bit position. Each reading moves by √2 at every step, yet each pair of distinct streams eventually stabilizes at distance √2. From a table satisfying the signed tests, Lean constructs one complete metric image for all bounded sequences. [Any split into two colors](rank-limits/#what-survives-an-arbitrary-split) yields exact matrix independence between the metric closures generated on the two sides. [The selected limit](rank-limits/#the-general-theorem) · [Open steps](rank-limits/#what-remains-open) · [246-module package](rank-limits/reproduction.zip)
 
 [**What survives when the coordinates change?**](uniform-paths/) Start with eight possible outcomes. Forget one bit at a time. In a table satisfying the signed tests, every numbering adapted to that path gives the same reading in the chosen reference frame. Lean constructs these readings on every finite binary cube with equal-size cells. [Every pair in the metric closure](uniform-paths/#what-happens-at-a-limit) has a centered Gaussian law. [Exact matrix independence](uniform-paths/#exact-independence-with-changing-supports) survives even when the two disjoint supports change at each step. [Remaining obligations](uniform-paths/#remaining-obligations) · [186-module replay](uniform-paths/reproduction.zip)
@@ -71,6 +73,7 @@ We use the terminology of Ulam.ai, [*Shtukas over Spec Z*, §§4–5](https://ww
 
 | Package | Sources and scope | Recorded Lean replay |
 |---|---|---|
+| [Two ways to flip a six-way choice](alphabet-routes/reproduction.zip) | [Scope and replay](alphabet-routes/#verification) | [11 additional modules](alphabet-routes/evidence/kernel.log) |
 | [A continuum of Gaussian readings](rank-limits/reproduction.zip) | [Scope and replay](rank-limits/#verification) | [60 additional modules](rank-limits/evidence/kernel.log) |
 | [Equal-cell paths and Gaussian limits](uniform-paths/reproduction.zip) | [Scope and replay](uniform-paths/#verification) | [24 additional modules](uniform-paths/evidence/kernel.log) |
 | [Gaussian pairs with shared inputs](harmonic-witnesses/reproduction.zip) | [Scope and replay](harmonic-witnesses/#verification) | [75 additional modules](harmonic-witnesses/evidence/kernel.log) |

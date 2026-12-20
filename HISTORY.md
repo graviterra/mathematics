@@ -1,5 +1,9 @@
 # Edition history
 
+## 20 December 2026 · Exact composition across finite alphabets
+
+[The alphabet construction](preprints/gaussian-flags/alphabet-routes/) assigns exactly additive bit counts to finite products without extra padding. Changes of presentation compose on all bit strings. For a fixed product, separate relabelings agree with their whole-alphabet implementations on a single set whose fraction tends to one. On [six outcomes](preprints/gaussian-flags/alphabet-routes/lean/TetraStereo/Combinatorics/RadixSix.lean#L65) the two implementations of a binary flip still differ at every stage. Passing from this word agreement to metric agreement of arbitrary paths remains open.
+
 ## 20 December 2026 · Gaussian readings indexed by infinite binary strings
 
 [The bounded sequence construction](preprints/gaussian-flags/rank-limits/) realizes a complete metric ultrapower of the generated Gaussian hull from one signed table. It preserves distances between all finite metric expressions along the selected filter. [Prefix readings](preprints/gaussian-flags/rank-limits/lean/TetraStereo/Combinatorics/PassageStreams.lean) move by √2 at every step. Distinct streams eventually remain √2 apart. [Exact matrix independence](preprints/gaussian-flags/rank-limits/lean/TetraStereo/Combinatorics/PassageSeparate.lean#L60) holds between metric closures of expressions from disjoint colors under any coloring into natural numbers. The external seed and general unequal-cell placements remain open.

@@ -66,6 +66,8 @@ A family brings together arguments, examples and checks that address the same qu
 
 ### Gaussian filtrations
 
+[**A six-way choice and two ways to flip it**](preprints/gaussian-flags/alphabet-routes/) · [Exact composition](preprints/gaussian-flags/alphabet-routes/lean/TetraStereo/Combinatorics/RadixRoutes.lean#L37) · [The six-outcome theorem](preprints/gaussian-flags/alphabet-routes/lean/TetraStereo/Combinatorics/RadixSix.lean#L65) · [Archive](preprints/gaussian-flags/alphabet-routes/reproduction.zip)
+
 [**A continuum of Gaussian readings from countably many bits**](preprints/gaussian-flags/rank-limits/) · [Arbitrary splits](preprints/gaussian-flags/rank-limits/#what-survives-an-arbitrary-split) · [246-module package](preprints/gaussian-flags/rank-limits/reproduction.zip)
 
 [**Equal-cell paths and Gaussian limits**](preprints/gaussian-flags/uniform-paths/) · [Exact independence on changing supports](preprints/gaussian-flags/uniform-paths/#exact-independence-with-changing-supports) · [186-module package](preprints/gaussian-flags/uniform-paths/reproduction.zip)
