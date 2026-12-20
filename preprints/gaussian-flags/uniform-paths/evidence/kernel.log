@@ -1,0 +1,182 @@
+MemoryMax=4294967296 MemorySwapMax=0
+info: TetraStereo/Combinatorics/GridOppositeCut.lean:92:0: 'Graviterra.GridMetric.cross_origin' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/GridOppositeCut.lean:93:0: 'Graviterra.GridMetric.opposite_energy' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/GridOppositeCut.lean:94:0: 'Graviterra.GridMetric.opposite_cross' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/GridOppositeCut.lean:95:0: 'Graviterra.GridMetric.opposite_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/GridOppositeCut.lean:96:0: 'Graviterra.GridMetric.cancel_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/GridOppositeCut.lean:97:0: 'Graviterra.GridMetric.orthogonal_cancel' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/GridOppositeCut.lean:98:0: 'Graviterra.GridMetric.balanced_opposite' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/GridOppositeCut.lean:99:0: 'Graviterra.GridMetric.orthogonal_opposite' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying TetraStereo.Combinatorics.GridOppositeCut
+MemoryPeak=604311552 SwapPeak=0
+MemoryMax=4294967296 MemorySwapMax=0
+info: TetraStereo/Combinatorics/GridPathDouble.lean:97:0: 'Graviterra.Replication.doubleTail_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/GridPathDouble.lean:98:0: 'Graviterra.Replication.tailReplication_closed' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying TetraStereo.Combinatorics.GridPathDouble
+MemoryPeak=580587520 SwapPeak=0
+MemoryMax=4294967296 MemorySwapMax=0
+info: TetraStereo/Combinatorics/GridPathLimit.lean:104:0: 'Graviterra.GridMetric.CutsTo.fixed' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/GridPathLimit.lean:105:0: 'Graviterra.GridMetric.CutsTo.joint' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/GridPathLimit.lean:106:0: 'Graviterra.GridMetric.CutsTo.tails' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/GridPathLimit.lean:107:0: 'Graviterra.GridMetric.unitCutCauchy' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/GridPathLimit.lean:108:0: 'Graviterra.GridMetric.unitCutLimit' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying TetraStereo.Combinatorics.GridPathLimit
+MemoryPeak=592535552 SwapPeak=0
+MemoryMax=4294967296 MemorySwapMax=0
+info: TetraStereo/Combinatorics/GridPathLayers.lean:114:0: 'Graviterra.GridMetric.LayerArea.measurable_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/GridPathLayers.lean:115:0: 'Graviterra.GridMetric.LayerArea.cost_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying TetraStereo.Combinatorics.GridPathLayers
+MemoryPeak=580308992 SwapPeak=0
+MemoryMax=4294967296 MemorySwapMax=0
+info: TetraStereo/Combinatorics/GridPathMarginal.lean:53:0: 'Graviterra.GridMetric.normal_of_centered' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/GridPathMarginal.lean:54:0: 'Graviterra.GridMetric.Generated.normal' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/GridPathMarginal.lean:55:0: 'Graviterra.GridMetric.zeroPair' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying TetraStereo.Combinatorics.GridPathMarginal
+MemoryPeak=585224192 SwapPeak=0
+MemoryMax=4294967296 MemorySwapMax=0
+info: TetraStereo/Combinatorics/GridAxis.lean:75:0: 'Graviterra.GridMetric.wire_opposite' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/GridAxis.lean:76:0: 'Graviterra.GridMetric.wire_energy' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/GridAxis.lean:77:0: 'Graviterra.GridMetric.wire_cross' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying TetraStereo.Combinatorics.GridAxis
+MemoryPeak=572387328 SwapPeak=0
+MemoryMax=4294967296 MemorySwapMax=0
+info: TetraStereo/Combinatorics/GridPathUniform.lean:57:0: 'Graviterra.GridMetric.rectGap' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/GridPathUniform.lean:58:0: 'Graviterra.GridMetric.CutsTo.uniform_tails' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying TetraStereo.Combinatorics.GridPathUniform
+MemoryPeak=567402496 SwapPeak=0
+MemoryMax=4294967296 MemorySwapMax=0
+info: TetraStereo/Combinatorics/GridPathFatou.lean:64:0: 'Graviterra.GridMetric.CutsTo.marginal' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/GridPathFatou.lean:65:0: 'Graviterra.GridMetric.CutsTo.cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/GridPathFatou.lean:66:0: 'Graviterra.GridMetric.CutsTo.fatou' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/GridPathFatou.lean:67:0: 'Graviterra.GridMetric.CutsTo.bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/GridPathFatou.lean:68:0: 'Graviterra.GridMetric.CutsTo.sq_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/GridPathFatou.lean:69:0: 'Graviterra.GridMetric.unitMetricLimit' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying TetraStereo.Combinatorics.GridPathFatou
+MemoryPeak=579870720 SwapPeak=0
+MemoryMax=4294967296 MemorySwapMax=0
+info: TetraStereo/Combinatorics/GridRealAxis.lean:72:0: 'Graviterra.GridMetric.component_opp' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/GridRealAxis.lean:73:0: 'Graviterra.GridMetric.component_generated' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/GridRealAxis.lean:74:0: 'Graviterra.GridMetric.component_here' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/GridRealAxis.lean:75:0: 'Graviterra.GridMetric.component_apart' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/GridRealAxis.lean:76:0: 'Graviterra.GridMetric.cross_scale' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/GridRealAxis.lean:77:0: 'Graviterra.GridMetric.component_moment' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying TetraStereo.Combinatorics.GridRealAxis
+MemoryPeak=582057984 SwapPeak=0
+MemoryMax=4294967296 MemorySwapMax=0
+info: TetraStereo/Combinatorics/GridPathGaussian.lean:84:0: 'Graviterra.GridMetric.centered_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/GridPathGaussian.lean:85:0: 'Graviterra.GridMetric.CutsTo.replication' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/GridPathGaussian.lean:86:0: 'Graviterra.GridMetric.CutsTo.gaussian' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/GridPathGaussian.lean:87:0: 'Graviterra.GridMetric.CutsTo.unitGaussian' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying TetraStereo.Combinatorics.GridPathGaussian
+MemoryPeak=588926976 SwapPeak=0
+MemoryMax=4294967296 MemorySwapMax=0
+info: TetraStereo/Combinatorics/GridPathRadius.lean:121:0: 'Graviterra.GridMetric.radius_sq' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/GridPathRadius.lean:122:0: 'Graviterra.GridMetric.radius_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/GridPathRadius.lean:123:0: 'Graviterra.GridMetric.radial_restore' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/GridPathRadius.lean:124:0: 'Graviterra.GridMetric.direction_unit' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/GridPathRadius.lean:125:0: 'Graviterra.GridMetric.polar_scaled' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/GridPathRadius.lean:126:0: 'Graviterra.GridMetric.sq_polar' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/GridPathRadius.lean:127:0: 'Graviterra.GridMetric.radius_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/GridPathRadius.lean:128:0: 'Graviterra.GridMetric.direction_cauchy' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/GridPathRadius.lean:129:0: 'Graviterra.GridMetric.Normal.rescale' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/GridPathRadius.lean:130:0: 'Graviterra.GridMetric.Normal.direction' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying TetraStereo.Combinatorics.GridPathRadius
+MemoryPeak=600854528 SwapPeak=0
+MemoryMax=4294967296 MemorySwapMax=0
+info: TetraStereo/Combinatorics/GridFlat.lean:97:0: 'Graviterra.GridMetric.linear_generated' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/GridFlat.lean:98:0: 'Graviterra.GridMetric.outside' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/GridFlat.lean:99:0: 'Graviterra.GridMetric.linear_opp' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/GridFlat.lean:100:0: 'Graviterra.GridMetric.linear_dot' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/GridFlat.lean:101:0: 'Graviterra.GridMetric.linear_sq' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/GridFlat.lean:102:0: 'Graviterra.GridMetric.standardFlat' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying TetraStereo.Combinatorics.GridFlat
+MemoryPeak=592977920 SwapPeak=0
+MemoryMax=4294967296 MemorySwapMax=0
+info: TetraStereo/Combinatorics/GridPathComplete.lean:135:0: 'Graviterra.GridMetric.normalMetricLimit' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/GridPathComplete.lean:136:0: 'Graviterra.GridMetric.normalComplete' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/GridPathComplete.lean:137:0: 'Graviterra.GridMetric.Normal.cuts_of_metric' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/GridPathComplete.lean:138:0: 'Graviterra.GridMetric.cuts_origin_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying TetraStereo.Combinatorics.GridPathComplete
+MemoryPeak=607182848 SwapPeak=0
+MemoryMax=4294967296 MemorySwapMax=0
+info: TetraStereo/Combinatorics/GridLift.lean:112:0: 'Graviterra.GridMetric.lifted_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/GridLift.lean:113:0: 'Graviterra.GridMetric.lifted_positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/GridLift.lean:114:0: 'Graviterra.GridMetric.lifted_negative' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying TetraStereo.Combinatorics.GridLift
+MemoryPeak=569044992 SwapPeak=0
+MemoryMax=4294967296 MemorySwapMax=0
+info: TetraStereo/Combinatorics/GridMovingCut.lean:73:0: 'Graviterra.GridMetric.moving_of_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/GridMovingCut.lean:74:0: 'Graviterra.GridMetric.moving_cut' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying TetraStereo.Combinatorics.GridMovingCut
+MemoryPeak=586592256 SwapPeak=0
+MemoryMax=4294967296 MemorySwapMax=0
+info: TetraStereo/Combinatorics/GridPathPairLimit.lean:93:0: 'Graviterra.GridMetric.gaussianMetricLimit' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/GridPathPairLimit.lean:94:0: 'Graviterra.GridMetric.Generated.mem_hull' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/GridPathPairLimit.lean:95:0: 'Graviterra.GridMetric.hullNormal' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/GridPathPairLimit.lean:96:0: 'Graviterra.GridMetric.hullComplete' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/GridPathPairLimit.lean:97:0: 'Graviterra.GridMetric.hullApprox' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/GridPathPairLimit.lean:98:0: 'Graviterra.GridMetric.generatedMetricLimit' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/GridPathPairLimit.lean:99:0: 'Graviterra.GridMetric.hullGaussian' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying TetraStereo.Combinatorics.GridPathPairLimit
+MemoryPeak=578277376 SwapPeak=0
+MemoryMax=4294967296 MemorySwapMax=0
+info: TetraStereo/Combinatorics/GridTriple.lean:71:0: 'Graviterra.GridMetric.threeConjugate' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying TetraStereo.Combinatorics.GridTriple
+MemoryPeak=564486144 SwapPeak=0
+MemoryMax=4294967296 MemorySwapMax=0
+info: TetraStereo/Combinatorics/GridPathHull.lean:84:0: 'Graviterra.GridMetric.hullCenter' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/GridPathHull.lean:85:0: 'Graviterra.GridMetric.hullScale' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/GridPathHull.lean:86:0: 'Graviterra.GridMetric.hullAdd' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/GridPathHull.lean:87:0: 'Graviterra.GridMetric.hullMidpoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/GridPathHull.lean:88:0: 'Graviterra.GridMetric.Generated.relabel' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/GridPathHull.lean:89:0: 'Graviterra.GridMetric.hullRelabel' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying TetraStereo.Combinatorics.GridPathHull
+MemoryPeak=596541440 SwapPeak=0
+MemoryMax=4294967296 MemorySwapMax=0
+info: TetraStereo/Combinatorics/GridStandard.lean:87:0: 'Graviterra.GridMetric.flat_single' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/GridStandard.lean:88:0: 'Graviterra.GridMetric.flat_insert' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/GridStandard.lean:89:0: 'Graviterra.GridMetric.relabel_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/GridStandard.lean:90:0: 'Graviterra.GridMetric.relabel_bit' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/GridStandard.lean:91:0: 'Graviterra.GridMetric.flat_gate' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying TetraStereo.Combinatorics.GridStandard
+MemoryPeak=594173952 SwapPeak=0
+MemoryMax=4294967296 MemorySwapMax=0
+info: TetraStereo/Combinatorics/GridCubeBlock.lean:66:0: 'Graviterra.GridMetric.onCube_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/GridCubeBlock.lean:67:0: 'Graviterra.GridMetric.cubeBlock' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying TetraStereo.Combinatorics.GridCubeBlock
+MemoryPeak=570740736 SwapPeak=0
+MemoryMax=4294967296 MemorySwapMax=0
+info: TetraStereo/Combinatorics/GridCubePad.lean:108:0: 'Graviterra.GridMetric.spare_active' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/GridCubePad.lean:109:0: 'Graviterra.GridMetric.spare_action' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/GridCubePad.lean:110:0: 'Graviterra.GridMetric.family' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying TetraStereo.Combinatorics.GridCubePad
+MemoryPeak=582115328 SwapPeak=0
+MemoryMax=4294967296 MemorySwapMax=0
+info: TetraStereo/Combinatorics/GridLocated.lean:109:0: 'Graviterra.GridMetric.Located.generated' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/GridLocated.lean:110:0: 'Graviterra.GridMetric.Located.based' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/GridLocated.lean:111:0: 'Graviterra.GridMetric.Located.form' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/GridLocated.lean:112:0: 'Graviterra.GridMetric.Located.rename' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/GridLocated.lean:113:0: 'Graviterra.GridMetric.path_located' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying TetraStereo.Combinatorics.GridLocated
+MemoryPeak=585109504 SwapPeak=0
+MemoryMax=4294967296 MemorySwapMax=0
+info: TetraStereo/Combinatorics/GridUniformPaths.lean:78:0: 'Graviterra.GridMetric.path_eval' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/GridUniformPaths.lean:79:0: 'Graviterra.GridMetric.path_distance' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/GridUniformPaths.lean:80:0: 'Graviterra.GridMetric.path_energy' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/GridUniformPaths.lean:81:0: 'Graviterra.GridMetric.path_normal' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/GridUniformPaths.lean:82:0: 'Graviterra.GridMetric.path_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/GridUniformPaths.lean:83:0: 'Graviterra.GridMetric.path_independent' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/GridUniformPaths.lean:84:0: 'Graviterra.GridMetric.path_action' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/GridUniformPaths.lean:85:0: 'Graviterra.GridMetric.path_scale' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/GridUniformPaths.lean:86:0: 'Graviterra.GridMetric.path_lift' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/GridUniformPaths.lean:87:0: 'Graviterra.GridMetric.path_shift' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying TetraStereo.Combinatorics.GridUniformPaths
+MemoryPeak=572743680 SwapPeak=0
+MemoryMax=4294967296 MemorySwapMax=0
+info: TetraStereo/Combinatorics/GridMovingProduct.lean:81:0: 'Graviterra.GridMetric.movingTerm' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/GridMovingProduct.lean:82:0: 'Graviterra.GridMetric.located_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/GridMovingProduct.lean:83:0: 'Graviterra.GridMetric.LocatedLimit.mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/GridMovingProduct.lean:84:0: 'Graviterra.GridMetric.LocatedLimit.cut' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/GridMovingProduct.lean:85:0: 'Graviterra.GridMetric.movingProduct' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying TetraStereo.Combinatorics.GridMovingProduct
+MemoryPeak=588480512 SwapPeak=0

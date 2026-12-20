@@ -66,6 +66,8 @@ A family brings together arguments, examples and checks that address the same qu
 
 ### Gaussian filtrations
 
+[**Equal-cell paths and Gaussian limits**](preprints/gaussian-flags/uniform-paths/) · [Exact independence on changing supports](preprints/gaussian-flags/uniform-paths/#exact-independence-with-changing-supports) · [186-module package](preprints/gaussian-flags/uniform-paths/reproduction.zip)
+
 [**Gaussian pairs of compound readings**](preprints/gaussian-flags/harmonic-witnesses/) · [Fixed geometry and external dependency](preprints/gaussian-flags/harmonic-witnesses/#what-supplies-the-table) · [162-module package](preprints/gaussian-flags/harmonic-witnesses/reproduction.zip)
 
 [**One signed table for every primitive pair**](preprints/gaussian-flags/signed-selection/) · [Harmonic stage hypotheses](preprints/gaussian-flags/signed-selection/#where-the-existence-proof-stands) · [Replay](preprints/gaussian-flags/signed-selection/reproduction.zip)

@@ -1,5 +1,9 @@
 # Edition history
 
+## 20 December 2026 · Equal-cell paths and Gaussian limits
+
+[The path construction](preprints/gaussian-flags/uniform-paths/) realizes the signed Euclidean charts and padded actions for paths of equal-size cells on a binary cube, given a table satisfying the signed tests. The metric closure of generated readings is complete, with a centered Gaussian law for every pair. [Matrix independence](preprints/gaussian-flags/uniform-paths/lean/TetraStereo/Combinatorics/GridMovingProduct.lean#L66) persists for limits of two families with supports disjoint at corresponding stages. The [24 additional replays](preprints/gaussian-flags/uniform-paths/evidence/kernel.log) leave the external seed and general unequal-cell construction open.
+
 ## 20 December 2026 · Gaussian pairs with shared inputs
 
 [Harmonic witnesses](preprints/gaussian-flags/harmonic-witnesses/) establish finite feasibility given one fixed score geometry. In each table satisfying the signed tests, Lean proves that any two finite expressions formed by scaling and adding signed readings have a centered joint Gaussian law. The proof handles repeated inputs and keeps the order of addition explicit. [75 additional replays](preprints/gaussian-flags/harmonic-witnesses/evidence/kernel.log) also cover closed grids, the three-bit symmetry and a finite formula for path variance. Deriving the starting geometry from the external represented model and completing the path construction remain open in Lean.

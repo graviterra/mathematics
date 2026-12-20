@@ -132,6 +132,8 @@ On 1,470 sites two damaged patterns with different original prime periods agree 
 
 ### Gaussian filtrations and independence · 19 December 2026
 
+[**What survives when the coordinates change?**](gaussian-flags/uniform-paths/) Equal-cell paths on binary cubes, the complete metric closure of generated readings and exact matrix products on changing disjoint supports. [Assumptions and open steps](gaussian-flags/uniform-paths/#remaining-obligations)
+
 [**When two compound readings must be Gaussian**](gaussian-flags/harmonic-witnesses/) A midpoint argument makes copying commute with each bracketed sum, even for readings that share inputs. Includes [finite feasibility from a fixed geometry](gaussian-flags/harmonic-witnesses/#what-supplies-the-table) and a [path variance formula](gaussian-flags/harmonic-witnesses/#a-finite-formula-for-a-path).
 
 [**All primitive signed pairs**](gaussian-flags/signed-selection/) One feasibility premise gives exact independent products, two gate intersections and a Gaussian law for every primitive pair. [Remaining obligations](gaussian-flags/signed-selection/#where-the-existence-proof-stands) · [Combined archive](gaussian-flags/signed-selection/reproduction.zip)
