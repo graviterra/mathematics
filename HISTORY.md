@@ -1,5 +1,9 @@
 # Edition history
 
+## 20 December 2026 · What survives when you copy the whole experiment?
+
+[Matrix replication](preprints/gaussian-flags/replication/) holds for equal-cell readings on disjoint finite alphabet blocks, including expressions mixing several blocks before taking real cuts. Every block may have its own positive copy count. [The sign criterion](preprints/gaussian-flags/replication/lean/TetraStereo/Combinatorics/LossRerouteSharp.lean#L84) explains why a transfer of signed schedules must account for the complement. The proof starts from a signed table. Identifying mixed sums with readings of the corresponding product paths remains open.
+
 ## 20 December 2026 · Equal-cell paths on every nonempty finite alphabet
 
 [The path construction](preprints/gaussian-flags/finite-paths/) starts with a signed table. For a fixed clock and placement, the reading of each equal-cell path is independent of the digit code. Nested paths have the entropy-weighted metric and add by pairwise loss times. [A strict majority of leaves](preprints/gaussian-flags/finite-paths/lean/TetraStereo/Combinatorics/TreeExtendMajority.lean) suffices to extend a partial match between equally sized binary trees. [Exactly half can fail](preprints/gaussian-flags/finite-paths/lean/TetraStereo/Combinatorics/TreeExtendSharp.lean#L62). The archive includes the corrected display-equation formatting of the coding stability note. The preceding archive remains unchanged.
