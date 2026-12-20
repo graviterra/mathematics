@@ -66,6 +66,8 @@ A family brings together arguments, examples and checks that address the same qu
 
 ### Gaussian filtrations
 
+[**A reading for every finite equal-cell path**](preprints/gaussian-flags/finite-paths/) · [Metric, separation and sums](preprints/gaussian-flags/finite-paths/lean/TetraStereo/Combinatorics/LossGridReading.lean) · [347-module archive](preprints/gaussian-flags/finite-paths/reproduction.zip)
+
 [**Different finite maps, one Gaussian reading**](preprints/gaussian-flags/bit-stability/) · [Five checked statements](preprints/gaussian-flags/bit-stability/lean/TetraStereo/Combinatorics/StableReadings.lean) · [312-module archive](preprints/gaussian-flags/bit-stability/reproduction.zip)
 
 [**A six-way choice and two ways to flip it**](preprints/gaussian-flags/alphabet-routes/) · [Exact composition](preprints/gaussian-flags/alphabet-routes/lean/TetraStereo/Combinatorics/RadixRoutes.lean#L37) · [The six-outcome theorem](preprints/gaussian-flags/alphabet-routes/lean/TetraStereo/Combinatorics/RadixSix.lean#L65) · [Archive](preprints/gaussian-flags/alphabet-routes/reproduction.zip)

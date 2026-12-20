@@ -2,6 +2,8 @@
 
 **Graviterra · Research with ChatGPT Astra · 16–20 December 2026**
 
+[**A reading for every finite equal-cell path**](finite-paths/) How much changes if you remember a dial setting one unit longer? For three settings the squared distance is log₂ 3. For a coin it is 1. Given the signed table, Lean constructs readings on arbitrary finite nonempty alphabets, proves [coding independence](finite-paths/lean/TetraStereo/Combinatorics/LossGridIntrinsic.lean#L67) for fixed clock and placement, and verifies the metric and addition laws within a common refinement chain. Disjoint bit supports retain [exact rank products](finite-paths/lean/TetraStereo/Combinatorics/LossGridBlocks.lean#L51). The external input and the full replication laws remain open.
+
 [**Different finite maps, one Gaussian reading**](bit-stability/) The two coin flips yield exactly the same limiting reading even though their finite maps always differ. Lean derives [a dimension-independent error bound](bit-stability/lean/TetraStereo/Combinatorics/StableReadings.lean#L14) from the signed table and proves [agreement on finite products](bit-stability/lean/TetraStereo/Combinatorics/StableReadings.lean#L30) for schedules with bounded original and translated energies. The external starting model remains open.
 
 [**A six-way choice and two ways to flip it**](alphabet-routes/) A coin and a dial give six outcomes. After binary encoding, the local and global coin flips differ at every stage, yet their agreement tends to one. [Lean proves both statements together](alphabet-routes/lean/TetraStereo/Combinatorics/RadixSix.lean#L65). The construction also gives exact composition of changes of presentation for arbitrary finite alphabets. The path comparison above covers equal-cell paths on the encoded binary blocks.
@@ -75,6 +77,7 @@ We use the terminology of Ulam.ai, [*Shtukas over Spec Z*, §§4–5](https://ww
 
 | Package | Sources and scope | Recorded Lean replay |
 |---|---|---|
+| [Equal groups on every finite alphabet](finite-paths/reproduction.zip) | [Scope and replay](finite-paths/#verification) | [35 additional modules](finite-paths/evidence/kernel.log) |
 | [Different maps, one Gaussian reading](bit-stability/reproduction.zip) | [Scope and replay](bit-stability/#verification) | [55 additional modules](bit-stability/evidence/kernel.log) |
 | [Two ways to flip a six-way choice](alphabet-routes/reproduction.zip) | [Scope and replay](alphabet-routes/#verification) | [11 additional modules](alphabet-routes/evidence/kernel.log) |
 | [A continuum of Gaussian readings](rank-limits/reproduction.zip) | [Scope and replay](rank-limits/#verification) | [60 additional modules](rank-limits/evidence/kernel.log) |

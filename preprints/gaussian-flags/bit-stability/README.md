@@ -12,9 +12,9 @@ A coin and a dial with three settings give six possible outcomes. [Two binary im
 
 Ask two balanced yes-or-no questions on the same finite binary cube. Write r for the fraction of inputs on which the answers differ and d for the metric distance between their positive, zero-threshold readings. Then
 
-$
+$$
 d^4 \le 2^{21} r.
-$
+$$
 
 [This bound](lean/TetraStereo/Combinatorics/StableReadings.lean#L14) is uniform in the size of the cube. We make no claim that its constant or exponent is optimal. The proof derives continuity from the signed table. It requires no separate continuity, selector or median-overlap hypothesis.
 
@@ -32,9 +32,9 @@ Take q = 4ᵏ contexts, with k positive. The observation B reports the context a
 
 Give bit i a signed weight xᵢ. Translate all weights by the same b so yᵢ = xᵢ + b is nonnegative. Translation preserves distance. Let E be the sum of yᵢ² and let L be the sum of yᵢ²rᵢ, where rᵢ is the fraction on which the two inverse encodings give different answers at position i. For the distance D between the full readings, [the weighted estimate](lean/TetraStereo/Combinatorics/FairBridgeWeighted.lean) gives
 
-$
+$$
 D^2 \le 1024\sqrt{2 E L}.
-$
+$$
 
 If the original and translated energies stay bounded and L tends to zero, the squared distance tends to zero in the [ordinary sense](lean/TetraStereo/Combinatorics/FairBridgeMean.lean). Hence the readings [coincide in the passage space](lean/TetraStereo/Combinatorics/StableReadings.lean#L22). This criterion permits some individual answers to be wrong everywhere, provided their total translated energy vanishes.
 

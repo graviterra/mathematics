@@ -1,4 +1,4 @@
-b26f44e1b02d5afcc01a18da34ebb6cac0565a613348d30b2d6e290daaaedca7  ./README.md
+86a2dae3797c3d0e24bf788f0468c29fcb8ac9452059ef61fcdb250d2e0936c6  ./README.md
 0d31c2a7a04190aff9d6929a70bf4377d5f3e7c02b5c264943d9aeebe84652c0  ./evidence/kernel.log
 fdd04516c85cbfb2e82ca8253273c643ccda1dfb94932e576c2d8a49dcba4c9c  ./lean/TetraStereo/Combinatorics/FairBridgeAction.lean
 e186bfef0ebc5e379e5a2e9d806fa9e89a10e48aa29674c7ceb2df67e65c13e6  ./lean/TetraStereo/Combinatorics/FairBridgeCancel.lean

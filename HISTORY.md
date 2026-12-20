@@ -1,5 +1,9 @@
 # Edition history
 
+## 20 December 2026 · Equal-cell paths on every nonempty finite alphabet
+
+[The path construction](preprints/gaussian-flags/finite-paths/) starts with a signed table. For a fixed clock and placement, the reading of each equal-cell path is independent of the digit code. Nested paths have the entropy-weighted metric and add by pairwise loss times. [A strict majority of leaves](preprints/gaussian-flags/finite-paths/lean/TetraStereo/Combinatorics/TreeExtendMajority.lean) suffices to extend a partial match between equally sized binary trees. [Exactly half can fail](preprints/gaussian-flags/finite-paths/lean/TetraStereo/Combinatorics/TreeExtendSharp.lean#L62). The archive includes the corrected display-equation formatting of the coding stability note. The preceding archive remains unchanged.
+
 ## 20 December 2026 · Different finite maps, one Gaussian reading
 
 [The continuity theorem](preprints/gaussian-flags/bit-stability/) derives a fourth-power distance bound from the signed table using a single split and two controls. A weighted comparison yields exact equality of limiting readings for the local and global product actions, including [the coin flip that differs at every stage](preprints/gaussian-flags/bit-stability/lean/TetraStereo/Combinatorics/StableReadings.lean#L37). The comparison covers bounded schedules on encoded blocks. The [external represented input](preprints/gaussian-flags/bit-stability/#the-separate-existence-question) and the full path laws remain separate obligations.
