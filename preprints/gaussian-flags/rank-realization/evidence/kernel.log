@@ -1,0 +1,525 @@
+MemoryMax=4294967296 MemorySwapMax=0
+info: TetraStereo/Combinatorics/RankForcing.lean:224:0: 'Graviterra.RankForcing.Scheme.conservative' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/RankForcing.lean:225:0: 'Graviterra.RankForcing.Scheme.realize' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/RankForcing.lean:226:0: 'Graviterra.RankForcing.Scheme.separates' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying TetraStereo.Combinatorics.RankForcing
+MemoryPeak=414388224 SwapPeak=0
+MemoryMax=4294967296 MemorySwapMax=0
+info: TetraStereo/Combinatorics/RationalPoints.lean:160:0: 'Graviterra.RationalPoints.Points.mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/RationalPoints.lean:161:0: 'Graviterra.RationalPoints.Points.image' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/RationalPoints.lean:162:0: 'Graviterra.RationalPoints.Points.sup' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying TetraStereo.Combinatorics.RationalPoints
+MemoryPeak=426344448 SwapPeak=0
+MemoryMax=4294967296 MemorySwapMax=0
+info: TetraStereo/Combinatorics/Cylinder.lean:127:0: 'Graviterra.RankForcing.Cylinders.fiber' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/Cylinder.lean:128:0: 'Graviterra.RankForcing.Wires.job' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying TetraStereo.Combinatorics.Cylinder
+MemoryPeak=423542784 SwapPeak=0
+MemoryMax=4294967296 MemorySwapMax=0
+info: TetraStereo/Combinatorics/FreshBlocks.lean:170:0: 'Graviterra.RankForcing.Requests.fillJob' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FreshBlocks.lean:171:0: 'Graviterra.RankForcing.Requests.witnesses' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying TetraStereo.Combinatorics.FreshBlocks
+MemoryPeak=451411968 SwapPeak=0
+MemoryMax=4294967296 MemorySwapMax=0
+info: TetraStereo/Combinatorics/Faithful.lean:148:0: 'Graviterra.RankForcing.Language.reflects' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/Faithful.lean:149:0: 'Graviterra.RankForcing.Language.uniqueRank' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying TetraStereo.Combinatorics.Faithful
+MemoryPeak=440057856 SwapPeak=0
+MemoryMax=4294967296 MemorySwapMax=0
+info: TetraStereo/Combinatorics/Realization.lean:122:0: 'Graviterra.RankForcing.Operators.inclusion' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/Realization.lean:123:0: 'Graviterra.RankForcing.Operators.images' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/Realization.lean:124:0: 'Graviterra.RankForcing.Operators.sums' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying TetraStereo.Combinatorics.Realization
+MemoryPeak=441430016 SwapPeak=0
+MemoryMax=4294967296 MemorySwapMax=0
+info: TetraStereo/Combinatorics/FiniteRanks.lean:271:0: 'Graviterra.RankForcing.Table.common' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FiniteRanks.lean:272:0: 'Graviterra.RankForcing.Table.language' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying TetraStereo.Combinatorics.FiniteRanks
+MemoryPeak=456921088 SwapPeak=0
+MemoryMax=4294967296 MemorySwapMax=0
+info: TetraStereo/Combinatorics/StrictRanks.lean:81:0: 'Graviterra.RankForcing.Table.codes' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/StrictRanks.lean:82:0: 'Graviterra.RankForcing.Table.representation' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying TetraStereo.Combinatorics.StrictRanks
+MemoryPeak=419926016 SwapPeak=0
+MemoryMax=4294967296 MemorySwapMax=0
+info: TetraStereo/Combinatorics/ProductRaw.lean:90:0: 'Graviterra.RankForcing.ProductRaw.le_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/ProductRaw.lean:91:0: 'Graviterra.RankForcing.ProductRaw.pack_top' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/ProductRaw.lean:92:0: 'Graviterra.RankForcing.ProductRaw.pack_bot' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/ProductRaw.lean:93:0: 'Graviterra.RankForcing.ProductRaw.pack_sup' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/ProductRaw.lean:94:0: 'Graviterra.RankForcing.ProductRaw.pack_inf' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/ProductRaw.lean:95:0: 'Graviterra.RankForcing.ProductRaw.pack_push' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/ProductRaw.lean:96:0: 'Graviterra.RankForcing.ProductRaw.pack_pull' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying TetraStereo.Combinatorics.ProductRaw
+MemoryPeak=413941760 SwapPeak=0
+MemoryMax=4294967296 MemorySwapMax=0
+info: TetraStereo/Combinatorics/RankMetric.lean:108:0: 'Graviterra.RankForcing.Table.lossTri' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/RankMetric.lean:109:0: 'Graviterra.RankForcing.Table.dPush' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/RankMetric.lean:110:0: 'Graviterra.RankForcing.Table.dMeet' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying TetraStereo.Combinatorics.RankMetric
+MemoryPeak=466010112 SwapPeak=0
+MemoryMax=4294967296 MemorySwapMax=0
+info: TetraStereo/Combinatorics/RankSequence.lean:111:0: 'Graviterra.RankForcing.Table.seqTable' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/RankSequence.lean:112:0: 'Graviterra.RankForcing.Table.dense' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying TetraStereo.Combinatorics.RankSequence
+MemoryPeak=454656000 SwapPeak=0
+MemoryMax=4294967296 MemorySwapMax=0
+info: TetraStereo/Combinatorics/RankComplete.lean:83:0: 'Graviterra.RankForcing.Table.complete' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/RankComplete.lean:84:0: 'Graviterra.RankForcing.Table.orderClosed' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying TetraStereo.Combinatorics.RankComplete
+MemoryPeak=458121216 SwapPeak=0
+MemoryMax=4294967296 MemorySwapMax=0
+info: TetraStereo/Combinatorics/RankFamily.lean:124:0: 'Graviterra.RankForcing.Table.ascending' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/RankFamily.lean:125:0: 'Graviterra.RankForcing.Table.descending' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/RankFamily.lean:126:0: 'Graviterra.RankForcing.Table.sizeStrict' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying TetraStereo.Combinatorics.RankFamily
+MemoryPeak=456269824 SwapPeak=0
+MemoryMax=4294967296 MemorySwapMax=0
+info: TetraStereo/Combinatorics/RankDirected.lean:198:0: 'Graviterra.RankDirected.directedSequence' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/RankDirected.lean:199:0: 'Graviterra.RankDirected.finiteSubjoins' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/RankDirected.lean:200:0: 'Graviterra.RankDirected.complete' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/RankDirected.lean:201:0: 'Graviterra.RankDirected.rank_sSup' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/RankDirected.lean:202:0: 'Graviterra.RankDirected.rank_sInf' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/RankDirected.lean:203:0: 'Graviterra.RankDirected.tendsto_iSup' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/RankDirected.lean:204:0: 'Graviterra.RankDirected.tendsto_iInf' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying TetraStereo.Combinatorics.RankDirected
+MemoryPeak=459407360 SwapPeak=0
+MemoryMax=4294967296 MemorySwapMax=0
+info: TetraStereo/Combinatorics/RankBoxes.lean:121:0: 'Graviterra.RankForcing.Table.rawBox' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/RankBoxes.lean:122:0: 'Graviterra.RankForcing.Table.relBox' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/RankBoxes.lean:123:0: 'Graviterra.RankForcing.Table.stageBox' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/RankBoxes.lean:124:0: 'Graviterra.RankForcing.Table.boxRank' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/RankBoxes.lean:125:0: 'Graviterra.RankForcing.Table.representedBox' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying TetraStereo.Combinatorics.RankBoxes
+MemoryPeak=459636736 SwapPeak=0
+MemoryMax=4294967296 MemorySwapMax=0
+info: TetraStereo/Combinatorics/TermTable.lean:205:0: 'Graviterra.RankForcing.Term.aggregate_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/TermTable.lean:206:0: 'Graviterra.RankForcing.Term.aggregate_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/TermTable.lean:207:0: 'Graviterra.RankForcing.Term.table' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/TermTable.lean:208:0: 'Graviterra.RankForcing.Term.universal' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/TermTable.lean:209:0: 'Graviterra.RankForcing.Term.raw_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/TermTable.lean:210:0: 'Graviterra.RankForcing.Term.realized_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying TetraStereo.Combinatorics.TermTable
+MemoryPeak=442806272 SwapPeak=0
+MemoryMax=4294967296 MemorySwapMax=0
+info: TetraStereo/Combinatorics/RankBranch.lean:96:0: 'Graviterra.RankBranch.Search.stabilizes' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/RankBranch.lean:97:0: 'Graviterra.RankBranch.Search.survives' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/RankBranch.lean:98:0: 'Graviterra.RankBranch.Search.consistent' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/RankBranch.lean:99:0: 'Graviterra.RankBranch.Search.least' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying TetraStereo.Combinatorics.RankBranch
+MemoryPeak=322736128 SwapPeak=0
+MemoryMax=4294967296 MemorySwapMax=0
+info: TetraStereo/Combinatorics/BoxTree.lean:282:0: 'Graviterra.BoxTree.position_formula' depends on axioms: [propext, Quot.sound]
+info: TetraStereo/Combinatorics/BoxTree.lean:283:0: 'Graviterra.BoxTree.position_lt_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/BoxTree.lean:284:0: 'Graviterra.BoxTree.position_diagonal' depends on axioms: [propext, Quot.sound]
+info: TetraStereo/Combinatorics/BoxTree.lean:285:0: 'Graviterra.BoxTree.diagonal_position' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/BoxTree.lean:286:0: 'Graviterra.BoxTree.encloses' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/BoxTree.lean:287:0: 'Graviterra.BoxTree.tree' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying TetraStereo.Combinatorics.BoxTree
+MemoryPeak=545841152 SwapPeak=0
+MemoryMax=4294967296 MemorySwapMax=0
+info: TetraStereo/Combinatorics/BoxLimit.lean:169:0: 'Graviterra.BoxTree.endpoints' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/BoxLimit.lean:170:0: 'Graviterra.BoxTree.converges' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/BoxLimit.lean:171:0: 'Graviterra.BoxTree.complete' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/BoxLimit.lean:172:0: 'Graviterra.BoxTree.solves' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/BoxLimit.lean:173:0: 'Graviterra.BoxTree.exactProduct' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying TetraStereo.Combinatorics.BoxLimit
+MemoryPeak=452780032 SwapPeak=0
+MemoryMax=4294967296 MemorySwapMax=0
+info: TetraStereo/Combinatorics/BoxClosed.lean:162:0: 'Graviterra.BoxTree.allClosed' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/BoxClosed.lean:163:0: 'Graviterra.BoxTree.exactOfApprox' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/BoxClosed.lean:164:0: 'Graviterra.BoxTree.independentOfApprox' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/BoxClosed.lean:165:0: 'Graviterra.BoxTree.fromStages' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/BoxClosed.lean:166:0: 'Graviterra.BoxTree.robustRefutation' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying TetraStereo.Combinatorics.BoxClosed
+MemoryPeak=470671360 SwapPeak=0
+MemoryMax=4294967296 MemorySwapMax=0
+info: TetraStereo/Combinatorics/BoxExample.lean:74:0: 'Graviterra.BoxTree.Example.firstDigits' does not depend on any axioms
+info: TetraStereo/Combinatorics/BoxExample.lean:75:0: 'Graviterra.BoxTree.Example.selected' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/BoxExample.lean:76:0: 'Graviterra.BoxTree.Example.falseHalfRejected' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying TetraStereo.Combinatorics.BoxExample
+MemoryPeak=458465280 SwapPeak=0
+MemoryMax=4294967296 MemorySwapMax=0
+info: TetraStereo/Combinatorics/BoxTerms.lean:237:0: 'Graviterra.BoxTerms.countable' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/BoxTerms.lean:238:0: 'Graviterra.BoxTerms.enumeration' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/BoxTerms.lean:239:0: 'Graviterra.BoxTerms.rules' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/BoxTerms.lean:240:0: 'Graviterra.BoxTerms.selectedProduct' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/BoxTerms.lean:241:0: 'Graviterra.BoxTerms.selectedInc' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/BoxTerms.lean:242:0: 'Graviterra.BoxTerms.selectedLimit' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/BoxTerms.lean:243:0: 'Graviterra.BoxTerms.jointProduct' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/BoxTerms.lean:244:0: 'Graviterra.BoxTerms.jointExtra' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/BoxTerms.lean:245:0: 'Graviterra.BoxTerms.equivalent' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying TetraStereo.Combinatorics.BoxTerms
+MemoryPeak=489127936 SwapPeak=0
+MemoryMax=4294967296 MemorySwapMax=0
+info: TetraStereo/Combinatorics/UniversalPP.lean:163:0: 'Graviterra.UniversalPP.System.lift' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/UniversalPP.lean:164:0: 'Graviterra.UniversalPP.transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/UniversalPP.lean:165:0: 'Graviterra.UniversalPP.inclusion_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying TetraStereo.Combinatorics.UniversalPP
+MemoryPeak=419467264 SwapPeak=0
+MemoryMax=4294967296 MemorySwapMax=0
+info: TetraStereo/Combinatorics/UniversalPPSolve.lean:133:0: 'Graviterra.UniversalPP.Solver.solve' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying TetraStereo.Combinatorics.UniversalPPSolve
+MemoryPeak=424374272 SwapPeak=0
+MemoryMax=4294967296 MemorySwapMax=0
+info: TetraStereo/Combinatorics/UniversalPPDecision.lean:111:0: 'Graviterra.UniversalPP.System.check_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/UniversalPPDecision.lean:112:0: 'Graviterra.UniversalPP.System.witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying TetraStereo.Combinatorics.UniversalPPDecision
+MemoryPeak=430370816 SwapPeak=0
+MemoryMax=4294967296 MemorySwapMax=0
+info: TetraStereo/Combinatorics/BorrowedBit.lean:108:0: 'Graviterra.BorrowedBit.restore' depends on axioms: [propext, Quot.sound]
+info: TetraStereo/Combinatorics/BorrowedBit.lean:109:0: 'Graviterra.BorrowedBit.removeControl' depends on axioms: [propext, Quot.sound]
+info: TetraStereo/Combinatorics/BorrowedBit.lean:110:0: 'Graviterra.BorrowedBit.allControls' depends on axioms: [propext, Quot.sound]
+replaying TetraStereo.Combinatorics.BorrowedBit
+MemoryPeak=351723520 SwapPeak=0
+MemoryMax=4294967296 MemorySwapMax=0
+info: TetraStereo/Combinatorics/TwoMedians.lean:79:0: 'Graviterra.TwoMedians.zeroDistance' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/TwoMedians.lean:80:0: 'Graviterra.TwoMedians.edge' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying TetraStereo.Combinatorics.TwoMedians
+MemoryPeak=486645760 SwapPeak=0
+MemoryMax=4294967296 MemorySwapMax=0
+info: TetraStereo/Combinatorics/CubeSymmetry.lean:222:0: 'Graviterra.CubeSymmetry.bothTotals' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/CubeSymmetry.lean:223:0: 'Graviterra.CubeSymmetry.allDimensions' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying TetraStereo.Combinatorics.CubeSymmetry
+MemoryPeak=489730048 SwapPeak=0
+MemoryMax=4294967296 MemorySwapMax=0
+info: TetraStereo/Combinatorics/CubePaths.lean:236:0: 'Graviterra.CubePaths.factor' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/CubePaths.lean:237:0: 'Graviterra.CubePaths.level' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/CubePaths.lean:238:0: 'Graviterra.CubePaths.signedPaths' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/CubePaths.lean:239:0: 'Graviterra.CubePaths.intrinsic' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying TetraStereo.Combinatorics.CubePaths
+MemoryPeak=516988928 SwapPeak=0
+MemoryMax=4294967296 MemorySwapMax=0
+info: TetraStereo/Combinatorics/CubeAdapt.lean:182:0: 'Graviterra.CubeAdapt.adaptFamily' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/CubeAdapt.lean:183:0: 'Graviterra.CubeAdapt.splitBits' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/CubeAdapt.lean:184:0: 'Graviterra.CubeAdapt.adapt' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/CubeAdapt.lean:185:0: 'Graviterra.CubeAdapt.adaptAll' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying TetraStereo.Combinatorics.CubeAdapt
+MemoryPeak=510349312 SwapPeak=0
+MemoryMax=4294967296 MemorySwapMax=0
+info: TetraStereo/Combinatorics/CubeAdaptPaths.lean:156:0: 'Graviterra.CubeAdapt.Adapted.canonical' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/CubeAdaptPaths.lean:157:0: 'Graviterra.CubeAdapt.Path.cut' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/CubeAdaptPaths.lean:158:0: 'Graviterra.CubeAdapt.Path.coordinates' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/CubeAdaptPaths.lean:159:0: 'Graviterra.CubeAdapt.Path.common' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/CubeAdaptPaths.lean:160:0: 'Graviterra.CubeAdapt.Path.uniqueReading' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying TetraStereo.Combinatorics.CubeAdaptPaths
+MemoryPeak=491532288 SwapPeak=0
+MemoryMax=4294967296 MemorySwapMax=0
+info: TetraStereo/Combinatorics/CubeChart.lean:159:0: 'Graviterra.CubeChart.Cone.contraction' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/CubeChart.lean:160:0: 'Graviterra.CubeChart.Flat.add' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/CubeChart.lean:161:0: 'Graviterra.CubeChart.Flat.translate' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying TetraStereo.Combinatorics.CubeChart
+MemoryPeak=513961984 SwapPeak=0
+MemoryMax=4294967296 MemorySwapMax=0
+info: TetraStereo/Combinatorics/CubeChartAction.lean:165:0: 'Graviterra.CubeChart.Block.chart' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/CubeChartAction.lean:166:0: 'Graviterra.CubeChart.Family.product' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/CubeChartAction.lean:167:0: 'Graviterra.CubeChart.Family.shift' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying TetraStereo.Combinatorics.CubeChartAction
+MemoryPeak=492982272 SwapPeak=0
+MemoryMax=4294967296 MemorySwapMax=0
+info: TetraStereo/Combinatorics/CubeChartPaths.lean:141:0: 'Graviterra.CubeChart.Family.value' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/CubeChartPaths.lean:142:0: 'Graviterra.CubeChart.Family.euclidean' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/CubeChartPaths.lean:143:0: 'Graviterra.CubeChart.Family.relabel' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/CubeChartPaths.lean:144:0: 'Graviterra.CubeChart.Family.rescale' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/CubeChartPaths.lean:145:0: 'Graviterra.CubeChart.Family.lift' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/CubeChartPaths.lean:146:0: 'Graviterra.CubeChart.Family.shift_isometry' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying TetraStereo.Combinatorics.CubeChartPaths
+MemoryPeak=504864768 SwapPeak=0
+MemoryMax=4294967296 MemorySwapMax=0
+info: TetraStereo/Combinatorics/RankLimit.lean:59:0: 'Graviterra.RankLimit.balance' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/RankLimit.lean:60:0: 'Graviterra.RankLimit.converges' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/RankLimit.lean:61:0: 'Graviterra.RankLimit.error' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/RankLimit.lean:62:0: 'Graviterra.RankLimit.exactBox' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying TetraStereo.Combinatorics.RankLimit
+MemoryPeak=431132672 SwapPeak=0
+MemoryMax=4294967296 MemorySwapMax=0
+info: TetraStereo/Combinatorics/AlphabetRectangle.lean:171:0: 'Graviterra.Alphabet.Rectangle.uniform' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/AlphabetRectangle.lean:172:0: 'Graviterra.Alphabet.Rectangle.loss_pack' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/AlphabetRectangle.lean:173:0: 'Graviterra.Alphabet.Rectangle.loss_product' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/AlphabetRectangle.lean:174:0: 'Graviterra.Alphabet.Rectangle.matchWords' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying TetraStereo.Combinatorics.AlphabetRectangle
+MemoryPeak=407097344 SwapPeak=0
+MemoryMax=4294967296 MemorySwapMax=0
+info: TetraStereo/Combinatorics/AlphabetDoubling.lean:134:0: 'Graviterra.Alphabet.overhead' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/AlphabetDoubling.lean:135:0: 'Graviterra.Alphabet.paddingBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/AlphabetDoubling.lean:136:0: 'Graviterra.Alphabet.lossBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/AlphabetDoubling.lean:137:0: 'Graviterra.Alphabet.doubling' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying TetraStereo.Combinatorics.AlphabetDoubling
+MemoryPeak=517779456 SwapPeak=0
+MemoryMax=4294967296 MemorySwapMax=0
+info: TetraStereo/Combinatorics/AlphabetProduct.lean:147:0: 'Graviterra.Alphabet.blockLoss' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/AlphabetProduct.lean:148:0: 'Graviterra.Alphabet.blockBits' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/AlphabetProduct.lean:149:0: 'Graviterra.Alphabet.blockPadding' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/AlphabetProduct.lean:150:0: 'Graviterra.Alphabet.blockMatch' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying TetraStereo.Combinatorics.AlphabetProduct
+MemoryPeak=513478656 SwapPeak=0
+MemoryMax=4294967296 MemorySwapMax=0
+info: TetraStereo/Combinatorics/AlphabetJoint.lean:62:0: 'Graviterra.Alphabet.lossJoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/AlphabetJoint.lean:63:0: 'Graviterra.Alphabet.jointPadding' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/AlphabetJoint.lean:64:0: 'Graviterra.Alphabet.jointDoubling' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/AlphabetJoint.lean:65:0: 'Graviterra.Alphabet.exactBoxes' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying TetraStereo.Combinatorics.AlphabetJoint
+MemoryPeak=484945920 SwapPeak=0
+MemoryMax=4294967296 MemorySwapMax=0
+info: TetraStereo/Combinatorics/AlphabetEntropy.lean:172:0: 'Graviterra.Alphabet.decodeBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/AlphabetEntropy.lean:173:0: 'Graviterra.Alphabet.chain' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/AlphabetEntropy.lean:174:0: 'Graviterra.Alphabet.conditional_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/AlphabetEntropy.lean:175:0: 'Graviterra.Alphabet.sumRatios' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying TetraStereo.Combinatorics.AlphabetEntropy
+MemoryPeak=525312000 SwapPeak=0
+MemoryMax=4294967296 MemorySwapMax=0
+info: TetraStereo/Combinatorics/AlphabetDetail.lean:120:0: 'Graviterra.Alphabet.blockCopies' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/AlphabetDetail.lean:121:0: 'Graviterra.Alphabet.padCopies' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/AlphabetDetail.lean:122:0: 'Graviterra.Alphabet.timedBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/AlphabetDetail.lean:123:0: 'Graviterra.Alphabet.timedVariation' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying TetraStereo.Combinatorics.AlphabetDetail
+MemoryPeak=507842560 SwapPeak=0
+MemoryMax=4294967296 MemorySwapMax=0
+info: TetraStereo/Combinatorics/AlphabetVariation.lean:113:0: 'Graviterra.Alphabet.pullCore' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/AlphabetVariation.lean:114:0: 'Graviterra.Alphabet.exceptionCost' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/AlphabetVariation.lean:115:0: 'Graviterra.Alphabet.blockSize' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/AlphabetVariation.lean:116:0: 'Graviterra.Alphabet.levelBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying TetraStereo.Combinatorics.AlphabetVariation
+MemoryPeak=519446528 SwapPeak=0
+MemoryMax=4294967296 MemorySwapMax=0
+info: TetraStereo/Combinatorics/AlphabetObservation.lean:119:0: 'Graviterra.Alphabet.blockObservation' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/AlphabetObservation.lean:120:0: 'Graviterra.Alphabet.entropy_fst' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/AlphabetObservation.lean:121:0: 'Graviterra.Alphabet.entropy_near' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/AlphabetObservation.lean:122:0: 'Graviterra.Alphabet.observation' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying TetraStereo.Combinatorics.AlphabetObservation
+MemoryPeak=516833280 SwapPeak=0
+MemoryMax=4294967296 MemorySwapMax=0
+info: TetraStereo/Combinatorics/AlphabetProfile.lean:101:0: 'Graviterra.Alphabet.entropy_product' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/AlphabetProfile.lean:102:0: 'Graviterra.Alphabet.entropy_power' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/AlphabetProfile.lean:103:0: 'Graviterra.Alphabet.idealEntropy' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/AlphabetProfile.lean:104:0: 'Graviterra.Alphabet.profileError' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/AlphabetProfile.lean:105:0: 'Graviterra.Alphabet.profileLimit' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying TetraStereo.Combinatorics.AlphabetProfile
+MemoryPeak=499384320 SwapPeak=0
+MemoryMax=4294967296 MemorySwapMax=0
+info: TetraStereo/Combinatorics/AlphabetFlag.lean:100:0: 'Graviterra.Alphabet.flagBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/AlphabetFlag.lean:101:0: 'Graviterra.Alphabet.rate_cube' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/AlphabetFlag.lean:102:0: 'Graviterra.Alphabet.cutStep' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/AlphabetFlag.lean:103:0: 'Graviterra.Alphabet.rankDiagram' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying TetraStereo.Combinatorics.AlphabetFlag
+MemoryPeak=497467392 SwapPeak=0
+MemoryMax=4294967296 MemorySwapMax=0
+info: TetraStereo/Combinatorics/AlphabetCut.lean:96:0: 'Graviterra.Alphabet.intervalCut' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/AlphabetCut.lean:97:0: 'Graviterra.Alphabet.densityCut' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/AlphabetCut.lean:98:0: 'Graviterra.Alphabet.gaussianStep' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/AlphabetCut.lean:99:0: 'Graviterra.Alphabet.sameCut' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying TetraStereo.Combinatorics.AlphabetCut
+MemoryPeak=565927936 SwapPeak=0
+MemoryMax=4294967296 MemorySwapMax=0
+info: TetraStereo/Combinatorics/ReplicationLaw.lean:264:0: 'Graviterra.Replication.projection' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/ReplicationLaw.lean:265:0: 'Graviterra.Replication.isGaussian' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/ReplicationLaw.lean:266:0: 'Graviterra.Replication.ext_tails' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/ReplicationLaw.lean:267:0: 'Graviterra.Replication.TailReplication.replicates' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/ReplicationLaw.lean:268:0: 'Graviterra.Replication.gaussianPair' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying TetraStereo.Combinatorics.ReplicationLaw
+MemoryPeak=655794176 SwapPeak=0
+MemoryMax=4294967296 MemorySwapMax=0
+info: TetraStereo/Combinatorics/ReplicationGrid.lean:217:0: 'Graviterra.Replication.Rank.cell' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/ReplicationGrid.lean:218:0: 'Graviterra.Replication.rectangleBudget' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying TetraStereo.Combinatorics.ReplicationGrid
+MemoryPeak=596967424 SwapPeak=0
+MemoryMax=4294967296 MemorySwapMax=0
+info: TetraStereo/Combinatorics/ReplicationBridge.lean:244:0: 'Graviterra.Replication.upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/ReplicationBridge.lean:245:0: 'Graviterra.Replication.lowerBoth' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/ReplicationBridge.lean:246:0: 'Graviterra.Replication.lowerEither' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/ReplicationBridge.lean:247:0: 'Graviterra.Replication.closedTails' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/ReplicationBridge.lean:248:0: 'Graviterra.Replication.convolutionRank' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/ReplicationBridge.lean:249:0: 'Graviterra.Replication.tailReplication' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/ReplicationBridge.lean:250:0: 'Graviterra.Replication.gaussianOfRanks' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying TetraStereo.Combinatorics.ReplicationBridge
+MemoryPeak=605282304 SwapPeak=0
+MemoryMax=4294967296 MemorySwapMax=0
+info: TetraStereo/Combinatorics/ReplicationCuts.lean:132:0: 'Graviterra.Replication.sumCut_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/ReplicationCuts.lean:133:0: 'Graviterra.Replication.sumCut_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/ReplicationCuts.lean:134:0: 'Graviterra.Replication.rationalLimit' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/ReplicationCuts.lean:135:0: 'Graviterra.Replication.replicatedTails' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/ReplicationCuts.lean:136:0: 'Graviterra.Replication.gaussianOfRationalTest' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying TetraStereo.Combinatorics.ReplicationCuts
+MemoryPeak=581488640 SwapPeak=0
+MemoryMax=4294967296 MemorySwapMax=0
+info: TetraStereo/Combinatorics/ReplicationFinite.lean:272:0: 'Graviterra.Replication.gridCut_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/ReplicationFinite.lean:273:0: 'Graviterra.Replication.sumCut_le_grid' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/ReplicationFinite.lean:274:0: 'Graviterra.Replication.rationalOfFiniteTest' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/ReplicationFinite.lean:275:0: 'Graviterra.Replication.gaussianOfFiniteTest' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/ReplicationFinite.lean:276:0: 'Graviterra.Replication.gaussianOfMeshTest' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/ReplicationFinite.lean:277:0: 'Graviterra.Replication.fourDimensionalCell' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/ReplicationFinite.lean:278:0: 'Graviterra.Replication.boxesOfRational' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/ReplicationFinite.lean:279:0: 'Graviterra.Replication.tailReplicationOfRationalMesh' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/ReplicationFinite.lean:280:0: 'Graviterra.Replication.gaussianOfRationalMesh' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying TetraStereo.Combinatorics.ReplicationFinite
+MemoryPeak=617656320 SwapPeak=0
+MemoryMax=4294967296 MemorySwapMax=0
+info: TetraStereo/Combinatorics/RankSup.lean:236:0: 'Graviterra.RankDirected.meetDirected' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/RankSup.lean:237:0: 'Graviterra.RankDirected.joinFiltered' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/RankSup.lean:238:0: 'Graviterra.RankDirected.extend_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/RankSup.lean:239:0: 'Graviterra.RankDirected.extend_rat' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/RankSup.lean:240:0: 'Graviterra.RankDirected.liftChart' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/RankSup.lean:241:0: 'Graviterra.RankDirected.grid_of_mesh' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/RankSup.lean:242:0: 'Graviterra.RankDirected.replicate' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/RankSup.lean:243:0: 'Graviterra.RankDirected.gaussian' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying TetraStereo.Combinatorics.RankSup
+MemoryPeak=591032320 SwapPeak=0
+MemoryMax=4294967296 MemorySwapMax=0
+info: TetraStereo/Combinatorics/RankGeometry.lean:50:0: 'Graviterra.RankForcing.Table.familyComplete' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/RankGeometry.lean:51:0: 'Graviterra.RankForcing.Table.termRank' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/RankGeometry.lean:52:0: 'Graviterra.RankForcing.Table.rankInterpret' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/RankGeometry.lean:53:0: 'Graviterra.RankForcing.Table.interpretLe' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying TetraStereo.Combinatorics.RankGeometry
+MemoryPeak=566329344 SwapPeak=0
+MemoryMax=4294967296 MemorySwapMax=0
+info: TetraStereo/Combinatorics/RealCharts.lean:119:0: 'Graviterra.Replication.rectRank' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/RealCharts.lean:120:0: 'Graviterra.Replication.recover' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/RealCharts.lean:121:0: 'Graviterra.Replication.RationalChart.extend' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying TetraStereo.Combinatorics.RealCharts
+MemoryPeak=581009408 SwapPeak=0
+MemoryMax=4294967296 MemorySwapMax=0
+info: TetraStereo/Combinatorics/TermMesh.lean:135:0: 'Graviterra.RankForcing.Table.memMeshIndices' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/TermMesh.lean:136:0: 'Graviterra.RankForcing.Table.interpretMesh' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/TermMesh.lean:137:0: 'Graviterra.RankForcing.Table.sqrtGate_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/TermMesh.lean:138:0: 'Graviterra.RankForcing.Table.rationalMesh_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/TermMesh.lean:139:0: 'Graviterra.RankForcing.Table.interpretRationalMesh' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying TetraStereo.Combinatorics.TermMesh
+MemoryPeak=595193856 SwapPeak=0
+MemoryMax=4294967296 MemorySwapMax=0
+info: TetraStereo/Combinatorics/TermLaw.lean:91:0: 'Graviterra.RankForcing.Table.actual' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/TermLaw.lean:92:0: 'Graviterra.RankForcing.Table.factorReal' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying TetraStereo.Combinatorics.TermLaw
+MemoryPeak=562769920 SwapPeak=0
+MemoryMax=4294967296 MemorySwapMax=0
+info: TetraStereo/Combinatorics/FiniteGaussian.lean:37:0: 'Graviterra.RankForcing.Table.meshActual' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FiniteGaussian.lean:38:0: 'Graviterra.RankForcing.Table.replicateFromTerms' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/FiniteGaussian.lean:39:0: 'Graviterra.RankForcing.Table.gaussianFromTerms' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying TetraStereo.Combinatorics.FiniteGaussian
+MemoryPeak=551292928 SwapPeak=0
+MemoryMax=4294967296 MemorySwapMax=0
+info: TetraStereo/Combinatorics/CutSpace.lean:23:0: 'Graviterra.CutLaw.measurable_hit' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/CutSpace.lean:24:0: 'Graviterra.CutLaw.cutsCompact' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying TetraStereo.Combinatorics.CutSpace
+MemoryPeak=536084480 SwapPeak=0
+MemoryMax=4294967296 MemorySwapMax=0
+info: TetraStereo/Combinatorics/CutDecode.lean:110:0: 'Graviterra.CutLaw.encodeEmbedding' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/CutDecode.lean:111:0: 'Graviterra.CutLaw.eq_map_encode' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/CutDecode.lean:112:0: 'Graviterra.CutLaw.map_decode' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/CutDecode.lean:113:0: 'Graviterra.CutLaw.ae_encode_decode' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/CutDecode.lean:114:0: 'Graviterra.CutLaw.decode_hit' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying TetraStereo.Combinatorics.CutDecode
+MemoryPeak=538271744 SwapPeak=0
+MemoryMax=4294967296 MemorySwapMax=0
+info: TetraStereo/Combinatorics/CutGrid.lean:144:0: 'Graviterra.CutLaw.line' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/CutGrid.lean:145:0: 'Graviterra.CutLaw.grid' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying TetraStereo.Combinatorics.CutGrid
+MemoryPeak=582844416 SwapPeak=0
+MemoryMax=4294967296 MemorySwapMax=0
+info: TetraStereo/Combinatorics/CutCompact.lean:88:0: 'Graviterra.CutLaw.eventClosed' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/CutCompact.lean:89:0: 'Graviterra.CutLaw.couple' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying TetraStereo.Combinatorics.CutCompact
+MemoryPeak=570531840 SwapPeak=0
+MemoryMax=4294967296 MemorySwapMax=0
+info: TetraStereo/Combinatorics/JointCuts.lean:44:0: 'Graviterra.CutLaw.joint' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying TetraStereo.Combinatorics.JointCuts
+MemoryPeak=560242688 SwapPeak=0
+MemoryMax=4294967296 MemorySwapMax=0
+info: TetraStereo/Combinatorics/MarginalGaussian.lean:77:0: 'Graviterra.RankForcing.Table.coupleTerms' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/MarginalGaussian.lean:78:0: 'Graviterra.RankForcing.Table.jointReplication' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/MarginalGaussian.lean:79:0: 'Graviterra.RankForcing.Table.jointGaussian' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying TetraStereo.Combinatorics.MarginalGaussian
+MemoryPeak=568209408 SwapPeak=0
+MemoryMax=4294967296 MemorySwapMax=0
+info: TetraStereo/Combinatorics/PairTests.lean:109:0: 'Graviterra.PairTests.pin' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/PairTests.lean:110:0: 'Graviterra.PairTests.readPair' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/PairTests.lean:111:0: 'Graviterra.PairTests.fromPrefixes' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying TetraStereo.Combinatorics.PairTests
+MemoryPeak=585674752 SwapPeak=0
+MemoryMax=4294967296 MemorySwapMax=0
+info: TetraStereo/Combinatorics/HarmonicCopy.lean:370:0: 'Graviterra.HarmonicCopy.copy_arranged' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/HarmonicCopy.lean:371:0: 'Graviterra.HarmonicCopy.weight_unit' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/HarmonicCopy.lean:372:0: 'Graviterra.HarmonicCopy.copy_unit' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/HarmonicCopy.lean:373:0: 'Graviterra.HarmonicCopy.uniform_small' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/HarmonicCopy.lean:374:0: 'Graviterra.HarmonicCopy.harmonic_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/HarmonicCopy.lean:375:0: 'Graviterra.HarmonicCopy.defect_tends_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/HarmonicCopy.lean:376:0: 'Graviterra.HarmonicCopy.distance_tends_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/HarmonicCopy.lean:377:0: 'Graviterra.HarmonicCopy.lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/HarmonicCopy.lean:378:0: 'Graviterra.HarmonicCopy.upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/HarmonicCopy.lean:379:0: 'Graviterra.HarmonicCopy.limit_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/HarmonicCopy.lean:380:0: 'Graviterra.HarmonicCopy.vanishes_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/HarmonicCopy.lean:381:0: 'Graviterra.HarmonicCopy.diagonal' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying TetraStereo.Combinatorics.HarmonicCopy
+MemoryPeak=578916352 SwapPeak=0
+MemoryMax=4294967296 MemorySwapMax=0
+info: TetraStereo/Combinatorics/HarmonicChar.lean:211:0: 'Graviterra.Harmonic.localError' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/HarmonicChar.lean:212:0: 'Graviterra.Harmonic.rowChar' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/HarmonicChar.lean:213:0: 'Graviterra.Harmonic.rowError' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/HarmonicChar.lean:214:0: 'Graviterra.Harmonic.infinitesimal' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying TetraStereo.Combinatorics.HarmonicChar
+MemoryPeak=622571520 SwapPeak=0
+MemoryMax=4294967296 MemorySwapMax=0
+info: TetraStereo/Combinatorics/HarmonicWeak.lean:125:0: 'Graviterra.Harmonic.tightAtZero' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/HarmonicWeak.lean:126:0: 'Graviterra.Harmonic.weakOfChar' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/HarmonicWeak.lean:127:0: 'Graviterra.Harmonic.tightRows' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/HarmonicWeak.lean:128:0: 'Graviterra.Harmonic.centralLimit' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying TetraStereo.Combinatorics.HarmonicWeak
+MemoryPeak=583405568 SwapPeak=0
+MemoryMax=4294967296 MemorySwapMax=0
+info: TetraStereo/Combinatorics/HarmonicRows.lean:201:0: 'Graviterra.Harmonic.harmonicCLT' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/HarmonicRows.lean:202:0: 'Graviterra.Harmonic.flatten' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/HarmonicRows.lean:203:0: 'Graviterra.Harmonic.blocksCLT' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/HarmonicRows.lean:204:0: 'Graviterra.Harmonic.blockTail' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/HarmonicRows.lean:205:0: 'Graviterra.Harmonic.medianThree' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/HarmonicRows.lean:206:0: 'Graviterra.Harmonic.rectangles' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/HarmonicRows.lean:207:0: 'Graviterra.Harmonic.smallWindow' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/HarmonicRows.lean:208:0: 'Graviterra.Harmonic.threshold' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying TetraStereo.Combinatorics.HarmonicRows
+MemoryPeak=606109696 SwapPeak=0
+MemoryMax=4294967296 MemorySwapMax=0
+info: TetraStereo/Combinatorics/TermContinuity.lean:94:0: 'Graviterra.RankForcing.Table.budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/TermContinuity.lean:95:0: 'Graviterra.RankForcing.Table.transport' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/TermContinuity.lean:96:0: 'Graviterra.RankForcing.Table.generated' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying TetraStereo.Combinatorics.TermContinuity
+MemoryPeak=580640768 SwapPeak=0
+MemoryMax=4294967296 MemorySwapMax=0
+info: TetraStereo/Combinatorics/RankAction.lean:195:0: 'Graviterra.RankForcing.RankAction.stage_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/RankAction.lean:196:0: 'Graviterra.RankForcing.RankAction.orderIso' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/RankAction.lean:197:0: 'Graviterra.RankForcing.RankAction.orderIso_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/RankAction.lean:198:0: 'Graviterra.RankForcing.RankAction.action' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/RankAction.lean:199:0: 'Graviterra.RankForcing.RankAction.size' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/RankAction.lean:200:0: 'Graviterra.RankForcing.RankAction.onTerm' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/RankAction.lean:201:0: 'Graviterra.RankForcing.RankAction.image_val' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/RankAction.lean:202:0: 'Graviterra.RankForcing.RankAction.preimage_val' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/RankAction.lean:203:0: 'Graviterra.RankForcing.RankAction.onImage' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/RankAction.lean:204:0: 'Graviterra.RankForcing.RankAction.onPreimage' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/RankAction.lean:205:0: 'Graviterra.RankForcing.RankAction.onRealCut' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying TetraStereo.Combinatorics.RankAction
+MemoryPeak=606040064 SwapPeak=0
+MemoryMax=4294967296 MemorySwapMax=0
+info: TetraStereo/Combinatorics/PairProgram.lean:120:0: 'Graviterra.PairTests.make' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/PairProgram.lean:121:0: 'Graviterra.PairTests.build' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/PairProgram.lean:122:0: 'Graviterra.PairTests.finiteObstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying TetraStereo.Combinatorics.PairProgram
+MemoryPeak=571097088 SwapPeak=0
+MemoryMax=4294967296 MemorySwapMax=0
+info: TetraStereo/Combinatorics/TermDecision.lean:268:0: 'Graviterra.RankForcing.Term.compile_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/TermDecision.lean:269:0: 'Graviterra.RankForcing.Term.valid_iff_point' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/TermDecision.lean:270:0: 'Graviterra.RankForcing.Term.check_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/TermDecision.lean:271:0: 'Graviterra.RankForcing.Term.refutes' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying TetraStereo.Combinatorics.TermDecision
+MemoryPeak=459452416 SwapPeak=0
+MemoryMax=4294967296 MemorySwapMax=0
+info: TetraStereo/Combinatorics/HarmonicCoupling.lean:210:0: 'Graviterra.Harmonic.scoreMoment' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/HarmonicCoupling.lean:211:0: 'Graviterra.Harmonic.jointCost' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/HarmonicCoupling.lean:212:0: 'Graviterra.Harmonic.sourceLaw' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/HarmonicCoupling.lean:213:0: 'Graviterra.Harmonic.replicaLaw' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/HarmonicCoupling.lean:214:0: 'Graviterra.Harmonic.cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/HarmonicCoupling.lean:215:0: 'Graviterra.Harmonic.copyThreshold' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/HarmonicCoupling.lean:216:0: 'Graviterra.Harmonic.copyThresholds' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/HarmonicCoupling.lean:217:0: 'Graviterra.Harmonic.copyDistance' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying TetraStereo.Combinatorics.HarmonicCoupling
+MemoryPeak=612417536 SwapPeak=0
+MemoryMax=4294967296 MemorySwapMax=0
+info: TetraStereo/Combinatorics/HarmonicTerms.lean:46:0: 'Graviterra.Harmonic.Compare.close' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/HarmonicTerms.lean:47:0: 'Graviterra.Harmonic.Compare.terms' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying TetraStereo.Combinatorics.HarmonicTerms
+MemoryPeak=562860032 SwapPeak=0

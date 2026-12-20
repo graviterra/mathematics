@@ -1,5 +1,9 @@
 # Edition history
 
+## 20 December 2026 · Finite tests for Gaussian pairs
+
+[The formal companion](preprints/gaussian-flags/rank-realization/) constructs a joint law from rational ranks and one-dimensional marginals. Approximate feasibility of every finite test prefix gives a single table with exact specified products and renamings, and a Gaussian law for each covered pair of finite second moment. The [74-module replay](preprints/gaussian-flags/rank-realization/evidence/kernel.log) also checks the growth threshold for harmonic replication. The full signed model still requires a simultaneous feasibility argument and geometric identifications.
+
 ## 19 December 2026 · One gate and two median readings
 
 [The construction](preprints/gaussian-flags/coherent-uniform/) specifies a coherent rank model for all finite alphabets, using [an external representation theorem](preprints/gaussian-flags/coherent-uniform/Consistency.md) for consistency. Two three-bit median equations force full cube symmetry of the signed totals under the stated global laws. [Four local modules](preprints/gaussian-flags/coherent-uniform/evidence/kernel.log) check the gate argument, rank selection and limit estimates. The full construction is a written proof.

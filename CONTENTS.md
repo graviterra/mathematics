@@ -66,6 +66,8 @@ A family brings together arguments, examples and checks that address the same qu
 
 ### Gaussian filtrations
 
+[**What forces a Gaussian pair?**](preprints/gaussian-flags/rank-realization/) · [Joint law from ranks](preprints/gaussian-flags/rank-realization/lean/TetraStereo/Combinatorics/JointCuts.lean) · [How fast may the number of copies grow?](preprints/gaussian-flags/rank-realization/#how-fast-may-the-number-of-copies-grow)
+
 [**How do we construct a coherent model?**](preprints/gaussian-flags/coherent-uniform/) · [The two gate tests](preprints/gaussian-flags/coherent-uniform/Construction.md) · [Selecting the ranks](preprints/gaussian-flags/coherent-uniform/Selection.md) · [External input](preprints/gaussian-flags/coherent-uniform/Consistency.md)
 
 [**Why is median overlap automatic?**](preprints/gaussian-flags/automatic-median/) · [The median criterion](preprints/gaussian-flags/threshold/Median.md) · [Eight outcomes](preprints/gaussian-flags/threshold/Arithmetic.md) · [Exact cost of seven lines](preprints/gaussian-flags/conditional-grid/Packing.md)

@@ -52,6 +52,8 @@ The four supplements on six-site recovery share a nested set of Lean sources. Ea
 
 ## Gaussian filtrations
 
+[**Finite rank tests and Gaussian pairs**](../preprints/gaussian-flags/rank-realization/) · [74 kernel replays](../preprints/gaussian-flags/rank-realization/evidence/kernel.log) · [Scope](../preprints/gaussian-flags/rank-realization/#what-remains-in-the-full-construction) · [Archive](../preprints/gaussian-flags/rank-realization/reproduction.zip)
+
 [**A coherent model from two signed bit orbits**](../preprints/gaussian-flags/coherent-uniform/#verification) · [Four local kernel replays](../preprints/gaussian-flags/coherent-uniform/evidence/kernel.log) · [External dependence](../preprints/gaussian-flags/coherent-uniform/Consistency.md) · [Archive](../preprints/gaussian-flags/coherent-uniform/reproduction.zip)
 
 [**Automatic median overlap**](../preprints/gaussian-flags/automatic-median/#verification) · [Three kernel replays](../preprints/gaussian-flags/automatic-median/evidence/kernel.log) · [Archive](../preprints/gaussian-flags/automatic-median/reproduction.zip)

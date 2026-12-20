@@ -1,6 +1,8 @@
 # What can two readings tell us about a third?
 
-**Graviterra · Research with ChatGPT Astra · 16–19 December 2026**
+**Graviterra · Research with ChatGPT Astra · 16–20 December 2026**
+
+[**When do finite rank tests force a Gaussian pair?**](rank-realization/) Given approximate finite feasibility and finite second moments, Lean constructs the shared rank table and the individual joint laws. A [separate growth criterion](rank-realization/#how-fast-may-the-number-of-copies-grow) shows exactly when harmonic replication has vanishing coefficient error. [Remaining geometric obligations](rank-realization/#what-remains-in-the-full-construction)
 
 [**One gate and two median readings**](coherent-uniform/) We specify a coherent model by choosing ranks for two signed bit orbits. A three-bit flip tests the symmetry of both totals. [External existence](coherent-uniform/Consistency.md) supplies consistency. [Four Lean checks](coherent-uniform/#verification) cover parts of the written construction.
 
@@ -59,6 +61,7 @@ We use the terminology of Ulam.ai, [*Shtukas over Spec Z*, §§4–5](https://ww
 
 | Package | Sources and scope | Recorded Lean replay |
 |---|---|---|
+| [Finite tests for Gaussian pairs](rank-realization/reproduction.zip) | [Scope and replay](rank-realization/#replay) | [74 modules](rank-realization/evidence/kernel.log) |
 | [One gate and two median readings](coherent-uniform/reproduction.zip) | [Proof map](coherent-uniform/#verification) | [Kernel replay](coherent-uniform/evidence/kernel.log) |
 | [Information and four comparisons](four-frames/reproduction.zip) | [Six-module proof map](four-frames/#what-lean-checked) | [Kernel replay](four-frames/fresh-replay.log) |
 | [Two bits and extension tests](absolute-filtration/reproduction.zip) | [Proof map](absolute-filtration/#proof-map) | [Three modules](absolute-filtration/fresh-replay.log) |
