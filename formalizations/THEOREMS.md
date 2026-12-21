@@ -24,6 +24,8 @@ Start with the [original family index](#find-a-result) for studies 001–020. Th
 
 [Proof map](../preprints/averkov/2026-12-20/lean/) · [Printed statements and axioms](../preprints/averkov/2026-12-20/lean/verification/theorem.txt) · [Replay instructions](../preprints/averkov/2026-12-20/lean/REPLAY.md)
 
+[Lean 4.37.1 port for Palomar](https://github.com/graviterra/mathematics/tree/ab58fb4362079f2a0acecca3fa17bf1cc70e2ceb) · [Local kernel comparison](https://github.com/graviterra/mathematics/blob/ab58fb4362079f2a0acecca3fa17bf1cc70e2ceb/verification/comparator.json)
+
 ## When an observation keeps a lost symmetry
 
 [Companion on failed permutations](../preprints/ring-branching/2026-12-19-counts/) · [Pooled relative counts](../preprints/ring-branching/2026-12-19-counts/TetraStereo/Combinatorics/UniversalRingNetworkSensorPool.lean#L30) · [Exact design](../preprints/ring-branching/2026-12-19-counts/TetraStereo/Combinatorics/UniversalRingNetworkSensorDesign.lean#L43) · [Fixed-length sharpness](../preprints/ring-branching/2026-12-19-counts/TetraStereo/Combinatorics/UniversalRingNetworkSensorRealized.lean#L41)

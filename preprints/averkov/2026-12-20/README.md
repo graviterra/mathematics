@@ -4,6 +4,10 @@
 
 [**Read the paper**](Averkov.pdf) · [TeX source](main.tex) · [Lean theorem](lean/TetraStereo/HollowLiteral.lean#L99) · [Proof map](lean/) · [Verification report](lean/verification/) · [Lean replay archive](lean-replay.zip)
 
+[Lean 4.37.1 project](https://github.com/graviterra/mathematics/tree/ab58fb4362079f2a0acecca3fa17bf1cc70e2ceb) · [Local Comparator report](https://github.com/graviterra/mathematics/blob/ab58fb4362079f2a0acecca3fa17bf1cc70e2ceb/verification/comparator.json)
+
+The 114 modules prepared for Palomar cover Theorem 1, including attainment and the equality classification. The original Lean 4.28.0 release also proves the sharp projection corollary.
+
 The box $[0,N]^{d-1}\times[0,1]$ contains no lattice point in its interior. In dimension at least two, increasing the positive integer $N$ gives hollow lattice polytopes of arbitrarily large volume. Each box can still be enlarged. What happens when **no larger hollow lattice polytope contains the original one**?
 
 ## The sharp bound
