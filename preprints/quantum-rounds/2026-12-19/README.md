@@ -2,7 +2,7 @@
 
 **Michael Reale, Ph.D. · Graviterra · 19 December 2026**
 
-[**Read the paper**](quantum-rounds.pdf) · [Lean theorem](QuantumRoundSeparation.lean) · [Verification guide](VERIFICATION.md) · [Lean replay archive](lean-replay.zip) · [TeX source](quantum-rounds-hexagon.zip)
+[**Read the paper**](quantum-rounds.pdf) · [Hexagon 2612.04507](https://hexagonmath.org/2612.04507) · [Lean theorem](QuantumRoundSeparation.lean) · [Verification guide](VERIFICATION.md) · [Lean replay archive](lean-replay.zip) · [TeX source](quantum-rounds-hexagon.zip)
 
 On the same pair of orthogonal pure states, two rounds of separate single-qubit measurements require exponentially many fresh copies to reach two-thirds success. With a third round, projective measurements on **one copy** beat three-quarters success.
 
@@ -23,6 +23,6 @@ Here n counts disjoint six-cycles alternating in the same perfect matching. On a
 
 This is a focused account of Section 11 of [*How many phases can a benzenoid hide?*](../../clar-readout/2026-12-18/manuscript.pdf). It includes the four explicit polynomial certificates, a certification corollary and a common Lean statement for both bounds. Section 3 compares earlier results on communication rounds, restricted alphabets, and adaptation between copies. No claim of historical priority or experimental implementation is made.
 
-The manuscript was submitted to Hexagon as **2612.04507** on 19 December 2026. It is a research preprint. The [pinned proof guide](https://github.com/graviterra/mathematics/blob/3b516fcf89dd4256cd18ffbfb098e1f178f4e456/preprints/quantum-rounds/2026-12-19/VERIFICATION.md) covers a separate kernel replay of 451 project modules after a bounded, cache-assisted build.
+Hexagon published the [preprint](https://hexagonmath.org/2612.04507v1) on 19 December 2026. The [pinned proof guide](https://github.com/graviterra/mathematics/blob/3b516fcf89dd4256cd18ffbfb098e1f178f4e456/preprints/quantum-rounds/2026-12-19/VERIFICATION.md) covers a separate kernel replay of 451 project modules after a bounded, cache-assisted build.
 
 Michael Reale directed and maintains the research and reviewed the main ideas, relevant literature and community interest. ChatGPT Astra carried out the original search and Lean formalization. Codex drafted this article, combined the formal results and checked the certificates. The [manuscript and figure](main.tex) are CC BY 4.0. Lean sources are Apache 2.0.

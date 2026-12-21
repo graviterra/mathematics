@@ -7,7 +7,7 @@
 | [Lattices and zero sums](#lattices-and-zero-sums) | [Averkov’s volume bound](averkov/2026-12-20/) · [Prime cutoff](zakharov/threshold-2026-12-16/) · [Vertex bounds](zakharov/endpoint-2026-12-16/) · [Empty simplices](empty-simplices/2026-12-15/) |
 | [Reconstruction](#reconstruction) | [Reversible moves](reversible-reconstruction/2026-12-18/) · [Binary rings](ring-order/2026-12-16/) · [Prime periods](ring-witnesses/2026-12-16/) |
 | [Probability](#probability) | [Gaussian filtrations](gaussian-flags/) · [Exact independence](gaussian-flags/rational-approximation/) |
-| [Spin and resonance](#spin-and-resonance) | [Pauli measurements](clar-readout/2026-12-18/) · [Spin symmetry](spin-return/2026-12-18-v2/) · [Benzene](resonance/2026-12-17/) |
+| [Spin and resonance](#spin-and-resonance) | [Two rounds versus three](quantum-rounds/2026-12-19/) · [Pauli measurements](clar-readout/2026-12-18/) · [Spin symmetry](spin-return/2026-12-18-v2/) · [Benzene](resonance/2026-12-17/) |
 | [Ring geometry and motion](#ring-geometry-and-motion) | [Symmetry and hydroquinone](ring-branching/2026-12-19/) · [Spatial lifts](four-marks/2026-12-16/) · [Four-cycle](ring-readings/2026-12-16/) · [Motion and measurement](#motion-and-measurement) |
 | [Constraints and uncertainty](#constraints-and-uncertainty) | [Strict inequalities](closed-search/2026-12-15/) · [Recovery rates](uncertainty-exponents/2026-12-15/) · [Triene circuits](triene-circuits/2026-12-15/) |
 | [Arithmetic](#arithmetic) | [Family 020](../families/020/) · [Note index](arithmetic/notes/NOTE_INDEX.md) |
@@ -194,7 +194,7 @@ Two constructions agree on every pair of positive readings and differ on triples
 
 Two rounds need exponentially many fresh copies for the constructed pair of orthogonal states. Three rounds on one copy succeed with probability above 3/4. A [10-page paper](quantum-rounds/2026-12-19/quantum-rounds.pdf) isolates the measurement problem from the longer Clar preprint and gives a [Lean statement](quantum-rounds/2026-12-19/QuantumRoundSeparation.lean) for both bounds on the same pair.
 
-[**Results and assumptions**](quantum-rounds/2026-12-19/) · [Verification](quantum-rounds/2026-12-19/VERIFICATION.md) · [Lean archive](quantum-rounds/2026-12-19/lean-replay.zip)
+[**Results and assumptions**](quantum-rounds/2026-12-19/) · [Hexagon 2612.04507](https://hexagonmath.org/2612.04507) · [Verification](quantum-rounds/2026-12-19/VERIFICATION.md) · [Lean archive](quantum-rounds/2026-12-19/lean-replay.zip)
 
 ### One Pauli pattern reveals what two axes hide
 
