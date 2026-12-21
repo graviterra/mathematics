@@ -52,6 +52,8 @@ The four supplements on six-site recovery share a nested set of Lean sources. Ea
 
 ## Gaussian filtrations
 
+[**One geometry for overlapping observations**](../preprints/gaussian-flags/product-paths/) · [44 additional modules](../preprints/gaussian-flags/product-paths/lean/TetraStereo/Combinatorics/) · [Kernel replay](../preprints/gaussian-flags/product-paths/evidence/kernel.log) · [Combined archive](../preprints/gaussian-flags/product-paths/reproduction.zip) · [Checksums](records/gaussian-flags.sha256)
+
 [**A continuum of Gaussian readings**](../preprints/gaussian-flags/rank-limits/) · [60 additional replays](../preprints/gaussian-flags/rank-limits/evidence/kernel.log) · [246-module package](../preprints/gaussian-flags/rank-limits/reproduction.zip)
 
 [**Equal-cell paths and Gaussian limits**](../preprints/gaussian-flags/uniform-paths/) · [24 additional replays](../preprints/gaussian-flags/uniform-paths/evidence/kernel.log) · [186-module package](../preprints/gaussian-flags/uniform-paths/reproduction.zip)

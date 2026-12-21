@@ -66,6 +66,8 @@ A family brings together arguments, examples and checks that address the same qu
 
 ### Gaussian filtrations
 
+[**One geometry for overlapping observations**](preprints/gaussian-flags/product-paths/) · [Global addition](preprints/gaussian-flags/product-paths/lean/TetraStereo/Combinatorics/ScopeGlobal.lean#L17) · [Independence](preprints/gaussian-flags/product-paths/lean/TetraStereo/Combinatorics/ScopeIndependent.lean#L40) · [Replay](preprints/gaussian-flags/product-paths/reproduction.zip)
+
 [**What survives when you copy the whole experiment?**](preprints/gaussian-flags/replication/) · [Matrix replication](preprints/gaussian-flags/replication/lean/TetraStereo/Combinatorics/LossAlphabetReplication.lean#L27) · [374-module archive](preprints/gaussian-flags/replication/reproduction.zip)
 
 [**A reading for every finite equal-cell path**](preprints/gaussian-flags/finite-paths/) · [Metric, separation and sums](preprints/gaussian-flags/finite-paths/lean/TetraStereo/Combinatorics/LossGridReading.lean) · [347-module archive](preprints/gaussian-flags/finite-paths/reproduction.zip)

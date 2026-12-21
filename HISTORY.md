@@ -12,6 +12,10 @@ The [20 December manuscript](preprints/averkov/2026-12-20/) is available as [Hex
 
 [The maximum volume of maximal hollow lattice polytopes](preprints/averkov/2026-12-20/) gives the sharp bound and equality classification in every positive dimension. The [Lean 4.28.0 verification report](preprints/averkov/2026-12-20/lean/verification/) covers a clean rebuild of the original 137 modules and their dependencies, three further modules built on that foundation and a combined kernel replay. The paper’s application to reverse Chvátal–Gomory rank uses an external result. The [Lean 4.37.1 port](https://github.com/graviterra/mathematics/tree/ab58fb4362079f2a0acecca3fa17bf1cc70e2ceb) covers Theorem 1 and includes its [local comparison report](https://github.com/graviterra/mathematics/blob/ab58fb4362079f2a0acecca3fa17bf1cc70e2ceb/verification/comparator.json).
 
+## 20 December 2026 · One geometry for overlapping observations
+
+[The gluing theorem](preprints/gaussian-flags/product-paths/) constructs one rank table and one reading per path class across all finite supports. Disjoint paths add in this geometry. Normalized dimensions multiply for disjoint row and column constraints. Replication compares actual product paths. This resolves the product identification for the stated equal-cell diagrams, assuming the signed input and a common clock.
+
 ## 20 December 2026 · What survives when you copy the whole experiment?
 
 [Matrix replication](preprints/gaussian-flags/replication/) holds for equal-cell readings on disjoint finite alphabet blocks, including expressions mixing several blocks before taking real cuts. Every block may have its own positive copy count. [The sign criterion](preprints/gaussian-flags/replication/lean/TetraStereo/Combinatorics/LossRerouteSharp.lean#L84) explains why a transfer of signed schedules must account for the complement. The proof starts from a signed table. Identifying mixed sums with readings of the corresponding product paths remains open.
