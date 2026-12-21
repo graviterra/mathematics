@@ -1,5 +1,9 @@
 # Edition history
 
+## 21 December 2026 · Quantum measurement proof in Lean 4.37.1
+
+The [quantum measurement paper](preprints/quantum-rounds/2026-12-19/) now has a [separate Lean 4.37.1 project](https://github.com/graviterra/mathematics/tree/cc3d7075f134b54a84f785718c96fa5ba6655973) for Palomar. Its [statement](https://github.com/graviterra/mathematics/blob/cc3d7075f134b54a84f785718c96fa5ba6655973/Challenge.lean) combines Theorem 1 and both corollaries. Lean, NanoDa and con-ron accepted the [local comparison](https://github.com/graviterra/mathematics/blob/cc3d7075f134b54a84f785718c96fa5ba6655973/verification/comparator.json). The original Lean 4.28.0 archive remains available.
+
 ## 21 December 2026 · Averkov preprint on Hexagon
 
 The [20 December manuscript](preprints/averkov/2026-12-20/) is available as [Hexagon 2612.05094v1](https://hexagonmath.org/2612.05094v1) under CC BY 4.0. The public TeX source matches this edition byte for byte.

@@ -4,6 +4,8 @@
 
 [**Read the paper**](quantum-rounds.pdf) · [Hexagon 2612.04507](https://hexagonmath.org/2612.04507) · [Lean theorem](QuantumRoundSeparation.lean) · [Verification guide](VERIFICATION.md) · [Lean replay archive](lean-replay.zip) · [TeX source](quantum-rounds-hexagon.zip)
 
+[Lean 4.37.1 project](https://github.com/graviterra/mathematics/tree/cc3d7075f134b54a84f785718c96fa5ba6655973) · [Independent statement](https://github.com/graviterra/mathematics/blob/cc3d7075f134b54a84f785718c96fa5ba6655973/Challenge.lean) · [Proof](https://github.com/graviterra/mathematics/blob/cc3d7075f134b54a84f785718c96fa5ba6655973/Solution.lean) · [Local Comparator report](https://github.com/graviterra/mathematics/blob/cc3d7075f134b54a84f785718c96fa5ba6655973/verification/comparator.json)
+
 On the same pair of orthogonal pure states, two rounds of separate single-qubit measurements require exponentially many fresh copies to reach two-thirds success. With a third round, projective measurements on **one copy** beat three-quarters success.
 
 The states hide a sign in the interference between two branches. A two-round measurement with fully refined outcomes necessarily reveals some information about which branch was present. This limits the remaining signal about the sign. Three rounds allow a choice of bases that equalizes the branch probabilities while keeping enough of the phase to make a decision.
