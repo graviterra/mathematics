@@ -22,7 +22,7 @@
 
 Among full-dimensional hollow lattice polytopes maximal under inclusion, the largest normalized volume in dimension $d\ge 1$ is $(s_d-1)^2$, where $s_d$ denotes term $d$ of the Sylvester sequence. The maximizing simplex is unique up to affine lattice equivalence. The [paper](averkov/2026-12-20/Averkov.pdf) also establishes the sharp threshold for a hollow projection of codimension one.
 
-[**Result and assumptions**](averkov/2026-12-20/) · [Lean statement](averkov/2026-12-20/lean/TetraStereo/HollowLiteral.lean#L99) · [Verification](averkov/2026-12-20/lean/verification/) · [Replay archive](averkov/2026-12-20/lean-replay.zip)
+[**Result and assumptions**](averkov/2026-12-20/) · [Hexagon 2612.05094](https://hexagonmath.org/2612.05094) · [Lean statement](averkov/2026-12-20/lean/TetraStereo/HollowLiteral.lean#L99) · [Verification](averkov/2026-12-20/lean/verification/) · [Replay archive](averkov/2026-12-20/lean-replay.zip)
 
 ### Zakharov’s conjecture in dimension six
 

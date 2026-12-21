@@ -26,7 +26,7 @@ Please cite both the collection and the specific work you used. GitHub’s **Cit
 
 ## Cite a particular result
 
-For [*The maximum volume of maximal hollow lattice polytopes*](preprints/averkov/2026-12-20/), cite Michael Reale (Graviterra), 20 December 2026, Theorem 1. For the Lean proof, include the repository revision and [`AverkovLiteral.conjecture_eight`](preprints/averkov/2026-12-20/lean/TetraStereo/HollowLiteral.lean#L99). For the sharp projection threshold, cite [`Hollow.sharp_projection`](preprints/averkov/2026-12-20/lean/TetraStereo/HollowSharpProjection.lean#L124).
+For [*The maximum volume of maximal hollow lattice polytopes*](preprints/averkov/2026-12-20/), cite Michael Reale (Graviterra), 21 December 2026, [Hexagon 2612.05094v1](https://hexagonmath.org/2612.05094v1), Theorem 1. For the Lean proof, include the repository revision and [`AverkovLiteral.conjecture_eight`](preprints/averkov/2026-12-20/lean/TetraStereo/HollowLiteral.lean#L99). For the sharp projection threshold, cite [`Hollow.sharp_projection`](preprints/averkov/2026-12-20/lean/TetraStereo/HollowSharpProjection.lean#L124).
 
 For [*An exponential separation between two and three rounds of single-qubit measurements*](preprints/quantum-rounds/2026-12-19/), cite Michael Reale (Graviterra), 19 December 2026, Theorem 1. For the formal result, cite the [pinned source and proof guide](https://github.com/graviterra/mathematics/blob/3b516fcf89dd4256cd18ffbfb098e1f178f4e456/preprints/quantum-rounds/2026-12-19/VERIFICATION.md) and the declaration used.
 

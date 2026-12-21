@@ -1,5 +1,9 @@
 # Edition history
 
+## 21 December 2026 · Averkov preprint on Hexagon
+
+The [20 December manuscript](preprints/averkov/2026-12-20/) is available as [Hexagon 2612.05094v1](https://hexagonmath.org/2612.05094v1) under CC BY 4.0. The public TeX source matches this edition byte for byte.
+
 ## 20 December 2026 · Averkov’s Conjecture 8
 
 [The maximum volume of maximal hollow lattice polytopes](preprints/averkov/2026-12-20/) gives the sharp bound and equality classification in every positive dimension. The [Lean 4.28.0 verification report](preprints/averkov/2026-12-20/lean/verification/) covers a clean rebuild of the original 137 modules and their dependencies, three further modules built on that foundation and a combined kernel replay. The paper’s application to reverse Chvátal–Gomory rank uses an external result. The [Lean 4.37.1 port](https://github.com/graviterra/mathematics/tree/ab58fb4362079f2a0acecca3fa17bf1cc70e2ceb) covers Theorem 1 and includes its [local comparison report](https://github.com/graviterra/mathematics/blob/ab58fb4362079f2a0acecca3fa17bf1cc70e2ceb/verification/comparator.json).

@@ -14,7 +14,7 @@ Graviterra studies extremal problems in lattice geometry and how measurements re
 
 A lattice polytope is hollow when its interior contains no lattice point. In dimension four, a simplex with axis intercepts 2, 3, 7 and 42 has the largest volume among maximal hollow lattice polytopes. Its normalized volume is **1,764**. The paper determines the maximum in every positive dimension and proves that in each dimension the maximizing simplex is unique up to affine lattice equivalence.
 
-[Averkov’s Conjecture 8](preprints/averkov/2026-12-20/) · [Paper](preprints/averkov/2026-12-20/Averkov.pdf) · [Lean theorem](preprints/averkov/2026-12-20/lean/TetraStereo/HollowLiteral.lean#L99) · [Kernel replay](preprints/averkov/2026-12-20/lean/verification/)
+[Averkov’s Conjecture 8](preprints/averkov/2026-12-20/) · [Hexagon 2612.05094](https://hexagonmath.org/2612.05094) · [Paper](preprints/averkov/2026-12-20/Averkov.pdf) · [Lean theorem](preprints/averkov/2026-12-20/lean/TetraStereo/HollowLiteral.lean#L99) · [Kernel replay](preprints/averkov/2026-12-20/lean/verification/)
 
 ### Can return counts reveal an entire system?
 

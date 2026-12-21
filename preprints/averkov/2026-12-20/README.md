@@ -2,9 +2,9 @@
 
 **Michael Reale, Ph.D. · [Graviterra](https://www.graviterra.org/) · 20 December 2026**
 
-[**Read the paper**](Averkov.pdf) · [TeX source](main.tex) · [Lean theorem](lean/TetraStereo/HollowLiteral.lean#L99) · [Proof map](lean/) · [Verification report](lean/verification/) · [Lean replay archive](lean-replay.zip)
+[**Read the paper**](Averkov.pdf) · [Hexagon 2612.05094](https://hexagonmath.org/2612.05094) · [TeX source](main.tex) · [Lean theorem](lean/TetraStereo/HollowLiteral.lean#L99) · [Proof map](lean/) · [Verification report](lean/verification/) · [Lean replay archive](lean-replay.zip)
 
-[Lean 4.37.1 project](https://github.com/graviterra/mathematics/tree/ab58fb4362079f2a0acecca3fa17bf1cc70e2ceb) · [Local Comparator report](https://github.com/graviterra/mathematics/blob/ab58fb4362079f2a0acecca3fa17bf1cc70e2ceb/verification/comparator.json)
+[Lean 4.37.1 project](https://github.com/graviterra/mathematics/tree/ab58fb4362079f2a0acecca3fa17bf1cc70e2ceb) · [Local Comparator report](https://github.com/graviterra/mathematics/blob/ab58fb4362079f2a0acecca3fa17bf1cc70e2ceb/verification/comparator.json) · [Hosted verification](https://github.com/graviterra/mathematics/actions/runs/50697861365)
 
 The 114 modules prepared for Palomar cover Theorem 1, including attainment and the equality classification. The original Lean 4.28.0 release also proves the sharp projection corollary.
 
