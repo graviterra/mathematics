@@ -24,13 +24,13 @@ Start with the [original family index](#find-a-result) for studies 001–020. Th
 
 [Proof map](../preprints/averkov/2026-12-20/lean/) · [Printed statements and axioms](../preprints/averkov/2026-12-20/lean/verification/theorem.txt) · [Replay instructions](../preprints/averkov/2026-12-20/lean/REPLAY.md)
 
-[Lean 4.37.1 port for Palomar](https://github.com/graviterra/mathematics/tree/ab58fb4362079f2a0acecca3fa17bf1cc70e2ceb) · [Local kernel comparison](https://github.com/graviterra/mathematics/blob/ab58fb4362079f2a0acecca3fa17bf1cc70e2ceb/verification/comparator.json)
+[PALOMAR-2026-12-21-000095 v1](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-21-000095&version=1) · [Lean 4.37.1 project](https://github.com/graviterra/mathematics/tree/1e3d5de91f8c9ad3b7393b23494b5417d36efd74) · [Independent statement](https://github.com/graviterra/mathematics/blob/1e3d5de91f8c9ad3b7393b23494b5417d36efd74/Challenge.lean) · [Proof](https://github.com/graviterra/mathematics/blob/1e3d5de91f8c9ad3b7393b23494b5417d36efd74/TetraStereo/HollowLiteral.lean#L103) · [Local Comparator report](https://github.com/graviterra/mathematics/blob/1e3d5de91f8c9ad3b7393b23494b5417d36efd74/verification/comparator.json)
 
 ## Two versus three rounds of single-qubit measurements
 
 The [quantum measurement paper](../preprints/quantum-rounds/2026-12-19/) compares the two protocols on **the same pair of states**. The Lean theorem `TetraStereo.Clar.Hidden.Paper.round_separation` uses one exponential rate for all graphs and protocols in the stated model. It includes the certification bound and connected examples on 50h spins. Each copy is measured separately, with at most one measurement per site.
 
-[Independent statement](https://github.com/graviterra/mathematics/blob/cc3d7075f134b54a84f785718c96fa5ba6655973/Challenge.lean) · [Proof](https://github.com/graviterra/mathematics/blob/cc3d7075f134b54a84f785718c96fa5ba6655973/Solution.lean) · [Local Comparator report](https://github.com/graviterra/mathematics/blob/cc3d7075f134b54a84f785718c96fa5ba6655973/verification/comparator.json) · [Lean 4.28.0 replay guide](../preprints/quantum-rounds/2026-12-19/VERIFICATION.md)
+[PALOMAR-2026-12-21-000096 v1](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-21-000096&version=1) · [Independent statement](https://github.com/graviterra/mathematics/blob/0a58a8fe4c5b323e89e8b58174f6295062b5ec58/Challenge.lean) · [Proof](https://github.com/graviterra/mathematics/blob/0a58a8fe4c5b323e89e8b58174f6295062b5ec58/Solution.lean#L55) · [Local Comparator report](https://github.com/graviterra/mathematics/blob/0a58a8fe4c5b323e89e8b58174f6295062b5ec58/verification/comparator.json) · [Lean 4.28.0 replay guide](../preprints/quantum-rounds/2026-12-19/VERIFICATION.md)
 
 ## When an observation keeps a lost symmetry
 

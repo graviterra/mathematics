@@ -1,5 +1,9 @@
 # Edition history
 
+## 21 December 2026 · Two Lean proofs registered with Palomar
+
+Palomar registered the proof of [Averkov’s Conjecture 8](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-21-000095&version=1) (Theorem 1, revision [1e3d5de](https://github.com/graviterra/mathematics/tree/1e3d5de91f8c9ad3b7393b23494b5417d36efd74)) and the proof of the [quantum measurement separation](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-21-000096&version=1) (Theorem 1 and Corollaries 2 and 3, revision [0a58a8f](https://github.com/graviterra/mathematics/tree/0a58a8fe4c5b323e89e8b58174f6295062b5ec58)).
+
 ## 21 December 2026 · Quantum measurement proof in Lean 4.37.1
 
 The [quantum measurement paper](preprints/quantum-rounds/2026-12-19/) now has a [separate Lean 4.37.1 project](https://github.com/graviterra/mathematics/tree/cc3d7075f134b54a84f785718c96fa5ba6655973) for Palomar. Its [statement](https://github.com/graviterra/mathematics/blob/cc3d7075f134b54a84f785718c96fa5ba6655973/Challenge.lean) combines Theorem 1 and both corollaries. Lean, NanoDa and con-ron accepted the [local comparison](https://github.com/graviterra/mathematics/blob/cc3d7075f134b54a84f785718c96fa5ba6655973/verification/comparator.json). The original Lean 4.28.0 archive remains available.

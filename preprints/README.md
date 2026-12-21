@@ -22,7 +22,7 @@
 
 Among full-dimensional hollow lattice polytopes maximal under inclusion, the largest normalized volume in dimension $d\ge 1$ is $(s_d-1)^2$, where $s_d$ denotes term $d$ of the Sylvester sequence. The maximizing simplex is unique up to affine lattice equivalence. The [paper](averkov/2026-12-20/Averkov.pdf) also establishes the sharp threshold for a hollow projection of codimension one.
 
-[**Result and assumptions**](averkov/2026-12-20/) · [Hexagon 2612.05094](https://hexagonmath.org/2612.05094) · [Lean statement](averkov/2026-12-20/lean/TetraStereo/HollowLiteral.lean#L99) · [Verification](averkov/2026-12-20/lean/verification/) · [Replay archive](averkov/2026-12-20/lean-replay.zip)
+[**Result and assumptions**](averkov/2026-12-20/) · [Hexagon 2612.05094](https://hexagonmath.org/2612.05094) · [Palomar v1](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-21-000095&version=1) · [Lean statement](averkov/2026-12-20/lean/TetraStereo/HollowLiteral.lean#L99) · [Verification](averkov/2026-12-20/lean/verification/) · [Replay archive](averkov/2026-12-20/lean-replay.zip)
 
 ### Zakharov’s conjecture in dimension six
 
@@ -196,7 +196,7 @@ Two constructions agree on every pair of positive readings and differ on triples
 
 Two rounds need exponentially many fresh copies for the constructed pair of orthogonal states. Three rounds on one copy succeed with probability above 3/4. A [10-page paper](quantum-rounds/2026-12-19/quantum-rounds.pdf) isolates the measurement problem from the longer Clar preprint and gives a [Lean statement](quantum-rounds/2026-12-19/QuantumRoundSeparation.lean) for both bounds on the same pair.
 
-[**Results and assumptions**](quantum-rounds/2026-12-19/) · [Hexagon 2612.04507](https://hexagonmath.org/2612.04507) · [Verification](quantum-rounds/2026-12-19/VERIFICATION.md) · [Lean archive](quantum-rounds/2026-12-19/lean-replay.zip)
+[**Results and assumptions**](quantum-rounds/2026-12-19/) · [Hexagon 2612.04507](https://hexagonmath.org/2612.04507) · [Palomar v1](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-21-000096&version=1) · [Verification](quantum-rounds/2026-12-19/VERIFICATION.md) · [Lean archive](quantum-rounds/2026-12-19/lean-replay.zip)
 
 ### One Pauli pattern reveals what two axes hide
 

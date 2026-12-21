@@ -90,6 +90,8 @@ The four supplements on six-site recovery share a nested set of Lean sources. Ea
 
 ## Spin and resonance
 
+[**Two versus three rounds of single-qubit measurements**](../preprints/quantum-rounds/2026-12-19/) · [Palomar v1](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-21-000096&version=1) · [Palomar verification](https://github.com/PalomarRegistry/PalomarSubmission/actions/runs/50741213814) · [Local Comparator report](https://github.com/graviterra/mathematics/blob/0a58a8fe4c5b323e89e8b58174f6295062b5ec58/verification/comparator.json) · [Lean 4.28.0 replay guide](../preprints/quantum-rounds/2026-12-19/VERIFICATION.md)
+
 [**Clar readout · 18 December 2026**](../preprints/clar-readout/2026-12-18/verification.md) · [Proof inputs](../preprints/clar-readout/2026-12-18/lean/replay.tsv) · [Three exact checks](../preprints/clar-readout/2026-12-18/)
 
 [**Clar numbers and spin measurements**](../preprints/clar-readout/2026-12-17/verification.md) · [Exact finite checks](../preprints/clar-readout/2026-12-17/check_clar_readout.py) · [Lean target hashes](../preprints/clar-readout/2026-12-17/lean/checked-targets.sha256)
@@ -151,6 +153,8 @@ For [the 140 recorded products](../preprints/arithmetic/notes/mean-batches.csv),
 [Replay instructions](../preprints/arithmetic/notes/REPLAY.md) give the sampling, search and hashing conventions. The [experiment register](../preprints/arithmetic/notes/evidence.csv) records the populations, comparators and limitations. Some checks require additional mathematical software.
 
 ## Averkov’s Conjecture 8
+
+[**Theorem 1**](../preprints/averkov/2026-12-20/) · [Palomar v1](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-21-000095&version=1) · [Palomar verification](https://github.com/PalomarRegistry/PalomarSubmission/actions/runs/50740160904) · [Local Comparator report](https://github.com/graviterra/mathematics/blob/1e3d5de91f8c9ad3b7393b23494b5417d36efd74/verification/comparator.json)
 
 Compare the [ordinary-volume statement](../preprints/averkov/2026-12-20/lean/TetraStereo/HollowLiteral.lean) with [Averkov’s conjecture](https://arxiv.org/pdf/1803.04852#page=10). The [report](../preprints/averkov/2026-12-20/lean/verification/) records the Lean 4.28.0 source build and the fresh replay of the combined environment. To reproduce it, extract the [standalone archive](../preprints/averkov/2026-12-20/lean-replay.zip) outside any Git checkout, verify its checksums and follow the [bounded build instructions](../preprints/averkov/2026-12-20/lean/REPLAY.md).
 

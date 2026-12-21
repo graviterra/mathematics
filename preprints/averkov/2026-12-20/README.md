@@ -4,9 +4,9 @@
 
 [**Read the paper**](Averkov.pdf) · [Hexagon 2612.05094](https://hexagonmath.org/2612.05094) · [TeX source](main.tex) · [Lean theorem](lean/TetraStereo/HollowLiteral.lean#L99) · [Proof map](lean/) · [Verification report](lean/verification/) · [Lean replay archive](lean-replay.zip)
 
-[Lean 4.37.1 project](https://github.com/graviterra/mathematics/tree/ab58fb4362079f2a0acecca3fa17bf1cc70e2ceb) · [Local Comparator report](https://github.com/graviterra/mathematics/blob/ab58fb4362079f2a0acecca3fa17bf1cc70e2ceb/verification/comparator.json) · [Hosted verification](https://github.com/graviterra/mathematics/actions/runs/50697861365)
+[PALOMAR-2026-12-21-000095 v1](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-21-000095&version=1) · [Lean 4.37.1 project](https://github.com/graviterra/mathematics/tree/1e3d5de91f8c9ad3b7393b23494b5417d36efd74) · [Independent statement](https://github.com/graviterra/mathematics/blob/1e3d5de91f8c9ad3b7393b23494b5417d36efd74/Challenge.lean) · [Proof](https://github.com/graviterra/mathematics/blob/1e3d5de91f8c9ad3b7393b23494b5417d36efd74/TetraStereo/HollowLiteral.lean#L103) · [Local Comparator report](https://github.com/graviterra/mathematics/blob/1e3d5de91f8c9ad3b7393b23494b5417d36efd74/verification/comparator.json) · [Palomar archive](https://github.com/PalomarArchive/graviterra--mathematics--718fd175faf5/releases/tag/palomar%2FPALOMAR-2026-12-21-000095-v1%2F1e3d5de91f8c9ad3b7393b23494b5417d36efd74)
 
-The 114 modules prepared for Palomar cover Theorem 1, including attainment and the equality classification. The original Lean 4.28.0 release also proves the sharp projection corollary.
+The [Palomar verification run](https://github.com/PalomarRegistry/PalomarSubmission/actions/runs/50740160904) checks Theorem 1, including attainment and the equality classification. The Lean 4.37.1 proof uses 114 supporting modules. The original Lean 4.28.0 release also proves the sharp projection corollary.
 
 The box $[0,N]^{d-1}\times[0,1]$ contains no lattice point in its interior. In dimension at least two, increasing the positive integer $N$ gives hollow lattice polytopes of arbitrarily large volume. Each box can still be enlarged. What happens when **no larger hollow lattice polytope contains the original one**?
 
