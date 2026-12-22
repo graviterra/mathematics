@@ -1,5 +1,9 @@
 # Twelve offsets determine a binary ring of prime length
 
+**Michael J Reale, Ph.D. and ChatGPT Astra**
+
+Graviterra · 21 December 2026 · Research draft
+
 [**Read the manuscript**](prime-rings.pdf) · [LaTeX](source/prime-rings.tex) · [Proof entry point](../2026-12-16/lean/TetraStereo/Combinatorics/FourLawPublication.lean) · [Download the proof](reproduction.zip) · [Replay](REPLAY.md)
 
 **Every prime length admits order twelve. Four fails at infinitely many primes.** Thus the largest necessary even order over prime lengths lies between 6 and 12. Whether six always suffice is open.
