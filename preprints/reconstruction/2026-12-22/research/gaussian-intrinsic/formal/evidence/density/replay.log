@@ -1,0 +1,28 @@
+MemoryMax=5368709120 MemorySwapMax=0
+bounded Lean build: exact topological plan contains 2 modules
+bounded Lean build: dependency selection contains 2 modules
+bounded Lean build: [1/2] TetraStereo/Gaussian/ScalarDensity.lean
+ℹ [1630/1630] Built TetraStereo.Gaussian.ScalarDensity (2.6s)
+info: TetraStereo/Gaussian/ScalarDensity.lean:226:0: 'Graviterra.ScalarDensity.gap_of_collapse' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/ScalarDensity.lean:227:0: 'Graviterra.ScalarDensity.split' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/ScalarDensity.lean:228:0: 'Graviterra.ScalarDensity.branch' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/ScalarDensity.lean:229:0: 'Graviterra.ScalarDensity.separated_set' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/ScalarDensity.lean:230:0: 'Graviterra.ScalarDensity.density' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (1630 jobs).
+bounded Lean build: [2/2] TetraStereo/Gaussian/ScalarTower.lean
+ℹ [1630/1632] Replayed TetraStereo.Gaussian.ScalarDensity
+info: TetraStereo/Gaussian/ScalarDensity.lean:226:0: 'Graviterra.ScalarDensity.gap_of_collapse' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/ScalarDensity.lean:227:0: 'Graviterra.ScalarDensity.split' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/ScalarDensity.lean:228:0: 'Graviterra.ScalarDensity.branch' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/ScalarDensity.lean:229:0: 'Graviterra.ScalarDensity.separated_set' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/ScalarDensity.lean:230:0: 'Graviterra.ScalarDensity.density' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [1632/1632] Built TetraStereo.Gaussian.ScalarTower (1.0s)
+info: TetraStereo/Gaussian/ScalarTower.lean:122:0: 'Graviterra.ScalarTower.telescope' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/ScalarTower.lean:123:0: 'Graviterra.ScalarTower.kills_levels' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/ScalarTower.lean:124:0: 'Graviterra.ScalarTower.small_image' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/ScalarTower.lean:125:0: 'Graviterra.ScalarTower.density_of_towers' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (1632 jobs).
+bounded Lean build: completed [2/2] modules
+replaying TetraStereo.Gaussian.ScalarDensity
+replaying TetraStereo.Gaussian.ScalarTower
+MemoryPeak=480432128 SwapPeak=0

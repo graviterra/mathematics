@@ -1,0 +1,13 @@
+MemoryMax=4294967296 MemorySwapMax=0
+bounded Lean build: exact topological plan contains 6 modules
+bounded Lean build: dependency selection contains 1 modules
+bounded Lean build: [1/6] TetraStereo/Combinatorics/HistoryLoops.lean
+ℹ [302/302] Built TetraStereo.Combinatorics.HistoryLoops (713ms)
+info: TetraStereo/Combinatorics/HistoryLoops.lean:63:0: 'Graviterra.HistoryLoops.cancel' does not depend on any axioms
+info: TetraStereo/Combinatorics/HistoryLoops.lean:64:0: 'Graviterra.HistoryLoops.same' depends on axioms: [propext, Quot.sound]
+info: TetraStereo/Combinatorics/HistoryLoops.lean:65:0: 'Graviterra.HistoryLoops.descent_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/HistoryLoops.lean:66:0: 'Graviterra.HistoryLoops.equivariant' depends on axioms: [propext, Quot.sound]
+Build completed successfully (302 jobs).
+bounded Lean build: completed [1/6] modules
+replaying TetraStereo.Combinatorics.HistoryLoops
+MemoryPeak=329052160 SwapPeak=0

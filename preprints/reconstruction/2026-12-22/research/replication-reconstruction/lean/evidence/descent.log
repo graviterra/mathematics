@@ -1,0 +1,25 @@
+Isolated replay <checkout>/tmp/replication-proof.UqvgXIpE
+9264b5cf74e58dd3f709b9864a3748a66a161dc293686a39394f4727a9b866c1  TetraStereo/Replication/Descent.lean
+bounded Lean build: exact topological plan contains 1 modules
+bounded Lean build: dependency selection contains 1 modules
+  TetraStereo.Replication.Descent
+MemoryMax=3221225472 MemorySwapMax=0
+bounded Lean build: exact topological plan contains 1 modules
+bounded Lean build: dependency selection contains 1 modules
+bounded Lean build: [1/1] TetraStereo/Replication/Descent.lean
+ℹ [827/827] Built TetraStereo.Replication.Descent (1.4s)
+info: TetraStereo/Replication/Descent.lean:129:0: 'Replication.Descent.descend' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/Descent.lean:130:0: 'Replication.Descent.Trace.minimum' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/Descent.lean:131:0: 'Replication.Descent.Trace.unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/Descent.lean:198:0: 'Replication.Descent.endpoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/Descent.lean:199:0: 'Replication.Descent.firstWin' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/Descent.lean:200:0: 'Replication.Descent.strictify' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/Descent.lean:201:0: 'Replication.Descent.distinct' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/Descent.lean:226:0: 'Replication.Descent.adjusted_exit' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (827 jobs).
+bounded Lean build: completed [1/1] modules
+replaying TetraStereo.Replication.Descent
+MemoryPeak=394997760 SwapPeak=0
+replaying TetraStereo.Replication.Descent
+TetraStereo/Replication/Descent.lean: OK
+Verified 1 modules from the same source snapshot

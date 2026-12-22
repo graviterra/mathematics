@@ -1,0 +1,419 @@
+\documentclass[12pt,letterpaper]{article}
+\usepackage[left=65bp,right=65bp,top=67bp,bottom=64bp,headheight=15pt]{geometry}
+\usepackage{amsmath,amssymb,amsthm,xcolor,booktabs}
+\definecolor{ink}{HTML}{142C40}
+\definecolor{teal}{HTML}{006B65}
+\definecolor{rust}{HTML}{AC4527}
+\definecolor{quiet}{HTML}{456075}
+\usepackage[colorlinks=true,urlcolor=teal,linkcolor=teal,citecolor=teal]{hyperref}
+\hypersetup{pdftitle={Sharp reconstruction from tensor powers and projector moments},
+ pdfauthor={Michael J Reale, Ph.D. and ChatGPT Astra},pdfsubject={Graviterra | Independent composition}}
+\makeatletter
+\def\ps@journal{%
+  \def\@oddhead{\sffamily\small\color{teal}GRAVITERRA\hfill\rmfamily\color{quiet}Tensor powers and projector moments}%
+  \def\@oddfoot{\small\color{quiet}M.~J.~Reale and ChatGPT Astra\hfill\color{teal}\thepage}%
+  \let\@evenhead\@oddhead\let\@evenfoot\@oddfoot}
+\makeatother
+\pagestyle{journal}
+\setlength{\parindent}{0pt}\setlength{\parskip}{5pt plus 1pt minus 1pt}
+\setlength{\emergencystretch}{2em}\raggedbottom
+\newcommand{\A}{\mathcal A}
+\newcommand{\B}{\mathcal B}
+\newcommand{\R}{\mathbb R}
+\newcommand{\dn}{\mathord{\downarrow}}
+\newcommand{\mx}{\operatorname{Max}}
+\newcommand{\Tr}{\operatorname{tr}}
+\newcommand{\im}{\operatorname{im}}
+\newcommand{\supp}{\operatorname{supp}}
+\newcommand{\Dref}[1]{\texttt{#1}}
+\newcommand{\topic}[1]{\section{\texorpdfstring{\color{ink}#1}{#1}}}
+\newcommand{\tagline}[1]{\par\smallskip{\sffamily\bfseries\color{teal}#1}\enspace}
+\newtheorem{thm}{Theorem}
+\newtheorem{lemma}[thm]{Lemma}
+\newtheorem{prop}[thm]{Proposition}
+\newtheorem{cor}[thm]{Corollary}
+\renewcommand{\baselinestretch}{1.06}
+\begin{document}
+\thispagestyle{empty}
+{\sffamily\small\bfseries\color{teal}GRAVITERRA\hfill 22 DECEMBER 2026}\par
+\smallskip\hrule\bigskip
+{\sffamily\bfseries\fontsize{20.74}{25}\selectfont\color{ink}
+Sharp reconstruction from tensor powers\\and projector moments\par}
+\medskip
+{\large Michael J Reale, Ph.D. \quad and \quad ChatGPT Astra (AI)}\\
+{\sffamily\color{quiet}Graviterra}\par
+\bigskip
+
+\tagline{Abstract}
+An orthogonal projector drawn once and used in several independent
+trials gives two reconstruction problems. The range of its expected
+tensor power recovers the maximal subspaces in a finite support.
+The operator itself recovers the entire probability law, including
+weights on nested subspaces and at zero. The first threshold counts
+maximal subspaces, the second counts all atoms. Both bounds are sharp. We give elementary proofs,
+an explicit pair of indistinguishable laws on any prescribed set of
+$2m$ planar slopes through order $m-1$, and a guide to the
+corresponding Lean formalization.
+
+\topic{One experiment, two records}
+Let $V$ be a vector space over a field $k$. For a family $\A$ of
+subspaces and $n\ge1$ set
+\[
+ R_n(\A)=\sum_{A\in\A} A^{\otimes n}\ \subseteq V^{\otimes n}.
+\]
+These are algebraic tensors. The $n$ vectors may vary independently
+within a single choice of $A$. A fresh choice of subspace in each
+slot would give $(\sum_{A\in\A}A)^{\otimes n}$ by distributivity.
+Keeping the choice fixed is essential.
+
+For a law $\mu$ on orthogonal projectors in a real Euclidean space
+of finite dimension set
+\[
+ M_n(\mu)=\int P^{\otimes n}\,d\mu(P).
+\]
+If the law has finite support with image spaces $\A$, then
+$\im M_n(\mu)=R_n(\A)$. For example, let $L$ be a line in a plane
+$H$, and put positive mass at the projectors onto $0,L,H$.
+Every range is simply $H^{\otimes n}$. The first moment already
+distinguishes the three weights when the locations are known.
+Theorem~\ref{thm:recover} recovers locations and weights from order three
+even against a competing law of unrestricted support.
+
+The bounds assume exact data. Order measures uses per shared draw.
+
+\begin{center}
+\small
+\begin{tabular}{@{}lll@{}}
+\toprule
+Record & Comparison class & Sufficient order\\
+\midrule
+Tensor subspace & At most $h$ maximal members each & $h$\\
+Tensor subspace & Arbitrary rival, target dimensions $\le d$ & $\max(h,d,d+h-2)$\\
+Moment operator & Arbitrary rival, target at most $m$ atoms & $m$\\
+\bottomrule
+\end{tabular}
+\end{center}
+{\small\color{quiet}In rows 1 and 2 the target is finite with $h\ge1$ maximal members. Row 1 assumes a nonempty finite rival.}
+\newpage
+\topic{The maximal subspaces}
+Write $\dn\A=\{C\le V:C\subseteq A\text{ for some }A\in\A\}$.
+Let $\mx\A$ be the subfamily of inclusion-maximal members. Assume
+$\mx\A=\{A_1,\ldots,A_h\}$ is finite and nonempty and that every
+member lies in one of these. This includes every nonempty finite
+family. There is no dimension restriction here.
+
+\begin{thm}\label{thm:sub}
+Over every field, for any $n\ge h$,
+\[
+ C^{\otimes n}\subseteq R_n(\A)
+ \quad\Longleftrightarrow\quad C\in\dn\A .
+\]
+Consequently for any family $\B$,
+$R_n(\B)\subseteq R_n(\A)$ is equivalent to $\dn\B\subseteq\dn\A$.
+\end{thm}
+\begin{proof}
+The forward implication is the only one requiring proof. If $C$
+lies in none of the $A_i$, choose $x_i\in C\setminus A_i$.
+Extend the nonzero class of $x_i$ to a basis of $V/A_i$ and
+pull its coordinate functional back to $f_i$ on $V$. The form
+$f_1\otimes\cdots\otimes f_h$ kills each $A_i^{\otimes h}$, yet
+takes value one on $x_1\otimes\cdots\otimes x_h$. For $n>h$
+repeat $f_1,x_1$ in the extra slots. The assertion for $\B$
+follows by testing each member separately.
+\end{proof}
+
+For two nonempty finite families with at most $h$ maximal members
+each, equality in degree $h$ is equivalent to equality of their
+maximal subfamilies. Indeed apply the theorem both ways and take
+the maximal elements of the common downward closed set. Equality
+then holds in every degree. The empty family and the singleton
+$\{0\}$ give identical positive-degree records. Distinguishing
+these requires a separate convention.
+
+\tagline{Sharpness over every field}
+Take $h\ge2$ and the $h$ coordinate hyperplanes in $k^h$.
+Each basis word of length $n<h$ omits some letter, so the record
+is the entire tensor space. Change the basis by replacing $e_1$
+by $e_1+e_2$. The new coordinate hyperplanes give the same lower
+records. Their member omitting $e_2$ has equation $x_1=x_2$,
+absent in the original list even in characteristic two.
+Theorem~\ref{thm:sub} separates the families at degree $h$.
+
+\tagline{What the closure retains}
+For a sequence $W=(W_n)_{n\ge1}$ let $D(W)$ consist of all $C$
+with $C^{\otimes n}\subseteq W_n$ for every $n$.
+Then $R(\A)\le W$ termwise exactly when $\A\subseteq D(W)$.
+Thus $D\circ R$ is a closure operator on families. Under the
+hypotheses above its value is precisely $\dn\A$.
+\newpage
+\topic{Equality against an unrestricted family}
+The number of maximal members on the target side suffices for
+a one-way inclusion test. Equality with an arbitrary competitor
+presents a second issue. A $d$-plane and its coordinate hyperplanes
+agree through degree $d-1$.
+
+\begin{thm}\label{thm:unbounded}
+Under the hypotheses of Section 2 suppose
+$d=\max_i\dim A_i$ is finite and positive. Set
+$N=\max\{h,d,d+h-2\}$. For every family $\B$,
+\[
+ R_N(\B)=R_N(\A)\quad\Longrightarrow\quad \dn\B=\dn\A .
+\]
+\end{thm}
+\begin{proof}
+Each $B\in\B$ lies below some $A_j$ by Theorem~\ref{thm:sub}.
+Suppose a maximal $A_i$ is absent from $\B$. Let $r=\dim A_i$,
+necessarily positive. Choose functionals $f_1,\ldots,f_r$ on $V$
+restricting to a basis of $A_i^*$. When $h\ge2$, first choose
+one $j\ne i$ and take $f_1$ zero on $A_j$ but nonzero on $A_i$,
+possible by incomparability. The alternating form
+\[
+ (v_1,\ldots,v_r)\longmapsto\det(f_p(v_q))_{p,q=1}^r
+\]
+annihilates every proper subspace of $A_i$ in degree $r$ and also
+annihilates $A_j$ when chosen. For each remaining maximal member
+different from $A_i$, append a functional vanishing on that member
+and nonzero on $A_i$. At most $N$ slots have been used. Pad to $N$
+with functionals nonzero on $A_i$. This form kills $R_N(\B)$ and is
+nonzero on $A_i^{\otimes N}$, a contradiction.
+\end{proof}
+
+\tagline{Sharpness when the field has enough lines}
+In a plane, $s+1$ distinct lines span the powers of every line in
+degree $s$. Indeed a linear form annihilating these powers evaluates
+on $v^{\otimes s}$ as a homogeneous binary polynomial of degree $s$
+with $s+1$ projective roots, hence vanishes identically. This
+also holds at $s=0$ with scalar powers. For $d=1$ use two distinct
+$h$-subsets of $h+1$ planar lines. The case $h=1$ follows from
+coordinate hyperplanes, with degree one minimal for $d=1$.
+
+For $h,d\ge2$, take $A_i=U\oplus L_i$ in $U\oplus k^2$ with
+$\dim U=d-1$ and $h$ distinct planar lines. Replace $A_1$ by its
+coordinate hyperplanes in an adapted basis. A basis word in $A_1$
+of length $n<d+h-2$ either omits some basis letter of $U$ or
+uses at most $h-2$ letters from $L_1$. In the latter case apply
+the planar interpolation just proved to those slots with the other
+$h-1$ lines. All lower records agree and $A_1$ has disappeared.
+\newpage
+\topic{The operator retains the law}
+Now let $V=\R^d$ with $d\ge1$, and let
+$\mathcal P=\{P:P^\mathsf T=P,\ P^2=P\}$ have its Borel sets.
+This compact set contains the projectors of every rank, including
+zero. For a probability law $\mu$ on $\mathcal P$, use the moments
+of Section 1 with $M_0(\mu)=1$.
+
+\tagline{An observation model}
+Draw $P$ once. At a chosen unit vector $v$ return a binary response
+of success probability $\|Pv\|^2=v^\mathsf T Pv$. For $n$
+conditionally independent responses at freely chosen settings,
+the joint success probability is the expectation of the product
+of these quadratic forms. Homogeneity extends each argument to all
+vectors. Polarizing in each argument recovers the expectation of
+every product of $n$ entries, exactly the entries of $M_n$.
+
+For a finite law with atoms $P_i$ and weights $w_i>0$,
+\[
+ \langle z,M_n z\rangle=\sum_i w_i\|P_i^{\otimes n}z\|^2.
+\]
+The kernel is the intersection of the individual kernels.
+Taking orthogonal complements proves the range assertion of Section 1.
+
+\begin{thm}\label{thm:recover}
+If $\mu$ has at most $m\ge1$ atoms and is supported on them,
+then $M_m(\mu)$ determines $\mu$ among all Borel probability
+laws on $\mathcal P$.
+\end{thm}
+\begin{proof}
+Under the standard identification of the tensor of endomorphisms
+with endomorphisms of the tensor space, multiply the first two
+endomorphism factors. This linear contraction takes $M_n$ to
+$M_{n-1}$ for $n\ge2$ by $P^2=P$. Hence the expectations of all
+polynomials of degree at most $m$ in the entries are available.
+
+For $Q\in\mathcal P$ the discrepancy
+\[
+ D_Q(P)=\|P-Q\|_{\rm F}^2
+       =\Tr P+\Tr Q-2\Tr(PQ)
+\]
+is affine in $P$. If $Q_1,\ldots,Q_s$ are the distinct atoms,
+$s\le m$, the nonnegative polynomial $\prod_i D_{Q_i}(P)$ has
+zero expectation. Any law with the same moment must be supported
+on its zero set, exactly this list. For each $i$ the weight is
+\[
+ \mu(\{Q_i\})=
+ \frac{\int\prod_{j\ne i}D_{Q_j}(P)\,d\mu(P)}
+      {\prod_{j\ne i}D_{Q_j}(Q_i)}.
+\]
+The denominator is positive, with empty products equal to one.
+\end{proof}
+
+\tagline{Reading the certificate}
+Choose a basis vector uniformly from an orthonormal eigenbasis
+of $Q$. Predict its response by its eigenvalue, zero or one.
+The conditional mismatch probability for $P$ is $D_Q(P)/d$ by
+summing the errors over the basis. With independent choices for
+each $Q_i$, the support test measures the probability of a mismatch
+in every slot, multiplied by $d^s$.
+\newpage
+\topic{Sharpness on prescribed planar lines}
+\begin{thm}\label{thm:slopes}
+For $d\ge2$ fix $2m$ distinct finite slopes in a coordinate plane,
+$m\ge1$. There are two probability laws, each positive on exactly
+$m$ of the corresponding lines, whose supports partition these
+lines and whose moments agree exactly at orders $0\le n<m$.
+\end{thm}
+\begin{proof}
+Order the slopes $t_1<\cdots<t_{2m}$. On the chosen plane the
+projector onto the line of slope $t$ is
+\[
+ P(t)=\frac1{1+t^2}
+ \begin{pmatrix}1&t\\ t&t^2\end{pmatrix},
+\]
+extended by zero on the orthogonal complement. Write
+$L(z)=\prod_{i=1}^{2m}(z-t_i)$. For every polynomial $p$ of
+degree at most $2m-2$,
+\[
+ \sum_{i=1}^{2m}\frac{p(t_i)}{L'(t_i)}=0 .
+\]
+Indeed compare coefficients of $z^{2m-1}$ in the Lagrange identity
+\[ p(z)=\sum_i p(t_i)\frac{L(z)}{(z-t_i)L'(t_i)}. \]
+
+Put $c_i=(1+t_i^2)^{m-1}/L'(t_i)$. Every entry of
+$P(t)^{\otimes n}$ for $0\le n<m$ has denominator $(1+t^2)^n$
+and numerator of degree at most $2n$. After multiplication by
+$(1+t^2)^{m-1}$ it is a polynomial of degree at most $2m-2$.
+The identity gives
+\[
+ \sum_i c_i P(t_i)^{\otimes n}=0\quad(0\le n<m).
+\]
+The order-zero equation says $\sum_i c_i=0$. The signs alternate
+because $L'(t_i)$ has $2m-i$ negative factors. Normalize the
+positive and negative parts by their common total mass. The
+resulting laws have disjoint supports, so any higher-order agreement
+would contradict Theorem~\ref{thm:recover} and contraction.
+\end{proof}
+
+\tagline{A four-line example}
+For slopes $-2,-1,1,2$, the coefficients are proportional to
+$(-5,4,-4,5)$. Thus one law puts masses $4/9,5/9$ at slopes
+$-1,2$ and the other puts $5/9,4/9$ at $-2,1$.
+Both first moments on the plane equal
+$\operatorname{diag}(1/3,2/3)$. At order two, the expectation
+of $P_{11}P_{12}$ is $-1/15$ for the first and $1/15$ for
+the second. In dimension one only $0$ and $I$ occur and the
+first moment determines their masses for every law.
+\newpage
+\topic{When finitely many orders suffice}
+The following consequences separate two questions. One asks whether
+some finite list determines the entire record of a specified object.
+The other asks for an order that works uniformly over a class.
+
+\begin{cor}\label{cor:finite}
+In finite ambient dimension, a family is determined up to its full
+positive-degree record by finitely many orders against arbitrary
+families if and only if it has finitely many maximal members.
+A probability law on $\mathcal P$ is determined among all such laws
+by finitely many moments if and only if it has finite support.
+\end{cor}
+\begin{proof}
+Every subspace in a family lies below a maximal member by finite
+dimension. If there are finitely many maximal members, apply
+Theorem~\ref{thm:unbounded}. The all-zero record, including that of
+the empty family, is recognized by $R_1=0$.
+
+Conversely each observed tensor subspace is finite dimensional.
+Select a basis from the spanning pure tensors and keep a subspace
+of the family witnessing each basis element. For finitely many
+orders only finitely many subspaces are used. If these orders
+determine the full record, this finite subfamily generates the
+whole sequence. Unless the record is zero, Theorem~\ref{thm:sub}
+applied to the subfamily places every original member in its
+downward closed set. Thus every original maximal member was selected.
+
+For laws, sufficiency follows from Theorem~\ref{thm:recover}.
+To prove necessity, let $n$ be the greatest observed order. The set
+$\{P^{\otimes n}:P\in\mathcal P\}$ is compact in a finite-dimensional
+space. By Carath\'eodory's theorem its convex hull is compact,
+since a bounded number of terms suffice for every convex combination.
+The mean lies in this convex hull, by approximation with finite
+averages or by separation. A finite atomic law therefore matches
+$M_n$ and all lower orders. An infinite-support law cannot be
+uniquely determined by these data.
+\end{proof}
+
+\tagline{All orders}
+For arbitrary laws, all moments together determine all integrals
+of polynomials in the entries. These polynomials contain constants
+and separate points of the compact space $\mathcal P$. Uniform
+density by Stone--Weierstrass gives agreement on every continuous
+function and hence equality of Borel probability measures.
+
+\tagline{Labelled flags}
+For a fixed list of labelled cuts $A_1,\ldots,A_\ell$, form the
+block projector $\bigoplus_j P_{A_j}$ on $V^{\oplus\ell}$.
+The labelled blocks recover each cut separately, including repeated
+cuts. Order $m$ of this joint projector determines a law on at most
+$m$ flags, by Theorem~\ref{thm:recover}. Here the same entire flag
+is held fixed throughout each group.
+\newpage
+\topic{Prior work and the proof record}
+\tagline{Polynomial separation}
+Vidal, Ma and Sastry \cite[Theorem 1]{VMS} describe real subspace
+unions by homogeneous equations of degree equal to the number of
+subspaces. Theorem~\ref{thm:sub} uses independent arguments for
+the factors. This distinction matters over finite fields. In a
+plane over a finite field the finite family of all lines covers
+every point. An alternating determinant vanishes on the tensor
+square of each line but is nonzero on the tensor square of the plane.
+
+\tagline{Positive measures}
+Equation (5.8) of Bendory, Dekel and Feuer \cite{BDF} gives a
+product certificate for positive atomic measures on a sphere.
+The connection is exact. For $P\in\mathcal P$ set
+$x_P=(2P-I)/\sqrt d$ in the Frobenius inner product. Then
+\[
+ \|x_P\|_{\rm F}=1,\qquad
+ 1-\langle x_P,x_Q\rangle_{\rm F}=2D_Q(P)/d .
+\]
+Our support certificate is the restriction of that product up to
+scale and an affine change of its value. Idempotence lets one
+recover all lower orders from a single tensor. The general grouped
+mixture model of Vandermeulen and Scott \cite{VS} uses a broader
+class of latent distributions. Its $2m-1$ identifiability threshold
+uses a bound on the competing mixture size. We offer a comparison
+of exact records and a formalization, without a priority claim.
+
+\tagline{Lean evidence}
+The 25 modules use the prefix\par
+\Dref{TetraStereo.Gaussian.TensorDetection}. The \Dref{tensor} manifest and log record independent kernel replay. In the base
+module, \Dref{grades} at index $j$ has degree $j+1$.
+\Dref{recover}, \Dref{degree\_eq} and \Dref{finite\_classification}
+give the subspace statements. Suffix \Dref{TwoFamilies} proves
+the field-independent lower bound. Suffix \Dref{Range} gives
+\Dref{two\_recoveries} and \Dref{Optimal} gives the exact operator
+threshold. In \Dref{LawSharp}, \Dref{prescribed} uses linear
+dependence and positivity to balance the supports. The explicit
+Lagrange weights, unrestricted comparison in Section 3 and
+consequences in Section 6 are manuscript arguments.
+
+{\small\tagline{Authorship}
+Michael J Reale directed the research. ChatGPT Astra is an AI system
+used for mathematical development, Lean formalization, literature
+comparison and drafting.}
+
+\begingroup
+\small
+\begin{thebibliography}{3}\raggedright
+\setlength{\itemsep}{1pt}
+\bibitem{VMS} R. Vidal, Y. Ma and S. Sastry.
+\href{https://arxiv.org/pdf/1202.4002\#page=3}{Generalized principal component analysis (GPCA)}.
+IEEE Trans. Pattern Anal. Mach. Intell. 27(12), 2005.
+\bibitem{BDF} T. Bendory, S. Dekel and A. Feuer.
+\href{https://arxiv.org/pdf/1412.3284\#page=20}{Exact recovery of Dirac ensembles from the projection onto spaces of spherical harmonics}.
+arXiv:1412.3284, 2014.
+\bibitem{VS} R. A. Vandermeulen and C. D. Scott.
+\href{https://arxiv.org/abs/1502.06644}{On the identifiability of mixture models from grouped samples}.
+arXiv:1502.06644, 2015, revised 2022.
+\end{thebibliography}
+\endgroup
+\end{document}

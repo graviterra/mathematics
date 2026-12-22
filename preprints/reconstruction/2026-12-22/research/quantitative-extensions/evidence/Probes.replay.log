@@ -1,0 +1,117 @@
+MemoryMax=3221225472 MemorySwapMax=0
+bounded Lean build: exact topological plan contains 6 modules
+bounded Lean build: dependency selection contains 6 modules
+bounded Lean build: [1/6] TetraStereo/Replication/PairPanel.lean
+ℹ [952/952] Built TetraStereo.Replication.PairPanel (1.5s)
+info: TetraStereo/Replication/PairPanel.lean:146:0: 'Replication.PairPanel.row' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/PairPanel.lean:147:0: 'Replication.PairPanel.stable' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/PairPanel.lean:148:0: 'Replication.PairPanel.word_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/PairPanel.lean:149:0: 'Replication.PairPanel.panel_answer' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/PairPanel.lean:150:0: 'Replication.PairPanel.sufficient' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (952 jobs).
+bounded Lean build: [2/6] TetraStereo/Replication/PairNecessity.lean
+ℹ [951/955] Replayed TetraStereo.Replication.PairPanel
+info: TetraStereo/Replication/PairPanel.lean:146:0: 'Replication.PairPanel.row' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/PairPanel.lean:147:0: 'Replication.PairPanel.stable' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/PairPanel.lean:148:0: 'Replication.PairPanel.word_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/PairPanel.lean:149:0: 'Replication.PairPanel.panel_answer' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/PairPanel.lean:150:0: 'Replication.PairPanel.sufficient' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [1497/1497] Built TetraStereo.Replication.PairNecessity (2.3s)
+info: TetraStereo/Replication/PairNecessity.lean:194:0: 'Replication.PairPanel.Strong.unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/PairNecessity.lean:195:0: 'Replication.PairPanel.necessary' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/PairNecessity.lean:196:0: 'Replication.PairPanel.count_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (1497 jobs).
+bounded Lean build: [3/6] TetraStereo/Replication/PairWords.lean
+ℹ [951/970] Replayed TetraStereo.Replication.PairPanel
+info: TetraStereo/Replication/PairPanel.lean:146:0: 'Replication.PairPanel.row' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/PairPanel.lean:147:0: 'Replication.PairPanel.stable' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/PairPanel.lean:148:0: 'Replication.PairPanel.word_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/PairPanel.lean:149:0: 'Replication.PairPanel.panel_answer' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/PairPanel.lean:150:0: 'Replication.PairPanel.sufficient' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [1497/1498] Replayed TetraStereo.Replication.PairNecessity
+info: TetraStereo/Replication/PairNecessity.lean:194:0: 'Replication.PairPanel.Strong.unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/PairNecessity.lean:195:0: 'Replication.PairPanel.necessary' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/PairNecessity.lean:196:0: 'Replication.PairPanel.count_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [1498/1498] Built TetraStereo.Replication.PairWords (1.7s)
+info: TetraStereo/Replication/PairWords.lean:154:0: 'Replication.PairPanel.forced_word' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/PairWords.lean:155:0: 'Replication.PairPanel.mandatory' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/PairWords.lean:156:0: 'Replication.PairPanel.too_short' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/PairWords.lean:157:0: 'Replication.PairPanel.classification' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (1498 jobs).
+bounded Lean build: [4/6] TetraStereo/Replication/PairDamage.lean
+ℹ [951/980] Replayed TetraStereo.Replication.PairPanel
+info: TetraStereo/Replication/PairPanel.lean:146:0: 'Replication.PairPanel.row' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/PairPanel.lean:147:0: 'Replication.PairPanel.stable' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/PairPanel.lean:148:0: 'Replication.PairPanel.word_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/PairPanel.lean:149:0: 'Replication.PairPanel.panel_answer' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/PairPanel.lean:150:0: 'Replication.PairPanel.sufficient' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [1497/1499] Replayed TetraStereo.Replication.PairNecessity
+info: TetraStereo/Replication/PairNecessity.lean:194:0: 'Replication.PairPanel.Strong.unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/PairNecessity.lean:195:0: 'Replication.PairPanel.necessary' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/PairNecessity.lean:196:0: 'Replication.PairPanel.count_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [1498/1499] Replayed TetraStereo.Replication.PairWords
+info: TetraStereo/Replication/PairWords.lean:154:0: 'Replication.PairPanel.forced_word' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/PairWords.lean:155:0: 'Replication.PairPanel.mandatory' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/PairWords.lean:156:0: 'Replication.PairPanel.too_short' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/PairWords.lean:157:0: 'Replication.PairPanel.classification' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [1499/1499] Built TetraStereo.Replication.PairDamage (1.7s)
+info: TetraStereo/Replication/PairDamage.lean:175:0: 'Replication.PairPanel.corruption_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/PairDamage.lean:176:0: 'Replication.PairPanel.corrects_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/PairDamage.lean:177:0: 'Replication.PairPanel.damage_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/PairDamage.lean:178:0: 'Replication.PairPanel.damage_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (1499 jobs).
+bounded Lean build: [5/6] TetraStereo/Replication/ProbeTriangle.lean
+ℹ [1001/1001] Built TetraStereo.Replication.ProbeTriangle (4.8s)
+info: TetraStereo/Replication/ProbeTriangle.lean:345:0: 'Replication.Probe.make_edges' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/ProbeTriangle.lean:346:0: 'Replication.Probe.Edges.pin' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/ProbeTriangle.lean:347:0: 'Replication.Probe.Edges.one' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/ProbeTriangle.lean:348:0: 'Replication.Probe.Valid.force' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/ProbeTriangle.lean:349:0: 'Replication.Probe.dichotomy' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (1001 jobs).
+bounded Lean build: [6/6] TetraStereo/Replication/ProbePanel.lean
+ℹ [1000/1459] Replayed TetraStereo.Replication.ProbeTriangle
+info: TetraStereo/Replication/ProbeTriangle.lean:345:0: 'Replication.Probe.make_edges' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/ProbeTriangle.lean:346:0: 'Replication.Probe.Edges.pin' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/ProbeTriangle.lean:347:0: 'Replication.Probe.Edges.one' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/ProbeTriangle.lean:348:0: 'Replication.Probe.Valid.force' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/ProbeTriangle.lean:349:0: 'Replication.Probe.dichotomy' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [1008/1459] Replayed TetraStereo.Replication.PairPanel
+info: TetraStereo/Replication/PairPanel.lean:146:0: 'Replication.PairPanel.row' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/PairPanel.lean:147:0: 'Replication.PairPanel.stable' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/PairPanel.lean:148:0: 'Replication.PairPanel.word_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/PairPanel.lean:149:0: 'Replication.PairPanel.panel_answer' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/PairPanel.lean:150:0: 'Replication.PairPanel.sufficient' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [1498/1501] Replayed TetraStereo.Replication.PairNecessity
+info: TetraStereo/Replication/PairNecessity.lean:194:0: 'Replication.PairPanel.Strong.unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/PairNecessity.lean:195:0: 'Replication.PairPanel.necessary' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/PairNecessity.lean:196:0: 'Replication.PairPanel.count_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [1499/1501] Replayed TetraStereo.Replication.PairWords
+info: TetraStereo/Replication/PairWords.lean:154:0: 'Replication.PairPanel.forced_word' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/PairWords.lean:155:0: 'Replication.PairPanel.mandatory' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/PairWords.lean:156:0: 'Replication.PairPanel.too_short' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/PairWords.lean:157:0: 'Replication.PairPanel.classification' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [1500/1501] Replayed TetraStereo.Replication.PairDamage
+info: TetraStereo/Replication/PairDamage.lean:175:0: 'Replication.PairPanel.corruption_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/PairDamage.lean:176:0: 'Replication.PairPanel.corrects_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/PairDamage.lean:177:0: 'Replication.PairPanel.damage_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/PairDamage.lean:178:0: 'Replication.PairPanel.damage_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [1501/1501] Built TetraStereo.Replication.ProbePanel (2.9s)
+info: TetraStereo/Replication/ProbePanel.lean:393:0: 'Replication.Probe.same_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/ProbePanel.lean:394:0: 'Replication.Probe.recover' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/ProbePanel.lean:395:0: 'Replication.Probe.triangle_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/ProbePanel.lean:396:0: 'Replication.Probe.white_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/ProbePanel.lean:397:0: 'Replication.Probe.triangle_same' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/ProbePanel.lean:398:0: 'Replication.Probe.under_half' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/ProbePanel.lean:399:0: 'Replication.Probe.panel_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/ProbePanel.lean:400:0: 'Replication.Probe.robust_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/ProbePanel.lean:401:0: 'Replication.Probe.count_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/ProbePanel.lean:402:0: 'Replication.Probe.count_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (1501 jobs).
+bounded Lean build: completed [6/6] modules
+replaying TetraStereo.Replication.PairPanel
+replaying TetraStereo.Replication.PairNecessity
+replaying TetraStereo.Replication.PairWords
+replaying TetraStereo.Replication.PairDamage
+replaying TetraStereo.Replication.ProbeTriangle
+replaying TetraStereo.Replication.ProbePanel
+MemoryPeak=576167936 SwapPeak=0

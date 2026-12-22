@@ -1,0 +1,15 @@
+MemoryMax=5368709120 MemorySwapMax=0
+bounded Lean build: exact topological plan contains 1 modules
+bounded Lean build: dependency selection contains 1 modules
+bounded Lean build: [1/1] TetraStereo/Gaussian/ScalarOrbit.lean
+ℹ [1157/1157] Built TetraStereo.Gaussian.ScalarOrbit (2.0s)
+info: TetraStereo/Gaussian/ScalarOrbit.lean:204:0: 'Graviterra.ScalarOrbit.initial_disjoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/ScalarOrbit.lean:205:0: 'Graviterra.ScalarOrbit.packing' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/ScalarOrbit.lean:206:0: 'Graviterra.ScalarOrbit.no_agreement' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/ScalarOrbit.lean:207:0: 'Graviterra.ScalarOrbit.orbit_same' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/ScalarOrbit.lean:208:0: 'Graviterra.ScalarOrbit.field_separated' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/ScalarOrbit.lean:209:0: 'Graviterra.ScalarOrbit.orbit_rank_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (1157 jobs).
+bounded Lean build: completed [1/1] modules
+replaying TetraStereo.Gaussian.ScalarOrbit
+MemoryPeak=460554240 SwapPeak=0

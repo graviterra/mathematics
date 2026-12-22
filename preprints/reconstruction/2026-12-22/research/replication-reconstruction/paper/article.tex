@@ -1,0 +1,774 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[paperwidth=210mm,paperheight=297mm,left=53bp,right=53bp,top=65bp,bottom=64bp]{geometry}
+\usepackage{fontspec}
+\setsansfont[UprightFont={Lato Regular},BoldFont={Lato Bold}]{Lato}
+\usepackage{amsmath,amssymb,graphicx,xcolor,booktabs}
+\definecolor{ink}{HTML}{142B3A}
+\definecolor{teal}{HTML}{04675F}
+\definecolor{rust}{HTML}{A14321}
+\definecolor{faint}{HTML}{E8F3F0}
+\definecolor{soft}{HTML}{455D6A}
+\usepackage[colorlinks=true,urlcolor=teal,linkcolor=teal,bookmarks=false]{hyperref}
+\hypersetup{pdftitle={One more copy | Graviterra},pdfsubject={Graviterra research on convex geometries under independent composition}}
+\pagestyle{empty}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{5.8pt}
+\setlength{\emergencystretch}{2em}
+\raggedbottom
+\newcommand{\topic}[2]{\par{\sffamily\bfseries\color{teal}\fontsize{10}{12}\selectfont #1\par}
+\vspace{0pt}{\sffamily\bfseries\color{ink}\fontsize{24}{27}\selectfont #2\par}\vspace{3pt}}
+\newcommand{\subhead}[1]{\par\vspace{4pt}{\sffamily\bfseries\color{teal}\fontsize{13}{16}\selectfont #1\par}\nopagebreak}
+\newcommand{\lead}[1]{{\sffamily\bfseries\color{teal}#1}\enspace}
+\newcommand{\result}[1]{\par\begingroup\setlength{\fboxsep}{9pt}\colorbox{faint}{\parbox{\dimexpr\textwidth-2\fboxsep\relax}{#1}}\endgroup\par}
+\newcommand{\setN}{\mathbb{N}}
+\newcommand{\RR}{\mathbb{R}}
+\newcommand{\one}{\mathord{1}}
+\newcommand{\cl}{\operatorname{cl}}
+\newcommand{\conv}{\operatorname{conv}}
+\newcommand{\supp}{\operatorname{supp}}
+\newcommand{\prob}{\mathbb{P}}
+\newcommand{\E}{\mathbb{E}}
+\newcommand{\fin}{\hfill\textcolor{teal}{$\blacksquare$}}
+\newcommand{\captiontext}[1]{{\sffamily\color{soft}\fontsize{9.6}{12.1}\selectfont #1\par}}
+\newcommand{\turn}{\par\newpage}
+\begin{document}
+\color{ink}
+\fontsize{12}{16.1}\selectfont
+\setlength{\abovedisplayskip}{6pt plus 1pt minus 2pt}
+\setlength{\belowdisplayskip}{6pt plus 1pt minus 2pt}
+\setlength{\abovedisplayshortskip}{3pt}
+\setlength{\belowdisplayshortskip}{4pt}
+{\sffamily\bfseries\fontsize{35}{38}\selectfont One more copy\par}
+{\sffamily\color{teal}\fontsize{17}{21}\selectfont How independent tests reveal hidden generators\par}
+\vspace{5pt}
+A family of alternatives is observed through its best score on each test. Every copy uses the same underlying alternative. We may choose a different test on each copy, add the scores, and then take the maximum over the family.
+
+If adding a candidate never changes that maximum, call it \emph{hidden}. At unlimited depth the hidden alternatives form a convex geometry. Its extreme points are exactly the alternatives one must retain. How badly can a finite experiment mislead us about those generators?
+
+\result{\lead{Two sharp bounds} For a basis of $k$ profiles in $d$ dimensions, $kd$ selected maxima always certify the list among competitors of size at most $k$. One spare slot can prevent finite determination. A permanent rule needs at most $d$ rivals, while a temporary one can need exactly $2^d-2$ at every sufficiently late budget for $d\ge4$.}
+
+\subhead{A first example with three probes}
+Give each of five labels the scores shown below. A word such as $12$ runs probes 1 and 2 and adds their scores. Each vertex of the triangle is a pure probe. Midpoints use two probes equally. The center uses all three equally.
+\par\smallskip
+\includegraphics[width=\linewidth]{example.pdf}
+\captiontext{The four filled circles give words where one rival beats the root and the other three lose to it. The center gives the root its first strict win over the entire family.}
+
+At one copy $A,D$ hide the root, and $A,B,C$ generate all five labels. Through budget two the root stays hidden, but all four rivals are now necessary. The words $1,12,13,23$ expose $A,B,C,D$ respectively and put the root strictly above all other rivals. The two remaining pure probes also have a rival above zero.
+
+On $123$, the rivals score $-5,-2,-2,-1$, while the root scores zero. The least generator grows from $A,B,C$ to all four rivals and then to all five labels. This is the largest possible temporary rule for three probes and two copies.
+\turn
+\topic{01 \quad THE CLASSIFICATION}{The generators that survive}
+Let $X$ be a finite catalogue of distinct score profiles. A test $t$ gives real scores $s_t(x)$. Tests can be concatenated on independent copies of the \emph{same} label, with $s_{tu}=s_t+s_u$. At least one test is available. For $A\subseteq X$ put
+\[
+ H_A(t)=\max_{a\in A}s_t(a),\qquad
+ C(A)=\{x:s_t(x)\le H_A(t)\text{ for every }t\}.
+\]
+Take the empty maximum to be $-\infty$. Adding all hidden labels leaves every maximum unchanged. Thus $C$ is extensive, monotone and idempotent, and $H_A=H_B$ exactly when $C(A)=C(B)$.
+
+\result{\lead{Classification} The possible closures are precisely the finite convex geometries. Every closed set $D$ has a least generator
+\[
+ E(D)=\{x\in D:x\notin C(D\setminus\{x\})\}.
+\]
+For $D=C(A)$ these are exactly the strict winners on some test in $A$.}
+
+\subhead{Why the same choice across copies matters}
+A convex geometry is a closure with $C(\varnothing)=\varnothing$ satisfying anti-exchange. If $x,y\notin C(A)$ and adding either one hides the other, then $x=y$.
+
+Indeed the two enlarged families have identical observations. Take a test $t$ on which $x$ beats $A$. Then $y$ has the same winning score $b$. For any test $u$, use the word $t^ku$. Each old score is at most $kH_A(t)+H_A(u)$, below both new scores for large $k$. Equality of the enlarged observations now gives $s_u(x)=s_u(y)$. The profiles are distinct, so $x=y$.
+
+\subhead{Why the extreme points suffice}
+Every generator contains $E(D)$. In a finite anti-exchange closure, a maximal proper closed subset of $D$ omits just one point. Otherwise adding either of two omitted points would generate $D$. If $C(E(D))$ were smaller than $D$, a maximal proper closed subset containing it would omit an extreme point, a contradiction. A label of $A$ is required precisely when its deletion changes some maximum, equivalently when it wins strictly.
+
+\subhead{Why every convex geometry occurs}
+Use one primitive test for each maximal chain of closed sets. Each chain orders the labels one at a time. Give rank $r$ the score $M^r$, with $M>|X|$ an integer. Each $C(A)$ is a prefix in some such order, exposing every label outside it. If $x\in C(A)\setminus A$, in every order some $a\in A$ occurs later than $x$. Thus the uniform average on $A$ dominates $x$ on every primitive and hence on every sum. This proves the converse.\fin
+
+\captiontext{The chain representation and unique generation are classical [1, 2]. The amplification argument identifies the role of composition. Hidden redundant alternatives and multiplicities cannot be decoded from maxima.}
+\turn
+\topic{02 \quad DECODING A POINT}{A certificate from $d+1$ maxima}
+Forget the catalogue. A nonempty finite list $A\subset\RR^d$ gives $H(p)=\max_{a\in A}p\cdot a$ on a nonempty finite panel $E$ of nonzero nonnegative integer count vectors. A profile $v$ is \emph{forced} if every finite list matching the data contains it. There is no bound on list size here. Assume $d\ge2$. In dimension one a single measurement suffices.
+
+\result{\lead{Certificate theorem} A forced point can be certified by at most $2d-1$ entries of the given panel. If disjoint pairs of words may be replaced by their concatenations, $d+1$ entries suffice. Both bounds are sharp.}
+
+\subhead{What a verifier checks}
+Suppose $b_1,\ldots,b_d$ are independent words and another word $c$ satisfies
+\[
+ c=\sum_j\lambda_j b_j,\qquad \lambda_j>0,\qquad
+ H(c)=\sum_j\lambda_j H(b_j).
+\]
+Every maximizer at $c$ must meet all $d$ upper bounds separately. Solve $b_j\cdot v=H(b_j)$ for the unique answer. For example $H(1,0)=3$, $H(0,1)=5$ and $H(1,1)=8$ force $(3,5)$, regardless of how many other profiles are present.
+
+\subhead{Why every forced profile has this form}
+Define the polyhedron of possible points and the measured faces by
+\[
+ P_E=\{x:p\cdot x\le H(p)\ \forall p\in E\},\qquad
+ F_p=\{x\in P_E:p\cdot x=H(p)\}.
+\]
+A matching list is precisely a finite set meeting every face and contained in $P_E$. If no $F_c$ equals $\{v\}$, choose one substitute other than $v$ on each face. Thus a singleton face is necessary and sufficient.
+
+Fix such a $c$. Project the other directions tight at $v$ onto $c^\perp$. Their positive cone fills this $(d-1)$-space. Otherwise some nonzero $y\perp c$ pairs nonpositively with all tight directions. A short step from $v$ along $y$ preserves the finitely many slack bounds and gives another point of $F_c$. The converse follows by subtracting two face points. At least $d$ projections are needed, plus $c$ itself.
+
+The next page reduces any such positive spanning set to $d$ projections. A paired sum stays tight because both terms have the common maximizer $v$. The resulting positive dependence lifts to a positive multiple of $c$ since the original counts are nonnegative and nonzero. Hence the $d$ lifted directions are independent and give the displayed certificate.
+\turn
+\topic{03 \quad POSITIVE SPANNING}{Why pairing suffices}
+Take an inclusion-minimal set of $p$ vectors whose nonnegative combinations fill $\RR^n$, $n=d-1$. Put them in the columns of $U$. The rank is $n$, and writing the negative of each column as a nonnegative combination and adding gives a strictly positive dependence. Conversely these two conditions imply positive spanning.
+
+\result{\lead{Pair sums} One has $n+1\le p\le2n$. Replacing $p-n-1$ disjoint pairs by their sums gives $n+1$ vectors still positively spanning $\RR^n$.}
+
+Set $L=\ker U$ and $K=L\cap\RR^p_{\ge0}$. This pointed cone has dimension $k=p-n$ in $L$, so it has at least $k$ facets. Their normals must span the dual or there would be a line. On each facet at least two coordinate inequalities vanish. Otherwise a relative interior point gives a positive relation on all columns except one. Those columns still have full rank by the original strictly positive dependence, contradicting minimality. No index can vanish on two facets. Thus $p\ge2k$, proving the classical \href{https://arxiv.org/abs/2212.04308}{Steinitz bound} $p\le2n$.
+
+\subhead{Carrying the bound through successive cuts}
+Initially all indices are unused. While the dimension exceeds one, choose unused coordinates $i,j$ vanishing on different facets. The form $\lambda_i-\lambda_j$ has opposite signs on their relative interiors. Moving slightly toward a positive point preserves these signs. Cut $L,K$ by $\lambda_i=\lambda_j$ and mark both indices used. The dimension drops by one and the new cone still contains a positive point.
+
+Every facet of the section is contained in an old facet. An unselected facet retains its two unused indices. A face inherited from either selected facet lies in both, and inherits at least one unused index from each. Thus every facet retains two unused zeros. After $k-1$ cuts the kernel is a line with a positive generator. Identifying the paired coefficients replaces their columns by sums, yielding $n+1$ columns of rank $n$.\fin
+
+\subhead{A sharp family even for full prefixes}
+For $L\ge3$ integral take zero and all $(s,-1-L\sum_i s_i)$ with $s\in\{-1,1\}^{d-1}$. At $(z,m)$ the maximum is $\max(0,\|z-mL\vec{1}\|_1-m)$. Put $c=(L,\ldots,L,1)$ and $N=|c|+1$. Through budget $2N-5$ the only nonzero words tight at zero are $c,c\pm e_i$ for $i<d$, since $m\ge2$ costs at least $2N-4$ at a tie or win. Only $c$ wins uniquely for zero. The other projections are the opposite pairs of a basis. All $2d-1$ words are necessary and available at $N$. For $d\ge3$ reaching $d+1$ entries can therefore require almost twice the original length.
+\turn
+\topic{04 \quad DECODING A LIST}{Exactly $k$ available slots}
+An irredundant basis $A=\{a_1,\ldots,a_k\}\subset\RR^d$ has one strict exposure per member. A competing list can use any profiles in $\RR^d$. Start with a bound of $k$ profiles on that list. We may select the panel using $A$. This counts measurements in a certificate. Finding suitable directions from scratch may require more data.
+
+\result{\lead{Measurement theorem} There is always a determining panel of $kd$ entries, regardless of the arithmetic of the scores. Every basis with no ties on any word needs all $kd$.}
+
+\subhead{Arranging the measurements}
+Normalize counts to rational frequencies in the open simplex. Denominators may be cleared independently. Choose a strict exposure $p_i$ for each $a_i$. Order these by increasing value of a rational linear form $\ell$ distinguishing them. We will place $d-1$ additional exposures near each $p_i$, giving a group $E_i$ of $d$ independent words with
+\[
+ q-p_i\in\operatorname{cone}\{u-p_i:u\in E_i\}
+ \qquad(q\in E_h,\ h>i).
+\]
+In the space of vectors of coordinate sum zero, rescale every later difference $p_h-p_i$ to the affine plane $\ell=1$. A large rational simplex of dimension $d-2$ contains the finite rescaled set in its relative interior. Its $d-1$ vertices $u_{ij}$ form a basis of the difference space. For the last group use any rational basis. Take $p_i+\epsilon u_{ij}$ for a common small rational $\epsilon>0$. Strict exposures and the finitely many interior cone conditions persist, as required.
+
+\subhead{Reading the groups backwards}
+If $x$ maximizes at $p_i$, then $(x-a_i)\cdot p_i=0$ and $(x-a_i)\cdot(u-p_i)\le0$ on $E_i$. On every later group,
+\[
+ x\cdot q\le a_i\cdot q<H(q).
+\]
+The $k$ base points therefore require $k$ distinct maximizers. Only the last can win in the last group, so its $d$ equations recover $a_k$. Continue backwards. Each later profile is known and loses on the current group. Earlier ones are excluded by the displayed inequality. This recovers all $k$ profiles.\fin
+
+With no ties, each profile must win on $d$ independent rows. Otherwise a small perpendicular perturbation preserves the panel. Such families exist for all $d\ge2$. At frequency $p$ give profile $i$ the score $2s_i p_1-s_i^2+\delta i\sqrt2$ for distinct rationals $s_i\in(0,1)$. For small positive rational $\delta$ each wins at $p_1=s_i$ and no rational word gives a tie.
+\turn
+\topic{05 \quad THE VALUE OF SHARED WINS}{When ties save measurements}
+For a pair of indispensable profiles $a,b$, let $r$ be the dimension of the real span of the count vectors on which they tie. Only integral nonnegative directions count. The real hyperplane perpendicular to $a-b$ has dimension $d-1$, yet $r$ can be zero.
+
+\result{\lead{Exact answer for a pair} Against lists of size at most two the minimum number of measurements is
+\[
+ \min\{2d,\ 2d-r+2\}.
+\]
+For rational scores $r=d-1$, so in dimension at least four the answer is $d+3$.}
+
+\subhead{Sharing rows between certificates}
+The preceding theorem supplies $2d$. For the other bound choose $r$ independent ties. For each profile separately, complete them to a basis by $d-r$ strict wins. The open cone of strict wins allows this. Include the sum of the $d$ words in each basis. Both certificates on page 3 now apply, sharing the $r$ ties. Together they take $r+2(d-r+1)$ measurements.
+
+\subhead{Why the tie savings stop}
+Let the observed ties have rank $u$. With no ties each profile needs $d$ rows. If $u>0$, each profile needs at least $d-u+1$ strict wins. To see this, the strict wins and ties together must have rank $d$ or we can perturb that profile perpendicularly. If there are only $d-u$ strict wins, their span and the tie span are complementary.
+
+Choose a displacement pairing to zero on the strict wins and to $-\sum_j p_j$ at each tie $p$. The two prescriptions define a linear functional on complementary spaces. A small move of this one profile preserves its strict wins and losses. At every tie it loses, but the other profile keeps the maximum unchanged. This contradicts determination. The total is therefore at least $u+2(d-u+1)\ge2d-r+2$ whenever any tie is used.\fin
+
+\subhead{A short experiment with an irrational switch}
+Take $a=(1,0)$ and $b=(0,\sqrt2)$. The axes and $(2,1),(1,2)$ determine the pair. The two axis maxima require separate winners, since a common winner would exceed the observed value at $(2,1)$. A winner at $(1,0)$ has second score at most zero. Thus only the other profile can attain $2\sqrt2$ at $(1,2)$, forcing its first score to be zero. Only the first can now win at $(2,1)$, fixing its second score. At length two, lowering the second score of $a$ changes nothing. Three copies are necessary and sufficient.
+\turn
+\topic{06 \quad SHARED CERTIFICATES}{The exact savings from ties}
+The pair calculation extends to every basis. Let $C_A$ be the minimum number of maxima forcing every true profile, with other profiles allowed. Let $M_A$ be the minimum number determining the basis against lists of size at most $k$. In both problems word lengths are unrestricted.
+
+For a finite selection $U$ of words with multiple winners, let $r_i$ be the rank of the selected words won by $a_i$, and $t$ the number of indices with $r_i>0$. The empty selection is allowed.
+\result{\lead{Exact counts}
+\[
+ \begin{aligned}
+ C_A&=k(d+1)+\min_U\left(|U|-\sum_i r_i\right),\\
+ M_A&=kd+\min_U\left(|U|+t-\sum_i r_i\right).
+ \end{aligned}
+\]
+Each shared measurement costs one entry. It can save one equation at several profiles at once.}
+
+\subhead{Forcing profiles}
+Fix the observed ties. For each $a_i$, a singleton face must occur on a strict word $c_i$. Even after removing that word, the remaining active words have rank $d$. Indeed, their projections positively span $c_i^\perp$, and a positive relation there lifts to a positive multiple of $c_i$. Other singleton words are slack here. Thus in addition to $c_i$, at least $d-r_i$ strict measurements are needed. Conversely complete the active ties to a basis by $d-r_i$ strict measurements and take the sum of that basis as $c_i$. The equality on page 3 forces $a_i$.
+
+\subhead{Determining the list at capacity}
+A profile with $r_i=0$ needs at least $d$ strict measurements. For $r_i>0$ it needs at least $d-r_i+1$, by the complementary-space perturbation on page 6. All ties it drops are still attained by other profiles. For the converse force the $t$ profiles with active ties as above. Use the triangular groups of page 5 for the remaining $k-t$, selecting strict exposures against the entire basis. The forced profiles lose on all those words, leaving exactly the available slots for the triangular decoder.\fin
+
+\subhead{Why a finite pool suffices}
+Group the tie words by their exact set of winners. In each group retain up to its dimension in independently chosen directions. A single generic choice can maximize all required ranks of subsets simultaneously. The relevant minors are finitely many nonzero polynomials, and positive integral combinations of a basis of each type preserve its winners. The product of the minors cannot vanish throughout this integer grid. The companion note gives the details.
+\turn
+\topic{07 \quad EXTREMAL CERTIFICATES}{How much sharing is possible?}
+Write $F_d(p)$ for the number of facets of a cyclic $d$-polytope with $p\ge d+1$ vertices. Put $p_d(1)=d$. For $k\ge2$, let $p_d(k)$ be the first $p$ with $F_d(p)\ge k+1$. The formulas are
+\[
+ F_{2j}(p)=\frac p{p-j}\binom{p-j}{j},\qquad
+ F_{2j+1}(p)=2\binom{p-j-1}{j}.
+\]
+\result{\lead{Sharp bounds over all bases} For $d\ge2$ and $k\ge1$,
+\[
+ \begin{array}{rcc}
+ &\text{minimum}&\text{maximum}\\
+ C_A & k+p_d(k) & k(d+1)\\
+ M_A & \min\{kd,k+p_d(k)\} & kd .
+ \end{array}
+\]
+In particular every planar basis needs exactly $2k$ entries at capacity $k$. In dimension four the best count grows as $k+\Theta(\sqrt{k})$, the worst as $4k$.}
+
+\subhead{How many measurements make $k$ points vertices?}
+Suppose $p$ measured halfspaces enclose a polyhedron with $k\ge2$ vertices. Translate a strictly feasible point to zero and scale to $u_j\cdot x\le1$. Each vertex selects an exposed face of $Q=\conv\{u_j\}$ containing $d$ independent active normals. The face has affine dimension $d-1$. Two vertices require different faces, hence $Q$ has dimension $d$. Since $u_j\ge0$ and $u_j\ne0$, some facet excludes zero and cannot be selected. By \href{https://doi.org/10.1112/S0025579300002850}{McMullen's upper bound theorem}, $k\le F_d(p)-1$.
+
+Conversely take a rational cyclic polytope and put zero just beyond the relative interior of one facet, strictly inside all the other facet halfspaces. An invertible rational change using independent forms close to a positive separating form makes all vertices positive. The inequalities from these vertices have $F_d(p)-1$ vertices by the same duality. Keep any $k$ as profiles and tighten each bound to its measured maximum. All selected vertices retain their active normals. Clear denominators to get words.
+
+\subhead{Adding the singleton words}
+Forcing all profiles requires $k$ singleton measurements in addition to enough inequalities to make them vertices. For $M_A$, if $t>0$ profiles share measured ties, the lower bound on page 7 is at least $(k-t)d+t+p_d(t)$. This decreases weakly with $t$ since $p_d(t+1)\le p_d(t)+1$. The two extreme choices give the stated minimum. Families without measurable ties attain both maxima.\fin
+\turn
+\topic{08 \quad ONE SPARE PROFILE}{When finite recovery fails}
+Let $A$ again be the entire irredundant basis of size $k$. Allow $m\ge k+1$ competing profiles and put $s=\min(d,m-k+1)$. A finite list has downward hull
+\[
+ P=\conv(A)-\RR_{\ge0}^d.
+\]
+Its vertices are exactly $A$. A strict win on a word persists on nearby positive directions, which expose that vertex uniquely on $P$. Conversely a vertex has a full-dimensional cone of exposing directions and thus wins a positive integral word.
+
+\result{\lead{Exact test for any panel} Both conditions are necessary and sufficient.
+\par 1.\enspace Each facet of $P$ has an outward normal in the panel.
+\par 2.\enspace For each $a\in A$ and each $s$-set $J$ of coordinates, some measured word won strictly by $a$ among $A$ uses every coordinate of $J$.}
+
+\subhead{Two ways to defeat a proposed answer}
+If the measured halfspaces intersect in a set larger than $P$, add just one extra point in the difference. It changes a future maximum by separation and rational approximation. Equality of the polyhedra requires every facet, by considering its relative interior. An irrational normal ray therefore rules out every finite panel. This happens for the pair on page 6, with normal $(\sqrt2,1)$.
+
+If condition 2 fails for $a,J$, replace $a$ by $a-e_j$ for $j\in J$. Every measured strict win omits a chosen coordinate, so some substitute attains the same score. A future positive strict exposure is lost. This uses at most $k-1+s\le m$ profiles.
+
+\subhead{Why these are all the obstructions}
+A matching list is inside $P$. Collect for each $a$ all its members attaining a measured maximum won strictly by $a$ in $A$. Any such member has form $a-y$ with $y\ge0$ and $p\cdot y=0$ at that word $p$. These groups are nonempty and disjoint. Each has at most $m-k+1$ members. If $a$ is missing, select one deficient coordinate per member of its group, and enlarge the set to size $s$. Condition 2 supplies a win none of the group can attain, a contradiction.\fin
+
+For $d\ge2$ and rational facet rays the exact minimum is $f+k$, with $f$ facets. Indeed, a strict win with support size at least two exposes a face of dimension at most $d-2$ in $P$. It cannot count as a facet. One full-support win per vertex suffices. For unrestricted finite lists use $s=d$.
+
+\subhead{A change from linear to polynomial cost}
+Among bases with rational facet rays the sharp extremes are $k+p_d(k)$ and $k+F_d(k+d)-1$. For the upper extreme homogenize $P$ using $(a,1)$ and the $d$ rays $(-e_j,0)$. A bounded section has $k+d$ vertices and $f+1$ facets, one a simplex at infinity. Conversely any simplex facet can be sent to infinity with its rays along the negative axes. Cyclic polytopes attain the upper bound. The companion proof fills every gap needed for the lower extreme.
+
+\captiontext{With four probes and 100 real profiles, 400 selected maxima always suffice at capacity 100. At capacity 101 even a family of integer profiles can require exactly 5,351.}
+\turn
+\topic{09 \quad A FIXED COPY BUDGET}{A sharp factor of two}
+How many copies suffice when all words up to a budget are measured? With at least one spare profile, page 9 gives the exact answer. Take the largest primitive facet cost and the cheapest required wins, then take the maximum of all these costs. With no spare profile the cutoff is always finite.
+
+\result{\lead{Doubling theorem} Let $R$ be the first budget where each of the $k$ true profiles wins strictly somewhere and its winning directions, including ties, span $\RR^d$. Against lists of size at most $k$, the least determining budget satisfies
+\[
+ R\le N_k\le2R.
+\]
+The factor two is attained for arbitrarily large $R$.}
+
+\subhead{An intrinsic decoder}
+A missing strict win permits deletion. A missing direction of the span permits a small perpendicular perturbation. Conversely, with data through $2R$, join two words of cost at most $R$ when
+\[
+ H(p+q)<H(p)+H(q).
+\]
+An edge means that their sets of maximizers are disjoint. One strict exposure per vertex supplies a clique of size $k$. Find any such clique. Every matching list must assign a different unique maximizer to each clique member. The nonneighbors of that member, including itself, are exactly the words won by its maximizer. By the definition of $R$ these span $\RR^d$. Solve the corresponding equations for all $k$ profiles.\fin
+
+\subhead{Two lists that disagree only at the doubled budget}
+For a count vector $p$ put $b=|p|$, $x=p_1-p_3$, $y=p_2-p_3$. Use four common profiles $2n(\pm x\pm y)-2b$, all sign choices, for $n\ge12$. Add $\pm(x+y)$ to one list and $\pm(x-y)$ to the other. If $|x|+|y|\le1$ the extra maxima agree. Otherwise the common maximum dominates both through $b=2n-1$. At $(1,1,0,2n-2)$ the values are two and zero.
+
+A common profile with signs $\sigma,\tau$ wins strictly at $(2+2\sigma,2+2\tau,2,0)$ and its four unit translates. The extra profiles first win strictly at $b=n$, at the two signed coordinate units in $(x,y)$ where their value is one. Realize these with $p_3=2$ and fill with $p_4$. They also tie on $e_4$ and $(1,1,1,0)$, which span the kernel of the projection to $(x,y)$. Thus $R=n$ for both lists. The disagreement at $2n$ proves sharpness.
+
+\captiontext{The companion decoder gives an exact finite hitting-set test even before the rank criterion holds, including a test for which numerical profiles are already forced.}
+\turn
+\topic{10 \quad THE EXTREMAL QUESTION}{A uniform size theorem}
+Now fix $d$ primitive probes. Test words are specified by integer counts $c\ge0$, with $1\le |c|=\sum_j c_j\le N$. Write $C_N$ for the closure using all these words. For one candidate $z$ and $m$ rivals $Y$, a \emph{minimal premise} means $z\in C_N(Y)$ and $z\notin C_N(Y\setminus\{i\})$ for every rival $i$.
+
+Let $H(d,N)$ be the largest possible $m$. Let $J(d,N)$ require in addition that each rival wins against every other label by budget $N$, and that $z$ wins against them all at $N+1$. Then the sole nontrivial implication at $N$ is $Y\to z$. At $N+1$ the closure is the identity. Both are convex geometries.
+
+\result{\lead{Theorem} For $d\ge2$ and every positive integer $N$ put
+\[
+ P(d,N)=\sum_{j=1}^{\min(d,N)}\binom dj.
+\]
+Then $J(d,N)\le H(d,N)\le P(d,N)$ and $J(d,N)=H(d,N)$ for $N<d$.
+As $d\to\infty$, uniformly over \emph{all} finite budgets $N$,
+\[
+ \frac{J(d,N)}{P(d,N)}\longrightarrow 1,\qquad
+ \frac{H(d,N)}{P(d,N)}\longrightarrow 1.
+\]}
+
+\subhead{What the scale means}
+For fixed $N$, the answer grows like $d^N/N!$. At $N=d/2+s\sqrt d+o(\sqrt d)$ the fraction of $2^d$ tends to $\Phi(2s)$, where $\Phi$ is the standard normal distribution function. By budget $d$, the relative deficit from $2^d$ is exponentially small.
+\par\smallskip
+\includegraphics[width=\linewidth]{bounds.pdf}
+\captiontext{Bounds on $J$ and $H$, divided by $2^{64}$. The shaded band lies between the parity count on page 13 and the best bound from the cube construction on page 14. These are finite inequalities, with lines connecting integer budgets.}
+
+At unlimited budget the maximum is exactly $d$. The score table in the finite maximum can depend on $N$. Any \emph{fixed} finite table stabilizes, since there are only finitely many comparisons to witness.
+\turn
+\topic{11 \quad SEPARATION}{Why the problem is geometric}
+Put $v_i=s(i)-s(z)\in\RR^d$ for the vector of the rival's scores minus the root's scores. Divide the totals by the length of a word. At frequency $w=c/|c|$ the root beats rival $i$ exactly when $g_i(w)=-v_i\cdot w>0$. These functions are arbitrary affine functions on the probability simplex $\Delta_d$, since their values at its vertices determine them. The available frequencies are
+\[
+ S_{d,N}=\left\{\frac c{|c|}:c\in\mathbb Z_{\ge0}^d,\ 1\le |c|\le N\right\}.
+\]
+
+\subhead{The permanent answer}
+Strict inequalities feasible on $\Delta_d$ are feasible at a rational frequency, hence on a word. If the root can never win, its open halfspaces in the $(d-1)$-dimensional simplex have empty intersection. By Helly's theorem at most $d$ already have empty intersection. The $d$ inequalities $w_i<1/d$ attain the bound for $d\ge2$.
+
+Equivalently, a permanent dependency on a nonempty set $A$ means
+\[
+ s(z)\in\conv s(A)-\RR_{\ge0}^d.
+\]
+A dominating average works on every word. Otherwise strict separation from this closed downward convex set supplies a nonnegative normal. Normalize it and approximate it by a rational frequency. This gives a winning word.
+
+\subhead{The finite answer}
+Call $V\subseteq S=S_{d,N}$ \emph{empty in $S$} if its points are in convex position and $\conv(V)\cap S=V$. Then $H(d,N)$ is the largest size of such a set. This is the finite discrete Helly characterization [3]. Here is the proof.
+
+Start with a minimally infeasible family of inequalities $g_i(w)>0$ on $S$. Relax each threshold once to the maximum of $g_i$ over points of $S$ satisfying all the other current inequalities strictly. This set is nonempty by the original deletion witness. The new threshold is no larger than the old one, and the full system stays infeasible.
+
+A maximizing point $w_i$ is tight on its own row and strictly satisfies every other row. This remains true as later rows relax. Any genuine convex combination of two or more different contact points satisfies every row strictly, so it cannot be in $S$. This proves one direction.
+
+Conversely, take the hulls $\conv(V\setminus\{v\})$ for $v\in V$. Their intersection misses $S$. Specify each hull on $S$ by a strict affine inequality for each excluded frequency, using strict separation. An empty hull can use a constant false inequality. Take an inclusion-minimal infeasible sublist. A row from every hull must survive, since $v$ belongs to all the other hulls. Thus the number of rivals is at least $|V|$.\fin
+\turn
+\topic{12 \quad COUNTING CONTACTS}{The parity obstruction}
+Represent each contact point by its shortest nonzero integer count vector. Its odd coordinates form a nonempty subset of $[d]=\{1,\ldots,d\}$, of size at most $N$. If two contacts used the same subset, the arithmetic mean of their vectors would be integral and of cost at most $N$. Its frequency lies strictly between the two contact points, even when their original costs differ. This contradicts emptiness.
+\[
+ \boxed{\displaystyle H(d,N)\le\sum_{j=1}^{\min(d,N)}\binom dj\le 2^d-1.}
+\]
+This is the upper bound. The rest of the proof finds enough different contacts at once.
+
+\subhead{Making every rival free}
+In the minimal infeasible list of page 12, select a word witnessing each possible deletion. At this word the omitted gain is nonpositive, and all other gains are positive. Subtract a common small positive number from all gains. These finitely many strict wins persist, and the omitted rival now beats the root and every other rival. So the only nontrivial rule at $N$ is the full premise. The strict blockers on the finite grid and the designated strict wins survive a small rational perturbation. Clearing denominators and translating each probe give nonnegative integer scores.
+
+\subhead{Making the rule disappear immediately}
+Suppose we can add a frequency $q$ of cost $N+1$ to an empty configuration $V$ so that no convex combination using $q$ with positive weight belongs to $S_{d,N}$. Include $q$ in every hull in the converse proof. Each old vertex remains excluded from its own hull. All strict cuts now hold at $q$ too. Keep these strict wins in the perturbation. This proves $J(d,N)\ge |V|$.
+
+If $N<d$, any $q$ uniform on $N+1$ different probes works. Every convex combination involving it has at least $N+1$ positive coordinates, too many for an old word. Thus $J=H$. In fact all these new frequencies can be used together.
+
+\subhead{Two budgets with exact answers}
+The pure probes show $H(d,1)=d$. For $N=2$ the points are the vertices and edge midpoints of the simplex. At most one vertex belongs to an empty set, since two would have an available midpoint. All midpoints and one vertex work. On any support of size two, at most one endpoint and the midpoint occur. Larger supports are unavailable. Hence
+\[
+ H(d,2)=\binom d2+1.
+\]
+For $d=3$ the example on page 1 attains this number, with immediate disappearance.
+\turn
+\topic{13 \quad A LARGE CONSTRUCTION}{A cube of count vectors}
+Write $B(b,k)=\sum_{j=0}^{\min(b,k)}\binom bj$. Choose $r\ge1$ with $2r-1\le\min(d,N)$, and set $b=d-2r+1$, $t=d-r$, $k=N-2r+2$. We will show
+\[
+ \boxed{\displaystyle J(d,N)\ge (2^r-1)2^{r-1}B(b,k)-2^{r-1}+1.} \tag{1}
+\]
+We will form integer count vectors in a translated unit cube, removing the single corner that exceeds the budget. An integral change of coordinates lets additional bits vary while leaving the total length fixed.
+
+\subhead{The count vectors}
+Let $K=(k,1,\ldots,1)$ have $r$ entries. For each $i$ choose $a_i=K_i$ or $K_i+1$, except that all entries cannot simultaneously be high. Choose $x\in\{0,1\}^t$ with $\sum_{j=1}^b x_j\le k$. For $x=0$ require $a_2=1$ when $r\ge2$. The physical counts are
+\[
+ \bigg(a_1-\sum_{j=1}^b x_j,\quad
+      (a_i-x_{b+i-1})_{i=2}^r,\quad x_1,\ldots,x_t\bigg).
+\]
+They are nonnegative integers of length $\sum_i a_i$ between $N-r+1$ and $N$. The transformation has an integral inverse. Each of $2^{r-1}B(b,k)-1$ nonzero choices of $x$ permits $2^r-1$ choices of $a$. For $x=0$ there are $2^{r-1}$ choices. This gives (1).
+
+\subhead{Why no other old frequency enters the hull}
+Undoing normalizations, a word whose frequency is in the hull is a nonnegative linear combination of the physical vectors. Let $\lambda$ be the sum of the coefficients. In the transformed coordinates its $a,x$ are integral.
+
+If $x\ne0$, take $x_s\ge1$. Every summand satisfies $a_i\ge K_i x_s$. Hence all $a_i\ge K_i$, with equality somewhere since the all-high corner costs $N+1$. At that index $x_s=1$ and $a_i=K_i x_s$. Each summand used must attain this equality and thus has its $s$-th bit equal to one. So $\lambda=1$.
+
+For $x=0$ only zero-bit summands occur. If $r\ge2$ then $a_2=\lambda$ is integral, and every summand costs more than $N/2$, forcing $\lambda=1$. For $r=1$ there is just one such ray. When $\lambda=1$, integrality in the translated unit cube forces all summands to coincide. This proves emptiness and convex position together.
+
+\subhead{The extra copy}
+Add the excluded all-high corner with any allowed nonzero $x$. It costs $N+1$. An old word using it would have $x\ne0$ and need equality somewhere in $a_i\ge K_i x_s$. The added vector satisfies all these inequalities strictly. Page 13 now gives (1).\fin
+\turn
+\topic{14 \quad THE LOWER HALF OF THE RANGE}{Almost every affordable support}
+Below half the dimension, the parity count may be a tiny fraction of $2^d$. We need a construction accurate relative to that smaller number. Suppose $N<d/2$, choose $1\le L<N/2$ and consider all supports $A$ with $N-L\le |A|\le N$. For a collection of subsets of $[d]$ called blocks, keep $A$ under two conditions.
+
+\result{\textbf{1.}\enspace $A$ intersects every block.\\[4pt]
+\textbf{2.}\enspace For every $S\supseteq A$ with $|S|\le N$, some block meets $S$ in exactly one element. The block may depend on $S$.}
+
+\subhead{Why these barycenters are in convex position}
+Suppose an available frequency is a convex combination with positive weights of retained barycenters $p_A=\one_A/|A|$. Its support $S$ is the union of their supports. Every coordinate is at most $1/(N-L)<2/N$. Its counts must therefore be binary, so the frequency is $p_S$.
+
+By condition 2 some block meets $S$ in precisely one element. Condition 1 forces this element into every summand. Its coordinate in each summand is $1/|A|\ge1/|S|$, strictly larger for any proper support. Its average is $1/|S|$. Thus every summand is $p_S$. This proves both extremality and emptiness.
+
+\subhead{Why many supports can be kept together}
+In each of $M$ independent blocks, include every element independently with probability $p=1/(L+1)$. Write $q=1-p$ and set
+\[
+ M=\left\lceil q^{-N}\frac{L}{N-L}(L+3)\log(d+1)\right\rceil.
+\]
+For a fixed support $A$ in the band, the probability some block misses it is at most
+\[
+ Mq^{N-L}\le e\,\frac{L(L+3)\log(d+1)}{N-L}+q^{N-L}.
+\]
+For a fixed extension $S$ of size $s\le N$, a block meets it exactly once with probability $spq^{s-1}\ge(N-L)q^N/L$. The chance that none works is at most $(d+1)^{-(L+3)}$. There are at most $(d+1)^L$ extensions, by listing the added coordinates and padding with blanks.
+
+A union bound and linearity of expectation now give some common collection of blocks retaining at least a fraction
+\[
+ 1-O\!\left(\frac{L^2\log(d+1)}N\right)
+\]
+of the band, using $q^{N-L}\le\exp(-(N-L)/(L+1))$. No efficiency claim about the number of blocks is needed.\fin
+\turn
+\topic{15 \quad UNIFORMITY}{Putting the estimates together}
+It suffices to show $J/P\to1$ along every sequence for which $d\to\infty$ and $N/d$ has a limit $\alpha$ in $[0,\infty]$. Indeed, if the result failed uniformly, some sequence with error bounded below would have a subsequence with a limiting ratio.
+
+\subhead{Below half the dimension}
+For $N<d/2$, set $\theta=N/(d-N+1)$. Moving down one binomial layer multiplies its size by at most $\theta$. If $\alpha=0$, take all $N$-set barycenters. They are empty in the frequency set since a union of two different supports already exceeds $N$. They account for at least a fraction $1-\theta$ of $P(d,N)$.
+
+If $0<\alpha<1/2$, take $L=\lceil(\log d)^2\rceil$ on page 15. The omitted layers below the band account for at most $\theta^{L+1}P(d,N)$, by shifting each omitted layer up $L+1$ places. This is a vanishing fraction, and so is the loss inside the band. Page 13 gives the immediate change in both cases.
+
+\subhead{At and above half the dimension}
+Let $F_d(u)=2^{-d}B(d,u)$ be the distribution function of the number of heads in $d$ fair tosses. Dividing (1) on page 14 by $2^d$ gives
+\[
+ \frac{J(d,N)}{2^d}\ge(1-2^{-r})F_{d-2r+1}(N-2r+2)
+                  -\frac{2^{r-1}-1}{2^d}.
+\]
+The shorter toss sequence is an initial segment of the longer one, so the distribution function on the right is at least $F_d(N-2r+2)$.
+
+For any fixed $r$, removing the last $2r-2$ layers costs a vanishing fraction of $B(d,N)$. When $N\ge d/2$, use the central binomial bound $2^{-d}\binom d{\lfloor d/2\rfloor}=O(d^{-1/2})$. On any subsequence below $d/2$ with $\alpha\ge1/2$, we have $\alpha=1/2$. Every fixed number of trailing layers then has asymptotically equal sizes, since their consecutive ratios tend to one. Taking arbitrarily many such layers shows the top layer is negligible relative to their full sum.
+
+Consequently $\liminf J/P\ge1-2^{-r}$. Let $r$ tend to infinity. This proves uniformity.\fin
+
+\subhead{Reading the transition}
+When $0<\alpha<1/2$, the top layers have limiting ratio $\alpha/(1-\alpha)$, and the tails are bounded by a geometric series. Thus $H(d,N)\sim\frac{1-\alpha}{1-2\alpha}\binom dN$ in this regime.\par
+The standard deviation of the fair-coin sum is $\sqrt d/2$. Thus the central limit theorem gives the profile $\Phi(2s)$ on page 11. For $N\ge d$, choosing $r=\lceil d/2\rceil$ directly in (1) gives
+\[
+ J(d,N)\ge2^d-2^{\lfloor d/2\rfloor}-2^{\lceil d/2\rceil-1}+1.
+\]
+\turn
+\topic{16 \quad THE FIRST WINNING WORDS}{The rank of the first wins}
+A long rule leaves less room for different ways of breaking it. Fix a minimal premise of $m$ rivals at budget $N$. Let $W$ consist of all count vectors of cost $N+1$ where the root strictly beats every rival. Assume $W\ne\varnothing$.
+
+\result{\lead{Rank theorem} Write $s$ for the affine dimension of $W$. Then
+\[
+ m+\operatorname{rank}_{\RR}(W)=m+s+1\ \le\ 2^d-1.
+\]
+For $s\ge d-2$ the largest possible $m$ is exactly $2^d-d$ at every even budget $N\ge2(d-1)$. Pages 18 and 19 prove sharpness and show that a small list of witnesses can force the entire first winning layer.}
+
+\subhead{A parity used by a winner cannot belong to a contact}
+Relax the thresholds as on page 12. Every contact satisfies all relaxed inequalities weakly. Every first win satisfies them strictly. A first win cannot have all coordinates even, since halving would give a win by budget $N$. If a first win shared the parity of a contact, their midpoint would be integral, with cost at most $N$ since the two costs sum to at most $2N+1$. It would satisfy every relaxed inequality strictly, a contradiction.
+
+\subhead{One representative per winning parity suffices}
+For each parity occurring in $W$, choose a winner of minimum squared Euclidean norm. Suppose a winner lies outside their linear span. Take such a winner $w$ of smallest squared norm, and let $v$ represent its parity. Then
+\[
+ u=(v+w)/2\in W,\qquad
+ \|u\|^2=\tfrac12(\|v\|^2+\|w\|^2)-\tfrac14\|v-w\|^2<\|w\|^2.
+\]
+Both $u$ and $v$ are in the span, forcing $w=2u-v$ into it as well. The linear rank is $s+1$ because every winner has the same nonzero coordinate sum. Counting these parities and the $m$ contact parities proves the bound.\fin
+
+\subhead{A missing parity even without an actual win}
+For $m\ge2$, concatenate two different tight contacts. This gives a strict win in the \emph{relaxed} system, since on each row at least one is strict. A shortest relaxed win cannot have all entries even or share a parity with any shorter contact. Otherwise halving or averaging gives a shorter relaxed win. Thus $H(d,N)\le2^d-2$ whenever $d\ge2$.
+
+\captiontext{If the first win comes later, apply the theorem at the last budget before that win. Every earlier deletion witness is still available there. The rank theorem is stated for linear rank in the kernel replay. The equality with affine dimension plus one uses the constant coordinate sum.}
+\turn
+\topic{17 \quad ATTAINING THE RANK BOUND}{A sharp construction in two layers}
+Let $k=d-1$ and $N=2B$ with $B\ge k$. We will obtain $2^d-d$ rivals and $k$ affinely independent first wins. Use coordinates $(r,z)$ with $z\in\mathbb Z^k$. The selected count rays have representatives
+\[
+ \begin{aligned}
+ &(1,x) && x\in\{0,1\}^k,\\
+ &(2,e_i-\chi_S) && \varnothing\ne S\subseteq\{i+1,\ldots,k\},\quad 1\le i\le k .
+ \end{aligned}
+\]
+Here $\chi_S$ indicates the coordinates in $S$. They number $2^k+\sum_{i=1}^k(2^{k-i}-1)=2^d-d$. To obtain physical counts, send $(r,z)$ to $(r,z_1+(B-k)r,z_2+r,\ldots,z_k+r)$. This is invertible over the integers and nonnegative on the displayed rays. Cost is $Br+\sum_i z_i$. Both groups cost at most $2B$.
+
+\subhead{Why each ray is extreme}
+In the section $r=1$ we see cube corners and points with a single positive coordinate $1/2$ followed by some entries $-1/2$. A corner having a coordinate one cannot use the latter points in a convex representation. Zero is lexicographically first. To represent a point of the second group, an entry $-1/2$ excludes all corners. Its positive entry $1/2$ forces the same positive index in every contributor. The remaining entries are endpoints, forcing equality throughout.
+
+\subhead{Why no other ray is affordable}
+In this cone an integer point at $r=1$ must be a cube corner. At $r=2$ a negative entry is $-1$ and excludes all contributions from the cube. Among the remaining contributors choose the earliest positive index. Its value equals the total weight at that index, hence equals one by integrality. The other coordinates are integral averages of zeros and minus ones, so all contributors agree. With no negative entry, the budget forces $z=0$, already a selected ray.
+
+At $r=3$ every integral $z_i$ is at least $-1$ and $z_1\ge0$. Thus cost is at least $3B-(k-1)>2B$. For $r\ge4$ it is at least $r(B-(k-1)/2)>2B$. This proves emptiness.
+
+\subhead{The first wins}
+Use the $k$ points $(2,e_i)$ of cost $2B+1$, each a sum of two cube corners. They lie in the old cone, off all selected rays. In the converse construction on page 12, include their frequencies in every hull. No old contact loses extremality and no other old point enters. Thus at least $2^d-d$ rivals survive, and the prescribed wins give $s\ge k-1$. Page 17 forces equality in both estimates.\fin
+
+\result{\lead{Consequence} For every even $N\ge 2(d-1)$, the unrestricted maximum lies between $2^d-d$ and $2^d-2$. If a rule must disappear one copy later and the first winning words have affine dimension at least $d-2$, the maximum is exactly $2^d-d$.}
+\turn
+\topic{18 \quad RIGIDITY AT EQUALITY}{Why the first wins are forced}
+Use the contacts and the $k=d-1$ prescribed first wins from page 18. For each contact choose any homogeneous linear gain nonpositive there and strictly positive on every other contact and every prescribed win. These gains are root scores minus rival scores. Such choices exist by separating each contact frequency from the hull of the rest and the prescribed winning frequencies.
+
+\result{\lead{Rigidity} Every such collection of gains blocks all words through cost $2B$. The entire list of strict wins at cost $2B+1$ is
+\[
+ (2,e_1),\ldots,(2,e_k).
+\]
+Thus preserving the specified comparisons preserves the exact first winning words, even if all other comparisons are allowed to change.}
+
+\subhead{Why no extra inequality is needed}
+Append a cut for each unselected old frequency, strictly negative there and positive on the whole contact hull. The enlarged system is now infeasible on the old grid. In a minimal infeasible subsystem every original row must remain, because only that row blocks its own contact. All prescribed wins survive. The rank theorem permits at most $2^d-d$ rows, so no new row can remain. The original rows already suffice.
+
+\subhead{Where an extra winner would have to lie}
+By page 17, all first wins lie in the affine span of the $k$ prescribed ones. Thus $r=2$ and $\sum_i z_i=1$. Make each original row tight at its own contact by increasing the gain by a constant on frequencies. This preserves all winners. The preceding argument still guarantees old infeasibility.
+
+The cube contacts occupy every parity with odd $r$. The second group occupies every parity with even $r$ and at least two odd entries of $z$. Indeed the earliest odd index specifies $i$ and the others specify $S$. An invertible integral change of coordinates with integral inverse preserves equality of parities. By the midpoint argument applied to the tight rows, every first win must therefore have exactly one odd entry of $z$.
+
+\subhead{An integer descent}
+Some $z_j$ must equal one. Otherwise every coordinate of $z/2$ is at most zero or at least one. Take the corresponding cube corner, choosing zero or one respectively. Its gain is nonpositive there and strictly positive at every adjacent corner. It therefore decreases in each outward direction, ruling out a win at $z/2$ in the section $r=1$.
+
+Now $z_j=1$ and the other entries are even. Averaging with $(2,e_j)$ gives another integral first win with the same $j$ entry. Iterating forces every other entry to be divisible by every power of two. Thus $z=e_j$.\fin
+\turn
+\topic{19 \quad A CHECKABLE EXAMPLE}{Six probes and 58 rivals}
+Set $d=6$, $B=5$ and $N=10$. The construction has 32 cube contacts and 26 second-layer contacts. Each has its own rival. At that contact this rival beats the root and every other rival loses to it. At eleven copies the five first wins span four affine dimensions.
+\par\smallskip
+\includegraphics[width=\linewidth]{parity.pdf}
+\captiontext{Parity in the coordinates $(r,z_1,\ldots,z_5)$ of page 18. The 58 contacts and the five first wins occupy all 63 nonzero patterns. No spare class remains.}
+
+\subhead{All first wins in physical counts}
+The margin is the total advantage of the root over the best rival.
+
+\begin{center}
+\renewcommand{\arraystretch}{1.13}
+\begin{tabular*}{.92\linewidth}{@{\extracolsep{\fill}}lrrr@{}}
+\toprule
+\textsf{Word counts}&\textsf{Root}&\textsf{Best rival}&\textsf{Margin}\\
+\midrule
+$(2,1,2,2,2,2)$ &690&674&16\\
+$(2,0,3,2,2,2)$ &682&666&16\\
+$(2,0,2,3,2,2)$ &682&672&10\\
+$(2,0,2,2,3,2)$ &682&678&4\\
+$(2,0,2,2,2,3)$ &682&681&1\\
+\bottomrule
+\end{tabular*}
+\end{center}
+
+\result{\lead{What is optimal} With six probes and first wins of affine dimension at least four, the maximum is exactly 58. Without the dimension condition the proved interval at this budget is $59\le J(6,10)\le H(6,10)\le62$.}
+
+The supplied integer table has largest entry 238. The verifier checks all 8,007 nonempty count vectors through ten copies, each of the 58 deletion witnesses, and all 4,368 vectors of cost eleven. The full catalogue and the rivals alone have identical observations through cost ten. One more copy makes every label indispensable.
+
+\captiontext{A separate construction has 59 rivals at the same budget with three independent first wins. Both tables are included with complete integer checks of the old and new grids.}
+\turn
+\topic{20 \quad FINITE BUDGETS}{Two drops with four probes}
+For a given score table, adding words can only shrink the closure. The largest possible size of a minimal premise across experiments behaves differently. With four probes, both maxima take the following values.
+\begin{center}
+\renewcommand{\arraystretch}{1.12}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrrrrrrrrr@{}}
+\toprule
+\textsf{Copies available} & 1&2&3&4&5&6&7&8&9&10&11\\
+\midrule
+$J(4,N)=H(4,N)$&4&7&12&\textcolor{rust}{\sffamily\bfseries 11}&12&12&13&\textcolor{rust}{\sffamily\bfseries 12}&13&13&13\\
+\bottomrule
+\end{tabular*}
+\end{center}
+\captiontext{The first four upper bounds have direct proofs. The later ones use finite integer exclusions, including two independent searches at budget eight. All lower bounds are constructions.}
+
+\subhead{Twelve at three}
+Write $\vec{1}=(1,1,1,1)$. Use the twelve count vectors $\vec{1}-e_i,\ e_i+e_{i+1},\ e_i+2e_{i+1}$, cyclically modulo four. These give the triangle centers, midpoints on a four-cycle, and one trisection on each cycle edge. On each edge the selected points are consecutive. To represent a triangle center from its two cycle edges, the common coordinate would have to be exactly $1/3$ on both edges, impossible with the cyclic orientation. Thus the configuration is empty.
+
+For the upper bound, parity permits four triangle centers and four singleton patterns. The remaining representatives are edge midpoints. Their graph is triangle-free since the three midpoints generate a center, so at most four more are possible. Page 13 gives $J=H$.
+
+\subhead{Eleven at four}
+Only seven nonzero parity patterns have even weight. Let $s,t$ count singleton and triple patterns. At most three of the four triangle centers occur since together they generate $\vec{1}$. If $t=0$, then $s\le4$. Otherwise no unit vector can occur, since adding it to a center costs four. Thus the $s$ points are trisections $e_i+2e_j$ with distinct singleton indices. An edge cannot carry two trisections since they generate its midpoint.
+
+Each face contains at most two trisections, since three would cycle and generate its center. With its center present there is room for only one. In three coordinates put $b=(1,1,1)$ and $u=(2,1,0)$. With $v=(2,0,1)$ the point $(u+v+2b)/3$ is integral of cost four. With $v=(0,2,1)$ use $(u+2v+b)/3$. These exhaust the two possible orientations up to relabeling.
+
+For $t=1$ incidence counting gives $2s\le7$. For $t\ge2$ a trisection $e_i+2e_j$ cannot coexist with both opposite centers $\vec{1}-e_i,\vec{1}-e_j$, since weights $1,1,2$ give $3\vec{1}$. Each trisection therefore lies on at least $t-1$ selected faces, giving $(t-1)s\le t$. In each case $s+t\le4$, giving eleven in total. Page 14 attains eleven, and page 18 gives twelve at six. The companion proofs give the later constructions and exclusions.
+\turn
+\topic{21 \quad THE ORDER OF LIMITS}{Stabilization at fixed dimension}
+\result{\lead{Transport theorem} Fix $d\ge2$ and let $C_d=\max_{M\ge1}H(d,M)$, which exists by the parity bound. For every sufficiently large $N$,
+\[
+ J(d,N)=H(d,N)=C_d,\qquad C_2=2,\quad C_3=5,\quad C_d=2^d-2\ (d\ge4).
+\]
+First we prove stabilization by transport. The next pages compute the constants.}
+
+\subhead{The first point off the selected rays}
+Take a maximizing budget $M$ and the primitive representatives $v_i$ of an optimal empty configuration. Write $D$ for their cone. A nonzero integer point in $D$ off all selected rays first appears at some cost $L$ with $M<L\le2M$, by adding two representatives. Let $F$ consist of all these first points at cost $L$. They are primitive by minimality. Pick $q\in F$ uniquely minimizing a generic linear form on $F$.
+
+We can move the first appearance to every sufficiently large cost $T$. For $d=2$, simply take two consecutive old frequencies bracketing the new frequency of $(T-1,1)$. Assume $d\ge3$ below.
+
+\subhead{Changing the costs}
+Represent a form modulo constants by setting its last coordinate to zero. Choose an integral form $v$ exposing $q$ as unique minimizer and with $q\cdot v$ coprime to $L$. Indeed choose a form pairing to one modulo $L$ by primitivity, subtract its last coordinate from all entries, then add a sufficiently large multiple of $L$ times an integral exposing form. Divide by the gcd of the entries to make $v$ primitive. Coprimality persists.
+
+Complete the first $d-1$ entries of $v$ to an integral lattice basis by the Euclidean algorithm. Let $u$ be another basis vector, extended by zero. For each residue of $T$ modulo $L$, choose a fixed large $a$ such that $b=av+u$ still exposes $q$ and $q\cdot b\equiv T\pmod L$. Then
+\[
+ \lambda=\frac{T-q\cdot b}{L}\,\vec{1}+b
+\]
+has positive integral entries for large $T$. They have gcd one since subtracting the last entry recovers the primitive vector $b$. All old representatives now cost less than $T$, $q$ costs $T$, and every other unselected ray costs more, since $\lambda=(T/L)\vec{1}+O(1)$ and $q$ uniquely minimizes on $F$.
+
+Subtract smaller entries of $\lambda$ from larger ones until all are one. Reversing by column additions from the identity realizes $\lambda$ as column sums of a nonnegative unimodular matrix. Apply it to the old rays and $q$. Its integral inverse ensures emptiness through $T-1$. The new point is in the old frequency hull, giving the prescribed exit as on page 18.\fin
+\turn
+\topic{22 \quad THE EVENTUAL MAXIMUM}{An exact answer in every dimension}
+The stabilization theorem leaves one number to determine. Write $C_d$ for the largest minimal premise over all finite budgets. For $d=1$ there is only one order, so $C_1=1$ and no rule disappears.
+
+\result{\lead{Theorem} For two or more probes,
+\[
+ C_2=2,\qquad C_3=5,\qquad C_d=2^d-2 \quad(d\ge4).
+\]
+For every $d\ge4$ put $T_0(4)=30$ and $T_0(d)=9d+12$ for $d\ge5$. Then
+\[
+ J(d,T-1)=H(d,T-1)=2^d-2
+ \quad\text{for } T=T_0(d)+3a+7b+11c,
+\]
+for any nonnegative integers $a,b,c$. In particular every $N\ge9d+20$ works.}
+
+The attainable offsets include $9,10,11$ and hence every integer from nine onwards. With four probes, $N=29$ and every $N\ge38$ work. These are sufficient budgets. The earliest possible attainment in general remains open here.
+
+\subhead{Why three probes are exceptional}
+For two probes the frequencies lie on a line. Two consecutive frequencies suffice and three points cannot be extreme. For three probes let $v_i$ be the primitive counts of an empty frequency set in convex position. Their hull together with zero has no other lattice points. Any nonzero one would be affordable and lie on a selected ray, hence on its primitive segment by extremality.
+
+With at least three contacts this polytope is three-dimensional. \href{https://arxiv.org/pdf/0809.1787\#page=2}{Howe's theorem, as stated by Treutlein}, puts its vertices in two consecutive lattice planes. The plane of zero contains at most two nonzero rays. Upstairs there are at most four vertices by parity in the plane.
+
+Four upstairs form a parallelogram. Indeed every triangle on three is unimodular, since a nonzero point in the half-open fundamental parallelogram or its reflection would be an extra lattice point. Put the ends of one diagonal at $0,e_1$ and a third vertex at $e_2$. The fourth is $(b,-1)$ with $0<b<2$, forcing $b=1$.
+
+For any lower ray $u$, the direction $-u$ enters this parallelogram from some corner $w$. Then $w=(w-\epsilon u)+\epsilon u$ contradicts extremality. Thus at most five contacts are possible. The cube construction on page 14 with two anchors supplies five at every $N\ge3$. The first two maxima are three and four.\fin
+\turn
+\topic{23 \quad PARITY DESCENT}{A constraint on every future win}
+Let $d\ge4$ and $m=2^d-2$. The key object is a set of integer count vectors
+\[
+ D=\{0\}\cup V\cup\{q\},\qquad |V|=m,\qquad 1\le|v|\le N<|q|=T\quad(v\in V).
+\]
+Each parity class occurs once. Require that $\conv D$ has no other lattice points and that each $v\in V$ lies outside the cone on the other members. The contacts are $V$.
+
+\result{\lead{Geometric equivalence} Such a configuration exists for some $T>N$ exactly when $H(d,N)=m$. Requiring $T=N+1$ characterizes $J(d,N)=m$.}
+
+\subhead{Getting the configuration}
+Relax a minimal premise as on page 12. Its gain forms $h_v$ vanish at their own primitive contacts and are positive at all others. There is a strict integral solution, for example the sum of two contacts. Choose a cheapest one in nonnegative counts, denoted $q$. Its parity is nonzero and different from every contact parity, by halving or averaging with a contact. This proves the general upper bound $2^d-2$ whenever there are at least two rivals. At equality all parities are filled.
+
+The forms exclude each contact from the other rays. A nonzero integral point of the hull either lies on a primitive contact segment or satisfies every inequality strictly. In the latter case it must equal $q$ by cost. A genuine strict win at $N+1$ stays strict under relaxation and can serve as $q$.
+
+\subhead{From an empty hull back to a rule}
+Conversely choose integral gain forms negative at their own contacts and positive at every other nonzero member, by strict separation after normalization. Add a positive multiple of total cost to each gain to obtain $h_v$ vanishing at its own contact. A weak win of positive cost for the original gains satisfies all $h_v>0$.
+
+Given any such integral solution $x=x_0$, choose $p_j\in D$ of the same parity as $x_j$ and set $x_{j+1}=(x_j+p_j)/2$. Strictness and integrality persist. Distance to the hull at least halves. The orbit is bounded and discrete, so it reaches the hull, where only $q$ is strict. Reversing the steps,
+\[
+ \boxed{\displaystyle x=q+\sum_{j=0}^{s-1}2^j(q-p_j).}
+\]
+Cost is at least $T$, with equality only for $q$. Each contact privately exposes its rival. This gives precisely the required rule and its disappearance.\fin
+\turn
+\topic{24 \quad THE CONSTRUCTION}{A fixed table and signed cubes}
+For $d=5+k$ use projected coordinates $p=(a,b,c,u,v)$ and $k$ additional integers $t$. Here are the five coordinates of each $p_i$ in order. The last two rows, 34 and 35, are candidates to be excluded.
+\begin{center}
+{\fontsize{11.5}{15}\selectfont
+\begin{tabular}{r@{\quad}l}
+$0$--$9$ & \texttt{11100 11200 21311 12222 01200 12111 02111 02211 11211 21211}\\
+$10$--$19$ & \texttt{12100 02300 03122 11111 11110 11210 12221 12210 11101 02112}\\
+$20$--$29$ & \texttt{11201 02101 02212 02201 21212 12112 21201 12101 03123 21312}\\
+$30$--$35$ & \texttt{12211 02102 02202 21202 01101 02301}\\
+\end{tabular}}
+\end{center}
+Take $q=(p_{30},0)$. For $0\le i\le33$ include contacts $(p_i,t)$ with $t\in\{0,\sigma_i\}^k$, where $\sigma_i=-1$ at $2,10,17,18,20,26,27,29,30,33$ and $+1$ elsewhere. At 4 and 11 keep only the zero tail. At 30 through 33 omit the zero tail.
+
+\result{The $28\cdot2^k+2+4(2^k-1)=2^d-2$ contacts together with $0,q$ fill every parity once. At zero tail use the first thirty rows, $0,q$. At each nonzero tail parity use all rows through 33 except 4 and 11. For $d=4$ use just the first fourteen rows and $p_{30}$ on $u=v$, dropping $v$, and include zero.}
+
+\subhead{A finite calculation in five coordinates}
+Put $H=6a+10b+3c-3u+v$. All generating projections satisfy $16\le H\le30$. A nonzero integral projection in the hull has $0\le a,u\le2$, $1\le b,c\le3$, $0\le v\le3$. The following 22 rows are nonnegative on the 34 generators. Of the 324 box points, requiring these inequalities and $H\le30$ leaves exactly the 36 listed projections.
+\begin{center}
+{\fontsize{10.8}{14}\selectfont
+$\begin{array}{rrrrr@{\qquad}rrrrr@{\qquad}rrrrr@{\qquad}rrrrr}
+3&4&-2&-2&-1&0&2&-1&1&0&1&2&-1&1&-1&2&2&-1&-2&0\\
+4&3&-1&-4&0&-1&1&0&0&1&-1&2&0&0&0&0&0&0&0&1\\
+0&0&0&1&0&0&1&0&-1&0&1&0&0&-1&1&1&0&0&0&0\\
+1&2&0&0&-2&-1&0&1&0&0&0&2&1&-2&-1&1&-1&1&-1&2\\
+1&-1&1&0&1&-1&0&2&-1&0&-1&0&2&1&-1&4&-3&2&-2&6\\
+-1&-1&3&-1&1&-1&-1&3&0&0
+\end{array}$}
+\end{center}
+For each projection keep the rows tight there. Only projections where all these same rows vanish may contribute to a conic representation. Except at the indices on the next page, only the target itself survives. Its coefficient must be one. An integral mixture of corners of a signed unit cube uses just one corner.
+
+\captiontext{The companion integer verifier repeats this fixed calculation. The note on zero-coordinate faces gives a second proof by plane polygons. The number of tail coordinates is arbitrary.}
+\turn
+\topic{25 \quad THE EXCEPTIONAL FACES}{Excluding every extra lattice point}
+For each displayed $p_i$ the second column gives the other generating projections permitted by the tight rows. Consider a conic representation using only these alternatives.
+\begin{center}
+\begin{tabular*}{.89\linewidth}{@{\extracolsep{\fill}}rlll@{}}
+\toprule
+$i$ & \textsf{Other indices} & $B_i$ & $U_i$\\
+\midrule
+18 & $27,33$ & $-2a+b$ & $a+b$\\
+19 & $22,28,31,32$ & $c+4u-3v$ & $2b+c-u$\\
+20 & $4,33$ & $-2a+b$ & $a+b$\\
+23 & $4,11,21,31,32$ & $2b-c-3v$ & $2b-c+v$\\
+34 & $32$ & $-v$ & $v$\\
+35 & $4,32$ & $-v$ & $v$\\
+\bottomrule
+\end{tabular*}
+\end{center}
+Each $B_i$ is $-1$ at the target and nonnegative on the alternatives except possibly at 31, 32, 33. Thus some compulsory nonzero tail must occur. Each $U_i$ is positive at the target, nonnegative on the alternatives and strictly larger there than at the target except at the fixed zero tails 4, 11. So terms able to carry a tail have total weight less than one. All allowable tails have the same sign. One coordinate must be strictly fractional.
+
+This rules out 34 and 35. For the other four, a representation using some mass at the target has that mass at most one by positivity of $H$. If below one, normalize the remainder to obtain the alternative just excluded. Mixing its fractional tail with the target cube still leaves a fractional coordinate. If equal to one, only the target cube occurs.
+
+\subhead{The winning projection}
+At $p_{30}$, equality $H=30$ in a convex combination restricts contributors to 27, 28, 29, 30, 33. Only 30 has $v=u$, all others have $v>u$. Its tails give the whole negative unit cube. For conic extremality of a nonzero corner there, $8a+6b-7u-v$ is positive on every projection, equals 12 at 30 and is at least 13 at every other negative-tail row. In a representation using other rows the total negative-tail weight is at most $12/13$. No coordinate can reach $-1$, even after mixing with a proper fraction of the target cube.
+
+\result{This verifies emptiness and all contact rays, in every dimension. The four-dimensional list is the indicated slice of the five-dimensional configuration. Projection zero can arise only from the origin since $b$ is positive on every generating row.}
+\turn
+\topic{26 \quad REALIZING THE COUNTS}{Fourteen rivals with four probes}
+Return to ordinary count vectors with every coordinate positive. Put $E=v-u$ and
+\[
+ \begin{array}{ll}
+ R_1=2a+4b+c-u,& R_2=a+2b+c,\\
+ R_3=a+b,&R_4=2a+3b+c-u .
+ \end{array}
+\]
+These form a lattice basis on the slice $u=v$. Indeed $b=R_1-R_4$, $a=R_3-b$, $c=R_2-a-2b$ and $u=2a+3b+c-R_4$. In dimension four take these four count coordinates. In dimension $5+k$ use
+\[
+ R_1,\ R_2,\ R_3,\ R_4,\ R_1+R_2+R_4+E,\ (R_4+t_j)_{1\le j\le k}.
+\]
+Subtraction recovers $E$ and all $t_j$, preserving the lattice exactly.
+
+\subhead{Ordering every coordinate at once}
+On the fixed list all four $R_i$ are positive and take their maxima at $p_{30}$, with values $11,7,3,9$. The fifth row ranges from 1 to 27. Also $R_4\ge2$ everywhere, and $R_4\le8$ wherever positive tails are allowed. Thus the winner dominates every contact coordinatewise. No contact ties its total by injectivity. The winning total is 30 on the slice and $30+27+9k=9d+12$ otherwise.
+
+Add any nonnegative integer combination of $R_1,R_2,R_3$ to row four on the slice or row five otherwise. This preserves all properties and gives all claimed offsets. The descent identity on page 24 implies that every future winning word contains at least the counts of the first winner in every coordinate. This proves the eventual maximum theorem.\fin
+
+\begin{center}
+\renewcommand{\arraystretch}{1.19}
+\begin{tabular*}{.92\linewidth}{@{\extracolsep{\fill}}rrrl@{}}
+\toprule
+\textsf{Probes}&\textsf{Last blocked}&\textsf{Rivals}&\textsf{First winning counts}\\
+\midrule
+4&29&14&$(11,7,3,9)$\\
+5&56&30&$(11,7,3,9,27)$\\
+6&65&62&$(11,7,3,9,27,9)$\\
+\bottomrule
+\end{tabular*}
+\end{center}
+\result{The four-probe table in the archive has a strict blocker on all 40,919 old count vectors. Of the 5,456 vectors of cost 30, one gives the root a strict win, scoring 4,261 against 4,220. A separate kernel replay verifies a four-dimensional construction for the whole stated sequence of offsets.}
+
+\captiontext{If the four primitive directions at the top form a lattice basis, a separate finite classification proves that 29 is the earliest possible budget and gives three inequivalent examples there. The numerical exclusions in the supplement cover only stated classes of top vertices.}
+\turn
+\topic{27 \quad ALL RANKS AT ONCE}{The exact cost of another first win}
+\result{\lead{Rank tradeoff} For $d\ge4$, $N\ge9d+20$ and $1\le r\le d$, the maximum premise size given that the first winning counts at $T=N+1$ have rank at least $r$ is
+\[
+ \boxed{2^d-1-r.}
+\]
+Equality is attained with exactly $r$ first wins, all independent. One can require every prefix to be a convex geometry and the sole nontrivial rule at $N$ to disappear at $T$.}
+
+The upper bound was proved on page 17. Here is the induction underlying sharpness. The companion proof in the note on first winning layers supplies the initial tables and each integral coordinate change. In dimension $n$ use tight integral gains $g_i$ with a private zero each and strictly positive values at the other contacts and the winners. Assume all these points have positive coordinates and that, on the whole signed lattice, only the prescribed winners solve all $g_i>0$ through cost $T$.
+
+\subhead{One more probe and one more independent win}
+Add a coordinate $h$ of cost $B=T-n$ with $T>2n$. At $h=0$ retain the old list. At $h=1$ use every corner of the $n$-cube, the all-ones corner a winner and the rest private contacts. For an old winner $q_0$ extend each old gain to $g(p)+a_g h$, choosing $a_g$ larger than both $g(q_0)$ and the sum of absolute negative coefficients of $g$. Add one gain for each proper subset $S\subsetneq[n]$,
+\[
+ F_S(p,h)=T\sum_{j\notin S}p_j+\sum_{j\in S}(h-p_j).
+\]
+These have the private signs on the cube and are positive on the old list, by its positive coordinates and cost bound.
+
+If $h=-b<0$, the old gains are all positive at $p-bq_0$, of cost at most $T-bn<T$, impossible. For $h>0$ the empty subset forces $\sum p_j>0$, so $h=1$. If the set of positive coordinates were proper its own $F_S$ would be nonpositive. Thus all coordinates are at least one and cost forces the all-ones corner.
+
+This adds $2^n-1$ contacts and one rank, preserving equality. For $r\le d-3$ start at rank one in dimension $d-r+1$. The remaining ranks start at $(n,r_0)=(4,2),(3,2),(3,3)$ respectively. After the final change of counts replace $g_i$ by $(mT+1)g_i-i\sum p_j$ for $1\le i\le m$. Every positive comparison persists and every tie disappears through $T$, since the residues modulo $mT+1$ are distinct.
+\turn
+\topic{28 \quad A SHARP ERROR BOUND}{The size of a missed win}
+Even when an implication can disappear, a limited budget constrains how far the root can ultimately win by. For a nonempty set of rivals put
+\[
+ g(w)=-\max_i v_i\cdot w,\qquad
+ \gamma_\infty=\max_{\Delta_d}g,\qquad
+ \gamma_N=\max_{S_{d,N}}g,\qquad
+ R=\max_i(\max_j v_{ij}-\min_j v_{ij}).
+\]
+The score difference is measured per copy. A positive margin means a strict win.
+
+\result{\lead{Sharp bound} For $k=\min(N,\lfloor d/2\rfloor)$,
+\[
+ 0\le\gamma_\infty-\gamma_N\le R\,\frac{k(d-k)}{dN}.
+\]
+For $d\ge2$ and $R>0$, equality requires at least $\binom dk$ distinct rivals. That many suffice, even if the root is hidden at $N$ and wins at $N+1$.}
+
+\subhead{Rounding and rigidity}
+At an optimizing $w$, write $Nw=h+r$ with integer $h$ and remainders in $[0,1)$. Their sum $t$ is integral and at most $\min(d-1,N)$. Round up the $t$ largest remainders, indexed by $T$, to obtain $q=(h+\one_T)/N$. Then
+\[
+ \tfrac12\|q-w\|_1=(t-\textstyle\sum_{j\in T}r_j)/N
+ \le t(d-t)/(dN)\le k(d-k)/(dN).
+\]
+Subtracting each row's minimum shows its increase is at most $R$ times this distance. This proves the bound. The fixed-grid distance formula in the large-budget range also appears in [4].
+
+At equality all remainders equal $t/d$, and $t(d-t)=k(d-k)$. Every $t$-set is now a valid rounding choice, and some row must attain the full possible increase for each choice. It must equal its maximum on that set and its minimum everywhere else, since all coordinate changes are nonzero. This requires $\binom dt=\binom dk$ different rows.
+
+\subhead{A design attaining the bound}
+Take $w=(1-k/N)e_1+\frac{k}{dN}(1,\ldots,1)$, put $\delta=k(d-k)/(dN)$, and choose $0<\epsilon<1/(N(N+1))$. Give each $k$-set $T$ a row with score at $q$ equal to
+\[
+ q(T)-w(T)-\delta+\epsilon,\qquad q(T)=\sum_{j\in T}q_j.
+\]
+The excesses $q(T)-w(T)$ sum to zero, so $\gamma_\infty=\delta-\epsilon$. At budget $N$, either $k$ coordinates outside 1 are positive, or a $k$-set containing 1 covers the support. In either case some excess is at least $\delta$. Since $R=1$, the bound forces equality. At $N+1$ use $k$ distinct letters outside 1 once each and fill with letter 1. For $T$ containing 1 its score is at most $\epsilon-1/(N+1)$, and otherwise at most $\epsilon-k/(N(N+1))$. Both are negative.\fin
+\turn
+\topic{29 \quad INTERPRETATION}{What the closure determines}
+\subhead{The change can occur within convex geometries throughout}
+In the constructions for $J$, keep the selected strict wins and one strict blocker at each old frequency. All conditions are open. Avoid the finitely many hyperplanes where two labels tie on some word through $N+1$. Rational scores can be chosen there and converted to integers. When every word strictly orders the labels, a prefix satisfies anti-exchange directly. If two different labels could replace each other over a family, they would tie on any word exposing one of them. After $N+1$ the closure is the identity.
+
+For any fixed family the strict winners only accumulate as the budget increases. Even if every prefix has a unique least generator, uniqueness at one budget cannot certify that the generator is final. The opening example shows the issue with just one missing label.
+
+\subhead{Why the original subspace problem is simpler}
+For a subspace $A$, a linear functional can pass when it is nonzero on $A$. A product passes on $A^{\otimes n}$ precisely when every factor passes on $A$. For finitely many subspaces $A_1,\ldots,A_m$ and a candidate $C$ contained in none, choose for each $i$ a functional $f_i$ vanishing on $A_i$ but nonzero on $C$. Their tensor product annihilates $\sum_i A_i^{\otimes m}$ and is nonzero on $C^{\otimes m}$. Thus finite families recover their maximal members. Real scores also allow a common average of several rivals to dominate a candidate.
+
+\subhead{Verification and scope}
+The Lean export checks classification, least generators, a product of closures, transpose duality, the parity and rank bounds, conditional descent and the fourteen-rival construction. The measurement formulas, higher-dimensional constructions, limits and margin proof are written arguments. The exclusions on page 21 use exact finite searches. The full list of intermediate maxima and equality of $J$ and $H$ at all budgets remain open here. No priority or publication claim is made.
+
+\subhead{References}
+{\fontsize{10.3}{12.9}\selectfont
+[1]\enspace M. Richter and L. G. Rogers. \href{https://arxiv.org/abs/1502.01941}{Embedding convex geometries and a bound on convex dimension}. Order representation and realization by rapidly growing scores.\par
+[2]\enspace Y. Kempner and V. E. Levit. \href{https://arxiv.org/abs/1607.02785}{Violator spaces vs closure spaces}. Unique generation and anti-exchange, Theorem 3.6 and the preceding discussion.\par
+[3]\enspace G. Ambrus, M. Balko, N. Frankl, A. Jung and M. Naszódi. \href{https://doi.org/10.4230/LIPIcs.SoCG.2023.8}{On Helly Numbers of Exponential Lattices}. Section 1 presents the characterization of discrete Helly numbers by empty polytopes due to Hoffman and Doignon.\par
+[4]\enspace Y. A. Reznik. \href{https://arxiv.org/abs/1008.3597}{Quantization of Discrete Probability Distributions}. Proposition 2, equation (19), gives the fixed-denominator covering formula in $\ell_1$ units.\par}
+\end{document}

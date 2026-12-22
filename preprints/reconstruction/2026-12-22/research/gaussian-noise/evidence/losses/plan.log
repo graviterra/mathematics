@@ -1,0 +1,9 @@
+bounded Lean build: exact topological plan contains 7 modules
+bounded Lean build: dependency selection contains 7 modules
+  TetraStereo.Gaussian.Game
+  TetraStereo.Gaussian.Born
+  TetraStereo.Gaussian.Loss
+  TetraStereo.Gaussian.LossShots
+  TetraStereo.Gaussian.Witness
+  TetraStereo.Gaussian.TensorWindow
+  TetraStereo.Gaussian.LossLab

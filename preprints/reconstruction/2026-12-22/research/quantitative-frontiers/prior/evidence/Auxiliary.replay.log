@@ -1,0 +1,86 @@
+MemoryMax=3221225472 MemorySwapMax=0
+bounded Lean build: exact topological plan contains 6 modules
+bounded Lean build: dependency selection contains 6 modules
+bounded Lean build: [1/6] TetraStereo/Replication/AuxiliaryTest.lean
+ℹ [1598/1598] Built TetraStereo.Replication.AuxiliaryTest (1.6s)
+info: TetraStereo/Replication/AuxiliaryTest.lean:145:0: 'Replication.Auxiliary.detected_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (1598 jobs).
+bounded Lean build: [2/6] TetraStereo/Replication/AuxiliaryGrid.lean
+ℹ [1598/1599] Replayed TetraStereo.Replication.AuxiliaryTest
+info: TetraStereo/Replication/AuxiliaryTest.lean:145:0: 'Replication.Auxiliary.detected_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [1599/1599] Built TetraStereo.Replication.AuxiliaryGrid (2.1s)
+info: TetraStereo/Replication/AuxiliaryGrid.lean:187:0: 'Replication.Auxiliary.tangent_realizes' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/AuxiliaryGrid.lean:188:0: 'Replication.Auxiliary.witness_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/AuxiliaryGrid.lean:189:0: 'Replication.Auxiliary.cost_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (1599 jobs).
+bounded Lean build: [3/6] TetraStereo/Replication/AuxiliaryLabels.lean
+ℹ [1598/1600] Replayed TetraStereo.Replication.AuxiliaryTest
+info: TetraStereo/Replication/AuxiliaryTest.lean:145:0: 'Replication.Auxiliary.detected_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [1599/1600] Replayed TetraStereo.Replication.AuxiliaryGrid
+info: TetraStereo/Replication/AuxiliaryGrid.lean:187:0: 'Replication.Auxiliary.tangent_realizes' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/AuxiliaryGrid.lean:188:0: 'Replication.Auxiliary.witness_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/AuxiliaryGrid.lean:189:0: 'Replication.Auxiliary.cost_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [1600/1600] Built TetraStereo.Replication.AuxiliaryLabels (2.6s)
+info: TetraStereo/Replication/AuxiliaryLabels.lean:146:0: 'Replication.Auxiliary.labels_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/AuxiliaryLabels.lean:147:0: 'Replication.Auxiliary.panel_subset' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/AuxiliaryLabels.lean:148:0: 'Replication.Auxiliary.fixed_labels_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/AuxiliaryLabels.lean:149:0: 'Replication.Auxiliary.full_grid_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/AuxiliaryLabels.lean:150:0: 'Replication.Auxiliary.distinguish' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (1600 jobs).
+bounded Lean build: [4/6] TetraStereo/Replication/AuxiliaryStability.lean
+ℹ [1598/1600] Replayed TetraStereo.Replication.AuxiliaryTest
+info: TetraStereo/Replication/AuxiliaryTest.lean:145:0: 'Replication.Auxiliary.detected_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [1599/1600] Replayed TetraStereo.Replication.AuxiliaryGrid
+info: TetraStereo/Replication/AuxiliaryGrid.lean:187:0: 'Replication.Auxiliary.tangent_realizes' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/AuxiliaryGrid.lean:188:0: 'Replication.Auxiliary.witness_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/AuxiliaryGrid.lean:189:0: 'Replication.Auxiliary.cost_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [1600/1600] Built TetraStereo.Replication.AuxiliaryStability (1.9s)
+info: TetraStereo/Replication/AuxiliaryStability.lean:192:0: 'Replication.Auxiliary.robust_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (1600 jobs).
+bounded Lean build: [5/6] TetraStereo/Replication/AuxiliaryErrors.lean
+ℹ [1598/1602] Replayed TetraStereo.Replication.AuxiliaryTest
+info: TetraStereo/Replication/AuxiliaryTest.lean:145:0: 'Replication.Auxiliary.detected_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [1599/1602] Replayed TetraStereo.Replication.AuxiliaryGrid
+info: TetraStereo/Replication/AuxiliaryGrid.lean:187:0: 'Replication.Auxiliary.tangent_realizes' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/AuxiliaryGrid.lean:188:0: 'Replication.Auxiliary.witness_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/AuxiliaryGrid.lean:189:0: 'Replication.Auxiliary.cost_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [1600/1602] Replayed TetraStereo.Replication.AuxiliaryStability
+info: TetraStereo/Replication/AuxiliaryStability.lean:192:0: 'Replication.Auxiliary.robust_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [1601/1602] Replayed TetraStereo.Replication.AuxiliaryLabels
+info: TetraStereo/Replication/AuxiliaryLabels.lean:146:0: 'Replication.Auxiliary.labels_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/AuxiliaryLabels.lean:147:0: 'Replication.Auxiliary.panel_subset' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/AuxiliaryLabels.lean:148:0: 'Replication.Auxiliary.fixed_labels_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/AuxiliaryLabels.lean:149:0: 'Replication.Auxiliary.full_grid_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/AuxiliaryLabels.lean:150:0: 'Replication.Auxiliary.distinguish' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [1602/1602] Built TetraStereo.Replication.AuxiliaryErrors (2.4s)
+info: TetraStereo/Replication/AuxiliaryErrors.lean:151:0: 'Replication.Auxiliary.error_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/AuxiliaryErrors.lean:152:0: 'Replication.Auxiliary.error_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (1602 jobs).
+bounded Lean build: [6/6] TetraStereo/Replication/AuxiliaryShell.lean
+ℹ [1598/1602] Replayed TetraStereo.Replication.AuxiliaryTest
+info: TetraStereo/Replication/AuxiliaryTest.lean:145:0: 'Replication.Auxiliary.detected_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [1599/1602] Replayed TetraStereo.Replication.AuxiliaryGrid
+info: TetraStereo/Replication/AuxiliaryGrid.lean:187:0: 'Replication.Auxiliary.tangent_realizes' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/AuxiliaryGrid.lean:188:0: 'Replication.Auxiliary.witness_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/AuxiliaryGrid.lean:189:0: 'Replication.Auxiliary.cost_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [1600/1602] Replayed TetraStereo.Replication.AuxiliaryLabels
+info: TetraStereo/Replication/AuxiliaryLabels.lean:146:0: 'Replication.Auxiliary.labels_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/AuxiliaryLabels.lean:147:0: 'Replication.Auxiliary.panel_subset' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/AuxiliaryLabels.lean:148:0: 'Replication.Auxiliary.fixed_labels_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/AuxiliaryLabels.lean:149:0: 'Replication.Auxiliary.full_grid_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/AuxiliaryLabels.lean:150:0: 'Replication.Auxiliary.distinguish' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [1602/1602] Built TetraStereo.Replication.AuxiliaryShell (2.4s)
+info: TetraStereo/Replication/AuxiliaryShell.lean:120:0: 'Replication.Auxiliary.shell_geometry' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/AuxiliaryShell.lean:121:0: 'Replication.Auxiliary.valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/AuxiliaryShell.lean:122:0: 'Replication.Auxiliary.shell_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/AuxiliaryShell.lean:123:0: 'Replication.Auxiliary.exact_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/AuxiliaryShell.lean:124:0: 'Replication.Auxiliary.family_size' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (1602 jobs).
+bounded Lean build: completed [6/6] modules
+replaying TetraStereo.Replication.AuxiliaryTest
+replaying TetraStereo.Replication.AuxiliaryGrid
+replaying TetraStereo.Replication.AuxiliaryLabels
+replaying TetraStereo.Replication.AuxiliaryShell
+replaying TetraStereo.Replication.AuxiliaryStability
+replaying TetraStereo.Replication.AuxiliaryErrors
+MemoryPeak=488370176 SwapPeak=0

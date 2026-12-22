@@ -1,0 +1,739 @@
+Isolated replay <checkout>/tmp/gaussian-proof.0DEx9zoc
+611b8e8f479a9b30b64f7d9cb088e551f5b965431cbf046d106cca62a1bb7392  TetraStereo/Gaussian/Amplification.lean
+53bde835f3c890b77c92a01e389ab79e94ce2cd91c38a540656824e2d2bd7a0c  TetraStereo/Gaussian/Asymptotic.lean
+1dd6377c0d7d8fe8dac921a7e1060e0399d613dbb8a737f6be34e72e208ac3ae  TetraStereo/Gaussian/Binary.lean
+d893be136e3d4931b1862707a14e3266421c9b8d995abe81e833edb01c344b3d  TetraStereo/Gaussian/Blocks.lean
+ef3ea9091e0c51b3bb7577c7f0822da8fff8cab44815435a1bd519e25a02eaab  TetraStereo/Gaussian/CoinCut.lean
+9d0404aadc21166f80577e1d8526c6f11717579acef99ee434192e10711129d8  TetraStereo/Gaussian/Compare.lean
+a02cf18b1b7b00f806cd8d750dc771b9d795c59b82fbcd9e4e37149372601c53  TetraStereo/Gaussian/Diagonal.lean
+0935f2c8fddb2423d530ae11918c787dc175e0047c5d369dd435a27f60b6f4f8  TetraStereo/Gaussian/Field.lean
+fb8d190de7dc1a67d589d1f293da7ab4ac0debeaea2c0beecddfb961c0e10d5d  TetraStereo/Gaussian/Fourier.lean
+85dc489c3d92e7d8498a173ff793f692b4e439c0e715b8067fbe84d4ab04f86e  TetraStereo/Gaussian/Fragment.lean
+56758bf599ce0b395c5d6f15194dcdb2c91c880c7cbb81dd9252f3b220eab053  TetraStereo/Gaussian/Indicator.lean
+b4e1d0b6a409b3ea037cdb91c7c2e493b56b5b641ddcdd9450d672122208f916  TetraStereo/Gaussian/Infinite.lean
+f7dc822fae00e0f00bb134fb49ad6dc8bcf32ab5ae1d1a4b0e582431a93a5c14  TetraStereo/Gaussian/Median.lean
+40766d5859f4c65d547e8b070703637f6709359bea1c36d6e1095a0a507f6946  TetraStereo/Gaussian/Nested.lean
+4be30076d36e46ab5d372fea522df1c52326235a52abe3bc8e427176a9df60b1  TetraStereo/Gaussian/Normal.lean
+9b334c3adcd817468e77c63bdddf0e84c9ba92a9a9ba883c2c2fc30b5d419bf0  TetraStereo/Gaussian/Published.lean
+18c825447e583be62b97f1851a98d9342eedded2b644bb47dc53e51d106599ba  TetraStereo/Gaussian/Quantile.lean
+5b08e42c4c395fb4be26b9b72c7d817cf444cc7451e7776c3c17b3489392aa4c  TetraStereo/Gaussian/Readings.lean
+a4c7f674c28ee67a2f317bae120d40df6af4592eb9b625417d9f5b2aa6ca5b79  TetraStereo/Gaussian/Separator.lean
+ccecbb9a31c7b6bfc3839c33477d45b16b6186666132479535ee24cfbd85f8c2  TetraStereo/Gaussian/Signed.lean
+8c947bb3141d776787daf0028121a6a734c42b78c5665f8fb9913f97c76e5e2a  TetraStereo/Gaussian/Tail.lean
+6578e6a9de1e5b994fee9eed152d0bb9981de9b56d1ca717ebea1f1ce7329115  TetraStereo/Gaussian/Triangle.lean
+c7a7791d753419c2420a17b80eba71b32ca1b7b6d01879d625c03d3d7c51e012  TetraStereo/Gaussian/Variance.lean
+68b1bb90f7dc8e69d416da75539487854799cae0a460d2a2fdaf584b3b145412  TetraStereo/Gaussian/Width.lean
+bounded Lean build: exact topological plan contains 24 modules
+bounded Lean build: dependency selection contains 24 modules
+  TetraStereo.Gaussian.Amplification
+  TetraStereo.Gaussian.Asymptotic
+  TetraStereo.Gaussian.Binary
+  TetraStereo.Gaussian.Readings
+  TetraStereo.Gaussian.Blocks
+  TetraStereo.Gaussian.Tail
+  TetraStereo.Gaussian.Normal
+  TetraStereo.Gaussian.Nested
+  TetraStereo.Gaussian.Fragment
+  TetraStereo.Gaussian.Median
+  TetraStereo.Gaussian.Quantile
+  TetraStereo.Gaussian.CoinCut
+  TetraStereo.Gaussian.Diagonal
+  TetraStereo.Gaussian.Triangle
+  TetraStereo.Gaussian.Compare
+  TetraStereo.Gaussian.Indicator
+  TetraStereo.Gaussian.Infinite
+  TetraStereo.Gaussian.Published
+  TetraStereo.Gaussian.Signed
+  TetraStereo.Gaussian.Separator
+  TetraStereo.Gaussian.Variance
+  TetraStereo.Gaussian.Field
+  TetraStereo.Gaussian.Fourier
+  TetraStereo.Gaussian.Width
+MemoryMax=5368709120 MemorySwapMax=0
+bounded Lean build: exact topological plan contains 24 modules
+bounded Lean build: dependency selection contains 24 modules
+bounded Lean build: [1/24] TetraStereo/Gaussian/Amplification.lean
+ℹ [1499/1499] Built TetraStereo.Gaussian.Amplification (1.4s)
+info: TetraStereo/Gaussian/Amplification.lean:49:0: 'Gaussian.Amplification.cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/Amplification.lean:50:0: 'Gaussian.Amplification.separation' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (1499 jobs).
+bounded Lean build: [2/24] TetraStereo/Gaussian/Asymptotic.lean
+ℹ [1962/1962] Built TetraStereo.Gaussian.Asymptotic (2.7s)
+info: TetraStereo/Gaussian/Asymptotic.lean:114:0: 'Gaussian.Asymptotic.level_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/Asymptotic.lean:115:0: 'Gaussian.Asymptotic.level_tendsto' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/Asymptotic.lean:116:0: 'Gaussian.Asymptotic.upper_rate' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/Asymptotic.lean:117:0: 'Gaussian.Asymptotic.lower_rate' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/Asymptotic.lean:118:0: 'Gaussian.Asymptotic.miss_rate' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (1962 jobs).
+bounded Lean build: [3/24] TetraStereo/Gaussian/Binary.lean
+ℹ [1033/1033] Built TetraStereo.Gaussian.Binary (2.5s)
+info: TetraStereo/Gaussian/Binary.lean:120:0: 'Gaussian.Binary.positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/Binary.lean:121:0: 'Gaussian.Binary.pair₁₂' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/Binary.lean:122:0: 'Gaussian.Binary.pair₁₃' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/Binary.lean:123:0: 'Gaussian.Binary.pair₂₃' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/Binary.lean:124:0: 'Gaussian.Binary.single₁' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/Binary.lean:125:0: 'Gaussian.Binary.single₂' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/Binary.lean:126:0: 'Gaussian.Binary.single₃' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/Binary.lean:127:0: 'Gaussian.Binary.total' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/Binary.lean:128:0: 'Gaussian.Binary.parity' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/Binary.lean:129:0: 'Gaussian.Binary.injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/Binary.lean:130:0: 'Gaussian.Binary.column_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/Binary.lean:131:0: 'Gaussian.Binary.fixes_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/Binary.lean:132:0: 'Gaussian.Binary.scales_v' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/Binary.lean:133:0: 'Gaussian.Binary.equivalence' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (1033 jobs).
+bounded Lean build: [4/24] TetraStereo/Gaussian/Readings.lean
+ℹ [1159/1159] Built TetraStereo.Gaussian.Readings (1.3s)
+info: TetraStereo/Gaussian/Readings.lean:91:0: 'Gaussian.Readings.relabel' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/Readings.lean:92:0: 'Gaussian.Readings.pair_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/Readings.lean:93:0: 'Gaussian.Readings.arbitrarily_many' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (1159 jobs).
+bounded Lean build: [5/24] TetraStereo/Gaussian/Blocks.lean
+ℹ [1158/1361] Replayed TetraStereo.Gaussian.Readings
+info: TetraStereo/Gaussian/Readings.lean:91:0: 'Gaussian.Readings.relabel' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/Readings.lean:92:0: 'Gaussian.Readings.pair_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/Readings.lean:93:0: 'Gaussian.Readings.arbitrarily_many' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2304/2304] Built TetraStereo.Gaussian.Blocks (2.0s)
+info: TetraStereo/Gaussian/Blocks.lean:113:0: 'Gaussian.Blocks.prefix' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/Blocks.lean:114:0: 'Gaussian.Blocks.log_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/Blocks.lean:115:0: 'Gaussian.Blocks.bits' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/Blocks.lean:116:0: 'Gaussian.Blocks.full' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/Blocks.lean:117:0: 'Gaussian.Blocks.pairAt' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/Blocks.lean:118:0: 'Gaussian.Blocks.single' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/Blocks.lean:119:0: 'Gaussian.Blocks.pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (2304 jobs).
+bounded Lean build: [6/24] TetraStereo/Gaussian/Tail.lean
+ℹ [2709/2709] Built TetraStereo.Gaussian.Tail (3.6s)
+info: TetraStereo/Gaussian/Tail.lean:148:0: 'Gaussian.Tail.gap_at' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/Tail.lean:149:0: 'Gaussian.Tail.gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (2709 jobs).
+bounded Lean build: [7/24] TetraStereo/Gaussian/Normal.lean
+ℹ [2709/2710] Replayed TetraStereo.Gaussian.Tail
+info: TetraStereo/Gaussian/Tail.lean:148:0: 'Gaussian.Tail.gap_at' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/Tail.lean:149:0: 'Gaussian.Tail.gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2710/2710] Built TetraStereo.Gaussian.Normal (6.3s)
+info: TetraStereo/Gaussian/Normal.lean:106:0: 'Gaussian.Normal.c_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/Normal.lean:107:0: 'Gaussian.Normal.upper_integrable' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/Normal.lean:108:0: 'Gaussian.Normal.common_integrable' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/Normal.lean:109:0: 'Gaussian.Normal.upper_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/Normal.lean:110:0: 'Gaussian.Normal.common_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/Normal.lean:111:0: 'Gaussian.Normal.upper_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/Normal.lean:112:0: 'Gaussian.Normal.common_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (2710 jobs).
+bounded Lean build: [8/24] TetraStereo/Gaussian/Nested.lean
+ℹ [2709/2711] Replayed TetraStereo.Gaussian.Tail
+info: TetraStereo/Gaussian/Tail.lean:148:0: 'Gaussian.Tail.gap_at' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/Tail.lean:149:0: 'Gaussian.Tail.gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2710/2711] Replayed TetraStereo.Gaussian.Normal
+info: TetraStereo/Gaussian/Normal.lean:106:0: 'Gaussian.Normal.c_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/Normal.lean:107:0: 'Gaussian.Normal.upper_integrable' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/Normal.lean:108:0: 'Gaussian.Normal.common_integrable' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/Normal.lean:109:0: 'Gaussian.Normal.upper_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/Normal.lean:110:0: 'Gaussian.Normal.common_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/Normal.lean:111:0: 'Gaussian.Normal.upper_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/Normal.lean:112:0: 'Gaussian.Normal.common_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2711/2711] Built TetraStereo.Gaussian.Nested (2.3s)
+info: TetraStereo/Gaussian/Nested.lean:55:0: 'Gaussian.Nested.escape' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (2711 jobs).
+bounded Lean build: [9/24] TetraStereo/Gaussian/Fragment.lean
+ℹ [1158/1417] Replayed TetraStereo.Gaussian.Readings
+info: TetraStereo/Gaussian/Readings.lean:91:0: 'Gaussian.Readings.relabel' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/Readings.lean:92:0: 'Gaussian.Readings.pair_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/Readings.lean:93:0: 'Gaussian.Readings.arbitrarily_many' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2303/2616] Replayed TetraStereo.Gaussian.Blocks
+info: TetraStereo/Gaussian/Blocks.lean:113:0: 'Gaussian.Blocks.prefix' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/Blocks.lean:114:0: 'Gaussian.Blocks.log_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/Blocks.lean:115:0: 'Gaussian.Blocks.bits' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/Blocks.lean:116:0: 'Gaussian.Blocks.full' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/Blocks.lean:117:0: 'Gaussian.Blocks.pairAt' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/Blocks.lean:118:0: 'Gaussian.Blocks.single' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/Blocks.lean:119:0: 'Gaussian.Blocks.pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2758/2761] Replayed TetraStereo.Gaussian.Tail
+info: TetraStereo/Gaussian/Tail.lean:148:0: 'Gaussian.Tail.gap_at' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/Tail.lean:149:0: 'Gaussian.Tail.gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2759/2761] Replayed TetraStereo.Gaussian.Normal
+info: TetraStereo/Gaussian/Normal.lean:106:0: 'Gaussian.Normal.c_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/Normal.lean:107:0: 'Gaussian.Normal.upper_integrable' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/Normal.lean:108:0: 'Gaussian.Normal.common_integrable' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/Normal.lean:109:0: 'Gaussian.Normal.upper_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/Normal.lean:110:0: 'Gaussian.Normal.common_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/Normal.lean:111:0: 'Gaussian.Normal.upper_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/Normal.lean:112:0: 'Gaussian.Normal.common_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2760/2761] Replayed TetraStereo.Gaussian.Nested
+info: TetraStereo/Gaussian/Nested.lean:55:0: 'Gaussian.Nested.escape' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2761/2761] Built TetraStereo.Gaussian.Fragment (5.2s)
+info: TetraStereo/Gaussian/Fragment.lean:83:0: 'Gaussian.Fragment.axisLaw' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/Fragment.lean:84:0: 'Gaussian.Fragment.pair_axis' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/Fragment.lean:110:0: 'Gaussian.Fragment.pair_A' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/Fragment.lean:111:0: 'Gaussian.Fragment.pair_bit' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/Fragment.lean:112:0: 'Gaussian.Fragment.cross' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (2761 jobs).
+bounded Lean build: [10/24] TetraStereo/Gaussian/Median.lean
+ℹ [833/833] Built TetraStereo.Gaussian.Median (1.5s)
+info: TetraStereo/Gaussian/Median.lean:75:0: 'Gaussian.Median.bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/Median.lean:76:0: 'Gaussian.Median.defect_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/Median.lean:77:0: 'Gaussian.Median.obstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (833 jobs).
+bounded Lean build: [11/24] TetraStereo/Gaussian/Quantile.lean
+ℹ [2709/2710] Replayed TetraStereo.Gaussian.Tail
+info: TetraStereo/Gaussian/Tail.lean:148:0: 'Gaussian.Tail.gap_at' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/Tail.lean:149:0: 'Gaussian.Tail.gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2710/2710] Built TetraStereo.Gaussian.Quantile (3.7s)
+info: TetraStereo/Gaussian/Quantile.lean:120:0: 'Gaussian.Quantile.exists_cut' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/Quantile.lean:121:0: 'Gaussian.Quantile.triangles' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/Quantile.lean:122:0: 'Gaussian.Quantile.errors' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/Quantile.lean:123:0: 'Gaussian.Quantile.median' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (2710 jobs).
+bounded Lean build: [12/24] TetraStereo/Gaussian/CoinCut.lean
+ℹ [1158/1441] Replayed TetraStereo.Gaussian.Readings
+info: TetraStereo/Gaussian/Readings.lean:91:0: 'Gaussian.Readings.relabel' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/Readings.lean:92:0: 'Gaussian.Readings.pair_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/Readings.lean:93:0: 'Gaussian.Readings.arbitrarily_many' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2303/2473] Replayed TetraStereo.Gaussian.Blocks
+info: TetraStereo/Gaussian/Blocks.lean:113:0: 'Gaussian.Blocks.prefix' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/Blocks.lean:114:0: 'Gaussian.Blocks.log_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/Blocks.lean:115:0: 'Gaussian.Blocks.bits' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/Blocks.lean:116:0: 'Gaussian.Blocks.full' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/Blocks.lean:117:0: 'Gaussian.Blocks.pairAt' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/Blocks.lean:118:0: 'Gaussian.Blocks.single' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/Blocks.lean:119:0: 'Gaussian.Blocks.pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2758/2764] Replayed TetraStereo.Gaussian.Tail
+info: TetraStereo/Gaussian/Tail.lean:148:0: 'Gaussian.Tail.gap_at' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/Tail.lean:149:0: 'Gaussian.Tail.gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2759/2764] Replayed TetraStereo.Gaussian.Normal
+info: TetraStereo/Gaussian/Normal.lean:106:0: 'Gaussian.Normal.c_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/Normal.lean:107:0: 'Gaussian.Normal.upper_integrable' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/Normal.lean:108:0: 'Gaussian.Normal.common_integrable' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/Normal.lean:109:0: 'Gaussian.Normal.upper_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/Normal.lean:110:0: 'Gaussian.Normal.common_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/Normal.lean:111:0: 'Gaussian.Normal.upper_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/Normal.lean:112:0: 'Gaussian.Normal.common_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2760/2764] Replayed TetraStereo.Gaussian.Nested
+info: TetraStereo/Gaussian/Nested.lean:55:0: 'Gaussian.Nested.escape' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2761/2764] Replayed TetraStereo.Gaussian.Fragment
+info: TetraStereo/Gaussian/Fragment.lean:83:0: 'Gaussian.Fragment.axisLaw' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/Fragment.lean:84:0: 'Gaussian.Fragment.pair_axis' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/Fragment.lean:110:0: 'Gaussian.Fragment.pair_A' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/Fragment.lean:111:0: 'Gaussian.Fragment.pair_bit' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/Fragment.lean:112:0: 'Gaussian.Fragment.cross' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2762/2764] Replayed TetraStereo.Gaussian.Median
+info: TetraStereo/Gaussian/Median.lean:75:0: 'Gaussian.Median.bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/Median.lean:76:0: 'Gaussian.Median.defect_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/Median.lean:77:0: 'Gaussian.Median.obstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2763/2764] Replayed TetraStereo.Gaussian.Quantile
+info: TetraStereo/Gaussian/Quantile.lean:120:0: 'Gaussian.Quantile.exists_cut' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/Quantile.lean:121:0: 'Gaussian.Quantile.triangles' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/Quantile.lean:122:0: 'Gaussian.Quantile.errors' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/Quantile.lean:123:0: 'Gaussian.Quantile.median' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2764/2764] Built TetraStereo.Gaussian.CoinCut (5.0s)
+info: TetraStereo/Gaussian/CoinCut.lean:87:0: 'Gaussian.Fragment.coin_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/CoinCut.lean:88:0: 'Gaussian.Fragment.coin_half' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/CoinCut.lean:89:0: 'Gaussian.Fragment.coin_quarter' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/CoinCut.lean:90:0: 'Gaussian.Fragment.coin_errors' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/CoinCut.lean:91:0: 'Gaussian.Fragment.coin_obstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (2764 jobs).
+bounded Lean build: [13/24] TetraStereo/Gaussian/Diagonal.lean
+ℹ [2709/2712] Replayed TetraStereo.Gaussian.Tail
+info: TetraStereo/Gaussian/Tail.lean:148:0: 'Gaussian.Tail.gap_at' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/Tail.lean:149:0: 'Gaussian.Tail.gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2710/2712] Replayed TetraStereo.Gaussian.Normal
+info: TetraStereo/Gaussian/Normal.lean:106:0: 'Gaussian.Normal.c_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/Normal.lean:107:0: 'Gaussian.Normal.upper_integrable' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/Normal.lean:108:0: 'Gaussian.Normal.common_integrable' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/Normal.lean:109:0: 'Gaussian.Normal.upper_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/Normal.lean:110:0: 'Gaussian.Normal.common_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/Normal.lean:111:0: 'Gaussian.Normal.upper_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/Normal.lean:112:0: 'Gaussian.Normal.common_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2711/2712] Replayed TetraStereo.Gaussian.Nested
+info: TetraStereo/Gaussian/Nested.lean:55:0: 'Gaussian.Nested.escape' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2712/2712] Built TetraStereo.Gaussian.Diagonal (4.0s)
+info: TetraStereo/Gaussian/Diagonal.lean:106:0: 'Gaussian.Average.diagonal' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/Diagonal.lean:107:0: 'Gaussian.Diagonal.bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/Diagonal.lean:108:0: 'Gaussian.Diagonal.three' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (2712 jobs).
+bounded Lean build: [14/24] TetraStereo/Gaussian/Triangle.lean
+ℹ [2709/2710] Replayed TetraStereo.Gaussian.Tail
+info: TetraStereo/Gaussian/Tail.lean:148:0: 'Gaussian.Tail.gap_at' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/Tail.lean:149:0: 'Gaussian.Tail.gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2710/2710] Built TetraStereo.Gaussian.Triangle (5.9s)
+info: TetraStereo/Gaussian/Triangle.lean:146:0: 'Gaussian.Triangle.rank_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/Triangle.lean:147:0: 'Gaussian.Triangle.quantitative' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/Triangle.lean:148:0: 'Gaussian.Triangle.strict' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/Triangle.lean:149:0: 'Gaussian.Triangle.below_flat' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/Triangle.lean:150:0: 'Gaussian.Triangle.centered_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/Triangle.lean:151:0: 'Gaussian.Triangle.of_ranks' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (2710 jobs).
+bounded Lean build: [15/24] TetraStereo/Gaussian/Compare.lean
+ℹ [2709/2714] Replayed TetraStereo.Gaussian.Tail
+info: TetraStereo/Gaussian/Tail.lean:148:0: 'Gaussian.Tail.gap_at' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/Tail.lean:149:0: 'Gaussian.Tail.gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2710/2714] Replayed TetraStereo.Gaussian.Normal
+info: TetraStereo/Gaussian/Normal.lean:106:0: 'Gaussian.Normal.c_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/Normal.lean:107:0: 'Gaussian.Normal.upper_integrable' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/Normal.lean:108:0: 'Gaussian.Normal.common_integrable' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/Normal.lean:109:0: 'Gaussian.Normal.upper_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/Normal.lean:110:0: 'Gaussian.Normal.common_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/Normal.lean:111:0: 'Gaussian.Normal.upper_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/Normal.lean:112:0: 'Gaussian.Normal.common_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2711/2714] Replayed TetraStereo.Gaussian.Nested
+info: TetraStereo/Gaussian/Nested.lean:55:0: 'Gaussian.Nested.escape' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2712/2714] Replayed TetraStereo.Gaussian.Diagonal
+info: TetraStereo/Gaussian/Diagonal.lean:106:0: 'Gaussian.Average.diagonal' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/Diagonal.lean:107:0: 'Gaussian.Diagonal.bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/Diagonal.lean:108:0: 'Gaussian.Diagonal.three' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2713/2714] Replayed TetraStereo.Gaussian.Triangle
+info: TetraStereo/Gaussian/Triangle.lean:146:0: 'Gaussian.Triangle.rank_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/Triangle.lean:147:0: 'Gaussian.Triangle.quantitative' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/Triangle.lean:148:0: 'Gaussian.Triangle.strict' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/Triangle.lean:149:0: 'Gaussian.Triangle.below_flat' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/Triangle.lean:150:0: 'Gaussian.Triangle.centered_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/Triangle.lean:151:0: 'Gaussian.Triangle.of_ranks' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2714/2714] Built TetraStereo.Gaussian.Compare (5.9s)
+info: TetraStereo/Gaussian/Compare.lean:160:0: 'Gaussian.Compare.reflect' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/Compare.lean:161:0: 'Gaussian.Compare.reflect_common' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/Compare.lean:162:0: 'Gaussian.Compare.profiles' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/Compare.lean:163:0: 'Gaussian.Compare.strict' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/Compare.lean:164:0: 'Gaussian.Compare.below_flat' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (2714 jobs).
+bounded Lean build: [16/24] TetraStereo/Gaussian/Indicator.lean
+ℹ [1158/1455] Replayed TetraStereo.Gaussian.Readings
+info: TetraStereo/Gaussian/Readings.lean:91:0: 'Gaussian.Readings.relabel' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/Readings.lean:92:0: 'Gaussian.Readings.pair_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/Readings.lean:93:0: 'Gaussian.Readings.arbitrarily_many' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2303/2338] Replayed TetraStereo.Gaussian.Blocks
+info: TetraStereo/Gaussian/Blocks.lean:113:0: 'Gaussian.Blocks.prefix' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/Blocks.lean:114:0: 'Gaussian.Blocks.log_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/Blocks.lean:115:0: 'Gaussian.Blocks.bits' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/Blocks.lean:116:0: 'Gaussian.Blocks.full' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/Blocks.lean:117:0: 'Gaussian.Blocks.pairAt' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/Blocks.lean:118:0: 'Gaussian.Blocks.single' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/Blocks.lean:119:0: 'Gaussian.Blocks.pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2758/2763] Replayed TetraStereo.Gaussian.Tail
+info: TetraStereo/Gaussian/Tail.lean:148:0: 'Gaussian.Tail.gap_at' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/Tail.lean:149:0: 'Gaussian.Tail.gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2759/2763] Replayed TetraStereo.Gaussian.Normal
+info: TetraStereo/Gaussian/Normal.lean:106:0: 'Gaussian.Normal.c_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/Normal.lean:107:0: 'Gaussian.Normal.upper_integrable' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/Normal.lean:108:0: 'Gaussian.Normal.common_integrable' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/Normal.lean:109:0: 'Gaussian.Normal.upper_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/Normal.lean:110:0: 'Gaussian.Normal.common_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/Normal.lean:111:0: 'Gaussian.Normal.upper_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/Normal.lean:112:0: 'Gaussian.Normal.common_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2760/2763] Replayed TetraStereo.Gaussian.Nested
+info: TetraStereo/Gaussian/Nested.lean:55:0: 'Gaussian.Nested.escape' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2761/2763] Replayed TetraStereo.Gaussian.Fragment
+info: TetraStereo/Gaussian/Fragment.lean:83:0: 'Gaussian.Fragment.axisLaw' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/Fragment.lean:84:0: 'Gaussian.Fragment.pair_axis' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/Fragment.lean:110:0: 'Gaussian.Fragment.pair_A' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/Fragment.lean:111:0: 'Gaussian.Fragment.pair_bit' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/Fragment.lean:112:0: 'Gaussian.Fragment.cross' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2762/2763] Replayed TetraStereo.Gaussian.Diagonal
+info: TetraStereo/Gaussian/Diagonal.lean:106:0: 'Gaussian.Average.diagonal' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/Diagonal.lean:107:0: 'Gaussian.Diagonal.bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/Diagonal.lean:108:0: 'Gaussian.Diagonal.three' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2763/2763] Built TetraStereo.Gaussian.Indicator (4.1s)
+info: TetraStereo/Gaussian/Indicator.lean:63:0: 'Gaussian.Indicator.fine' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/Indicator.lean:64:0: 'Gaussian.Indicator.coarse' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/Indicator.lean:65:0: 'Gaussian.Indicator.scale' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/Indicator.lean:137:0: 'Gaussian.Indicator.Chain.frames' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/Indicator.lean:138:0: 'Gaussian.Indicator.Chain.coordinates' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (2763 jobs).
+bounded Lean build: [17/24] TetraStereo/Gaussian/Infinite.lean
+ℹ [1158/1382] Replayed TetraStereo.Gaussian.Readings
+info: TetraStereo/Gaussian/Readings.lean:91:0: 'Gaussian.Readings.relabel' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/Readings.lean:92:0: 'Gaussian.Readings.pair_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/Readings.lean:93:0: 'Gaussian.Readings.arbitrarily_many' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2303/2493] Replayed TetraStereo.Gaussian.Blocks
+info: TetraStereo/Gaussian/Blocks.lean:113:0: 'Gaussian.Blocks.prefix' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/Blocks.lean:114:0: 'Gaussian.Blocks.log_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/Blocks.lean:115:0: 'Gaussian.Blocks.bits' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/Blocks.lean:116:0: 'Gaussian.Blocks.full' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/Blocks.lean:117:0: 'Gaussian.Blocks.pairAt' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/Blocks.lean:118:0: 'Gaussian.Blocks.single' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/Blocks.lean:119:0: 'Gaussian.Blocks.pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2758/2764] Replayed TetraStereo.Gaussian.Tail
+info: TetraStereo/Gaussian/Tail.lean:148:0: 'Gaussian.Tail.gap_at' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/Tail.lean:149:0: 'Gaussian.Tail.gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2759/2764] Replayed TetraStereo.Gaussian.Normal
+info: TetraStereo/Gaussian/Normal.lean:106:0: 'Gaussian.Normal.c_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/Normal.lean:107:0: 'Gaussian.Normal.upper_integrable' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/Normal.lean:108:0: 'Gaussian.Normal.common_integrable' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/Normal.lean:109:0: 'Gaussian.Normal.upper_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/Normal.lean:110:0: 'Gaussian.Normal.common_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/Normal.lean:111:0: 'Gaussian.Normal.upper_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/Normal.lean:112:0: 'Gaussian.Normal.common_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2760/2764] Replayed TetraStereo.Gaussian.Nested
+info: TetraStereo/Gaussian/Nested.lean:55:0: 'Gaussian.Nested.escape' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2761/2764] Replayed TetraStereo.Gaussian.Fragment
+info: TetraStereo/Gaussian/Fragment.lean:83:0: 'Gaussian.Fragment.axisLaw' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/Fragment.lean:84:0: 'Gaussian.Fragment.pair_axis' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/Fragment.lean:110:0: 'Gaussian.Fragment.pair_A' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/Fragment.lean:111:0: 'Gaussian.Fragment.pair_bit' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/Fragment.lean:112:0: 'Gaussian.Fragment.cross' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2762/2764] Replayed TetraStereo.Gaussian.Asymptotic
+info: TetraStereo/Gaussian/Asymptotic.lean:114:0: 'Gaussian.Asymptotic.level_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/Asymptotic.lean:115:0: 'Gaussian.Asymptotic.level_tendsto' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/Asymptotic.lean:116:0: 'Gaussian.Asymptotic.upper_rate' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/Asymptotic.lean:117:0: 'Gaussian.Asymptotic.lower_rate' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/Asymptotic.lean:118:0: 'Gaussian.Asymptotic.miss_rate' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2763/2764] Replayed TetraStereo.Gaussian.Amplification
+info: TetraStereo/Gaussian/Amplification.lean:49:0: 'Gaussian.Amplification.cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/Amplification.lean:50:0: 'Gaussian.Amplification.separation' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2764/2764] Built TetraStereo.Gaussian.Infinite (4.9s)
+info: TetraStereo/Gaussian/Infinite.lean:98:0: 'Gaussian.Fragment.cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/Infinite.lean:99:0: 'Gaussian.Fragment.bit_prefix' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/Infinite.lean:100:0: 'Gaussian.Fragment.limits' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/Infinite.lean:116:0: 'Gaussian.Fragment.infinite_lists' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (2764 jobs).
+bounded Lean build: [18/24] TetraStereo/Gaussian/Published.lean
+ℹ [1158/1353] Replayed TetraStereo.Gaussian.Readings
+info: TetraStereo/Gaussian/Readings.lean:91:0: 'Gaussian.Readings.relabel' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/Readings.lean:92:0: 'Gaussian.Readings.pair_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/Readings.lean:93:0: 'Gaussian.Readings.arbitrarily_many' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2303/2651] Replayed TetraStereo.Gaussian.Blocks
+info: TetraStereo/Gaussian/Blocks.lean:113:0: 'Gaussian.Blocks.prefix' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/Blocks.lean:114:0: 'Gaussian.Blocks.log_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/Blocks.lean:115:0: 'Gaussian.Blocks.bits' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/Blocks.lean:116:0: 'Gaussian.Blocks.full' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/Blocks.lean:117:0: 'Gaussian.Blocks.pairAt' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/Blocks.lean:118:0: 'Gaussian.Blocks.single' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/Blocks.lean:119:0: 'Gaussian.Blocks.pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2758/2772] Replayed TetraStereo.Gaussian.Tail
+info: TetraStereo/Gaussian/Tail.lean:148:0: 'Gaussian.Tail.gap_at' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/Tail.lean:149:0: 'Gaussian.Tail.gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2759/2772] Replayed TetraStereo.Gaussian.Normal
+info: TetraStereo/Gaussian/Normal.lean:106:0: 'Gaussian.Normal.c_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/Normal.lean:107:0: 'Gaussian.Normal.upper_integrable' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/Normal.lean:108:0: 'Gaussian.Normal.common_integrable' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/Normal.lean:109:0: 'Gaussian.Normal.upper_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/Normal.lean:110:0: 'Gaussian.Normal.common_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/Normal.lean:111:0: 'Gaussian.Normal.upper_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/Normal.lean:112:0: 'Gaussian.Normal.common_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2760/2772] Replayed TetraStereo.Gaussian.Nested
+info: TetraStereo/Gaussian/Nested.lean:55:0: 'Gaussian.Nested.escape' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2761/2772] Replayed TetraStereo.Gaussian.Fragment
+info: TetraStereo/Gaussian/Fragment.lean:83:0: 'Gaussian.Fragment.axisLaw' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/Fragment.lean:84:0: 'Gaussian.Fragment.pair_axis' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/Fragment.lean:110:0: 'Gaussian.Fragment.pair_A' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/Fragment.lean:111:0: 'Gaussian.Fragment.pair_bit' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/Fragment.lean:112:0: 'Gaussian.Fragment.cross' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2762/2772] Replayed TetraStereo.Gaussian.Diagonal
+info: TetraStereo/Gaussian/Diagonal.lean:106:0: 'Gaussian.Average.diagonal' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/Diagonal.lean:107:0: 'Gaussian.Diagonal.bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/Diagonal.lean:108:0: 'Gaussian.Diagonal.three' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2763/2772] Replayed TetraStereo.Gaussian.Indicator
+info: TetraStereo/Gaussian/Indicator.lean:63:0: 'Gaussian.Indicator.fine' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/Indicator.lean:64:0: 'Gaussian.Indicator.coarse' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/Indicator.lean:65:0: 'Gaussian.Indicator.scale' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/Indicator.lean:137:0: 'Gaussian.Indicator.Chain.frames' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/Indicator.lean:138:0: 'Gaussian.Indicator.Chain.coordinates' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2764/2772] Replayed TetraStereo.Gaussian.Asymptotic
+info: TetraStereo/Gaussian/Asymptotic.lean:114:0: 'Gaussian.Asymptotic.level_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/Asymptotic.lean:115:0: 'Gaussian.Asymptotic.level_tendsto' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/Asymptotic.lean:116:0: 'Gaussian.Asymptotic.upper_rate' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/Asymptotic.lean:117:0: 'Gaussian.Asymptotic.lower_rate' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/Asymptotic.lean:118:0: 'Gaussian.Asymptotic.miss_rate' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2765/2772] Replayed TetraStereo.Gaussian.Amplification
+info: TetraStereo/Gaussian/Amplification.lean:49:0: 'Gaussian.Amplification.cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/Amplification.lean:50:0: 'Gaussian.Amplification.separation' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2766/2772] Replayed TetraStereo.Gaussian.Infinite
+info: TetraStereo/Gaussian/Infinite.lean:98:0: 'Gaussian.Fragment.cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/Infinite.lean:99:0: 'Gaussian.Fragment.bit_prefix' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/Infinite.lean:100:0: 'Gaussian.Fragment.limits' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/Infinite.lean:116:0: 'Gaussian.Fragment.infinite_lists' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2767/2772] Replayed TetraStereo.Gaussian.Median
+info: TetraStereo/Gaussian/Median.lean:75:0: 'Gaussian.Median.bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/Median.lean:76:0: 'Gaussian.Median.defect_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/Median.lean:77:0: 'Gaussian.Median.obstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2768/2772] Replayed TetraStereo.Gaussian.Quantile
+info: TetraStereo/Gaussian/Quantile.lean:120:0: 'Gaussian.Quantile.exists_cut' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/Quantile.lean:121:0: 'Gaussian.Quantile.triangles' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/Quantile.lean:122:0: 'Gaussian.Quantile.errors' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/Quantile.lean:123:0: 'Gaussian.Quantile.median' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2769/2772] Replayed TetraStereo.Gaussian.CoinCut
+info: TetraStereo/Gaussian/CoinCut.lean:87:0: 'Gaussian.Fragment.coin_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/CoinCut.lean:88:0: 'Gaussian.Fragment.coin_half' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/CoinCut.lean:89:0: 'Gaussian.Fragment.coin_quarter' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/CoinCut.lean:90:0: 'Gaussian.Fragment.coin_errors' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/CoinCut.lean:91:0: 'Gaussian.Fragment.coin_obstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2770/2772] Replayed TetraStereo.Gaussian.Triangle
+info: TetraStereo/Gaussian/Triangle.lean:146:0: 'Gaussian.Triangle.rank_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/Triangle.lean:147:0: 'Gaussian.Triangle.quantitative' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/Triangle.lean:148:0: 'Gaussian.Triangle.strict' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/Triangle.lean:149:0: 'Gaussian.Triangle.below_flat' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/Triangle.lean:150:0: 'Gaussian.Triangle.centered_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/Triangle.lean:151:0: 'Gaussian.Triangle.of_ranks' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2771/2772] Replayed TetraStereo.Gaussian.Compare
+info: TetraStereo/Gaussian/Compare.lean:160:0: 'Gaussian.Compare.reflect' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/Compare.lean:161:0: 'Gaussian.Compare.reflect_common' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/Compare.lean:162:0: 'Gaussian.Compare.profiles' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/Compare.lean:163:0: 'Gaussian.Compare.strict' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/Compare.lean:164:0: 'Gaussian.Compare.below_flat' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2772/2772] Built TetraStereo.Gaussian.Published (6.2s)
+info: TetraStereo/Gaussian/Published.lean:72:0: 'Gaussian.Indicator.World.move' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/Published.lean:73:0: 'Gaussian.Indicator.World.coin_frames' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/Published.lean:74:0: 'Gaussian.Indicator.World.strict' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/Published.lean:161:0: 'Gaussian.Indicator.World.fresh_of_a2' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/Published.lean:162:0: 'Gaussian.Indicator.World.median' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/Published.lean:163:0: 'Gaussian.Indicator.World.infinite_lists' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (2772 jobs).
+bounded Lean build: [19/24] TetraStereo/Gaussian/Signed.lean
+ℹ [833/833] Built TetraStereo.Gaussian.Signed (2.1s)
+info: TetraStereo/Gaussian/Signed.lean:152:0: 'Gaussian.Signed.split_bot' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/Signed.lean:153:0: 'Gaussian.Signed.split_top' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/Signed.lean:154:0: 'Gaussian.Signed.sum_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/Signed.lean:155:0: 'Gaussian.Signed.positive_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/Signed.lean:156:0: 'Gaussian.Signed.of_mixed' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/Signed.lean:157:0: 'Gaussian.Signed.closure' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/Signed.lean:158:0: 'Gaussian.Signed.swap' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/Signed.lean:159:0: 'Gaussian.Signed.swapped' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/Signed.lean:160:0: 'Gaussian.Signed.exact_distrib' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/Signed.lean:161:0: 'Gaussian.Signed.generated' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/Signed.lean:162:0: 'Gaussian.Signed.fresh' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (833 jobs).
+bounded Lean build: [20/24] TetraStereo/Gaussian/Separator.lean
+ℹ [832/951] Replayed TetraStereo.Gaussian.Signed
+info: TetraStereo/Gaussian/Signed.lean:152:0: 'Gaussian.Signed.split_bot' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/Signed.lean:153:0: 'Gaussian.Signed.split_top' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/Signed.lean:154:0: 'Gaussian.Signed.sum_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/Signed.lean:155:0: 'Gaussian.Signed.positive_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/Signed.lean:156:0: 'Gaussian.Signed.of_mixed' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/Signed.lean:157:0: 'Gaussian.Signed.closure' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/Signed.lean:158:0: 'Gaussian.Signed.swap' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/Signed.lean:159:0: 'Gaussian.Signed.swapped' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/Signed.lean:160:0: 'Gaussian.Signed.exact_distrib' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/Signed.lean:161:0: 'Gaussian.Signed.generated' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/Signed.lean:162:0: 'Gaussian.Signed.fresh' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [1745/1745] Built TetraStereo.Gaussian.Separator (1.6s)
+info: TetraStereo/Gaussian/Separator.lean:68:0: 'Gaussian.Separator.separate' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (1745 jobs).
+bounded Lean build: [21/24] TetraStereo/Gaussian/Variance.lean
+ℹ [891/891] Built TetraStereo.Gaussian.Variance (1.8s)
+info: TetraStereo/Gaussian/Variance.lean:204:0: 'Gaussian.Variance.split' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/Variance.lean:205:0: 'Gaussian.Variance.square_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/Variance.lean:206:0: 'Gaussian.Variance.square_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/Variance.lean:207:0: 'Gaussian.Variance.square_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/Variance.lean:208:0: 'Gaussian.Variance.variance_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/Variance.lean:209:0: 'Gaussian.Variance.independence' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (891 jobs).
+bounded Lean build: [22/24] TetraStereo/Gaussian/Field.lean
+ℹ [1158/1256] Replayed TetraStereo.Gaussian.Readings
+info: TetraStereo/Gaussian/Readings.lean:91:0: 'Gaussian.Readings.relabel' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/Readings.lean:92:0: 'Gaussian.Readings.pair_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/Readings.lean:93:0: 'Gaussian.Readings.arbitrarily_many' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2303/2352] Replayed TetraStereo.Gaussian.Blocks
+info: TetraStereo/Gaussian/Blocks.lean:113:0: 'Gaussian.Blocks.prefix' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/Blocks.lean:114:0: 'Gaussian.Blocks.log_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/Blocks.lean:115:0: 'Gaussian.Blocks.bits' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/Blocks.lean:116:0: 'Gaussian.Blocks.full' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/Blocks.lean:117:0: 'Gaussian.Blocks.pairAt' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/Blocks.lean:118:0: 'Gaussian.Blocks.single' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/Blocks.lean:119:0: 'Gaussian.Blocks.pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2758/2776] Replayed TetraStereo.Gaussian.Tail
+info: TetraStereo/Gaussian/Tail.lean:148:0: 'Gaussian.Tail.gap_at' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/Tail.lean:149:0: 'Gaussian.Tail.gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2759/2776] Replayed TetraStereo.Gaussian.Normal
+info: TetraStereo/Gaussian/Normal.lean:106:0: 'Gaussian.Normal.c_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/Normal.lean:107:0: 'Gaussian.Normal.upper_integrable' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/Normal.lean:108:0: 'Gaussian.Normal.common_integrable' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/Normal.lean:109:0: 'Gaussian.Normal.upper_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/Normal.lean:110:0: 'Gaussian.Normal.common_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/Normal.lean:111:0: 'Gaussian.Normal.upper_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/Normal.lean:112:0: 'Gaussian.Normal.common_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2760/2776] Replayed TetraStereo.Gaussian.Nested
+info: TetraStereo/Gaussian/Nested.lean:55:0: 'Gaussian.Nested.escape' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2761/2776] Replayed TetraStereo.Gaussian.Fragment
+info: TetraStereo/Gaussian/Fragment.lean:83:0: 'Gaussian.Fragment.axisLaw' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/Fragment.lean:84:0: 'Gaussian.Fragment.pair_axis' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/Fragment.lean:110:0: 'Gaussian.Fragment.pair_A' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/Fragment.lean:111:0: 'Gaussian.Fragment.pair_bit' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/Fragment.lean:112:0: 'Gaussian.Fragment.cross' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2762/2776] Replayed TetraStereo.Gaussian.Diagonal
+info: TetraStereo/Gaussian/Diagonal.lean:106:0: 'Gaussian.Average.diagonal' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/Diagonal.lean:107:0: 'Gaussian.Diagonal.bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/Diagonal.lean:108:0: 'Gaussian.Diagonal.three' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2763/2776] Replayed TetraStereo.Gaussian.Indicator
+info: TetraStereo/Gaussian/Indicator.lean:63:0: 'Gaussian.Indicator.fine' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/Indicator.lean:64:0: 'Gaussian.Indicator.coarse' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/Indicator.lean:65:0: 'Gaussian.Indicator.scale' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/Indicator.lean:137:0: 'Gaussian.Indicator.Chain.frames' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/Indicator.lean:138:0: 'Gaussian.Indicator.Chain.coordinates' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2764/2776] Replayed TetraStereo.Gaussian.Asymptotic
+info: TetraStereo/Gaussian/Asymptotic.lean:114:0: 'Gaussian.Asymptotic.level_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/Asymptotic.lean:115:0: 'Gaussian.Asymptotic.level_tendsto' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/Asymptotic.lean:116:0: 'Gaussian.Asymptotic.upper_rate' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/Asymptotic.lean:117:0: 'Gaussian.Asymptotic.lower_rate' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/Asymptotic.lean:118:0: 'Gaussian.Asymptotic.miss_rate' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2765/2776] Replayed TetraStereo.Gaussian.Amplification
+info: TetraStereo/Gaussian/Amplification.lean:49:0: 'Gaussian.Amplification.cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/Amplification.lean:50:0: 'Gaussian.Amplification.separation' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2766/2776] Replayed TetraStereo.Gaussian.Infinite
+info: TetraStereo/Gaussian/Infinite.lean:98:0: 'Gaussian.Fragment.cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/Infinite.lean:99:0: 'Gaussian.Fragment.bit_prefix' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/Infinite.lean:100:0: 'Gaussian.Fragment.limits' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/Infinite.lean:116:0: 'Gaussian.Fragment.infinite_lists' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2767/2776] Replayed TetraStereo.Gaussian.Median
+info: TetraStereo/Gaussian/Median.lean:75:0: 'Gaussian.Median.bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/Median.lean:76:0: 'Gaussian.Median.defect_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/Median.lean:77:0: 'Gaussian.Median.obstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2768/2776] Replayed TetraStereo.Gaussian.Quantile
+info: TetraStereo/Gaussian/Quantile.lean:120:0: 'Gaussian.Quantile.exists_cut' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/Quantile.lean:121:0: 'Gaussian.Quantile.triangles' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/Quantile.lean:122:0: 'Gaussian.Quantile.errors' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/Quantile.lean:123:0: 'Gaussian.Quantile.median' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2769/2776] Replayed TetraStereo.Gaussian.CoinCut
+info: TetraStereo/Gaussian/CoinCut.lean:87:0: 'Gaussian.Fragment.coin_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/CoinCut.lean:88:0: 'Gaussian.Fragment.coin_half' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/CoinCut.lean:89:0: 'Gaussian.Fragment.coin_quarter' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/CoinCut.lean:90:0: 'Gaussian.Fragment.coin_errors' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/CoinCut.lean:91:0: 'Gaussian.Fragment.coin_obstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2770/2776] Replayed TetraStereo.Gaussian.Triangle
+info: TetraStereo/Gaussian/Triangle.lean:146:0: 'Gaussian.Triangle.rank_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/Triangle.lean:147:0: 'Gaussian.Triangle.quantitative' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/Triangle.lean:148:0: 'Gaussian.Triangle.strict' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/Triangle.lean:149:0: 'Gaussian.Triangle.below_flat' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/Triangle.lean:150:0: 'Gaussian.Triangle.centered_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/Triangle.lean:151:0: 'Gaussian.Triangle.of_ranks' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2771/2776] Replayed TetraStereo.Gaussian.Compare
+info: TetraStereo/Gaussian/Compare.lean:160:0: 'Gaussian.Compare.reflect' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/Compare.lean:161:0: 'Gaussian.Compare.reflect_common' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/Compare.lean:162:0: 'Gaussian.Compare.profiles' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/Compare.lean:163:0: 'Gaussian.Compare.strict' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/Compare.lean:164:0: 'Gaussian.Compare.below_flat' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2772/2776] Replayed TetraStereo.Gaussian.Published
+info: TetraStereo/Gaussian/Published.lean:72:0: 'Gaussian.Indicator.World.move' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/Published.lean:73:0: 'Gaussian.Indicator.World.coin_frames' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/Published.lean:74:0: 'Gaussian.Indicator.World.strict' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/Published.lean:161:0: 'Gaussian.Indicator.World.fresh_of_a2' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/Published.lean:162:0: 'Gaussian.Indicator.World.median' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/Published.lean:163:0: 'Gaussian.Indicator.World.infinite_lists' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2773/2776] Replayed TetraStereo.Gaussian.Signed
+info: TetraStereo/Gaussian/Signed.lean:152:0: 'Gaussian.Signed.split_bot' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/Signed.lean:153:0: 'Gaussian.Signed.split_top' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/Signed.lean:154:0: 'Gaussian.Signed.sum_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/Signed.lean:155:0: 'Gaussian.Signed.positive_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/Signed.lean:156:0: 'Gaussian.Signed.of_mixed' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/Signed.lean:157:0: 'Gaussian.Signed.closure' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/Signed.lean:158:0: 'Gaussian.Signed.swap' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/Signed.lean:159:0: 'Gaussian.Signed.swapped' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/Signed.lean:160:0: 'Gaussian.Signed.exact_distrib' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/Signed.lean:161:0: 'Gaussian.Signed.generated' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/Signed.lean:162:0: 'Gaussian.Signed.fresh' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2774/2776] Replayed TetraStereo.Gaussian.Separator
+info: TetraStereo/Gaussian/Separator.lean:68:0: 'Gaussian.Separator.separate' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2775/2776] Replayed TetraStereo.Gaussian.Variance
+info: TetraStereo/Gaussian/Variance.lean:204:0: 'Gaussian.Variance.split' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/Variance.lean:205:0: 'Gaussian.Variance.square_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/Variance.lean:206:0: 'Gaussian.Variance.square_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/Variance.lean:207:0: 'Gaussian.Variance.square_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/Variance.lean:208:0: 'Gaussian.Variance.variance_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/Variance.lean:209:0: 'Gaussian.Variance.independence' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2776/2776] Built TetraStereo.Gaussian.Field (4.8s)
+info: TetraStereo/Gaussian/Field.lean:71:0: 'Gaussian.Indicator.World.Copies.fresh' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/Field.lean:72:0: 'Gaussian.Indicator.World.Copies.product' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/Field.lean:73:0: 'Gaussian.Indicator.World.fresh_of_signed' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/Field.lean:88:0: 'Gaussian.Indicator.World.field_infinite_lists' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (2776 jobs).
+bounded Lean build: [23/24] TetraStereo/Gaussian/Fourier.lean
+ℹ [1013/1013] Built TetraStereo.Gaussian.Fourier (2.5s)
+info: TetraStereo/Gaussian/Fourier.lean:225:0: 'Gaussian.Fourier.weight_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/Fourier.lean:226:0: 'Gaussian.Fourier.weight_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/Fourier.lean:227:0: 'Gaussian.Fourier.P_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/Fourier.lean:228:0: 'Gaussian.Fourier.Q_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/Fourier.lean:229:0: 'Gaussian.Fourier.P_law' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/Fourier.lean:230:0: 'Gaussian.Fourier.Q_law' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/Fourier.lean:231:0: 'Gaussian.Fourier.H_left' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/Fourier.lean:232:0: 'Gaussian.Fourier.P_split' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/Fourier.lean:233:0: 'Gaussian.Fourier.copy_left' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/Fourier.lean:234:0: 'Gaussian.Fourier.Q_split' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/Fourier.lean:235:0: 'Gaussian.Fourier.common_diagonal' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/Fourier.lean:236:0: 'Gaussian.Fourier.mutual_restriction' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (1013 jobs).
+bounded Lean build: [24/24] TetraStereo/Gaussian/Width.lean
+ℹ [1499/1499] Built TetraStereo.Gaussian.Width (2.8s)
+info: TetraStereo/Gaussian/Width.lean:182:0: 'Gaussian.Width.segment' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/Width.lean:183:0: 'Gaussian.Width.triangle' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/Width.lean:184:0: 'Gaussian.Width.projected_range' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/Width.lean:185:0: 'Gaussian.Width.sums' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/Width.lean:186:0: 'Gaussian.Width.of_approximation' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/Width.lean:187:0: 'Gaussian.Width.Support.difference_body' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/Width.lean:188:0: 'Gaussian.Width.Support.degenerate' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/Width.lean:189:0: 'Gaussian.Width.Support.semiperimeter' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/Width.lean:190:0: 'Gaussian.Width.Support.exact_triangle' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/Width.lean:191:0: 'Gaussian.Width.Support.rigidity' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (1499 jobs).
+bounded Lean build: completed [24/24] modules
+replaying TetraStereo.Gaussian.Tail
+replaying TetraStereo.Gaussian.Normal
+replaying TetraStereo.Gaussian.Nested
+replaying TetraStereo.Gaussian.Readings
+replaying TetraStereo.Gaussian.Blocks
+replaying TetraStereo.Gaussian.Fragment
+replaying TetraStereo.Gaussian.Diagonal
+replaying TetraStereo.Gaussian.Indicator
+replaying TetraStereo.Gaussian.Asymptotic
+replaying TetraStereo.Gaussian.Amplification
+replaying TetraStereo.Gaussian.Infinite
+replaying TetraStereo.Gaussian.Median
+replaying TetraStereo.Gaussian.Quantile
+replaying TetraStereo.Gaussian.CoinCut
+replaying TetraStereo.Gaussian.Triangle
+replaying TetraStereo.Gaussian.Compare
+replaying TetraStereo.Gaussian.Published
+replaying TetraStereo.Gaussian.Signed
+replaying TetraStereo.Gaussian.Variance
+replaying TetraStereo.Gaussian.Separator
+replaying TetraStereo.Gaussian.Field
+replaying TetraStereo.Gaussian.Width
+replaying TetraStereo.Gaussian.Fourier
+replaying TetraStereo.Gaussian.Binary
+MemoryPeak=643842048 SwapPeak=0
+replaying TetraStereo.Gaussian.Tail
+replaying TetraStereo.Gaussian.Normal
+replaying TetraStereo.Gaussian.Nested
+replaying TetraStereo.Gaussian.Readings
+replaying TetraStereo.Gaussian.Blocks
+replaying TetraStereo.Gaussian.Fragment
+replaying TetraStereo.Gaussian.Diagonal
+replaying TetraStereo.Gaussian.Indicator
+replaying TetraStereo.Gaussian.Asymptotic
+replaying TetraStereo.Gaussian.Amplification
+replaying TetraStereo.Gaussian.Infinite
+replaying TetraStereo.Gaussian.Median
+replaying TetraStereo.Gaussian.Quantile
+replaying TetraStereo.Gaussian.CoinCut
+replaying TetraStereo.Gaussian.Triangle
+replaying TetraStereo.Gaussian.Compare
+replaying TetraStereo.Gaussian.Published
+replaying TetraStereo.Gaussian.Signed
+replaying TetraStereo.Gaussian.Variance
+replaying TetraStereo.Gaussian.Separator
+replaying TetraStereo.Gaussian.Field
+replaying TetraStereo.Gaussian.Width
+replaying TetraStereo.Gaussian.Fourier
+replaying TetraStereo.Gaussian.Binary
+TetraStereo/Gaussian/Amplification.lean: OK
+TetraStereo/Gaussian/Asymptotic.lean: OK
+TetraStereo/Gaussian/Binary.lean: OK
+TetraStereo/Gaussian/Blocks.lean: OK
+TetraStereo/Gaussian/CoinCut.lean: OK
+TetraStereo/Gaussian/Compare.lean: OK
+TetraStereo/Gaussian/Diagonal.lean: OK
+TetraStereo/Gaussian/Field.lean: OK
+TetraStereo/Gaussian/Fourier.lean: OK
+TetraStereo/Gaussian/Fragment.lean: OK
+TetraStereo/Gaussian/Indicator.lean: OK
+TetraStereo/Gaussian/Infinite.lean: OK
+TetraStereo/Gaussian/Median.lean: OK
+TetraStereo/Gaussian/Nested.lean: OK
+TetraStereo/Gaussian/Normal.lean: OK
+TetraStereo/Gaussian/Published.lean: OK
+TetraStereo/Gaussian/Quantile.lean: OK
+TetraStereo/Gaussian/Readings.lean: OK
+TetraStereo/Gaussian/Separator.lean: OK
+TetraStereo/Gaussian/Signed.lean: OK
+TetraStereo/Gaussian/Tail.lean: OK
+TetraStereo/Gaussian/Triangle.lean: OK
+TetraStereo/Gaussian/Variance.lean: OK
+TetraStereo/Gaussian/Width.lean: OK
+Verified 24 modules from the same source snapshot

@@ -1,0 +1,26 @@
+\section{A finite convex-hull test for each graph}\label{sec:trade}
+The dichotomy concerns all graphs at once. For an individual graph there is an exact test that removes the real gain variables. It is related to the use of fractional matchings in questions about sums of real numbers \cite{alon}. Here the same list of short words must be assigned to losing rows under pair-dependent constraints.
+
+Suppose \(P(G)\ge2\) and set \(n=P(G)-1\). Take \(n\) distinguishable positions. List all nonzero multiplicity vectors \(v\in\N^n\) of length \(|v|=\sum_j v_j\) at most \(q_{ik}+1\) for some \(i\ne k\). In particular, repetitions of an individual position must be included. A \emph{marking} gives a subset \(D_i\) of this list to each row \(i\), subject to
+\[
+ 0<|v|\le q_{ik}+1,\quad i\ne k
+ \quad\Longrightarrow\quad v\in D_i\cup D_k .
+\]
+Membership in \(D_i\) marks a word as losing on \(i\). A word can be marked on several rows. A row is \emph{balanced} if
+\[
+ \one\in\operatorname{conv}\{\,nv/|v|:v\in D_i\,\}\subseteq\R^n .
+\]
+We take the convex hull of the empty set to be empty.
+
+\begin{theorem}[Balanced rows]\label{thm:trade}
+The equality \(M(G)=P(G)\) holds if and only if every marking has a balanced row. Equivalently, every marking must have a row \(i\) and at most \(n\) distinct words \(v\in D_i\) whose nonnegative integer combination equals \(b\one\) for some integer \(b>0\).
+\end{theorem}
+\begin{proof}
+Suppose a shorter win exists. Expand it into distinguishable positions and append zero columns to make \(n\) probes. This preserves legality since a word on the new probes collapses to an old word of no greater length by identifying copies and deleting zeros. The vector \(\one\) now wins. Mark all the nonpositive scores on the listed words. This gives a marking, and on each row the score functional is nonpositive on the corresponding convex hull and positive on \(\one\). No row is balanced.
+
+Conversely, if some marking has no balanced row, strictly separate \(\one\) from each nonempty hull. All the points lie in the hyperplane of coordinate sum \(n\). A separating functional with threshold \(\alpha\) can therefore be replaced by a linear one with threshold zero by subtracting \((\alpha/n)\one\) from its coefficient vector. Orient it to be positive at \(\one\), and scale by a positive constant so that every coefficient is at most one. For an empty hull use the all-ones functional. These functionals give the rows of a table. Every marked word has nonpositive score on its marking rows, so the pair tests hold. Applied to singletons, these tests give the column condition. The all-ones word wins in \(n\) positions.
+
+Finally, membership in the hull is equivalent to writing \(\one=\sum_{v\in D_i}a_v v\) with \(a_v\ge0\). Indeed, the convex coefficients are \(a_v|v|/n\). Choose a representation with minimal support. Its columns are linearly independent, since otherwise a dependence would allow us to remove a positive coefficient. There are at most \(n\) such columns, and the unique solution on this support is rational by elimination over the rationals. Clearing denominators proves the integer formulation. Division by \(b\) proves the converse.
+\end{proof}
+
+The bound \(n\) concerns the number of distinct words. The test uses finitely many convex hulls and requires no a priori bound on the integer multiplicities. For the uniform complete graph with \(h,m\ge2\) as in Section~\ref{sec:history}, the proposed perfect matching would give a particularly simple balance certificate. Color each \(h\)-set by its unique unmarked row if one exists, and arbitrarily otherwise. A matching omitting a color gives a partition by words marked on that row, with \(b=1\). The general question asks only for a balanced row and allows different lengths for different pairs.

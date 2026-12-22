@@ -1,0 +1,153 @@
+MemoryMax=5368709120 MemorySwapMax=0
+bounded Lean build: exact topological plan contains 8 modules
+bounded Lean build: dependency selection contains 8 modules
+bounded Lean build: [1/8] TetraStereo/Gaussian/ScalarMatrices.lean
+ℹ [1323/1323] Built TetraStereo.Gaussian.ScalarMatrices (1.7s)
+info: TetraStereo/Gaussian/ScalarMatrices.lean:90:0: 'Graviterra.ScalarMatrices.product' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/ScalarMatrices.lean:91:0: 'Graviterra.ScalarMatrices.extends_base' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/ScalarMatrices.lean:92:0: 'Graviterra.ScalarMatrices.unused' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/ScalarMatrices.lean:93:0: 'Graviterra.ScalarMatrices.inside' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (1323 jobs).
+bounded Lean build: [2/8] TetraStereo/Gaussian/ScalarAlgebraic.lean
+ℹ [1322/1615] Replayed TetraStereo.Gaussian.ScalarMatrices
+info: TetraStereo/Gaussian/ScalarMatrices.lean:90:0: 'Graviterra.ScalarMatrices.product' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/ScalarMatrices.lean:91:0: 'Graviterra.ScalarMatrices.extends_base' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/ScalarMatrices.lean:92:0: 'Graviterra.ScalarMatrices.unused' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/ScalarMatrices.lean:93:0: 'Graviterra.ScalarMatrices.inside' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [1835/1835] Built TetraStereo.Gaussian.ScalarAlgebraic (3.0s)
+info: TetraStereo/Gaussian/ScalarAlgebraic.lean:228:0: 'Graviterra.ScalarAlgebraic.chain' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/ScalarAlgebraic.lean:229:0: 'Graviterra.ScalarAlgebraic.step' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/ScalarAlgebraic.lean:230:0: 'Graviterra.ScalarAlgebraic.lift' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (1835 jobs).
+bounded Lean build: [3/8] TetraStereo/Gaussian/UnitsPrefix.lean
+ℹ [1322/1549] Replayed TetraStereo.Gaussian.ScalarMatrices
+info: TetraStereo/Gaussian/ScalarMatrices.lean:90:0: 'Graviterra.ScalarMatrices.product' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/ScalarMatrices.lean:91:0: 'Graviterra.ScalarMatrices.extends_base' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/ScalarMatrices.lean:92:0: 'Graviterra.ScalarMatrices.unused' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/ScalarMatrices.lean:93:0: 'Graviterra.ScalarMatrices.inside' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [1835/1836] Replayed TetraStereo.Gaussian.ScalarAlgebraic
+info: TetraStereo/Gaussian/ScalarAlgebraic.lean:228:0: 'Graviterra.ScalarAlgebraic.chain' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/ScalarAlgebraic.lean:229:0: 'Graviterra.ScalarAlgebraic.step' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/ScalarAlgebraic.lean:230:0: 'Graviterra.ScalarAlgebraic.lift' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [1836/1836] Built TetraStereo.Gaussian.UnitsPrefix (2.3s)
+info: TetraStereo/Gaussian/UnitsPrefix.lean:153:0: 'Graviterra.UnitsPrefix.entry_prod' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/UnitsPrefix.lean:154:0: 'Graviterra.UnitsPrefix.entry_unit' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/UnitsPrefix.lean:155:0: 'Graviterra.UnitsPrefix.entry_commute' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/UnitsPrefix.lean:156:0: 'Graviterra.UnitsPrefix.separate' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/UnitsPrefix.lean:157:0: 'Graviterra.UnitsPrefix.supply' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/UnitsPrefix.lean:158:0: 'Graviterra.UnitsPrefix.lift' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (1836 jobs).
+bounded Lean build: [4/8] TetraStereo/Gaussian/UnitsDepth.lean
+ℹ [1322/1679] Replayed TetraStereo.Gaussian.ScalarMatrices
+info: TetraStereo/Gaussian/ScalarMatrices.lean:90:0: 'Graviterra.ScalarMatrices.product' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/ScalarMatrices.lean:91:0: 'Graviterra.ScalarMatrices.extends_base' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/ScalarMatrices.lean:92:0: 'Graviterra.ScalarMatrices.unused' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/ScalarMatrices.lean:93:0: 'Graviterra.ScalarMatrices.inside' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [1835/1837] Replayed TetraStereo.Gaussian.ScalarAlgebraic
+info: TetraStereo/Gaussian/ScalarAlgebraic.lean:228:0: 'Graviterra.ScalarAlgebraic.chain' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/ScalarAlgebraic.lean:229:0: 'Graviterra.ScalarAlgebraic.step' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/ScalarAlgebraic.lean:230:0: 'Graviterra.ScalarAlgebraic.lift' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [1836/1837] Replayed TetraStereo.Gaussian.UnitsPrefix
+info: TetraStereo/Gaussian/UnitsPrefix.lean:153:0: 'Graviterra.UnitsPrefix.entry_prod' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/UnitsPrefix.lean:154:0: 'Graviterra.UnitsPrefix.entry_unit' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/UnitsPrefix.lean:155:0: 'Graviterra.UnitsPrefix.entry_commute' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/UnitsPrefix.lean:156:0: 'Graviterra.UnitsPrefix.separate' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/UnitsPrefix.lean:157:0: 'Graviterra.UnitsPrefix.supply' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/UnitsPrefix.lean:158:0: 'Graviterra.UnitsPrefix.lift' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [1837/1837] Built TetraStereo.Gaussian.UnitsDepth (2.6s)
+info: TetraStereo/Gaussian/UnitsDepth.lean:200:0: 'Graviterra.UnitsDepth.width_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/UnitsDepth.lean:201:0: 'Graviterra.UnitsDepth.fits' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/UnitsDepth.lean:202:0: 'Graviterra.UnitsDepth.maximal' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/UnitsDepth.lean:203:0: 'Graviterra.UnitsDepth.grows' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/UnitsDepth.lean:204:0: 'Graviterra.UnitsDepth.slots_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/UnitsDepth.lean:205:0: 'Graviterra.UnitsDepth.small' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/UnitsDepth.lean:206:0: 'Graviterra.UnitsDepth.deficit' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/UnitsDepth.lean:207:0: 'Graviterra.UnitsDepth.realize' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/UnitsDepth.lean:208:0: 'Graviterra.UnitsDepth.lift' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (1837 jobs).
+bounded Lean build: [5/8] TetraStereo/Gaussian/UnitsRegular.lean
+ℹ [1884/1884] Built TetraStereo.Gaussian.UnitsRegular (3.1s)
+info: TetraStereo/Gaussian/UnitsRegular.lean:108:0: 'Graviterra.UnitsRegular.integral_divisor' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/UnitsRegular.lean:109:0: 'Graviterra.UnitsRegular.irreducible' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/UnitsRegular.lean:110:0: 'Graviterra.UnitsRegular.finite_unit' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (1884 jobs).
+bounded Lean build: [6/8] TetraStereo/Gaussian/UnitsDomain.lean
+ℹ [1884/1931] Replayed TetraStereo.Gaussian.UnitsRegular
+info: TetraStereo/Gaussian/UnitsRegular.lean:108:0: 'Graviterra.UnitsRegular.integral_divisor' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/UnitsRegular.lean:109:0: 'Graviterra.UnitsRegular.irreducible' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/UnitsRegular.lean:110:0: 'Graviterra.UnitsRegular.finite_unit' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [1931/1931] Built TetraStereo.Gaussian.UnitsDomain (4.8s)
+info: TetraStereo/Gaussian/UnitsDomain.lean:142:0: 'Graviterra.UnitsRegular.coord_map' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/UnitsDomain.lean:143:0: 'Graviterra.UnitsRegular.finite_support' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/UnitsDomain.lean:144:0: 'Graviterra.UnitsRegular.finite_type_product' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/UnitsDomain.lean:145:0: 'Graviterra.UnitsRegular.no_zero_divisors' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/UnitsDomain.lean:146:0: 'Graviterra.UnitsRegular.square_domain' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/UnitsDomain.lean:147:0: 'Graviterra.UnitsRegular.closure_closed' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (1931 jobs).
+bounded Lean build: [7/8] TetraStereo/Gaussian/UnitsTensor.lean
+ℹ [1828/1828] Built TetraStereo.Gaussian.UnitsTensor (4.0s)
+info: TetraStereo/Gaussian/UnitsTensor.lean:136:0: 'Graviterra.UnitsTensor.unit_of_algebraic' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/UnitsTensor.lean:137:0: 'Graviterra.UnitsTensor.tensor_algebraic' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/UnitsTensor.lean:138:0: 'Graviterra.UnitsTensor.on_polynomials' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/UnitsTensor.lean:139:0: 'Graviterra.UnitsTensor.tensor_units' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/UnitsTensor.lean:140:0: 'Graviterra.UnitsTensor.tensor_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/UnitsTensor.lean:141:0: 'Graviterra.UnitsTensor.intersection' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (1828 jobs).
+bounded Lean build: [8/8] TetraStereo/Gaussian/UnitsPrescribed.lean
+ℹ [1322/1378] Replayed TetraStereo.Gaussian.ScalarMatrices
+info: TetraStereo/Gaussian/ScalarMatrices.lean:90:0: 'Graviterra.ScalarMatrices.product' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/ScalarMatrices.lean:91:0: 'Graviterra.ScalarMatrices.extends_base' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/ScalarMatrices.lean:92:0: 'Graviterra.ScalarMatrices.unused' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/ScalarMatrices.lean:93:0: 'Graviterra.ScalarMatrices.inside' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [1835/1963] Replayed TetraStereo.Gaussian.ScalarAlgebraic
+info: TetraStereo/Gaussian/ScalarAlgebraic.lean:228:0: 'Graviterra.ScalarAlgebraic.chain' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/ScalarAlgebraic.lean:229:0: 'Graviterra.ScalarAlgebraic.step' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/ScalarAlgebraic.lean:230:0: 'Graviterra.ScalarAlgebraic.lift' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [1836/1963] Replayed TetraStereo.Gaussian.UnitsPrefix
+info: TetraStereo/Gaussian/UnitsPrefix.lean:153:0: 'Graviterra.UnitsPrefix.entry_prod' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/UnitsPrefix.lean:154:0: 'Graviterra.UnitsPrefix.entry_unit' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/UnitsPrefix.lean:155:0: 'Graviterra.UnitsPrefix.entry_commute' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/UnitsPrefix.lean:156:0: 'Graviterra.UnitsPrefix.separate' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/UnitsPrefix.lean:157:0: 'Graviterra.UnitsPrefix.supply' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/UnitsPrefix.lean:158:0: 'Graviterra.UnitsPrefix.lift' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [1837/1963] Replayed TetraStereo.Gaussian.UnitsDepth
+info: TetraStereo/Gaussian/UnitsDepth.lean:200:0: 'Graviterra.UnitsDepth.width_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/UnitsDepth.lean:201:0: 'Graviterra.UnitsDepth.fits' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/UnitsDepth.lean:202:0: 'Graviterra.UnitsDepth.maximal' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/UnitsDepth.lean:203:0: 'Graviterra.UnitsDepth.grows' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/UnitsDepth.lean:204:0: 'Graviterra.UnitsDepth.slots_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/UnitsDepth.lean:205:0: 'Graviterra.UnitsDepth.small' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/UnitsDepth.lean:206:0: 'Graviterra.UnitsDepth.deficit' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/UnitsDepth.lean:207:0: 'Graviterra.UnitsDepth.realize' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/UnitsDepth.lean:208:0: 'Graviterra.UnitsDepth.lift' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [1888/1963] Replayed TetraStereo.Gaussian.UnitsRegular
+info: TetraStereo/Gaussian/UnitsRegular.lean:108:0: 'Graviterra.UnitsRegular.integral_divisor' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/UnitsRegular.lean:109:0: 'Graviterra.UnitsRegular.irreducible' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/UnitsRegular.lean:110:0: 'Graviterra.UnitsRegular.finite_unit' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [1935/1963] Replayed TetraStereo.Gaussian.UnitsDomain
+info: TetraStereo/Gaussian/UnitsDomain.lean:142:0: 'Graviterra.UnitsRegular.coord_map' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/UnitsDomain.lean:143:0: 'Graviterra.UnitsRegular.finite_support' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/UnitsDomain.lean:144:0: 'Graviterra.UnitsRegular.finite_type_product' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/UnitsDomain.lean:145:0: 'Graviterra.UnitsRegular.no_zero_divisors' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/UnitsDomain.lean:146:0: 'Graviterra.UnitsRegular.square_domain' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/UnitsDomain.lean:147:0: 'Graviterra.UnitsRegular.closure_closed' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [1962/1963] Replayed TetraStereo.Gaussian.UnitsTensor
+info: TetraStereo/Gaussian/UnitsTensor.lean:136:0: 'Graviterra.UnitsTensor.unit_of_algebraic' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/UnitsTensor.lean:137:0: 'Graviterra.UnitsTensor.tensor_algebraic' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/UnitsTensor.lean:138:0: 'Graviterra.UnitsTensor.on_polynomials' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/UnitsTensor.lean:139:0: 'Graviterra.UnitsTensor.tensor_units' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/UnitsTensor.lean:140:0: 'Graviterra.UnitsTensor.tensor_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/UnitsTensor.lean:141:0: 'Graviterra.UnitsTensor.intersection' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [1963/1963] Built TetraStereo.Gaussian.UnitsPrescribed (2.2s)
+info: TetraStereo/Gaussian/UnitsPrescribed.lean:50:0: 'Graviterra.UnitsPrescribed.prescribed' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (1963 jobs).
+bounded Lean build: completed [8/8] modules
+replaying TetraStereo.Gaussian.ScalarMatrices
+replaying TetraStereo.Gaussian.ScalarAlgebraic
+replaying TetraStereo.Gaussian.UnitsPrefix
+replaying TetraStereo.Gaussian.UnitsDepth
+replaying TetraStereo.Gaussian.UnitsRegular
+replaying TetraStereo.Gaussian.UnitsDomain
+replaying TetraStereo.Gaussian.UnitsTensor
+replaying TetraStereo.Gaussian.UnitsPrescribed
+MemoryPeak=583569408 SwapPeak=0

@@ -1,0 +1,18 @@
+MemoryMax=4294967296 MemorySwapMax=0
+bounded Lean build: exact topological plan contains 4 modules
+bounded Lean build: dependency selection contains 2 modules
+bounded Lean build: [1/4] cached TetraStereo/Combinatorics/HistoryStar.lean
+bounded Lean build: [2/4] TetraStereo/Combinatorics/HistoryWords.lean
+ℹ [302/303] Replayed TetraStereo.Combinatorics.HistoryStar
+info: TetraStereo/Combinatorics/HistoryStar.lean:111:0: 'Graviterra.HistoryStar.Chart.intrinsic' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/HistoryStar.lean:112:0: 'Graviterra.HistoryStar.Chart.same_space' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/HistoryStar.lean:113:0: 'Graviterra.HistoryStar.history_descent' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [303/303] Built TetraStereo.Combinatorics.HistoryWords (923ms)
+info: TetraStereo/Combinatorics/HistoryWords.lean:116:0: 'Graviterra.HistoryStar.data_aff' depends on axioms: [propext, Quot.sound]
+info: TetraStereo/Combinatorics/HistoryWords.lean:117:0: 'Graviterra.HistoryStar.control_eq' depends on axioms: [propext, Quot.sound]
+info: TetraStereo/Combinatorics/HistoryWords.lean:118:0: 'Graviterra.HistoryStar.Star.correct' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/HistoryWords.lean:119:0: 'Graviterra.HistoryStar.word_space' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (303 jobs).
+bounded Lean build: completed [2/4] modules
+replaying TetraStereo.Combinatorics.HistoryWords
+MemoryPeak=342384640 SwapPeak=0

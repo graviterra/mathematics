@@ -1,0 +1,124 @@
+MemoryMax=5368709120 MemorySwapMax=0
+bounded Lean build: exact topological plan contains 7 modules
+bounded Lean build: dependency selection contains 7 modules
+bounded Lean build: [1/7] TetraStereo/Gaussian/Game.lean
+ℹ [1882/1882] Built TetraStereo.Gaussian.Game (2.7s)
+info: TetraStereo/Gaussian/Game.lean:69:0: 'GaussianNoise.Game.plane_ceiling' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/Game.lean:70:0: 'GaussianNoise.Game.bloch' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/Game.lean:71:0: 'GaussianNoise.Game.born' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/Game.lean:72:0: 'GaussianNoise.Game.product_game' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/Game.lean:73:0: 'GaussianNoise.Game.robustness' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/Game.lean:74:0: 'GaussianNoise.Game.rank_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (1882 jobs).
+bounded Lean build: [2/7] TetraStereo/Gaussian/Born.lean
+ℹ [1881/2101] Replayed TetraStereo.Gaussian.Game
+info: TetraStereo/Gaussian/Game.lean:69:0: 'GaussianNoise.Game.plane_ceiling' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/Game.lean:70:0: 'GaussianNoise.Game.bloch' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/Game.lean:71:0: 'GaussianNoise.Game.born' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/Game.lean:72:0: 'GaussianNoise.Game.product_game' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/Game.lean:73:0: 'GaussianNoise.Game.robustness' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/Game.lean:74:0: 'GaussianNoise.Game.rank_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2389/2389] Built TetraStereo.Gaussian.Born (3.4s)
+info: TetraStereo/Gaussian/Born.lean:82:0: 'GaussianNoise.Born.signal_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/Born.lean:83:0: 'GaussianNoise.Born.ray_norm' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/Born.lean:84:0: 'GaussianNoise.Born.readout' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/Born.lean:85:0: 'GaussianNoise.Born.project' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (2389 jobs).
+bounded Lean build: [3/7] TetraStereo/Gaussian/Loss.lean
+ℹ [1882/1883] Replayed TetraStereo.Gaussian.Game
+info: TetraStereo/Gaussian/Game.lean:69:0: 'GaussianNoise.Game.plane_ceiling' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/Game.lean:70:0: 'GaussianNoise.Game.bloch' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/Game.lean:71:0: 'GaussianNoise.Game.born' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/Game.lean:72:0: 'GaussianNoise.Game.product_game' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/Game.lean:73:0: 'GaussianNoise.Game.robustness' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/Game.lean:74:0: 'GaussianNoise.Game.rank_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [1883/1883] Built TetraStereo.Gaussian.Loss (2.4s)
+info: TetraStereo/Gaussian/Loss.lean:94:0: 'GaussianNoise.Loss.floor_ceiling' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/Loss.lean:95:0: 'GaussianNoise.Loss.ceiling' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/Loss.lean:96:0: 'GaussianNoise.Loss.attained' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/Loss.lean:97:0: 'GaussianNoise.Loss.product_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (1883 jobs).
+bounded Lean build: [4/7] TetraStereo/Gaussian/LossShots.lean
+ℹ [1882/1886] Replayed TetraStereo.Gaussian.Game
+info: TetraStereo/Gaussian/Game.lean:69:0: 'GaussianNoise.Game.plane_ceiling' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/Game.lean:70:0: 'GaussianNoise.Game.bloch' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/Game.lean:71:0: 'GaussianNoise.Game.born' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/Game.lean:72:0: 'GaussianNoise.Game.product_game' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/Game.lean:73:0: 'GaussianNoise.Game.robustness' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/Game.lean:74:0: 'GaussianNoise.Game.rank_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [1883/1886] Replayed TetraStereo.Gaussian.Loss
+info: TetraStereo/Gaussian/Loss.lean:94:0: 'GaussianNoise.Loss.floor_ceiling' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/Loss.lean:95:0: 'GaussianNoise.Loss.ceiling' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/Loss.lean:96:0: 'GaussianNoise.Loss.attained' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/Loss.lean:97:0: 'GaussianNoise.Loss.product_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [1886/1886] Built TetraStereo.Gaussian.LossShots (2.1s)
+info: TetraStereo/Gaussian/LossShots.lean:81:0: 'GaussianNoise.Loss.certificate' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/LossShots.lean:82:0: 'GaussianNoise.Loss.false_rejection' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/LossShots.lean:83:0: 'GaussianNoise.Loss.power' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (1886 jobs).
+bounded Lean build: [5/7] TetraStereo/Gaussian/Witness.lean
+ℹ [2399/2399] Built TetraStereo.Gaussian.Witness (2.0s)
+info: TetraStereo/Gaussian/Witness.lean:101:0: 'GaussianNoise.Witness.two_directions' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/Witness.lean:102:0: 'GaussianNoise.Witness.replication_ae' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/Witness.lean:103:0: 'GaussianNoise.Witness.trine_probe' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/Witness.lean:104:0: 'GaussianNoise.Witness.trine_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (2399 jobs).
+bounded Lean build: [6/7] TetraStereo/Gaussian/TensorWindow.lean
+ℹ [2399/2400] Replayed TetraStereo.Gaussian.Witness
+info: TetraStereo/Gaussian/Witness.lean:101:0: 'GaussianNoise.Witness.two_directions' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/Witness.lean:102:0: 'GaussianNoise.Witness.replication_ae' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/Witness.lean:103:0: 'GaussianNoise.Witness.trine_probe' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/Witness.lean:104:0: 'GaussianNoise.Witness.trine_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2400/2400] Built TetraStereo.Gaussian.TensorWindow (3.9s)
+info: TetraStereo/Gaussian/TensorWindow.lean:129:0: 'GaussianNoise.TensorWindow.escape' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/TensorWindow.lean:130:0: 'GaussianNoise.TensorWindow.escape_rectangles' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/TensorWindow.lean:131:0: 'GaussianNoise.TensorWindow.containment' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/TensorWindow.lean:132:0: 'GaussianNoise.TensorWindow.no_replication' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/TensorWindow.lean:133:0: 'GaussianNoise.TensorWindow.common_side' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (2400 jobs).
+bounded Lean build: [7/7] TetraStereo/Gaussian/LossLab.lean
+ℹ [1881/2223] Replayed TetraStereo.Gaussian.Game
+info: TetraStereo/Gaussian/Game.lean:69:0: 'GaussianNoise.Game.plane_ceiling' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/Game.lean:70:0: 'GaussianNoise.Game.bloch' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/Game.lean:71:0: 'GaussianNoise.Game.born' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/Game.lean:72:0: 'GaussianNoise.Game.product_game' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/Game.lean:73:0: 'GaussianNoise.Game.robustness' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/Game.lean:74:0: 'GaussianNoise.Game.rank_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [1882/2223] Replayed TetraStereo.Gaussian.Loss
+info: TetraStereo/Gaussian/Loss.lean:94:0: 'GaussianNoise.Loss.floor_ceiling' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/Loss.lean:95:0: 'GaussianNoise.Loss.ceiling' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/Loss.lean:96:0: 'GaussianNoise.Loss.attained' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/Loss.lean:97:0: 'GaussianNoise.Loss.product_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [1885/2223] Replayed TetraStereo.Gaussian.LossShots
+info: TetraStereo/Gaussian/LossShots.lean:81:0: 'GaussianNoise.Loss.certificate' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/LossShots.lean:82:0: 'GaussianNoise.Loss.false_rejection' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/LossShots.lean:83:0: 'GaussianNoise.Loss.power' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2391/2534] Replayed TetraStereo.Gaussian.Born
+info: TetraStereo/Gaussian/Born.lean:82:0: 'GaussianNoise.Born.signal_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/Born.lean:83:0: 'GaussianNoise.Born.ray_norm' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/Born.lean:84:0: 'GaussianNoise.Born.readout' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/Born.lean:85:0: 'GaussianNoise.Born.project' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2532/2534] Replayed TetraStereo.Gaussian.Witness
+info: TetraStereo/Gaussian/Witness.lean:101:0: 'GaussianNoise.Witness.two_directions' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/Witness.lean:102:0: 'GaussianNoise.Witness.replication_ae' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/Witness.lean:103:0: 'GaussianNoise.Witness.trine_probe' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/Witness.lean:104:0: 'GaussianNoise.Witness.trine_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2533/2534] Replayed TetraStereo.Gaussian.TensorWindow
+info: TetraStereo/Gaussian/TensorWindow.lean:129:0: 'GaussianNoise.TensorWindow.escape' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/TensorWindow.lean:130:0: 'GaussianNoise.TensorWindow.escape_rectangles' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/TensorWindow.lean:131:0: 'GaussianNoise.TensorWindow.containment' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/TensorWindow.lean:132:0: 'GaussianNoise.TensorWindow.no_replication' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/TensorWindow.lean:133:0: 'GaussianNoise.TensorWindow.common_side' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2534/2534] Built TetraStereo.Gaussian.LossLab (2.9s)
+info: TetraStereo/Gaussian/LossLab.lean:56:0: 'GaussianNoise.Loss.restrict_plane' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/LossLab.lean:57:0: 'GaussianNoise.Loss.replicated_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (2534 jobs).
+bounded Lean build: completed [7/7] modules
+replaying TetraStereo.Gaussian.Game
+replaying TetraStereo.Gaussian.Born
+replaying TetraStereo.Gaussian.Witness
+replaying TetraStereo.Gaussian.TensorWindow
+replaying TetraStereo.Gaussian.Loss
+replaying TetraStereo.Gaussian.LossShots
+replaying TetraStereo.Gaussian.LossLab
+MemoryPeak=578150400 SwapPeak=0

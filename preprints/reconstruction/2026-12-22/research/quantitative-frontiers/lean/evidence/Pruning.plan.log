@@ -1,0 +1,13 @@
+Isolated replay <checkout>/tmp/replication-proof.cHCBFgqr
+c534c4232a874f50623c91ae87e15cff3a01d1f4826eb6162479def1ddb82efa  TetraStereo/Replication/PruneEmpty.lean
+43cf64a50f466e5d6867866fd83eb51b3cb8ed5a5911346810b0c955d9e957c5  TetraStereo/Replication/PruneFlats.lean
+d67b1002e8dacc369476df78a2417c13b30e1e4db76249540b32c941516e342a  TetraStereo/Replication/PruneGeometry.lean
+a63739c3037e101d9ae6195b94e684fbd622560e1d166621fbf01353ec05604a  TetraStereo/Replication/PrunePlane.lean
+e35e3cecd987db98f56247a155572aaff4307fa0c93bff183838cd9287b218b1  TetraStereo/Replication/PruneSigns.lean
+bounded Lean build: exact topological plan contains 5 modules
+bounded Lean build: dependency selection contains 5 modules
+  TetraStereo.Replication.PruneEmpty
+  TetraStereo.Replication.PrunePlane
+  TetraStereo.Replication.PruneFlats
+  TetraStereo.Replication.PruneSigns
+  TetraStereo.Replication.PruneGeometry

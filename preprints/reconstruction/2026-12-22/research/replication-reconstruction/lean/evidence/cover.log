@@ -1,0 +1,70 @@
+Isolated replay <checkout>/tmp/replication-proof.P4tl5QXm
+d305d304bba1a87466068089d2f940c3db1cebbc871fbd0c9de4288d77dffec8  TetraStereo/Replication/Amplify.lean
+bb53526689dce186dc1ad90b45b0daf7a6a30dfc51d662ab7676bbd60ca2b7ad  TetraStereo/Replication/Basis.lean
+41139fb1a37970eb979322cf92a1eb4b2041d59508349539e7604026e8fcafe6  TetraStereo/Replication/Cover.lean
+22447b0cd124761fbb07b8389755f831ac981f4019b6bd8ae20a9795bcfbd60f  TetraStereo/Replication/Fast.lean
+bounded Lean build: exact topological plan contains 4 modules
+bounded Lean build: dependency selection contains 4 modules
+  TetraStereo.Replication.Basis
+  TetraStereo.Replication.Amplify
+  TetraStereo.Replication.Cover
+  TetraStereo.Replication.Fast
+MemoryMax=3221225472 MemorySwapMax=0
+bounded Lean build: exact topological plan contains 4 modules
+bounded Lean build: dependency selection contains 4 modules
+bounded Lean build: [1/4] TetraStereo/Replication/Basis.lean
+ℹ [688/688] Built TetraStereo.Replication.Basis (1.1s)
+info: TetraStereo/Replication/Basis.lean:127:0: 'Replication.extreme_generates' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/Basis.lean:128:0: 'Replication.antiExchange_iff_leastBases' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (688 jobs).
+bounded Lean build: [2/4] TetraStereo/Replication/Amplify.lean
+ℹ [687/733] Replayed TetraStereo.Replication.Basis
+info: TetraStereo/Replication/Basis.lean:127:0: 'Replication.extreme_generates' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/Basis.lean:128:0: 'Replication.antiExchange_iff_leastBases' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [946/946] Built TetraStereo.Replication.Amplify (1.4s)
+info: TetraStereo/Replication/Amplify.lean:99:0: 'Replication.probe_comparison' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/Amplify.lean:100:0: 'Replication.composition_antiExchange' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/Amplify.lean:101:0: 'Replication.composition_leastBases' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (946 jobs).
+bounded Lean build: [3/4] TetraStereo/Replication/Cover.lean
+ℹ [688/708] Replayed TetraStereo.Replication.Basis
+info: TetraStereo/Replication/Basis.lean:127:0: 'Replication.extreme_generates' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/Basis.lean:128:0: 'Replication.antiExchange_iff_leastBases' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [708/708] Built TetraStereo.Replication.Cover (947ms)
+info: TetraStereo/Replication/Cover.lean:167:0: 'Replication.escape_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/Cover.lean:168:0: 'Replication.cover_flatten' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/Cover.lean:169:0: 'Replication.cover_antiExchange' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (708 jobs).
+bounded Lean build: [4/4] TetraStereo/Replication/Fast.lean
+ℹ [687/878] Replayed TetraStereo.Replication.Basis
+info: TetraStereo/Replication/Basis.lean:127:0: 'Replication.extreme_generates' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/Basis.lean:128:0: 'Replication.antiExchange_iff_leastBases' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [707/878] Replayed TetraStereo.Replication.Cover
+info: TetraStereo/Replication/Cover.lean:167:0: 'Replication.escape_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/Cover.lean:168:0: 'Replication.cover_flatten' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/Cover.lean:169:0: 'Replication.cover_antiExchange' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [965/981] Replayed TetraStereo.Replication.Amplify
+info: TetraStereo/Replication/Amplify.lean:99:0: 'Replication.probe_comparison' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/Amplify.lean:100:0: 'Replication.composition_antiExchange' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/Amplify.lean:101:0: 'Replication.composition_leastBases' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [981/981] Built TetraStereo.Replication.Fast (1.3s)
+info: TetraStereo/Replication/Fast.lean:110:0: 'Replication.cover_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/Fast.lean:111:0: 'Replication.bit_realizes' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/Fast.lean:112:0: 'Replication.bit_attains' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/Fast.lean:113:0: 'Replication.cover_saturation' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (981 jobs).
+bounded Lean build: completed [4/4] modules
+replaying TetraStereo.Replication.Basis
+replaying TetraStereo.Replication.Amplify
+replaying TetraStereo.Replication.Cover
+replaying TetraStereo.Replication.Fast
+MemoryPeak=409387008 SwapPeak=0
+replaying TetraStereo.Replication.Basis
+replaying TetraStereo.Replication.Amplify
+replaying TetraStereo.Replication.Cover
+replaying TetraStereo.Replication.Fast
+TetraStereo/Replication/Amplify.lean: OK
+TetraStereo/Replication/Basis.lean: OK
+TetraStereo/Replication/Cover.lean: OK
+TetraStereo/Replication/Fast.lean: OK
+Verified 4 modules from the same source snapshot

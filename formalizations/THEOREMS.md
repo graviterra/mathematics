@@ -14,6 +14,12 @@ Start with the [original family index](#find-a-result) for studies 001–020. Th
 | Constraints | [Feasibility](#when-does-a-single-rational-step-decide-feasibility) · [Collisions](#an-invisible-tilt-can-hide-a-real-difference) · [Rates](#a-test-for-proposed-recovery-exponents) · [Circuits](#two-rings-per-multiplication) |
 | Arithmetic | [Family 020](#family-020) · [Local statements](arithmetic/) |
 
+## Reconstruction under independent composition
+
+[Six manuscripts](../preprints/reconstruction/2026-12-22/) · [Claim dossiers](../preprints/reconstruction/2026-12-22/palomar/) · [Module index](../preprints/reconstruction/2026-12-22/modules.csv) · [Evidence](../preprints/reconstruction/2026-12-22/VERIFICATION.md)
+
+The formal claims include [scalar exchange](../preprints/reconstruction/2026-12-22/palomar/exchange.md), [the prediction law](../preprints/reconstruction/2026-12-22/palomar/prediction.md), [projective recovery](../preprints/reconstruction/2026-12-22/palomar/probe.md), [finite convex geometry](../preprints/reconstruction/2026-12-22/palomar/composition.md), [weighted graph bounds](../preprints/reconstruction/2026-12-22/palomar/delay.md) and [tensor reconstruction](../preprints/reconstruction/2026-12-22/palomar/tensors.md). The proof inventories identify 21 prospective registry targets. The stronger priced bound on forests has a written proof.
+
 ## Maximum volume of maximal hollow lattice polytopes
 
 [Averkov’s Conjecture 8](../preprints/averkov/2026-12-20/) concerns maximality among hollow lattice polytopes under inclusion. Write $d=k+1$ for $k$ a natural number. The formal proof covers every positive dimension.

@@ -1,0 +1,27 @@
+bounded Lean build: exact topological plan contains 25 modules
+bounded Lean build: dependency selection contains 25 modules
+  TetraStereo.Gaussian.TensorDetectionOrder
+  TetraStereo.Gaussian.TensorDetectionSpace
+  TetraStereo.Gaussian.TensorDetectionPower
+  TetraStereo.Gaussian.TensorDetectionSeparate
+  TetraStereo.Gaussian.TensorDetection
+  TetraStereo.Gaussian.TensorDetectionCoordinates
+  TetraStereo.Gaussian.TensorDetectionProducts
+  TetraStereo.Gaussian.TensorDetectionInterpolation
+  TetraStereo.Gaussian.TensorDetectionMeasure
+  TetraStereo.Gaussian.TensorDetectionProjection
+  TetraStereo.Gaussian.TensorDetectionMoment
+  TetraStereo.Gaussian.TensorDetectionOperator
+  TetraStereo.Gaussian.TensorDetectionAtoms
+  TetraStereo.Gaussian.TensorDetectionMixture
+  TetraStereo.Gaussian.TensorDetectionBalance
+  TetraStereo.Gaussian.TensorDetectionImages
+  TetraStereo.Gaussian.TensorDetectionLines
+  TetraStereo.Gaussian.TensorDetectionLineRelation
+  TetraStereo.Gaussian.TensorDetectionLower
+  TetraStereo.Gaussian.TensorDetectionLawSharp
+  TetraStereo.Gaussian.TensorDetectionPositive
+  TetraStereo.Gaussian.TensorDetectionRange
+  TetraStereo.Gaussian.TensorDetectionOptimal
+  TetraStereo.Gaussian.TensorDetectionSharp
+  TetraStereo.Gaussian.TensorDetectionTwoFamilies

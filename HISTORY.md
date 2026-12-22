@@ -1,5 +1,9 @@
 # Edition history
 
+## 22 December 2026 · Reconstruction under independent composition
+
+The [six papers](preprints/reconstruction/2026-12-22/) cover Gaussian scalar exchange, fractional prediction, an added observation, convex geometry, delay and tensor recovery. The [delay supplement](preprints/reconstruction/2026-12-22/DELAY.md) gives the status of the general question. The [proof inventories](preprints/reconstruction/2026-12-22/palomar/) link 21 target declarations to the [Stereolib sources](https://github.com/graviterra/stereolib/commit/416ef296bbcfe1cd9a39bcbd6043dd874c7225f2). [Edition checksums](verification/records/reconstruction.sha256)
+
 ## 22 December 2026 · Split Langevin dynamics and Brownian switching
 
 [Two preprints and a proof supplement](preprints/split-langevin/2026-12-22/) connect recoverability from position records, the cost of deciding when to stop and prediction from Brownian turns. The [reproduction archive](preprints/split-langevin/2026-12-22/reproduction.zip) includes 243 Lean sources, the replay records, six numerical programs and the TeX sources. The [coverage table](preprints/split-langevin/2026-12-22/claims.md) lists the formalization status of all 37 numbered results in the papers.

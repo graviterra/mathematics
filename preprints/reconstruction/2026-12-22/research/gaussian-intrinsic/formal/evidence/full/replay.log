@@ -1,0 +1,69 @@
+MemoryMax=5368709120 MemorySwapMax=0
+bounded Lean build: exact topological plan contains 5 modules
+bounded Lean build: dependency selection contains 5 modules
+bounded Lean build: [1/5] TetraStereo/Gaussian/ScalarDensity.lean
+ℹ [1630/1630] Built TetraStereo.Gaussian.ScalarDensity (2.7s)
+info: TetraStereo/Gaussian/ScalarDensity.lean:226:0: 'Graviterra.ScalarDensity.gap_of_collapse' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/ScalarDensity.lean:227:0: 'Graviterra.ScalarDensity.split' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/ScalarDensity.lean:228:0: 'Graviterra.ScalarDensity.branch' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/ScalarDensity.lean:229:0: 'Graviterra.ScalarDensity.separated_set' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/ScalarDensity.lean:230:0: 'Graviterra.ScalarDensity.density' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (1630 jobs).
+bounded Lean build: [2/5] TetraStereo/Gaussian/ScalarTower.lean
+ℹ [1630/1632] Replayed TetraStereo.Gaussian.ScalarDensity
+info: TetraStereo/Gaussian/ScalarDensity.lean:226:0: 'Graviterra.ScalarDensity.gap_of_collapse' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/ScalarDensity.lean:227:0: 'Graviterra.ScalarDensity.split' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/ScalarDensity.lean:228:0: 'Graviterra.ScalarDensity.branch' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/ScalarDensity.lean:229:0: 'Graviterra.ScalarDensity.separated_set' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/ScalarDensity.lean:230:0: 'Graviterra.ScalarDensity.density' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [1632/1632] Built TetraStereo.Gaussian.ScalarTower (2.0s)
+info: TetraStereo/Gaussian/ScalarTower.lean:122:0: 'Graviterra.ScalarTower.telescope' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/ScalarTower.lean:123:0: 'Graviterra.ScalarTower.kills_levels' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/ScalarTower.lean:124:0: 'Graviterra.ScalarTower.small_image' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/ScalarTower.lean:125:0: 'Graviterra.ScalarTower.density_of_towers' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (1632 jobs).
+bounded Lean build: [3/5] TetraStereo/Gaussian/ScalarBlocks.lean
+ℹ [1630/1633] Replayed TetraStereo.Gaussian.ScalarDensity
+info: TetraStereo/Gaussian/ScalarDensity.lean:226:0: 'Graviterra.ScalarDensity.gap_of_collapse' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/ScalarDensity.lean:227:0: 'Graviterra.ScalarDensity.split' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/ScalarDensity.lean:228:0: 'Graviterra.ScalarDensity.branch' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/ScalarDensity.lean:229:0: 'Graviterra.ScalarDensity.separated_set' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/ScalarDensity.lean:230:0: 'Graviterra.ScalarDensity.density' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [1632/1633] Replayed TetraStereo.Gaussian.ScalarTower
+info: TetraStereo/Gaussian/ScalarTower.lean:122:0: 'Graviterra.ScalarTower.telescope' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/ScalarTower.lean:123:0: 'Graviterra.ScalarTower.kills_levels' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/ScalarTower.lean:124:0: 'Graviterra.ScalarTower.small_image' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/ScalarTower.lean:125:0: 'Graviterra.ScalarTower.density_of_towers' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [1633/1633] Built TetraStereo.Gaussian.ScalarBlocks (2.2s)
+info: TetraStereo/Gaussian/ScalarBlocks.lean:193:0: 'Graviterra.ScalarBlocks.block_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/ScalarBlocks.lean:194:0: 'Graviterra.ScalarBlocks.plenty' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/ScalarBlocks.lean:195:0: 'Graviterra.ScalarBlocks.layers' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/ScalarBlocks.lean:196:0: 'Graviterra.ScalarBlocks.independent' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/ScalarBlocks.lean:197:0: 'Graviterra.ScalarBlocks.continuous_difference' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/ScalarBlocks.lean:198:0: 'Graviterra.ScalarBlocks.density_of_sections' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (1633 jobs).
+bounded Lean build: [4/5] TetraStereo/Gaussian/ScalarOrbit.lean
+ℹ [1157/1157] Built TetraStereo.Gaussian.ScalarOrbit (1.0s)
+info: TetraStereo/Gaussian/ScalarOrbit.lean:204:0: 'Graviterra.ScalarOrbit.initial_disjoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/ScalarOrbit.lean:205:0: 'Graviterra.ScalarOrbit.packing' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/ScalarOrbit.lean:206:0: 'Graviterra.ScalarOrbit.no_agreement' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/ScalarOrbit.lean:207:0: 'Graviterra.ScalarOrbit.orbit_same' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/ScalarOrbit.lean:208:0: 'Graviterra.ScalarOrbit.field_separated' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/ScalarOrbit.lean:209:0: 'Graviterra.ScalarOrbit.orbit_rank_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (1157 jobs).
+bounded Lean build: [5/5] TetraStereo/Gaussian/ScalarPencil.lean
+ℹ [1048/1048] Built TetraStereo.Gaussian.ScalarPencil (2.2s)
+info: TetraStereo/Gaussian/ScalarPencil.lean:266:0: 'Graviterra.ScalarPencil.charge' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/ScalarPencil.lean:267:0: 'Graviterra.ScalarPencil.mixed' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/ScalarPencil.lean:268:0: 'Graviterra.ScalarPencil.sharp' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/ScalarPencil.lean:269:0: 'Graviterra.ScalarPencil.minimum_orbit' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/ScalarPencil.lean:270:0: 'Graviterra.ScalarPencil.orbit_variation' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/ScalarPencil.lean:271:0: 'Graviterra.ScalarPencil.mean_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (1048 jobs).
+bounded Lean build: completed [5/5] modules
+replaying TetraStereo.Gaussian.ScalarOrbit
+replaying TetraStereo.Gaussian.ScalarPencil
+replaying TetraStereo.Gaussian.ScalarDensity
+replaying TetraStereo.Gaussian.ScalarTower
+replaying TetraStereo.Gaussian.ScalarBlocks
+MemoryPeak=480038912 SwapPeak=0

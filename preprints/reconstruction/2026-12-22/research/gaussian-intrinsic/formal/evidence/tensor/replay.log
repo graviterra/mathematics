@@ -1,0 +1,746 @@
+MemoryMax=5368709120 MemorySwapMax=0
+bounded Lean build: exact topological plan contains 25 modules
+bounded Lean build: dependency selection contains 25 modules
+bounded Lean build: [1/25] TetraStereo/Gaussian/TensorDetectionOrder.lean
+ℹ [627/627] Built TetraStereo.Gaussian.TensorDetectionOrder (1.0s)
+info: TetraStereo/Gaussian/TensorDetectionOrder.lean:64:0: 'Graviterra.TensorDetection.peaks_down' depends on axioms: [propext, Quot.sound]
+info: TetraStereo/Gaussian/TensorDetectionOrder.lean:65:0: 'Graviterra.TensorDetection.based' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/TensorDetectionOrder.lean:66:0: 'Graviterra.TensorDetection.Based.peaks_iff' depends on axioms: [propext, Quot.sound]
+Build completed successfully (627 jobs).
+bounded Lean build: [2/25] TetraStereo/Gaussian/TensorDetectionSpace.lean
+ℹ [1179/1179] Built TetraStereo.Gaussian.TensorDetectionSpace (2.0s)
+info: TetraStereo/Gaussian/TensorDetectionSpace.lean:100:0: 'Graviterra.TensorDetection.word' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/TensorDetectionSpace.lean:101:0: 'Graviterra.TensorDetection.lift_word' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/TensorDetectionSpace.lean:102:0: 'Graviterra.TensorDetection.word_span' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/TensorDetectionSpace.lean:103:0: 'Graviterra.TensorDetection.universal' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (1179 jobs).
+bounded Lean build: [3/25] TetraStereo/Gaussian/TensorDetectionPower.lean
+ℹ [1179/1227] Replayed TetraStereo.Gaussian.TensorDetectionSpace
+info: TetraStereo/Gaussian/TensorDetectionSpace.lean:100:0: 'Graviterra.TensorDetection.word' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/TensorDetectionSpace.lean:101:0: 'Graviterra.TensorDetection.lift_word' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/TensorDetectionSpace.lean:102:0: 'Graviterra.TensorDetection.word_span' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/TensorDetectionSpace.lean:103:0: 'Graviterra.TensorDetection.universal' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [1227/1227] Built TetraStereo.Gaussian.TensorDetectionPower (2.2s)
+info: TetraStereo/Gaussian/TensorDetectionPower.lean:98:0: 'Graviterra.TensorDetection.power_embedding' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/TensorDetectionPower.lean:99:0: 'Graviterra.TensorDetection.power_top' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/TensorDetectionPower.lean:100:0: 'Graviterra.TensorDetection.record_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/TensorDetectionPower.lean:101:0: 'Graviterra.TensorDetection.empty_eq_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (1227 jobs).
+bounded Lean build: [4/25] TetraStereo/Gaussian/TensorDetectionSeparate.lean
+ℹ [1179/1267] Replayed TetraStereo.Gaussian.TensorDetectionSpace
+info: TetraStereo/Gaussian/TensorDetectionSpace.lean:100:0: 'Graviterra.TensorDetection.word' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/TensorDetectionSpace.lean:101:0: 'Graviterra.TensorDetection.lift_word' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/TensorDetectionSpace.lean:102:0: 'Graviterra.TensorDetection.word_span' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/TensorDetectionSpace.lean:103:0: 'Graviterra.TensorDetection.universal' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [1227/1267] Replayed TetraStereo.Gaussian.TensorDetectionPower
+info: TetraStereo/Gaussian/TensorDetectionPower.lean:98:0: 'Graviterra.TensorDetection.power_embedding' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/TensorDetectionPower.lean:99:0: 'Graviterra.TensorDetection.power_top' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/TensorDetectionPower.lean:100:0: 'Graviterra.TensorDetection.record_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/TensorDetectionPower.lean:101:0: 'Graviterra.TensorDetection.empty_eq_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [1267/1267] Built TetraStereo.Gaussian.TensorDetectionSeparate (1.9s)
+info: TetraStereo/Gaussian/TensorDetectionSeparate.lean:96:0: 'Graviterra.TensorDetection.witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/TensorDetectionSeparate.lean:97:0: 'Graviterra.TensorDetection.reconstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/TensorDetectionSeparate.lean:98:0: 'Graviterra.TensorDetection.detect' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/TensorDetectionSeparate.lean:99:0: 'Graviterra.TensorDetection.at_degree' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (1267 jobs).
+bounded Lean build: [5/25] TetraStereo/Gaussian/TensorDetection.lean
+ℹ [1179/1269] Replayed TetraStereo.Gaussian.TensorDetectionSpace
+info: TetraStereo/Gaussian/TensorDetectionSpace.lean:100:0: 'Graviterra.TensorDetection.word' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/TensorDetectionSpace.lean:101:0: 'Graviterra.TensorDetection.lift_word' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/TensorDetectionSpace.lean:102:0: 'Graviterra.TensorDetection.word_span' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/TensorDetectionSpace.lean:103:0: 'Graviterra.TensorDetection.universal' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [1227/1269] Replayed TetraStereo.Gaussian.TensorDetectionPower
+info: TetraStereo/Gaussian/TensorDetectionPower.lean:98:0: 'Graviterra.TensorDetection.power_embedding' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/TensorDetectionPower.lean:99:0: 'Graviterra.TensorDetection.power_top' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/TensorDetectionPower.lean:100:0: 'Graviterra.TensorDetection.record_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/TensorDetectionPower.lean:101:0: 'Graviterra.TensorDetection.empty_eq_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [1267/1269] Replayed TetraStereo.Gaussian.TensorDetectionSeparate
+info: TetraStereo/Gaussian/TensorDetectionSeparate.lean:96:0: 'Graviterra.TensorDetection.witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/TensorDetectionSeparate.lean:97:0: 'Graviterra.TensorDetection.reconstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/TensorDetectionSeparate.lean:98:0: 'Graviterra.TensorDetection.detect' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/TensorDetectionSeparate.lean:99:0: 'Graviterra.TensorDetection.at_degree' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [1268/1269] Replayed TetraStereo.Gaussian.TensorDetectionOrder
+info: TetraStereo/Gaussian/TensorDetectionOrder.lean:64:0: 'Graviterra.TensorDetection.peaks_down' depends on axioms: [propext, Quot.sound]
+info: TetraStereo/Gaussian/TensorDetectionOrder.lean:65:0: 'Graviterra.TensorDetection.based' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/TensorDetectionOrder.lean:66:0: 'Graviterra.TensorDetection.Based.peaks_iff' depends on axioms: [propext, Quot.sound]
+ℹ [1269/1269] Built TetraStereo.Gaussian.TensorDetection (2.4s)
+info: TetraStereo/Gaussian/TensorDetection.lean:98:0: 'Graviterra.TensorDetection.adjunction' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/TensorDetection.lean:99:0: 'Graviterra.TensorDetection.recover' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/TensorDetection.lean:100:0: 'Graviterra.TensorDetection.enough' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/TensorDetection.lean:101:0: 'Graviterra.TensorDetection.decode_grades' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/TensorDetection.lean:102:0: 'Graviterra.TensorDetection.degree_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/TensorDetection.lean:103:0: 'Graviterra.TensorDetection.finite_recovery' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/TensorDetection.lean:104:0: 'Graviterra.TensorDetection.finite_classification' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/TensorDetection.lean:105:0: 'Graviterra.TensorDetection.closure_record' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (1269 jobs).
+bounded Lean build: [6/25] TetraStereo/Gaussian/TensorDetectionCoordinates.lean
+ℹ [1178/1284] Replayed TetraStereo.Gaussian.TensorDetectionSpace
+info: TetraStereo/Gaussian/TensorDetectionSpace.lean:100:0: 'Graviterra.TensorDetection.word' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/TensorDetectionSpace.lean:101:0: 'Graviterra.TensorDetection.lift_word' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/TensorDetectionSpace.lean:102:0: 'Graviterra.TensorDetection.word_span' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/TensorDetectionSpace.lean:103:0: 'Graviterra.TensorDetection.universal' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [1226/1284] Replayed TetraStereo.Gaussian.TensorDetectionPower
+info: TetraStereo/Gaussian/TensorDetectionPower.lean:98:0: 'Graviterra.TensorDetection.power_embedding' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/TensorDetectionPower.lean:99:0: 'Graviterra.TensorDetection.power_top' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/TensorDetectionPower.lean:100:0: 'Graviterra.TensorDetection.record_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/TensorDetectionPower.lean:101:0: 'Graviterra.TensorDetection.empty_eq_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [1266/1284] Replayed TetraStereo.Gaussian.TensorDetectionSeparate
+info: TetraStereo/Gaussian/TensorDetectionSeparate.lean:96:0: 'Graviterra.TensorDetection.witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/TensorDetectionSeparate.lean:97:0: 'Graviterra.TensorDetection.reconstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/TensorDetectionSeparate.lean:98:0: 'Graviterra.TensorDetection.detect' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/TensorDetectionSeparate.lean:99:0: 'Graviterra.TensorDetection.at_degree' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [1290/1290] Built TetraStereo.Gaussian.TensorDetectionCoordinates (2.1s)
+info: TetraStereo/Gaussian/TensorDetectionCoordinates.lean:100:0: 'Graviterra.TensorDetection.expansion' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/TensorDetectionCoordinates.lean:101:0: 'Graviterra.TensorDetection.coeff_ext' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/TensorDetectionCoordinates.lean:102:0: 'Graviterra.TensorDetection.entries_operator' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/TensorDetectionCoordinates.lean:103:0: 'Graviterra.TensorDetection.operator_entries' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (1290 jobs).
+bounded Lean build: [7/25] TetraStereo/Gaussian/TensorDetectionProducts.lean
+ℹ [1117/1117] Built TetraStereo.Gaussian.TensorDetectionProducts (1.4s)
+info: TetraStereo/Gaussian/TensorDetectionProducts.lean:110:0: 'Graviterra.TensorDetection.Law.Products.lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/TensorDetectionProducts.lean:111:0: 'Graviterra.TensorDetection.Law.Products.down' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/TensorDetectionProducts.lean:112:0: 'Graviterra.TensorDetection.Law.Products.tests' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (1117 jobs).
+bounded Lean build: [8/25] TetraStereo/Gaussian/TensorDetectionInterpolation.lean
+ℹ [1117/1143] Replayed TetraStereo.Gaussian.TensorDetectionProducts
+info: TetraStereo/Gaussian/TensorDetectionProducts.lean:110:0: 'Graviterra.TensorDetection.Law.Products.lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/TensorDetectionProducts.lean:111:0: 'Graviterra.TensorDetection.Law.Products.down' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/TensorDetectionProducts.lean:112:0: 'Graviterra.TensorDetection.Law.Products.tests' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [1143/1143] Built TetraStereo.Gaussian.TensorDetectionInterpolation (1.3s)
+info: TetraStereo/Gaussian/TensorDetectionInterpolation.lean:54:0: 'Graviterra.TensorDetection.Law.Exposes.support' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/TensorDetectionInterpolation.lean:55:0: 'Graviterra.TensorDetection.Law.Exposes.interpolate' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (1143 jobs).
+bounded Lean build: [9/25] TetraStereo/Gaussian/TensorDetectionMeasure.lean
+ℹ [1116/1193] Replayed TetraStereo.Gaussian.TensorDetectionProducts
+info: TetraStereo/Gaussian/TensorDetectionProducts.lean:110:0: 'Graviterra.TensorDetection.Law.Products.lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/TensorDetectionProducts.lean:111:0: 'Graviterra.TensorDetection.Law.Products.down' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/TensorDetectionProducts.lean:112:0: 'Graviterra.TensorDetection.Law.Products.tests' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [1142/1193] Replayed TetraStereo.Gaussian.TensorDetectionInterpolation
+info: TetraStereo/Gaussian/TensorDetectionInterpolation.lean:54:0: 'Graviterra.TensorDetection.Law.Exposes.support' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/TensorDetectionInterpolation.lean:55:0: 'Graviterra.TensorDetection.Law.Exposes.interpolate' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2415/2415] Built TetraStereo.Gaussian.TensorDetectionMeasure (3.0s)
+info: TetraStereo/Gaussian/TensorDetectionMeasure.lean:67:0: 'Graviterra.TensorDetection.Law.force_support' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/TensorDetectionMeasure.lean:68:0: 'Graviterra.TensorDetection.Law.unique_of_tests' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/TensorDetectionMeasure.lean:69:0: 'Graviterra.TensorDetection.Law.unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (2415 jobs).
+bounded Lean build: [10/25] TetraStereo/Gaussian/TensorDetectionProjection.lean
+ℹ [1117/1181] Replayed TetraStereo.Gaussian.TensorDetectionProducts
+info: TetraStereo/Gaussian/TensorDetectionProducts.lean:110:0: 'Graviterra.TensorDetection.Law.Products.lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/TensorDetectionProducts.lean:111:0: 'Graviterra.TensorDetection.Law.Products.down' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/TensorDetectionProducts.lean:112:0: 'Graviterra.TensorDetection.Law.Products.tests' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [1143/1181] Replayed TetraStereo.Gaussian.TensorDetectionInterpolation
+info: TetraStereo/Gaussian/TensorDetectionInterpolation.lean:54:0: 'Graviterra.TensorDetection.Law.Exposes.support' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/TensorDetectionInterpolation.lean:55:0: 'Graviterra.TensorDetection.Law.Exposes.interpolate' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [1181/1181] Built TetraStereo.Gaussian.TensorDetectionProjection (1.6s)
+info: TetraStereo/Gaussian/TensorDetectionProjection.lean:105:0: 'Graviterra.TensorDetection.Law.Projection.expansion' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/TensorDetectionProjection.lean:106:0: 'Graviterra.TensorDetection.Law.Projection.bounded' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/TensorDetectionProjection.lean:107:0: 'Graviterra.TensorDetection.Law.Projection.exposes' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/TensorDetectionProjection.lean:108:0: 'Graviterra.TensorDetection.Law.Projection.exposed_affine' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (1181 jobs).
+bounded Lean build: [11/25] TetraStereo/Gaussian/TensorDetectionMoment.lean
+ℹ [1116/1262] Replayed TetraStereo.Gaussian.TensorDetectionProducts
+info: TetraStereo/Gaussian/TensorDetectionProducts.lean:110:0: 'Graviterra.TensorDetection.Law.Products.lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/TensorDetectionProducts.lean:111:0: 'Graviterra.TensorDetection.Law.Products.down' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/TensorDetectionProducts.lean:112:0: 'Graviterra.TensorDetection.Law.Products.tests' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [1142/1262] Replayed TetraStereo.Gaussian.TensorDetectionInterpolation
+info: TetraStereo/Gaussian/TensorDetectionInterpolation.lean:54:0: 'Graviterra.TensorDetection.Law.Exposes.support' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/TensorDetectionInterpolation.lean:55:0: 'Graviterra.TensorDetection.Law.Exposes.interpolate' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2415/2417] Replayed TetraStereo.Gaussian.TensorDetectionMeasure
+info: TetraStereo/Gaussian/TensorDetectionMeasure.lean:67:0: 'Graviterra.TensorDetection.Law.force_support' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/TensorDetectionMeasure.lean:68:0: 'Graviterra.TensorDetection.Law.unique_of_tests' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/TensorDetectionMeasure.lean:69:0: 'Graviterra.TensorDetection.Law.unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2416/2417] Replayed TetraStereo.Gaussian.TensorDetectionProjection
+info: TetraStereo/Gaussian/TensorDetectionProjection.lean:105:0: 'Graviterra.TensorDetection.Law.Projection.expansion' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/TensorDetectionProjection.lean:106:0: 'Graviterra.TensorDetection.Law.Projection.bounded' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/TensorDetectionProjection.lean:107:0: 'Graviterra.TensorDetection.Law.Projection.exposes' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/TensorDetectionProjection.lean:108:0: 'Graviterra.TensorDetection.Law.Projection.exposed_affine' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2417/2417] Built TetraStereo.Gaussian.TensorDetectionMoment (2.8s)
+info: TetraStereo/Gaussian/TensorDetectionMoment.lean:66:0: 'Graviterra.TensorDetection.Law.integrable_products' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/TensorDetectionMoment.lean:67:0: 'Graviterra.TensorDetection.Law.Projection.read_entries' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/TensorDetectionMoment.lean:68:0: 'Graviterra.TensorDetection.Law.Projection.recover' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (2417 jobs).
+bounded Lean build: [12/25] TetraStereo/Gaussian/TensorDetectionOperator.lean
+ℹ [1116/1264] Replayed TetraStereo.Gaussian.TensorDetectionProducts
+info: TetraStereo/Gaussian/TensorDetectionProducts.lean:110:0: 'Graviterra.TensorDetection.Law.Products.lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/TensorDetectionProducts.lean:111:0: 'Graviterra.TensorDetection.Law.Products.down' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/TensorDetectionProducts.lean:112:0: 'Graviterra.TensorDetection.Law.Products.tests' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [1142/1264] Replayed TetraStereo.Gaussian.TensorDetectionInterpolation
+info: TetraStereo/Gaussian/TensorDetectionInterpolation.lean:54:0: 'Graviterra.TensorDetection.Law.Exposes.support' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/TensorDetectionInterpolation.lean:55:0: 'Graviterra.TensorDetection.Law.Exposes.interpolate' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2415/2422] Replayed TetraStereo.Gaussian.TensorDetectionMeasure
+info: TetraStereo/Gaussian/TensorDetectionMeasure.lean:67:0: 'Graviterra.TensorDetection.Law.force_support' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/TensorDetectionMeasure.lean:68:0: 'Graviterra.TensorDetection.Law.unique_of_tests' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/TensorDetectionMeasure.lean:69:0: 'Graviterra.TensorDetection.Law.unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2416/2422] Replayed TetraStereo.Gaussian.TensorDetectionProjection
+info: TetraStereo/Gaussian/TensorDetectionProjection.lean:105:0: 'Graviterra.TensorDetection.Law.Projection.expansion' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/TensorDetectionProjection.lean:106:0: 'Graviterra.TensorDetection.Law.Projection.bounded' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/TensorDetectionProjection.lean:107:0: 'Graviterra.TensorDetection.Law.Projection.exposes' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/TensorDetectionProjection.lean:108:0: 'Graviterra.TensorDetection.Law.Projection.exposed_affine' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2417/2422] Replayed TetraStereo.Gaussian.TensorDetectionMoment
+info: TetraStereo/Gaussian/TensorDetectionMoment.lean:66:0: 'Graviterra.TensorDetection.Law.integrable_products' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/TensorDetectionMoment.lean:67:0: 'Graviterra.TensorDetection.Law.Projection.read_entries' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/TensorDetectionMoment.lean:68:0: 'Graviterra.TensorDetection.Law.Projection.recover' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2418/2422] Replayed TetraStereo.Gaussian.TensorDetectionSpace
+info: TetraStereo/Gaussian/TensorDetectionSpace.lean:100:0: 'Graviterra.TensorDetection.word' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/TensorDetectionSpace.lean:101:0: 'Graviterra.TensorDetection.lift_word' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/TensorDetectionSpace.lean:102:0: 'Graviterra.TensorDetection.word_span' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/TensorDetectionSpace.lean:103:0: 'Graviterra.TensorDetection.universal' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2419/2422] Replayed TetraStereo.Gaussian.TensorDetectionPower
+info: TetraStereo/Gaussian/TensorDetectionPower.lean:98:0: 'Graviterra.TensorDetection.power_embedding' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/TensorDetectionPower.lean:99:0: 'Graviterra.TensorDetection.power_top' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/TensorDetectionPower.lean:100:0: 'Graviterra.TensorDetection.record_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/TensorDetectionPower.lean:101:0: 'Graviterra.TensorDetection.empty_eq_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2420/2422] Replayed TetraStereo.Gaussian.TensorDetectionSeparate
+info: TetraStereo/Gaussian/TensorDetectionSeparate.lean:96:0: 'Graviterra.TensorDetection.witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/TensorDetectionSeparate.lean:97:0: 'Graviterra.TensorDetection.reconstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/TensorDetectionSeparate.lean:98:0: 'Graviterra.TensorDetection.detect' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/TensorDetectionSeparate.lean:99:0: 'Graviterra.TensorDetection.at_degree' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2421/2422] Replayed TetraStereo.Gaussian.TensorDetectionCoordinates
+info: TetraStereo/Gaussian/TensorDetectionCoordinates.lean:100:0: 'Graviterra.TensorDetection.expansion' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/TensorDetectionCoordinates.lean:101:0: 'Graviterra.TensorDetection.coeff_ext' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/TensorDetectionCoordinates.lean:102:0: 'Graviterra.TensorDetection.entries_operator' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/TensorDetectionCoordinates.lean:103:0: 'Graviterra.TensorDetection.operator_entries' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2422/2422] Built TetraStereo.Gaussian.TensorDetectionOperator (3.6s)
+info: TetraStereo/Gaussian/TensorDetectionOperator.lean:95:0: 'Graviterra.TensorDetection.Law.Projection.action_idempotent' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/TensorDetectionOperator.lean:96:0: 'Graviterra.TensorDetection.Law.Projection.action_entries' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/TensorDetectionOperator.lean:97:0: 'Graviterra.TensorDetection.Law.Projection.expected_entries' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/TensorDetectionOperator.lean:98:0: 'Graviterra.TensorDetection.Law.Projection.expected_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/TensorDetectionOperator.lean:99:0: 'Graviterra.TensorDetection.Law.Projection.operator_recovery' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (2422 jobs).
+bounded Lean build: [13/25] TetraStereo/Gaussian/TensorDetectionAtoms.lean
+ℹ [1116/1247] Replayed TetraStereo.Gaussian.TensorDetectionProducts
+info: TetraStereo/Gaussian/TensorDetectionProducts.lean:110:0: 'Graviterra.TensorDetection.Law.Products.lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/TensorDetectionProducts.lean:111:0: 'Graviterra.TensorDetection.Law.Products.down' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/TensorDetectionProducts.lean:112:0: 'Graviterra.TensorDetection.Law.Products.tests' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [1142/1247] Replayed TetraStereo.Gaussian.TensorDetectionInterpolation
+info: TetraStereo/Gaussian/TensorDetectionInterpolation.lean:54:0: 'Graviterra.TensorDetection.Law.Exposes.support' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/TensorDetectionInterpolation.lean:55:0: 'Graviterra.TensorDetection.Law.Exposes.interpolate' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2415/2423] Replayed TetraStereo.Gaussian.TensorDetectionMeasure
+info: TetraStereo/Gaussian/TensorDetectionMeasure.lean:67:0: 'Graviterra.TensorDetection.Law.force_support' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/TensorDetectionMeasure.lean:68:0: 'Graviterra.TensorDetection.Law.unique_of_tests' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/TensorDetectionMeasure.lean:69:0: 'Graviterra.TensorDetection.Law.unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2416/2423] Replayed TetraStereo.Gaussian.TensorDetectionProjection
+info: TetraStereo/Gaussian/TensorDetectionProjection.lean:105:0: 'Graviterra.TensorDetection.Law.Projection.expansion' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/TensorDetectionProjection.lean:106:0: 'Graviterra.TensorDetection.Law.Projection.bounded' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/TensorDetectionProjection.lean:107:0: 'Graviterra.TensorDetection.Law.Projection.exposes' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/TensorDetectionProjection.lean:108:0: 'Graviterra.TensorDetection.Law.Projection.exposed_affine' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2417/2423] Replayed TetraStereo.Gaussian.TensorDetectionMoment
+info: TetraStereo/Gaussian/TensorDetectionMoment.lean:66:0: 'Graviterra.TensorDetection.Law.integrable_products' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/TensorDetectionMoment.lean:67:0: 'Graviterra.TensorDetection.Law.Projection.read_entries' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/TensorDetectionMoment.lean:68:0: 'Graviterra.TensorDetection.Law.Projection.recover' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2418/2423] Replayed TetraStereo.Gaussian.TensorDetectionSpace
+info: TetraStereo/Gaussian/TensorDetectionSpace.lean:100:0: 'Graviterra.TensorDetection.word' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/TensorDetectionSpace.lean:101:0: 'Graviterra.TensorDetection.lift_word' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/TensorDetectionSpace.lean:102:0: 'Graviterra.TensorDetection.word_span' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/TensorDetectionSpace.lean:103:0: 'Graviterra.TensorDetection.universal' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2419/2423] Replayed TetraStereo.Gaussian.TensorDetectionPower
+info: TetraStereo/Gaussian/TensorDetectionPower.lean:98:0: 'Graviterra.TensorDetection.power_embedding' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/TensorDetectionPower.lean:99:0: 'Graviterra.TensorDetection.power_top' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/TensorDetectionPower.lean:100:0: 'Graviterra.TensorDetection.record_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/TensorDetectionPower.lean:101:0: 'Graviterra.TensorDetection.empty_eq_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2420/2423] Replayed TetraStereo.Gaussian.TensorDetectionSeparate
+info: TetraStereo/Gaussian/TensorDetectionSeparate.lean:96:0: 'Graviterra.TensorDetection.witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/TensorDetectionSeparate.lean:97:0: 'Graviterra.TensorDetection.reconstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/TensorDetectionSeparate.lean:98:0: 'Graviterra.TensorDetection.detect' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/TensorDetectionSeparate.lean:99:0: 'Graviterra.TensorDetection.at_degree' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2421/2423] Replayed TetraStereo.Gaussian.TensorDetectionCoordinates
+info: TetraStereo/Gaussian/TensorDetectionCoordinates.lean:100:0: 'Graviterra.TensorDetection.expansion' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/TensorDetectionCoordinates.lean:101:0: 'Graviterra.TensorDetection.coeff_ext' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/TensorDetectionCoordinates.lean:102:0: 'Graviterra.TensorDetection.entries_operator' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/TensorDetectionCoordinates.lean:103:0: 'Graviterra.TensorDetection.operator_entries' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2422/2423] Replayed TetraStereo.Gaussian.TensorDetectionOperator
+info: TetraStereo/Gaussian/TensorDetectionOperator.lean:95:0: 'Graviterra.TensorDetection.Law.Projection.action_idempotent' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/TensorDetectionOperator.lean:96:0: 'Graviterra.TensorDetection.Law.Projection.action_entries' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/TensorDetectionOperator.lean:97:0: 'Graviterra.TensorDetection.Law.Projection.expected_entries' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/TensorDetectionOperator.lean:98:0: 'Graviterra.TensorDetection.Law.Projection.expected_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/TensorDetectionOperator.lean:99:0: 'Graviterra.TensorDetection.Law.Projection.operator_recovery' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2423/2423] Built TetraStereo.Gaussian.TensorDetectionAtoms (2.7s)
+info: TetraStereo/Gaussian/TensorDetectionAtoms.lean:54:0: 'Graviterra.TensorDetection.Law.integral_atoms' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/TensorDetectionAtoms.lean:55:0: 'Graviterra.TensorDetection.Law.Projection.expected_atomic' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (2423 jobs).
+bounded Lean build: [14/25] TetraStereo/Gaussian/TensorDetectionMixture.lean
+ℹ [1116/1337] Replayed TetraStereo.Gaussian.TensorDetectionProducts
+info: TetraStereo/Gaussian/TensorDetectionProducts.lean:110:0: 'Graviterra.TensorDetection.Law.Products.lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/TensorDetectionProducts.lean:111:0: 'Graviterra.TensorDetection.Law.Products.down' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/TensorDetectionProducts.lean:112:0: 'Graviterra.TensorDetection.Law.Products.tests' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [1142/1337] Replayed TetraStereo.Gaussian.TensorDetectionInterpolation
+info: TetraStereo/Gaussian/TensorDetectionInterpolation.lean:54:0: 'Graviterra.TensorDetection.Law.Exposes.support' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/TensorDetectionInterpolation.lean:55:0: 'Graviterra.TensorDetection.Law.Exposes.interpolate' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2415/2416] Replayed TetraStereo.Gaussian.TensorDetectionMeasure
+info: TetraStereo/Gaussian/TensorDetectionMeasure.lean:67:0: 'Graviterra.TensorDetection.Law.force_support' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/TensorDetectionMeasure.lean:68:0: 'Graviterra.TensorDetection.Law.unique_of_tests' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/TensorDetectionMeasure.lean:69:0: 'Graviterra.TensorDetection.Law.unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2416/2416] Built TetraStereo.Gaussian.TensorDetectionMixture (2.5s)
+info: TetraStereo/Gaussian/TensorDetectionMixture.lean:50:0: 'Graviterra.TensorDetection.Law.mix_prob' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/TensorDetectionMixture.lean:51:0: 'Graviterra.TensorDetection.Law.mix_support' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/TensorDetectionMixture.lean:52:0: 'Graviterra.TensorDetection.Law.mix_int' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (2416 jobs).
+bounded Lean build: [15/25] TetraStereo/Gaussian/TensorDetectionBalance.lean
+ℹ [1116/1335] Replayed TetraStereo.Gaussian.TensorDetectionProducts
+info: TetraStereo/Gaussian/TensorDetectionProducts.lean:110:0: 'Graviterra.TensorDetection.Law.Products.lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/TensorDetectionProducts.lean:111:0: 'Graviterra.TensorDetection.Law.Products.down' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/TensorDetectionProducts.lean:112:0: 'Graviterra.TensorDetection.Law.Products.tests' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [1142/1335] Replayed TetraStereo.Gaussian.TensorDetectionInterpolation
+info: TetraStereo/Gaussian/TensorDetectionInterpolation.lean:54:0: 'Graviterra.TensorDetection.Law.Exposes.support' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/TensorDetectionInterpolation.lean:55:0: 'Graviterra.TensorDetection.Law.Exposes.interpolate' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2415/2417] Replayed TetraStereo.Gaussian.TensorDetectionMeasure
+info: TetraStereo/Gaussian/TensorDetectionMeasure.lean:67:0: 'Graviterra.TensorDetection.Law.force_support' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/TensorDetectionMeasure.lean:68:0: 'Graviterra.TensorDetection.Law.unique_of_tests' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/TensorDetectionMeasure.lean:69:0: 'Graviterra.TensorDetection.Law.unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2416/2417] Replayed TetraStereo.Gaussian.TensorDetectionMixture
+info: TetraStereo/Gaussian/TensorDetectionMixture.lean:50:0: 'Graviterra.TensorDetection.Law.mix_prob' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/TensorDetectionMixture.lean:51:0: 'Graviterra.TensorDetection.Law.mix_support' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/TensorDetectionMixture.lean:52:0: 'Graviterra.TensorDetection.Law.mix_int' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2417/2417] Built TetraStereo.Gaussian.TensorDetectionBalance (2.1s)
+info: TetraStereo/Gaussian/TensorDetectionBalance.lean:75:0: 'Graviterra.TensorDetection.Law.balance' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (2417 jobs).
+bounded Lean build: [16/25] TetraStereo/Gaussian/TensorDetectionImages.lean
+ℹ [1178/1257] Replayed TetraStereo.Gaussian.TensorDetectionSpace
+info: TetraStereo/Gaussian/TensorDetectionSpace.lean:100:0: 'Graviterra.TensorDetection.word' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/TensorDetectionSpace.lean:101:0: 'Graviterra.TensorDetection.lift_word' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/TensorDetectionSpace.lean:102:0: 'Graviterra.TensorDetection.word_span' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/TensorDetectionSpace.lean:103:0: 'Graviterra.TensorDetection.universal' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [1226/1257] Replayed TetraStereo.Gaussian.TensorDetectionPower
+info: TetraStereo/Gaussian/TensorDetectionPower.lean:98:0: 'Graviterra.TensorDetection.power_embedding' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/TensorDetectionPower.lean:99:0: 'Graviterra.TensorDetection.power_top' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/TensorDetectionPower.lean:100:0: 'Graviterra.TensorDetection.record_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/TensorDetectionPower.lean:101:0: 'Graviterra.TensorDetection.empty_eq_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [1267/1270] Replayed TetraStereo.Gaussian.TensorDetectionSeparate
+info: TetraStereo/Gaussian/TensorDetectionSeparate.lean:96:0: 'Graviterra.TensorDetection.witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/TensorDetectionSeparate.lean:97:0: 'Graviterra.TensorDetection.reconstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/TensorDetectionSeparate.lean:98:0: 'Graviterra.TensorDetection.detect' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/TensorDetectionSeparate.lean:99:0: 'Graviterra.TensorDetection.at_degree' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [1268/1270] Replayed TetraStereo.Gaussian.TensorDetectionOrder
+info: TetraStereo/Gaussian/TensorDetectionOrder.lean:64:0: 'Graviterra.TensorDetection.peaks_down' depends on axioms: [propext, Quot.sound]
+info: TetraStereo/Gaussian/TensorDetectionOrder.lean:65:0: 'Graviterra.TensorDetection.based' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/TensorDetectionOrder.lean:66:0: 'Graviterra.TensorDetection.Based.peaks_iff' depends on axioms: [propext, Quot.sound]
+ℹ [1269/1270] Replayed TetraStereo.Gaussian.TensorDetection
+info: TetraStereo/Gaussian/TensorDetection.lean:98:0: 'Graviterra.TensorDetection.adjunction' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/TensorDetection.lean:99:0: 'Graviterra.TensorDetection.recover' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/TensorDetection.lean:100:0: 'Graviterra.TensorDetection.enough' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/TensorDetection.lean:101:0: 'Graviterra.TensorDetection.decode_grades' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/TensorDetection.lean:102:0: 'Graviterra.TensorDetection.degree_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/TensorDetection.lean:103:0: 'Graviterra.TensorDetection.finite_recovery' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/TensorDetection.lean:104:0: 'Graviterra.TensorDetection.finite_classification' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/TensorDetection.lean:105:0: 'Graviterra.TensorDetection.closure_record' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [1270/1270] Built TetraStereo.Gaussian.TensorDetectionImages (1.6s)
+info: TetraStereo/Gaussian/TensorDetectionImages.lean:59:0: 'Graviterra.TensorDetection.map_power' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/TensorDetectionImages.lean:60:0: 'Graviterra.TensorDetection.tensorMap_range' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/TensorDetectionImages.lean:61:0: 'Graviterra.TensorDetection.map_record' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/TensorDetectionImages.lean:62:0: 'Graviterra.TensorDetection.record_union' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (1270 jobs).
+bounded Lean build: [17/25] TetraStereo/Gaussian/TensorDetectionLines.lean
+ℹ [1117/1188] Replayed TetraStereo.Gaussian.TensorDetectionProducts
+info: TetraStereo/Gaussian/TensorDetectionProducts.lean:110:0: 'Graviterra.TensorDetection.Law.Products.lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/TensorDetectionProducts.lean:111:0: 'Graviterra.TensorDetection.Law.Products.down' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/TensorDetectionProducts.lean:112:0: 'Graviterra.TensorDetection.Law.Products.tests' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [1143/1188] Replayed TetraStereo.Gaussian.TensorDetectionInterpolation
+info: TetraStereo/Gaussian/TensorDetectionInterpolation.lean:54:0: 'Graviterra.TensorDetection.Law.Exposes.support' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/TensorDetectionInterpolation.lean:55:0: 'Graviterra.TensorDetection.Law.Exposes.interpolate' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [1181/1188] Replayed TetraStereo.Gaussian.TensorDetectionProjection
+info: TetraStereo/Gaussian/TensorDetectionProjection.lean:105:0: 'Graviterra.TensorDetection.Law.Projection.expansion' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/TensorDetectionProjection.lean:106:0: 'Graviterra.TensorDetection.Law.Projection.bounded' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/TensorDetectionProjection.lean:107:0: 'Graviterra.TensorDetection.Law.Projection.exposes' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/TensorDetectionProjection.lean:108:0: 'Graviterra.TensorDetection.Law.Projection.exposed_affine' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [1188/1188] Built TetraStereo.Gaussian.TensorDetectionLines (3.1s)
+info: TetraStereo/Gaussian/TensorDetectionLines.lean:90:0: 'Graviterra.TensorDetection.Law.Projection.line' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/TensorDetectionLines.lean:91:0: 'Graviterra.TensorDetection.Law.Projection.line_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/TensorDetectionLines.lean:92:0: 'Graviterra.TensorDetection.Law.Projection.line_monomial' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (1188 jobs).
+bounded Lean build: [18/25] TetraStereo/Gaussian/TensorDetectionLineRelation.lean
+ℹ [1116/1372] Replayed TetraStereo.Gaussian.TensorDetectionProducts
+info: TetraStereo/Gaussian/TensorDetectionProducts.lean:110:0: 'Graviterra.TensorDetection.Law.Products.lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/TensorDetectionProducts.lean:111:0: 'Graviterra.TensorDetection.Law.Products.down' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/TensorDetectionProducts.lean:112:0: 'Graviterra.TensorDetection.Law.Products.tests' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [1142/1372] Replayed TetraStereo.Gaussian.TensorDetectionInterpolation
+info: TetraStereo/Gaussian/TensorDetectionInterpolation.lean:54:0: 'Graviterra.TensorDetection.Law.Exposes.support' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/TensorDetectionInterpolation.lean:55:0: 'Graviterra.TensorDetection.Law.Exposes.interpolate' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [1180/1372] Replayed TetraStereo.Gaussian.TensorDetectionProjection
+info: TetraStereo/Gaussian/TensorDetectionProjection.lean:105:0: 'Graviterra.TensorDetection.Law.Projection.expansion' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/TensorDetectionProjection.lean:106:0: 'Graviterra.TensorDetection.Law.Projection.bounded' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/TensorDetectionProjection.lean:107:0: 'Graviterra.TensorDetection.Law.Projection.exposes' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/TensorDetectionProjection.lean:108:0: 'Graviterra.TensorDetection.Law.Projection.exposed_affine' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [1187/1372] Replayed TetraStereo.Gaussian.TensorDetectionLines
+info: TetraStereo/Gaussian/TensorDetectionLines.lean:90:0: 'Graviterra.TensorDetection.Law.Projection.line' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/TensorDetectionLines.lean:91:0: 'Graviterra.TensorDetection.Law.Projection.line_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/TensorDetectionLines.lean:92:0: 'Graviterra.TensorDetection.Law.Projection.line_monomial' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [1507/1507] Built TetraStereo.Gaussian.TensorDetectionLineRelation (1.6s)
+info: TetraStereo/Gaussian/TensorDetectionLineRelation.lean:63:0: 'Graviterra.TensorDetection.Law.Projection.trace_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/TensorDetectionLineRelation.lean:64:0: 'Graviterra.TensorDetection.Law.Projection.relation' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (1507 jobs).
+bounded Lean build: [19/25] TetraStereo/Gaussian/TensorDetectionLower.lean
+ℹ [1116/1348] Replayed TetraStereo.Gaussian.TensorDetectionProducts
+info: TetraStereo/Gaussian/TensorDetectionProducts.lean:110:0: 'Graviterra.TensorDetection.Law.Products.lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/TensorDetectionProducts.lean:111:0: 'Graviterra.TensorDetection.Law.Products.down' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/TensorDetectionProducts.lean:112:0: 'Graviterra.TensorDetection.Law.Products.tests' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [1142/1348] Replayed TetraStereo.Gaussian.TensorDetectionInterpolation
+info: TetraStereo/Gaussian/TensorDetectionInterpolation.lean:54:0: 'Graviterra.TensorDetection.Law.Exposes.support' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/TensorDetectionInterpolation.lean:55:0: 'Graviterra.TensorDetection.Law.Exposes.interpolate' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2415/2418] Replayed TetraStereo.Gaussian.TensorDetectionMeasure
+info: TetraStereo/Gaussian/TensorDetectionMeasure.lean:67:0: 'Graviterra.TensorDetection.Law.force_support' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/TensorDetectionMeasure.lean:68:0: 'Graviterra.TensorDetection.Law.unique_of_tests' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/TensorDetectionMeasure.lean:69:0: 'Graviterra.TensorDetection.Law.unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2416/2418] Replayed TetraStereo.Gaussian.TensorDetectionProjection
+info: TetraStereo/Gaussian/TensorDetectionProjection.lean:105:0: 'Graviterra.TensorDetection.Law.Projection.expansion' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/TensorDetectionProjection.lean:106:0: 'Graviterra.TensorDetection.Law.Projection.bounded' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/TensorDetectionProjection.lean:107:0: 'Graviterra.TensorDetection.Law.Projection.exposes' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/TensorDetectionProjection.lean:108:0: 'Graviterra.TensorDetection.Law.Projection.exposed_affine' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2417/2418] Replayed TetraStereo.Gaussian.TensorDetectionMoment
+info: TetraStereo/Gaussian/TensorDetectionMoment.lean:66:0: 'Graviterra.TensorDetection.Law.integrable_products' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/TensorDetectionMoment.lean:67:0: 'Graviterra.TensorDetection.Law.Projection.read_entries' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/TensorDetectionMoment.lean:68:0: 'Graviterra.TensorDetection.Law.Projection.recover' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2418/2418] Built TetraStereo.Gaussian.TensorDetectionLower (2.9s)
+info: TetraStereo/Gaussian/TensorDetectionLower.lean:48:0: 'Graviterra.TensorDetection.Law.Projection.lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/TensorDetectionLower.lean:49:0: 'Graviterra.TensorDetection.Law.Projection.large_support' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/TensorDetectionLower.lean:50:0: 'Graviterra.TensorDetection.Law.Projection.full_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (2418 jobs).
+bounded Lean build: [20/25] TetraStereo/Gaussian/TensorDetectionLawSharp.lean
+ℹ [1116/1360] Replayed TetraStereo.Gaussian.TensorDetectionProducts
+info: TetraStereo/Gaussian/TensorDetectionProducts.lean:110:0: 'Graviterra.TensorDetection.Law.Products.lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/TensorDetectionProducts.lean:111:0: 'Graviterra.TensorDetection.Law.Products.down' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/TensorDetectionProducts.lean:112:0: 'Graviterra.TensorDetection.Law.Products.tests' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [1142/1360] Replayed TetraStereo.Gaussian.TensorDetectionInterpolation
+info: TetraStereo/Gaussian/TensorDetectionInterpolation.lean:54:0: 'Graviterra.TensorDetection.Law.Exposes.support' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/TensorDetectionInterpolation.lean:55:0: 'Graviterra.TensorDetection.Law.Exposes.interpolate' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2415/2423] Replayed TetraStereo.Gaussian.TensorDetectionMeasure
+info: TetraStereo/Gaussian/TensorDetectionMeasure.lean:67:0: 'Graviterra.TensorDetection.Law.force_support' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/TensorDetectionMeasure.lean:68:0: 'Graviterra.TensorDetection.Law.unique_of_tests' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/TensorDetectionMeasure.lean:69:0: 'Graviterra.TensorDetection.Law.unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2416/2423] Replayed TetraStereo.Gaussian.TensorDetectionProjection
+info: TetraStereo/Gaussian/TensorDetectionProjection.lean:105:0: 'Graviterra.TensorDetection.Law.Projection.expansion' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/TensorDetectionProjection.lean:106:0: 'Graviterra.TensorDetection.Law.Projection.bounded' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/TensorDetectionProjection.lean:107:0: 'Graviterra.TensorDetection.Law.Projection.exposes' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/TensorDetectionProjection.lean:108:0: 'Graviterra.TensorDetection.Law.Projection.exposed_affine' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2417/2423] Replayed TetraStereo.Gaussian.TensorDetectionMoment
+info: TetraStereo/Gaussian/TensorDetectionMoment.lean:66:0: 'Graviterra.TensorDetection.Law.integrable_products' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/TensorDetectionMoment.lean:67:0: 'Graviterra.TensorDetection.Law.Projection.read_entries' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/TensorDetectionMoment.lean:68:0: 'Graviterra.TensorDetection.Law.Projection.recover' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2418/2423] Replayed TetraStereo.Gaussian.TensorDetectionLower
+info: TetraStereo/Gaussian/TensorDetectionLower.lean:48:0: 'Graviterra.TensorDetection.Law.Projection.lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/TensorDetectionLower.lean:49:0: 'Graviterra.TensorDetection.Law.Projection.large_support' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/TensorDetectionLower.lean:50:0: 'Graviterra.TensorDetection.Law.Projection.full_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2419/2423] Replayed TetraStereo.Gaussian.TensorDetectionMixture
+info: TetraStereo/Gaussian/TensorDetectionMixture.lean:50:0: 'Graviterra.TensorDetection.Law.mix_prob' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/TensorDetectionMixture.lean:51:0: 'Graviterra.TensorDetection.Law.mix_support' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/TensorDetectionMixture.lean:52:0: 'Graviterra.TensorDetection.Law.mix_int' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2420/2423] Replayed TetraStereo.Gaussian.TensorDetectionBalance
+info: TetraStereo/Gaussian/TensorDetectionBalance.lean:75:0: 'Graviterra.TensorDetection.Law.balance' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2421/2423] Replayed TetraStereo.Gaussian.TensorDetectionLines
+info: TetraStereo/Gaussian/TensorDetectionLines.lean:90:0: 'Graviterra.TensorDetection.Law.Projection.line' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/TensorDetectionLines.lean:91:0: 'Graviterra.TensorDetection.Law.Projection.line_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/TensorDetectionLines.lean:92:0: 'Graviterra.TensorDetection.Law.Projection.line_monomial' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2422/2423] Replayed TetraStereo.Gaussian.TensorDetectionLineRelation
+info: TetraStereo/Gaussian/TensorDetectionLineRelation.lean:63:0: 'Graviterra.TensorDetection.Law.Projection.trace_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/TensorDetectionLineRelation.lean:64:0: 'Graviterra.TensorDetection.Law.Projection.relation' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2423/2423] Built TetraStereo.Gaussian.TensorDetectionLawSharp (2.0s)
+info: TetraStereo/Gaussian/TensorDetectionLawSharp.lean:51:0: 'Graviterra.TensorDetection.Law.Projection.prescribed' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (2423 jobs).
+bounded Lean build: [21/25] TetraStereo/Gaussian/TensorDetectionPositive.lean
+ℹ [1179/1302] Replayed TetraStereo.Gaussian.TensorDetectionSpace
+info: TetraStereo/Gaussian/TensorDetectionSpace.lean:100:0: 'Graviterra.TensorDetection.word' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/TensorDetectionSpace.lean:101:0: 'Graviterra.TensorDetection.lift_word' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/TensorDetectionSpace.lean:102:0: 'Graviterra.TensorDetection.word_span' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/TensorDetectionSpace.lean:103:0: 'Graviterra.TensorDetection.universal' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [1227/1302] Replayed TetraStereo.Gaussian.TensorDetectionPower
+info: TetraStereo/Gaussian/TensorDetectionPower.lean:98:0: 'Graviterra.TensorDetection.power_embedding' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/TensorDetectionPower.lean:99:0: 'Graviterra.TensorDetection.power_top' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/TensorDetectionPower.lean:100:0: 'Graviterra.TensorDetection.record_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/TensorDetectionPower.lean:101:0: 'Graviterra.TensorDetection.empty_eq_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [1267/1302] Replayed TetraStereo.Gaussian.TensorDetectionSeparate
+info: TetraStereo/Gaussian/TensorDetectionSeparate.lean:96:0: 'Graviterra.TensorDetection.witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/TensorDetectionSeparate.lean:97:0: 'Graviterra.TensorDetection.reconstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/TensorDetectionSeparate.lean:98:0: 'Graviterra.TensorDetection.detect' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/TensorDetectionSeparate.lean:99:0: 'Graviterra.TensorDetection.at_degree' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [1290/1302] Replayed TetraStereo.Gaussian.TensorDetectionCoordinates
+info: TetraStereo/Gaussian/TensorDetectionCoordinates.lean:100:0: 'Graviterra.TensorDetection.expansion' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/TensorDetectionCoordinates.lean:101:0: 'Graviterra.TensorDetection.coeff_ext' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/TensorDetectionCoordinates.lean:102:0: 'Graviterra.TensorDetection.entries_operator' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/TensorDetectionCoordinates.lean:103:0: 'Graviterra.TensorDetection.operator_entries' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [1302/1302] Built TetraStereo.Gaussian.TensorDetectionPositive (2.4s)
+info: TetraStereo/Gaussian/TensorDetectionPositive.lean:111:0: 'Graviterra.TensorDetection.represent' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/TensorDetectionPositive.lean:112:0: 'Graviterra.TensorDetection.Orthogonal.energy' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/TensorDetectionPositive.lean:113:0: 'Graviterra.TensorDetection.positive_kernel' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/TensorDetectionPositive.lean:114:0: 'Graviterra.TensorDetection.positive_range' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (1302 jobs).
+bounded Lean build: [22/25] TetraStereo/Gaussian/TensorDetectionRange.lean
+ℹ [1116/1398] Replayed TetraStereo.Gaussian.TensorDetectionProducts
+info: TetraStereo/Gaussian/TensorDetectionProducts.lean:110:0: 'Graviterra.TensorDetection.Law.Products.lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/TensorDetectionProducts.lean:111:0: 'Graviterra.TensorDetection.Law.Products.down' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/TensorDetectionProducts.lean:112:0: 'Graviterra.TensorDetection.Law.Products.tests' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [1142/1398] Replayed TetraStereo.Gaussian.TensorDetectionInterpolation
+info: TetraStereo/Gaussian/TensorDetectionInterpolation.lean:54:0: 'Graviterra.TensorDetection.Law.Exposes.support' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/TensorDetectionInterpolation.lean:55:0: 'Graviterra.TensorDetection.Law.Exposes.interpolate' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2415/2428] Replayed TetraStereo.Gaussian.TensorDetectionMeasure
+info: TetraStereo/Gaussian/TensorDetectionMeasure.lean:67:0: 'Graviterra.TensorDetection.Law.force_support' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/TensorDetectionMeasure.lean:68:0: 'Graviterra.TensorDetection.Law.unique_of_tests' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/TensorDetectionMeasure.lean:69:0: 'Graviterra.TensorDetection.Law.unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2416/2428] Replayed TetraStereo.Gaussian.TensorDetectionProjection
+info: TetraStereo/Gaussian/TensorDetectionProjection.lean:105:0: 'Graviterra.TensorDetection.Law.Projection.expansion' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/TensorDetectionProjection.lean:106:0: 'Graviterra.TensorDetection.Law.Projection.bounded' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/TensorDetectionProjection.lean:107:0: 'Graviterra.TensorDetection.Law.Projection.exposes' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/TensorDetectionProjection.lean:108:0: 'Graviterra.TensorDetection.Law.Projection.exposed_affine' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2417/2428] Replayed TetraStereo.Gaussian.TensorDetectionMoment
+info: TetraStereo/Gaussian/TensorDetectionMoment.lean:66:0: 'Graviterra.TensorDetection.Law.integrable_products' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/TensorDetectionMoment.lean:67:0: 'Graviterra.TensorDetection.Law.Projection.read_entries' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/TensorDetectionMoment.lean:68:0: 'Graviterra.TensorDetection.Law.Projection.recover' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2418/2428] Replayed TetraStereo.Gaussian.TensorDetectionSpace
+info: TetraStereo/Gaussian/TensorDetectionSpace.lean:100:0: 'Graviterra.TensorDetection.word' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/TensorDetectionSpace.lean:101:0: 'Graviterra.TensorDetection.lift_word' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/TensorDetectionSpace.lean:102:0: 'Graviterra.TensorDetection.word_span' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/TensorDetectionSpace.lean:103:0: 'Graviterra.TensorDetection.universal' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2419/2428] Replayed TetraStereo.Gaussian.TensorDetectionPower
+info: TetraStereo/Gaussian/TensorDetectionPower.lean:98:0: 'Graviterra.TensorDetection.power_embedding' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/TensorDetectionPower.lean:99:0: 'Graviterra.TensorDetection.power_top' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/TensorDetectionPower.lean:100:0: 'Graviterra.TensorDetection.record_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/TensorDetectionPower.lean:101:0: 'Graviterra.TensorDetection.empty_eq_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2420/2428] Replayed TetraStereo.Gaussian.TensorDetectionSeparate
+info: TetraStereo/Gaussian/TensorDetectionSeparate.lean:96:0: 'Graviterra.TensorDetection.witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/TensorDetectionSeparate.lean:97:0: 'Graviterra.TensorDetection.reconstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/TensorDetectionSeparate.lean:98:0: 'Graviterra.TensorDetection.detect' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/TensorDetectionSeparate.lean:99:0: 'Graviterra.TensorDetection.at_degree' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2421/2428] Replayed TetraStereo.Gaussian.TensorDetectionCoordinates
+info: TetraStereo/Gaussian/TensorDetectionCoordinates.lean:100:0: 'Graviterra.TensorDetection.expansion' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/TensorDetectionCoordinates.lean:101:0: 'Graviterra.TensorDetection.coeff_ext' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/TensorDetectionCoordinates.lean:102:0: 'Graviterra.TensorDetection.entries_operator' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/TensorDetectionCoordinates.lean:103:0: 'Graviterra.TensorDetection.operator_entries' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2422/2428] Replayed TetraStereo.Gaussian.TensorDetectionOperator
+info: TetraStereo/Gaussian/TensorDetectionOperator.lean:95:0: 'Graviterra.TensorDetection.Law.Projection.action_idempotent' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/TensorDetectionOperator.lean:96:0: 'Graviterra.TensorDetection.Law.Projection.action_entries' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/TensorDetectionOperator.lean:97:0: 'Graviterra.TensorDetection.Law.Projection.expected_entries' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/TensorDetectionOperator.lean:98:0: 'Graviterra.TensorDetection.Law.Projection.expected_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/TensorDetectionOperator.lean:99:0: 'Graviterra.TensorDetection.Law.Projection.operator_recovery' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2423/2428] Replayed TetraStereo.Gaussian.TensorDetectionAtoms
+info: TetraStereo/Gaussian/TensorDetectionAtoms.lean:54:0: 'Graviterra.TensorDetection.Law.integral_atoms' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/TensorDetectionAtoms.lean:55:0: 'Graviterra.TensorDetection.Law.Projection.expected_atomic' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2424/2428] Replayed TetraStereo.Gaussian.TensorDetectionPositive
+info: TetraStereo/Gaussian/TensorDetectionPositive.lean:111:0: 'Graviterra.TensorDetection.represent' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/TensorDetectionPositive.lean:112:0: 'Graviterra.TensorDetection.Orthogonal.energy' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/TensorDetectionPositive.lean:113:0: 'Graviterra.TensorDetection.positive_kernel' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/TensorDetectionPositive.lean:114:0: 'Graviterra.TensorDetection.positive_range' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2425/2428] Replayed TetraStereo.Gaussian.TensorDetectionOrder
+info: TetraStereo/Gaussian/TensorDetectionOrder.lean:64:0: 'Graviterra.TensorDetection.peaks_down' depends on axioms: [propext, Quot.sound]
+info: TetraStereo/Gaussian/TensorDetectionOrder.lean:65:0: 'Graviterra.TensorDetection.based' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/TensorDetectionOrder.lean:66:0: 'Graviterra.TensorDetection.Based.peaks_iff' depends on axioms: [propext, Quot.sound]
+ℹ [2426/2428] Replayed TetraStereo.Gaussian.TensorDetection
+info: TetraStereo/Gaussian/TensorDetection.lean:98:0: 'Graviterra.TensorDetection.adjunction' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/TensorDetection.lean:99:0: 'Graviterra.TensorDetection.recover' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/TensorDetection.lean:100:0: 'Graviterra.TensorDetection.enough' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/TensorDetection.lean:101:0: 'Graviterra.TensorDetection.decode_grades' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/TensorDetection.lean:102:0: 'Graviterra.TensorDetection.degree_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/TensorDetection.lean:103:0: 'Graviterra.TensorDetection.finite_recovery' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/TensorDetection.lean:104:0: 'Graviterra.TensorDetection.finite_classification' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/TensorDetection.lean:105:0: 'Graviterra.TensorDetection.closure_record' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2427/2428] Replayed TetraStereo.Gaussian.TensorDetectionImages
+info: TetraStereo/Gaussian/TensorDetectionImages.lean:59:0: 'Graviterra.TensorDetection.map_power' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/TensorDetectionImages.lean:60:0: 'Graviterra.TensorDetection.tensorMap_range' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/TensorDetectionImages.lean:61:0: 'Graviterra.TensorDetection.map_record' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/TensorDetectionImages.lean:62:0: 'Graviterra.TensorDetection.record_union' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2428/2428] Built TetraStereo.Gaussian.TensorDetectionRange (3.7s)
+info: TetraStereo/Gaussian/TensorDetectionRange.lean:77:0: 'Graviterra.TensorDetection.Law.Projection.weighted_range' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/TensorDetectionRange.lean:78:0: 'Graviterra.TensorDetection.Law.Projection.Atomic.range' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/TensorDetectionRange.lean:79:0: 'Graviterra.TensorDetection.Law.Projection.image_classification' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: TetraStereo/Gaussian/TensorDetectionRange.lean:80:0: 'Graviterra.TensorDetection.Law.Projection.two_recoveries' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (2428 jobs).
+bounded Lean build: [23/25] TetraStereo/Gaussian/TensorDetectionOptimal.lean
+ℹ [1116/1247] Replayed TetraStereo.Gaussian.TensorDetectionProducts
+info: TetraStereo/Gaussian/TensorDetectionProducts.lean:110:0: 'Graviterra.TensorDetection.Law.Products.lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/TensorDetectionProducts.lean:111:0: 'Graviterra.TensorDetection.Law.Products.down' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/TensorDetectionProducts.lean:112:0: 'Graviterra.TensorDetection.Law.Products.tests' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [1142/1247] Replayed TetraStereo.Gaussian.TensorDetectionInterpolation
+info: TetraStereo/Gaussian/TensorDetectionInterpolation.lean:54:0: 'Graviterra.TensorDetection.Law.Exposes.support' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/TensorDetectionInterpolation.lean:55:0: 'Graviterra.TensorDetection.Law.Exposes.interpolate' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2415/2435] Replayed TetraStereo.Gaussian.TensorDetectionMeasure
+info: TetraStereo/Gaussian/TensorDetectionMeasure.lean:67:0: 'Graviterra.TensorDetection.Law.force_support' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/TensorDetectionMeasure.lean:68:0: 'Graviterra.TensorDetection.Law.unique_of_tests' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/TensorDetectionMeasure.lean:69:0: 'Graviterra.TensorDetection.Law.unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2416/2435] Replayed TetraStereo.Gaussian.TensorDetectionProjection
+info: TetraStereo/Gaussian/TensorDetectionProjection.lean:105:0: 'Graviterra.TensorDetection.Law.Projection.expansion' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/TensorDetectionProjection.lean:106:0: 'Graviterra.TensorDetection.Law.Projection.bounded' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/TensorDetectionProjection.lean:107:0: 'Graviterra.TensorDetection.Law.Projection.exposes' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/TensorDetectionProjection.lean:108:0: 'Graviterra.TensorDetection.Law.Projection.exposed_affine' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2417/2435] Replayed TetraStereo.Gaussian.TensorDetectionMoment
+info: TetraStereo/Gaussian/TensorDetectionMoment.lean:66:0: 'Graviterra.TensorDetection.Law.integrable_products' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/TensorDetectionMoment.lean:67:0: 'Graviterra.TensorDetection.Law.Projection.read_entries' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/TensorDetectionMoment.lean:68:0: 'Graviterra.TensorDetection.Law.Projection.recover' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2418/2435] Replayed TetraStereo.Gaussian.TensorDetectionLower
+info: TetraStereo/Gaussian/TensorDetectionLower.lean:48:0: 'Graviterra.TensorDetection.Law.Projection.lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/TensorDetectionLower.lean:49:0: 'Graviterra.TensorDetection.Law.Projection.large_support' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/TensorDetectionLower.lean:50:0: 'Graviterra.TensorDetection.Law.Projection.full_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2419/2435] Replayed TetraStereo.Gaussian.TensorDetectionMixture
+info: TetraStereo/Gaussian/TensorDetectionMixture.lean:50:0: 'Graviterra.TensorDetection.Law.mix_prob' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/TensorDetectionMixture.lean:51:0: 'Graviterra.TensorDetection.Law.mix_support' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/TensorDetectionMixture.lean:52:0: 'Graviterra.TensorDetection.Law.mix_int' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2420/2435] Replayed TetraStereo.Gaussian.TensorDetectionBalance
+info: TetraStereo/Gaussian/TensorDetectionBalance.lean:75:0: 'Graviterra.TensorDetection.Law.balance' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2421/2435] Replayed TetraStereo.Gaussian.TensorDetectionLines
+info: TetraStereo/Gaussian/TensorDetectionLines.lean:90:0: 'Graviterra.TensorDetection.Law.Projection.line' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/TensorDetectionLines.lean:91:0: 'Graviterra.TensorDetection.Law.Projection.line_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/TensorDetectionLines.lean:92:0: 'Graviterra.TensorDetection.Law.Projection.line_monomial' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2422/2435] Replayed TetraStereo.Gaussian.TensorDetectionLineRelation
+info: TetraStereo/Gaussian/TensorDetectionLineRelation.lean:63:0: 'Graviterra.TensorDetection.Law.Projection.trace_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/TensorDetectionLineRelation.lean:64:0: 'Graviterra.TensorDetection.Law.Projection.relation' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2423/2435] Replayed TetraStereo.Gaussian.TensorDetectionLawSharp
+info: TetraStereo/Gaussian/TensorDetectionLawSharp.lean:51:0: 'Graviterra.TensorDetection.Law.Projection.prescribed' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2424/2435] Replayed TetraStereo.Gaussian.TensorDetectionSpace
+info: TetraStereo/Gaussian/TensorDetectionSpace.lean:100:0: 'Graviterra.TensorDetection.word' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/TensorDetectionSpace.lean:101:0: 'Graviterra.TensorDetection.lift_word' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/TensorDetectionSpace.lean:102:0: 'Graviterra.TensorDetection.word_span' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/TensorDetectionSpace.lean:103:0: 'Graviterra.TensorDetection.universal' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2425/2435] Replayed TetraStereo.Gaussian.TensorDetectionPower
+info: TetraStereo/Gaussian/TensorDetectionPower.lean:98:0: 'Graviterra.TensorDetection.power_embedding' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/TensorDetectionPower.lean:99:0: 'Graviterra.TensorDetection.power_top' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/TensorDetectionPower.lean:100:0: 'Graviterra.TensorDetection.record_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/TensorDetectionPower.lean:101:0: 'Graviterra.TensorDetection.empty_eq_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2426/2435] Replayed TetraStereo.Gaussian.TensorDetectionSeparate
+info: TetraStereo/Gaussian/TensorDetectionSeparate.lean:96:0: 'Graviterra.TensorDetection.witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/TensorDetectionSeparate.lean:97:0: 'Graviterra.TensorDetection.reconstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/TensorDetectionSeparate.lean:98:0: 'Graviterra.TensorDetection.detect' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/TensorDetectionSeparate.lean:99:0: 'Graviterra.TensorDetection.at_degree' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2427/2435] Replayed TetraStereo.Gaussian.TensorDetectionCoordinates
+info: TetraStereo/Gaussian/TensorDetectionCoordinates.lean:100:0: 'Graviterra.TensorDetection.expansion' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/TensorDetectionCoordinates.lean:101:0: 'Graviterra.TensorDetection.coeff_ext' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/TensorDetectionCoordinates.lean:102:0: 'Graviterra.TensorDetection.entries_operator' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/TensorDetectionCoordinates.lean:103:0: 'Graviterra.TensorDetection.operator_entries' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2428/2435] Replayed TetraStereo.Gaussian.TensorDetectionOperator
+info: TetraStereo/Gaussian/TensorDetectionOperator.lean:95:0: 'Graviterra.TensorDetection.Law.Projection.action_idempotent' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/TensorDetectionOperator.lean:96:0: 'Graviterra.TensorDetection.Law.Projection.action_entries' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/TensorDetectionOperator.lean:97:0: 'Graviterra.TensorDetection.Law.Projection.expected_entries' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/TensorDetectionOperator.lean:98:0: 'Graviterra.TensorDetection.Law.Projection.expected_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/TensorDetectionOperator.lean:99:0: 'Graviterra.TensorDetection.Law.Projection.operator_recovery' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2429/2435] Replayed TetraStereo.Gaussian.TensorDetectionAtoms
+info: TetraStereo/Gaussian/TensorDetectionAtoms.lean:54:0: 'Graviterra.TensorDetection.Law.integral_atoms' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/TensorDetectionAtoms.lean:55:0: 'Graviterra.TensorDetection.Law.Projection.expected_atomic' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2430/2435] Replayed TetraStereo.Gaussian.TensorDetectionPositive
+info: TetraStereo/Gaussian/TensorDetectionPositive.lean:111:0: 'Graviterra.TensorDetection.represent' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/TensorDetectionPositive.lean:112:0: 'Graviterra.TensorDetection.Orthogonal.energy' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/TensorDetectionPositive.lean:113:0: 'Graviterra.TensorDetection.positive_kernel' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/TensorDetectionPositive.lean:114:0: 'Graviterra.TensorDetection.positive_range' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2431/2435] Replayed TetraStereo.Gaussian.TensorDetectionOrder
+info: TetraStereo/Gaussian/TensorDetectionOrder.lean:64:0: 'Graviterra.TensorDetection.peaks_down' depends on axioms: [propext, Quot.sound]
+info: TetraStereo/Gaussian/TensorDetectionOrder.lean:65:0: 'Graviterra.TensorDetection.based' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/TensorDetectionOrder.lean:66:0: 'Graviterra.TensorDetection.Based.peaks_iff' depends on axioms: [propext, Quot.sound]
+ℹ [2432/2435] Replayed TetraStereo.Gaussian.TensorDetection
+info: TetraStereo/Gaussian/TensorDetection.lean:98:0: 'Graviterra.TensorDetection.adjunction' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/TensorDetection.lean:99:0: 'Graviterra.TensorDetection.recover' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/TensorDetection.lean:100:0: 'Graviterra.TensorDetection.enough' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/TensorDetection.lean:101:0: 'Graviterra.TensorDetection.decode_grades' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/TensorDetection.lean:102:0: 'Graviterra.TensorDetection.degree_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/TensorDetection.lean:103:0: 'Graviterra.TensorDetection.finite_recovery' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/TensorDetection.lean:104:0: 'Graviterra.TensorDetection.finite_classification' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/TensorDetection.lean:105:0: 'Graviterra.TensorDetection.closure_record' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2433/2435] Replayed TetraStereo.Gaussian.TensorDetectionImages
+info: TetraStereo/Gaussian/TensorDetectionImages.lean:59:0: 'Graviterra.TensorDetection.map_power' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/TensorDetectionImages.lean:60:0: 'Graviterra.TensorDetection.tensorMap_range' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/TensorDetectionImages.lean:61:0: 'Graviterra.TensorDetection.map_record' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/TensorDetectionImages.lean:62:0: 'Graviterra.TensorDetection.record_union' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2434/2435] Replayed TetraStereo.Gaussian.TensorDetectionRange
+info: TetraStereo/Gaussian/TensorDetectionRange.lean:77:0: 'Graviterra.TensorDetection.Law.Projection.weighted_range' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/TensorDetectionRange.lean:78:0: 'Graviterra.TensorDetection.Law.Projection.Atomic.range' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/TensorDetectionRange.lean:79:0: 'Graviterra.TensorDetection.Law.Projection.image_classification' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: TetraStereo/Gaussian/TensorDetectionRange.lean:80:0: 'Graviterra.TensorDetection.Law.Projection.two_recoveries' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2435/2435] Built TetraStereo.Gaussian.TensorDetectionOptimal (2.7s)
+info: TetraStereo/Gaussian/TensorDetectionOptimal.lean:58:0: 'Graviterra.TensorDetection.Law.Projection.paired' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/TensorDetectionOptimal.lean:59:0: 'Graviterra.TensorDetection.Law.Projection.optimal' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (2435 jobs).
+bounded Lean build: [24/25] TetraStereo/Gaussian/TensorDetectionSharp.lean
+ℹ [1178/1242] Replayed TetraStereo.Gaussian.TensorDetectionSpace
+info: TetraStereo/Gaussian/TensorDetectionSpace.lean:100:0: 'Graviterra.TensorDetection.word' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/TensorDetectionSpace.lean:101:0: 'Graviterra.TensorDetection.lift_word' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/TensorDetectionSpace.lean:102:0: 'Graviterra.TensorDetection.word_span' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/TensorDetectionSpace.lean:103:0: 'Graviterra.TensorDetection.universal' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [1226/1242] Replayed TetraStereo.Gaussian.TensorDetectionPower
+info: TetraStereo/Gaussian/TensorDetectionPower.lean:98:0: 'Graviterra.TensorDetection.power_embedding' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/TensorDetectionPower.lean:99:0: 'Graviterra.TensorDetection.power_top' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/TensorDetectionPower.lean:100:0: 'Graviterra.TensorDetection.record_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/TensorDetectionPower.lean:101:0: 'Graviterra.TensorDetection.empty_eq_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [1267/1283] Replayed TetraStereo.Gaussian.TensorDetectionSeparate
+info: TetraStereo/Gaussian/TensorDetectionSeparate.lean:96:0: 'Graviterra.TensorDetection.witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/TensorDetectionSeparate.lean:97:0: 'Graviterra.TensorDetection.reconstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/TensorDetectionSeparate.lean:98:0: 'Graviterra.TensorDetection.detect' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/TensorDetectionSeparate.lean:99:0: 'Graviterra.TensorDetection.at_degree' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [1268/1283] Replayed TetraStereo.Gaussian.TensorDetectionOrder
+info: TetraStereo/Gaussian/TensorDetectionOrder.lean:64:0: 'Graviterra.TensorDetection.peaks_down' depends on axioms: [propext, Quot.sound]
+info: TetraStereo/Gaussian/TensorDetectionOrder.lean:65:0: 'Graviterra.TensorDetection.based' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/TensorDetectionOrder.lean:66:0: 'Graviterra.TensorDetection.Based.peaks_iff' depends on axioms: [propext, Quot.sound]
+ℹ [1269/1283] Replayed TetraStereo.Gaussian.TensorDetection
+info: TetraStereo/Gaussian/TensorDetection.lean:98:0: 'Graviterra.TensorDetection.adjunction' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/TensorDetection.lean:99:0: 'Graviterra.TensorDetection.recover' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/TensorDetection.lean:100:0: 'Graviterra.TensorDetection.enough' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/TensorDetection.lean:101:0: 'Graviterra.TensorDetection.decode_grades' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/TensorDetection.lean:102:0: 'Graviterra.TensorDetection.degree_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/TensorDetection.lean:103:0: 'Graviterra.TensorDetection.finite_recovery' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/TensorDetection.lean:104:0: 'Graviterra.TensorDetection.finite_classification' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/TensorDetection.lean:105:0: 'Graviterra.TensorDetection.closure_record' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [1283/1283] Built TetraStereo.Gaussian.TensorDetectionSharp (1.6s)
+info: TetraStereo/Gaussian/TensorDetectionSharp.lean:84:0: 'Graviterra.TensorDetection.peaks_walls' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/TensorDetectionSharp.lean:85:0: 'Graviterra.TensorDetection.walls_size' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/TensorDetectionSharp.lean:86:0: 'Graviterra.TensorDetection.sharp' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (1283 jobs).
+bounded Lean build: [25/25] TetraStereo/Gaussian/TensorDetectionTwoFamilies.lean
+ℹ [1178/1285] Replayed TetraStereo.Gaussian.TensorDetectionSpace
+info: TetraStereo/Gaussian/TensorDetectionSpace.lean:100:0: 'Graviterra.TensorDetection.word' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/TensorDetectionSpace.lean:101:0: 'Graviterra.TensorDetection.lift_word' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/TensorDetectionSpace.lean:102:0: 'Graviterra.TensorDetection.word_span' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/TensorDetectionSpace.lean:103:0: 'Graviterra.TensorDetection.universal' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [1226/1285] Replayed TetraStereo.Gaussian.TensorDetectionPower
+info: TetraStereo/Gaussian/TensorDetectionPower.lean:98:0: 'Graviterra.TensorDetection.power_embedding' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/TensorDetectionPower.lean:99:0: 'Graviterra.TensorDetection.power_top' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/TensorDetectionPower.lean:100:0: 'Graviterra.TensorDetection.record_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/TensorDetectionPower.lean:101:0: 'Graviterra.TensorDetection.empty_eq_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [1266/1285] Replayed TetraStereo.Gaussian.TensorDetectionSeparate
+info: TetraStereo/Gaussian/TensorDetectionSeparate.lean:96:0: 'Graviterra.TensorDetection.witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/TensorDetectionSeparate.lean:97:0: 'Graviterra.TensorDetection.reconstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/TensorDetectionSeparate.lean:98:0: 'Graviterra.TensorDetection.detect' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/TensorDetectionSeparate.lean:99:0: 'Graviterra.TensorDetection.at_degree' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [1267/1285] Replayed TetraStereo.Gaussian.TensorDetectionOrder
+info: TetraStereo/Gaussian/TensorDetectionOrder.lean:64:0: 'Graviterra.TensorDetection.peaks_down' depends on axioms: [propext, Quot.sound]
+info: TetraStereo/Gaussian/TensorDetectionOrder.lean:65:0: 'Graviterra.TensorDetection.based' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/TensorDetectionOrder.lean:66:0: 'Graviterra.TensorDetection.Based.peaks_iff' depends on axioms: [propext, Quot.sound]
+ℹ [1268/1285] Replayed TetraStereo.Gaussian.TensorDetection
+info: TetraStereo/Gaussian/TensorDetection.lean:98:0: 'Graviterra.TensorDetection.adjunction' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/TensorDetection.lean:99:0: 'Graviterra.TensorDetection.recover' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/TensorDetection.lean:100:0: 'Graviterra.TensorDetection.enough' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/TensorDetection.lean:101:0: 'Graviterra.TensorDetection.decode_grades' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/TensorDetection.lean:102:0: 'Graviterra.TensorDetection.degree_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/TensorDetection.lean:103:0: 'Graviterra.TensorDetection.finite_recovery' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/TensorDetection.lean:104:0: 'Graviterra.TensorDetection.finite_classification' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/TensorDetection.lean:105:0: 'Graviterra.TensorDetection.closure_record' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [1282/1285] Replayed TetraStereo.Gaussian.TensorDetectionSharp
+info: TetraStereo/Gaussian/TensorDetectionSharp.lean:84:0: 'Graviterra.TensorDetection.peaks_walls' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/TensorDetectionSharp.lean:85:0: 'Graviterra.TensorDetection.walls_size' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/TensorDetectionSharp.lean:86:0: 'Graviterra.TensorDetection.sharp' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [1310/1310] Built TetraStereo.Gaussian.TensorDetectionTwoFamilies (1.7s)
+info: TetraStereo/Gaussian/TensorDetectionTwoFamilies.lean:85:0: 'Graviterra.TensorDetection.different' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/TensorDetectionTwoFamilies.lean:86:0: 'Graviterra.TensorDetection.two_families' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (1310 jobs).
+bounded Lean build: completed [25/25] modules
+replaying TetraStereo.Gaussian.TensorDetectionSpace
+replaying TetraStereo.Gaussian.TensorDetectionPower
+replaying TetraStereo.Gaussian.TensorDetectionSeparate
+replaying TetraStereo.Gaussian.TensorDetectionOrder
+replaying TetraStereo.Gaussian.TensorDetection
+replaying TetraStereo.Gaussian.TensorDetectionProducts
+replaying TetraStereo.Gaussian.TensorDetectionInterpolation
+replaying TetraStereo.Gaussian.TensorDetectionMeasure
+replaying TetraStereo.Gaussian.TensorDetectionProjection
+replaying TetraStereo.Gaussian.TensorDetectionMoment
+replaying TetraStereo.Gaussian.TensorDetectionCoordinates
+replaying TetraStereo.Gaussian.TensorDetectionOperator
+replaying TetraStereo.Gaussian.TensorDetectionAtoms
+replaying TetraStereo.Gaussian.TensorDetectionMixture
+replaying TetraStereo.Gaussian.TensorDetectionBalance
+replaying TetraStereo.Gaussian.TensorDetectionImages
+replaying TetraStereo.Gaussian.TensorDetectionLower
+replaying TetraStereo.Gaussian.TensorDetectionLines
+replaying TetraStereo.Gaussian.TensorDetectionLineRelation
+replaying TetraStereo.Gaussian.TensorDetectionLawSharp
+replaying TetraStereo.Gaussian.TensorDetectionPositive
+replaying TetraStereo.Gaussian.TensorDetectionRange
+replaying TetraStereo.Gaussian.TensorDetectionOptimal
+replaying TetraStereo.Gaussian.TensorDetectionSharp
+replaying TetraStereo.Gaussian.TensorDetectionTwoFamilies
+MemoryPeak=577769472 SwapPeak=0

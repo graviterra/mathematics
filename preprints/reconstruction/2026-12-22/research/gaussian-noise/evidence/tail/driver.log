@@ -1,0 +1,50 @@
+Isolated replay <checkout>/tmp/gaussian-proof.YSKW2Ne1
+c8f786bef1c2052d3aa9a9b8ff156b30d1d087eaea808b2458f61912f629255e  TetraStereo/Gaussian/Sharp.lean
+6f40376bae7df48395aef9a462cda9f8cf7da17630c59c5f1e2a31bb18d12022  TetraStereo/Gaussian/TailEvent.lean
+bounded Lean build: exact topological plan contains 2 modules
+bounded Lean build: dependency selection contains 2 modules
+  TetraStereo.Gaussian.Sharp
+  TetraStereo.Gaussian.TailEvent
+MemoryMax=5368709120 MemorySwapMax=0
+bounded Lean build: exact topological plan contains 2 modules
+bounded Lean build: dependency selection contains 2 modules
+bounded Lean build: [1/2] TetraStereo/Gaussian/Sharp.lean
+ℹ [2571/2571] Built TetraStereo.Gaussian.Sharp (9.3s)
+info: TetraStereo/Gaussian/Sharp.lean:374:0: 'GaussianNoise.Sharp.nonnegative' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/Sharp.lean:375:0: 'GaussianNoise.Sharp.root' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/Sharp.lean:376:0: 'GaussianNoise.Sharp.diagonal_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/Sharp.lean:377:0: 'GaussianNoise.Sharp.exact_threshold' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/Sharp.lean:378:0: 'GaussianNoise.Sharp.laplace_threshold' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/Sharp.lean:452:0: 'GaussianNoise.Sharp.pdf_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/Sharp.lean:531:0: 'GaussianNoise.Sharp.law_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/Sharp.lean:546:0: 'GaussianNoise.Sharp.law_threshold' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/Sharp.lean:623:0: 'GaussianNoise.Sharp.nearest_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (2571 jobs).
+bounded Lean build: [2/2] TetraStereo/Gaussian/TailEvent.lean
+ℹ [2571/2572] Replayed TetraStereo.Gaussian.Sharp
+info: TetraStereo/Gaussian/Sharp.lean:374:0: 'GaussianNoise.Sharp.nonnegative' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/Sharp.lean:375:0: 'GaussianNoise.Sharp.root' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/Sharp.lean:376:0: 'GaussianNoise.Sharp.diagonal_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/Sharp.lean:377:0: 'GaussianNoise.Sharp.exact_threshold' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/Sharp.lean:378:0: 'GaussianNoise.Sharp.laplace_threshold' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/Sharp.lean:452:0: 'GaussianNoise.Sharp.pdf_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/Sharp.lean:531:0: 'GaussianNoise.Sharp.law_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/Sharp.lean:546:0: 'GaussianNoise.Sharp.law_threshold' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/Sharp.lean:623:0: 'GaussianNoise.Sharp.nearest_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2572/2572] Built TetraStereo.Gaussian.TailEvent (6.3s)
+info: TetraStereo/Gaussian/TailEvent.lean:200:0: 'GaussianNoise.TailEvent.layer' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/TailEvent.lean:201:0: 'GaussianNoise.TailEvent.find_level' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/TailEvent.lean:202:0: 'GaussianNoise.TailEvent.tail_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/TailEvent.lean:203:0: 'GaussianNoise.TailEvent.half_line' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/TailEvent.lean:204:0: 'GaussianNoise.TailEvent.gap_estimate' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/TailEvent.lean:205:0: 'GaussianNoise.TailEvent.arbitrarily_deep' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (2572 jobs).
+bounded Lean build: completed [2/2] modules
+replaying TetraStereo.Gaussian.Sharp
+replaying TetraStereo.Gaussian.TailEvent
+MemoryPeak=710172672 SwapPeak=0
+replaying TetraStereo.Gaussian.Sharp
+replaying TetraStereo.Gaussian.TailEvent
+TetraStereo/Gaussian/Sharp.lean: OK
+TetraStereo/Gaussian/TailEvent.lean: OK
+Verified 2 modules from the same source snapshot

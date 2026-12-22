@@ -1,0 +1,519 @@
+\documentclass[12pt,a4paper]{article}
+\usepackage[margin=26mm,top=25mm,bottom=25mm,headheight=15pt,headsep=8mm,footskip=13mm]{geometry}
+\usepackage{amsmath,amssymb,amsthm,mathtools,xcolor,fancyhdr,hyperref}
+\usepackage{microtype}
+\definecolor{ink}{HTML}{142C40}
+\definecolor{teal}{HTML}{246055}
+\definecolor{muted}{HTML}{486071}
+\definecolor{pale}{HTML}{EDF6F1}
+\hypersetup{colorlinks=true,urlcolor=teal,linkcolor=teal,citecolor=teal,pdftitle={The span and the union},pdfauthor={Research note}}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{5pt plus 1pt minus 1pt}
+\setlength{\emergencystretch}{2em}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\sffamily\small\color{muted}GAUSSIAN FILTRATIONS}
+\fancyhead[R]{\sffamily\small\color{teal}The span and the union}
+\fancyfoot[L]{\sffamily\footnotesize\color{muted}Research note \enspace / \enspace 20 December 2026}
+\fancyfoot[R]{\sffamily\small\color{teal}\thepage}
+\renewcommand{\headrulewidth}{0.35pt}
+\renewcommand{\headrule}{\color{teal}\hrule width\headwidth height\headrulewidth}
+\newcommand{\R}{\mathbb R}
+\newcommand{\E}{\mathbb E}
+\newcommand{\PP}{\mathbb P}
+\newcommand{\one}{\mathbf 1}
+\newcommand{\rk}{\operatorname{rk}}
+\newcommand{\bv}{\boxplus}
+\newcommand{\ang}[2]{\langle #1,#2\rangle}
+\newcommand{\norm}[1]{\lVert#1\rVert}
+\newcommand{\sect}[2]{\par\noindent{\color{teal}\sffamily\bfseries\large #1\quad}{\color{ink}\bfseries\Large #2}\par\medskip}
+\newcommand{\head}[1]{\par\smallskip\noindent{\color{teal}\bfseries #1}\enspace}
+\newcommand{\paper}[2]{\href{https://www.ulam.ai/archive/shtukas-over-spec-z.pdf\#page=#1}{#2}}
+\newcommand{\result}[1]{\par\smallskip\begingroup\setlength{\fboxsep}{9pt}\noindent\colorbox{pale}{\parbox{\dimexpr\linewidth-2\fboxsep\relax}{#1}}\par\endgroup\smallskip}
+\allowdisplaybreaks[1]
+\raggedbottom
+\linespread{1.05}
+\begin{document}
+\color{ink}
+\thispagestyle{plain}
+\newcommand{\rel}{\operatorname{rel}}
+\newcommand{\spc}{\operatorname{sp}}
+\newcommand{\ind}{\operatorname{ind}}
+\newcommand{\Lat}{\mathrm{Lat}}
+\newcommand{\Cl}{\mathrm{Cl}}
+\newcommand{\gap}{\operatorname{gap}}
+{\sffamily\bfseries\color{teal} RESEARCH NOTE \quad / \quad 20 DECEMBER 2026}\par
+\vspace{2mm}
+{\fontsize{27}{32}\selectfont\bfseries The span and the union\par}
+\smallskip
+{\large\color{muted}What two independent observations can hide}\par
+\vspace{3mm}
+One person sees the first coin. A second sees the other. A third sees whether they agree. Each pair of answers is independent, yet each pair determines the experiment. In Gaussian flag geometry, those two facts survive in different ways. Independence gives the pair laws. Recovering the experiment gives the three pairs a \emph{common midpoint}.
+
+\result{\textbf{Theorem A.} In every field object of \paper{11}{Definition 4.1}, take the three report flags normalized to variance one. At the single threshold $2$, no three events can have the prescribed three probabilities, the prescribed three pair intersections and a union whose probability equals the rank of the geometric sum.
+
+\smallskip
+\textbf{Theorem B.} The discrepancy has supremum one. There are finite lists with every pair independent standard normal and common thresholds such that
+\[
+ \dim\sum_i U_i\ \longrightarrow\ 0,\qquad
+ \inf\PP\Big(\bigcup_i E_i\Big)\ \longrightarrow\ 1 .
+\]
+The infimum runs over all event families matching just the individual and pair masses of those cuts.}
+
+The first coin, the second and their parity certainly exist together on the four outcomes. Even the three Gaussian pair laws have ordinary joint extensions. What fails is the additional requirement that the geometric span be represented by union. Sections 3 and 5 give tests using heights alone.
+
+This addresses the probability interpretation in \paper{55}{Question 4}. The paper already warns on \paper{7}{page 7} that three chains need not split together. Here the obstruction is forced among marked reports, persists when only seven numbers are retained, and can be amplified to the largest possible additive error within a single object (Section 5.2). The interpretation of higher tensor functionals remains open.
+
+\head{Arithmetic consequence.} Assuming an arithmetic object, Sections 6--9 show how to see the same obstruction in one fixed residue layer at any chosen prime. Section 10 records the precise formal proof boundary.
+
+\newpage
+\sect{1}{A family with one midpoint}
+For any $N\ge2$, choose a prime $r$ with $r+1\ge N$. The path universe of \paper{7}{Section 3} provides two independent uniform coordinates $x,y$ of alphabet size $r$. Identify the alphabets with $\mathbb F_r$. Take any $N$ readings from
+\[
+ x+cy \quad(c\in\mathbb F_r),\qquad y .
+\]
+The field used to name outcomes is independent of the coefficient field of the object. Every two readings are related to $(x,y)$ by a permutation of the $r^2$ atoms. For $r=2$ these are the two coins and their parity. Agreement and disagreement give the same partition.
+
+Write $A_i$ for the indicator flag of a reading, scaled by $1/\sqrt{\log r}$, and $T$ for the similarly scaled full two-coordinate flag. On every pair, by relabeling (O1) and disjoint addition (O5),
+\[
+ A_i\bv A_j=T,\qquad M=T/2 .
+\]
+Indeed the disjoint sum of the two coordinate paths is the full report path. Its squared norm after scaling is $2$. Each summand has squared norm $1$, so on the two-flag grid the scores have covariance zero. By (O3) they are independent standard Gaussians. The midpoint rule gives, on that grid,
+\[
+ M=(X_i+X_j)/2,\qquad D_i=X_i-M=(X_i-X_j)/2 .
+\]
+Here $M$ also denotes its score. The two variables $M,D_i$ are independent centered normals of variance $1/2$.
+
+\head{Exactly what is shared.} Each pair uses its own probability space. The cut $M^h$ is the very same subspace across all pairs. Every comparison between $A_i$ and $M$ can therefore be evaluated on a pair grid and inserted into a single modular rank inequality. We never take a conditional expectation given all the readings.
+
+Put $U_i=A_i^a$, $H=M^h$ and $R_N(a)=\dim\sum_i U_i$. Begin at $H$ and add each $U_i$. The marginal gain is at most $\dim U_i-\dim(U_i\cap H)$. Thus
+\[
+ \boxed{R_N(a)\le\PP(M\ge h)+N\PP(X_i\ge a,M<h).}       \tag{1}
+\]
+All probabilities on the right use just one pair.
+
+\newpage
+\sect{2}{Seven numbers that cannot be event data}
+Take $N=3$ and $h=a$. Write $\overline\Phi$ for the standard normal upper tail and
+\[
+ p=\overline\Phi(a),\qquad b=p^2,\qquad q=\overline\Phi(\sqrt2\,a).
+\]
+On the grid for $i,j$, the midpoint exceeds the threshold only if one score does. If both scores exceed it then so does the midpoint. Thus
+\[
+ (H\cap U_i)+(H\cap U_j)=H,\qquad U_i\cap U_j\subseteq H .
+\]
+The first equality follows by splitting the midpoint cut on that pair grid. Equivalently one can approximate its half-plane by finite unions of grid rectangles, using continuity of rank. In fact the two inclusions and modularity give $\dim(H\cap U_i)+\dim(H\cap U_j)=q+b$. The three pair equations force every summand to be $(q+b)/2$.
+
+Equation (1) gives $R_3(a)\le 3p-(q+3b)/2$. For events $E_i$ matching the six individual and pair masses, inclusion-exclusion gives $\PP(\bigcup_i E_i)\ge 3p-3b$. Hence
+\[
+ \boxed{\PP\Big(\bigcup_i E_i\Big)-R_3(a)\ \ge\ (q-3p^2)/2.}       \tag{2}
+\]
+The event calculation uses only the distribution of the three membership bits, so it applies on an arbitrary measurable space.
+
+\head{Strictness for every $a\ge2$.} Set $g(x)=\exp(-ax-x^2/2)$ for $x\ge0$. Translating both integrals gives
+\[
+ p=\frac{e^{-a^2/2}}{\sqrt{2\pi}}\int_0^\infty g,\qquad
+ q=\frac{e^{-a^2}}{\sqrt\pi}\int_0^\infty g^2 .
+\]
+Since $\int g\le 1/a$ and $g(2x)\le g(x)^2$, we have $(\int g)^2\le(2/a)\int g^2$. Consequently $q/p^2\ge a\sqrt\pi>3$. This proves Theorem A. At $a=2$ the lower bound in (2) is approximately $0.000393$.
+
+\head{Interpretation.} If one forced the geometric sum to be a union, the probability assigned to the triple intersection by inclusion-exclusion would be strictly negative. The actual intersection rank is nonnegative.
+
+\newpage
+\sect{3}{A test using only heights}
+Take the one-row system with every column equal to $1$. For $S\subseteq\{1,2,3\}$ let $L_S$ be its height using the reports in $S$ at shift zero together with the zero path at shift $2$. The extra column fills the target up to level $2$, so
+\[
+ L_S=2+\int_2^\infty\dim\sum_{i\in S} A_i^a\,da .
+\]
+In particular $L_\varnothing=2$. No differentiation or limiting measurement is needed.
+
+\result{\textbf{A finite inequality.} Write
+\[
+ B=L_{123}-L_{12}-L_{13}-L_{23}+L_1+L_2+L_3-L_\varnothing .
+\]
+In every probabilistic representation by expected maxima, $B\ge0$. For the three flags of the coin experiment, $B<0$.}
+
+Indeed for any three integrable variables on a single probability space, replace $L_S$ by the expectation of the maximum of the constant $2$ and the variables in $S$. The alternating sum becomes
+\[
+ \E\bigl(\min(X_1,X_2,X_3)-2\bigr)_+ .
+\]
+In the lattice the pair ranks are $2p-p^2$, so the same alternating sum equals
+\[
+ \int_2^\infty (R_3(a)-3p+3p^2)\,da
+ \ \le\ -\tfrac12\int_2^\infty (q-3p^2)\,da<0 .
+\]
+The tails are integrable by the finite first moments. Thus even a model allowed to change the marginal laws cannot reproduce all seven nonconstant height readings.
+
+\head{One reading if the pairs are specified.} In a proposed model with the correct pair laws, the six proper nonempty subsets already have their required values. The sole measurement $L_{123}$ is strictly below the expected maximum with floor $2$ for every such model. This conclusion permits arbitrary three-way dependence.
+
+The sign is stable under small errors. If each of the seven nonconstant heights is measured within $\epsilon$, the alternating sum changes by at most $7\epsilon$.
+
+\newpage
+\sect{3.1}{What happens at the median}
+At the median there is a larger effect if we measure the intersection too. Put $U_i=A_i^0$ and choose the cut $H=M^h$ by specifying $c=\Phi(\sqrt2 h)$. On each $(M,A_i)$ grid
+\[
+ Z=\Phi(\sqrt2 M)\text{ is uniform on }[0,1],\qquad
+ \PP(X_i\ge0\mid M)=Z .
+\]
+This uses only $X_i=M+D_i$ from Section 1. The part of $U_i$ outside $H$ has rank $\int_0^c z\,dz=c^2/2$, and the part of $H$ outside $U_i$ has rank $\int_c^1(1-z)\,dz=(1-c)^2/2$.
+
+For the sum use (1). For the intersection start at $H$ and intersect successively with the three cuts. Each step costs at most $\dim H-\dim(H\cap U_i)$. We obtain, for every $c\in(0,1)$,
+\[
+ \dim\sum_i U_i\le 1-c+\tfrac32 c^2,\qquad
+ \dim\bigcap_i U_i\ge 1-c-\tfrac32(1-c)^2 .
+\]
+Choosing $1/3$ in the first inequality and $2/3$ in the second gives
+\[
+ \dim\sum_i U_i\le 5/6,\qquad \dim\bigcap_i U_i\ge 1/6.
+\]
+
+\result{The difference between the two geometric ranks is at most $2/3$. For every event triple with the same pair data, the probability of the union minus the probability of the intersection is exactly
+\[
+ 3\cdot\tfrac12-3\cdot\tfrac14=\tfrac34.
+\]
+The defect is at least $1/12$.}
+
+This is a lower bound on nondistributivity. By modularity the defect equals
+\[
+ \dim\big(U_3\cap(U_1+U_2)\big)
+ -\dim\big((U_3\cap U_1)+(U_3\cap U_2)\big).
+\]
+It measures the part of the third observer's cut accessible from the other two together beyond the sum of their separate overlaps with it. No exact value of either extremal rank is assumed.
+
+\newpage
+\sect{4}{A discrepancy tending to one}
+Let $N=N_n=\lceil e^{20n^2}\rceil$ for positive integers $n$. Use Section 1 with a sufficiently large alphabet each time. Put $a=6n$ and $h=n$. In (1), if $X_i\ge 6n$ while $M<n$ then $D_i>5n$. The centered normal of variance $1/2$ has upper tail bounded by $e^{-x^2}$ at $x\ge0$, by the exponential moment at $2x$. Thus
+\[
+ 0\le R_N(6n)\le e^{-n^2}+N e^{-25n^2}
+                    \le e^{-n^2}+2e^{-5n^2}.               \tag{3}
+\]
+In particular the rank of the whole span tends to zero.
+
+Now take \emph{any} family of events with individual masses $p=\overline\Phi(6n)$ and pair intersections $p^2$. This class is nonempty by the independent product model. If $Z$ counts the number of hits then
+\[
+ \E Z=Np,\qquad \operatorname{Var}(Z)=Np(1-p),\qquad
+ \PP(Z=0)\le\frac{1-p}{Np}.
+\]
+The last inequality follows by integrating $(Z-Np)^2$ over the event of no hits. The interval $[6n,6n+1]$ alone gives
+\[
+ Np\ \ge\ (2\pi)^{-1/2}\exp(2n^2-6n-1/2).
+\]
+The miss probability therefore tends to zero uniformly over the family. Together with (3) this proves Theorem B.
+
+\head{Why this works.} Each individual cut is very small. There are enough of them to make the expected number of hits enormous. Pairwise independence prevents all those hits from being concentrated on a small event. In the lattice, however, the single space $M^n$ absorbs almost every direction in every cut. Both statements follow from the same two-variable Gaussian integrals.
+
+\head{A fixed alphabet suffices.} Over any fixed prime alphabet $p_0$, take two blocks of $k$ digits and identify each block with $\mathbb F_{p_0^k}$. Every change of coordinates used in Section 1 is still a permutation of the block outcomes. Taking $k$ large gives the same result using binary coordinates alone.
+
+\newpage
+\sect{5}{Even the unshifted maximum separates}
+Write $J_N$ for the one-row height of the $N$ unshifted flags, with no extra column. It integrates $R_N(a)-\one_{\{a<0\}}$. In (1) choose $h=a-c$ at each level. Integrating the first term against the baseline gives $c$, the mean of $M+c$. The remaining integral is the mean length of the interval from $M+c$ to $X_i$ when positive. Thus
+\[
+ J_N\le c+N\E(D_i-c)_+,\qquad D_i\sim N(0,1/2).
+\]
+For $c=\sqrt{\log N}$ the excess is at most
+$N\int_c^\infty e^{-u^2}du\le 1/(2c)$.
+In particular
+\[
+ \limsup_{N\to\infty}\frac{J_N}{\sqrt{\log N}}\le1 .
+\]
+
+On any common probability space let $X_i$ have the same independent standard Gaussian pair laws. Write $Y_N=\max_i X_i$. For $0<\alpha<\sqrt2$ put $a=\alpha\sqrt{\log N}$. Then $N\overline\Phi(a)\to\infty$ by integrating the density over $[a,a+1]$. The counting argument of Section 4 gives $\PP(Y_N\ge a)\to1$, uniformly. Since $Y_N^-\le X_1^-$,
+\[
+ \E Y_N\ge a\,\PP(Y_N\ge a)-1/\sqrt{2\pi} .
+\]
+In the other direction use $\PP(Y_N>u)\le N e^{-u^2/2}$ above $u_0=\sqrt{2\log N}$. Integration yields $\E Y_N\le u_0+1/u_0$.
+
+\result{Uniformly over all joint extensions of the prescribed pair laws,
+\[
+ \frac{\E Y_N}{\sqrt{\log N}}\longrightarrow \sqrt2,\qquad
+ \liminf_{N\to\infty}\frac{\E Y_N-J_N}{\sqrt{\log N}}
+ \ \ge\ \sqrt2-1.
+\]
+The raw height gap is unbounded.}
+
+This is an upper estimate on the geometric growth rate. We do not know here whether the constant $1$ on the geometric side is attained. The result uses only pairwise independence on the probabilistic side.
+
+\newpage
+\sect{5.1}{Adding independent noise to every report}
+Suppose every observer also gets a private standard Gaussian contribution, scaled by the same fixed $\tau>0$. Implement this by adding paths on distinct fresh binary coordinates as in \emph{Context and heights}, Sections 6--6.1. Denote the resulting flags by $A'_i$. On each pair grid their scores are independent normals of variance $1+\tau^2$. On each comparison with $M$ the difference has law
+\[
+ X'_i-M\sim N(0,1/2+\tau^2).
+\]
+Indeed the external coordinate is independent of the original two-flag grid, and the sum has the grid score $X_i+\tau G_i$. Alternatively the same two conclusions follow by convolving the individual and pair cut ranks with the external Gaussian law. Only a pair at a time is required.
+
+Normalize the new scores to variance one and use the correspondingly rescaled common flag. The difference now has variance
+\[
+ s^2=\frac{1/2+\tau^2}{1+\tau^2}<1 .
+\]
+Choose $\sqrt2\,s<\alpha<\sqrt2$ and $0<\gamma<\alpha-\sqrt2\,s$. In (1) take $a=\alpha\sqrt{\log N}$ and $h=\gamma\sqrt{\log N}$. The common cut has rank tending to zero. The total upper estimate for all the remaining pieces is
+\[
+ N\exp\left(-\frac{(a-h)^2}{2s^2}\right)
+ =N^{1-(\alpha-\gamma)^2/(2s^2)}\longrightarrow0.
+\]
+The probability bound still tends to one by Section 5. The same height argument bounds the geometric leading coefficient by $\sqrt2\,s<\sqrt2$.
+
+\result{An arbitrarily large fixed amount of independent Gaussian noise on every input leaves the supremum of the span versus union discrepancy equal to one.}
+
+The number of readings needed can depend on $\tau$. This result does not interchange the limits in the number of readings and the noise variance. Nor does it require the joint law whose existence is being tested.
+
+The remaining sections ask how this discrepancy can be detected in an arithmetic object. The score comparison is global, while the measurements will all be at one prime.
+
+\newpage
+\sect{5.2}{Two infinite lists in the same object}
+We can keep all earlier observers as new ones arrive. Inside one fixed field object reserve countably many fair binary coordinates. On distinct fresh coordinates take normalized single-bit flags $B_i$. On other coordinates concatenate blocks of $2^k$ reports, $k=1,2,\ldots$, using two fresh $k$-bit words and slopes in $\mathbb F_{2^k}$ for block $k$. Denote the concatenated flags by $A_i$.
+
+Every pair in either list consists of independent standard Gaussian scores. This holds within a block by Section 1 and across blocks by disjointness. In fact the entire combined list has these same pair laws. For the $B_i$ all finite lists split with the independent product law by \emph{Context and heights}, Section 4.1. Equivalently its fresh-cut formula gives the recurrence for adding one cut to the preceding sum.
+
+\result{Fix $1<\alpha<\sqrt2$ and put $a_N=\alpha\sqrt{\log N}$. For the two fixed lists in this single object,
+\[
+ \dim\sum_{i\le N}A_i^{a_N}\longrightarrow0,\qquad
+ \dim\sum_{i\le N}B_i^{a_N}\longrightarrow1.
+\]
+Both limits hold along every growing prefix.}
+
+Indeed a prefix meets $m=O(\log N)$ blocks. With $h=(\alpha-1)\sqrt{\log N}/2$, use the sum of their midpoint cuts as the common space. The bound (1) becomes
+\[
+ m e^{-h^2}+N e^{-(a_N-h)^2}\longrightarrow0.
+\]
+For $B$ the exact rank is $1-(1-\overline\Phi(a_N))^N$, tending to one.
+
+The height separation also holds for these lists. At level $a$ use the sum of the $m$ midpoint cuts at $a-c$. Its rank is bounded by $\min(1,m\PP(M\ge a-c))$. Integrating against the baseline costs at most $c+O(1+\sqrt{\log m})$, by splitting at $a=c+\sqrt{\log m}$ and integrating the Gaussian tail. The $N$ remaining pieces cost at most $N\E(D-c)_+$ as in Section 5. Taking $c=\sqrt{\log N}$ proves the same leading bound. The $B$ heights have leading coefficient $\sqrt2$.
+
+This is a written strengthening of Theorem B. It concerns finite prefixes and uses no infinite join.
+
+\newpage
+\sect{6}{The arithmetic cost in individual layers}
+Use the assumptions, scaling conventions and proofs of \emph{The geometry at one prime}, Sections 1--2. Fix a prime $\ell$, let $L=o^r$ in the relevant arity, and put $\pi^s=\sigma_{-s}$ on lattices. For closed $A\subseteq R\subseteq L$ with $R$ pure, write
+\[
+ A[j]=A+\pi^j L,\quad r_j(A)=\rel(A,\pi^jL),\quad
+ C_n(A)=\pi^{-n}A\cap L .
+\]
+Let $\delta_j$ be the sum of the two directed relative dimensions after replacing the inputs by their depth-$j$ thickenings. The spaces $C_n$ increase inside $R$ by purity. Define
+\[
+ e_n=\delta_1(C_n(A),R)=\rk R-r_1(C_n(A)).
+\]
+By scaling, $r_j(C_n(A))=r_{n+j}(A)-r_n(A)$. Indeed the part of $A$ in $\pi^nL$ contributes precisely the difference on the right, and scaling it up gives $C_n(A)$. Hence $e_n$ is decreasing and nonnegative, and
+\[
+ \sum_{i=0}^{n-1}e_i=n\rk R-r_n(A)=\rel(R,A+\pi^n L).
+\]
+By (T8) this gives the exact identity, allowing infinity,
+\[
+ \boxed{\sum_{n\ge0}e_n=\rel(R,A).}                           \tag{4}
+\]
+For a fixed observation depth $j$ the error after $k$ divisions is exactly
+\[
+ \delta_j(C_k(A),R)=\sum_{i=k}^{k+j-1}e_i
+ \le\frac{j}{k+j}\rel(R,A) \qquad (k+j>0).
+\]
+The average over the last $j$ terms is at most the average over the first $k+j$.
+
+For $A=u\spc S$ and $R=\spc(uS)$ the arithmetic bound of the companion, equation (12), applies to constructible $S$ and integral $u$. Thus the entire cost $I(u,S)$ has a nonnegative expansion
+\[
+ I(u,S)=\sum_{\ell,n}(\log\ell)e_{\ell,n}<\infty.
+\]
+No integrality of an individual rank was used.
+
+\newpage
+\sect{7}{The image and the kernel lose the same amount}
+Let $P=\spc S$ and $R=\spc(uS)$ with $u$ integral, $A=uP$. In the input lattice set
+\[
+ K=P\cap\ker u,\qquad K_b=P\cap u^{-1}(\pi^b L_{\rm out}).
+\]
+Then $K$ is pure by (A4), and $K\subseteq K_b$. The ambiguity in solving the equation with finite precision has an exact form.
+
+\result{\textbf{Theorem C.} For integers $k,j\ge0$,
+\[
+ \delta_j(K_{k+j},K)
+ =\delta_j(C_k(uP),R)=\sum_{i=k}^{k+j-1}e_i .
+\]
+The extra kernel rank at precision $k+j$, seen at depth $j$, equals the missing image rank after $k$ divisions, seen at the same depth.}
+
+\head{Proof.} By the quotient rule (D3),
+\[
+ r_b(K_b)=b\,\rk P-r_b(A).
+\]
+Purity of $P$ and cancellation give
+$K_{k+j}\cap\pi^jL_{\rm in}=\pi^j K_k$.
+For cancellation on closed spaces see Section 2 of the companion. Split the depth $k+j$ rank at depth $j$ to get
+\begin{align*}
+ r_j(K_{k+j})
+ &=r_{k+j}(K_{k+j})-r_k(K_k)\\
+ &=j\,\rk P-r_{k+j}(A)+r_k(A).
+\end{align*}
+Subtract $r_j(K)=j(\rk P-\rk R)$ by global rank-nullity and (A4). The result is $j\,\rk R-r_j(C_k(A))$, as claimed. \hfill$\square$
+
+\head{A finite check.} For the scalar map $u=\ell^d$ on a full input, $A=\pi^d L$ and the losses are $1$ for $n<d$, then zero. Both errors above equal $\min(j,(d-k)_+)$. At $j=1$ and $d>0$, reducing the matrix first would turn this rank-one global map into zero. Order of operations is essential.
+
+Even without finite total cost, the increments in the companion's equation (3) tend to $\rk R$ by (D5), (T8) and (T9). Thus the two errors tend to zero as $k\to\infty$ at any fixed depth $j$.
+
+\newpage
+\sect{8}{One residue layer at one prime}
+Let $y_i$ be finitely many global filtrations, let $U_i=y_i^{a_i}$ be their upper cuts, and let $v$ be an integer matrix with columns $v_i$. Put
+\[
+ C=\prod_i U_i,\qquad A=v\spc C,\qquad R=\spc(vC).
+\]
+For positive integers $n$ prepare a closed space from the labeled local rays,
+\[
+ B_n=\sum_i v_i\,\sigma_{n-n^2a_i}\lambda_\ell(n^2 y_i).
+\]
+The common bias $n$ includes atoms at the threshold. Only the final observation is made at fixed depth.
+
+\result{\textbf{Theorem D.} For each fixed $j\ge1$ we have
+\[
+ \delta_j(B_n\cap L,R)\longrightarrow0 .
+\]
+In particular the single sequence of numbers
+\[
+ \boxed{\rel_\ell(B_n\cap L,\pi L)\longrightarrow\dim(vC)}
+\]
+recovers the global rank. No variation of the prime is necessary.}
+
+\head{Proof for finite flags.} Set $\epsilon=(n+j)/n^2$ and $R'=\spc(v\prod_i y_i^{a_i-\epsilon})$. Add the two thresholds as dummy levels. The terms at $a_i$ give $B_n\supseteq\pi^{-n} A$. All levels at or below $a_i-\epsilon$ contribute inside $\pi^jL$. Each higher term is contained in $\pi^{-b}R'$ for an integer $b\ge0$ large enough for the finitely many levels. This uses monotonicity of scaling, (A4), and commutation with integer powers of $\pi$ by typicality and cancellation.
+
+Intersecting with $L$ and using purity of $R'$ and modularity gives
+\[
+ C_n(A)[j]\ \subseteq\ (B_n\cap L)[j]\ \subseteq\ R'[j].
+\]
+The bound no longer contains $b$. Since $C_n(A)\subseteq R\subseteq R'$, the two directed errors therefore satisfy
+\[
+ \delta_j(B_n\cap L,R)
+ \le\sum_{i=n}^{n+j-1}e_i+j(\rk R'-\rk R).                  \tag{5}
+\]
+The first term follows from Section 6. The second uses purity of both upper spaces.
+
+\newpage
+\sect{8.1}{Removing the finite restriction}
+For each fixed $n,j$ approximate each score in $L^2$ by finite monotone rounding with cuts at $a_i$ and $a_i-\epsilon$ preserved. This is possible by making both points boundaries of cells, assigning the equality case to the upper cell, refining the mesh and sending the outer endpoints to infinity. Neither $R$ nor $R'$ changes.
+
+By (A4) the local lattice distances tend to zero at the fixed scale $n^2$. They dominate the directed relative dimensions at shift zero by the argument of the companion, Section 3.1. For each $i$ the fixed translation preserves those dimensions. Taking images, sums, intersection with $L$ and thickening are nonexpanding in each input by (D3) and modularity. Thus (5) passes to the limit. No uniform upper bound on the scores of the approximants is needed.
+
+The first term on the right tends to zero by Section 7. The second is bounded by
+\[
+ j\sum_i\big(\dim y_i^{a_i-\epsilon}-\dim y_i^{a_i}\big)
+\]
+by taking the image of the enlarged product. Left continuity sends this to zero, even at atoms. Taking $j=1$ and using $r_1(R)=\dim(vC)$ proves the scalar assertion. \hfill$\square$
+
+\head{An error bar.} For marked paths with positive standard deviations $\sigma_i$ we obtain
+\[
+ \left|\rel_\ell(B_n\cap L,\pi L)-\dim(vC)\right|
+ \le \frac{I(v,C)}{(n+1)\log\ell}
+     +\frac{n+1}{n^2}\sum_i\frac{1}{\sqrt{2\pi}\sigma_i}.
+\]
+A zero path contributes no cut error once $n$ is sufficiently large. The first term bounds only a shortfall. Summing the actual positive shortfall over $n\ge1$ and over primes with weights $\log\ell$ costs at most $I(v,C)$ by (4).
+
+\head{Scope.} This is a fixed-depth \emph{output} with unbounded preparation. The input rays and the allowed local operations before observation matter. One layer of separately reduced input data does not in general suffice.
+
+\newpage
+\sect{9}{Reading the obstruction locally}
+For an arbitrary finite construction introduce variables for each intermediate output and impose the defining linear equations. This gives $S=f(C\cap\ker v)$, where $C$ is a product of cuts with repetitions and whole spaces allowed. Clear denominators over $\mathbb Q$, taking $f$ to be the coordinate projection. Stack $w=(v,f)$ vertically. Projection onto the first coordinates of $wC$ gives
+\[
+ \dim S=\dim(wC)-\dim(vC).
+\]
+Thus two scalar sequences from Theorem D recover every construction rank. In particular the median comparison of Section 3.1 is visible.
+
+\head{The three-report experiment.} Use just the addition map $v=(1,1,1)$ with the three standard flags and $a_i=2$. The single reading at each scale tends to $R_3(2)$. All six lower-order numbers are known from the pair laws. For all sufficiently large $n$ the observed value therefore lies strictly below $3p-3p^2$, a lower bound for every compatible probability union. This conclusion applies at \emph{every} prime of any arithmetic object. Nothing must be averaged over primes.
+
+\head{An explicit separation of limits.} Let $\epsilon>0$. Choose a finite family by Section 4 for which $R_N<\epsilon$ while all compatible probability unions have mass $>1-\epsilon$. Fix any prime. Then choose the scale so that the readout error is $<\epsilon$. The measured rank lies below $2\epsilon$ while every probability union is above $1-\epsilon$. The error estimate in Section 8.1 depends on the number of columns. This argument does not claim a single uniform scale for all $N$.
+
+\head{Two ways of obtaining the same number.} An entirely global reading of $R_3(a)$ uses the column of the zero path at a movable shift $s$. Differentiating the filled height of the three inputs shifted by $-a$ from the left at $s=0$ gives $1-R_3(a)$ by \emph{Context and heights}, Section 8. The same dimension is thus determined by a one-sided derivative in the global geometry and by a fixed-depth limit in each local geometry.
+
+The next argument gives a direct matrix version of the local height limit. It does not require differentiation.
+
+\newpage
+\sect{9.1}{Matrix heights at one prime}
+Suppose $v$ has $r$ rows and contains every unit column. Absorb all real shifts into the input flags $y_i$. Write $C_a=\prod_i y_i^a$ and
+\[
+ J=\int_\R\left(\dim(vC_a)-r\one_{\{a<0\}}\right)da,\qquad
+ \Delta(t)=\ind_L\sum_i v_i\lambda_\ell(t y_i),
+\]
+where $\ind_L B=\rel(B,L)-\rel(L,B)$. The image is a lattice by (T2), since the matrix has an integral section.
+
+\result{For $t>0$ one has $\Delta(t)/t\le J$, with convergence to $J$ as $t\to\infty$ at the chosen prime.}
+
+For finite flags pool the levels $a_0<\cdots<a_b$ and write $P_i=\spc C_{a_i}$, $R_i=\spc(v C_{a_i})$. The local sum is the sum of the $\pi^{-t a_i}vP_i$. Commutation of scaling with a closed image follows by thickening both sides at every large depth, applying (T4) to the image plus the target thickening, and using (T7),(T8). The bottom term is $\pi^{-ta_0}L$.
+
+Replacing each $vP_i$ by $R_i$ enlarges the sum. In this pure nested comparison the gain at step $i>0$ is exactly $t(a_i-a_{i-1})\rk R_i$. Indeed the preceding sum contains $\pi^{-ta_{i-1}}R_i$ and lies in $\pi^{-ta_{i-1}}L$. Purity identifies the intersection. The resulting index is $tJ$.
+
+For the actual sum the same preceding upper containment gives a gain at least
+\[
+ \rel\big(vP_i,\pi^{t(a_i-a_{i-1})}L\big).
+\]
+Divided by $t$ this tends to $(a_i-a_{i-1})\dim(vC_{a_i})$ by the matrix slope formula in the companion, Section 2. This proves both claims for finite flags.
+
+For arbitrary inputs, changing them changes $J$ by at most the sum of their flag distances, by integrated rank contraction. The same bound holds for $\Delta(t)/t$ by (D3), the directed comparison in Section 3.1 of the companion and scaling. Finite approximation completes the proof.
+
+\newpage
+\sect{9.2}{A shared budget for a join and a meet}
+Here is a refinement of the path estimate (10) in \emph{The geometry at one prime}. Absorb scale and translation into the two path flags $y,z$. Let $A=\lambda(y)$, $C=\lambda(z)$, $B=A+C$, $M_0=A\cap C$. Define $J_0=\lambda(y\vee z)$ and $K_0=\lambda(y\wedge z)$ by pointwise joins and meets of cuts. Write $O_a=\pi^{-a}o$. We claim
+\[
+ \boxed{\frac{d_X(J_0,B)^2+d_X(M_0,K_0)^2}{2}
+ \le\int_\R D_\ell(y^a,z^a)\,da .}                         \tag{6}
+\]
+The join and meet cuts are left continuous by rank contraction, with score laws of the pairwise maximum and minimum. Both $B$ and $M_0$ belong to $X_T$ since their two tail integrands are bounded by the sum of those for $A,C$ by modularity. For finite flags $K_0\subseteq M_0\subseteq B\subseteq J_0$. At threshold $a$ put
+\[
+ P=\pi^{-a}\spc y^a,\quad Q=\pi^{-a}\spc z^a,\quad
+ R=\pi^{-a}\spc(y^a+z^a),\quad H=B\cap R .
+\]
+Split the defect into $D^+=\rel(R,H)$ and $D^-=\rel(H,P+Q)$.
+
+\head{The meet estimate at a single level.} For $b\ge a$ let $P_b=\pi^{a-b}P$ and similarly $Q_b$. Set $E=A\cap P_b$, $F=C\cap Q_b$. By purity $E\cap O_a=P$ and $F\cap O_a=Q$. Moreover $A\cap O_b\subseteq E+O_a$. Indeed the terms above $a$ lie in a common enlargement of $P$, whose intersection with $O_b$ equals $P_b$. Lower terms lie in $O_a$, so modularity gives the inclusion. The same holds for $C$.
+
+For $\alpha(X)=\rel(X,O_a)$ the dimension formula in the quotient by $O_a$ gives
+\begin{align*}
+ \alpha((E+O_a)\cap(F+O_a))
+ &=\alpha(E)+\alpha(F)-\alpha(E+F)\\
+ &=\alpha(E\cap F)+\rel((E+F)\cap O_a,P+Q).
+\end{align*}
+The last equality follows by applying (D3) to addition on $E\oplus F$, then on $P\oplus Q$, or by subtracting dimensions above a common lower subspace where finite. Here $(E+F)\cap O_a\subseteq H$ by purity of $R$. Consequently
+\[
+ \alpha(M_0\cap O_b)-\alpha(M_0\cap P_b\cap Q_b)\le D^-. \tag{7}
+\]
+
+\newpage
+\sect{9.3}{Integrating the two parts}
+For consecutive pooled levels $c<d$, put $R_0=\spc(y^d+z^d)$ and $L_0=\spc(y^d\cap z^d)$. Decompose $\rel(J_0,\sigma_u B)$ for $u\ge0$ using the increasing chain of $O_d$. On each interval subtract the rank gain for $J_0\cap\sigma_u B$ from that for $J_0$. The latter gain is $(d-c)\rk R_0$ by purity. The retained gain is at least $\rel(\pi^{-d}R_0\cap\sigma_u B,O_c)$. Thus the difference is bounded by
+\[
+ f(u-d)-f(u-c),\qquad f(s)=\rel(R_0,\sigma_s B),
+\]
+by splitting $\pi^{-d}R_0$ at $O_c$ and using purity. Integration over $u\ge0$ yields $\int_c^d f(-a)\,da=\int_c^d D^+(a)\,da$, since $f$ vanishes sufficiently far to the right.
+
+For $\rel(M_0,\sigma_u K_0)$ instead use $O_{d+u}$. Write
+\[
+ G(s)=\rel(M_0\cap O_s,O_c)
+      -\rel(M_0\cap\pi^{-s}L_0,O_c),\qquad s\ge c .
+\]
+The interval contributes at most $G(d+u)-G(c+u)$. Indeed $\pi^{-(d+u)}L_0\subseteq\sigma_u K_0$, and its intersection with $O_{c+u}$ equals $\pi^{-(c+u)}L_0$. The retained gain is at least the gain of the second term of $G$. Both terms stabilize for large $s$, by boundedness and purity. Integrating yields $\int_c^d(G(\infty)-G(a))da$. For large $b$, put $T_b=M_0\cap\pi^{-b}L_0=M_0\cap P_b\cap Q_b$ by (A4). Splitting at $O_a$ gives $G(\infty)-G(a)=\alpha(M_0\cap O_b)-\alpha(T_b)$, bounded by $D^-(a)$ by (7).
+
+The exterior intervals have zero loss because the input flags fill the space below their bottom and vanish above their top. The reverse directed comparisons vanish by nesting. Summing the two estimates proves (6) for finite flags.
+
+\head{A finiteness detail.} The addition computation in Section 9.2 needs only finite dimensions above $O_a$. The two decompositions of $\rel(E\oplus F,P\oplus Q)$ use addition modulo $P+Q$ and its kernel, the antidiagonal of $E\cap F$ modulo that of $P\cap Q$. Split the image again at $(E+F)\cap O_a$.
+
+\newpage
+\sect{9.4}{Passage to arbitrary path flags}
+Apply the same nondecreasing rounding to both scores. Use a uniformly translated grid of mesh $\epsilon$, round down, and clip at outer grid points. The possible clipped indices can be fixed before choosing the offset. Over each retained interval the two original cuts are read at its upper endpoint. Outside the retained intervals both rounded flags are full or both zero. The mean of the integrated defect over offsets is therefore bounded by the unrounded integral, by integrating the sampled values over their grid cells. Choose an offset no worse than that mean.
+
+Let $\epsilon$ decrease to zero and the clipping endpoints tend to both infinities. The same rounding acts on the join and meet because it replaces thresholds by a common threshold. Thus all four flags converge in their $L^2$ distances. The local images converge by (A4). Local sums and intersections converge in both directed dimensions at shift zero by nonexpansion, hence also in all fixed shifted comparisons. The reverse dimensions stay zero in the limit, preserving nesting by (D4). Fatou in the distance integral proves (6). Measurability of the defect follows by increasing truncations as in the companion, Section 5.1.
+
+\head{A factor of two.} By modularity and preservation of single-flag indices the two index gaps $\ind J_0-\ind B$ and $\ind M_0-\ind K_0$ coincide. Denote their common value by $g$. Both directed dimensions equal $g$, and each is bounded by its corresponding distance. Thus $g^2\le\int D_\ell$. For original paths $x,x'$, apply this to $tF(x)$ and the translated $t(F(x')+s)$, where $+s$ translates scores. The common gap is $t g_\ell$ in the companion's notation. Changing variables on the right supplies one factor of $t$.
+
+\result{Using the entropy budget (9) of the companion gives
+\[
+ \sum_\ell(\log\ell)\,g_\ell^2
+ \le\frac{3c_G}{2t}\big(\norm{x}+\norm{x'}\big),\qquad
+ c_G=\int_\R b(\overline\Phi(a))\,da ,
+\]
+where $b$ is binary entropy in natural units.}
+
+This refinement is a written argument. The formal transport theorem in the package is a different estimate, with an explicit family of one-dimensional comparison hypotheses.
+
+\newpage
+\sect{10}{What the proof assistant checks}
+The accompanying Lean 4.28 package contains 27 modules. All passed an independent kernel replay, with standard axioms only in the 157 printed dependency reports. These are proofs of the statements at the interfaces in the source files. The following distinctions matter.
+
+\head{Three observers.} \texttt{Gaussian.Witness.three} uses the actual Gaussian density integrals at $2$. It proves nonexistence of the seven-number model from modularity, monotonicity, the displayed ranks and the three pair splittings of Section 2. The translation from the published path axioms to these data is the written argument of Sections 1--2. The formal result uses a set function on a powerset. Passing to the eight membership atoms handles general measurable events.
+
+\head{Many observers.} \texttt{Gaussian.Witness.many} combines a finite lattice cover inequality, the second moment calculation on arbitrary probability spaces and an asymptotic squeeze. It assumes the size and tail estimates, the escape bounds and the event masses. \texttt{Readings} proves the pair permutation and arbitrarily large families. The Gaussian interpretation and matching of the ranks and masses are supplied here. \texttt{HeightTest} proves the two integral signs under the displayed inputs. \texttt{Median} proves the $1/12$ bound given the two auxiliary cut estimates. The height growth and noise results are written proofs.
+
+\head{Arithmetic.} \texttt{Depth} and \texttt{Fibre} prove the series, window identity and estimates in an abstract tower. \texttt{Window} and \texttt{Readout} prove the enclosure, error and scalar recovery steps with explicit scaling, rank and approximation inputs. \texttt{MatrixHeight} derives the height limit given the layer presentation and approximation estimates. The source-to-interface translation and Sections 9.2--9.4 have no complete Lean proof here.
+
+\head{Source.} Ulam.ai, \paper{1}{\emph{Shtukas over Spec Z}}, especially \paper{11}{Definition 4.1}, \paper{13}{Definition 5.2}, \paper{18}{Definition 7.2} and \paper{55}{Question 4}. The companion notes are \emph{Context and heights}, \emph{Independence by selection} and \emph{The geometry at one prime}. The package guide records other conditional results and open steps. The work assumes the stated objects when needed and makes no priority claim.
+\end{document}

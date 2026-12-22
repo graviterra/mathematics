@@ -5,7 +5,7 @@
 | Area | Reproduction guides |
 |---|---|
 | Lattice and finite geometry | [Averkov](#averkovs-conjecture-8) · [Zakharov](#zakharovs-conjecture-in-dimension-five) · [Empty simplices](#empty-lattice-simplices) |
-| Reconstruction | [Reversible moves](#reversible-moves) · [Binary rings](#binary-rings) · [Arithmetic](#check-the-arithmetic-in-family-020) |
+| Reconstruction | [Independent composition](#independent-composition) · [Reversible moves](#reversible-moves) · [Binary rings](#binary-rings) · [Arithmetic](#check-the-arithmetic-in-family-020) |
 | Probability and physics | [Split Langevin](#split-langevin-dynamics) · [Gaussian filtrations](#gaussian-filtrations) · [Spin and resonance](#spin-and-resonance) |
 | Geometry | [Rings](#ring-geometry) · [Constraints](#constraints-and-uncertainty) · [Rounded distances](#check-a-molecular-shape-after-rounding) · [Families 012–019](#study-packages) |
 
@@ -20,6 +20,12 @@ python3 -B verification/check.py
 The checker verifies [file digests](SHA256SUMS), the paper and question indexes, [theorem names and links](../formalizations/THEOREMS.md) against the [register](../formalizations/manifest.json), local declaration lines and both listening files. It independently enumerates 256 projected words and counts the matches of the four-note stencils. For the original library it reads 87 package references. Match a downloaded ZIP to [the original checksums](records/stereolib-packages.sha256). For families 012–019 it checks the versioned paths in each guide against the [register](../formalizations/manifest.json) and totals the recorded assertion counts. The offline checker downloads nothing and does not verify remote files.
 
 The original [Stereolib library](../preprints/library.csv) is pinned to revision `9419aa0`. Two 14 December development archives supply the local geometry extracts. The [studies in families 012–019](../preprints/) use a [second Stereolib revision](https://github.com/graviterra/stereolib/commit/a03da418a67a4122d98554c581d9f0e74ff4c3f0). The [manuscript archive](../manuscript/) includes the drafts and verification data. All [106 study packages](packages/) are available offline and covered by the edition manifest. Use the package checksums to verify each ZIP. Where the register describes remote sources it still refers to the historical pinned revision.
+
+## Independent composition
+
+[Edition checksums](records/reconstruction.sha256) · [Proof and source inventory](../preprints/reconstruction/2026-12-22/VERIFICATION.md) · [Palomar preparation](../preprints/reconstruction/2026-12-22/palomar/)
+
+This edition compares 833 local modules against archived replay records. An additional 162 modules remain outside that set. The paper on integer delay separates the new forest proof from earlier machine-checked bounds.
 
 ## Reversible moves
 

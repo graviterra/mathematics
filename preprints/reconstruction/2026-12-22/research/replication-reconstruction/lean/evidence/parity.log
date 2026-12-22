@@ -1,0 +1,32 @@
+Isolated replay <checkout>/tmp/replication-proof.IJasgSOz
+777aaf27ff23c2232feb80c0d9b9854b7b1c08c830913f68aad44a75c738844c  TetraStereo/Replication/Contact.lean
+65a8c27894ef0ffe79d1d390541c789ac57a34db7313ba8a109a70b2f557cab4  TetraStereo/Replication/Parity.lean
+bounded Lean build: exact topological plan contains 2 modules
+bounded Lean build: dependency selection contains 2 modules
+  TetraStereo.Replication.Contact
+  TetraStereo.Replication.Parity
+MemoryMax=3221225472 MemorySwapMax=0
+bounded Lean build: exact topological plan contains 2 modules
+bounded Lean build: dependency selection contains 2 modules
+bounded Lean build: [1/2] TetraStereo/Replication/Contact.lean
+ℹ [943/943] Built TetraStereo.Replication.Contact (1.2s)
+info: TetraStereo/Replication/Contact.lean:82:0: 'Replication.FiniteBudget.contacts' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (943 jobs).
+bounded Lean build: [2/2] TetraStereo/Replication/Parity.lean
+ℹ [943/987] Replayed TetraStereo.Replication.Contact
+info: TetraStereo/Replication/Contact.lean:82:0: 'Replication.FiniteBudget.contacts' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [987/987] Built TetraStereo.Replication.Parity (1.7s)
+info: TetraStereo/Replication/Parity.lean:214:0: 'Replication.FiniteBudget.budget_helly' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/Parity.lean:215:0: 'Replication.FiniteBudget.premise_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/Parity.lean:216:0: 'Replication.FiniteBudget.parity_injection' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/Parity.lean:217:0: 'Replication.FiniteBudget.finite_helly' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (987 jobs).
+bounded Lean build: completed [2/2] modules
+replaying TetraStereo.Replication.Contact
+replaying TetraStereo.Replication.Parity
+MemoryPeak=447725568 SwapPeak=0
+replaying TetraStereo.Replication.Contact
+replaying TetraStereo.Replication.Parity
+TetraStereo/Replication/Contact.lean: OK
+TetraStereo/Replication/Parity.lean: OK
+Verified 2 modules from the same source snapshot

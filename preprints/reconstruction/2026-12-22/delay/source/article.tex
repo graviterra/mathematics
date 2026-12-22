@@ -1,0 +1,1157 @@
+\documentclass[11pt,letterpaper]{article}
+\usepackage[margin=1.10in,headheight=15pt,headsep=16pt,footskip=28pt]{geometry}
+\usepackage{amsmath,amssymb,amsthm,array,booktabs,xcolor}
+\definecolor{accent}{rgb}{0.01,0.32,0.32}
+\usepackage[colorlinks=true,linkcolor=accent,urlcolor=accent,citecolor=accent,bookmarksnumbered=true]{hyperref}
+\hypersetup{pdftitle={Weighted paths, joint margins and integer delay},
+ pdfauthor={Michael J Reale, Ph.D. and ChatGPT Astra (AI), Graviterra},
+ pdfsubject={Extremal margins under pairwise restrictions on additive scores}}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{corollary}[theorem]{Corollary}
+\newtheorem{proposition}[theorem]{Proposition}
+\theoremstyle{definition}
+\newtheorem{example}[theorem]{Example}
+\newcommand{\NN}{\mathbb{N}}
+\newcommand{\RR}{\mathbb{R}}
+\newcommand{\cost}{\operatorname{cost}}
+\newcommand{\supp}{\operatorname{supp}}
+\newcommand{\win}{\mathrm{win}}
+\newcommand{\word}{\lvert w\rvert}
+\newcommand{\tr}{^{\mathsf T}}
+\newcommand{\one}{\mathbf 1}
+\newcommand{\lean}[1]{\texttt{#1}}
+\setlength{\emergencystretch}{2em}
+\setlength{\parindent}{1.2em}
+\setlength{\parskip}{2pt}
+\raggedbottom
+\pagestyle{myheadings}
+\markright{\small\sffamily\textcolor{accent}{Graviterra}\quad Weighted paths, joint margins and integer delay}
+\title{\vspace{-2.3em}\bfseries Weighted paths, joint margins and integer delay}
+\author{Michael J Reale, Ph.D. \quad and \quad ChatGPT Astra\,{\small (AI)}\\[4pt]
+{\normalsize Graviterra}}
+\date{December 22, 2026}
+\begin{document}
+\maketitle
+\begin{abstract}
+An experiment adds the gains of selected probes against a fixed set of rivals.
+Each probe can beat at most one rival, and every pair has its own budget
+through which no word of probes beats both.
+We optimize over all real score tables subject to these conditions.
+The largest simultaneous margin of a probability distribution on probes
+is the reciprocal of the minimum total weight of increasing paths over
+all vertex orders. The same path minimum gives the shortest winning
+word when positive gains are constant within each row. The proof turns
+two-sided losses into disjoint pairs by a determinant-one argument,
+then orients the pairs without increasing total cost.
+
+For arbitrary gains we obtain exact integer delays on weighted odd cycles
+and cliques with one heavier edge. For forests we prove a simultaneous
+expected order bound with arbitrary thresholds. On stars we give an
+exact integral criterion and show that an integer split can fail. On general graphs the path formula
+is either always exact or has unbounded additive error for fixed
+numbers of rivals and probes.
+\end{abstract}
+
+\section{From pairwise restrictions to a joint win}
+
+Suppose a candidate has to outscore three rivals. No experiment of at
+most three readings can beat two at once. How many readings are needed
+to beat all three? Under additive scoring the sharp answer is thirteen.
+The answer holds even if arbitrarily many probe types are available and
+the positive gains against a single rival can vary from one reading to the
+next. For a probability distribution on the probes, with each gain capped
+at one, the sharp simultaneous margin is $1/13$.
+
+The relation between these two numbers is our subject. A strict win on
+every row can have arbitrarily small positive residuals. Normalizing an
+integer word into a probability distribution therefore need not give
+margin equal to the reciprocal of its length. To compare the optima we
+will first analyze a real optimization problem, then derive different
+counting inequalities for integer words.
+
+\subsection{The model}
+
+Let $I$ be a finite nonempty set and let $q=(q_{ik})_{i,k\in I}$ be a
+symmetric matrix of nonnegative integers with zero diagonal. We associate
+to it the graph $G$ whose edges are the pairs $ik$ with $q_{ik}>0$.
+A probe table has a finite nonempty column set $J$ and real entries
+$g_{ij}\le 1$ for $i\in I$, $j\in J$. Losses are unbounded.
+In an additive comparison, $g_{ij}$ is the candidate's score minus
+rival $i$'s score on probe $j$. The identity of the rival stays fixed
+throughout a comparison.
+
+Use $\NN=\{0,1,\ldots\}$. A word $w\in\NN^J$ has length
+$\word=\sum_j w_j$ and score vector $gw$. In particular, a word can
+use the same probe repeatedly. A table is \emph{legal} if every word
+of length at most $q_{ik}+1$ satisfies $(gw)_i\le0$ or $(gw)_k\le0$
+for each distinct pair $i,k$. In particular, taking single probes,
+each column has at most one strictly positive entry. A zero weight
+imposes no further restriction.
+A word wins if $gw>0$ coordinatewise. In terms of reconstruction,
+this means that adding the candidate to the rivals strictly changes the
+maximum observable total for that word.
+
+Write $\Delta_J$ for the probability simplex. We consider the optimal
+margin $\Gamma$ and the unrestricted integer delay $M$,
+\[
+ \Gamma=\sup_{J,g}\ \max_{p\in\Delta_J}\min_{i\in I}(gp)_i,\qquad
+ M=\min_{J,g}\ \min_{\substack{w\in\NN^J\\ gw>0}}\word,
+\]
+where in both formulas $J$ and the legal table $g$ may vary. An empty
+inner minimum has value $+\infty$. Write $M_{\rm row}$
+for the delay with the additional restriction that, for each $i$, all
+positive entries of row $i$ are equal to some $c_i>0$. The $c_i$ may
+differ from one another.
+
+\subsection{The path minimum}
+
+A total order $f$ on $I$ determines the following recurrence, evaluated
+from first to last. We write $j<_f i$ when $j$ precedes $i$.
+\begin{equation}\label{order}
+ a_i(f)=1+\sum_{j<_f i}q_{ij}a_j(f),\qquad
+ P(f)=\sum_i a_i(f),\qquad P=\min_f P(f).
+\end{equation}
+An increasing path has weight equal to the product of its edge weights.
+A single vertex counts as a path of weight one. Splitting by the last edge
+shows that $a_i(f)$ sums the weights of all increasing paths ending at $i$.
+In particular, reversing the order preserves $P(f)$, since path reversal
+preserves the weights. Minimizing over orders is equivalent to minimizing
+over acyclic orientations, by topological sorting.
+
+\begin{theorem}[Joint margin and row-constant delay]\label{main}
+For every input $q$ the supremum is attained and
+\[
+                  \boxed{\Gamma=1/P,\qquad M\le M_{\rm row}=P.}
+\]
+One legal table with $|I|$ probes achieves both equalities. For every
+legal table $g$ there is a single probability vector $\pi\in\Delta_I$
+such that $\sum_i\pi_i g_{ij}\le1/P$ for every probe $j$.
+\end{theorem}
+
+The remaining results concern unrestricted $M$. Put
+$B=|I|+\sum_{ik\in E(G)}q_{ik}$, counting each edge once. We prove
+$M\ge B$, with equality precisely for bipartite $G$. On an odd cycle
+the extra cost is the smallest product of consecutive edge weights.
+On a complete graph with all weights $q_0\ge1$ except one of weight
+$q_0+z$, the extra cost over the uniform clique is $z$.
+In each of these cases $M=P$. Sections~\ref{sec:criterion}
+and~\ref{sec:dichotomy} give a test on a fixed graph and an amplification
+theorem for the universal question.
+
+\paragraph{Earlier methods.}
+Wigderson and Yehudayoff \cite[p.~35]{WY} use the recurrence for
+unweighted directed paths starting at a vertex in a population recovery
+problem. Here the objective sums over vertices and we minimize over
+orientations. The graph problem also differs from optimizing the number of
+reachable ordered pairs \cite{HSY}. Two paths with the same endpoints
+contribute separately to~\eqref{order}. On a clique of order $m$ with all
+weights one, these two counts are $2^m-1$ paths including singletons and
+$\binom m2$ reachable pairs of distinct vertices. The balancing argument
+in Section~\ref{sec:criterion} is related to finite cancellation in
+qualitative probability \cite{HHI}. We use elementary separation and
+determinant-one subdivisions, giving the arguments below for the present
+constraints.
+
+\section{An attaining table and two reductions}\label{sec:reduce}
+
+\subsection{One design for a given order}
+
+Fix $f$ and index the probes by $I$. Define
+\begin{equation}\label{ordered}
+ g_{ij}=
+ \begin{cases}
+ 1 & j=i,\\
+ -q_{ij} & j<_f i,\\
+ 0 & i<_f j.
+ \end{cases}
+\end{equation}
+For $j<_f i$, a win at $j$ uses at least one copy of probe $j$.
+Winning also at $i$ then needs more than $q_{ij}$ copies of probe $i$.
+This proves legality. The word $a(f)$ gives score one everywhere.
+Moreover, if $w$ wins, its entries are integers satisfying
+$w_i\ge1+\sum_{j<_f i}q_{ij}w_j$. Induction along $f$ gives
+$w_i\ge a_i(f)$ for all $i$. Thus the attaining word is componentwise
+least on this table. Normalizing it gives margin $1/P(f)$.
+A minimizing order proves $\Gamma\ge1/P$ and $M\le M_{\rm row}\le P$.
+
+\begin{example}\label{three}
+For three vertices with every edge of weight two, one design is
+\[
+ g=\begin{pmatrix}1&0&0\\-2&1&0\\-2&-2&1\end{pmatrix},
+ \qquad
+ w=\begin{pmatrix}1\\3\\9\end{pmatrix}.
+\]
+The recurrence costs $13$ for every order. The unrestricted lower
+bound follows from either of the two families in Section~\ref{sec:exact}.
+\end{example}
+
+\subsection{A loss matrix}
+
+For both lower bounds we will find a vector $x>0$ and a nonnegative
+matrix $L$ with zero diagonal. For every $i\ne j$ the open cone
+\begin{equation}\label{cone}
+          m>L_{ij}n,\qquad n>L_{ji}m
+\end{equation}
+contains $(m,n)=(x_i,x_j)$ and contains no nonnegative integer point
+with $m+n\le q_{ij}+1$. The first variable counts probes beating $i$.
+The losses $L_{ij}$ are charged to row $i$ by probes beating row $j$.
+
+\begin{lemma}[Real frequencies]\label{compress}
+Given a distribution with margin $\delta>0$, we can choose such $L,x$
+with $x\ge\one+Lx$ and $\sum_i x_i\le1/\delta$.
+\end{lemma}
+\begin{proof}
+Divide the probability vector by $\delta$. Its cost is $1/\delta$ and
+all row totals are at least one. If the columns with nonzero coefficients
+are linearly dependent, take a dependence on this support. Choose its
+sign so that the sum of its coefficients is nonpositive. At least one
+coefficient is then negative. Move the current weights along this
+dependence until one first vanishes. All row totals remain fixed, and
+cost cannot increase. Repeat until the columns in use are independent.
+
+At most $|I|$ columns remain. Every row needs a positive entry and
+no column provides two. There is exactly one surviving column per row.
+Index it by that row and divide the row by its positive entry, which is
+at most one. This preserves signs of totals and gives diagonal one and
+off-diagonal entries $-L_{ij}$. The weights $x$ now satisfy the claimed
+inequalities. A short integer point in~\eqref{cone} would beat $i,j$
+using those two surviving probes, contrary to legality.
+\end{proof}
+
+\begin{lemma}[Row-constant positive gains]\label{compress-int}
+Given a winning word on a row-constant table, there are $L,x$ as above
+with $x\in\NN^I$, $x>Lx$ and $\sum_i x_i\le\word$.
+\end{lemma}
+\begin{proof}
+Divide row $i$ by $c_i$. Let $x_i$ count occurrences with positive
+score at $i$. Define $L_{ij}$ for $j\ne i$ as the least loss at $i$
+among probes beating $j$. These sets are nonempty. Replacing each loss
+by its minimum and ignoring columns positive nowhere gives
+$x>Lx$. The two probes attaining the opposing minima at $i,j$ each
+supply a full unit on their own row. Testing them together gives exactly
+the restriction~\eqref{cone}.
+\end{proof}
+
+In Lemma~\ref{compress-int} the residuals $x_i-(Lx)_i$ can be
+arbitrarily small. Their arithmetic after reducing the losses will
+suffice.
+
+\section{From two-sided losses to a vertex order}\label{sec:orient}
+
+\subsection{Adjacent integer rays}
+
+Fix a pair $i,j$ and write $Q=q_{ij}$. Plot the count pair in the
+order $(n,m)$, so its slope is the ratio of the count at $i$ to the
+count at $j$. Start with rays $(1,0)$ and $(0,1)$. Whenever the sum
+of the endpoint vectors has coordinate sum at most $Q+1$, insert that
+vector and retain the subinterval containing $(x_j,x_i)$. The inserted
+ray cannot coincide with the direction of this strict win, by
+\eqref{cone}. The determinant of the two endpoints stays one, and the
+sum of all four coordinates strictly increases at each step. The process
+ends with rays $(a,b),(c,d)$ satisfying
+\begin{equation}\label{rays}
+ ad-bc=1,\quad a,d\ge1,\quad
+ a+b,\ c+d\le Q+1,\qquad a+b+c+d\ge Q+2.
+\end{equation}
+
+The lower endpoint has slope at most $L_{ij}$, since it lies below the
+feasible direction and cannot beat both rows. Similarly $c/d\le L_{ji}$.
+Consequently we may decrease $L_{ij},L_{ji}$ to $b/a,c/d$.
+The new open cone still contains no prohibited integer point. The
+inverse endpoint matrix is integral, so every integer vector strictly
+between the rays is a positive integer combination of their generators.
+Its length is at least $Q+2$. Do this independently at every pair,
+retaining the letter $L$ for the resulting matrix.
+
+If $b=0$ then $a=d=1$ and $c=Q$. Similarly $c=0$ forces $b=Q$.
+Thus every pair is either one-sided with one nonzero loss $Q$,
+entirely zero, or \emph{mixed}, with $b,c>0$. In the mixed case
+\[
+               L_{ij}L_{ji}=\frac{bc}{1+bc}\ge\frac12.
+\]
+Since $x_j>L_{ji}x_i$, the term $L_{ij}x_j$ uses strictly more than
+half of $x_i$. Hence no vertex has two mixed neighbors.
+
+\subsection{The two-vertex calculation}
+
+For a mixed pair put $X=x_i$, $Y=x_j$ and
+\[
+ E=1+\sum_{k\ne i,j}L_{ik}x_k,\qquad
+ F=1+\sum_{k\ne i,j}L_{jk}x_k .
+\]
+All the coefficients in these external sums are integers.
+In the real case $X-(b/a)Y$ is at least $E$.
+In the integer case $X-(b/a)Y-(E-1)$ is positive and belongs to
+$a^{-1}\mathbb Z$. The same reasoning at $j$ gives in both cases
+\[
+ \begin{pmatrix}1&-b/a\\-c/d&1\end{pmatrix}
+ \binom XY
+ \ \ge\ \binom{E-1+1/a}{F-1+1/d}.
+\]
+The inverse matrix has rows $(ad,bd)$ and $(ac,ad)$. With
+$p=b+d-1$ and $r=a+c-1$ this implies
+\begin{equation}\label{pair}
+                        X\ge E+pF,\qquad Y\ge F+rE .
+\end{equation}
+Indeed the first row of the inverse gives the lower bound
+$ad(E-1)+bd(F-1)+d+b$, where $ad\ge1$ and $bd\ge b+d-1$.
+The second row is symmetric. Both $p,r$ are positive and
+$p+r\ge Q$ by~\eqref{rays}.
+
+A singleton vertex $i$ with no mixed neighbor satisfies
+$x_i\ge1+\sum_k L_{ik}x_k$ in either case, since an integer strict
+inequality with integral losses leaves at least one unit.
+
+\subsection{Orienting all pairs}
+
+\begin{lemma}\label{round}
+In either reduction of Section~\ref{sec:reduce} there is a total order
+$f$ with $P(f)\le\sum_i x_i$.
+\end{lemma}
+\begin{proof}
+Group each mixed pair into one block and leave the other vertices as
+singletons. A positive loss $L_{ik}$ between different blocks creates
+an arrow from the block of $k$ to that of $i$. On this arrow the least
+$x$-coordinate of the block strictly increases. For a singleton target
+this follows from the unit residual and the positive integer coefficient.
+For a mixed target both coordinates are at least $E+F$ by~\eqref{pair},
+and the external input $x_k$ occurs with coefficient at least one.
+Thus we can order the blocks so that all arrows run forward.
+
+Independently in each mixed block place $j$ before $i$ with probability
+$p/(p+r)$ and $i$ before $j$ with probability $r/(p+r)$. Keep the
+block order. Let $A_i$ denote the random path counts from~\eqref{order}.
+Proceeding through the blocks, we claim $\mathbb E A_i\le x_i$.
+At a singleton this follows by linearity of expectation. In a mixed
+block define $E',F'$ by replacing external $x_k$ with $A_k$ in $E,F$.
+They are determined by the earlier blocks and have expectations at most
+$E,F$. The two possible pairs of counts are
+\[
+                     (E'+QF',F')\quad\text{and}\quad(E',F'+QE').
+\]
+Conditionally on the earlier blocks, their mean is bounded componentwise
+by $(E'+pF',F'+rE')$, since $Q\le p+r$. Taking expectations and
+using~\eqref{pair} proves the claim. Some realization of the order has
+cost at most the expected total, as required.
+\end{proof}
+
+\begin{proof}[Proof of Theorem~\ref{main}]
+For positive margin $\delta$, Lemmas~\ref{compress} and~\ref{round}
+give $P\le1/\delta$. For row-constant integer wins,
+Lemmas~\ref{compress-int} and~\ref{round} give $P\le\word$.
+The table~\eqref{ordered} attains both bounds. Finally, for any fixed
+legal table the convex hull of its columns is disjoint from
+$(1/P,\infty)^I$. A separating functional bounded below on that
+orthant has nonnegative coordinates. Normalizing their sum to one
+gives $\pi$, since the infimum of the resulting functional on the
+orthant equals $1/P$.
+\end{proof}
+
+\paragraph{Where the integer argument changes.}
+With unequal positive gains in row $i$, the probe minimizing its loss
+against a neighbor can give very little benefit to $i$ itself. Thus
+there is no justification for assigning this probe a full unit of gain
+in Lemma~\ref{compress-int}. Support reduction in Lemma~\ref{compress}
+permits fractional frequencies. We now use the individual positions of
+an integer word instead.
+
+\section{A simultaneous count for arbitrary positive gains}\label{sec:charging}
+
+Fix any legal table and any winning word. Expand the word into
+distinguishable positions, one per occurrence, and discard positions
+positive nowhere. The remaining row totals are still positive.
+A position belongs to its unique positive row. Let $N_i$ count the
+positions of row $i$, so $\sum_i N_i\le\word$.
+
+\begin{lemma}[Activation]\label{charges}
+There exist nonnegative integer charges $d_{ij}$, zero away from edges,
+and an acyclic orientation of $G$ such that
+\begin{align}
+ X_i&=1+\sum_j d_{ij}\le N_i,\label{rowbudget}\\
+ X_i&\le d_{ij}+d_{ji},\qquad
+ q_{ij}(X_i-d_{ij})\le d_{ij}+d_{ji}
+             &&\text{on every arrow }i\to j.\label{activation}
+\end{align}
+\end{lemma}
+\begin{proof}
+On each row list its positions in decreasing order of positive gain,
+writing $p_i(s)$ for the $s$th gain. Initially only the first position
+on each row is active. The active positions will always form a prefix
+of length $X_i$. A position of row $i$ may pay its loss at $j$ only
+once on the edge $ij$. It can independently pay its loss at a different
+neighbor. We keep track of availability separately for each edge.
+
+We maintain that the losses used at $i$ pay for the gains of positions
+$1,\ldots,X_i-1$, in the sense that their sum of magnitudes is at least
+the sum of those gains. Paying for the next gain $p_i(X_i)$ permits
+activation of one more position. Such a position must exist, since the
+sum of all gains at $i$ strictly exceeds all losses there.
+
+Whenever an edge $ij$ has an available active position at each end,
+start a set $S$ with one such position from each. Write $s_i,s_j$
+for the prefix lengths at the start of the operation. While
+$|S|\le q_{ij}+1$, one of the two rows, say $i$, has nonpositive score
+on $S$. If $b_i$ positions have been newly activated at $i$ during
+this operation, then the positions from $i$ in $S$ contribute at least
+\[
+                           \sum_{s=s_i}^{s_i+b_i}p_i(s).
+\]
+The starting position has rank at most $s_i$, and all the other
+positions from $i$ in $S$ are the new ones. The losses supplied by the
+positions from $j$ in $S$ therefore cover all the gains charged at $i$
+in this operation, including the next one. Activate one more position
+at $i$, append it to $S$ and increase $d_{ij}$ by one, starting with
+all charges zero. Use the symmetric rule if the losing row is $j$.
+
+After $q_{ij}$ activations, mark all positions of $S$ except the last
+as used on this edge. The last appended position has supplied no loss.
+The argument is cumulative within an operation, and no loss from an
+earlier operation is reused. This proves the payment invariant and
+\eqref{rowbudget}. Repeating on eligible edges terminates because
+each operation strictly increases the total number of active positions.
+
+Let $b_{ij}$ count operations on $ij$ whose last activation was at $j$.
+Then
+\[
+ d_{ij}+d_{ji}=q_{ij}(b_{ij}+b_{ji}),\quad
+ b_{ij}\le d_{ji},\quad
+ \#\{\text{positions of }i\text{ used on }ij\}=d_{ij}+b_{ij}.
+\]
+Orient $i\to j$ when the active positions at $i$ are exhausted on
+that edge, choosing either direction if both ends are exhausted.
+Then $X_i=d_{ij}+b_{ij}$, proving~\eqref{activation}.
+For acyclicity let $h_i=\sum_{k\to i}d_{ik}$. On $i\to j$ we get
+$h_j\ge d_{ji}\ge X_i-d_{ij}\ge1+h_i$.
+\end{proof}
+
+The proof only tested subsets of the expanded positions. In particular,
+its lower bounds remain valid if one starts with a list of columns
+and imposes the prohibitions on subsets of positions in that list.
+
+\section{Exact unrestricted delays}\label{sec:exact}
+
+\subsection{A bound from a two-coloring}
+
+An arrow $i\to j$ from Lemma~\ref{charges} incurs a cost
+\[
+              d_{ij}+d_{ji}\ge q_{ij}
+              +q_{ij}\sum_{k\ne j}d_{ik}.
+\]
+Thus $\word\ge B$. The interaction term on the right pays for the
+failure of bipartiteness in a weighted form.
+
+\begin{theorem}[Cut bound]\label{cut}
+Let $H$ be a subgraph of $G$. On each edge $ij$ of $H$ put a
+nonnegative integer price $\lambda_{ij}$, at most $q_{ij}q_e$ for
+every other edge $e$ of $H$ incident with $i$ or $j$. Then
+\[
+            M\ge B+\min_{\chi:I\to\{0,1\}}
+               \sum_{\substack{ij\in E(H)\\\chi(i)=\chi(j)}}\lambda_{ij}.
+\]
+The minima for several subgraphs may be added when no edge is
+positively priced twice.
+\end{theorem}
+\begin{proof}
+Put $U_{ij}=\sum_{i\to k,\,k\ne j}q_{ik}$ and
+$Z_{ij}=d_{ij}U_{ij}+d_{ji}U_{ji}$. Summing the arrow costs and
+exchanging the order of summation gives
+\[
+           \word\ge\sum_i X_i
+             \ge B+\sum_{ij\in E(G)} Z_{ij}.
+\]
+Process the acyclic orientation in reverse topological order. Give a
+vertex color one if it has an outgoing neighbor of color zero in $H$,
+and color zero otherwise. The ends of a monochromatic arrow
+$i\to j$ in $H$ both have color one. Each has another outgoing edge
+in $H$, directed toward color zero. Consequently both $q_{ij}U_{ij}$
+and $q_{ij}U_{ji}$ are at least $\lambda_{ij}$. Since
+$d_{ij}+d_{ji}\ge q_{ij}$, the term $Z_{ij}$ pays this price. The
+same $Z$ works for every subgraph, even when the colorings differ.
+This proves additivity under the stated restriction.
+\end{proof}
+
+\begin{corollary}\label{bipartite}
+$M=B$ if and only if $G$ is bipartite. In that case $P=B$ as well.
+\end{corollary}
+\begin{proof}
+In a bipartition order put all of one color first. No increasing path
+has two edges. For a nonbipartite graph take $H=G$ with all prices
+one. Every coloring has a monochromatic edge.
+\end{proof}
+
+\begin{corollary}[Weighted odd cycles]\label{odd}
+If $G$ is an odd cycle with positive integer edge weights, then
+\[
+                M=P=B+\min_{v\in I} q_{v-1,v}q_{v,v+1},
+\]
+where indices are cyclic.
+\end{corollary}
+\begin{proof}
+Use $H=G$ with the minimum product as the price of every edge.
+For the upper bound delete a vertex attaining the minimum. The two
+ends of the remaining path have different colors in its bipartition.
+Put one color first, then the deleted vertex, then the other color.
+The unique increasing path of two edges goes through the deleted
+vertex. No increasing path is longer.
+\end{proof}
+
+For a triangle with edge weights $x,y,z\ge0$ these two corollaries
+give $M=P=3+x+y+z+\min(xy,yz,zx)$. For example on a five-cycle
+with consecutive weights $2,3,4,5,6$ the vertex and edge contributions
+sum to $25$. The lightest consecutive pair adds $6$, giving delay $31$.
+
+\subsection{A bound from a comparison graph}
+
+Fix the orientation supplied by a winning word. In this subsection
+we use the reverse topological order for counting paths. Reduce the
+weights to integers $0\le t_{ij}=t_{ji}\le q_{ij}$ and let
+\[
+              p_i=1+\sum_{i\to j}t_{ij}p_j .
+\]
+These numbers count paths in the orientation starting at $i$.
+
+\begin{lemma}\label{potential}
+Suppose $p_i\ge(t_{ij}+1)p_j$ whenever $i\to j$ and $t_{ij}>0$.
+Then
+\[
+                  \word\ \ge\ \sum_i p_i+
+                         \sum_{ij\in E(G)}(q_{ij}-t_{ij}).
+\]
+\end{lemma}
+\begin{proof}
+On an arrow write $a=d_{ij}$, $b=d_{ji}$, $Q=q_{ij}$ and $t=t_{ij}$.
+Because $X_i-a\ge1$, inequality~\eqref{activation} yields
+\[
+              a+b\ge Q(X_i-a)\ge t(X_i-a)+(Q-t).
+\]
+If $t>0$, multiply by $p_j$ and use $(p_i-p_j)a\ge t p_j a$.
+If $t=0$, use $p_i,p_j\ge1$ and $a+b\ge Q$. Thus in both cases
+\[
+                     p_i a+p_j b\ge t p_j X_i+(Q-t).
+\]
+Summing over the arrows gives
+$\sum_i p_i(X_i-1)\ge\sum_i (p_i-1)X_i+\sum_{ij\in E(G)}(q_{ij}-t_{ij})$.
+Cancel and apply $\word\ge\sum_i X_i$.
+\end{proof}
+
+\begin{theorem}[Cliques]\label{clique}
+Let $G$ be complete on $m$ vertices and suppose $q_{ij}\ge q_0\ge1$
+for $i\ne j$, with $q_0$ an integer. Then
+\[
+       M\ge\sum_{s=0}^{m-1}(q_0+1)^s+
+                   \sum_{ij\in E(G)}(q_{ij}-q_0).
+\]
+If at most one edge exceeds $q_0$, equality holds and $M=P$.
+\end{theorem}
+\begin{proof}
+Use $t_{ij}=q_0$ on all edges. In reverse topological order the $p_i$
+are $1,q_0+1,\ldots,(q_0+1)^{m-1}$ by induction, so the growth
+condition in Lemma~\ref{potential} holds. For equality place the endpoints
+of the exceptional edge first and last. No increasing path that uses
+this edge uses another edge. Its excess weight is counted exactly once.
+\end{proof}
+
+\paragraph{A geometric interpretation.}
+Let $h\ge2$ be integral. Suppose $m$ open affine halfspaces contain the
+barycenter of a simplex with $n$ vertices. If
+$n<1+h+\cdots+h^{m-1}$, some face on at most $h$ vertices has its
+barycenter in at least two of the halfspaces. Indeed use the defining
+affine forms on the vertices as the score table, scaling rows to cap gains
+at one. Failure would make the distinct-position restrictions hold with
+$q_0=h-1$. Lemma~\ref{charges} and the clique bound apply to exactly
+these restrictions. The construction~\eqref{ordered}, with columns
+expanded according to $a(f)$ and their entries extended affinely from
+the vertices, shows sharpness.
+
+\section{A finite criterion with no real score variables}\label{sec:criterion}
+
+For a fixed graph with $P\ge2$ put $n=P-1$. Consider words in
+$\NN^n$ on $n$ distinguishable positions. For every pair $i\ne j$
+and every word $v$ with $1\le |v|\le q_{ij}+1$, mark at least one
+of $i,j$ as losing that word. Write $D_i$ for the set of all words
+marked at row $i$. These sets are finite.
+
+Call a row \emph{balanced} if some distinct words
+$v_1,\dots,v_s\in D_i$, where $1\le s\le n$, admit positive integer
+multiplicities $b_\ell$ such that
+\[
+                       \sum_{\ell=1}^s b_\ell v_\ell=m\one
+                    \qquad\text{for some integer }m>0 .
+\]
+The right-hand side uses every position equally often.
+
+\begin{theorem}[Marking criterion]\label{criterion}
+$M=P$ if and only if every marking has a balanced row.
+\end{theorem}
+\begin{proof}
+If there is a win of length at most $n$, split its occurrences into
+individual columns and pad to $n$ with zeros. Every word on these columns
+maps to an original word of no larger length. Mark an actual losing
+endpoint for each required pair and word. A balance on any row would
+sum its nonpositive scores to the strictly positive score on $m$
+copies of the full word.
+
+Conversely, a row is balanced precisely when
+\[
+                    \one\in\operatorname{conv}
+                     \{ n v/|v|:v\in D_i\}.
+\]
+To see the less immediate implication, choose a convex expression with
+minimal support. Its points are affinely independent in the hyperplane
+of coordinate sum $n$, so at most $n$ occur. The coefficients are
+rational by uniqueness in a rational linear system. Absorb the
+normalizations and clear denominators. The reverse direction follows
+by equating coordinate sums.
+
+Suppose a marking has no balanced row. For each nonempty $D_i$
+strictly separate the indicated hull from $\one$. Since all points
+have the same coordinate sum, adding a constant to every coefficient
+moves the separating threshold to zero. This gives a row positive
+on $\one$ and nonpositive on $D_i$. Use an all-ones row for empty
+$D_i$. Rescale each row by a positive factor to cap gains at one.
+The markings enforce the pair prohibitions, including the singleton
+tests. These rows make a legal table won by $\one$ in $n$ positions.
+\end{proof}
+
+Although the integer multiplicities in a balance carry no prescribed
+bound, the criterion requires only finitely many rational convex hull
+tests. When $P=1$ the single vertex already gives $M=1$.
+
+\section{Amplification and the universal question}\label{sec:dichotomy}
+
+Give each vertex an integer price $c_i\ge0$ and threshold $r_i\ge0$.
+For any word with $(gw)_i>r_i$ on all rows let
+$N_i=\sum_{j:\,g_{ij}>0}w_j$. The price of its positive positions is
+$S=\sum_i c_i N_i$. For an order $f$ define the counts with demands
+$1+r_i$ by
+\[
+                  x_i(f)=1+r_i+\sum_{j<_f i}q_{ij}x_j(f).
+\]
+
+\begin{theorem}[Dichotomy]\label{gap}
+The following assertions are equivalent.
+\begin{enumerate}
+\item[(i)] Every finite weighted graph as above satisfies $M=P$.
+\item[(ii)] For each pair of positive integers $m,n$ there is a finite
+$L_{m,n}$ such that $P\le\word+L_{m,n}$ for every legal table on
+$m$ rows and $n$ probes and every winning word. The constant is
+independent of the weights and scores.
+\item[(iii)] For every choice of data, prices, thresholds and word
+as above, some order $f$ satisfies $\sum_i c_i x_i(f)\le S$.
+\end{enumerate}
+Moreover, if $\word<P$ for an ordinary winning word, append one
+vertex joined to every old vertex with the same weight $K$. For every
+integer $K\ge2(\word+1)$, the new graph satisfies
+$P_{\rm new}-M_{\rm new}\ge\lfloor K/2\rfloor$, witnessed using
+only one additional probe type.
+\end{theorem}
+
+\begin{proof}
+Clearly (i) implies (ii). Setting all prices to one and all thresholds
+to zero in (iii) gives (i), because $\sum_i N_i\le\word$ and the
+ordered design attains $P$. We prove that a violation of (iii)
+contradicts (ii).
+
+\smallskip\noindent
+\textit{Encoding prices.}
+First suppose $r=0$. Put $T=S+1$. All orders of the old vertices cost
+at least $T$ under the prices $c_i$, by integrality.
+For any integer $K\ge T$ append a vertex $v$ with edge weights
+$q_{iv}=Kc_i$. In the new row each old probe positive at $i$ scores
+$-Kc_i$ and all remaining old probes score zero. A new probe scores
+one at $v$ and zero elsewhere. A joint win at $i,v$ needs an old hit at
+$i$ and at least $Kc_i+1$ new probes. Deleting the new probes preserves
+all old pair comparisons. This proves legality. The old word, augmented
+by $1+KS$ new probes, wins.
+
+Every order of the enlarged graph has ordinary path cost at least
+$KT$. If $v$ follows all positively priced vertices, its count includes
+$K$ times at least the priced path cost of the restricted order, since
+inserting $v$ can only increase old counts. If $v$ precedes all of
+them, reverse the order, which preserves the ordinary total by symmetry.
+In the remaining case one positively priced vertex lies on each side
+of $v$. The resulting two-edge path weighs at least $K^2\ge KT$.
+Thus the difference between the new order minimum and the displayed
+winning length is at least
+\[
+                         KT-(\word+1+KS)=K-\word-1 .
+\]
+Letting $K$ grow contradicts (ii) with fixed numbers of vertices and
+probe types. Applied directly to an ordinary counterexample with prices
+one, this also gives the final assertion of the theorem.
+
+\smallskip\noindent
+\textit{Encoding thresholds.}
+Now suppose there is a violation with arbitrary $r$. Again put
+$T=S+1$. First append a vertex $u$ of price $T$, joined to each old
+$i$ with weight $r_i$. Old probes score zero at $u$. A new probe
+scores one at $u$ and $-r_i$ at each $i$. Any joint win at $i,u$
+uses a new probe and more than $r_i$ old probes by the unit cap.
+New probes cannot improve an old score, so all old restrictions hold.
+One copy of the new probe added to the given word yields a strict
+win with thresholds zero, at price $T+S$.
+
+Every order now costs at least $2T$ with zero thresholds. If $u$ is
+earlier than its positive-weight neighbors, its unit count supplies the
+extra input $r_i$ to all old rows that require it. Restricting the
+order to the old vertices gives old cost at least $T$ by the assumed
+violation, and $u$ itself costs $T$. Otherwise the count at $u$ is at
+least two and that vertex alone costs at least $2T$. Since $T+S<2T$,
+the enlarged table violates (iii) with zero thresholds. The first
+construction applies.
+\end{proof}
+
+The theorem leaves the universal equality open. It implies that a
+uniform additive estimate, however poor its dependence on the two
+finite sizes, would already prove equality. Conversely a violation of
+the priced assertion would suffice to refute equality, even if the
+original graph satisfies the ordinary delay formula. The amplification
+varies edge weights while keeping the enlarged vertex and probe sets
+fixed.
+
+\subsection*{The limitation of counting charges}
+
+Even a feasible array in Lemma~\ref{charges} need not come from a
+winning word. To see the obstruction, take a triangle on vertices $2,3,4$
+and join $0,1,5$ to the pairs $(2,3),(2,4),(3,4)$, respectively. Give
+all nine edges weight two. This graph is the $3$-sun. The array
+\[
+ d=\begin{pmatrix}
+ 0&0&2&8&0&0\\
+ 0&0&2&0&0&0\\
+ 0&0&0&0&0&0\\
+ 0&0&2&0&0&1\\
+ 0&6&2&8&0&4\\
+ 0&0&0&1&0&0
+ \end{pmatrix}
+ \qquad\text{gives}\qquad
+ X=(11,3,1,4,21,2).
+\]
+Direct substitution verifies~\eqref{activation} on orienting each edge
+from smaller $X$ to larger $X$. This charges only $42$ positions.
+In contrast, the order $(0,4,1,3,2,5)$ gives counts
+$(1,3,21,5,1,13)$ in vertex order, totaling $44$. The matching lower
+bound for arbitrary tables uses further constraints on the numbers
+of positive positions needed to cover losses from specified neighbors.
+We invoke the companion Lean theorem
+\lean{DelaySun.unrestricted} in module \lean{DelayExact} for this
+lower bound. The array alone would give a spurious candidate for
+$M<P$.
+
+\clearpage
+\section{A winning word without a simultaneous integer split}
+
+Consider a proposed way to prove the priced bound of
+Theorem~\ref{gap} at zero thresholds. Seek nonnegative integers
+$d_{ij}$, zero on the diagonal, with $X_i=1+\sum_j d_{ij}\le N_i$ and
+\begin{equation}\label{floors}
+ q_{ij}\le
+ \left\lfloor\frac{d_{ij}}{X_j-d_{ji}}\right\rfloor+
+ \left\lfloor\frac{d_{ji}}{X_i-d_{ij}}\right\rfloor
+ \qquad(i\ne j).
+\end{equation}
+The denominator counts the input at a vertex after excluding the
+charge from the opposite vertex. The companion theorem
+\lean{split\_order\_weighted} in \lean{SplitOrder} proves that such a split
+suffices for every nonnegative integer price vector. The following
+example rules out extracting this certificate from every winning word.
+
+\begin{proposition}\label{nosplit}
+There is a legal winning word on three vertices whose positive counts
+dominate a convex combination of order counts but admit no split
+satisfying~\eqref{floors}.
+\end{proposition}
+\begin{proof}
+Take vertices $C,A,B$ with $q_{CA}=4$, $q_{CB}=1$, $q_{AB}=0$.
+Use four probe types with the indicated multiplicities below.
+\[
+\begin{array}{c|rrrr}
+ &h&\ell&a&b\\ \hline
+ C &1&1/16&-1/4&-1/16\\
+ A &-3&0&1&0\\
+ B &-1&0&0&1\\ \hline
+ w &1&3&4&2
+\end{array}
+\qquad
+ gw=(1/16,1,1)\tr,\qquad N=(4,4,2)\tr .
+\]
+For the pair $C,A$ consider at most five probes. If $h$ occurs,
+winning at $A$ requires at least four $a$'s, leaving room only for
+one $h$ and giving zero on $C$. Without $h$, even four $\ell$'s
+cannot overcome one $a$. For $C,B$, a two-probe attempt must
+use $b$ with $h$ or $\ell$, giving zero at $B$ or $C$, respectively.
+The remaining restriction holds on singletons.
+
+Suppose a split exists. Write $X=X_C$, $u=d_{CA}$, $v=d_{CB}$,
+so $X=1+u+v\le4$. The two leaves can charge at most three and one,
+respectively, and all denominators are at least one.
+Thus~\eqref{floors} gives
+\[
+ 4\le u+\left\lfloor\frac{3}{X-u}\right\rfloor,\qquad
+ 1\le v+\left\lfloor\frac{1}{X-v}\right\rfloor .
+\]
+The first inequality forces $u\ge1$, hence $X\ge2$. The second
+then forces $v\ge1$. Now $X-u\ge2$ forces $u\ge3$, contradicting
+$X\le4$.
+
+Finally put $C$ first with probability $3/4$ and last with probability
+$1/4$. The expected count vector is
+\[
+       \tfrac34(1,5,2)+\tfrac14(6,1,1)
+             = (9/4,4,7/4)\le(4,4,2).
+\]
+For every nonnegative price vector one of these orders costs at most
+the given word. Thus the example preserves the priced bound.
+\end{proof}
+
+\clearpage
+\section{A sharp criterion for priced stars}\label{sec:star}
+
+The obstruction in Proposition~\ref{nosplit} already occurs on a star.
+Nevertheless the full priced conclusion of Theorem~\ref{gap} holds on
+every star. The key is to charge the leaves successively and to use one
+random number for all their positions in the order.
+
+Let $C$ be the center, let $i$ run over the leaves, and write
+$q_i=q_{Ci}>0$. Fix positive integer demands $b_j=1+r_j$ and budgets
+$N_j\ge b_j$ for all vertices. Use $x_j(f)$ from Theorem~\ref{gap}
+and put
+\[
+ c_i=\frac{N_i-b_i}{q_i},\qquad
+ g_*(u)=\int_0^u\frac{dv}{b_C+\sum_{i:\,c_i<v}q_i b_i}
+ \quad (u\ge0).
+\]
+
+\begin{theorem}\label{stars}
+The following three conditions are equivalent.
+\begin{enumerate}
+\item A distribution on orders has $\mathbb E x_j(f)\le N_j$ at every vertex.
+\item For every nonnegative integer price vector $\lambda$ some order
+satisfies $\sum_j\lambda_j x_j(f)\le\sum_j\lambda_j N_j$.
+\item $g_*(N_C)\ge1$.
+\end{enumerate}
+If $N_j$ counts the positions positive on row $j$ of a legal word
+with score strictly above $r_j$ on every row, all three conditions hold.
+\end{theorem}
+
+\begin{proof}[Proof of the equivalence]
+The first condition implies the second by averaging. Conversely, the
+first says $N$ belongs to the convex hull of the order vectors plus the
+nonnegative orthant. This set is closed since the hull is compact.
+A strict separator for a point outside it, bounded below on the set,
+has nonnegative entries. The separation inequalities on the finitely
+many orders remain strict after a sufficiently small nonnegative
+rational approximation. Clearing denominators contradicts condition 2.
+
+Under any distribution let $t_i$ be the probability that $i$ follows
+$C$. A leaf before $C$ contributes $q_i b_i$ to the center count.
+The probability that $j$ precedes $C$ and $i$ follows it is at least
+$(t_i-t_j)_+$, where $z_+=\max(z,0)$. Consequently
+\[
+ \mathbb E x_C=H_t(1),\qquad
+ \mathbb E x_i\ge b_i+q_i H_t(t_i),\qquad
+ H_t(v)=b_C v+\sum_j q_j b_j(v-t_j)_+ .
+\]
+Here and below the sum in $H_t$ is over leaves. Equality holds throughout
+if we draw $U$ uniformly on $[0,1]$ and put $i$ after $C$ exactly when
+$U\le t_i$. Within each side the order is arbitrary.
+
+\clearpage
+Since $H_t$ is strictly increasing with positive piecewise constant
+slope, its inverse $G_t$ has the formula
+\[
+ G_t(u)=\int_0^u
+ \frac{dv}{b_C+\sum_{j:\,H_t(t_j)<v}q_j b_j}.
+\]
+Indeed each change in slope of $H_t$ at $t_j$ occurs at $H_t(t_j)$
+in the inverse, with reciprocal slopes on the adjacent intervals.
+If condition 1 holds, $H_t(t_j)\le c_j$, whence $G_t\le g_*$.
+Now $N_C\ge H_t(1)$ gives $g_*(N_C)\ge G_t(N_C)\ge1$.
+
+Conversely put $a_i=\min(1,g_*(c_i))$. Reversing the same calculation
+shows $g_*^{-1}(v)=H_a(v)$ for $0\le v\le1$, since replacing
+$g_*(c_i)>1$ by $1$ has no effect on this interval. Thus
+$H_a(a_i)\le c_i$ and condition 3 gives $H_a(1)\le N_C$.
+The common uniform variable with $t=a$ realizes condition 1.
+\end{proof}
+
+\subsection*{What a winning word forces}
+
+Expand the word into positions as in Section~\ref{sec:charging}. A
+position belongs to the unique row on which it is positive, if any.
+For a set $S$ of vertices excluding $j$ let $F_j(S)$ be the least
+number of positions of $j$ whose gains strictly exceed $r_j$ plus all
+losses at $j$ from the positions belonging to $S$. Equivalently take
+the shortest qualifying prefix in decreasing order of gain. The strict
+total score and the unit cap give $b_j\le F_j(S)\le N_j$.
+
+\begin{lemma}[Prefix increments]\label{increment}
+For a set $S$ of leaves and $i\notin S$ a leaf, write
+$A=F_C(S)$, $B=F_i(\varnothing)$, $K=F_C(S\cup\{i\})-A$ and
+$L=F_i(\{C\})-B$. Then
+\[
+ q_i\le\lfloor K/B\rfloor+\lfloor L/A\rfloor,\qquad
+ K\ge q_i b_i(1-c_i/A)_+.
+\]
+\end{lemma}
+\begin{proof}
+Take the two prefixes of lengths $A+K$ and $B+L$. On their union
+the center score exceeds the old threshold $D$ consisting of $r_C$
+plus the losses from $S$, and the leaf score exceeds $r_i$.
+Divide the center row by its $A$th largest gain and cap positive
+entries at one. Its new score exceeds $A-1$. Indeed the first $A-1$
+original gains sum to at most $D$, and all later gains fit under
+the cap after division. Applying the same procedure with the $B$th
+gain on the leaf gives score greater than $B-1$. Positive rescaling
+and clipping preserve every prohibition.
+
+\clearpage
+Suppose the first inequality fails. Set $m=\lfloor K/B\rfloor+1$
+and $n=\lfloor L/A\rfloor+1$, so $m+n\le q_i+1$.
+We have two lists with counts strictly below $A+mB$ and $B+nA$
+and joint scores strictly above $A-1$ and $B-1$, respectively.
+Choose a largest subset using at most $m,n$ positions from the two
+lists and having both scores at most one. By legality at least one
+score is nonpositive.
+
+If the center score is nonpositive, at least $A$ center positions
+remain outside the subset by the score bound and unit cap. The subset
+uses the full $m$ center positions, since otherwise one more could
+be added. It also contains a leaf position, since the center gains
+are positive. Delete the subset. The remaining counts are strictly below
+$A+m(B-1)$ and $(B-1)+nA$, and the scores exceed $A-1$ and $B-2$.
+In particular $B>1$ since at least $A$ center positions remain.
+This reduces $B$ by one. A nonpositive leaf score similarly reduces
+$A$ by one. The resulting strict descent in positive integers is
+impossible. This proves the floor inequality. Using $B\ge b_i$ and
+$L\le N_i-B\le q_i c_i$ gives the second inequality.
+\end{proof}
+
+\begin{proof}[Proof of the final assertion of Theorem~\ref{stars}]
+Use $a_i=\min(1,g_*(c_i))$ as above and take leaves in increasing
+order of $c_i$, breaking ties arbitrarily. For the already processed
+set $S$, write
+\[
+ H_S(v)= b_Cv+\sum_{j\in S}q_j b_j(v-a_j)_+ .
+\]
+We claim $F_C(S)\ge H_S(1)$ throughout. Initially
+$F_C(\varnothing)\ge b_C$. For the next leaf $i$, if $a_i<1$,
+then $H_S(a_i)=H_a(a_i)=c_i$ since unprocessed breakpoints are
+at least $a_i$. Convexity and $H_S(0)=0$ give
+\[
+ c_i\le a_i H_S(1)\le a_i F_C(S).
+\]
+Lemma~\ref{increment} therefore supplies an increment of at least
+$q_i b_i(1-a_i)$, exactly the increment of $H_S(1)$. When $a_i=1$,
+monotonicity suffices. At the end $N_C\ge H_a(1)$ as required.
+\end{proof}
+
+\paragraph{The same inequality on any edge.}
+The floor bound used only the two rows involved. On an arbitrary graph
+take adjacent $i,j$ and sets $S,T$ both avoiding $i,j$. Set
+$A=F_i(S)$ and $B=F_j(T)$. Then
+\begin{equation}\label{prefix-all}
+ q_{ij}\le
+ \left\lfloor\frac{F_i(S\cup\{j\})-A}{B}\right\rfloor+
+ \left\lfloor\frac{F_j(T\cup\{i\})-B}{A}\right\rfloor .
+\end{equation}
+Indeed the old threshold at the second row is now $r_j$ plus the losses
+from $T$. The $B$th-gain rescaling in Lemma~\ref{increment} works with
+this threshold for the same reason as the $A$th-gain rescaling at
+the first row. The descent is unchanged.
+
+\clearpage
+\section{Simultaneous order bounds on forests}
+
+\begin{theorem}\label{forest}
+Suppose the positive edges of $G$ form a forest. Given a legal word
+with score strictly greater than $r_i$ at each vertex, there is a
+distribution on orders such that
+\[
+ \mathbb E\, x_i(f)\le F_i(\mathcal N_i)\le N_i
+ \qquad\text{at every vertex }i,
+\]
+where $\mathcal N_i$ is the neighbor set of $i$ and the demands in the
+recursion for $x$ are $b_i=1+r_i$. In particular the priced bound in
+Theorem~\ref{gap} holds for every forest.
+\end{theorem}
+
+The proof separates a local choice of probabilities, valid on every
+graph, from a joint sampling argument that uses the forest hypothesis.
+
+\begin{proof}
+\textit{Choosing the edge probabilities.}
+Let $\mathcal P$ be the product over edges of the intervals
+$p_{ij},p_{ji}\ge0$, $p_{ij}+p_{ji}=1$. Interpret $p_{ij}$ as the
+probability of $i\to j$. For $p\in\mathcal P$, order the neighbors of
+each $i$ by decreasing incoming probability $p_{ji}$, resolving ties
+arbitrarily. Write $\sigma$ for the collection of these local orders.
+Let $S_{ij}^{\sigma}$ be the set preceding $j$ at $i$, and define
+\[
+ A_{ij}^{\sigma}=F_i(S_{ij}^{\sigma}),\qquad
+ D_{ij}^{\sigma}=F_i(S_{ij}^{\sigma}\cup\{j\})-A_{ij}^{\sigma}.
+\]
+For a fixed $\sigma$ take the box $K_\sigma\subseteq\mathcal P$ of all
+$p'$ satisfying
+\[
+ q_{ij} p'_{ij} A_{ij}^{\sigma}\le D_{ji}^{\sigma}
+ \qquad\text{in both directions of each edge.}
+\]
+It is nonempty. The two upper bounds on $p'_{ij},p'_{ji}$ are
+nonnegative and sum to at least one by~\eqref{prefix-all}.
+
+Assign to $p$ the convex hull of the union of $K_\sigma$ over the
+collections $\sigma$ compatible with $p$. These values are nonempty,
+compact and convex. The graph of this correspondence is closed.
+Indeed, along any convergent sequence of pairs in the graph, pass
+to a subsequence on which the finite set of compatible collections
+is constant. Every such collection remains compatible at the limit
+by the weak ordering inequalities. The corresponding fixed convex
+hull is compact. Kakutani's fixed point theorem~\cite{Kakutani} thus
+gives a point $p$ in its assigned hull.
+
+\clearpage
+Write this fixed point as a convex combination of responses $p'$
+with their compatible $\sigma$, and let $\overline D$ be the same
+average of $D^\sigma$. Set $H_{ij}=\{k\in\mathcal N_i:p_{ki}>p_{ji}\}$.
+Every $S_{ij}^{\sigma}$ contains $H_{ij}$, so
+\begin{equation}\label{fixed-credit}
+ q_{ij}p_{ij}F_i(H_{ij})\le\overline D_{ji},\qquad
+ \sum_{k\in H_{ij}}\overline D_{ik}
+     = F_i(H_{ij})-F_i(\varnothing).
+\end{equation}
+The equality telescopes since $H_{ij}$ is an initial segment in every
+compatible order. It holds also with $H_{ij}$ replaced by $\mathcal N_i$.
+
+\smallskip\noindent
+\textit{Sampling on a tree.}
+Prescribe the local law at $i$ by taking a single uniform variable on
+$[0,1]$ and declaring $k\to i$ when it is less than $p_{ki}$.
+These incoming events are nested. The endpoint laws agree on each
+shared edge because $p_{ij}+p_{ji}=1$.
+
+Root each component. Sample the root's local pattern, then sample
+each child's pattern conditionally on the already chosen parent
+edge, independently across branches. This realizes every prescribed
+local law by induction from the root. Given the direction of any
+edge of positive probability, the patterns on its two sides are
+conditionally independent. Indeed the entire child side is generated
+from that direction and fresh randomness independent of the other
+side. All orientations of a forest are acyclic. Choose a topological
+order, so $x_i=b_i+\sum_{k\to i}q_{ki}x_k$.
+
+\smallskip\noindent
+\textit{Bounding the conditional counts.}
+For $p_{ij}>0$ we claim
+$\mathbb E[x_i\mid i\to j]\le F_i(H_{ij})$.
+Induct on the size of the component of $i$ after deleting $ij$.
+Conditionally on $i\to j$, the probability of $k\to i$ is
+$(p_{ki}-p_{ji})_+/p_{ij}\le p_{ki}$. It vanishes outside $H_{ij}$.
+On $k\to i$, the count $x_k$ is determined on the $k$ side of $ki$,
+which is smaller and conditionally independent of $i\to j$. Hence
+\[
+ \mathbb E[x_i\mid i\to j]
+ \le b_i+\sum_{k\in H_{ij}} q_{ki}p_{ki} F_k(H_{ki})
+ \le b_i+\sum_{k\in H_{ij}}\overline D_{ik}
+ \le F_i(H_{ij}).
+\]
+This includes the empty-sum base case, using $b_i\le F_i(\varnothing)$.
+Finally take unconditional expectations in the recursion for $x_i$.
+The same estimate over all neighbors, omitting null events, gives
+$\mathbb E x_i\le F_i(\mathcal N_i)$ by~\eqref{fixed-credit}.
+Averaging against any nonnegative prices proves the last assertion.
+\end{proof}
+
+\paragraph{What can be retained on cycles?}
+Tighten the response boxes to
+$q_{ij}p'_{ij}\le\lfloor D^\sigma_{ji}/A^\sigma_{ij}\rfloor$.
+Nonemptiness follows from~\eqref{prefix-all}, and the fixed point
+argument is unchanged. Put $a_{ij}=F_i(H_{ij})$. For $p_{ki}>0$
+some contributing order has $D^\sigma_{ik}\ge A^\sigma_{ki}\ge a_{ki}$.
+In any joint realization with the prescribed nested laws, $k\to i\to j$
+requires $p_{ki}>p_{ji}$ almost surely. The entire tie group of $k$
+lies in $H_{ij}$. Telescoping in that order gives
+$a_{ij}\ge 1+a_{ki}$. Thus every such realization is acyclic almost surely.
+
+On a bipartite graph a common uniform $U$ realizes the nested laws.
+Direct an edge from its left endpoint $i$ to its right endpoint $j$
+when $U<p_{ij}$ and the other way otherwise. The difficulty is the
+expected cost. For example, in this sampling rule a three-edge path
+directed right, left, right with marginal probabilities $3/4$ occurs
+for $1/4<U<3/4$, with probability $1/2>(3/4)^3$. This illustrates
+a correlation in the sampling rule alone. The tree argument uses the
+independence of the two sides of a conditioned edge, which a common
+threshold need not provide.
+
+\clearpage
+\section{Formal statements and scope}
+
+The Lean sources use \lean{TetraStereo/Replication}. Two further results
+clarify the units. For an integer target $t\ge0$, the least length giving
+at least $t$ on every row is $tP$, even with unequal gains. Indeed
+normalizing a nonempty word of length $n$ gives $t/n\le1/P$.
+Repeat the ordered word $t$ times, taking the empty word for zero.
+For a pentagon with consecutive weights $2,5,3,4,3$, the strict
+minimum is $5+17+6=28$ by Corollary~\ref{odd}. The order
+$E,C,A,B,D$ gives counts $(4,14,1,8,1)$ in alphabetical order.
+
+\begin{center}
+\small
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{.30\linewidth}>{\raggedright\arraybackslash}p{.25\linewidth}>{\raggedright\arraybackslash}p{.36\linewidth}@{}}
+\toprule
+Result & Lean module & Declaration\\
+\midrule
+Theorem~\ref{main} & \lean{GraphMargin} &
+ \lean{graph\_margin}, \lean{graph\_mixture}, \lean{graph\_delay}\\
+Absolute target & \lean{GraphExtrema} & \lean{graph\_extrema}\\
+Pentagon & \lean{GraphPentagon} & \lean{example\_value}\\
+Orientation bound & \lean{GraphNormal} & \lean{supplied\_normal}\\
+Lemma~\ref{charges} & \lean{DelayTriangleActive} & \lean{activation\_rows}\\
+Theorem~\ref{cut} & \lean{SplitBound} &
+ \lean{delay\_cut\_bound}, \lean{delay\_cut\_packing}\\
+Corollary~\ref{odd} & \lean{SplitExact} & \lean{odd\_cycle\_delay}\\
+Lemma~\ref{potential} and Theorem~\ref{clique} & \lean{SplitDense}, \lean{SplitHeavy} &
+ \lean{delay\_potential}, \lean{delay\_dense}, \lean{heavy\_edge\_delay}\\
+Theorem~\ref{criterion} & \lean{DelayTrade} & \lean{unrestricted\_iff}\\
+Theorem~\ref{gap} & \lean{SplitDichotomy} &
+ \lean{order\_iff\_bounded}, \lean{order\_iff\_priced}, \lean{cone\_amplification}\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+The archived records include separate Lean 4.28.0 kernel replays.
+A replay checks declarations against their imports. The formal proof
+of Lemma~\ref{round} eliminates one mixed edge at a time.
+Proposition~\ref{nosplit}, Theorems~\ref{stars} and~\ref{forest} and the
+cycle argument are written proofs. Lemma~\ref{increment} uses
+\lean{DelayRace} and extends the zero-threshold \lean{DelayPrefix}.
+
+\paragraph{Contributions.}
+Michael J Reale directed the research. ChatGPT Astra, an AI system,
+contributed to the mathematical arguments, Lean formalization and
+preparation of the manuscript.
+
+\begin{thebibliography}{9}
+
+\bibitem{HSY} S.~L. Hakimi, E.~F. Schmeichel and N.~E. Young.
+\href{https://www.cs.ucr.edu/~neal/publication/Hakimi97Orienting.pdf}
+{Orienting graphs to optimize reachability}.
+\emph{Information Processing Letters} \textbf{63} (1997), 229--235.
+
+\bibitem{HHI} M. Harrison-Trainor, W.~H. Holliday and T.~F. Icard III.
+\href{https://math.berkeley.edu/~mattht/papers/extension.pdf}
+{Inferring probability comparisons}. See the discussion of finite
+cancellation on pp.~3--4 of the linked manuscript.
+
+\bibitem{Kakutani} S.~Kakutani.
+\href{https://www.math.ucdavis.edu/~deloera/TEACHING/READINGSEMINAR/PAPERS/kakutanioriginal.pdf}
+{A generalization of Brouwer's fixed point theorem}.
+\emph{Duke Mathematical Journal} \textbf{8} (1941), 457--459.
+
+\bibitem{WY} A. Wigderson and A. Yehudayoff.
+\href{https://doi.org/10.1007/s10994-015-5489-9}
+{Population recovery and partial identification}.
+\emph{Machine Learning} \textbf{102} (2016), 29--56.
+\end{thebibliography}
+\end{document}

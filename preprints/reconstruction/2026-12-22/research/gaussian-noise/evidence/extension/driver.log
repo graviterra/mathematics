@@ -1,0 +1,72 @@
+Isolated replay <checkout>/tmp/gaussian-proof.z9PhjMxS
+f837021666fdd19743b8ee296906b5ea026fae1d3e25a64d41cbe7be99376741  TetraStereo/Gaussian/Square.lean
+881a58efb91f217cd2f5a4029c4bb45f99d9e2f4ba4afdc50a86dbe621b91185  TetraStereo/Gaussian/TensorCost.lean
+503909e6e019afa50c6745b254abcc5f7d4281a7b1ef78b031719ea583ac9497  TetraStereo/Gaussian/TensorWindow.lean
+8b6167b7092dee60e6b6b30956da7dedd7faa654e7e03864e2cb0124ef606f69  TetraStereo/Gaussian/Witness.lean
+bounded Lean build: exact topological plan contains 4 modules
+bounded Lean build: dependency selection contains 4 modules
+  TetraStereo.Gaussian.Square
+  TetraStereo.Gaussian.Witness
+  TetraStereo.Gaussian.TensorWindow
+  TetraStereo.Gaussian.TensorCost
+MemoryMax=5368709120 MemorySwapMax=0
+bounded Lean build: exact topological plan contains 4 modules
+bounded Lean build: dependency selection contains 4 modules
+bounded Lean build: [1/4] TetraStereo/Gaussian/Square.lean
+ℹ [2299/2299] Built TetraStereo.Gaussian.Square (3.1s)
+info: TetraStereo/Gaussian/Square.lean:81:0: 'GaussianNoise.Square.partial_coeff' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/Square.lean:82:0: 'GaussianNoise.Square.stable' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/Square.lean:83:0: 'GaussianNoise.Square.negative_square' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (2299 jobs).
+bounded Lean build: [2/4] TetraStereo/Gaussian/Witness.lean
+ℹ [2399/2399] Built TetraStereo.Gaussian.Witness (3.1s)
+info: TetraStereo/Gaussian/Witness.lean:101:0: 'GaussianNoise.Witness.two_directions' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/Witness.lean:102:0: 'GaussianNoise.Witness.replication_ae' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/Witness.lean:103:0: 'GaussianNoise.Witness.trine_probe' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/Witness.lean:104:0: 'GaussianNoise.Witness.trine_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (2399 jobs).
+bounded Lean build: [3/4] TetraStereo/Gaussian/TensorWindow.lean
+ℹ [2399/2400] Replayed TetraStereo.Gaussian.Witness
+info: TetraStereo/Gaussian/Witness.lean:101:0: 'GaussianNoise.Witness.two_directions' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/Witness.lean:102:0: 'GaussianNoise.Witness.replication_ae' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/Witness.lean:103:0: 'GaussianNoise.Witness.trine_probe' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/Witness.lean:104:0: 'GaussianNoise.Witness.trine_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2400/2400] Built TetraStereo.Gaussian.TensorWindow (3.0s)
+info: TetraStereo/Gaussian/TensorWindow.lean:129:0: 'GaussianNoise.TensorWindow.escape' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/TensorWindow.lean:130:0: 'GaussianNoise.TensorWindow.escape_rectangles' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/TensorWindow.lean:131:0: 'GaussianNoise.TensorWindow.containment' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/TensorWindow.lean:132:0: 'GaussianNoise.TensorWindow.no_replication' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/TensorWindow.lean:133:0: 'GaussianNoise.TensorWindow.common_side' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (2400 jobs).
+bounded Lean build: [4/4] TetraStereo/Gaussian/TensorCost.lean
+ℹ [2401/2417] Replayed TetraStereo.Gaussian.Witness
+info: TetraStereo/Gaussian/Witness.lean:101:0: 'GaussianNoise.Witness.two_directions' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/Witness.lean:102:0: 'GaussianNoise.Witness.replication_ae' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/Witness.lean:103:0: 'GaussianNoise.Witness.trine_probe' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/Witness.lean:104:0: 'GaussianNoise.Witness.trine_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2402/2417] Replayed TetraStereo.Gaussian.TensorWindow
+info: TetraStereo/Gaussian/TensorWindow.lean:129:0: 'GaussianNoise.TensorWindow.escape' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/TensorWindow.lean:130:0: 'GaussianNoise.TensorWindow.escape_rectangles' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/TensorWindow.lean:131:0: 'GaussianNoise.TensorWindow.containment' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/TensorWindow.lean:132:0: 'GaussianNoise.TensorWindow.no_replication' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/TensorWindow.lean:133:0: 'GaussianNoise.TensorWindow.common_side' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2417/2417] Built TetraStereo.Gaussian.TensorCost (3.0s)
+info: TetraStereo/Gaussian/TensorCost.lean:64:0: 'GaussianNoise.TensorWindow.increment' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/TensorCost.lean:65:0: 'GaussianNoise.TensorWindow.cross_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/TensorCost.lean:66:0: 'GaussianNoise.TensorWindow.stable_side' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (2417 jobs).
+bounded Lean build: completed [4/4] modules
+replaying TetraStereo.Gaussian.Square
+replaying TetraStereo.Gaussian.Witness
+replaying TetraStereo.Gaussian.TensorWindow
+replaying TetraStereo.Gaussian.TensorCost
+MemoryPeak=556085248 SwapPeak=0
+replaying TetraStereo.Gaussian.Square
+replaying TetraStereo.Gaussian.Witness
+replaying TetraStereo.Gaussian.TensorWindow
+replaying TetraStereo.Gaussian.TensorCost
+TetraStereo/Gaussian/Square.lean: OK
+TetraStereo/Gaussian/TensorCost.lean: OK
+TetraStereo/Gaussian/TensorWindow.lean: OK
+TetraStereo/Gaussian/Witness.lean: OK
+Verified 4 modules from the same source snapshot

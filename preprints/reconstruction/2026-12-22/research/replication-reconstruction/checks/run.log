@@ -1,0 +1,8 @@
+Products and generators: 2271 closures, 485 convex geometries
+Transpose, component counts and first Betti numbers: 19683 matrices
+Five labels: 219 count vectors through budget 9, all 8 stages agree
+Four probes, k=5, m=2: 14487 slice maxima, temporary budgets 6698..12002, identity at 12003
+Four probes, k=3, m=4: 231771 slice maxima, temporary budgets 18031..64004, identity at 64005
+Three probes: 7084 root witnesses and 308 individual exposures
+Oriented graphs on four vertices: 23040 labelled path-count checks
+All finite checks passed.

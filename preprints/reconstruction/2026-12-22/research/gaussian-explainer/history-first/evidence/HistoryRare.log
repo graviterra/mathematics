@@ -1,0 +1,15 @@
+MemoryMax=4294967296 MemorySwapMax=0
+bounded Lean build: exact topological plan contains 5 modules
+bounded Lean build: dependency selection contains 1 modules
+bounded Lean build: [1/5] TetraStereo/Combinatorics/HistoryRare.lean
+ℹ [682/682] Built TetraStereo.Combinatorics.HistoryRare (1.2s)
+info: TetraStereo/Combinatorics/HistoryRare.lean:151:0: 'Graviterra.HistoryRare.incidence' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/HistoryRare.lean:152:0: 'Graviterra.HistoryRare.sharp' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/HistoryRare.lean:153:0: 'Graviterra.HistoryRare.translate' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/HistoryRare.lean:154:0: 'Graviterra.HistoryRare.all_once' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/HistoryRare.lean:155:0: 'Graviterra.HistoryRare.fibreEquiv' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/HistoryRare.lean:156:0: 'Graviterra.HistoryRare.no_relation' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (682 jobs).
+bounded Lean build: completed [1/5] modules
+replaying TetraStereo.Combinatorics.HistoryRare
+MemoryPeak=376381440 SwapPeak=0

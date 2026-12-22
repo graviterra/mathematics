@@ -1,0 +1,97 @@
+Isolated replay <checkout>/tmp/replication-proof.xXeJ5Hyl
+265711a53b927f7337af21c3c00188e1137f8d531c8b91d7b853e1030fb62d2c  TetraStereo/Replication/TangentCap.lean
+d820a4daa53639654fe80daa100841033874aefb3cbafcf79688e1d22913702f  TetraStereo/Replication/TangentErrors.lean
+cd7488b2338e45caf1ab9dc54bca4d090b8ea778a8ba92635a1710534c6124bd  TetraStereo/Replication/TangentGrid.lean
+39615f1fe1d33ae4f86b6c35279bac8940fe7e9d8044b960377be5cf7689d30e  TetraStereo/Replication/TangentWitness.lean
+bounded Lean build: exact topological plan contains 4 modules
+bounded Lean build: dependency selection contains 4 modules
+  TetraStereo.Replication.TangentCap
+  TetraStereo.Replication.TangentWitness
+  TetraStereo.Replication.TangentGrid
+  TetraStereo.Replication.TangentErrors
+MemoryMax=3221225472 MemorySwapMax=0
+bounded Lean build: exact topological plan contains 4 modules
+bounded Lean build: dependency selection contains 4 modules
+bounded Lean build: [1/4] TetraStereo/Replication/TangentCap.lean
+ℹ [1315/1315] Built TetraStereo.Replication.TangentCap (1.8s)
+info: TetraStereo/Replication/TangentCap.lean:163:0: 'Replication.Tangent.barycenter' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/TangentCap.lean:164:0: 'Replication.Tangent.hit_of_cap' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/TangentCap.lean:165:0: 'Replication.Tangent.cap_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (1315 jobs).
+bounded Lean build: [2/4] TetraStereo/Replication/TangentWitness.lean
+ℹ [1315/1316] Replayed TetraStereo.Replication.TangentCap
+info: TetraStereo/Replication/TangentCap.lean:163:0: 'Replication.Tangent.barycenter' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/TangentCap.lean:164:0: 'Replication.Tangent.hit_of_cap' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/TangentCap.lean:165:0: 'Replication.Tangent.cap_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [1316/1316] Built TetraStereo.Replication.TangentWitness (1.0s)
+info: TetraStereo/Replication/TangentWitness.lean:157:0: 'Replication.Tangent.score_change' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/TangentWitness.lean:158:0: 'Replication.Tangent.raw_witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/TangentWitness.lean:159:0: 'Replication.Tangent.private_witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/TangentWitness.lean:160:0: 'Replication.Tangent.isolated' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/TangentWitness.lean:161:0: 'Replication.Tangent.peak_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (1316 jobs).
+bounded Lean build: [3/4] TetraStereo/Replication/TangentGrid.lean
+ℹ [1315/1317] Replayed TetraStereo.Replication.TangentCap
+info: TetraStereo/Replication/TangentCap.lean:163:0: 'Replication.Tangent.barycenter' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/TangentCap.lean:164:0: 'Replication.Tangent.hit_of_cap' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/TangentCap.lean:165:0: 'Replication.Tangent.cap_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [1316/1317] Replayed TetraStereo.Replication.TangentWitness
+info: TetraStereo/Replication/TangentWitness.lean:157:0: 'Replication.Tangent.score_change' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/TangentWitness.lean:158:0: 'Replication.Tangent.raw_witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/TangentWitness.lean:159:0: 'Replication.Tangent.private_witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/TangentWitness.lean:160:0: 'Replication.Tangent.isolated' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/TangentWitness.lean:161:0: 'Replication.Tangent.peak_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [1317/1317] Built TetraStereo.Replication.TangentGrid (2.4s)
+info: TetraStereo/Replication/TangentGrid.lean:176:0: 'Replication.Tangent.distance_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/TangentGrid.lean:177:0: 'Replication.Tangent.detects' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/TangentGrid.lean:178:0: 'Replication.Tangent.supplied_hit' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/TangentGrid.lean:179:0: 'Replication.Tangent.supplied_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/TangentGrid.lean:180:0: 'Replication.Tangent.labels_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/TangentGrid.lean:181:0: 'Replication.Tangent.basis_subset' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/TangentGrid.lean:182:0: 'Replication.Tangent.target_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/TangentGrid.lean:183:0: 'Replication.Tangent.hulls_disjoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (1317 jobs).
+bounded Lean build: [4/4] TetraStereo/Replication/TangentErrors.lean
+ℹ [1315/1356] Replayed TetraStereo.Replication.TangentCap
+info: TetraStereo/Replication/TangentCap.lean:163:0: 'Replication.Tangent.barycenter' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/TangentCap.lean:164:0: 'Replication.Tangent.hit_of_cap' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/TangentCap.lean:165:0: 'Replication.Tangent.cap_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [1316/1356] Replayed TetraStereo.Replication.TangentWitness
+info: TetraStereo/Replication/TangentWitness.lean:157:0: 'Replication.Tangent.score_change' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/TangentWitness.lean:158:0: 'Replication.Tangent.raw_witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/TangentWitness.lean:159:0: 'Replication.Tangent.private_witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/TangentWitness.lean:160:0: 'Replication.Tangent.isolated' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/TangentWitness.lean:161:0: 'Replication.Tangent.peak_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [1317/1356] Replayed TetraStereo.Replication.TangentGrid
+info: TetraStereo/Replication/TangentGrid.lean:176:0: 'Replication.Tangent.distance_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/TangentGrid.lean:177:0: 'Replication.Tangent.detects' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/TangentGrid.lean:178:0: 'Replication.Tangent.supplied_hit' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/TangentGrid.lean:179:0: 'Replication.Tangent.supplied_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/TangentGrid.lean:180:0: 'Replication.Tangent.labels_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/TangentGrid.lean:181:0: 'Replication.Tangent.basis_subset' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/TangentGrid.lean:182:0: 'Replication.Tangent.target_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/TangentGrid.lean:183:0: 'Replication.Tangent.hulls_disjoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [1356/1356] Built TetraStereo.Replication.TangentErrors (2.3s)
+info: TetraStereo/Replication/TangentErrors.lean:176:0: 'Replication.Tangent.near_unique' depends on axioms: [propext, Quot.sound]
+info: TetraStereo/Replication/TangentErrors.lean:177:0: 'Replication.Tangent.error_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/TangentErrors.lean:178:0: 'Replication.Tangent.error_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/TangentErrors.lean:179:0: 'Replication.Tangent.same_tests' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/TangentErrors.lean:180:0: 'Replication.Tangent.full_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/TangentErrors.lean:181:0: 'Replication.Tangent.shell_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/TangentErrors.lean:182:0: 'Replication.Tangent.family_size' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (1356 jobs).
+bounded Lean build: completed [4/4] modules
+replaying TetraStereo.Replication.TangentCap
+replaying TetraStereo.Replication.TangentWitness
+replaying TetraStereo.Replication.TangentGrid
+replaying TetraStereo.Replication.TangentErrors
+MemoryPeak=465702912 SwapPeak=0
+replaying TetraStereo.Replication.TangentCap
+replaying TetraStereo.Replication.TangentWitness
+replaying TetraStereo.Replication.TangentGrid
+replaying TetraStereo.Replication.TangentErrors
+TetraStereo/Replication/TangentCap.lean: OK
+TetraStereo/Replication/TangentErrors.lean: OK
+TetraStereo/Replication/TangentGrid.lean: OK
+TetraStereo/Replication/TangentWitness.lean: OK
+Verified 4 modules from the same source snapshot

@@ -1,0 +1,295 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>What survives a change of questions? · Graviterra</title>
+<style>
+:root{--ink:#182828;--teal:#07635b;--rust:#a14019;--paper:#f7f6ee;--line:#c7ccc0;--pale:#e1eee6}
+*{box-sizing:border-box}
+html{scroll-padding-top:1rem}
+body{color:var(--ink);background:var(--paper);font:17px/1.61 system-ui,sans-serif;margin:0}
+main,header,footer{max-width:1100px;margin:auto;padding:0 clamp(18px,5vw,60px)}
+header,.row{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:10px}header{padding-block:22px}header strong{letter-spacing:.13em}a{color:var(--teal);text-underline-offset:4px;text-decoration-thickness:1px}a:hover{color:var(--rust)}
+h1,h2,h3{font:normal clamp(2.1rem,4vw,3.2rem)/1.08 Georgia,serif;letter-spacing:-.035em;margin:.45em 0}
+h1{font-size:clamp(2.8rem,6.8vw,5.4rem);max-width:17ch}h3{font-size:1.65rem;letter-spacing:-.015em}
+p{margin:0 0 1em}p:last-child{margin-bottom:0}
+section,footer{border-top:1px solid var(--line);padding-block:clamp(34px,5.5vw,65px)}
+.split{display:grid;grid-template-columns:1fr 1fr;align-items:start;gap:clamp(20px,4vw,54px)}
+.split>*{min-width:0}
+.lead{font-size:clamp(1.13rem,2.2vw,1.35rem);line-height:1.48;max-width:52ch}
+.k,nav{font:600 12px/1.5 ui-monospace,monospace;letter-spacing:.075em;text-transform:uppercase;color:var(--rust)}
+nav,.toy{display:flex;flex-wrap:wrap;gap:10px 17px;margin-top:30px}
+.panel{background:#fffef8;border:1px solid var(--line);padding:clamp(16px,2.5vw,28px)}
+.wide{max-width:72ch}
+aside{border-left:3px solid var(--teal);padding:10px 0 10px 20px;margin:1.3rem 0}
+aside b{color:var(--teal)}
+.ink{background:var(--ink);color:var(--paper);padding:clamp(18px,3.5vw,40px)}
+.ink .k,.ink a{color:#bde0ce}.ink strong{color:#fcbd8f}
+table{width:100%;border-collapse:collapse;font-size:.94rem;font-variant-numeric:tabular-nums}
+td,th{text-align:left;vertical-align:top;padding:9px 5px 9px 0;border-bottom:1px solid var(--line)}
+td:last-child{padding-right:0}th{font-size:.85rem;color:var(--teal)}
+button{font:inherit;padding:.46em .78em;border:1px solid var(--teal);background:transparent;color:var(--teal);cursor:pointer;border-radius:4px}
+:focus-visible{outline:3px solid #c76021;outline-offset:4px}
+button[aria-pressed=true]{background:var(--teal);color:white}
+button:disabled{opacity:.46;cursor:default}
+.note{color:#495952;font-size:.88rem}.toy{margin:12px 0;gap:7px;align-items:center}
+#truth td,#truth th{font:15px/1.2 monospace;text-align:center;padding:6px 2px}
+#truth tr.repeat{background:#fce9d9}
+.formula{font:1.28rem/1.5 Georgia,serif;text-align:center;color:var(--teal);margin:1rem 0;padding:.6em;background:var(--pale)}
+#bars{display:grid;grid-template-columns:repeat(12,1fr);gap:4px;margin:1.2rem 0}
+#bars i{aspect-ratio:1;background:#e3e5dc;border-radius:2px}
+#bars .filled{background:var(--teal)}#bars .extra{background:var(--rust)}
+.row b{font-variant-numeric:tabular-nums;font-size:1.45em}
+.output{padding:14px 16px;background:var(--pale);margin-top:16px;font-size:1rem}
+label{display:block;margin:1em 0 .2em}input[type=range]{width:100%;accent-color:var(--teal)}
+.flow{list-style:none;counter-reset:num;padding:0}
+.flow li{display:grid;grid-template-columns:2.6rem 1fr;border-top:1px solid var(--line);margin:0;padding:18px 0}
+.flow li:before{counter-increment:num;content:counter(num,decimal-leading-zero);font:1rem ui-monospace,monospace;color:var(--teal);padding-top:5px}
+.flow li.open{background:#f8e5d6;padding-right:16px}.flow li.open:before{color:var(--rust);text-align:center}
+details{border-top:1px solid var(--line);margin-top:18px;padding-top:14px}
+summary{cursor:pointer;color:var(--teal);font-weight:650;margin-bottom:10px}.refs{font-size:.93rem;margin-top:1.3rem}
+@media(max-width:750px){.split{grid-template-columns:1fr}.panel{padding:17px}.toy{gap:6px}body{font-size:16px}.flow li{grid-template-columns:2.2rem 1fr}th,td{font-size:.84rem}button{padding:.5em .72em}}
+@media print{.split{display:block}body{font:11pt/1.5 Georgia,serif}h1{font-size:32pt}h2{font-size:22pt}.panel,.ink{break-inside:avoid;margin-block:1rem}.ink,.ink .k,.ink a,.ink strong{color:black;background:white}section{padding-block:15px}nav,button{display:none}#bars i{print-color-adjust:exact}h2,h3{break-after:avoid}}
+</style>
+<header><strong>GRAVITERRA</strong><span class=k>Mathematics &nbsp; / &nbsp; A reading guide</span></header>
+<main>
+<section id="start">
+<div class=k>From empty simplices to Gaussian geometry</div>
+<h1>What survives a change of questions?</h1>
+<p class=lead>You can describe the same experiment in several ways. Can you measure what it tells you without letting the choice of description change the answer?</p>
+<div class=split>
+<p>The Alpöge–Anonymous–Claude project supplied the mathematical framework. Our team built a direct solution for seven questions. A later, broader argument used their existence theorem.</p>
+<p><b>For the provenance question</b>, go to <a href="#alpoge">what came from where</a>. To understand how we got there, start with two coin tosses and see what a difference of one part in 24 revealed.</p>
+</div>
+<nav aria-label="Chapters"><a href="#rank">01 · Rank</a><a href="#pair">02 · 1/24</a><a href="#seven">03 · Seven</a><a href="#arithmetic">04 · Arithmetic</a><a href="#alpoge">05 · Alpöge</a><a href="#seed">06 · Seed</a><a href="#coin">07 · One geometry</a><a href="#status">08 · Proof status</a></nav>
+</section>
+<section id=rank>
+<div class=k>01 · The part we brought with us</div>
+<h2>When the lattice problem changed direction</h2>
+<div class=split><div>
+<p>In the empty-simplex project we already grouped polynomial functions by degree. Start with constants, allow linear terms, then quadratic terms. Each space contains the preceding one. That kind of nested family is called a <b>filtration</b>.</p>
+<p>For a bit x, the only possibilities are 0 and 1, so x² = x. A repeated bit adds no new degree-two information. With two bits the building blocks are 1, x, y and xy. They represent choosing neither bit, either bit, or both.</p>
+<p>What if each direction in that space gets a score, and we keep the directions above a threshold? That is the step from our earlier tool to the language of the Alpöge project.</p>
+</div>
+<div class=panel>
+<div class=k>Try it · Four directions</div>
+<h3>Raise the threshold</h3>
+<p>Give one point to x and two to y. A product gets both scores. Each independent direction counts for one quarter of the space.</p>
+<label for="cut">Keep scores of at least <b id="level">2</b></label>
+<input id="cut" type="range" min="0" max="4" value="2">
+<div id="basis" class="toy"></div>
+<div class="row"><span>Normalized rank</span><b id="portion"></b></div>
+<p class="note">A four-dimensional illustration. Increasing the threshold can only shrink the space.</p>
+</div></div>
+<aside><b>A cut</b> is the space left at one threshold. A <b>flag</b> is the whole nested family. <b>Rank</b> measures the size of each space. Here we divide its dimension by the original dimension. That gives one for the whole space.</aside>
+<p class=wide>A Gaussian flag with positive variance has the same fraction above each threshold as a bell curve. At its center, half the space remains. The rank shared by two cuts acts like the probability of clearing both thresholds. A pair of readings has a probability law. The whole family need not be ordinary random variables on a common sample space.</p>
+<p class=refs><a href="https://github.com/graviterra/mathematics/blob/480c20a008b0c852f6f0cb61741406577847a319/preprints/gaussian-flags/absolute-filtration/LEGACY.md">The degree argument</a> · <a href="https://github.com/graviterra/mathematics/blob/d27973dfe989a6cb87ef7d3ebf7c816dddff2543/preprints/gaussian-flags/absolute-filtration/README.md">The first release explicitly names the framework</a></p>
+</section>
+<section id=pair>
+<div class=k>02 · The experiment that changed what we tested</div>
+<h2>Two at a time, everything looked right.</h2>
+<div class=split><div>
+<p>Toss two fair coins independently. Let A and B be the results, coded 0 or 1. Let C be 1 when they differ and 0 when they match. This is called XOR.</p>
+<table><thead><tr><th>A</th><th>B</th><th>C = A XOR B</th></tr></thead><tbody><tr><td>0</td><td>0</td><td>0</td></tr><tr><td>0</td><td>1</td><td>1</td></tr><tr><td>1</td><td>0</td><td>1</td></tr><tr><td>1</td><td>1</td><td>0</td></tr></tbody></table>
+<p style="margin-top:1rem">Pick any two columns. Every possible pair appears once. Yet any two answers determine the third with certainty.</p>
+<p>We tried copying our geometric model of these readings twice, independently. We added corresponding scores and divided by √2 to keep their variance fixed. Every one- and two-column rank test in the example survived.</p>
+</div>
+<div class=panel>
+<div class=k>Replay our written calculation</div>
+<h3>The third column gave it away.</h3>
+<p>Measure the space spanned by all three upper halves. Each tile represents 1/24 of the total rank.</p>
+<div class=toy><button id="one" aria-pressed=true>Original</button><button id="two" aria-pressed=false>Two copies</button></div>
+<div id=bars aria-hidden=true></div>
+<div class=row aria-live=polite><span>Rank of the span</span><b id=span></b></div>
+<p id=change></p>
+<p class=note>The tiles show normalized dimensions, separate from the four coin outcomes. The failure applies to this particular way of duplicating the model.</p>
+</div></div>
+<p class=refs><a href="https://github.com/graviterra/mathematics/blob/480c20a008b0c852f6f0cb61741406577847a319/preprints/gaussian-flags/absolute-filtration/DOUBLING.md">How the rank went from 18/24 to 19/24</a> · <a href="https://www.ulam.ai/archive/shtukas-over-spec-z.pdf#page=11">Why the earlier framework requires this test</a></p>
+</section>
+<section id=seven>
+<div class=k>03 · A problem we could build directly</div>
+<h2>Which three questions are enough?</h2>
+<div class=split><div>
+<p>Now toss three coins. Ask about A, B or C separately, any of the three pairs, or all three. For a group of coins, answer 1 if an odd number are heads. That gives seven questions.</p>
+<p>There are 35 ways to choose three questions. Seven choices are redundant. A, B and AB tell you nothing about C. The other <strong>28</strong> let you recover every outcome. Each is a complete set of coordinates, called a frame.</p>
+<p>Within a frame, the three unit readings should behave like independent bell curves. Their geometric sum for forgetting all three bits at the same time should be the same whichever frame we choose.</p>
+<aside><b>What made the seventh difficult?</b> Two sequences of coordinate changes reached the same final question. We needed exactly the same subspace at every threshold. Two bell curves with the same shape could still sit in different places.</aside>
+</div>
+<div class=panel>
+<div class=k>Try it · Choose three questions</div>
+<p class=note>AB means “do A and B differ?” Unselect a question to replace it.</p>
+<div class=toy id=choices></div>
+<div class=toy><button id=good>Recover all</button><button id=bad>Hide C</button></div>
+<table id=truth><thead><tr><th scope=col>Coins</th><th scope=col>Answers</th><th scope=col>Possibilities</th></tr></thead><tbody></tbody></table>
+<div class=output id=recover aria-live=polite></div>
+</div></div>
+<p class=refs><a href="https://github.com/graviterra/mathematics/blob/480c20a008b0c852f6f0cb61741406577847a319/preprints/gaussian-flags/seven-closure/SEVEN.md">Our direct proof for the seven questions</a> · <a href="https://github.com/graviterra/mathematics/blob/480c20a008b0c852f6f0cb61741406577847a319/preprints/gaussian-flags/seven-closure/FORMAL.md">Exactly what Lean verified</a></p>
+</section>
+<section id=arithmetic><div class=k>04 · Why the kind of arithmetic mattered</div>
+<h2>Two different routes to the same seventh reading</h2>
+<div class=split><div>
+<p>After choosing signs, two routes give the directions (−1, −1, 1) and (−1, 1, −1). Their difference is (0, −2, 2). Over the rational numbers the two directions are distinct. But every entry of the difference is divisible by two.</p>
+<p>We worked modulo powers of two. Modulo 8, a product with three factors of 2 vanishes. Modulo 16 it takes four. In the actual construction that makes terms changing enough positions disappear. The remaining error in the cuts shrinks to zero.</p>
+</div><div class=ink>
+<div class=k>What the equality says</div>
+<h3>TG = G</h3>
+<p>G is the seventh flag. T swaps coordinates. The equation says that applying the swap leaves every threshold space of G unchanged.</p>
+<p><strong>Our proof constructs the restricted model directly.</strong> The limit has rational subspaces and exact independence for the required separate blocks. It does not need the Alpöge team’s general existence theorem.</p>
+</div></div>
+<aside><b>Why not build it over ordinary rational spaces from the start?</b> With the signed splitting rules imposed at every finite rational stage, we proved a positive lower bound on the average error. Increasing the dimension cannot make it vanish. The successful construction passes through finite rings first. The two results fit together.</aside>
+<p class=refs><a href="https://github.com/graviterra/mathematics/blob/480c20a008b0c852f6f0cb61741406577847a319/preprints/gaussian-flags/seven-closure/DIGITS.md">The arithmetic argument</a> · <a href="https://github.com/graviterra/mathematics/tree/480c20a008b0c852f6f0cb61741406577847a319/preprints/gaussian-flags/arithmetic-depth/">Finite obstruction</a> · <a href="https://github.com/graviterra/mathematics/tree/480c20a008b0c852f6f0cb61741406577847a319/preprints/gaussian-flags/optimal-gap/">Sharp ½ result for two-level scores</a></p>
+</section>
+<section id=alpoge>
+<div class=k>05 · The connection to Alpöge, Anonymous and Claude</div>
+<h2>What came from where?</h2>
+<p class=lead>The earliest Gaussian project note explicitly uses the framework described by Ulam.AI from their Lean development. By the time we attacked the seven questions, we knew what kind of object we were aiming for.</p>
+<table><thead><tr><th>Question</th><th>What the records establish</th></tr></thead><tbody>
+<tr><td>Did we use their definitions?</td><td>Yes. Their work supplied the target laws for ranks, Gaussian flags, addition, changes of labels and independent copying.</td></tr>
+<tr><td>Did we import their Lean development?</td><td>The published Gaussian Lean files import project modules, Mathlib, Std and Lake. The release audit found no import of the Alpöge project. An import audit cannot establish the origin of every idea or line.</td></tr>
+<tr><td>Did we use their numerical answers?</td><td>Our written rank-selection procedure never queries their rank values. It chooses compatible values by solving constraints.</td></tr>
+<tr><td>Did our proof use one of their theorems?</td><td>Yes, in the written general construction. Their existence result supplies a reason that compatible choices are available. The direct seven-question proof stands separately.</td></tr>
+<tr><td>Are the resulting objects identical?</td><td>We have no proof of that. Two constructions can obey the same laws even when their internal geometry differs. Even the identity of every numerical rank across these two constructions has not been established.</td></tr>
+</tbody></table>
+<h3>Why they needed this geometry</h3>
+<p class=wide>In the Alpöge team’s work, Gaussian filtrations belong to a much larger construction in number theory. Think of a space of polynomials. Adding conditions, such as requiring a polynomial to vanish to a prescribed order, shrinks the space. Dimensions measure how much room is left. The arithmetic framework also has to relate information over the rational numbers to information at each prime.</p>
+<p class=wide>Ulam.AI interprets that larger structure as a candidate for a shtuka over the integers. This is an interpretation of their formal development. The work we are comparing sits in its Gaussian geometry. The general Graviterra package supplies no corresponding construction of all the prime-by-prime arithmetic data.</p>
+<p class=refs><a href="https://math.mit.edu/~drew/alpoge-anon-claude/">Sutherland’s verification report</a> · <a href="https://www.ulam.ai/archive/shtukas-over-spec-z.pdf#page=2">Ulam.AI’s account</a> · <a href="https://github.com/AndrewVSutherland/alpoge-anon-claude/blob/91ea0fd91b5fa65ae27c3b5a743ea0b3a856fb14/projects/13-abc-number-fields/src/P/Framework/GaussianModels/StepRankIntegrals/RepresentedGaussianModel.lean#L13-L25">The external model in Lean</a></p>
+</section>
+<section id=seed>
+<div class=k>06 · The one place where existence enters</div>
+<h2>Who guarantees that the choices are possible?</h2>
+<p class=lead>Imagine a puzzle with infinitely many rules. For every finite list, can you fill in values that satisfy the rules to the requested accuracy? That is the existence question behind our construction.</p>
+<ol class=flow>
+<li><div><b>The external Lean development supplies a model.</b> Start with the binary result, extend to different numbers of outcomes and obtain a represented model. “Represented” means there are actual spaces and flags realizing the numerical tests. Our written argument uses just the binary part at this point.</div></li>
+<li class=open><div><b>Written argument · Missing formal connection.</b> Our note explains how to extract a starting geometry called <code>Seed.Base</code> from that representation. The external model and our starting structure have different definitions. We have yet to prove the conversion in Lean.</div></li>
+<li><div><b>Lean · From the starting geometry to finite tests.</b> The starting geometry includes exact independence and a three-bit symmetry. We build weighted sums of independent copies. No individual copy dominates as their number grows. These weights also let us compare a system with several normalized copies of itself.</div></li>
+<li><div><b>Lean · From approximate choices to exact ranks.</b> Each finite list can use a different approximate solution. A compactness argument selects a single table satisfying every required test exactly. This is existence, with no claim of a practical algorithm that returns arbitrary ranks on demand.</div></li>
+<li><div><b>Lean · From bits to other alphabets.</b> A coin has two outcomes and a dial has three. A batch of 12 dials has 531,441 possibilities, close to the 524,288 settings of 19 bits. A “coding clock” coordinates larger and larger batches so the discrepancy in bit counts tends to zero. Lean proves such a clock exists.</div></li>
+<li><div><b>Lean · From finite groups of inputs to a single geometry.</b> Adding unused inputs preserves the rank of every expression in the formal language. That makes each comparison independent of which larger experiment contains it. The 44-module release establishes this stage for equal-sized groups at each time.</div></li>
+</ol>
+<details><summary>Why the special three-bit flip?</summary>
+<p>Flip the third bit only when the first two are both 1. This exchanges 110 and 111 while fixing the other six outcomes. The whole equal-time experiment has simply been renamed. The signed construction tests the overlap of the upper halves before and after the flip in each of two time directions. Each upper half has rank ½. If the intersection already has rank ½, none is lost. The argument needs the surrounding independence, symmetry and replication laws to extend this conclusion.</p></details>
+<details><summary>Why use harmonic weights?</summary>
+<p>For m independent copies, let H be 1 + 1/2 + … + 1/m. Give copy s the weight 1/√(sH). The squares add to 1, keeping variance fixed. Even the largest weight shrinks. Copying the whole arrangement and rescaling it changes the list of weights by an amount that tends to zero after matching the copies. This lets the proof recover an exact copying law in the limit.</p></details>
+<p class=refs><a href="https://github.com/graviterra/mathematics/blob/480c20a008b0c852f6f0cb61741406577847a319/preprints/gaussian-flags/coherent-uniform/Consistency.md">External dependence in our own words</a> · <a href="https://github.com/graviterra/mathematics/blob/480c20a008b0c852f6f0cb61741406577847a319/preprints/gaussian-flags/harmonic-witnesses/lean/TetraStereo/Combinatorics/SeedSelection.lean#L15-L21">Where the checked implication starts</a> · <a href="https://github.com/graviterra/mathematics/blob/480c20a008b0c852f6f0cb61741406577847a319/preprints/gaussian-flags/alphabet-routes/lean/TetraStereo/Combinatorics/RadixClock.lean#L38">The clock exists</a></p>
+</section>
+<section id=coin>
+<div class=k>07 · The 44-module result</div>
+<h2>Can an unused coin change the answer?</h2>
+<div class=split>
+<div>
+<p>Here is <a href="https://www.ulam.ai/archive/shtukas-over-spec-z.pdf#page=10">Ulam.AI’s Example 3.7</a>, retold with a bell. Two observers see coin A. The first forgets its result one second before a bell rings, the second one second after. The readings are exact opposites. Their correlation is −1.</p>
+<p>Add an unused coin B. Both forget it at the bell. A shortcut comparing only the amount of information left puts the two nonzero times in different positions. The shortcut then gives zero.</p>
+<p>What went wrong? At two different moments, each observer remembers one bit, but those bits identify <em>different coins</em>. That breaks the shared ordering the shortcut requires. Our rank construction preserves the entire original test when unused coordinates are added.</p>
+</div>
+<div class=panel>
+<div class=k>Try it · Remembered information</div>
+<div class=toy><button id=single aria-pressed=true>One coin</button><button id=double aria-pressed=false>Add coin B</button></div>
+<table><thead><tr><th>Time</th><th>First observer</th><th>Second observer</th></tr></thead><tbody id=memory></tbody></table>
+<div class=row style="margin-top:1rem"><span>Shortcut</span><b id=shortcut>−1</b></div>
+<div class=row><span>Actual correlation</span><b>−1</b></div>
+<div id=why class=output aria-live=polite></div>
+</div></div>
+<h3>How the 44 modules fit the pieces together</h3>
+<p class=wide>Imagine you see a coin and a dial. I see the same dial and a switch. You choose coordinates for your two inputs, and I choose coordinates for mine. We can both check our calculations inside the three-input experiment. Adding an unused switch to yours or an unused coin to mine leaves the rank of every existing test unchanged.</p>
+<p class=wide>Now suppose two people have chosen different larger experiments for the same finite test. Put the two experiments together, counting their shared inputs once. Each calculation must keep its rank in this common enlargement. So the original two ranks agree. That gives a single number for every test even if the coordinate changes were chosen separately.</p>
+<aside><b>What is unique?</b> Once the compatible finite rank data are fixed, they determine one table. The proof does not say that every possible starting model gives that table.</aside>
+<p class=wide>There is another step. A table of numbers has to become actual spaces. Once those spaces exist, a geometric test recovers sums. In this geometry the sum of two readings is the midpoint between their doubles. The proof can verify the midpoint from distances. So it can carry an addition law across descriptions without identifying every coordinate map.</p>
+<p class=refs><a href="https://github.com/graviterra/mathematics/blob/480c20a008b0c852f6f0cb61741406577847a319/preprints/gaussian-flags/product-paths/lean/TetraStereo/Combinatorics/ScopeGlue.lean#L59">One rank per test</a> · <a href="https://github.com/graviterra/mathematics/blob/480c20a008b0c852f6f0cb61741406577847a319/preprints/gaussian-flags/product-paths/lean/TetraStereo/Combinatorics/ScopeGeometry.lean#L55">Transferring sums</a> · <a href="https://github.com/graviterra/mathematics/blob/480c20a008b0c852f6f0cb61741406577847a319/preprints/gaussian-flags/product-paths/lean/TetraStereo/Combinatorics/ScopeIndependent.lean#L40">Exact independence</a></p>
+</section>
+<section id=status><div class=k>08 · The distinction to keep</div>
+<h2>Same destination?</h2>
+<p class=lead>There is genuine overlap in the kind of geometry. There is also a direct mathematical dependency in the written general argument. No one has identified our selected geometry with theirs.</p>
+<div class=split><div>
+<h3>What we have</h3>
+<p>A direct proof for seven linear questions. An obstruction explaining why one natural finite rational approach fails. A route from stipulated starting data to compatible rank tests and readings on overlapping finite sets of inputs, with exact disjoint independence.</p>
+<p>For the formal path result, the groups of indistinguishable outcomes all have the same size at any one time. That size can change from one time to another.</p>
+</div><div>
+<h3>What remains</h3>
+<p>The Lean conversion from the external representation to our starting geometry, or a separate proof that suitable starting data exist. The full path requirements also need the prescribed symmetries, copying comparisons and unequal groups in the formal system.</p>
+<p>The prime-by-prime arithmetic structure is a further problem. Our formal development does not establish the entire proposed absolute shtuka or rederive the number-theoretic conclusions.</p>
+</div></div>
+<p class=refs><a href="https://github.com/graviterra/mathematics/tree/480c20a008b0c852f6f0cb61741406577847a319/preprints/gaussian-flags/product-paths/">The release and its limits</a> · <a href="https://github.com/graviterra/mathematics/tree/480c20a008b0c852f6f0cb61741406577847a319/preprints/gaussian-flags/coherent-uniform/">The broader written argument</a> · <a href="#start">Back to the beginning ↑</a></p>
+</section></main>
+<footer><p class=k>Source guide · Mathematics at 480c20a</p><p class=note>Interactive illustrations explain the results. The linked written arguments and Lean theorem statements specify their scope. The external development is referenced at the revision cited by the project. Claims of historical priority would require separate evidence.</p></footer>
+<script>
+"use strict";
+const byId = id => document.getElementById(id);
+function cell(tag,text) {
+ const element=document.createElement(tag);
+ element.textContent=text;
+ return element;
+}
+function setPair(left,right,activeRight){
+ byId(left).setAttribute("aria-pressed",String(!activeRight));
+ byId(right).setAttribute("aria-pressed",String(activeRight));
+}
+function rankDemo(){
+ const rank=Number(byId("cut").value);
+ byId("level").textContent=rank;
+ const elements=["1","x","y","xy"].map((name,i)=>{
+  const box=cell("span",name+" · "+i);
+  box.style.padding=".4rem .8rem";
+  box.style.background=i>=rank?"#c9e8d6":"#eeeae1";
+  if(i<rank) box.style.textDecoration="line-through";
+  return box;
+ });
+ byId("basis").replaceChildren(...elements);
+ byId("portion").textContent=(4-rank)+" / 4";
+}
+byId("cut").addEventListener("input",rankDemo);
+rankDemo();
+function doubling(two) {
+ setPair("one","two",two);
+ byId("bars").replaceChildren(...Array.from({length:24},(_,i)=>{
+ const tile=document.createElement("i");
+ tile.className=i<18?"filled":two&&i===18?"extra":"";
+ return tile;
+ }));
+ byId("span").textContent=two?"19 / 24":"18 / 24";
+ byId("change").textContent=two?"One extra part survives. The three-column test has changed by 1/24.":"Three quarters of the space. Try doubling the experiment.";
+}
+byId("one").onclick=()=>doubling(false);
+byId("two").onclick=()=>doubling(true);
+doubling(false);
+const masks=[4,2,1,6,5,3,7];
+const names=["A","B","C","AB","AC","BC","ABC"];
+let selection=[0,1,2];
+function parity(n) {return ((n>>2)^(n>>1)^n)&1;}
+function experiment(){
+ const buttons=byId("choices").children;
+ names.forEach((name,i)=>{
+ buttons[i].setAttribute("aria-pressed",String(selection.includes(i)));
+ buttons[i].disabled=selection.length===3&&!selection.includes(i);
+ });
+ const answers=Array.from({length:8},(_,i)=>selection.map(j=>parity(i&masks[j])).join(""));
+ const rows=answers.map((answer,i)=>{
+ const count=answers.filter(x=>x===answer).length;
+ const tr=document.createElement("tr");
+ tr.append(cell("td",i.toString(2).padStart(3,"0")),cell("td",answer||"—"),cell("td",count));
+ if(count>1) tr.className="repeat";
+ return tr;
+ });
+ byId("truth").querySelector("tbody").replaceChildren(...rows);
+ byId("recover").textContent=(selection.map(i=>names[i]).join(", ")||"No questions")+" · "+new Set(answers).size+" distinct answers. "+(new Set(answers).size===8?"Every coin toss can be recovered.":"Some outcomes look identical.");
+}
+names.forEach((name,i)=>{
+ const choice=cell("button",name);
+ choice.onclick=()=>{selection=selection.includes(i)?selection.filter(j=>j!==i):selection.concat(i).sort((a,b)=>a-b);experiment();};
+ byId("choices").append(choice);
+});
+byId("good").onclick=()=>{selection=[1,2,3];experiment();};
+byId("bad").onclick=()=>{selection=[0,1,3];experiment();};
+experiment();
+function observer(two){
+ setPair("single","double",two);
+ const first=two?"A and B":"A";
+ const rows=[["At the start",first,first],["Just before the bell",two?"B":"Neither",first],["Just after the bell","Neither","A"],["At the end","Neither","Neither"]];
+ byId("memory").replaceChildren(...rows.map(row=>{
+ const r=document.createElement("tr");
+ row.forEach(name=>r.append(cell("td",name==="Neither"?"None":name)));
+ return r;
+ }));
+ byId("shortcut").textContent=two?"0":"−1";
+ byId("why").textContent=two?"B alone and A alone are equally informative, but neither reveals the other. The shortcut no longer applies.":"All surviving information is about A. The two loss times pair as (−1) × (+1).";
+}
+byId("single").onclick=()=>observer(false);byId("double").onclick=()=>observer(true);observer(false);
+</script></html>

@@ -1,0 +1,4 @@
+bounded Lean build: exact topological plan contains 4 modules
+bounded Lean build: dependency selection contains 2 modules
+  TetraStereo.Combinatorics.HistoryStar
+  TetraStereo.Combinatorics.HistoryWords

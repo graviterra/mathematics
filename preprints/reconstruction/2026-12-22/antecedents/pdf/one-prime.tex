@@ -1,0 +1,517 @@
+\documentclass[12pt,a4paper]{article}
+\usepackage[margin=26mm,top=25mm,bottom=25mm,headheight=15pt,headsep=8mm,footskip=13mm]{geometry}
+\usepackage{amsmath,amssymb,amsthm,mathtools,xcolor,fancyhdr,hyperref}
+\usepackage{microtype}
+\definecolor{ink}{HTML}{142C40}
+\definecolor{teal}{HTML}{8A432D}
+\definecolor{muted}{HTML}{486071}
+\definecolor{pale}{HTML}{FAF0EB}
+\hypersetup{colorlinks=true,urlcolor=teal,linkcolor=teal,citecolor=teal,pdftitle={The geometry at one prime},pdfauthor={Research note}}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{5pt plus 1pt minus 1pt}
+\setlength{\emergencystretch}{2em}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\sffamily\small\color{muted}GAUSSIAN FILTRATIONS}
+\fancyhead[R]{\sffamily\small\color{teal}The geometry at one prime}
+\fancyfoot[L]{\sffamily\footnotesize\color{muted}Research note \enspace / \enspace 20 December 2026}
+\fancyfoot[R]{\sffamily\small\color{teal}\thepage}
+\renewcommand{\headrulewidth}{0.35pt}
+\renewcommand{\headrule}{\color{teal}\hrule width\headwidth height\headrulewidth}
+\newcommand{\R}{\mathbb R}
+\newcommand{\E}{\mathbb E}
+\newcommand{\PP}{\mathbb P}
+\newcommand{\one}{\mathbf 1}
+\newcommand{\rk}{\operatorname{rk}}
+\newcommand{\bv}{\boxplus}
+\newcommand{\ang}[2]{\langle #1,#2\rangle}
+\newcommand{\norm}[1]{\lVert#1\rVert}
+\newcommand{\sect}[2]{\par\noindent{\color{teal}\sffamily\bfseries\large #1\quad}{\color{ink}\bfseries\Large #2}\par\medskip}
+\newcommand{\head}[1]{\par\smallskip\noindent{\color{teal}\bfseries #1}\enspace}
+\newcommand{\paper}[2]{\href{https://www.ulam.ai/archive/shtukas-over-spec-z.pdf\#page=#1}{#2}}
+\newcommand{\result}[1]{\par\smallskip\begingroup\setlength{\fboxsep}{9pt}\noindent\colorbox{pale}{\parbox{\dimexpr\linewidth-2\fboxsep\relax}{#1}}\par\endgroup\smallskip}
+\allowdisplaybreaks[1]
+\raggedbottom
+\linespread{1.05}
+\begin{document}
+\color{ink}
+\thispagestyle{plain}
+\newcommand{\rel}{\operatorname{rel}}
+\newcommand{\spc}{\operatorname{sp}}
+\newcommand{\ind}{\operatorname{ind}}
+\newcommand{\Lat}{\mathrm{Lat}}
+\newcommand{\Cl}{\mathrm{Cl}}
+\newcommand{\gap}{\operatorname{gap}}
+{\sffamily\bfseries\color{teal} RESEARCH NOTE \quad / \quad 20 DECEMBER 2026}\par
+\vspace{2mm}
+{\fontsize{25}{29}\selectfont\bfseries The geometry at one prime\par}
+\smallskip
+{\large\color{muted}Gaussian relative positions and reconstruction from local lattices}\par
+\vspace{3mm}
+How much of an arithmetic object can be seen at just one prime? Fix an arithmetic object as in \paper{13}{Ulam.ai, Definition 5.2}, and pick \emph{any} prime $\ell$. At that prime the global filtration $y$ gives a lattice $\lambda_\ell(y)$. We prove the following directly from the axioms.
+
+\result{\textbf{Theorem A.} For any filtration $y$ with score law $Y$, the relative position of $\lambda_\ell(y)$ against $o$ has law $Y$, in the precise sense
+\[
+ \rel\big(\lambda_\ell(y),\sigma_s o\big)=\E (Y-s)^+
+ \qquad(s\in\R).
+\]
+In particular a path $x$ has Gaussian position $N(0,\|x\|^2)$ and distance $\|x\|$ from $o$. For every two filtrations,
+\[
+ \lim_{t\to\infty}\frac{d_X(\lambda_\ell(ty),\lambda_\ell(tz))}{t}
+     =d(y,z).
+\]}
+
+\head{Theorem B.} The local structure with just the labeled lattice points $\lambda_\ell(F(x))$ for all admissible paths determines the global ranks of every finite construction. It therefore determines the completed distinguished lattices with their matrix operations and admissible cuts. The specialization of each distinguished subspace can also be recovered. No reduction maps are required.
+
+\head{Theorem C.} For path pairs the product inequality gives a simultaneous square-summability estimate over primes for the loss of each directed comparison. In particular the same distance is recovered by holding scale fixed and letting the prime grow.
+
+\head{Theorem D.} The marked reductions at any unbounded sequence of primes also recover every global construction rank. We give an explicit error estimate and derive the finiteness condition of Definition 10.5(i) directly from the arithmetic axioms.
+
+\head{Scope.} This proves the numerical Gaussian statement discussed on \paper{42}{page 42 of \emph{Shtukas over Spec Z}}. It does not construct a Breuil--Kisin--Fargues module or resolve the realization question on \paper{44}{page 44}. These are written proofs under the stated arithmetic axioms.
+
+\newpage
+\sect{1}{Reading the local axioms}
+Suppress the prime. Put $L=o^\iota$ in arity $\iota$, write $\pi^r L=\sigma_{-r}L$, and use $\rel$ for the local relative dimension. Write $\rel_M$ for its global counterpart. The ranks of pure closed spaces are normalized by $\rk P=\rel(P,\pi L)$. All lattices are closed spaces. By (D1)--(D3),
+\[
+ \rel(A,B)=\rel(A+B,B)=\rel(A,A\cap B).
+\]
+It increases in $A$ and decreases in $B$. The triangle inequality follows by comparing $A+C$ with $A+B+C$ over $C$, using $B+C$ as intermediate space. Addition of a fixed space and intersection with a fixed space are nonexpanding for directed relative dimension, by these formulas. The same holds for matrix images and preimages by (D3).
+
+\head{Scaling on closed spaces.} From (T7),
+\[
+ \pi^r S+\pi^h L=\sigma_{-r}(S+\pi^{h-r}L),\qquad S\in\Cl .
+\]
+By (T8) the thickenings on the left at all sufficiently large integer depths determine a closed space, including its order relative to others. Indeed, if each thickening of one is contained in the other's, (T8) gives zero relative dimension, and (D4) applies. Moreover
+\[
+ \rel(S,S')=\lim_{h\to\infty}\rel(S+\pi^h L,S'+\pi^h L)
+\]
+since the right side uses the increasing approximants of (T8). Real depths give the same limit by monotonicity. Applying the scaling formula once and twice shows that $\pi^0$ is the identity and $\pi^r\pi^s=\pi^{r+s}$ on $\Cl$. These maps preserve $\rel$ by (T4) and the limit formula. Thus they preserve order, sums, intersections and zero.
+
+\head{Pure spaces.} For $P\subseteq L$ pure we have
+\[
+ \rel(P,\pi^h L)=\rel(P,\pi^h P)=h\,\rk P\qquad(h\ge0).       \tag{1}
+\]
+Indeed the middle function is additive by (D2) and scaling, and monotone. For $P=\spc S$ this is $h\dim S$ by (A4). In particular $\spc 0=0$ by (T8). Also $\spc W^\iota=L$, since $\rel(L,\pi^h L)=h|\iota|$ by (T4), so $\spc W^\iota+\pi^h L=L$ for every $h>0$.
+
+\newpage
+\sect{2}{What survives at large depth}
+For an integer matrix $u$ from arity $\iota$ to $\kappa$, let $L'=o^\kappa$, $P=\spc S$, $Q=\spc T$. The key comparison is
+\result{\[
+ \lim_{h\to\infty}\frac{\rel(uP,Q+\pi^h L')}{h}
+      =\dim S-\dim(S\cap u^{-1}T).                         \tag{2}
+\]}
+Here and below $uP$ denotes the image. We will recover both intersections and images even if specialization does not preserve sums exactly.
+
+\head{Cancellation of $\ell$.} Multiplication by $\ell$ is injective on $L'$. Indeed, for $K=L'\cap\ker\ell$ we have $K\in\Cl$ by (T5), and for every positive integer $m$,
+\[
+ \rel(L',\pi^m L'+K)=\rel(\ell L',\ell\pi^m L')
+            =\rel(L',\pi^m L').
+\]
+The first equality follows from (D3) and (D1), the second from typicality and scaling. All quantities are finite. Hence $K\subseteq\pi^mL'$ for every $m$, so (T8) gives $K=0$.
+
+\head{The increments.} For integers $n\ge0$ define
+\[
+ A_n=P\cap u^{-1}(Q+\pi^n L'),\qquad
+ a_n=\rel(P,A_n)=\rel(uP,Q+\pi^n L').
+\]
+These are closed spaces and finite numbers, with $A_0=P$. We claim
+\[
+ A_{n+1}\cap\pi L=\pi A_n .
+\]
+One inclusion follows by multiplying by $\ell$. For the other write an element of the left side as $\ell p$ with $p\in P$, by purity. Then $\ell up=q+\ell b$ with $b\in\pi^n L'$ and $q\in Q\cap\pi L'=\ell Q$. Cancel $\ell$ in $L'$ to conclude $p\in A_n$.
+
+Compute $\rel(P,\pi A_n)$ through $\pi P$ and then through $A_{n+1}$. This gives
+\[
+ a_{n+1}-a_n=\dim S-\rel(A_{n+1},\pi L).                  \tag{3}
+\]
+These increments increase. Their limit depends on the intersection at infinite depth, where an argument with closed spaces is needed.
+
+
+\newpage
+\sect{2.1}{Taking the limit without compact fibers}
+For each fixed integer $m\ge0$, the lattices $A_n+\pi^m L$ decrease inside $[\pi^m L,L]$, an interval of finite relative dimension. By (D5) they have a limit $B_m$ in the symmetric relative distance, and by (T3) this is a lattice. Since addition is nonexpanding,
+\[
+ B_m=B_{m+1}+\pi^m L.
+\]
+Use (T9) to obtain $B\in\Cl$ with $B+\pi^m L=B_m$ for every $m$.
+
+Put $D=P\cap u^{-1}Q$. We have $D+\pi^m L\subseteq B_m\subseteq P+\pi^m L$. For $n\ge m$ the image of $A_n+\pi^m L$ lies in $Q+\pi^m L'$, since $uL\subseteq L'$ and $\pi^m$ is multiplication by $\ell^m$ on closed spaces. Thus $uB\subseteq Q+\pi^m L'$ at every depth. Applying (T8) and (D4) gives
+\[
+ D\subseteq B\subseteq P,\qquad uB\subseteq Q.
+\]
+Consequently $B=D=\spc(S\cap u^{-1}T)$ by (A4). With $m=1$ this proves
+\[
+ \lim_n\rel(A_n,\pi L)=\rel(D,\pi L)=\dim(S\cap u^{-1}T).
+\]
+Now (3) proves (2) by averaging increments. Monotonicity between consecutive integers covers real depths. \hfill$\square$
+
+\head{Recovering a sum.} For two spaces $P=\spc S$ and $Q=\spc T$ of the same arity, the identity matrix in (2) gives
+\[
+ \frac{\rel(P+Q,\pi^h L)}h
+ =\dim T+\frac{\rel(P,Q+\pi^h L)}h
+ \longrightarrow\dim(S+T).                                  \tag{4}
+\]
+In particular the difference between the truncated ranks of $\spc(S+T)$ and $P+Q$ is sublinear in the depth $h$. The proof has used the local laws and the specialization identities alone. The product inequality is not needed for this limit.
+
+\newpage
+\sect{3}{The distance between two rays}
+Now work in arity one. Write $A_t(y)=\lambda(ty)$, $t>0$. For the moment let $y$ have finitely many score values $a_0<\cdots<a_k$, allowing extra levels. Its cuts are $Y_i=y^{a_i}$, with $Y_0=W$. Equation (A4) gives
+\[
+ A_t(y)=\sum_{i=0}^k \pi^{-ta_i}\spc Y_i .
+\]
+Indeed on each interval the largest endpoint gives the largest summand, by (T6). Put $\ind B=\rel(B,o)-\rel(o,B)$ for a lattice $B$. For $B,C$ lattices, comparing through $B\cap C\cap o$ gives
+\[
+ \ind B-\ind C=\rel(B,C)-\rel(C,B).
+\]
+In particular the paper's $\rel^\circ$ equals $\rel$ on lattices, and $\ind(\sigma_r B)=\ind B+r$ by (T4).
+
+\head{One flag.} Starting with $\sigma_{ta_0}o$, add the displayed summands in order. Just before adding the $i$th term, the partial sum lies between $\pi^{-ta_{i-1}}\spc Y_i$ and $\pi^{-ta_{i-1}}o$. Purity implies its intersection with the new term equals the lower bound. Thus, writing $b_i=a_i-a_{i-1}$,
+\[
+ \ind A_t(y)=t a_0+\sum_{i=1}^k t b_i\dim Y_i=t\,\E Y .   \tag{5}
+\]
+Here $Y$ is the real score with $\PP(Y\ge a)=\dim y^a$.
+
+\head{Two flags.} Pool the levels for $y,z$, set $Z_i=z^{a_i}$ and $R_i=\spc Y_i+\spc Z_i$. Consider $A_t(y)+A_t(z)$. Its $i$th increment now has lower bound $\rel(R_i,\pi^{t b_i}o)$ using the preceding upper containment, which still holds. The entire sum is bounded above by the analogous one for the nested spaces $\spc(Y_i+Z_i)$. Hence (4) and (5) give
+\[
+ \frac{\ind(A_t(y)+A_t(z))}{t}
+ \ \longrightarrow\ a_0+\sum_{i=1}^k b_i\dim(Y_i+Z_i).
+\]
+The right side bounds the left for every $t$. If the two sets of cuts are mutually comparable the bound is exact, since each $R_i$ is already the larger pure space.
+
+\newpage
+\sect{3.1}{Recovering the global pairing}
+For $s\in\R$ define the two directed comparisons
+\[
+ H_s(A,B)=\rel(A,\sigma_s B),\qquad
+ h_s(y,z)=\int_\R \rel_M(y^a,z^{a-s})\,da=\E(Y-Z-s)^+ .
+\]
+Here $(Y,Z)$ has the two-flag law of \paper{6}{Proposition 2.9}. Shift the second flag by $s$, so its lattice is scaled by $\sigma_{ts}$, and subtract its index in Section 3. We obtain for finite flags
+\[
+ 0\le t^{-1}H_{ts}(A_t(y),A_t(z))\le h_s(y,z),
+ \qquad t^{-1}H_{ts}(A_t(y),A_t(z))\longrightarrow h_s(y,z). \tag{6}
+\]
+
+\head{Passing to all flags.} For $B\in X_T$, $B\subseteq\sigma_r B$ for $r\ge0$. Hence $H_r(A,B)\ge(H_0(A,B)-r)^+$ by the index formula and the directed triangle inequality. Integrating shows $H_0(A,B)\le d_X(A,B)$. Thus $H_s$ changes by at most the sum of the two input distances. Likewise for $h_s$, by the integrated directed triangle inequality and $h_0(y,y')\le d(y,y')$.
+
+Clip and round the scores on each flag to obtain finite flags converging in $d$, by the marginal second moments. By (A4) the bound in (6) passes to the limit for fixed $t$. Using this bound at $s=0$, the change in the scaled local comparison under approximation is at most $d(y,y')+d(z,z')$, uniformly in $t$. This proves the limit in (6) for all flags. Translation covariance also extends by continuity, since $\sigma_s$ preserves $d_X$. It preserves $X_T$ as the two defining tail integrals shift by finite amounts with integrands bounded on compact intervals by (T1),(T4).
+
+Finally integrate (6) in both orders for $s\ge0$. The global functions are integrable by definition of $d$. Dominated convergence gives
+\[
+ d_X(A_t(y),A_t(z))\le t\,d(y,z),\qquad
+ t^{-1}d_X(A_t(y),A_t(z))\longrightarrow d(y,z).
+\]
+For a constant second flag, (6) is exact for finite approximations, hence exact in general. Thus $H_s(\lambda(y),o)=\E(Y-s)^+$. Its second distributional derivative is the law of $Y$. Both directed formulas against zero give $d_X(\lambda(y),o)=\|y\|$. This proves Theorem A. \hfill$\square$
+
+
+\newpage
+\sect{4}{Extracting a cut from a ray}
+The distance limit recovers all pairings. We next recover individual cuts as local submodules. For a closed $P\subseteq L$ put $P[m]=P+\pi^m L$, where $m$ is a positive integer. Equip $[\pi^m L,L]$ with the symmetric distance
+\[
+ \delta_m(B,C)=\rel(B,C)+\rel(C,B).
+\]
+If $S\subseteq T$ then (1) gives
+$\delta_m((\spc S)[m],(\spc T)[m])=m(\dim T-\dim S)$.
+For general $S,T$ compare through $S\cap T$ to obtain the same bound with $m\delta_M(S,T)$, where $\delta_M$ is the global symmetric rank distance.
+
+\result{For any flag $y$ and any real $a$ one has the limit in this interval
+\[
+ (\spc y^a)[m]=\lim_{t\to\infty}
+ \left((\sigma_{-ta} A_t(y)\cap o)+\pi^m o\right).           \tag{7}
+\]}
+
+Indeed fix $\epsilon>0$ and take $t\epsilon\ge m$. The expression on the right before the limit lies between
+\[
+ (\spc y^a)[m]\quad\text{and}\quad(\spc y^{a-\epsilon})[m].
+\]
+For a finite flag the lower inclusion uses the term at threshold $a$ in (A4). The terms at thresholds at most $a-\epsilon$ lie in $\pi^m o$. The remaining terms lie inside a single enlargement $\pi^{-c}\spc y^{a-\epsilon}$ with $c\ge0$, using the largest jump. Its intersection with $o$ is $\spc y^{a-\epsilon}$ by purity. Modularity permits adding $\pi^m o$ before intersecting with $o$.
+
+For arbitrary flags approximate by finite flags keeping the two cuts exact, by including both levels strictly inside the clipping interval of a downward rounding grid. For fixed $t$ use (A4), $H_0\le d_X$, and nonexpansion of intersection and sum to pass both inclusions to the limit. The bounds converge together as $\epsilon\downarrow0$ by left continuity of the flag. This proves (7).
+
+For $y=F(x)$ every $A_t(y)$ is a named point $\lambda(F(tx))$ by (O4). Thus the labeled points alone determine every truncated specialized cut.
+
+\newpage
+\sect{4.1}{From marked cuts to every matrix rank}
+Work at depth $n$ with one interval $[\pi^n L,L]$ in each arity. For an integer matrix $u$ evaluate images and inverse images there by
+\[
+ u_!B=uB+\pi^n L',\qquad u^!C=L\cap u^{-1}C.
+\]
+These are nonexpanding for $\delta_n$ and preserve the relevant intervals. For rational matrices clear denominators first, which leaves the global image and inverse image unchanged for subspaces over $\mathbb Q$.
+
+For $P=\spc S$, $Q=\spc T$ the following errors divided by $n$ tend to zero.
+\begin{itemize}
+\item $u_!P[n]\subseteq(\spc(uS))[n]$ by (A4) and $u\pi^nL\subseteq\pi^n L'$. The ranks above $\pi^n L'$ divided by $n$ both tend to $\dim uS$, by (2) with $Q=0$ and (1).
+\item $u^!Q[n]\supseteq(\spc(u^{-1}T))[n]$ by (A4). The codimensions in $L$ divided by $n$ tend to the same value by (2) with $P=L$.
+\item The sum comparison follows from (4) and inclusion. The intersection comparison follows by modularity and $(\spc(S\cap T))[n]\subseteq P[n]\cap Q[n]$ for inputs of the same arity.
+\end{itemize}
+
+Evaluate a global term $D$ locally as $D_n$ using these operations, ordinary joins and meets, the bottom and top of the intervals and the inputs (7). By induction and nonexpansion the total error $\delta_n(D_n,(\spc D)[n])$ is $o(n)$. Consequently
+\[
+ \boxed{\displaystyle \dim D=\lim_{n\to\infty}
+                       \frac{\rel(D_n,\pi^n L)}n .}           \tag{8}
+\]
+This formula refers only to the local structure and the marked rays. It requires no knowledge of how the term specializes at intermediate steps.
+
+All distances between terms follow by taking intersections. Their rank completions recover the global distinguished lattices by (A3) and (D5). For completeness, from any Cauchy sequence take a subsequence with summable successive distances. The joins and meets of each tail exist by (D5) and differ by at most the tail sum, by modularity. Their common limit realizes the desired limit. Matrix operations and the action extend by continuity from terms, the latter by relabeling the inputs.
+
+\newpage
+\sect{4.2}{Recovering specialization itself}
+There is also an exact way to recover the images of compound expressions, even when $uP$ fails to be pure. With $P=\spc S$ put
+\[
+ R=\spc(uS),\qquad C_m=(\pi^{-m}uP)\cap L',\quad m=0,1,\ldots .
+\]
+These closed spaces increase. Since $uP\subseteq R$ and $R$ is pure, $C_m\subseteq R$. For every fixed positive integer $j$, scaling and (D2) give
+\[
+ \begin{aligned}
+ \rel(C_m,\pi^j L')
+ &=\rel(uP\cap\pi^m L',\pi^{m+j} L')\\
+ &=\rel(uP,\pi^{m+j} L')-\rel(uP,\pi^m L')\\
+ &\longrightarrow j\dim(uS).
+ \end{aligned}
+\]
+The last line uses convergence of the \emph{increments} proved in (3) and Section 2.1 with $Q=0$. Therefore $C_m[j]\to R[j]$ in $\delta_j$ for every $j$. By (T8) these truncations determine $R$ uniquely. In fact $R$ is the least pure closed subspace of $L'$ containing $uP$, since any other such subspace contains every $C_m$ by purity and hence contains $R$ by the truncation limits.
+
+This gives a recursion using only the marked data. Begin with the input images determined by (7) and (T8). For an inverse image use $L\cap u^{-1}\spc T$ by (A4). Intersections and direct sums are exact by the same axiom. Use the preceding rule for images, including sums viewed as addition maps on direct sums. For arbitrary distinguished subspaces apply density and the continuity estimate at the start of Section 4 at each depth. The resulting truncated values specify the unique closed image. Finally, $\lambda$ on all flags is fixed by its finite-step formula and continuity. This proves Theorem B. \hfill$\square$
+
+\head{What is recovered.} Isomorphic marked local structures, with the labels respected, give isomorphic global distinguished lattices with the indicated operations. The result concerns the data visible to the lattice morphisms of Definition 2.1. It does not reconstruct an underlying module up to module isomorphism, determine the reductions, or force two independently given systems of marked rays to agree.
+
+
+\newpage
+\sect{5}{The cost of losing a sum}
+We now use all primes and (A5). For two marked cuts $U,V$ write $u=\dim U$, $v=\dim V$, $w=\dim(U\cap V)$. Define
+\[
+ D_\ell(U,V)=\rel_\ell(\spc_\ell(U+V),\spc_\ell U+\spc_\ell V).
+\]
+Let $\eta(p)=-p\log p$ with $\eta(0)=0$ and $b(p)=\eta(p)+\eta(1-p)$. Then
+\result{\[
+ \sum_\ell(\log\ell)D_\ell(U,V)\le
+              \tfrac32\big(b(u)+b(v)\big).                   \tag{9}
+\]}
+
+Apply (A5) with initial space $U\oplus V$ and columns $(1,1)$ and $(1,0)$. After the first column, the space is the inverse image of $U+V$ under the difference map. After both, it is $W^2$. By (A4) the specialization at the first step is the inverse image of $\spc_\ell(U+V)$ inside $o^2$. Its image by difference is all of $\spc_\ell(U+V)$, and the kernel is the diagonal of $o$. Thus the first local cost equals $D_\ell(U,V)$ by (D3). The next cost is nonnegative.
+
+The required weights are forced by their column and row sums and the support constraint,
+\[
+ w_{21}=1-v,\quad w_{11}=v-w,\quad w_{12}=1-u-v+w,\quad w_{22}=0.
+\]
+All nonzero matrix entries have absolute value one. Thus the right side of (A5) equals
+\[
+ b(v)+\eta(u)+\eta(v-w)+\eta(1-u-v+w).
+\]
+The last three terms are the entropy of the three outcomes $U$, $V\setminus U$, and neither, for a pair of events with probabilities $u,v$ and overlap $w$. These numbers are valid by modularity. The entropy is at most the joint binary entropy, hence at most $b(u)+b(v)$. Interchange $U,V$ and average to prove (9).
+
+This argument permits $U+V$ to be a proper subspace. The second column completes the system without losing the first comparison. In particular (9) can be integrated over arbitrary levels of a pair of path flags.
+
+\newpage
+\sect{5.1}{A square-summable comparison}
+For $y=F(x)$, $z=F(x')$, scale $t>0$ and offset $s\in\R$, restore the prime index and put
+\[
+ g_\ell=h_s(y,z)-\frac1t
+ \rel_\ell\!\left(\lambda_\ell(ty),\sigma_{ts}\lambda_\ell(tz)\right)\ge0.
+\]
+Define $c_G=\int_{\R}b(\PP(G\ge a))\,da$ for $G$ standard normal. It is finite by Gaussian tail decay, for example using $b(p)\le C\sqrt{\min(p,1-p)}$.
+
+\result{\textbf{Theorem C.} Simultaneously over all primes, for each $t,s$,
+\[
+ \boxed{\displaystyle
+ \sum_\ell(\log\ell)\,g_\ell^2\ \le\
+           \frac{3c_G}{t}\,(\|x\|+\|x'\|).}                 \tag{10}
+\]}
+
+Write $z'=z+s$ for score translation. By (9) and Tonelli,
+\[
+ I_\ell=\int_{\R}D_\ell(y^a,z^{a-s})\,da,\qquad
+ \sum_\ell(\log\ell) I_\ell
+       \le\tfrac32 c_G(\|x\|+\|x'\|).
+\]
+Indeed each entropy integral scales by its marginal standard deviation and is unchanged by translation. A constant marginal contributes zero. The integrands are measurable. At fixed integer depth the difference between the ranks above $\pi^n o$ of the truncated specialized join and the truncated sum of the specializations is a difference of monotone functions of $a$. Its limit is $D_\ell$ by (T8).
+
+\head{Finite score grid.} Suppose for now that both flags $y,z'$ take finitely many scores, with pooled levels $a_0<\cdots<a_k$ and marked cuts. The proof of Section 3 bounds the loss $t g_\ell$ by
+\[
+ \sum_{i=1}^k D_\ell(y^{a_i},(z')^{a_i}).                   \tag{11}
+\]
+Indeed the loss on level $i$ is at most the difference between the ranks of the pure join and the sum above depth $t(a_i-a_{i-1})$. This difference is at most their full relative dimension by monotonicity. Subtracting the second flag's index introduces no error by (5).
+
+\newpage
+\sect{5.2}{Randomizing the common grid}
+Fix a mesh $\epsilon>0$. Choose $r$ uniformly on $[0,\epsilon)$ and round both scores $Y,Z+s$ down to the grid $r+\epsilon\mathbb Z$. Write $q$ for this map and $q y,q z'$ for the corresponding flags. For a fixed offset $r$, (11) bounds the rounded directed loss by
+\[
+ \frac1t\sum_{a\in r+\epsilon\mathbb Z} D_\ell(y^a,(z')^a).
+\]
+To see this first clip the rounded scores at two grid levels. Above the bottom and through the top, cuts are precisely the original cuts at those levels. Then let both endpoints escape to infinity, using convergence in $d$, (A4) and continuity of the directed comparisons. The expected upper bound is $I_\ell/(t\epsilon)$.
+
+Rounding is nondecreasing and $\E_r q(u)=u-\epsilon/2$. Hence
+\[
+ \E_r h_0(q y,q z')=h_0(y,z').
+\]
+Indeed for two real numbers in decreasing order the positive difference stays an ordinary difference under common rounding. For the opposite order it stays zero. The joint law of the rounded flags is the rounded joint law by the cut formula.
+
+For the local comparison use the directed triangle inequality through $A_t(y)$ and $A_t(z')$. The normalized extra cost is at most
+\[
+ h_0(q y,y)+h_0(z',q z')=0+\E(Z+s-q(Z+s))
+\]
+by (6). Its offset average is $\epsilon/2$. Equivalently, move this explicit error and the grid sum to the right before taking expectations, so no measurability assumption on a field of local structures is needed. We obtain
+\[
+ 0\le g_\ell\le \epsilon/2+I_\ell/(t\epsilon).
+\]
+Optimizing separately at each prime gives $g_\ell^2\le 2I_\ell/t$, including $I_\ell=0$ by a limit. This proves (10). \hfill$\square$
+
+In particular $g_\ell\to0$ whenever $t\log\ell\to\infty$. Integrating in both orders as in Section 3.1 by domination gives
+\[
+ \frac{d_{X_\ell}(\lambda_\ell(ty),\lambda_\ell(tz))}{t}
+      \longrightarrow d(y,z)\qquad(t\log\ell\to\infty).
+\]
+This includes fixed scale at growing primes and fixed prime at growing scale.
+
+
+\newpage
+\sect{6}{What all the reductions remember}
+There is another way to recover the global geometry. One can discard the local lattices entirely if marked reductions are available at unbounded primes. Here we give a direct proof including the finiteness assertion of \paper{29}{Definition 10.5(i)}. We do not use existence of a degree function.
+
+\result{\textbf{Theorem D.} For every constructible $S$ and integer matrix $u$,
+\[
+ I(u,S):=\sum_\ell(\log\ell)\rel_\ell(\spc_\ell(uS),u\spc_\ell S)<\infty.
+\]
+If $S_p$ evaluates a fixed construction of $S$ on the marked cuts in the reduction at $p$, with rational matrices cleared of denominators, then
+\[
+ \sum_p(\log p)\,\delta_{M_p}\big(S_p,\operatorname{red}_p S\big)<\infty .
+\]
+In particular $\dim S_p\to\dim S$ along \emph{every} unbounded increasing sequence of primes.}
+
+\head{Start with a product.} Let $C=\prod_{i=1}^m U_i$ be a product of marked cuts, allowing whole spaces by the zero flag. Take an integer matrix $v$ on this space. Choose integral columns $k_1,\ldots,k_b$ spanning its rational kernel. Add these columns successively to $C$, then append the $m$ standard unit columns. This is a datum for (A5). Denote the intermediate spaces by $S_i$, starting at $C$, and put $B=S_b=C+\ker v$.
+
+Write $J_\ell$ for the sum of the first $b$ local costs from (A5). Using the directed triangle inequality at each addition and nonexpansion under adding $k_i o$ gives
+\[
+ \rel_\ell\left(\spc_\ell B,\spc_\ell C+\sum_{i=1}^b k_i o\right)
+ \le J_\ell .
+\]
+The sum of $(\log\ell)J_\ell$ is bounded by a finite constant $K$ depending only on the columns and $m$. For example take $(m+N)/e$ plus the sum of $\log|c|$ over the $N$ nonzero column entries $c$, since the weights lie in $[0,1]$ and $\eta\le1/e$.
+
+\newpage
+\sect{6.1}{Hidden variables cost only one comparison}
+Choose an integer matrix $b'$ and positive integer $q$ with $vb'v=qv$, by clearing a rational generalized inverse. Since $b'vC\subseteq B$, (A4) gives
+\[
+ q\,\spc_\ell(vC)=vb'\spc_\ell(vC)\subseteq v\spc_\ell B
+ \subseteq\spc_\ell(vC).
+\]
+The first equality holds because $vb'-q\,\mathrm{id}$ kills $vC$, hence kills its specialization by (A4) and $\spc_\ell 0=0$. Apply $v$ to the last comparison on the preceding page. The kernel columns disappear. By typicality and purity the additional cost is at most $v_\ell(q)\dim(vC)$. Therefore
+\[
+ I(v,C)\le K+\dim(vC)\log q .                               \tag{12}
+\]
+
+\head{Pass to a general construction.} Express it as
+\[
+ D=C\cap\ker v,\qquad S=fD
+\]
+with integral matrices. Use fresh variables for every occurrence of each input and intermediate output, impose each addition, equality or matrix relation by homogeneous equations, and clear denominators. Inverse images use the defining equations, while images introduce witnesses. Take $f$ to project onto the output coordinates.
+
+For $w=(v,uf)$ stacked vertically,
+\[
+ w C\cap(0\oplus W^\kappa)=0\oplus uS .
+\]
+Inside local powers of $o$, the intersection of $\spc_\ell(wC)$ with the corresponding coordinate space is $0\oplus\spc_\ell(uS)$ by (A4). The intersection of $w\spc_\ell C$ with that space is $0\oplus uf\spc_\ell D$, since $\spc_\ell D=\spc_\ell C\cap\ker v$. The latter image lies inside $0\oplus u\spc_\ell S$. Intersecting cannot increase directed relative dimension. Thus
+\[
+ I(u,S)\le I(w,C)<\infty .
+\]
+This is the first assertion of Theorem D. It is an estimate on all finite constructions from the marked cuts. Its constant depends on a chosen presentation of the construction.
+
+\newpage
+\sect{6.2}{An absolute error bound over primes}
+Keep the presentation above. On reductions let $D_p=C_p\cap\ker\bar v$ and $S_p=\bar f D_p$, where bars denote entrywise reduction. These formulas evaluate the chosen construction by its equations over the reduction field. Clear denominators at the level of each matrix operation before writing equations. We make no claim that equivalent characteristic-zero presentations agree at each small prime.
+
+By (A6) the reduction of $C$ is $C_p$, and $\operatorname{red}_pD\subseteq D_p$ since $\bar v$ kills $\operatorname{red}_pD$. Rank subtraction gives
+\[
+ \begin{aligned}
+ \dim D_p-\dim D&=\dim(vC)-\dim(\bar v C_p)\\
+ &\le\rel_p(\spc_p(vC),v\spc_p C).
+ \end{aligned}
+\]
+Both $S_p$ and $\operatorname{red}_p S$ contain $\bar f\operatorname{red}_pD$. The first excess is at most $\dim D_p-\dim D$ by nonexpansion of images. The second is bounded by (A6) on $f,D$. Thus
+\[
+ \sum_p(\log p)\,\delta_{M_p}(S_p,\operatorname{red}_p S)
+ \le I(v,C)+I(f,D)<\infty .
+\]
+This completes Theorem D. \hfill$\square$
+
+\head{A sharper two-flag statement.} For paths of positive norm write $\rho$ for the correlation of their global scores and $\rho_p$ for the corresponding correlation in the reduction. Take $U,V$ to be the two median cuts. Reduction preserves both and can only enlarge their intersection. By (A6) applied to the addition map on $U\oplus V$, the increase is at most $D_p(U,V)$ of Section 5. The entropy expression in Section 5 at $u=v=1/2$ is $2\log 2+b(2w)/2\le(5/2)\log 2$. A standard bivariate Gaussian of correlation $r$ lies in the positive quadrant with probability $1/4+\arcsin(r)/(2\pi)$, by the sector angle of two half-planes in an isotropic normal plane. Therefore
+\[
+ \rho_p\ge\rho,\qquad
+ \sum_p(\log p)(\arcsin\rho_p-\arcsin\rho)\le5\pi\log 2 .
+\]
+This includes the degenerate correlations by continuity. All allowed choices of reductions recover the same global pairing in the large-prime limit.
+
+
+\newpage
+\sect{7}{The full relative-position law}
+The local distance measures a second moment. In fact the comparison determines an entire probability distribution. For $A,B\in X_T$ put $f(s)=\rel(A,\sigma_s B)$. For $h>0$ the difference
+\[
+ f(s)-f(s+h)=\rel(\sigma_{-s}A\cap\sigma_h B,B)
+\]
+lies in $[0,h]$. This follows from (D2) through the two nested intersections and the index identity. The difference decreases with $s$ because $\sigma_{-s}A$ decreases. Thus $f$ is convex and $1$-Lipschitz. Moreover
+\[
+ f(s)=\ind A-\ind B-s+H_{-s}(B,A).
+\]
+At positive infinity $f$ tends to zero by monotonicity and integrability. The reversed comparison does the same, giving the linear asymptote at negative infinity.
+
+It follows that the distributional second derivative of $f$ is a probability measure. Indeed $-f'_+$ decreases from one to zero and is the strict upper tail of a real random variable $R$. Integrating the tail gives $f(s)=\E(R-s)^+$. The other asymptote gives $\E R=\ind A-\ind B$ by monotone convergence of truncated negative parts. The reversed comparison is then the transform of $-R$. Thus $\E R^2=d_X(A,B)^2$.
+
+\result{For $A=A_t(y)$ and $B=A_t(z)$, the law of $R/t$ is dominated in convex order by the global law of $Y-Z$. As $t\to\infty$ it converges to that law with convergence of second moments. For path flags this holds whenever $t\log\ell\to\infty$.}
+
+Indeed (6) compares all expected positive parts, and the means agree by (5) and approximation, since the index is continuous by the directed bounds. This is the convex-order criterion, obtained first for convex piecewise-linear functions by summing hinges, then by monotone approximation after removing a supporting line. Pointwise convergence of transforms gives convergence of tails at all continuity points by bounding one-sided derivatives between secant slopes. The second moments converge by the distance limit.
+
+Thus even when finite-scale relative position loses information, its scaled limit for two paths is the full centered Gaussian with variance $d(F(x),F(x'))^2$.
+
+\newpage
+\sect{7.1}{A finite-depth rank estimate}
+The proof of Theorem D gives an error bar for reconstructing any matrix term at one prime. Write $S=fD$ where $D=C\cap\ker v$ as in Section 6.1, and stack $w=(v,f)$ vertically. Then
+\[
+ \dim S=\dim(wC)-\dim(vC),
+\]
+by projecting $wC$ onto its first coordinates. For either integer matrix $a=w,v$ define
+\[
+ r_{\ell,n}(a)=\frac1n\rel_\ell(a\spc_\ell C,\pi^n L_a),
+\]
+where $L_a$ denotes the standard lattice in the target. This number only requires the depth-$n$ inputs $\spc_\ell U_i+\pi^n o$. Indeed replacing each factor of $\spc_\ell C$ by its thickening changes the image by at most a subspace of $\pi^n L_a$.
+
+By (1), inclusion, and the definition of $I$,
+\[
+ 0\le\dim(aC)-r_{\ell,n}(a)
+ \le\frac{I(a,C)}{n\log\ell}
+ \le\frac{K_a+\operatorname{rank}_{\mathbb Q}(a)\log q_a}{n\log\ell}.
+\]
+Here $K_a,q_a$ are the explicit constants from Sections 6--6.1 with input matrix $a$. The last inequality uses $\dim(aC)\le\operatorname{rank}_{\mathbb Q}(a)$, by rational row and column reduction and mass one.
+
+\result{Let $B$ be the larger of the two numerators in the last bound. Then
+\[
+ \left|\dim S-\big(r_{\ell,n}(w)-r_{\ell,n}(v)\big)\right|
+     \le \frac{B}{n\log\ell}.
+\]
+The constant depends on the matrix presentation alone.}
+
+This estimate applies when the truncated inputs are given exactly. If instead a depth-$n$ factor is approximated with symmetric error $\epsilon_i$, use nonexpansion on the product and the image. The error in either normalized rank is at most $\sum_i\epsilon_i/n$, adding at most twice that quantity to the bound. Formula (7) is a way to obtain the inputs from the rays by taking limits.
+
+\newpage
+\sect{8}{One local number for a global pairing}
+Take two paths $x,x'$, set $\alpha=\|x\|$, $\beta=\|x'\|$ and measure one index at one prime,
+\[
+ r_{\ell,t}=\frac1t\rel_\ell\big(\lambda_\ell(F(tx)),
+                                      \lambda_\ell(F(tx'))\big).
+\]
+The difference of the two global scores is centered normal by (O3), with standard deviation $d(F(x),F(x'))$. Its expected positive part is this deviation divided by $\sqrt{2\pi}$. Thus (6) and (10) give the explicit formula
+\result{\[
+ [x,x']=\frac{\alpha^2+\beta^2}{2}-
+                 \pi\lim_{t\log\ell\to\infty} r_{\ell,t}^2 .
+\]
+At a finite scale put $e=\sqrt{3c_G(\alpha+\beta)/(t\log\ell)}$. Then
+\[
+ \frac{\alpha^2+\beta^2}{2}-\pi(r_{\ell,t}+e)^2
+ \ \le\ [x,x']\ \le\
+ \frac{\alpha^2+\beta^2}{2}-\pi r_{\ell,t}^2 .
+\]}
+Here $\pi$ in the numerical formulas is the circle constant. With a fixed prime the limiting formula needs only Theorem A. The explicit error uses (A5).
+
+In particular the unknown pairing of AND with the first of two fair bits can be recovered by this experiment \emph{if} the marked local lattice is supplied. The formula does not assign it a universal numerical value. The input norms and the output pairing must be in consistent entropy units.
+
+\head{A smaller set of data.} The companion \emph{Independence by selection and the uniqueness of field objects}, Section 10, shows that the parity of two fresh bits provides complementary axes and a graph between them. Over $\mathbb Q$ this encodes all matrix tests using unary lattice expressions. Combined with (7),(8), it suffices for the global rank table to retain just the unary local lattice operations, scaling, $o$, relative dimensions and the marked points.
+
+\head{Source and limits.} Ulam.ai, \emph{Shtukas over Spec Z: Definition, calculus and use}, 15 December 2026. See \paper{6}{Proposition 2.9}, \paper{12}{Definitions 5.1--5.3}, \paper{29}{Definition 10.5}, and \paper{41}{Proposition 15.5 and the discussion following it}. No claim about existence of the starting object, uniqueness of the marked rays, or verification by a proof assistant is made here.
+\end{document}
+

@@ -1,0 +1,84 @@
+Isolated replay <checkout>/tmp/replication-proof.7m2XHhdB
+c534c4232a874f50623c91ae87e15cff3a01d1f4826eb6162479def1ddb82efa  TetraStereo/Replication/PruneEmpty.lean
+43cf64a50f466e5d6867866fd83eb51b3cb8ed5a5911346810b0c955d9e957c5  TetraStereo/Replication/PruneFlats.lean
+d67b1002e8dacc369476df78a2417c13b30e1e4db76249540b32c941516e342a  TetraStereo/Replication/PruneGeometry.lean
+a63739c3037e101d9ae6195b94e684fbd622560e1d166621fbf01353ec05604a  TetraStereo/Replication/PrunePlane.lean
+e35e3cecd987db98f56247a155572aaff4307fa0c93bff183838cd9287b218b1  TetraStereo/Replication/PruneSigns.lean
+bounded Lean build: exact topological plan contains 5 modules
+bounded Lean build: dependency selection contains 5 modules
+  TetraStereo.Replication.PruneEmpty
+  TetraStereo.Replication.PrunePlane
+  TetraStereo.Replication.PruneFlats
+  TetraStereo.Replication.PruneSigns
+  TetraStereo.Replication.PruneGeometry
+MemoryMax=3221225472 MemorySwapMax=0
+bounded Lean build: exact topological plan contains 5 modules
+bounded Lean build: dependency selection contains 5 modules
+bounded Lean build: [1/5] TetraStereo/Replication/PruneEmpty.lean
+ℹ [1535/1535] Built TetraStereo.Replication.PruneEmpty (2.1s)
+info: TetraStereo/Replication/PruneEmpty.lean:106:0: 'Replication.Prune.empty_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (1535 jobs).
+bounded Lean build: [2/5] TetraStereo/Replication/PrunePlane.lean
+ℹ [1535/1539] Replayed TetraStereo.Replication.PruneEmpty
+info: TetraStereo/Replication/PruneEmpty.lean:106:0: 'Replication.Prune.empty_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [1539/1539] Built TetraStereo.Replication.PrunePlane (1.6s)
+info: TetraStereo/Replication/PrunePlane.lean:84:0: 'Replication.Prune.plane_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (1539 jobs).
+bounded Lean build: [3/5] TetraStereo/Replication/PruneFlats.lean
+ℹ [1535/1540] Replayed TetraStereo.Replication.PruneEmpty
+info: TetraStereo/Replication/PruneEmpty.lean:106:0: 'Replication.Prune.empty_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [1539/1540] Replayed TetraStereo.Replication.PrunePlane
+info: TetraStereo/Replication/PrunePlane.lean:84:0: 'Replication.Prune.plane_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [1540/1540] Built TetraStereo.Replication.PruneFlats (2.1s)
+info: TetraStereo/Replication/PruneFlats.lean:144:0: 'Replication.Prune.descend' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/PruneFlats.lean:145:0: 'Replication.Prune.terminal' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/PruneFlats.lean:146:0: 'Replication.Prune.active_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (1540 jobs).
+bounded Lean build: [4/5] TetraStereo/Replication/PruneSigns.lean
+ℹ [1535/1541] Replayed TetraStereo.Replication.PruneEmpty
+info: TetraStereo/Replication/PruneEmpty.lean:106:0: 'Replication.Prune.empty_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [1539/1541] Replayed TetraStereo.Replication.PrunePlane
+info: TetraStereo/Replication/PrunePlane.lean:84:0: 'Replication.Prune.plane_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [1540/1541] Replayed TetraStereo.Replication.PruneFlats
+info: TetraStereo/Replication/PruneFlats.lean:144:0: 'Replication.Prune.descend' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/PruneFlats.lean:145:0: 'Replication.Prune.terminal' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/PruneFlats.lean:146:0: 'Replication.Prune.active_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [1541/1541] Built TetraStereo.Replication.PruneSigns (1.8s)
+info: TetraStereo/Replication/PruneSigns.lean:83:0: 'Replication.Prune.weak_subfamily' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/PruneSigns.lean:84:0: 'Replication.Prune.sign_subfamily' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (1541 jobs).
+bounded Lean build: [5/5] TetraStereo/Replication/PruneGeometry.lean
+ℹ [1534/1741] Replayed TetraStereo.Replication.PruneEmpty
+info: TetraStereo/Replication/PruneEmpty.lean:106:0: 'Replication.Prune.empty_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [1538/1741] Replayed TetraStereo.Replication.PrunePlane
+info: TetraStereo/Replication/PrunePlane.lean:84:0: 'Replication.Prune.plane_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [1539/1741] Replayed TetraStereo.Replication.PruneFlats
+info: TetraStereo/Replication/PruneFlats.lean:144:0: 'Replication.Prune.descend' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/PruneFlats.lean:145:0: 'Replication.Prune.terminal' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/PruneFlats.lean:146:0: 'Replication.Prune.active_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [1540/1741] Replayed TetraStereo.Replication.PruneSigns
+info: TetraStereo/Replication/PruneSigns.lean:83:0: 'Replication.Prune.weak_subfamily' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/PruneSigns.lean:84:0: 'Replication.Prune.sign_subfamily' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2173/2173] Built TetraStereo.Replication.PruneGeometry (3.2s)
+info: TetraStereo/Replication/PruneGeometry.lean:126:0: 'Replication.Prune.one_root' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/PruneGeometry.lean:127:0: 'Replication.Prune.all_roots' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/PruneGeometry.lean:128:0: 'Replication.Prune.many_roots' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (2173 jobs).
+bounded Lean build: completed [5/5] modules
+replaying TetraStereo.Replication.PruneEmpty
+replaying TetraStereo.Replication.PrunePlane
+replaying TetraStereo.Replication.PruneFlats
+replaying TetraStereo.Replication.PruneSigns
+replaying TetraStereo.Replication.PruneGeometry
+MemoryPeak=542048256 SwapPeak=0
+replaying TetraStereo.Replication.PruneEmpty
+replaying TetraStereo.Replication.PrunePlane
+replaying TetraStereo.Replication.PruneFlats
+replaying TetraStereo.Replication.PruneSigns
+replaying TetraStereo.Replication.PruneGeometry
+TetraStereo/Replication/PruneEmpty.lean: OK
+TetraStereo/Replication/PruneFlats.lean: OK
+TetraStereo/Replication/PruneGeometry.lean: OK
+TetraStereo/Replication/PrunePlane.lean: OK
+TetraStereo/Replication/PruneSigns.lean: OK
+Verified 5 modules from the same source snapshot

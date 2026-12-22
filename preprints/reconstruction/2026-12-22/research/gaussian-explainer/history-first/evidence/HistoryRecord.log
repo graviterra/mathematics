@@ -1,0 +1,22 @@
+MemoryMax=4294967296 MemorySwapMax=0
+bounded Lean build: exact topological plan contains 4 modules
+bounded Lean build: dependency selection contains 3 modules
+bounded Lean build: [1/4] cached TetraStereo/Combinatorics/HistoryStar.lean
+bounded Lean build: [2/4] cached TetraStereo/Combinatorics/HistoryWords.lean
+bounded Lean build: [3/4] TetraStereo/Combinatorics/HistoryRecord.lean
+ℹ [302/304] Replayed TetraStereo.Combinatorics.HistoryStar
+info: TetraStereo/Combinatorics/HistoryStar.lean:111:0: 'Graviterra.HistoryStar.Chart.intrinsic' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/HistoryStar.lean:112:0: 'Graviterra.HistoryStar.Chart.same_space' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/HistoryStar.lean:113:0: 'Graviterra.HistoryStar.history_descent' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [303/304] Replayed TetraStereo.Combinatorics.HistoryWords
+info: TetraStereo/Combinatorics/HistoryWords.lean:116:0: 'Graviterra.HistoryStar.data_aff' depends on axioms: [propext, Quot.sound]
+info: TetraStereo/Combinatorics/HistoryWords.lean:117:0: 'Graviterra.HistoryStar.control_eq' depends on axioms: [propext, Quot.sound]
+info: TetraStereo/Combinatorics/HistoryWords.lean:118:0: 'Graviterra.HistoryStar.Star.correct' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/HistoryWords.lean:119:0: 'Graviterra.HistoryStar.word_space' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [304/304] Built TetraStereo.Combinatorics.HistoryRecord (950ms)
+info: TetraStereo/Combinatorics/HistoryRecord.lean:93:0: 'Graviterra.HistoryStar.Record.faithful' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/HistoryRecord.lean:94:0: 'Graviterra.HistoryStar.Record.remember_and_descend' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (304 jobs).
+bounded Lean build: completed [3/4] modules
+replaying TetraStereo.Combinatorics.HistoryRecord
+MemoryPeak=367763456 SwapPeak=0

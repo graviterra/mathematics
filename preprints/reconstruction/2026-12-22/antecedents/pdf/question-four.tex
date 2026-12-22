@@ -1,0 +1,332 @@
+\documentclass[12pt,a4paper]{article}
+\usepackage[margin=26mm,top=25mm,bottom=25mm,headheight=15pt,headsep=8mm,footskip=13mm]{geometry}
+\usepackage{amsmath,amssymb,amsthm,mathtools,xcolor,fancyhdr,hyperref}
+\usepackage{microtype}
+\definecolor{ink}{HTML}{142C40}
+\definecolor{teal}{HTML}{00665D}
+\definecolor{muted}{HTML}{486071}
+\definecolor{pale}{HTML}{E8F5F0}
+\hypersetup{colorlinks=true,urlcolor=teal,linkcolor=teal,citecolor=teal,pdftitle={What the angles miss},pdfauthor={Research note}}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{5pt plus 1pt minus 1pt}
+\setlength{\emergencystretch}{2em}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\sffamily\small\color{muted}GAUSSIAN FILTRATIONS}
+\fancyhead[R]{\sffamily\small\color{teal}What the angles miss}
+\fancyfoot[L]{\sffamily\footnotesize\color{muted}Research note \enspace / \enspace 20 December 2026}
+\fancyfoot[R]{\sffamily\small\color{teal}\thepage}
+\renewcommand{\headrulewidth}{0.35pt}
+\renewcommand{\headrule}{\color{teal}\hrule width\headwidth height\headrulewidth}
+\newcommand{\R}{\mathbb R}
+\newcommand{\E}{\mathbb E}
+\newcommand{\PP}{\mathbb P}
+\newcommand{\one}{\mathbf 1}
+\newcommand{\rk}{\operatorname{rk}}
+\newcommand{\bv}{\boxplus}
+\newcommand{\ang}[2]{\langle #1,#2\rangle}
+\newcommand{\norm}[1]{\lVert#1\rVert}
+\newcommand{\sect}[2]{\par\noindent{\color{teal}\sffamily\bfseries\large #1\quad}{\color{ink}\bfseries\Large #2}\par\medskip}
+\newcommand{\head}[1]{\par\smallskip\noindent{\color{teal}\bfseries #1}\enspace}
+\newcommand{\paper}[2]{\href{https://www.ulam.ai/archive/shtukas-over-spec-z.pdf\#page=#1}{#2}}
+\newcommand{\result}[1]{\par\smallskip\begingroup\setlength{\fboxsep}{9pt}\noindent\colorbox{pale}{\parbox{\dimexpr\linewidth-2\fboxsep\relax}{#1}}\par\endgroup\smallskip}
+\allowdisplaybreaks[1]
+\raggedbottom
+\linespread{1.05}
+\begin{document}
+\color{ink}
+\thispagestyle{plain}
+\newcommand{\ph}{\varphi}
+\newcommand{\T}{\mathcal T}
+\newcommand{\bits}{\log 2}
+\newcommand{\cut}[1]{\texttt{\small #1}}
+{\sffamily\bfseries\color{teal} RESEARCH NOTE \quad / \quad QUESTION 4}\par
+\vspace{3mm}
+{\fontsize{27}{32}\selectfont\bfseries What the angles miss\par}
+\smallskip
+{\large\color{muted}Independence, midpoint sums and the limits of placed tensors}\par
+\vspace{3mm}
+You see one coin. I see the other. A third observer sees whether they agree. Every pair of us receives independent information. Yet if you and I put our observations together, we know the answer the third observer received.
+
+There are two geometric operations here. We can measure distances between the three flags. We can also take the midpoint of two flags and measure its distance to the third. In Euclidean space the first measurements determine the second. In this geometry that implication fails.
+
+\result{\textbf{The independence test.} Take the positive observation flags of any finite list of reports. Combine them in any order by replacing two flags with twice their metric midpoint. The final squared norm equals the sum of the individual entropies exactly when the reports are jointly independent. For dependent reports every order gives strict excess.}
+
+\head{A quantitative obstruction.} For pairwise independent reports, append the flag of the joint report divided by the number of reports. The failure of the Euclidean centroid inequality is \emph{exactly} the total correlation. For the two coins this failure is one bit.
+
+\head{A limitation of tensor data.} There are strictly positive rational $2\times2\times2$ probability tensors with identical proper marginals and identical values under every placed tensor functional at every common placement. Their geometric heights nevertheless vary over a set whose closure contains an interval. A single midpoint comparison distinguishes every positive parameter in the family.
+
+\head{Scope.} These statements concern the field axioms in \paper{11}{\emph{Shtukas over Spec Z}, Definition 4.1}. We give precise obstructions to proposed readings of \paper{55}{Question 4}. The question allows other encodings. Sections 7--10 give an independent derivation of the infinite-list theorem and the formal proof boundary.
+
+\newpage
+\sect{1}{The squared norm detects independence}
+Write $X_i$ for the positive indicator flag of report $P_i$, $J$ for the flag of the joint report, $a_i=H(P_i)$, $A=\sum_i a_i$ and $H=H(P_1,\ldots,P_n)$. Use natural logs, or divide all flags by $\sqrt{\log 2}$ when using bits. By (O2),
+\[
+ \|J\|^2=H,\qquad \|X_i\|^2=[J,X_i]=a_i.
+\]
+Here $[X,Y]=(\|X\|^2+\|Y\|^2-d(X,Y)^2)/2$. Let $S$ be the value of any binary tree with the $X_i$ as its leaves and $X\bv Y$ at each fork, twice the metric midpoint. Two-flag interpolation supplies these midpoints. We use the \href{https://github.com/graviterra/mathematics/blob/main/preprints/gaussian-flags/absolute-independence/REDUCTION.md}{rank interpolation argument, Section 1}. No associativity is needed.
+
+\head{The inequality.} Apply the squared midpoint inequality with test flag $tJ$ and expand using homogeneity. Divide by $t$ and let $t\to\infty$. The quadratic terms cancel and the constant terms disappear, giving
+$[J,X\bv Y]\ge[J,X]+[J,Y]$. Induction gives $[J,S]\ge A$. Polarization and Cauchy--Schwarz now give
+\[
+ \boxed{\ \|S\|^2-A\ge A-H+d(J,S)^2,\qquad H\|S\|^2\ge A^2.\ }
+\]
+The first inequality alone proves strictness when $A>H$. The gap $A-H$ is the relative entropy of the joint distribution with respect to the product of its marginals.
+
+\head{The converse.} If the reports are independent, realize each marginal by counting on its own finite uniform coordinate. The paper's product universe supplies all finite alphabets. On the union of the original and these fresh supports, both tuples have exactly the same number of outcomes of every type. Match the fibers by one permutation. On disjoint supports positive indicators add to the joint indicator by (O5). Inducting up any tree and transporting back by (O1) yields $S=J$ and $\|S\|^2=A$.
+
+\head{Consequence.} Suppose the reports are pairwise independent. A simultaneous splitting of their flags makes every tree an ordinary sum of scores. Its variance is then $A$, forcing joint independence. Conversely disjoint report flags split by the disjoint-list lemma in \emph{Context and heights}, Section 4.1. Thus within this class simultaneous splitting is equivalent to independence.
+
+\newpage
+\sect{2}{Where the missing bit goes}
+Assume pairwise independence and $n\ge2$. By relabeling as in Section 1, each pair is a pair of disjoint reports. Their sum is the joint flag. The two-flag sum norm identity, or disjoint orthogonality, gives $[X_i,X_j]=0$ for distinct indices. Append the single flag $Z=J/n$. The chain law gives
+\[
+ d(X_i,X_j)^2=a_i+a_j\quad(i\ne j),\qquad
+ d(X_i,Z)^2=a_i-\frac{2a_i}{n}+\frac H{n^2}.
+\]
+Adding the equations gives an exact identity for distances alone.
+\result{\[
+ \sum_{i<j}d(X_i,X_j)^2-n\sum_i d(X_i,Z)^2=A-H .
+\]
+For points $y_i,z$ of a real inner product space the same expression is
+$-\|\sum_i(y_i-z)\|^2$. Hence a dependent family has no Euclidean placement preserving these distances in any dimension.}
+
+\head{The coins.} In bit units $A=3$, $H=2$. The three flags are at pairwise distance $\sqrt2$. In a Euclidean equilateral triangle the mean squared distance to any point is at least $2/3$. Here all three squared distances to $J/3$ are $5/9$. The deficit is $1/9$ per distance, or one full bit in the displayed identity.
+
+\begin{center}
+\setlength{\unitlength}{1mm}
+\begin{picture}(146,35)
+\color{muted}
+\qbezier(17,9)(31,9)(45,9)
+\qbezier(45,9)(38,21.125)(31,33.25)
+\qbezier(31,33.25)(24,21.125)(17,9)
+\qbezier(101,9)(108,13.04)(115,17.08)
+\qbezier(129,9)(122,13.04)(115,17.08)
+\qbezier(115,17.08)(115,25.165)(115,33.25)
+\color{ink}
+\put(17,9){\circle*{1.7}}\put(45,9){\circle*{1.7}}\put(31,33.25){\circle*{1.7}}
+\put(101,9){\circle*{1.7}}\put(129,9){\circle*{1.7}}\put(115,33.25){\circle*{1.7}}
+\put(13,8){\makebox(0,0){\small $X$}}\put(49,8){\makebox(0,0){\small $Y$}}\put(36,33){\makebox(0,0){\small $P$}}
+\put(97,8){\makebox(0,0){\small $X$}}\put(133,8){\makebox(0,0){\small $Y$}}\put(120,33){\makebox(0,0){\small $P$}}
+\color{teal}
+\put(31,9){\circle*{2}}\put(24,21.125){\circle*{2}}\put(38,21.125){\circle*{2}}
+\put(115,17.08){\circle*{2}}\put(122,18.5){\makebox(0,0){\small $J/2$}}
+\put(31,1){\makebox(0,0){\footnotesize\sffamily Three Euclidean midpoints}}
+\put(115,1){\makebox(0,0){\footnotesize\sffamily One shared flag midpoint}}
+\end{picture}
+\end{center}
+
+There is also an obstruction using only the three original flags. For parity, each pair determines the joint report and all three midpoints equal $J/2$. For three independent bits, $X_1\bv X_2$ is orthogonal to $X_3$. In the parity experiment its pairing with $X_3$ is one bit. The six original marginal and pair laws do not detect this change.
+
+\head{Distortion.} Suppose a map to a Hilbert space does not shrink distances and enlarges them by at most a factor $D$. The centroid inequality gives
+\[
+ D^2\ge \frac{(n-1)A}{(n-2)A+H}
+\]
+when the denominator is positive. For the coins this gives $D\ge\sqrt{6/5}$. This bound concerns Euclidean placement. Arbitrary tensor functionals need not have a Euclidean pair metric.
+
+\newpage
+\sect{3}{One tensor orbit, many geometries}
+Work in bits. Write $u=(1,1)$, $v=(1,-1)$ and let $t$ range over the positive rationals less than one. Consider the probability tensor
+\[
+ T_t=\frac{u^{\otimes3}+t v^{\otimes3}}8 .
+\]
+Every entry is positive. Summing out any one index kills the alternating term. All three pair tables are uniform. Every such law is realized by a finite uniform experiment. Conversely, expansion in the basis $u,v$ shows that every binary table with these three pair tables has this form for $-1\le t\le1$. A bit flip changes the sign. The two slices of $8T_t$ are
+\[
+ \begin{pmatrix}1+t&1-t\\1-t&1+t\end{pmatrix}
+ \quad\text{and}\quad
+ \begin{pmatrix}1-t&1+t\\1+t&1-t\end{pmatrix}.
+\]
+
+\head{Invariance at all placements.} The rational matrix
+\[
+ L_r=\frac12\begin{pmatrix}1+r&1-r\\1-r&1+r\end{pmatrix}
+\]
+fixes $u$, scales $v$ by $r$, preserves summation and has inverse $L_{1/r}$ for $r\ne0$. Applying $L_{t/s}$ to just the last leg takes $T_s$ to $T_t$. The inverse can have negative entries. These are allowed by \paper{20}{Definition 8.1(a)}. Restriction monotonicity in both directions forces equality for \emph{every} placed tensor functional at the same positions. The argument survives grouping, tensor powers and ordinary marginalization. In fact all $T_t$ for $t\ne0$ are rationally equivalent to the two-term unit tensor.
+
+\head{A geometric measurement.} For fair bits of correlation $t$ in sign notation, write $f(t)$ for the pairing of their flags. A common enlargement and matching fibers make this well defined in each fixed object. Let the three bits of $T_t$ be $B_1,B_2,C$ and $D=B_1\oplus B_2$. Then $B_1$ is independent of $(D,C)$, while $D,C$ have correlation $t$. Thus
+\[
+ [X_1\bv X_2,X_C]=[X_{B_1,D},X_C]=[X_D,X_C]=f(t).
+\]
+The second equality uses the external-coordinate calculation on the next page. By (O3) the intersection of the zero cuts of $X_1\bv X_2$ and $X_C$ has rank
+$\tfrac14+(2\pi)^{-1}\arcsin(f(t)/\sqrt2)$, by the angle of two Gaussian half-planes. It increases strictly with $t$.
+
+\newpage
+\sect{4}{The midpoint strictly orders the family}
+\head{An external coordinate.} Adding an independent uniform report to either of two uniform reports adds a fresh centered Gaussian to that score in the two-flag law. Adding it to both adds the same Gaussian. Thus the pairing is unchanged in the first case and grows by the external entropy in the second.
+
+Here is a justification using Sections 7--8 below. On every finite grid the two old flags split into cells. For an external upper cut $U$ and any old lattice expression $S$ the signed splitting and variance argument give $d(S\cap U)=d(S)d(U)$, writing $d$ here for rank. Modularity and strict rank make intersection with $U$ distribute over old sums. Round the external Gaussian to levels $t_1>\cdots>t_k$, with nested upper cuts $0=U_0\subseteq U_1\subseteq\cdots\subseteq U_k=W$.
+
+For a union of shifted old cuts, let $B_j$ denote their sum at shift $t_j$ on the affected flags. Then $B_j$ decreases. By two-flag interpolation and (O5), the rounded sum is $\sum_j U_j\cap B_j$. The overlap of term $j$ with earlier terms is exactly $U_{j-1}\cap B_j$, by nesting. The rank is therefore $\sum_j(d(U_j)-d(U_{j-1}))d(B_j)$. Intersections of two cuts follow by modularity. Mesh refinement and truncation give the Gaussian average by bounded convergence. Indeed each affected pair has independent normal scores, so its rounded cut converges in rank distance and its boundary has probability zero. This also proves the assertion for any finite union of old uniform report cuts.
+
+\head{Strict positivity.} Put $h=h_2((1-t)/2)$ with $h_2$ binary entropy, so the joint report of the two fair bits has entropy $1+h$. Both flags have squared distance $1-1/(1+h)$ from that joint flag divided by $1+h$, by (O2). Hence
+\[
+ 2-2f(t)\le4(1-1/(1+h)),\qquad f(t)\ge\frac{1-h}{1+h}.
+\]
+In particular $f(t)>0$ for $t>0$. Also $f(0)=0$ and $f(1)=1$. The next page proves $f(s)\le(s/t)f(t)$ whenever $0\le s<t\le1$ are rational. Together these give strict ordering, without computing $f$ exactly.
+
+\newpage
+\sect{4.1}{Dilution by a recorded choice}
+Take a uniform selector $R$ independent of fair bits $(D,C)$ of correlation $t$ and a fresh fair bit $Z$. For a fraction $\lambda=s/t$ of selector values let $W=C$, and otherwise let $W=Z$. The pair $(D,W)$ has correlation $s$. Each of $D,W$ separately is independent of $R$. Each two-report flag therefore equals the midpoint sum of its two constituents by separate applications of (O1),(O5). Superadditivity in both arguments gives
+\[
+ H(R)+f(s)\ \le\ [X_{R,D},X_{R,W}].
+\]
+The right side equals $H(R)+\lambda f(t)$. Here are details to specify the role of replication, following the conditional recursion in
+\href{https://github.com/graviterra/mathematics/blob/main/preprints/gaussian-flags/threshold/Geometry.md}{\emph{All conditional thresholds}, Sections 6--7, equation (9)}.
+
+Replicate the whole experiment $N$ times, with $\lambda N$ integral. The pairing of the two long reports divided by $N$ is unchanged by (O7). Indeed the axiom preserves two-column sums, hence by modularity the joint upper rectangles, after normalizing by $\sqrt N$. Conditional on the recorded selector string, use the same permutation on the data coordinates to put the $K$ retained positions first. This relabeling is allowed by (O1). The first long report now reads the selector string and all $D$'s. The second reads the selector string, the first $K$ copies of $C$, and the remaining $Z$'s.
+
+Replace $K$ by $\lambda N$ in the second report. Each conditional entropy of the old and new reports given the other is at most $\E|K-\lambda N|\le\sqrt N$. The common refinement and (O2) bound their normalized distance by $2N^{-1/4}$. The first normalized flag has fixed norm, so the normalized pairing changes by $o(1)$ by polarization.
+
+With the fixed count, the retained block contributes $\lambda N f(t)$ by (O7). The other two private blocks contribute zero and the common selector adds $NH(R)$ by Section 4. Divide by $N$ and pass to the limit. This proves the claimed inequality also at $\lambda=0$ by independence.
+
+Thus, within a fixed object, the midpoint rank orders all rational binary triple tables with fair independent pairs up to bit flips. Its conversion to the numerical parameter $t$ may depend on the object.
+
+\newpage
+\sect{5}{Heights on one rational tensor orbit}
+For the observations of $T_t$ let
+\[
+ J_t(\beta)=\int_{\R}\left(\dim\sum_{i=1}^3 X_i^{a-\beta_i}
+              -\one_{\{a<0\}}\right)\,da .
+\]
+The integral converges by the sum of the positive tails and the lower bound from any one column. Denote by $h(\beta)$ the expected maximum of independent standard normals with means $\beta_i$. Section 4 gives $J_0=h$.
+
+\head{Continuity.} Couple $T_s,T_t$ using the same first two bits and an independent switch. The third bit is their parity flipped with probability $(1-t)/2$. Use nested switch events, so the two versions disagree with probability $|s-t|/2$. Their common refinement and (O2) bound the distance of the two third flags by $2\sqrt{h_2(|s-t|/2)}$.
+
+Changing one column from $U$ to $V$ can increase the sum rank by at most the rank of $V$ minus that of $U\cap V$, at each threshold. Integration gives $\E(Y-X)_+$ in their two-flag law, at most $d(U,V)/2$ since they have equal means. Reversing them proves
+\[
+ |J_s(\beta)-J_t(\beta)|\le\sqrt{h_2(|s-t|/2)} .
+\]
+The continuous extension from rationals is uniform in the shifts.
+
+\head{The parity endpoint.} All three normalized flags share the same comparison flag $M=J/2$ of variance $1/2$, where $J$ records the two coins. For each $i$ separately, (O2) gives scores $(M+D,M)$ with $M,D$ independent normals of variance $1/2$. Start with $M^{a-c}$ and add the three cuts. By modularity each increase is bounded by that cut's rank outside $M^{a-c}$. Integrating gives
+\[
+ J_1(\beta)\le F(\beta):=\inf_{c\in\R}
+ \left\{c+\sum_i \E(\beta_i+D-c)_+\right\}.
+\]
+At zero $F(0)=3\ph(\Phi^{-1}(2/3))/\sqrt2\approx0.7713$, while $h(0)=3/(2\sqrt\pi)\approx0.8463$. Here $\ph,\Phi$ are the standard normal density and distribution function. Section 6 proves $F<h$ at \emph{every} finite shift.
+
+\newpage
+\sect{6}{Why every finite shift still separates}
+This comparison holds with any number $m\ge3$ of terms in $F$ and $h$. Let $G_i$ be independent standard normals. Write $p_i=\partial_i h$ for the probability that $i$ wins the maximum. Ties have probability zero. The unique minimizer $c$ for $F$ satisfies
+\[
+ u_i=\partial_i F=\Phi\big(\sqrt2(\beta_i-c)\big),\qquad \sum_i u_i=1.
+\]
+This follows by differentiating the positive parts and using the zero derivative in $c$. Define $q_i=\Phi^{-1}(p_i)$, $r_i=\beta_i-q_i/\sqrt2$.
+
+\head{An ordering argument.} If $\beta_i<\beta_j$, move the means in direction $v=(e_i-e_j)/\sqrt2$ through distance $\sqrt2(\beta_j-\beta_i)$, interchanging them. Along this segment, differentiating the Gaussian density over the fixed winning region gives
+\[
+ p_i'=\E[(v\cdot G)\one_{\{i\ {\rm wins}\}}]<\ph(\Phi^{-1}(p_i)).
+\]
+Among events of this probability, the upper tail of $v\cdot G$ uniquely maximizes the integral, up to null sets. Subtract the cutoff times the difference of the two probabilities to see this directly. The inequality is strict since even when $i$ beats $j$, conditional on their difference there is a genuine chance of losing to a third competitor and a genuine chance of winning.
+
+Thus $q_i'<1$ along the segment. By swap symmetry $q_j-q_i<\sqrt2(\beta_j-\beta_i)$, or $r_i<r_j$. Ties give equal $r$'s. In increasing order of means the differences $p_i-u_i$ change sign once, from positive to negative, by comparing $r_i$ to $c$. They sum to zero, and both extreme signs are strict unless all means are equal.
+
+\head{Delete a least mean.} Lowering it strictly decreases $h-F$, even starting at a tie. At $-\infty$ both functions converge to their versions with that entry deleted. For $F$ use monotonicity and evaluate at a fixed minimizing cutoff of the surviving entries. With two entries equality holds, since the deviations $D,-D$ have the right difference law and the optimal cutoff is the average mean. Induction gives $h-F>0$. The sign argument also shows that widening any ordered gap reduces this lower bound on the discrepancy.
+
+\newpage
+\sect{6.1}{What a placed tensor can recover}
+\result{\textbf{The interval obstruction.} At any fixed finite shift $\beta$, the closure of the heights on the strictly positive rational family in Section 3 contains
+\[
+ [J_1(\beta),J_0(\beta)]\supseteq [F(\beta),h(\beta)] .
+\]
+All these rational inputs have exactly the same proper marginals, Gaussian pair profiles and placed tensor values.}
+
+Indeed, Section 5 extends the height continuously to $[0,1]$. Apply the intermediate value theorem and approximate the parameter by rationals strictly between the endpoints. The independent endpoint lies outside the common tensor orbit. Only limits are used at the endpoints. Averaging over any fixed integrable random shift preserves the continuity estimate and strict endpoint gap. This includes any fixed Gaussian smoothing.
+
+\head{Unit tensors.} Let a functional on $\R^m$ induce the Euclidean pair metric, and try to realize the three unshifted heights by $g_\Phi/\sqrt{2\pi}$ on unit tensors. Matching the two-column heights forces distances $\sqrt2$ among the three sites, by the independent standard Gaussian pair laws. Their affine plane inherits a flat by precomposition with an isometric embedding. By \paper{21}{Lemma 8.3 and Theorem 8.4}, the predicted height is half the perimeter divided by $\sqrt{2\pi}$, namely $3/(2\sqrt\pi)$. Section 5 gives a strictly smaller value for parity. There is no need to add a test column, choose an origin or impose homogeneity.
+
+\head{Scope of the obstruction.} The all-dimensional mean-width formula for spectral spaces is already in the \href{https://github.com/openai/math/blob/main/preprints/Euclidean-geometry-in-the-asymptotic-spectrum-of-tensors-November-24-2026/build/ew.tex}{Euclidean tensor spectrum preprint, mean-width theorem}. Our argument above needs only the plane theorem. Section 3 goes beyond unit tensors by evaluating the actual joint probability tensor, at every placement, even without Euclidean normalization.
+
+This does not exclude tensor constructions carrying a marked basis, extra maps, entry-dependent probes or additional flags. A functional can also be part of a construction of a field object without being a decoder of its heights from the bare probability tensor. Those are different assertions in Question 4.
+
+\newpage
+\sect{7}{Obtaining independence from signed coordinates}
+We now derive all the probabilistic inputs needed for the infinite lists directly in a single field object. In this section write $\rho$ for rank. Let $A,U$ be upper cuts at standardized levels $a,b$ of uniform reports on disjoint blocks. By relabeling we can use full coordinates of entropies $c^2,e^2>0$ for these reports. Fix the external coordinate and its reversal while relabeling the old report. Exclude ignored coordinates from the joint report.
+
+\head{The positive comparison.} Use the joint indicator cut $K$ at level $ca+eb$. With independent standard normals $X,Y$, (O2) identifies the two pairs separately with cuts of $(X,cX+eY)$ and $(Y,cX+eY)$. This follows from the initial entropy intervals in \paper{8}{Section 3}. No law of the triple is being used.
+
+Inside the event $cX+eY\ge ca+eb$, at least one threshold is reached. The intersection of the two threshold events already implies that event. Inclusion--exclusion in this auxiliary plane gives
+\[
+ \rho(A\cap K)+\rho(U\cap K)=\rho(K)+\rho(A)\rho(U).
+\]
+The sum of the two intersections lies in $K$, and their intersection lies in $A\cap U$. By modularity, $\rho(A\cap U)\ge\rho(A)\rho(U)$.
+
+\head{The reversed coordinate.} Reverse the sign of the constant quantile on the support of the second full coordinate, and let $V$ be its cut at $-b$. On that coordinate alone (O2) gives opposite scores, so $\rho(U\cap V)=0$. Against the first report on the combined support, the negative layer is discrete on the first block and trivial on the second. It refines the positive layer of the first report. Their quantile intervals are disjoint, so (O2) gives $\rho(A\cap V)=\rho(A)(1-\rho(U))$. The two choices of support matter, as in \paper{10}{Example 3.7}.
+
+By modularity $\rho(A\cap U)+\rho(A\cap V)\le\rho(A)$. Thus the positive lower bound is an equality and $A$ splits in rank across $U,V$. This proof uses neither (O3) nor (A2).
+
+\newpage
+\sect{8}{Variance without a joint probability space}
+For any space $B$, let $\delta(B)=\rho(B)-\rho(B\cap U)-\rho(B\cap V)$. It is nonnegative. Each restricted rank is supermodular by inclusion and the rank identity. Thus $\delta$ is submodular. Its zero set is closed under sums and intersections. If $B,C$ have zero defect, the two supermodularity inequalities must both be equalities. In particular
+\[
+ \rho(U\cap(B+C))=\rho((U\cap B)+(U\cap C)).
+\]
+This proves distributivity for one external cut against all expressions in old generators by Section 7 and strict rank.
+
+\head{The calculation.} Fix such an expression $S$ and take arbitrarily many disjoint copies $U_i$ of $U$ away from its support. Swaps (O1) fix $S$, so $\rho(U_i)=p$ and $\rho(S\cap U_i)=q$ do not depend on $i$. Section 7 gives $\rho(U_i\cap U_j)=p^2$ for $i\ne j$. Define
+\[
+ Q_n(S,b)=b^2\rho(S)+(1-2b)\sum_{i<n}\rho(S\cap U_i)
+             +2\sum_{i<j<n}\rho(S\cap U_i\cap U_j).
+\]
+With $U=U_n$, the preceding distributivity gives
+\[
+ Q_{n+1}(S,b)=Q_n(S\cap U,b-1)+Q_n(S+U,b)-Q_n(U,b).
+\]
+Indeed the rank identity with $S,U$ still holds after intersecting each term with an earlier cut or a meet of two earlier cuts. This follows by expanding the displayed distributivity identity with $B=S$ and $C$ that earlier expression. Apply the resulting identity term by term.
+
+By induction $Q_n$ is monotone in spaces built without the first $n$ copies. The base is $b^2\rho(S)$, and in the recurrence the subtracted term is fixed. Hence $0\le Q_n(S,b)\le Q_n(W,b)$ for the ambient $W$. Taking $m=\rho(S)$ gives
+\[
+ 0\le Q_n(S,np+t)\le np(1-p)-2tn(q-mp)+t^2m.
+\]
+Set $t=n(q-mp)$. Since $m\le1$, we get $n(q-mp)^2\le p(1-p)$ for all $n>0$. Thus $q=mp$. This is the exact product needed for the next cut against the preceding sum.
+
+\newpage
+\sect{9}{Two infinite lists, with all prefixes}
+In one object reserve disjoint pairs of $k$-bit words $(x_k,y_k)$ for $k=1,2,\ldots$. Label each word alphabet by $\mathbb F_{2^k}$. Concatenate in order of increasing $k$ the $2^k$ reports $x_k+c y_k$, one per field element. Write $A_i$ for their positive flags, scaled to variance one. On further fresh coordinates take standard single-bit flags $B_i$. All indexing starts at zero.
+
+Any two distinct slopes give an invertible change of coordinates. Each single slope together with $y_k$ also does. Consequently (O1) and Section 7 give the independent standard Gaussian pair law for every distinct pair in the combined list, at arbitrary thresholds. The diagonal profile is the upper tail at the larger threshold.
+\result{The lists are fixed before $\alpha$ is chosen. For every $1<\alpha<\sqrt2$ put $a_N=\alpha\sqrt{\log N}$. Then
+\[
+ \dim\sum_{i<N} A_i^{a_N}\longrightarrow 0,\qquad
+ \dim\sum_{i<N} B_i^{a_N}\longrightarrow 1 .
+\]
+No infinite join is used.}
+
+For the first list use one comparison flag $M$ per block, the two-word indicator at half the individual scaling. A report and $M$ have scores $M-D,M$ with $M,D$ independent of variance $1/2$ by (O2). Thus the rank lost outside $M^h$ is at most $\PP(D<h-a_N)$. A prefix meets at most $1+\log_2(N+1)$ blocks. Add all their comparison cuts first, then the reports. With $h=(\alpha-1)\sqrt{\log N}/2$ the Gaussian upper estimate gives eventually
+\[
+ (1+\log_2(N+1))e^{-h^2}+Ne^{-(a_N-h)^2}\to0.
+\]
+For the second list Section 8 and modularity give the exact rank $1-(1-\overline\Phi(a_N))^N$. Integration over $[a_N,a_N+1]$ gives $N\overline\Phi(a_N)\to\infty$.
+
+In the same way, for \emph{any} classical event extension of these pair masses, the hit count has second moment $Np+N(N-1)p^2$, where $p=\overline\Phi(a_N)$. Its chance of being positive is at least $Np/(1+(N-1)p)\to1$ by Cauchy--Schwarz.
+
+\newpage
+\sect{9.1}{Every limit in a single fixed list}
+We can strengthen the preceding result. The combined pair laws mean that at each index $i$ we can choose either $A_i$ or $B_i$ without changing any pair profile. Fix one choice sequence as follows. Start at $m_0=2$, set $m_{j+1}=m_j^4$, and take $A_i$ throughout each even run $[m_j,m_{j+1})$, $B_i$ throughout each odd run. Start the list with two $A$'s. Call the resulting list $C_i$.
+\result{\textbf{The full interval.} Simultaneously for every $1<\alpha<\sqrt2$, the set of subsequential limits of
+\[
+ R_N=\dim\sum_{i<N}C_i^{\,\alpha\sqrt{\log N}}
+\]
+is exactly $[0,1]$. The list is fixed. Only the subsequence may depend on the exponent and the desired limit.}
+
+\head{Both extremes recur.} Write $p_N=\overline\Phi(\alpha\sqrt{\log N})$. At an endpoint $N=m^4$ the first $m$ choices cost at most $mp_N\le m^{1-2\alpha^2}$ for large $m$. During an $A$ run, bound the resulting sum by the whole $A$ prefix and the earlier exceptional cuts. During a $B$ run, bound the whole $B$ prefix by the resulting sum and the first $m$ omitted $B$ cuts. Section 9 gives limiting ranks zero and one along the respective endpoints.
+
+\head{No upward jumps of fixed size.} Passing from $N$ to $N+1$ raises the threshold. Every earlier subspace can only shrink. The one new cut adds rank at most $p_N$. Thus
+\[
+ R_{N+1}\le R_N+p_N,\qquad p_N\to0 .
+\]
+For any $x\in(0,1)$ choose successively later complete passages from below $x$ to above it. At the first crossing the overshoot tends to zero. All ranks lie in $[0,1]$, which finishes the proof.
+
+Every classical family with those same pair laws has just one limit for its union probabilities, namely one. The rank statistic of this one geometric family visits every nondegenerate subinterval arbitrarily late.
+
+\newpage
+\sect{10}{What the kernel checks}
+The accompanying Lean 4.28.0 package has 34 replayed modules. Its main result is \cut{Gaussian.Indicator.World.infinite\_lists\_of\_axioms}. It uses the coordinate presentation in \cut{Published} and \cut{Axioms}. Here is the dictionary from the paper to that presentation.
+
+\head{Words and dilation.} Use binary coordinates of \paper{7}{Section 3}. Index a pair of $(k+1)$-bit words by $3k,3k+1$ and the private bit by $3k+2$. A private chain uses a separate unused second bit. Setoids on word pairs represent partitions. The weighted positive indicator of weight $s$ has quantile $s$ on its initial entropy interval and zero elsewhere. For comparable partitions with the coarser entropy $h$, the cross term is $st h$. This gives \cut{Chain.o2}. A positive rescaling changes thresholds by inverse scaling, giving the two (O4) fields. The Gaussian measures are supplied with their ordinary density tails.
+
+\head{Permutations and the reserve.} For each word size reserve countably many unused words. Any slope becomes the first word after the permutation in Section 9. Swap this word with a reserve word and keep the other blocks fixed. This gives the order maps of \cut{Restrictions.o1}. For old and reserve marks, the positive joint report has variance $c^2+e^2$ and normalized cross terms $c,e$. The two reversed comparisons in Section 7 give covariances $0,-1$. Gaussian uniqueness permits the coordinate frames with these Gram matrices.
+
+\head{Formal boundary.} This dictionary is a written specialization of \paper{11}{Definition 4.1}. The files do not import the authors' full source or construct a field object. Lean derives the signed cuts, the one-cut product, all pair profiles and both rank limits. The theorem \cut{every\_limit} checks Section 9.1 with the same inputs. The separate height estimates for growing lists in \emph{The span and the union} remain written.
+
+\head{Question 4.} Lean checks the tree bounds under the cone and leaf tests, the converse under the node conditions, the centroid obstruction given the squared distances, the rational tensor transformations, the median defect and the strict unshifted parity integral against the pair profile. The entropy interpretation, selector argument, strict ordering, placement application and all-shifts comparison use the proofs in this note.
+\end{document}

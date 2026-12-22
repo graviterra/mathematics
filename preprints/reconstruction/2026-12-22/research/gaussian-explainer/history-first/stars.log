@@ -1,0 +1,8 @@
+k=2, d=1  charts=128  stars=16  transported spaces=2048  Toffoli=yes
+  rank and intrinsic span checks=16384  distinct partitions by cells={1: 1, 2: 10, 4: 9, 8: 1}
+  uniform sample restriction on all 6 proper nonempty blocks  direct-sum padding checks=1728
+k=1, d=2  charts=1152  stars=8  transported spaces=9216  Toffoli=yes
+  rank and intrinsic span checks=73728  distinct partitions by cells={1: 1, 2: 19, 4: 33, 8: 1}
+  uniform sample restriction on all 6 proper nonempty blocks  direct-sum padding checks=1376
+Control shear (x XOR y, y, z), select first and last bits: intrinsic dimension=3, selected span dimension=2 (expected failure)
+PASS  Finite binary checks only.

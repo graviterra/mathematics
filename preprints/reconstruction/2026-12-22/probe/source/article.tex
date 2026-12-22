@@ -1,0 +1,345 @@
+\documentclass[11pt,letterpaper]{article}
+\usepackage[margin=1.09in,headheight=15pt,headsep=16pt,footskip=28pt]{geometry}
+\usepackage{amsmath,amssymb,amsthm,booktabs,xcolor}
+\definecolor{sea}{RGB}{0,92,89}
+\usepackage[colorlinks=true,linkcolor=sea,citecolor=sea,urlcolor=sea,
+pdftitle={One subspace detects a hidden rational function},
+pdfauthor={Michael J Reale, Ph.D. and ChatGPT Astra (AI)},
+pdfsubject={Graviterra. A projective code for the Gaussian shear.}]{hyperref}
+\newtheorem{theorem}{Theorem}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{corollary}[theorem]{Corollary}
+\newcommand{\Q}{\mathbb Q}
+\newcommand{\Z}{\mathbb Z}
+\newcommand{\im}{\operatorname{im}}
+\newcommand{\graph}{\operatorname{graph}}
+\newcommand{\U}{\mathcal U}
+\newcommand{\D}{\mathcal D}
+\setlength{\emergencystretch}{1.5em}
+\setlength{\parskip}{1.5pt}
+\raggedbottom
+\pagestyle{myheadings}
+\markright{\small\sffamily\textcolor{sea}{Graviterra}\quad One subspace detects a hidden rational function}
+\title{\vspace{-2em}\bfseries One subspace detects a hidden\\ rational function}
+\author{Michael J Reale, Ph.D. \quad and \quad ChatGPT Astra (AI)\\[4pt]
+{\normalsize Graviterra}}
+\date{December 22, 2026}
+\begin{document}
+\maketitle
+\begin{abstract}
+In the seven-reading Gaussian geometry a shear $U$ acts invisibly on
+all the prescribed subspaces. So does every nonzero rational function
+of $U$ over the dyadic field. We construct a single additional subspace
+$S$ of normalized rank $1/2$ whose images under those functions recover
+the function up to multiplication by a constant. Distinct images are
+complementary, at distance one. At every prescribed rank between zero and
+one there is an observation equidistant from all images at distance $1/2$.
+The construction uses the two identical halves of one tensor slot and
+the substitution $t\mapsto t^3$. We also give a finite bound on the number
+of shear powers that one observation can separate.
+\end{abstract}
+
+\section{What is measured}
+
+Consider the two operations $I$ and $U$. If both preserve each observed
+subspace, looking at any number of their images of those subspaces
+leaves the operations indistinguishable. An extra observation can change
+this even if its numerical rank is already familiar. The experimental
+output in this paper is the \emph{image subspace} of one fixed input.
+The rank of that image alone is always $1/2$.
+
+Here is the algebra behind the construction. Let $K$ be a field.
+Suppose $K(t)$ acts by a unital field homomorphism into the additive
+endomorphisms of a nonzero space $W$. Write $F(U)$ for the image of $F$,
+where $U$ is the action of the variable. Take a direct sum
+$W=W_0\oplus W_1$ of nonzero invariant subspaces for this field, with
+restrictions $U_i$. Suppose there is a $K$-linear isomorphism
+$T:W_0\to W_1$ satisfying
+\begin{equation}\label{eq:cube}
+                   T U_0=U_1^3 T.
+\end{equation}
+The space can have infinite dimension over $K$. We will measure its
+subspaces by a normalized rank, specified below.
+
+\begin{theorem}\label{thm:graph}
+Put $S=\graph T$ and $C_F=F(U)S$ for $F\in K(t)^\times$. Then
+\[
+ C_F=C_G\ \Longleftrightarrow\ F/G\in K^\times.
+\]
+Otherwise $C_F\cap C_G=0$ and $C_F+C_G=W$.
+More generally the conclusion holds with any integer exponent $e>1$
+in place of $3$ in \eqref{eq:cube}.
+\end{theorem}
+\begin{proof}
+Let $\sigma F(t)=F(t^e)$. The identity $T F(U_0)=(\sigma F)(U_1)T$
+holds for constants and the variable, is closed under addition and
+multiplication and passes to inverses of nonzero elements. Consequently
+\begin{equation}\label{eq:slope}
+ C_F=\graph\big(F(U_1)T F(U_0)^{-1}\big)
+     =\graph\big((F/\sigma F)(U_1)T\big).
+\end{equation}
+Two slopes agree exactly when $H=F/G$ satisfies $\sigma H=H$.
+Write $H=P/Q$ in reduced form. Substitution preserves coprimality by
+substituting in a B\'ezout identity. Thus the maximum degree of numerator
+and denominator is multiplied by $e$, even in positive characteristic.
+A fixed nonzero function is constant.
+
+For distinct slopes $A,B:W_0\to W_1$, their difference is a nonzero
+field action followed in composition with $T$, hence invertible.
+A common graph vector therefore vanishes. To express $(x,y)$ as a sum
+of two graph vectors, solve $(A-B)z=y-Bx$ and take the two first
+coordinates $z$ and $x-z$.
+\end{proof}
+
+For example $F=t^a$ has slope $U_1^{-2a}T$ in the cubic case.
+Thus the identity and the shear already give complementary answers.
+The quotient by constants is forced since $S$ itself is $K$-linear.
+
+\section{Realization on the seven-reading space}\label{sec:model}
+
+We specify the imported hypotheses to separate the algebra of the
+sensor from the analytic result that makes an entire field invisible.
+At depth $N\ge1$ put
+\[
+ R_N=\Z/2^N\Z,\quad B_N=\bigwedge\nolimits^* R_N^3,\quad
+ m=2N^4,\quad \Gamma=\operatorname{GL}(3,\mathbb F_2),\quad
+ E_N=\prod_{\gamma\in\Gamma} B_N^{\otimes_{R_N} m}.
+\]
+There are 168 frames. A basis $v,f,r_0$ gives the eight occupancy
+monomials for each exterior slot. Let $U_N$ use the exterior action of
+$v\mapsto v+2f$, with $f,r_0$ fixed, on every slot of every frame.
+
+Fix an ultrafilter $\U$ containing the tails of the positive integers.
+Use sequences of functions $x_N:E_N^N\to E_N$ modulo sequences for which
+$\lim_{\U}\log|\im x_N|/\log|E_N|=0$. Write $W$ for the quotient.
+An arithmetic label $\widehat P$ consists of the classes admitting
+representatives in submodules $P_N$ at all depths. In any fixed finite
+arity use
+\[
+   r(\widehat P)=\lim_{\U}\frac{\log|P_N|}{\log|E_N|},
+   \qquad d(X,Y)=r(X)+r(Y)-2r(X\cap Y).
+\]
+Stage maps act by postcomposition and give maps with arithmetic graphs.
+We call such a graph, or more generally any arithmetic graph of an
+endomorphism, a labeled operator.
+
+The old diagram $\D$ includes the designated cuts and frame selectors.
+In each frame a cut spans tensor basis words $w$ whose centered
+occupancies satisfy
+\[
+ m^{-1/2}\sum_{s=1}^m\sum_{\ell=1}^3 a_\ell(2w_{s\ell}-1)\ge b .
+\]
+The same choice of basis change on the eight-dimensional slot is
+used in all slots within a frame. Bases, real weights and thresholds may
+vary by frame and depth. A selector places the zero map or one designated
+input frame in each output frame. Close the cuts and selector graphs
+under finite rational linear constructions on tuples and rank limits,
+as in \cite{exchange}. This larger family contains the physical reports.
+
+\paragraph{Imported results.}
+We use the rank and field theorems of \cite{exchange,archive}.
+Arithmetic labels are rational subspaces, rank is modular with
+$r(W)=1$, labeled isomorphisms preserve rank, and $d$ is a metric.
+The induced $U$ is the variable of a field action of $\Q_2(t)$ by
+labeled operators. Each nonzero element preserves every old predicate
+setwise, acting in each coordinate. The same holds on restriction to
+$\Q(t)$. For the general coefficient statement one fixes a field
+action on $W$ whose elements belong to the center of the ambient
+arithmetic operator table. The central extension theorem gives a
+corresponding $K(t)$ action with these properties. In particular its
+constants commute with every labeled operator used below. These
+inputs concern the original arithmetic realization. No classification
+of all possible coefficient fields is needed.
+
+\subsection{Two halves inside each frame}
+
+Order the exterior monomials according to the absence or presence of
+$r_0$, writing it last in each product. This gives two identical copies
+of the four monomials in $v,f$. In the outermost slot alone take these
+two halves. Use the choice in every frame to obtain projection $P_N$
+onto the first half and an interchange $J_N$. Both commute with $U_N$.
+In particular the construction requires no pairing of frames.
+
+Let $D_N$ act in all slots by the exterior lift of
+\[
+                  v\longmapsto v,\qquad f\longmapsto3f,
+                       \qquad r_0\longmapsto r_0 .
+\]
+The factor 3 is a unit at every depth. Checking on the three generators
+gives $D_NU_N=U_N^3D_N$. Exterior and tensor powers preserve this
+identity. Also $D_N$ commutes with $P_N$. All identities pass to the
+quotient. Set $W_0=PW$, $W_1=(1-P)W$ and $T=D J|_{W_0}$.
+The halves have rank $1/2$ by the interchange, and $T$ is an
+isomorphism to the second half satisfying \eqref{eq:cube}. Since $P$
+commutes with the constants and the variable, both halves are invariant
+under all rational functions, including inverses. The sensor is the
+single arithmetic label
+\[
+                         S=\{x\in W:(1-P)x=DJPx\}.
+\]
+This is the kernel of a labeled operator. Its first projection is a
+labeled isomorphism onto $W_0$.
+
+\begin{corollary}\label{cor:code}
+For the seven-reading space the same $S$ works over $\Q$ and $\Q_2$,
+and separately for each central field action above. All old predicates
+have constant images. The new images have rank $1/2$ and satisfy
+\[
+ d(C_F,C_G)=
+ \begin{cases}
+  0 & F/G\in K^\times,\\
+  1 & F/G\notin K^\times .
+ \end{cases}
+\]
+\end{corollary}
+\begin{proof}
+Each $F(U)$ is a labeled isomorphism for $F\ne0$.
+Apply Theorem~\ref{thm:graph} and the rank formula.
+\end{proof}
+The comparison is internal to one field action at a time. It makes no
+assertion about quotients of functions represented in two unrelated
+actions. Within one action a proposed answer $G$ can be tested by
+$r(C_F\cap C_G)$, equal to $1/2$ or zero. This is an identifiability
+statement. It gives no finite search algorithm over all rational functions.
+
+\section{A sharp error threshold at every rank}
+
+In ordinary subspace codes the graph construction converts invertibility
+of a difference to maximum distance \cite{koetter,silva}. The same
+principle with arithmetic rank gives a sharp distinction here between
+an unknown function and a corrupted observation.
+
+\begin{theorem}\label{thm:error}
+An observed arithmetic label $Y$ at distance strictly less than $1/2$
+from some $C_F$ determines the class of $F$ uniquely. Every $U$-invariant
+arithmetic label is at distance at least $1/2$ from each $C_F$.
+For each $s\in[0,1]$ a single arithmetic label $Y_s$ of rank $s$
+has distance exactly $1/2$ from every $C_F$ at once.
+\end{theorem}
+\begin{proof}
+Uniqueness follows from the triangle inequality and the separation in
+Corollary~\ref{cor:code}. If $UY=Y$, then $d(Y,C_F)=d(Y,C_{tF})$.
+The two images have distance one, giving the bound. This applies to
+every old unary predicate, including rank limits.
+
+At depth $N$ use the kernel of multiplication by $2^{\lfloor Ns\rfloor}$
+on $E_N$. Write $Y_s$ for its label. Its rank is $s$ by freeness.
+The corresponding scalar sequence induces an operator on $W$ with
+this kernel. Indeed, if its product with a representative has small
+image, subtract one chosen preimage for each product value. The
+correction also has small image. Multiplication by the scalar sequence
+preserves every arithmetic label, and applying this to graphs gives
+commutation with every labeled endomorphism.
+In particular, $Y_s$ is invariant under all labeled automorphisms.
+
+For the two complementary images $C_F,C_{tF}$, the scalar operator
+preserves both. Hence its kernel splits as the direct sum of its
+intersections with them. The map $U$ identifies those intersections
+and preserves rank. Each has rank $s/2$, so
+\[
+                  d(Y_s,C_F)=s+1/2-2(s/2)=1/2 .
+\]
+The kernel depends only on $s$ and the depths.
+\end{proof}
+
+The case $s=1/2$ shows that even a prescribed output rank equal to that
+of the true answer leaves the boundary ambiguous. The case $s=0$
+and the invariant-label bound give the exact distance of $S$ to the
+old unary observations whenever the zero label is included.
+
+\section{A finite obstruction to separating many powers}
+
+Write $\ell(H)=\log_2|H|$ for a finite abelian 2-group.
+For subgroups of a nonzero group $E$ set
+\[
+ d_E(A,B)=\frac{\ell(A)+\ell(B)-2\ell(A\cap B)}{\ell(E)} .
+\]
+This normalization lets us compare arbitrary probes at the same depth.
+
+\begin{proposition}
+Suppose $2^NE=0$, $N>0$, and two automorphisms $A,B$ satisfy
+$A-B=2^k C$ for an endomorphism $C$ and $0\le k\le N$. Every subgroup
+$P$ satisfies $d_E(AP,BP)\le 1-k/N$.
+\end{proposition}
+\begin{proof}
+Let $L$ be the image of $P$ under $C$ followed by quotient by $BP$.
+Its length is at most both $\ell(P)$ and $\ell(E)-\ell(P)$.
+The image of $AP$ modulo $BP$ is precisely $2^k L$. On a cyclic
+factor of $L$ of order $2^j$, $j\le N$, its length drops to
+$\max(j-k,0)\le (1-k/N)j$. Add over cyclic factors and use
+$d_E(AP,BP)=2\ell(2^k L)/\ell(E)$.
+\end{proof}
+
+\begin{corollary}
+At depth $N$ let $0<\delta\le1$. For one arbitrary subgroup of
+$E_N$, at most $2^{\lfloor N(1-\delta)\rfloor}$ powers of $U_N$
+can have pairwise image distances at least $\delta$.
+\end{corollary}
+\begin{proof}
+Put $u=\lfloor N(1-\delta)\rfloor$. Exponents congruent modulo $2^u$
+give maps whose difference is a multiple of $2^{u+1}$ already on
+$v,f,r_0$. Congruence persists under exterior powers, tensor powers
+and products. Since $u+1\le N$, the proposition bounds the distance by
+$1-(u+1)/N<\delta$.
+\end{proof}
+
+For the sensor itself the finite distance can also be computed directly.
+The two maps on the first half are $U_{1,N}^{-2a}T_N$ and
+$U_{1,N}^{-2b}T_N$. Intersection of their graphs is a copy of the
+kernel of their difference. Cancelling automorphisms gives the exact
+distance
+\[
+ \frac{\ell\big(\im(U_{1,N}^{2(a-b)}-I)\big)}{\ell(W_{1,N})},
+\]
+where $W_{1,N}$ denotes the second half at depth $N$.
+The finite bound concerns a collection of exponents that may vary
+with depth. It is compatible with distance one for every fixed pair
+of distinct exponents in the limit.
+
+\section{Formal scope and provenance}
+
+The following entry points are in the Gaussian source directory of
+the accompanying archive. The rank and field results imported in
+Section~\ref{sec:model} are essential to the application. The proof of
+Theorem~\ref{thm:graph} works in any field with the stated data. The
+formal Gaussian sensor uses the cubic substitution.
+\begin{center}
+\small
+\begin{tabular}{@{}ll@{}}
+\toprule
+Mathematical role & Lean file or declaration\\
+\midrule
+Tensor splitting and intertwiner & \texttt{ProbeSlot}, \texttt{ProbeTensor}\\
+Slope calculation and comparison & \texttt{ProbeRational}, \texttt{ProbeCode}\\
+Concrete measurement & \texttt{ProbeSeven.seven\_probe}$^\ast$\\
+Central coefficient extension & \texttt{ProbeUniversal.universal}$^\ast$\\
+Sharp ambiguity & \texttt{ProbeRadius}, \texttt{ProbeSpectrum}\\
+Finite bounds and graph distance & \texttt{ProbePacking}, \texttt{ProbeFiniteSensor}\\
+\bottomrule
+\end{tabular}
+\end{center}
+\noindent{\small $^\ast$File followed by declaration. Both declarations
+belong to \texttt{Graviterra.Probe}.}
+
+\paragraph{Authorship and AI use.}
+Michael J Reale directed the research. ChatGPT Astra (AI) participated
+in the mathematics, Lean formalization and manuscript preparation.
+The supplied replay records concern formal statements. They do not
+certify historical priority or constitute external review.
+
+\begin{thebibliography}{9}
+\bibitem{exchange} M. J. Reale and ChatGPT Astra (AI).
+\emph{Scalar exchange in the seven-reading Gaussian geometry}.
+Graviterra, companion paper, 2026.
+\bibitem{archive} M. J. Reale and ChatGPT Astra (AI).
+\href{https://github.com/graviterra/mathematics/tree/main/preprints/reconstruction/2026-12-22/research/gaussian-intrinsic/formal}{Gaussian formalization and replay records}.
+Graviterra, 2026. See also \texttt{ShearDyadicUniversal}.
+\bibitem{koetter} R. K\"otter and F. R. Kschischang.
+\href{https://arxiv.org/abs/cs/0703061}{Coding for errors and erasures in random network coding}.
+\emph{IEEE Trans. Inform. Theory} 54 (2008), 3579--3591.
+\bibitem{silva} D. Silva, F. R. Kschischang and R. K\"otter.
+\href{https://arxiv.org/abs/0711.0708}{A rank-metric approach to error control in random network coding}.
+\emph{IEEE Trans. Inform. Theory} 54 (2008), 3951--3967.
+\end{thebibliography}
+\end{document}

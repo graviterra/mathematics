@@ -1,0 +1,275 @@
+MemoryMax=3221225472 MemorySwapMax=0
+bounded Lean build: exact topological plan contains 12 modules
+bounded Lean build: dependency selection contains 12 modules
+bounded Lean build: [1/12] TetraStereo/Replication/GraphBlocks.lean
+ℹ [1543/1543] Built TetraStereo.Replication.GraphBlocks (1.7s)
+info: TetraStereo/Replication/GraphBlocks.lean:185:0: 'Replication.GraphMargin.Cell.inverse' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/GraphBlocks.lean:186:0: 'Replication.GraphMargin.matching' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/GraphBlocks.lean:187:0: 'Replication.GraphMargin.integral' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (1543 jobs).
+bounded Lean build: [2/12] TetraStereo/Replication/ShapeCells.lean
+ℹ [840/840] Built TetraStereo.Replication.ShapeCells (1.5s)
+info: TetraStereo/Replication/ShapeCells.lean:104:0: 'Replication.Shape.cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/ShapeCells.lean:105:0: 'Replication.Shape.Cell.excludes' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (840 jobs).
+bounded Lean build: [3/12] TetraStereo/Replication/GraphEdges.lean
+ℹ [839/925] Replayed TetraStereo.Replication.ShapeCells
+info: TetraStereo/Replication/ShapeCells.lean:104:0: 'Replication.Shape.cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/ShapeCells.lean:105:0: 'Replication.Shape.Cell.excludes' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [1544/1545] Replayed TetraStereo.Replication.GraphBlocks
+info: TetraStereo/Replication/GraphBlocks.lean:185:0: 'Replication.GraphMargin.Cell.inverse' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/GraphBlocks.lean:186:0: 'Replication.GraphMargin.matching' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/GraphBlocks.lean:187:0: 'Replication.GraphMargin.integral' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [1545/1545] Built TetraStereo.Replication.GraphEdges (1.8s)
+info: TetraStereo/Replication/GraphEdges.lean:134:0: 'Replication.GraphMargin.Pattern.blocks' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/GraphEdges.lean:135:0: 'Replication.GraphMargin.refine_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/GraphEdges.lean:136:0: 'Replication.GraphMargin.refine_table' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (1545 jobs).
+bounded Lean build: [4/12] TetraStereo/Replication/GraphOrder.lean
+ℹ [839/959] Replayed TetraStereo.Replication.ShapeCells
+info: TetraStereo/Replication/ShapeCells.lean:104:0: 'Replication.Shape.cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/ShapeCells.lean:105:0: 'Replication.Shape.Cell.excludes' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [1544/1546] Replayed TetraStereo.Replication.GraphBlocks
+info: TetraStereo/Replication/GraphBlocks.lean:185:0: 'Replication.GraphMargin.Cell.inverse' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/GraphBlocks.lean:186:0: 'Replication.GraphMargin.matching' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/GraphBlocks.lean:187:0: 'Replication.GraphMargin.integral' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [1545/1546] Replayed TetraStereo.Replication.GraphEdges
+info: TetraStereo/Replication/GraphEdges.lean:134:0: 'Replication.GraphMargin.Pattern.blocks' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/GraphEdges.lean:135:0: 'Replication.GraphMargin.refine_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/GraphEdges.lean:136:0: 'Replication.GraphMargin.refine_table' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [1546/1546] Built TetraStereo.Replication.GraphOrder (1.7s)
+info: TetraStereo/Replication/GraphOrder.lean:125:0: 'Replication.GraphMargin.route_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/GraphOrder.lean:126:0: 'Replication.GraphMargin.total_paths' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/GraphOrder.lean:127:0: 'Replication.GraphMargin.order_form' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/GraphOrder.lean:128:0: 'Replication.GraphMargin.paths_fixed' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/GraphOrder.lean:129:0: 'Replication.GraphMargin.order_feasible' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/GraphOrder.lean:130:0: 'Replication.GraphMargin.order_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/GraphOrder.lean:131:0: 'Replication.GraphMargin.order_eq_paths' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (1546 jobs).
+bounded Lean build: [5/12] TetraStereo/Replication/GraphSupport.lean
+ℹ [1497/1497] Built TetraStereo.Replication.GraphSupport (1.7s)
+info: TetraStereo/Replication/GraphSupport.lean:136:0: 'Replication.GraphMargin.sparse' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/GraphSupport.lean:137:0: 'Replication.GraphMargin.compress' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (1497 jobs).
+bounded Lean build: [6/12] TetraStereo/Replication/GraphTables.lean
+ℹ [839/883] Replayed TetraStereo.Replication.ShapeCells
+info: TetraStereo/Replication/ShapeCells.lean:104:0: 'Replication.Shape.cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/ShapeCells.lean:105:0: 'Replication.Shape.Cell.excludes' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [1543/1656] Replayed TetraStereo.Replication.GraphBlocks
+info: TetraStereo/Replication/GraphBlocks.lean:185:0: 'Replication.GraphMargin.Cell.inverse' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/GraphBlocks.lean:186:0: 'Replication.GraphMargin.matching' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/GraphBlocks.lean:187:0: 'Replication.GraphMargin.integral' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [1544/1656] Replayed TetraStereo.Replication.GraphEdges
+info: TetraStereo/Replication/GraphEdges.lean:134:0: 'Replication.GraphMargin.Pattern.blocks' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/GraphEdges.lean:135:0: 'Replication.GraphMargin.refine_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/GraphEdges.lean:136:0: 'Replication.GraphMargin.refine_table' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [1739/1740] Replayed TetraStereo.Replication.GraphSupport
+info: TetraStereo/Replication/GraphSupport.lean:136:0: 'Replication.GraphMargin.sparse' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/GraphSupport.lean:137:0: 'Replication.GraphMargin.compress' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [1740/1740] Built TetraStereo.Replication.GraphTables (2.1s)
+info: TetraStereo/Replication/GraphTables.lean:88:0: 'Replication.GraphMargin.reduce_table' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/GraphTables.lean:89:0: 'Replication.GraphMargin.legal_gains' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/GraphTables.lean:90:0: 'Replication.GraphMargin.gains_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (1740 jobs).
+bounded Lean build: [7/12] TetraStereo/Replication/SplitApex.lean
+ℹ [839/996] Replayed TetraStereo.Replication.ShapeCells
+info: TetraStereo/Replication/ShapeCells.lean:104:0: 'Replication.Shape.cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/ShapeCells.lean:105:0: 'Replication.Shape.Cell.excludes' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [1544/1546] Replayed TetraStereo.Replication.GraphBlocks
+info: TetraStereo/Replication/GraphBlocks.lean:185:0: 'Replication.GraphMargin.Cell.inverse' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/GraphBlocks.lean:186:0: 'Replication.GraphMargin.matching' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/GraphBlocks.lean:187:0: 'Replication.GraphMargin.integral' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [1545/1546] Replayed TetraStereo.Replication.GraphEdges
+info: TetraStereo/Replication/GraphEdges.lean:134:0: 'Replication.GraphMargin.Pattern.blocks' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/GraphEdges.lean:135:0: 'Replication.GraphMargin.refine_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/GraphEdges.lean:136:0: 'Replication.GraphMargin.refine_table' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [1546/1546] Built TetraStereo.Replication.SplitApex (1.1s)
+info: TetraStereo/Replication/SplitApex.lean:28:0: 'Replication.GraphMargin.apex_old' does not depend on any axioms
+Build completed successfully (1546 jobs).
+bounded Lean build: [8/12] TetraStereo/Replication/SplitReverse.lean
+ℹ [839/900] Replayed TetraStereo.Replication.ShapeCells
+info: TetraStereo/Replication/ShapeCells.lean:104:0: 'Replication.Shape.cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/ShapeCells.lean:105:0: 'Replication.Shape.Cell.excludes' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [1544/1547] Replayed TetraStereo.Replication.GraphBlocks
+info: TetraStereo/Replication/GraphBlocks.lean:185:0: 'Replication.GraphMargin.Cell.inverse' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/GraphBlocks.lean:186:0: 'Replication.GraphMargin.matching' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/GraphBlocks.lean:187:0: 'Replication.GraphMargin.integral' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [1545/1547] Replayed TetraStereo.Replication.GraphEdges
+info: TetraStereo/Replication/GraphEdges.lean:134:0: 'Replication.GraphMargin.Pattern.blocks' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/GraphEdges.lean:135:0: 'Replication.GraphMargin.refine_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/GraphEdges.lean:136:0: 'Replication.GraphMargin.refine_table' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [1546/1547] Replayed TetraStereo.Replication.GraphOrder
+info: TetraStereo/Replication/GraphOrder.lean:125:0: 'Replication.GraphMargin.route_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/GraphOrder.lean:126:0: 'Replication.GraphMargin.total_paths' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/GraphOrder.lean:127:0: 'Replication.GraphMargin.order_form' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/GraphOrder.lean:128:0: 'Replication.GraphMargin.paths_fixed' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/GraphOrder.lean:129:0: 'Replication.GraphMargin.order_feasible' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/GraphOrder.lean:130:0: 'Replication.GraphMargin.order_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/GraphOrder.lean:131:0: 'Replication.GraphMargin.order_eq_paths' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [1547/1547] Built TetraStereo.Replication.SplitReverse (1.2s)
+info: TetraStereo/Replication/SplitReverse.lean:54:0: 'Replication.GraphMargin.reverse_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (1547 jobs).
+bounded Lean build: [9/12] TetraStereo/Replication/SplitLift.lean
+ℹ [839/953] Replayed TetraStereo.Replication.ShapeCells
+info: TetraStereo/Replication/ShapeCells.lean:104:0: 'Replication.Shape.cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/ShapeCells.lean:105:0: 'Replication.Shape.Cell.excludes' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [1544/1549] Replayed TetraStereo.Replication.GraphBlocks
+info: TetraStereo/Replication/GraphBlocks.lean:185:0: 'Replication.GraphMargin.Cell.inverse' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/GraphBlocks.lean:186:0: 'Replication.GraphMargin.matching' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/GraphBlocks.lean:187:0: 'Replication.GraphMargin.integral' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [1545/1549] Replayed TetraStereo.Replication.GraphEdges
+info: TetraStereo/Replication/GraphEdges.lean:134:0: 'Replication.GraphMargin.Pattern.blocks' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/GraphEdges.lean:135:0: 'Replication.GraphMargin.refine_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/GraphEdges.lean:136:0: 'Replication.GraphMargin.refine_table' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [1546/1549] Replayed TetraStereo.Replication.SplitApex
+info: TetraStereo/Replication/SplitApex.lean:28:0: 'Replication.GraphMargin.apex_old' does not depend on any axioms
+ℹ [1547/1549] Replayed TetraStereo.Replication.GraphOrder
+info: TetraStereo/Replication/GraphOrder.lean:125:0: 'Replication.GraphMargin.route_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/GraphOrder.lean:126:0: 'Replication.GraphMargin.total_paths' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/GraphOrder.lean:127:0: 'Replication.GraphMargin.order_form' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/GraphOrder.lean:128:0: 'Replication.GraphMargin.paths_fixed' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/GraphOrder.lean:129:0: 'Replication.GraphMargin.order_feasible' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/GraphOrder.lean:130:0: 'Replication.GraphMargin.order_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/GraphOrder.lean:131:0: 'Replication.GraphMargin.order_eq_paths' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [1548/1549] Replayed TetraStereo.Replication.SplitReverse
+info: TetraStereo/Replication/SplitReverse.lean:54:0: 'Replication.GraphMargin.reverse_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [1549/1549] Built TetraStereo.Replication.SplitLift (1.4s)
+info: TetraStereo/Replication/SplitLift.lean:176:0: 'Replication.GraphMargin.loaded_zero' depends on axioms: [propext, Quot.sound]
+info: TetraStereo/Replication/SplitLift.lean:177:0: 'Replication.GraphMargin.load_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/SplitLift.lean:178:0: 'Replication.GraphMargin.restrict_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/SplitLift.lean:179:0: 'Replication.GraphMargin.price_floor' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/SplitLift.lean:180:0: 'Replication.GraphMargin.demand_floor' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (1549 jobs).
+bounded Lean build: [10/12] TetraStereo/Replication/SplitTable.lean
+ℹ [839/979] Replayed TetraStereo.Replication.ShapeCells
+info: TetraStereo/Replication/ShapeCells.lean:104:0: 'Replication.Shape.cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/ShapeCells.lean:105:0: 'Replication.Shape.Cell.excludes' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [1544/1742] Replayed TetraStereo.Replication.GraphBlocks
+info: TetraStereo/Replication/GraphBlocks.lean:185:0: 'Replication.GraphMargin.Cell.inverse' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/GraphBlocks.lean:186:0: 'Replication.GraphMargin.matching' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/GraphBlocks.lean:187:0: 'Replication.GraphMargin.integral' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [1545/1742] Replayed TetraStereo.Replication.GraphEdges
+info: TetraStereo/Replication/GraphEdges.lean:134:0: 'Replication.GraphMargin.Pattern.blocks' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/GraphEdges.lean:135:0: 'Replication.GraphMargin.refine_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/GraphEdges.lean:136:0: 'Replication.GraphMargin.refine_table' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [1546/1742] Replayed TetraStereo.Replication.SplitApex
+info: TetraStereo/Replication/SplitApex.lean:28:0: 'Replication.GraphMargin.apex_old' does not depend on any axioms
+ℹ [1740/1742] Replayed TetraStereo.Replication.GraphSupport
+info: TetraStereo/Replication/GraphSupport.lean:136:0: 'Replication.GraphMargin.sparse' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/GraphSupport.lean:137:0: 'Replication.GraphMargin.compress' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [1741/1742] Replayed TetraStereo.Replication.GraphTables
+info: TetraStereo/Replication/GraphTables.lean:88:0: 'Replication.GraphMargin.reduce_table' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/GraphTables.lean:89:0: 'Replication.GraphMargin.legal_gains' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/GraphTables.lean:90:0: 'Replication.GraphMargin.gains_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [1742/1742] Built TetraStereo.Replication.SplitTable (1.8s)
+info: TetraStereo/Replication/SplitTable.lean:145:0: 'Replication.GraphMargin.sink_table' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/SplitTable.lean:146:0: 'Replication.GraphMargin.source_table' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (1742 jobs).
+bounded Lean build: [11/12] TetraStereo/Replication/SplitAmplify.lean
+ℹ [839/1018] Replayed TetraStereo.Replication.ShapeCells
+info: TetraStereo/Replication/ShapeCells.lean:104:0: 'Replication.Shape.cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/ShapeCells.lean:105:0: 'Replication.Shape.Cell.excludes' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [1544/1746] Replayed TetraStereo.Replication.GraphBlocks
+info: TetraStereo/Replication/GraphBlocks.lean:185:0: 'Replication.GraphMargin.Cell.inverse' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/GraphBlocks.lean:186:0: 'Replication.GraphMargin.matching' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/GraphBlocks.lean:187:0: 'Replication.GraphMargin.integral' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [1545/1746] Replayed TetraStereo.Replication.GraphEdges
+info: TetraStereo/Replication/GraphEdges.lean:134:0: 'Replication.GraphMargin.Pattern.blocks' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/GraphEdges.lean:135:0: 'Replication.GraphMargin.refine_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/GraphEdges.lean:136:0: 'Replication.GraphMargin.refine_table' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [1546/1746] Replayed TetraStereo.Replication.SplitApex
+info: TetraStereo/Replication/SplitApex.lean:28:0: 'Replication.GraphMargin.apex_old' does not depend on any axioms
+ℹ [1547/1746] Replayed TetraStereo.Replication.GraphOrder
+info: TetraStereo/Replication/GraphOrder.lean:125:0: 'Replication.GraphMargin.route_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/GraphOrder.lean:126:0: 'Replication.GraphMargin.total_paths' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/GraphOrder.lean:127:0: 'Replication.GraphMargin.order_form' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/GraphOrder.lean:128:0: 'Replication.GraphMargin.paths_fixed' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/GraphOrder.lean:129:0: 'Replication.GraphMargin.order_feasible' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/GraphOrder.lean:130:0: 'Replication.GraphMargin.order_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/GraphOrder.lean:131:0: 'Replication.GraphMargin.order_eq_paths' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [1548/1746] Replayed TetraStereo.Replication.SplitReverse
+info: TetraStereo/Replication/SplitReverse.lean:54:0: 'Replication.GraphMargin.reverse_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [1549/1746] Replayed TetraStereo.Replication.SplitLift
+info: TetraStereo/Replication/SplitLift.lean:176:0: 'Replication.GraphMargin.loaded_zero' depends on axioms: [propext, Quot.sound]
+info: TetraStereo/Replication/SplitLift.lean:177:0: 'Replication.GraphMargin.load_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/SplitLift.lean:178:0: 'Replication.GraphMargin.restrict_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/SplitLift.lean:179:0: 'Replication.GraphMargin.price_floor' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/SplitLift.lean:180:0: 'Replication.GraphMargin.demand_floor' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [1743/1746] Replayed TetraStereo.Replication.GraphSupport
+info: TetraStereo/Replication/GraphSupport.lean:136:0: 'Replication.GraphMargin.sparse' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/GraphSupport.lean:137:0: 'Replication.GraphMargin.compress' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [1744/1746] Replayed TetraStereo.Replication.GraphTables
+info: TetraStereo/Replication/GraphTables.lean:88:0: 'Replication.GraphMargin.reduce_table' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/GraphTables.lean:89:0: 'Replication.GraphMargin.legal_gains' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/GraphTables.lean:90:0: 'Replication.GraphMargin.gains_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [1745/1746] Replayed TetraStereo.Replication.SplitTable
+info: TetraStereo/Replication/SplitTable.lean:145:0: 'Replication.GraphMargin.sink_table' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/SplitTable.lean:146:0: 'Replication.GraphMargin.source_table' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [1746/1746] Built TetraStereo.Replication.SplitAmplify (1.5s)
+info: TetraStereo/Replication/SplitAmplify.lean:58:0: 'Replication.GraphMargin.price_amplification' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/SplitAmplify.lean:59:0: 'Replication.GraphMargin.demand_amplification' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (1746 jobs).
+bounded Lean build: [12/12] TetraStereo/Replication/SplitDichotomy.lean
+ℹ [839/974] Replayed TetraStereo.Replication.ShapeCells
+info: TetraStereo/Replication/ShapeCells.lean:104:0: 'Replication.Shape.cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/ShapeCells.lean:105:0: 'Replication.Shape.Cell.excludes' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [1544/1747] Replayed TetraStereo.Replication.GraphBlocks
+info: TetraStereo/Replication/GraphBlocks.lean:185:0: 'Replication.GraphMargin.Cell.inverse' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/GraphBlocks.lean:186:0: 'Replication.GraphMargin.matching' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/GraphBlocks.lean:187:0: 'Replication.GraphMargin.integral' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [1545/1747] Replayed TetraStereo.Replication.GraphEdges
+info: TetraStereo/Replication/GraphEdges.lean:134:0: 'Replication.GraphMargin.Pattern.blocks' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/GraphEdges.lean:135:0: 'Replication.GraphMargin.refine_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/GraphEdges.lean:136:0: 'Replication.GraphMargin.refine_table' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [1546/1747] Replayed TetraStereo.Replication.SplitApex
+info: TetraStereo/Replication/SplitApex.lean:28:0: 'Replication.GraphMargin.apex_old' does not depend on any axioms
+ℹ [1547/1747] Replayed TetraStereo.Replication.GraphOrder
+info: TetraStereo/Replication/GraphOrder.lean:125:0: 'Replication.GraphMargin.route_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/GraphOrder.lean:126:0: 'Replication.GraphMargin.total_paths' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/GraphOrder.lean:127:0: 'Replication.GraphMargin.order_form' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/GraphOrder.lean:128:0: 'Replication.GraphMargin.paths_fixed' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/GraphOrder.lean:129:0: 'Replication.GraphMargin.order_feasible' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/GraphOrder.lean:130:0: 'Replication.GraphMargin.order_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/GraphOrder.lean:131:0: 'Replication.GraphMargin.order_eq_paths' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [1548/1747] Replayed TetraStereo.Replication.SplitReverse
+info: TetraStereo/Replication/SplitReverse.lean:54:0: 'Replication.GraphMargin.reverse_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [1549/1747] Replayed TetraStereo.Replication.SplitLift
+info: TetraStereo/Replication/SplitLift.lean:176:0: 'Replication.GraphMargin.loaded_zero' depends on axioms: [propext, Quot.sound]
+info: TetraStereo/Replication/SplitLift.lean:177:0: 'Replication.GraphMargin.load_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/SplitLift.lean:178:0: 'Replication.GraphMargin.restrict_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/SplitLift.lean:179:0: 'Replication.GraphMargin.price_floor' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/SplitLift.lean:180:0: 'Replication.GraphMargin.demand_floor' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [1743/1747] Replayed TetraStereo.Replication.GraphSupport
+info: TetraStereo/Replication/GraphSupport.lean:136:0: 'Replication.GraphMargin.sparse' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/GraphSupport.lean:137:0: 'Replication.GraphMargin.compress' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [1744/1747] Replayed TetraStereo.Replication.GraphTables
+info: TetraStereo/Replication/GraphTables.lean:88:0: 'Replication.GraphMargin.reduce_table' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/GraphTables.lean:89:0: 'Replication.GraphMargin.legal_gains' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/GraphTables.lean:90:0: 'Replication.GraphMargin.gains_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [1745/1747] Replayed TetraStereo.Replication.SplitTable
+info: TetraStereo/Replication/SplitTable.lean:145:0: 'Replication.GraphMargin.sink_table' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/SplitTable.lean:146:0: 'Replication.GraphMargin.source_table' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [1746/1747] Replayed TetraStereo.Replication.SplitAmplify
+info: TetraStereo/Replication/SplitAmplify.lean:58:0: 'Replication.GraphMargin.price_amplification' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/SplitAmplify.lean:59:0: 'Replication.GraphMargin.demand_amplification' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [1747/1747] Built TetraStereo.Replication.SplitDichotomy (1.9s)
+info: TetraStereo/Replication/SplitDichotomy.lean:99:0: 'Replication.GraphMargin.hits_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/SplitDichotomy.lean:100:0: 'Replication.GraphMargin.cone_amplification' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/SplitDichotomy.lean:101:0: 'Replication.GraphMargin.order_iff_priced' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/SplitDichotomy.lean:102:0: 'Replication.GraphMargin.order_iff_bounded' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/SplitDichotomy.lean:103:0: 'Replication.GraphMargin.gap_dichotomy' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (1747 jobs).
+bounded Lean build: completed [12/12] modules
+replaying TetraStereo.Replication.ShapeCells
+replaying TetraStereo.Replication.GraphBlocks
+replaying TetraStereo.Replication.GraphEdges
+replaying TetraStereo.Replication.GraphOrder
+replaying TetraStereo.Replication.SplitApex
+replaying TetraStereo.Replication.SplitReverse
+replaying TetraStereo.Replication.SplitLift
+replaying TetraStereo.Replication.GraphSupport
+replaying TetraStereo.Replication.GraphTables
+replaying TetraStereo.Replication.SplitTable
+replaying TetraStereo.Replication.SplitAmplify
+replaying TetraStereo.Replication.SplitDichotomy
+MemoryPeak=495591424 SwapPeak=0

@@ -1,0 +1,510 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[margin=26mm,top=25mm,bottom=25mm,headheight=15pt,headsep=8mm,footskip=13mm]{geometry}
+\usepackage{amsmath,amssymb,amsthm,mathtools,xcolor,fancyhdr,hyperref}
+\usepackage{microtype}
+\definecolor{ink}{HTML}{142C40}
+\definecolor{teal}{HTML}{006B65}
+\definecolor{muted}{HTML}{486071}
+\definecolor{pale}{HTML}{EDF6F5}
+\hypersetup{colorlinks=true,urlcolor=teal,linkcolor=teal,citecolor=teal,pdftitle={Heights and Gaussian shifts in the filtration axioms},pdfauthor={Research note}}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{5pt plus 1pt minus 1pt}
+\setlength{\emergencystretch}{2em}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\sffamily\small\color{muted}GAUSSIAN FILTRATIONS}
+\fancyhead[R]{\sffamily\small\color{teal}Heights and context}
+\fancyfoot[L]{\sffamily\footnotesize\color{muted}Research note \enspace / \enspace 20 December 2026}
+\fancyfoot[R]{\sffamily\small\color{teal}\thepage}
+\renewcommand{\headrulewidth}{0.35pt}
+\renewcommand{\headrule}{\color{teal}\hrule width\headwidth height\headrulewidth}
+\newcommand{\R}{\mathbb R}
+\newcommand{\E}{\mathbb E}
+\newcommand{\PP}{\mathbb P}
+\newcommand{\one}{\mathbf 1}
+\newcommand{\rk}{\operatorname{rk}}
+\newcommand{\bv}{\boxplus}
+\newcommand{\ang}[2]{\langle #1,#2\rangle}
+\newcommand{\norm}[1]{\lVert#1\rVert}
+\newcommand{\sect}[2]{\par\noindent{\color{teal}\sffamily\bfseries\large #1\quad}{\color{ink}\bfseries\Large #2}\par\medskip}
+\newcommand{\head}[1]{\par\smallskip\noindent{\color{teal}\bfseries #1}\enspace}
+\newcommand{\paper}[2]{\href{https://www.ulam.ai/archive/shtukas-over-spec-z.pdf\#page=#1}{#2}}
+\newcommand{\result}[1]{\par\smallskip\begingroup\setlength{\fboxsep}{9pt}\noindent\colorbox{pale}{\parbox{\dimexpr\linewidth-2\fboxsep\relax}{#1}}\par\endgroup\smallskip}
+\allowdisplaybreaks[1]
+\raggedbottom
+\begin{document}
+\color{ink}
+\thispagestyle{plain}
+{\sffamily\bfseries\color{teal} RESEARCH NOTE \quad / \quad 20 DECEMBER 2026}\par
+\vspace{2mm}
+{\fontsize{24}{28}\selectfont\bfseries Heights and Gaussian shifts\\ in the filtration axioms\par}
+\smallskip
+{\large\color{muted}An answer to \paper{54}{Question 1 of \emph{Shtukas over Spec Z}}}\par
+\vspace{2mm}
+
+A common independent observation changes which columns survive at a given threshold. We show that its entire effect on the rank profile is Gaussian convolution. The mean height consequently stays fixed. The central argument is shorter than this distributional result. It averages copies with weights $1/n$ and uses the fact that their mean has norm of order $n^{-1/2}$.
+
+\head{Setting.} Use the finite mass-one linear structure over a field $K$ and the path universe of \paper{4}{Ulam.ai, Definitions 2.1, 2.6, 3.2 and 4.1}. Let $v\in K^{r\times m}$ have columns $v_i$ and full row rank. This includes every full system of \paper{18}{Definition 7.2}, which requires the unit columns. For admissible paths $x_i$ and shifts $\beta_i\in\R$, put
+\[
+ R_x(a)=\dim\sum_{i=1}^m v_i F(x_i)^{a_i},\qquad
+ J_x(\beta)=\int_{\R}\bigl(R_x(b\one-\beta)-r\one_{\{b<0\}}\bigr)\,db .
+\]
+The matrix $v$ is fixed in this notation. An external path has support disjoint from the union of the supports of all $x_i$. Their own supports may overlap arbitrarily.
+
+\result{\textbf{Theorem A.} The function $\beta\mapsto J_x(\beta)$ is convex. For every external path $z$,
+\[
+ J_{(x_i+z)_i}(\beta)=J_x(\beta).
+\]
+Both conclusions follow from \textbf{(O1) and (O2)} alone. In the underlying rank structure, the chain law (O2) already forces disjoint addition (O5).}
+
+\head{Theorem B.} If $G$ is centered normal with variance $\norm z^2$, then
+\[
+ R_{(x_i+z)_i}(a)=\E R_x(a-G\one).
+\]
+More generally, every centered Gaussian vector $H$ can be realized by adding suitable signed paths on fresh binary coordinates. For the resulting list $x'$,
+\[
+ R_{x'}(a)=\E R_x(a-H),\qquad J_{x'}(\beta)=\E J_x(\beta+H).
+\]
+The rank identity extends to arbitrary finite constructions from the cuts. Here we use only (O1) and (O2) again. Theorem C characterizes equality of heights by the column exchange graph. Theorem D shows that adding independent observations makes every interior feasible column allocation attainable by a unique shift modulo the common directions.
+
+\head{Scope.} Sections 1--3 prove Theorem A. Sections 4--6 prove Theorem B. The last sections recover ranks from heights and identify the subgradients and their row allocations. All results are conditional on the stated structure. This written argument does not establish arithmetic existence, the local product inequality or uniqueness. It has no formal proof check.
+
+\newpage
+\sect{1}{Rank interpolation}
+Let $W$ have mass one. Use the unnormalized dimension on $W^m$, of mass $m$. The zero arity is immediate. We use the consequences of (D1)--(D5) in \paper{5}{Lemma 2.2}. Distinguished spaces form a modular lattice with strictly increasing dimension, continuous along monotone sequences. For a scalar matrix $v$ and a distinguished $A$,
+\[
+ \dim vA=\dim A-\dim(A\cap\ker v).
+\]
+In particular $\dim U^m=m\dim U$ for a distinguished subspace $U\subseteq W$. Throughout, powers on spaces denote products, and superscripts on flags denote upper cuts.
+
+\head{Two flags.} A flag $P$ is a decreasing left-continuous filtration with the endpoint and finite second moment conditions of \paper{6}{Definition 2.6}. For $P,Q$, the masses
+\[
+ \mu_{P,Q}([a,\infty)\times[b,\infty))=\dim(P^a\cap Q^b)
+\]
+give a finite measure of mass $m$. Rectangle differences are nonnegative by modularity. Left continuity and the endpoint limits give the measure by the distribution function theorem. For its coordinate scores $p,q$, the paper's distance and pairing are
+\[
+ d(P,Q)^2=\int(p-q)^2\,d\mu_{P,Q},\qquad
+ \ang P Q=\int pq\,d\mu_{P,Q}.
+\]
+Indeed the relative rank at levels $a,a-u$ is the mass of $p\ge a,\ q<a-u$. Integrate first over $a$ and then over $u\ge0$, and add the reverse expression as in \paper{6}{Lemma 2.8}.
+
+\head{Interpolation lemma.} There is a unique constant-speed segment $M_s(P,Q)$ with score $(1-s)p+sq$ on this grid. For every test flag $D$ and $0\le s\le1$,
+\begin{align}
+ \ang D{M_s(P,Q)}&\ge(1-s)\ang D P+s\ang D Q,\label{conc}\\
+ d(D,M_s)^2&\le(1-s)d(D,P)^2+s d(D,Q)^2-s(1-s)d(P,Q)^2.\label{cat}
+\end{align}
+In particular the sum $P\bv Q=2M_{1/2}(P,Q)$ of Definition 2.6 has score $p+q$,
+\[
+ \norm{P\bv Q}^2=\norm P^2+\norm Q^2+2\ang P Q,\qquad
+ \ang D{P\bv Q}\ge\ang D P+\ang D Q.
+\]
+
+\head{Finite grids.} Split two finite chains by choosing in each intersection rectangle a complement of the sum of the preceding row and column rectangles. Rectangles are direct sums of the corresponding cells. Indeed the intersection of the two preceding rectangles is their common predecessor, so induction gives the assertion. For every upper set $E$ of scores its span $V_E$ is a sum of rectangles, hence distinguished. Intersections and sums correspond to intersections and unions of upper sets. By modularity its dimension is the sum of the cell masses. No rank is assigned to the chosen complements.
+
+\newpage
+\sect{1.1}{Why a third flag gives an inequality}
+For a distinguished subspace $U$ let $\one_U$ be the flag with score one on $U$ and zero on the quotient. Its pairing with $P$ is
+\[
+ D_P(U)=\int_{\R}\bigl(\dim(U\cap P^b)-\dim U\,\one_{\{b<0\}}\bigr)\,db .
+\]
+On the two-chain grid $f(E)=\dim(U\cap V_E)$ is supermodular. Indeed intersection with $U$ preserves meets, while the sum of the intersections is contained in the intersection with the sum.
+
+Order the cells by decreasing interpolated score, putting higher coordinate cells first at ties. Charge each cell its increment of $f$ in this order. The resulting additive mass $p_*$ satisfies
+\[
+ p_*(E)\ge f(E),\qquad p_*(E)=f(E)\ \text{on every prefix}.
+\]
+To see the inequality, restrict the order to $E$. Deleting earlier cells can only decrease an increment by supermodularity. Every charge lies between zero and the cell mass by modularity. Integrating the cuts against these charges gives
+\[
+ D_{M_s}(U)=\int\bigl((1-s)p+sq\bigr)\,dp_*
+ \ \ge\ (1-s)D_P(U)+sD_Q(U).
+\]
+The constant lower endpoints cancel because the total charges equal $\dim U$. For the whole space equality holds. A finite test flag is a constant score plus nonnegative multiples of its nested indicators. This proves \eqref{conc}. Expanding squared distances gives \eqref{cat}.
+
+\head{Limits.} For real scores the cut at $b$ of the interpolant is
+\[
+ \bigwedge_{n\ge1}\ \bigvee_{\substack{u,v\in\mathbb Q\\(1-s)u+sv>b-1/n}}
+       (P^u\cap Q^v).
+\]
+Finite subjoins increase to the inner join and the outer meet includes atoms on the threshold. All joint upper-set ranks used here pass to these nested limits. For $A\subseteq B$ and fixed $C$, modularity gives
+\[
+ 0\le \dim(C\cap B)-\dim(C\cap A)\le\dim B-\dim A,
+\]
+and the analogous bound holds for sums. Thus the cuts have the indicated score law and, by strict rank and nestedness, the required continuity and endpoints.
+
+For finite flags the triangle inequality follows from nonnegativity of the right side of \eqref{cat} by optimizing in $s$. Round all three flags down on finer meshes and clip at increasing levels. Pairwise distances converge by mean-square convergence in each two-flag measure. This proves the triangle inequality in general. The rounded interpolants converge to the displayed one on their common two-coordinate grid, so \eqref{conc} and \eqref{cat} pass to the limit. Testing \eqref{cat} against any competing segment point forces equality of that point with $M_s$. Direct sums of segments are segments since squared distances add. Translating an endpoint score translates its contribution to the interpolated score.
+
+\newpage
+\sect{2}{Disjoint addition follows from the chain law}
+We prove a reduction that is useful independently of the height question. Only (O2) is needed here. Readers assuming (O5) may proceed to Section 3, using the sum norm identity to get orthogonality.
+
+\head{Conventions.} In the path model of \paper{8}{Section 3}, a path $x$ on $I$ is a finite increasing chain $x_I(t)$ of partitions, discrete $\delta_I$ near $-\infty$ and trivial $\tau_I$ near $+\infty$. Finer partitions come first. Put $m_I=\log|\Omega_I|$ and
+\[
+ x^*(u)=\max\{t:H(x_I(t))\ge u\},\qquad 0<u\le m_I .
+\]
+On disjoint blocks $I,J$ the path $x+y$ has chain $x_I(t)\times y_J(t)$ and its squared norm is the sum of the separate squared norms. Extending an unused block means adding its zero path, discrete through time zero and trivial afterwards. These are Propositions 3.4 and 3.5 of the paper.
+
+Write $X=F(x)$, $Y=F(y)$. For paths whose levels all belong to a common chain on a common support, (O2) makes their flag pairings the $L^2$ inner products of quantiles. Thus positive scaling commutes with $F$, and adding quantiles on a chain gives $\bv$ by uniqueness of the segment. Indeed the convex combination of two decreasing step quantiles on that chain is again such a quantile, and (O2) gives all distances along the segment. This also yields (O4).
+
+\head{Elementary layers.} Subdivide time at all jumps of the paths under consideration and at zero. An interval of length $\ell$ with constant partition $\pi$ contributes $\ell$ times one elementary quantile. On the positive side this is the indicator of $(0,H(\pi)]$. On the negative side it is minus the indicator of $(H(\pi),m_I]$. This follows by measuring the time each entropy level survives above zero or is missing below it. The two exterior intervals contribute zero. All layers for one path lie on its chain. Synchronized layers of two paths on disjoint blocks give the product layer for their sum, since the entropies add.
+
+For elementary flags $A,B$ on disjoint supports, opposite signs give pairing zero. Indeed their extended middle partitions have form $\pi\times\tau_J$ and $\delta_I\times\sigma$, hence are comparable, and their quantiles have disjoint nonzero intervals. For the same sign let $C$ be their product layer. Each input is separately comparable with the product and its nonzero interval is contained in the product interval with the same sign. Thus
+\[
+ \ang A C=\norm A^2,\quad \ang B C=\norm B^2,\quad
+ \norm C^2=\norm A^2+\norm B^2 .
+\]
+It follows that $\ang C{A\bv B}\ge\norm C^2$. Cauchy--Schwarz and the sum norm identity yield $\ang A B\ge0$, with the zero case immediate. Expanding both paths into layers and using superadditivity proves $\ang X Y\ge0$ for \emph{all} disjoint paths.
+
+\newpage
+\sect{2.1}{Two opposite extensions of the chains}
+Let $t_I^\pm$ be the paths with constant quantiles $\pm1$ on $I$ and write $T_I^\pm$ for their images. On their own chain $T_I^+\bv T_I^-=0$. The two pairings with any disjoint flag $Y$ are nonnegative, and their sum is at most $\ang Y0=0$. Thus each is zero.
+
+\head{A rule for assembling layers.} For same-sign elementary inputs as above,
+\[
+ 0\le d(C,A\bv B)^2\le 2\ang A B .
+\]
+In particular $C=A\bv B$ when either input is a full signed layer or zero. More generally, suppose $X,Y$ pair to zero and their synchronized elementary triples satisfy $C_i=A_i\bv B_i$. Put $L=F(x+y)$ and let $\ell_i$ be the interval lengths. Then
+\[
+ \ang X L\ge\sum_i\ell_i\ang X{C_i}
+ \ge\sum_i\ell_i(\ang X{A_i}+\ang X{B_i})\ge\norm X^2 .
+\]
+The terms with $A_i$ sum to $\norm X^2$ in the chain of $x$. Those with $B_i$ are nonnegative. The same holds with $Y$ in place of $X$. Since $\norm{X\bv Y}^2=\norm L^2=\norm X^2+\norm Y^2$, testing $L$ against $X\bv Y$ gives distance zero. In particular addition holds when one input is a scaled full signed path, since every layer of that path is full or zero.
+
+\head{Comparing the two extensions.} Take $c$ larger than every absolute jump time of $x,y$. We now know that
+\[
+ P=F(x+c\,t_J^+)=X\bv cT_J^+,\qquad
+ Q=F(y+c\,t_I^-)=Y\bv cT_I^- .
+\]
+On $I\cup J$ the first chain has levels $\pi\times\delta_J$ or the trivial partition. The second has levels $\tau_I\times\sigma$ or the discrete partition. Since $\pi\times\delta_J\le\tau_I\times\sigma$, all levels are comparable. Their entropy quantiles in the two successive intervals of lengths $m_J,m_I$ are
+\[
+ \begin{array}{c|cc}
+  & (0,m_J] &(m_J,m_J+m_I]\\ \hline
+ P & c & x^*(u-m_J)\\
+ Q & y^*(u)&-c
+ \end{array}
+\]
+Consequently (O2) and superadditivity give
+\[
+ c\int y^*-c\int x^*=\ang P Q
+ \ \ge\ \ang X Y+c\int y^*-c\int x^* .
+\]
+The other cross term is zero by disjointness of the signed full layers. Thus $\ang X Y=0$. This now applies to every elementary pair, so the assembly rule proves
+\[
+ \boxed{\quad F(x+y)=F(x)\bv F(y)\quad\text{for all disjoint }x,y.\quad}
+\]
+No arithmetic independence, relabeling or replication was used.
+
+\newpage
+\sect{3}{The height proof}
+\head{A flat for fixed disjoint paths.} For fixed paths $z_j$ on disjoint blocks put $T(a)=F(\sum_j a_jz_j)$, $a_j\ge0$, omitting zero terms. Then
+\[
+ \ang{T(a)}{T(b)}=\sum_j a_j b_j\norm{z_j}^2 .                  \tag{3}
+\]
+Indeed the excess on the left over the right is nonnegative by disjoint orthogonality, addition and superadditivity. With all but one coefficient fixed, the path flags are $F(u)\bv tF(z_j)$, a straight ray on a two-flag grid. Hence by \eqref{conc} the excess is separately concave in each coefficient on both sides. A nonnegative concave function on a whole half-line is nondecreasing, since a negative secant would eventually force negative values. The excess is therefore at most its value at $(a\vee b,a\vee b)$, zero by the squared norm formula. This proves (3). In particular affine coefficient segments give metric segments. All regroupings here take place among disjoint paths.
+
+\head{The kernel formula.} Put $N=\ker(v:W^m\to W^r)$, and let $Y$ have cuts
+$Y^b=\bigoplus_i F(x_i)^{b-\beta_i}$. Subtract ranks at each cut, then integrate. Since $\dim N=m-r$ and the individual scores are centered,
+\[
+ \boxed{J_x(\beta)=\sum_i\beta_i-D_Y(N).}                     \tag{4}
+\]
+Both integrals after baseline subtraction converge absolutely by finite first moments. A segment of shifts gives a segment of $Y$'s by Section 1. Thus \eqref{conc} against $\one_N$ proves convexity. By (3) we may simultaneously vary nonnegative weights in a fixed disjoint list for each column.
+
+\head{Averaging.} Write $B=F(z)^{\oplus m}$ for the same external flag in every summand. The scalar kernel satisfies $\dim(N\cap U^m)=(m-r)\dim U$, by row reduction. Hence $D_B(N)=0$. The new direct sum is $Y\bv B$, because (O5) holds and shifts translate scores. Therefore
+\[
+ D_{Y\bv B}(N)\ge D_Y(N),\qquad J_{x+z}(\beta)\le J_x(\beta),
+\]
+where $x+z$ means that $z$ is added to every path.
+
+Take $n$ disjoint copies $z_j$ on fresh blocks of the same sizes. By (O1) swapping copies fixes the original paths and gives equal heights. Convexity in the coefficients gives
+\[
+ J_{x+\bar z_n}(\beta)\le \frac1n\sum_{j=1}^n J_{x+z_j}(\beta)
+ =J_{x+z}(\beta),\qquad \bar z_n=\sum_{j=1}^n n^{-1} z_j .
+\]
+The direct sum at the left has distance $\sqrt{m/n}\,\norm z$ from $Y$ by (3). Hence (4) and continuity of the pairing give $J_x(\beta)\le J_{x+z}(\beta)$ in the limit. This proves Theorem A. The average has vanishing norm. No invariance of its rank data under copying was assumed. \hfill$\square$
+
+\newpage
+\sect{4}{What equality says about cuts}
+We now strengthen the mean identity. Call a finite family of flags \emph{compatible} if each finite grid of cuts admits a simultaneous vector-space splitting into score cells. Upper-set spans then have ranks given by additive nonnegative cell masses, by modularity. These probabilities after normalization are consistent on refinement by differences of rectangle ranks. Nested continuity gives the joint law by the distribution function theorem. Two flags always qualify. On such a grid sums are ordinary score sums, by the cut construction in Section 1.
+
+\head{Equality lemma.} Let $L_1,\ldots,L_d$ be compatible and let $L$ have score $\sum L_i$ on their grid. A further flag $H$ can be adjoined to the family if
+\[
+ \ang H L=\sum_i\ang H{L_i}.                               \tag{5}
+\]
+For a cut $U$ of $H$, put $\Delta(U)=D_L(U)-\sum_i D_{L_i}(U)\ge0$. Its integral over the level of the cut is zero by (5). To integrate, subtract the whole-space baseline at negative levels. Those terms cancel by additivity of means, and Cauchy--Schwarz gives integrability. Left continuity follows from nested continuity, since convergence of nested indicator flags in dimension is convergence in squared distance. Thus $\Delta(U)=0$ at every level.
+
+On a rounded grid repeat the charging argument of Section 1.1 in decreasing order of the sum of scores. The deficit $d(E)=p_*(E)-\dim(U\cap V_E)$ is nonnegative and submodular. The sum over the coordinates of its integrals on their cuts equals the rounded $\Delta(U)$, since the cuts of the sum are prefixes. This tends to zero by mean-square convergence on the grid.
+
+Include any fixed finite list of target thresholds in the rounding mesh and round down, clipping at increasing levels. At a target $a$ the deficit differs from its average on $[a-\epsilon,a]$ by at most twice the marginal mass of $[a-\epsilon,a)$, for sufficiently large clipping levels. Both the charges and the change in the intersection rank have this marginal bound. The atom at $a$ is excluded. Taking limits first in the mesh and then in $\epsilon$ proves vanishing deficit on each target cut. By submodularity its value on a union or intersection is at most the sum for the two inputs. Hence $E\mapsto\dim(U\cap V_E)$ is modular on every fixed finite grid.
+
+In particular intersection with $U$ distributes over its upper-set sums, by inclusion and equality of ranks. For successive nested cuts $U_{j-1}\subset U_j$ of $H$ the differences
+\[
+ \dim(U_j\cap V_E)-\dim(U_{j-1}\cap V_E)
+\]
+are increasing and modular in $E$, so give nonnegative masses on the new layer. Indeed for an enlarged upper set the corresponding $E_j$ decrease as $U_j$ increases. Adding $U_j\cap V_{E_j}$ to earlier layers has overlap exactly $U_{j-1}\cap V_{E_j}$ by nesting. The resulting upper-set ranks force meets by modularity. Choosing complements to preceding cells inside each principal rectangle gives a simultaneous splitting. This proves the lemma.
+
+\newpage
+\sect{4.1}{A fresh cut is independent of every construction}
+A disjoint list of path flags is compatible. Adjoin the entries one at a time using (5), since the earlier sum is a path on disjoint support. Their law consists of independent centered normals. Every positive linear combination has its Gaussian law with the independent variance by (O2), (O4), (O5) and path norm additivity. The moment generating function is finite everywhere by the Gaussian marginals and H\"older's inequality. Agreement on the open positive orthant therefore determines the full joint law.
+
+\head{A construction as a projection.} Let $S\subseteq W^a$ be built from arbitrary internal cuts by finitely many sums, intersections, scalar matrix images and preimages. There exist scalar matrices $v,\pi$ and a shifted direct sum $Y$ as in Section 3 such that
+\[
+ S=\pi D,\qquad D=N\cap Y^0,\qquad N=\ker v\subseteq W^m,\qquad K_0=N\cap\ker\pi .
+\]
+Introduce a separate variable for each occurrence of an input or intermediate result. A sum requires an addition equation, an intersection requires a common output, and an image introduces a witness. A preimage uses its defining equation. Unrestricted variables use the zero-path cut at zero. For either kernel one can delete dependent equations to obtain full row rank.
+
+\head{Many copies.} Let $U=F(z)^s$, $p=\dim U$. Include $z$ among $n$ disjoint external copies $z_j$ and put $B_j=F(z_j)^{\oplus m}$. The flags $Y,B_1,\ldots,B_n$ are compatible by splitting each summand separately using the disjoint-list result. Theorem A for the sum of the fresh paths and (4) give, for $N'=N,K_0$,
+\[
+ D_{Y\bv(\bv_j B_j)}(N')=D_Y(N')=D_Y(N')+\sum_j D_{B_j}(N').
+\]
+The nested flag with scores $2$ on $K_0$, $1$ on $N/K_0$ and $0$ on the remaining quotient pairs by adding these two indicator pairings. By (5) we may adjoin both $N$ and $K_0$ to the grid. For $D'=D$ or $D\cap K_0$, symmetry under copy swaps and Cauchy--Schwarz against the empirical mean of the $n$ independent threshold indicators give
+\[
+ \left|\frac{\dim(D'\cap U^m)}m-p\frac{\dim D'}m\right|
+ \le\sqrt{\frac{\dim D'}m\,\frac{p(1-p)}n}.
+\]
+The left side does not change with $n$, hence vanishes.
+
+\head{Lifting through the projection.} A scalar right inverse on the image of $\pi$ restricted to the scalar kernel of $v$ gives $N\cap\pi^{-1}(U^a)=(N\cap U^m)+K_0$. Intersect with $Y^0$ and use distributivity on the joint grid. This gives $S\cap U^a=\pi(D\cap U^m)$. Subtracting the two kernel ranks just computed yields
+\[
+ \boxed{\dim(S\cap U^a)=\dim S\,\dim U.}                     \tag{6}
+\]
+
+\newpage
+\sect{5}{From the mean to the entire profile}
+Let $X_i=F(x_i)$ and let $Z=F(z)$ be external with score $G$. Give the columns arbitrary loadings $c_i\ge0$. We prove
+\[
+ \dim\sum_i v_i(X_i\bv c_i Z)^{a_i}
+     =\E R_x\bigl((a_i-c_iG)_i\bigr).                        \tag{7}
+\]
+The matrix here may be rectangular of any rank. In fact (7) holds with both sides evaluated by any fixed construction in the sense of Section 4.1.
+
+\head{Finite levels.} First round $Z$ to finitely many scores $t_1>\cdots>t_k$, with nested upper cuts $0=U_0\subseteq U_1\subseteq\cdots\subseteq U_k=W$. Write
+\[
+ B_j=\sum_i v_iX_i^{a_i-c_i t_j}\subseteq W^r .
+\]
+The $B_j$ decrease as $j$ increases. On the two-flag grid in each column the rounded cut is $\sum_j (U_j\cap X_i^{a_i-c_i t_j})$. Moving $v_i$ through the intersection replaces $U_j$ by $U_j^r$, since a nonzero column has a nonzero scalar entry. The zero column contributes zero.
+
+Intersection with $U_j^r$ distributes over finite sums of internal spaces. For two summands use (6) on each, their sum and their intersection. Modularity makes the two ranks agree, and inclusion gives equality. The rounded output is therefore
+\[
+ \sum_{j=1}^k (U_j^r\cap B_j).
+\]
+The overlap of term $j$ with earlier terms is exactly $U_{j-1}^r\cap B_j$, since the earlier terms lie in $U_{j-1}^r$ and include the preceding term. Thus (6) gives rank
+$\sum_j(\dim U_j-\dim U_{j-1})\dim B_j$, the desired expectation for the rounded score.
+
+\head{Passing to real levels.} Take finer meshes with growing truncation. In the two-flag law $X_i$ and $Z$ have independent Gaussian scores. The rounded cut converges in rank distance to the true cut by bounded convergence of its indicator. The only possible boundary of positive mass is a constant total score, handled exactly by keeping zero in the mesh. On the right the rank as a function of $G$ is bounded and nondecreasing, hence continuous except at countably many points. If $G=0$ almost surely the formula is immediate.
+
+For a construction, express it as a projection as in Section 4.1. Its dimension is the dimension of the constrained solution space less that with output zero. Each is the sum of variable-domain dimensions minus a column-image rank. Apply (7) to both equations, giving unused whole-space variables loading zero. This proves the claim for every finite construction, including repeated occurrences of the same cut. No common score law for all the internal paths has been used.
+
+\newpage
+\sect{6}{Signed loadings and arbitrary covariance}
+Take one fresh binary coordinate. Scale the constant full quantiles $+1,-1$ by $1/\sqrt{\log 2}$ and denote the resulting paths by $z^+,z^-$. By (O2) their flags $Z^+,Z^-$ have two-flag law $(G,-G)$ for a standard normal $G$. In particular
+\[
+ U_t=(Z^+)^t,\qquad V_t=(Z^-)^{-t},\qquad W=U_t\oplus V_t .
+\]
+Indeed the intersection has rank zero because the normal has no atoms, and the ranks sum to one. Now (6) for the two signs forces every internal construction $S\subseteq W^a$ to satisfy
+\[
+ S=(S\cap U_t^a)\oplus(S\cap V_t^a).
+\]
+For $l<h$, split at $h$ inside $U_l^a$. The $U_h^a$ component is already in $U_l^a$, so the remaining component lies in $(U_l\cap V_h)^a$. Iterating gives a decomposition over interval cells $E=U_l\cap V_h$ and the two tails. Rank subtraction gives
+\[
+ \dim(S\cap E^a)=\dim S\,\PP(l\le G<h).
+\]
+All scalar matrices act cell by cell in these finite direct sums. Consequently sums, intersections, images and preimages commute with restriction to each cell.
+
+\head{An arbitrary real loading vector.} Use $x'_i=x_i+|c_i|z^{\operatorname{sign}c_i}$, omitting a zero loading. For a bounded interval cell $e=[l,h)$ set $d_{ie}=\inf_{g\in e}c_i g$. In each column approximate the shifted cut from below by
+\[
+ A_i=\bigoplus_{e\ \mathrm{bounded}}\bigl(E_e\cap X_i^{a_i-d_{ie}}\bigr)
+      \ \subseteq\ F(x'_i)^{a_i}.
+\]
+For positive loadings use $E_e\subseteq U_l$, and for negative loadings use $E_e\subseteq V_h$. Inclusion follows from the two-flag sum rectangles. We omit both tails at every input.
+
+As the mesh decreases and tails recede, $\dim A_i$ tends to the true cut rank by the single-column Gaussian law. For a nonzero loading the possible boundary of a constant internal score occurs at just one value of $G$. For zero loading the input is exact on every bounded cell. Rank loss in a construction is bounded by the sum of the input losses counting repeated occurrences, by modularity and (D3). On bounded cells the result of the construction is the corresponding internal result restricted to that cell. The tails contribute at most output arity times their probability, even for preimages.
+
+The bounded-cell rank sum thus converges to the Gaussian average of the internal ranks. Indeed the same input-loss bound gives pointwise convergence outside the finitely many possible constant-score exceptions. This proves (7) for signed loadings on the fresh binary coordinate.
+
+\newpage
+\sect{6.1}{The Gaussian integral and the heat equation}
+Factor any positive semidefinite covariance as $CC^{\mathsf T}$ with $C\in\R^{m\times d}$. Use a different fresh binary coordinate for each column of $C$ in Section 6. At each step the previously added coordinates belong to the internal support. Iterated integration gives, for $G$ standard normal in $\R^d$ and $H=CG$,
+\[
+ R_{x'}(a)=\E R_x(a-H).
+\]
+The same conclusion holds for any finite construction. This iteration is an identity of ranks. It places no joint Gaussian requirement on a list of incompatible internal flags.
+
+For full row rank, integrate the rank formula to obtain
+\[
+ \boxed{J_{x'}(\beta)=\E J_x(\beta+CG).}                     \tag{8}
+\]
+For levels above zero the rank is bounded by the sum of individual upper tails. Below zero the deficiency from $r$ is bounded by the sum of lower tails in any column basis. The expected absolute integrals are therefore finite by the first moments of all scores and shifts. This also applies to (7) with a general external path. Since $J_x(\beta+t\one)=J_x(\beta)+rt$, a common centered shift recovers Theorem A. This completes the proof of Theorem B. \hfill$\square$
+
+\head{Heat evolution.} Scale all fresh weights by $\sqrt t$ and put $u(t,\beta)=\E J_x(\beta+\sqrt t\,CG)$. From monotonicity and the common shift identity, $J_x$ is $r$-Lipschitz for the maximum norm. Thus $u$ takes initial value $J_x$ continuously. Convolution with the Gaussian density on the range of $C$ gives
+\[
+ \partial_t u=\tfrac12\sum_{i,j}(CC^{\mathsf T})_{ij}
+               \,\partial_{\beta_i}\partial_{\beta_j}u .
+\]
+This is classical along the range at $t>0$ and distributional on the whole space when the covariance is singular. Convexity gives $u(t,\beta)\ge J_x(\beta)$ by Jensen's inequality.
+
+\head{One row and two identical columns.} Take $v=(1\ \ 1)$, $x_1=x_2=0$ and both shifts zero. With equal external scores $(G,G)$ the rank at level $b$ is $\PP(G\ge b)$ and the height stays zero. With opposite scores $(G,-G)$ it is $\PP(|G|\ge b)$ and the height becomes $\sqrt{2/\pi}$. With independent scores the height is $1/\sqrt\pi$. These are three different rank geometries with the same individual Gaussian marginals. The common direction is exactly the one that translates every score together in this example.
+
+\newpage
+\sect{7}{Exactly which shifts preserve height?}
+A column basis is a set of $r$ columns forming a basis of $K^r$. Connect two column indices when some column basis stays a basis on exchanging one index for the other. Take the connected components of this exchange graph, including singleton indices. For a matrix $C$ let $C_i$ denote its $i$th row.
+
+\result{\textbf{Theorem C.} For $t>0$ and any fixed $\beta$, equality $u(t,\beta)=J_x(\beta)$ holds if and only if $C_i=C_j$ within every component of the exchange graph. If the condition fails, the height is strictly increasing in $t$ on $[0,\infty)$ for every $\beta$.}
+
+\head{Necessity.} For each column basis $B$ the image on those columns is a direct sum. Integrating its rank and using centering gives the global bound
+\[
+ J_x(\alpha)\ \ge\ \sum_{i\in B}\alpha_i .
+\]
+Let $q$ be a subgradient of the finite convex function $J_x$ at $\beta$. Equality in (8) with covariance $tCC^{\mathsf T}$ forces
+\[
+ J_x(\beta+h)=J_x(\beta)+q\cdot h
+ \qquad (h\in\operatorname{im}C).
+\]
+Indeed the difference is continuous and nonnegative with zero average for a Gaussian of full support on that subspace. Apply the basis bound along $\beta+sh$ for both signs of arbitrarily large $s$. It gives $q\cdot h=\sum_{i\in B}h_i$ for every basis. A single exchange now gives $h_i=h_j$ on every edge, for all $h$ in the image of $C$.
+
+\head{Sufficiency.} Fix a basis, and use an invertible row operation to make its columns the unit vectors. If a nonbasis column has a nonzero entry in the row belonging to basis index $i$, it can replace $i$ in the basis. Thus every column has nonzero entries only in rows of its component. Zero columns occupy no rows. The system splits into a direct sum by components. A shift constant on each part changes its height by the common shift times the number of rows in that part. The mean change for a centered shift is zero.
+
+\head{Strict growth.} If the criterion fails, every positive increment gives strict Jensen inequality at every starting shift. Use the Gaussian convolution law at two times $0\le s<t$. Averaging the strict inequality at time $t-s$ over the shifts at time $s$ proves $u(t,\beta)>u(s,\beta)$.
+
+In particular, on a connected system the common direction exhausts all centered Gaussian shifts that can preserve height, even at one choice of $\beta$. The criterion depends only on the column exchanges, regardless of the internal paths.
+
+\newpage
+\sect{8}{Heights recover all finite construction ranks}
+An individual height is just a first moment. The family of heights contains substantially more information. Let $v$ now be any $r\times m$ matrix, of any rank, and fix a threshold vector $a$. Append all $r$ unit columns with zero paths. Use shifts $-a_i$ on the original columns and a common shift $s$ on the new columns. Denote this full system's height by $L_a(s)$.
+
+\head{A one-sided measurement.} Up to and including level $s$, the extra columns fill the target. Above $s$ they disappear. Consequently
+\[
+ L_a(s)=rs+\int_s^\infty R_x(a+b\one)\,db,\qquad
+ \boxed{R_x(a)=r-L'_{a,-}(0).}                              \tag{9}
+\]
+Indeed the left difference quotient subtracts the average rank over $[-h,0]$ from $r$. That average converges to the desired rank by left continuity. To see this for sums, use the bound on rank change by the sum of the changes in the input cuts. The direction of the derivative matters at atoms, including zero paths.
+
+Every construction in Section 4.1 reduces by kernel subtraction to column-image ranks, so (9) recovers the rank of every finite construction. Conversely, these ranks determine the heights by integration. Thus equality of the height functions on all full systems is equivalent to equality of the entire finite construction rank data. This is a statement about ranks. It does not identify other distinguished spaces that may lie outside the construction closure.
+
+\head{Stability away from atoms.} Suppose the original marginal standard deviations $\sigma_i=\norm{x_i}$ are all positive. Then
+\[
+ |R_x(a+b\one)-R_x(a)|\le M|b|,\qquad
+ M=\sum_i\frac1{\sqrt{2\pi}\,\sigma_i}.
+\]
+The Gaussian density bound controls each input change. If measured heights at $0,-h$ have absolute errors at most $\varepsilon$, (9) therefore estimates $R_x(a)$ with error at most
+\[
+ \frac{2\varepsilon}{h}+\frac{Mh}{2}.
+\]
+For $M,\varepsilon>0$ the choice $h=2\sqrt{\varepsilon/M}$ gives error at most $2\sqrt{M\varepsilon}$.
+
+\head{Consequence for (O7).} For every replication datum with blocks $I_j$, consider input lists $x_i=\sum_j x_{ij}$ where $x_{ij}$ is $I_j$-admissible. Require invariance of all full-system heights under the prescribed normalized copies. This requirement is equivalent to (O7). One direction is integration. For the other, append the zero paths used in (9), which remain zero under all copies. Take the left derivative to recover every column rank test. Common-context invariance alone imposes a different operation on the columns.
+
+\newpage
+\sect{9}{Subgradients and ties}
+Keep $v$ of full row rank. Write $E=\{1,\ldots,m\}$, $r(A)=\rk_K v_A$ for the rank of the columns indexed by $A$, and $q(A)=\sum_{i\in A}q_i$. Let $A\subseteq E$, $B=E\setminus A$ and define
+\[
+ U_s=\sum_{i\in A}v_i F(x_i)^{s-\beta_i},\qquad
+ V_s=\sum_{i\in B}v_i F(x_i)^{s-\beta_i}.
+\]
+Let $I$ be the intersection of the two ambient column spans obtained by using $W$ at each input. Its dimension is $d=r(A)+r(B)-r$. On the interval of subspaces of $I$, take the two flags $U_s\cap I,V_s\cap I$. They have finite second moments. Indeed the upper tails are bounded by sums of individual upper tails and the lower deficiencies by missing ranks from a basis of each group. These estimates and the rank change bound also give the endpoints and left continuity.
+
+Their two-flag law $\lambda_A$ has mass $d$ and rectangular tails $\dim(U_s\cap V_t)$. For $d=0$ use the zero measure. Write $u,v'$ for the two scores under this measure. Modularity gives
+\begin{align*}
+ &J_x(\beta+t\one_A)-J_x(\beta)\\
+ &\quad=(r-r(B))t+\int\!\left((t+u-v')_+-(u-v')_+\right)\,d\lambda_A .
+\end{align*}
+Indeed shifting the first group adds $r(A)t$ to its own integral. The overlap integral changes by the integral of $\min(u+t,v')-\min(u,v')$. Thus the second derivative in this direction, as a measure on the $t$-line, is the image of $\lambda_A$ under $v'-u$.
+
+\head{All possible first derivatives.} Define $g(A)=r(A)-\lambda_A\{u<v'\}$. The right derivative at zero of the preceding formula equals $g(A)$. We claim
+\[
+ \boxed{\partial J_x(\beta)=
+   \left\{q\in\R^m:q(E)=r,\ q(A)\le g(A)\ \text{for all }A\right\}.}       \tag{10}
+\]
+Here $\partial J$ denotes the set of slopes of all supporting affine functions at $\beta$. In particular
+\[
+ \max_{q\in\partial J_x(\beta)}q(A)-
+ \min_{q\in\partial J_x(\beta)}q(A)=\lambda_A\{u=v'\}.
+\]
+This last equality follows directly from the two one-sided derivatives, since a finite convex function's directional derivative is the support function of its subdifferential. Hence differentiability is equivalent to zero tie mass in every singleton test. These measures are laws of two \emph{grouped filtrations}. They may contain information beyond the original pairwise path covariances.
+
+\newpage
+\sect{9.1}{From slopes to the rows of the matrix}
+\head{Proof of (10).} At a fixed level, taking the coordinatewise maximum of two shift vectors produces the sum of their spans, and the minimum gives a subspace of their intersection. Thus the rank is submodular in the shifts. Integration proves submodularity of $J_x$. Its directional derivative $h(z)=J'_x(\beta;z)$ inherits submodularity by taking difference quotients. It is sublinear and satisfies $h(z+c\one)=h(z)+rc$.
+
+Apply submodularity to $z,c\one$ and use subadditivity for the reverse bound. Since $(z\wedge c\one)+(z\vee c\one)=z+c\one$, we get
+\[
+ h(z\wedge c\one)+h(z\vee c\one)=h(z)+rc.
+\]
+Split successively at the distinct coordinate levels of $z$. For $z_{i_1}\ge\cdots\ge z_{i_m}$ and $A_k=\{i_1,\ldots,i_k\}$ this yields
+\[
+ h(z)=r z_{i_m}+\sum_{k=1}^{m-1}(z_{i_k}-z_{i_{k+1}})\,g(A_k).
+\]
+Thus every vector on the right of (10) satisfies $q\cdot z\le h(z)$ for all $z$, exactly the supporting slope condition. Necessity follows by testing the indicator vectors and the signed constants. This proves (10).
+
+\head{Row allocations in \paper{20}{Remark 7.5}.} Every subgradient satisfies $q(A)\le r(A)$ and $q(E)=r$. Such a vector is a convex combination of basis indicators. Indeed sort any linear objective in decreasing order. Greedily keep each column increasing the rank. The resulting basis meets every prefix in its rank, so the same successive-difference expansion bounds the objective at $q$ by its value on this basis. Finite-dimensional separation proves the assertion.
+
+Every basis has a nonzero determinant term, hence a bijection between the rows and its columns on the nonzero entries. Take the corresponding convex combination of these matching matrices. It gives
+\[
+ w_{ji}\ge0,\qquad w_{ji}=0\ \text{if }v_{ji}=0,\qquad
+ \sum_i w_{ji}=1,\qquad \sum_j w_{ji}=q_i .
+\]
+Thus the support and marginal conditions of the remark hold for \emph{every} subgradient. The estimate involving the local defects at the primes is a further arithmetic assertion. Nothing in this argument supplies it.
+
+\head{A check at a tie.} For $v=(1\ \ 1)$ with identical inputs and equal shifts, the entire unit mass lies on the diagonal of the two-flag law. Formula (10) gives the segment between $(1,0)$ and $(0,1)$. With independent nondegenerate centered normal inputs at equal shifts, there is no tie and the only slope is $(1/2,1/2)$.
+
+\newpage
+\sect{10}{A variational formula for the height}
+There is a separate proof of convexity using only the individual first moments and the rank axioms. Write $\mu_i$ for the score law of $F(x_i)$. Let $\mathcal P$ consist of measures $0\le\nu_i\le\mu_i$ with total mass $\sum_i\nu_i(\R)=r$ and
+\[
+ \sum_i\nu_i([a_i,\infty))\le R_x(a)
+      \qquad\text{for all }a\in[-\infty,\infty]^m .
+\]
+The two infinite thresholds give the whole space and zero respectively. Then
+\[
+ \boxed{J_x(\beta)=\max_{\nu\in\mathcal P}\sum_i\int_\R (s+\beta_i)\,d\nu_i(s).}
+\]
+Integrating the constraints at $a=b\one-\beta$ gives the upper bound, with the baseline canceled by the total mass condition. An optimizer must have equality at every such threshold by left continuity.
+
+\head{Attainment.} Seek measures satisfying the constraints and all these equalities. Write $\nu_i=f_i\mu_i$, $0\le f_i\le1$. This is a compact domain in the product of the weak-star topologies of $L^\infty(\mu_i)$ by Banach--Alaoglu. The constraints and the objective are continuous there. It suffices to satisfy any finite list of constraints and equalities.
+
+In each column collect all levels occurring in that list and the two endpoints. Starting with all columns at $+\infty$, lower each to its successive levels in decreasing global order of $a_i+\beta_i$, breaking ties arbitrarily. For each move assign to the newly exposed interval $[a_i,a_i^{\rm old})$ the increase of the column-image rank, with constant density relative to $\mu_i$. This increase lies between zero and the mass of that interval by modularity. The total is $r$. For any requested threshold tuple, retain just the corresponding prefix of moves in each column. Deleting the other moves can only increase each retained increment, since a smaller preceding span makes fewer new vectors redundant. The assigned sum is thus bounded by the requested rank. A requested diagonal equality retains a whole global prefix, including all ties at its last score, and so holds exactly. Compactness proves attainment.
+
+\head{Interpretation.} An optimal selection records how much of each column contributes to the total rank at each score. The vectors $(\nu_i(\R))_i$ of optimal selections form exactly the subdifferential in (10). Indeed they are compact and convex, and their support function is the directional derivative of the maximum. To see this last assertion, test every current optimizer for the lower bound, then take a convergent subnet of optimizers at perturbed shifts for the upper bound. Its limit remains optimal by continuity.
+
+\newpage
+\sect{11}{Prescribing the column weights}
+Let $P$ be the convex hull of all column basis indicators, $L$ the space of vectors constant on each exchange component, and $D=L^\perp$. The difference space of $P$ is $D$. Indeed differences from single exchanges span $D$, and all bases use the same number of columns per component by the decomposition in Section 7.
+
+\result{\textbf{Theorem D.} Add independent fresh binary observations of equal positive variance $t$ to every column as in Section 6. For the resulting height $f_t(\beta)=\E J_x(\beta+\sqrt t\,G)$, where $G$ is standard normal in $\R^m$, the gradient gives a real analytic bijection with real analytic inverse
+\[
+ \nabla f_t:D\longrightarrow\operatorname{relint}P .
+\]
+Thus every interior feasible column allocation is achieved by a unique choice of shifts modulo constants on each exchange component.}
+
+\head{Curvature.} Gaussian convolution of a function of at most linear growth is real analytic. For example, extend the Gaussian kernel to a complex translation and use Gaussian domination on compact sets. The gradient lies in $P$ by Section 9.1 and is unchanged by translation along $L$ by Section 7. For $h\in D\setminus\{0\}$ we have
+\[
+ h^{\mathsf T}\nabla^2 f_t(\beta)h>0 .
+\]
+Indeed, for a unit vector in this direction, restrict $J_x$ to each parallel line. The basis lower bounds have at least two distinct slopes by the exchange criterion. Consequently no such convex restriction is affine on the entire line. Its second derivative is a nonzero positive measure of bounded mass by the Lipschitz bound. Convolution along that line with the strictly positive one-dimensional Gaussian has strictly positive second derivative everywhere. Averaging in the perpendicular directions preserves strict positivity. The mass bound justifies the differentiations. Scaling proves the assertion for $h$.
+
+\head{Existence and uniqueness.} Positive curvature gives injectivity on $D$ and a local analytic inverse in the affine hull of $P$. Hence the image lies in its relative interior. Conversely, let $q$ lie in that interior and choose $\epsilon>0$ so the relative ball of radius $\epsilon$ about $q$ lies in $P$. The basis lower bounds give
+\[
+ f_t(\beta)-q\cdot\beta\ \ge\
+ \max_{p\in P}(p-q)\cdot\beta\ \ge\ \epsilon\norm\beta,\qquad \beta\in D.
+\]
+The left side has a unique minimizer on $D$. At that point $\nabla f_t-q$ belongs both to $D$ and to $D^\perp$, hence vanishes. This includes the zero-dimensional case, where both spaces in the statement are singletons.
+
+\newpage
+\sect{}{Assumptions and sources}
+\head{Logical dependencies.} The underlying structure is the one specified before the numbered clauses of \paper{11}{Definition 4.1}. In particular the dimension-preserving action on distinguished spaces commutes with the scalar matrix operations. The path universe supplies arbitrarily many fresh blocks of every finite type, and permutations of finitely many coordinates of matching size belong to the acting group.
+
+\begin{itemize}
+\item \textbf{Convexity} uses the rank structure and integrability alone. Section 10 gives a proof independent of the metric interpolation argument.
+\item \textbf{Disjoint addition} uses just the chain isometry in (O2), including signed paths. The opposite extensions in Section 2.1 establish orthogonality before general addition is used.
+\item \textbf{Common-context invariance} also uses centering of the marginal scores and the copy symmetry in (O1). The averaging step compares ordinary arithmetic means. It never prescribes the ranks of systems replicated at scale $1/\sqrt n$.
+\item \textbf{Gaussian shifts} use the marginal Gaussian laws in (O2) and the two opposite full paths on a binary block. The internal paths may be incompatible. Section 4.1 proves the needed independence for a single external cut, without assuming arithmetic axiom (A2).
+\end{itemize}
+
+These results concern field objects. They do not establish independence of two arbitrary incompatible construction families, the arithmetic inequality in Remark 7.5, or uniqueness of the covariance for incomparable paths.
+
+\head{Primary source.} Ulam.ai, \emph{Shtukas over Spec Z: Definition, calculus and use}, 15 December 2026. See \paper{4}{Sections 2--4} for the linear structures, paths and objects, \paper{18}{Section 7} for the height axioms and \paper{54}{Section 18, Question 1} for the problem addressed here.
+
+\head{Earlier project arguments.} The proof in Section 1 develops the two-flag interpolation argument of Graviterra,
+\href{https://github.com/graviterra/mathematics/blob/0cc34d52bac1640099691eba6b066c0f149d2532/preprints/gaussian-flags/absolute-independence/REDUCTION.md}{\emph{Recovering the operations from the laws}}, Sections 1 and 4--5. That note derives addition given disjoint orthogonality. Section 2 above derives the orthogonality itself from the chain law.
+
+The equality argument and the one-dimensional convolution calculation draw on Graviterra,
+\href{https://github.com/graviterra/mathematics/blob/479af73eb082960b0f20e248779c6f71a94e5496/preprints/gaussian-flags/threshold/Geometry.md}{\emph{All conditional thresholds on a Boolean family}}, Sections 1 and 7. The present proof derives the required cut independence and allows a different signed loading in each column. All rank arguments used for these extensions are given above.
+\end{document}
+

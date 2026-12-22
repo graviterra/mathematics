@@ -1,0 +1,17 @@
+Design forecasts under iid sampling. No observations.
+
+Reject at 375/400. Null bound 17/20.
+Tail at the null bound   4.58983337917e-08
+Net efficiency 1.00   win rate 0.958333   power 0.98175137
+Net efficiency 0.99   win rate 0.955417   power 0.96275812
+Net efficiency 0.98   win rate 0.952500   power 0.93174240
+Net efficiency 0.95   win rate 0.943750   power 0.74845217
+Net efficiency 0.90   win rate 0.929167   power 0.29718923
+
+Reject at 1416/1500. Null bound 163/180.
+Tail at the null bound   3.20235757535e-08
+Net efficiency 1.00   win rate 0.958333   power 0.99675241
+Net efficiency 0.99   win rate 0.955417   power 0.98381427
+Net efficiency 0.98   win rate 0.952500   power 0.94319242
+Net efficiency 0.95   win rate 0.943750   power 0.51220591
+Net efficiency 0.90   win rate 0.929167   power 0.01223227

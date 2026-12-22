@@ -1,0 +1,204 @@
+MemoryMax=5368709120 MemorySwapMax=0
+bounded Lean build: exact topological plan contains 9 modules
+bounded Lean build: dependency selection contains 9 modules
+bounded Lean build: [1/9] TetraStereo/Gaussian/ScalarAdjoint.lean
+ℹ [840/840] Built TetraStereo.Gaussian.ScalarAdjoint (1.9s)
+info: TetraStereo/Gaussian/ScalarAdjoint.lean:111:0: 'Graviterra.ScalarAdjoint.bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/ScalarAdjoint.lean:112:0: 'Graviterra.ScalarAdjoint.half' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/ScalarAdjoint.lean:113:0: 'Graviterra.ScalarAdjoint.self_adjoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/ScalarAdjoint.lean:114:0: 'Graviterra.ScalarAdjoint.patch_unitary' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/ScalarAdjoint.lean:115:0: 'Graviterra.ScalarAdjoint.patch_distance' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/ScalarAdjoint.lean:116:0: 'Graviterra.ScalarAdjoint.region' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (840 jobs).
+bounded Lean build: [2/9] TetraStereo/Gaussian/DualCorners.lean
+ℹ [840/845] Replayed TetraStereo.Gaussian.ScalarAdjoint
+info: TetraStereo/Gaussian/ScalarAdjoint.lean:111:0: 'Graviterra.ScalarAdjoint.bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/ScalarAdjoint.lean:112:0: 'Graviterra.ScalarAdjoint.half' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/ScalarAdjoint.lean:113:0: 'Graviterra.ScalarAdjoint.self_adjoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/ScalarAdjoint.lean:114:0: 'Graviterra.ScalarAdjoint.patch_unitary' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/ScalarAdjoint.lean:115:0: 'Graviterra.ScalarAdjoint.patch_distance' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/ScalarAdjoint.lean:116:0: 'Graviterra.ScalarAdjoint.region' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [845/845] Built TetraStereo.Gaussian.DualCorners (1.4s)
+info: TetraStereo/Gaussian/DualCorners.lean:138:0: 'Graviterra.Dual.Corner.embed_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/DualCorners.lean:139:0: 'Graviterra.Dual.Corner.action' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/DualCorners.lean:140:0: 'Graviterra.Dual.Corner.substitutions' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/DualCorners.lean:141:0: 'Graviterra.Dual.Corner.prescribed' depends on axioms: [propext, Quot.sound]
+info: TetraStereo/Gaussian/DualCorners.lean:142:0: 'Graviterra.Dual.Corner.commute_hidden' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/DualCorners.lean:143:0: 'Graviterra.Dual.Corner.extract' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (845 jobs).
+bounded Lean build: [3/9] TetraStereo/Gaussian/DualFixed.lean
+ℹ [1338/1338] Built TetraStereo.Gaussian.DualFixed (1.7s)
+info: TetraStereo/Gaussian/DualFixed.lean:101:0: 'Graviterra.Dual.inversion_twice' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/DualFixed.lean:102:0: 'Graviterra.Dual.fixed_trace' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/DualFixed.lean:103:0: 'Graviterra.Dual.trace_coordinates' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/DualFixed.lean:104:0: 'Graviterra.Dual.fixed_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (1338 jobs).
+bounded Lean build: [4/9] TetraStereo/Gaussian/DualSharp.lean
+ℹ [1338/1353] Replayed TetraStereo.Gaussian.DualFixed
+info: TetraStereo/Gaussian/DualFixed.lean:101:0: 'Graviterra.Dual.inversion_twice' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/DualFixed.lean:102:0: 'Graviterra.Dual.fixed_trace' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/DualFixed.lean:103:0: 'Graviterra.Dual.trace_coordinates' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/DualFixed.lean:104:0: 'Graviterra.Dual.fixed_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [1350/1353] Replayed TetraStereo.Gaussian.ScalarAdjoint
+info: TetraStereo/Gaussian/ScalarAdjoint.lean:111:0: 'Graviterra.ScalarAdjoint.bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/ScalarAdjoint.lean:112:0: 'Graviterra.ScalarAdjoint.half' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/ScalarAdjoint.lean:113:0: 'Graviterra.ScalarAdjoint.self_adjoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/ScalarAdjoint.lean:114:0: 'Graviterra.ScalarAdjoint.patch_unitary' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/ScalarAdjoint.lean:115:0: 'Graviterra.ScalarAdjoint.patch_distance' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/ScalarAdjoint.lean:116:0: 'Graviterra.ScalarAdjoint.region' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [1351/1353] Replayed TetraStereo.Gaussian.DualCorners
+info: TetraStereo/Gaussian/DualCorners.lean:138:0: 'Graviterra.Dual.Corner.embed_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/DualCorners.lean:139:0: 'Graviterra.Dual.Corner.action' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/DualCorners.lean:140:0: 'Graviterra.Dual.Corner.substitutions' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/DualCorners.lean:141:0: 'Graviterra.Dual.Corner.prescribed' depends on axioms: [propext, Quot.sound]
+info: TetraStereo/Gaussian/DualCorners.lean:142:0: 'Graviterra.Dual.Corner.commute_hidden' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/DualCorners.lean:143:0: 'Graviterra.Dual.Corner.extract' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [1353/1353] Built TetraStereo.Gaussian.DualSharp (2.4s)
+info: TetraStereo/Gaussian/DualSharp.lean:155:0: 'Graviterra.Dual.Normal.half' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/DualSharp.lean:156:0: 'Graviterra.Dual.Pieces.defect' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/DualSharp.lean:157:0: 'Graviterra.Dual.Pieces.bad_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/DualSharp.lean:158:0: 'Graviterra.Dual.Pieces.moved' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/DualSharp.lean:159:0: 'Graviterra.Dual.Pieces.simultaneous' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (1353 jobs).
+bounded Lean build: [5/9] TetraStereo/Gaussian/DualAll.lean
+ℹ [1337/1357] Replayed TetraStereo.Gaussian.DualFixed
+info: TetraStereo/Gaussian/DualFixed.lean:101:0: 'Graviterra.Dual.inversion_twice' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/DualFixed.lean:102:0: 'Graviterra.Dual.fixed_trace' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/DualFixed.lean:103:0: 'Graviterra.Dual.trace_coordinates' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/DualFixed.lean:104:0: 'Graviterra.Dual.fixed_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [1349/1357] Replayed TetraStereo.Gaussian.ScalarAdjoint
+info: TetraStereo/Gaussian/ScalarAdjoint.lean:111:0: 'Graviterra.ScalarAdjoint.bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/ScalarAdjoint.lean:112:0: 'Graviterra.ScalarAdjoint.half' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/ScalarAdjoint.lean:113:0: 'Graviterra.ScalarAdjoint.self_adjoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/ScalarAdjoint.lean:114:0: 'Graviterra.ScalarAdjoint.patch_unitary' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/ScalarAdjoint.lean:115:0: 'Graviterra.ScalarAdjoint.patch_distance' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/ScalarAdjoint.lean:116:0: 'Graviterra.ScalarAdjoint.region' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [1350/1357] Replayed TetraStereo.Gaussian.DualCorners
+info: TetraStereo/Gaussian/DualCorners.lean:138:0: 'Graviterra.Dual.Corner.embed_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/DualCorners.lean:139:0: 'Graviterra.Dual.Corner.action' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/DualCorners.lean:140:0: 'Graviterra.Dual.Corner.substitutions' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/DualCorners.lean:141:0: 'Graviterra.Dual.Corner.prescribed' depends on axioms: [propext, Quot.sound]
+info: TetraStereo/Gaussian/DualCorners.lean:142:0: 'Graviterra.Dual.Corner.commute_hidden' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/DualCorners.lean:143:0: 'Graviterra.Dual.Corner.extract' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [1352/1357] Replayed TetraStereo.Gaussian.DualSharp
+info: TetraStereo/Gaussian/DualSharp.lean:155:0: 'Graviterra.Dual.Normal.half' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/DualSharp.lean:156:0: 'Graviterra.Dual.Pieces.defect' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/DualSharp.lean:157:0: 'Graviterra.Dual.Pieces.bad_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/DualSharp.lean:158:0: 'Graviterra.Dual.Pieces.moved' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/DualSharp.lean:159:0: 'Graviterra.Dual.Pieces.simultaneous' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [1373/1373] Built TetraStereo.Gaussian.DualAll (2.2s)
+info: TetraStereo/Gaussian/DualAll.lean:120:0: 'Graviterra.Dual.Diagram.upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/DualAll.lean:121:0: 'Graviterra.Dual.Diagram.observed' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/DualAll.lean:122:0: 'Graviterra.Dual.Diagram.greatest' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/DualAll.lean:123:0: 'Graviterra.Dual.uniform' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/DualAll.lean:124:0: 'Graviterra.Dual.uniform_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (1373 jobs).
+bounded Lean build: [6/9] TetraStereo/Gaussian/DualNecessity.lean
+ℹ [1611/1611] Built TetraStereo.Gaussian.DualNecessity (3.4s)
+info: TetraStereo/Gaussian/DualNecessity.lean:180:0: 'Graviterra.Dual.power_support' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/DualNecessity.lean:181:0: 'Graviterra.Dual.paste' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/DualNecessity.lean:182:0: 'Graviterra.Dual.stable' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/DualNecessity.lean:183:0: 'Graviterra.Dual.descend' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/DualNecessity.lean:184:0: 'Graviterra.Dual.necessity' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (1611 jobs).
+bounded Lean build: [7/9] TetraStereo/Gaussian/DualProduct.lean
+ℹ [1338/1354] Replayed TetraStereo.Gaussian.DualFixed
+info: TetraStereo/Gaussian/DualFixed.lean:101:0: 'Graviterra.Dual.inversion_twice' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/DualFixed.lean:102:0: 'Graviterra.Dual.fixed_trace' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/DualFixed.lean:103:0: 'Graviterra.Dual.trace_coordinates' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/DualFixed.lean:104:0: 'Graviterra.Dual.fixed_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [1350/1354] Replayed TetraStereo.Gaussian.ScalarAdjoint
+info: TetraStereo/Gaussian/ScalarAdjoint.lean:111:0: 'Graviterra.ScalarAdjoint.bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/ScalarAdjoint.lean:112:0: 'Graviterra.ScalarAdjoint.half' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/ScalarAdjoint.lean:113:0: 'Graviterra.ScalarAdjoint.self_adjoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/ScalarAdjoint.lean:114:0: 'Graviterra.ScalarAdjoint.patch_unitary' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/ScalarAdjoint.lean:115:0: 'Graviterra.ScalarAdjoint.patch_distance' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/ScalarAdjoint.lean:116:0: 'Graviterra.ScalarAdjoint.region' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [1351/1354] Replayed TetraStereo.Gaussian.DualCorners
+info: TetraStereo/Gaussian/DualCorners.lean:138:0: 'Graviterra.Dual.Corner.embed_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/DualCorners.lean:139:0: 'Graviterra.Dual.Corner.action' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/DualCorners.lean:140:0: 'Graviterra.Dual.Corner.substitutions' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/DualCorners.lean:141:0: 'Graviterra.Dual.Corner.prescribed' depends on axioms: [propext, Quot.sound]
+info: TetraStereo/Gaussian/DualCorners.lean:142:0: 'Graviterra.Dual.Corner.commute_hidden' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/DualCorners.lean:143:0: 'Graviterra.Dual.Corner.extract' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [1353/1354] Replayed TetraStereo.Gaussian.DualSharp
+info: TetraStereo/Gaussian/DualSharp.lean:155:0: 'Graviterra.Dual.Normal.half' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/DualSharp.lean:156:0: 'Graviterra.Dual.Pieces.defect' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/DualSharp.lean:157:0: 'Graviterra.Dual.Pieces.bad_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/DualSharp.lean:158:0: 'Graviterra.Dual.Pieces.moved' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/DualSharp.lean:159:0: 'Graviterra.Dual.Pieces.simultaneous' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [1354/1354] Built TetraStereo.Gaussian.DualProduct (1.8s)
+info: TetraStereo/Gaussian/DualProduct.lean:126:0: 'Graviterra.Dual.fixed_sum' depends on axioms: [propext, Quot.sound]
+info: TetraStereo/Gaussian/DualProduct.lean:127:0: 'Graviterra.Dual.fixed_minus_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/DualProduct.lean:128:0: 'Graviterra.Dual.square_moves' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/DualProduct.lean:129:0: 'Graviterra.Dual.Corner.joint_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/DualProduct.lean:130:0: 'Graviterra.Dual.Corner.product' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (1354 jobs).
+bounded Lean build: [8/9] TetraStereo/Gaussian/DualObstruction.lean
+ℹ [1610/1895] Replayed TetraStereo.Gaussian.DualNecessity
+info: TetraStereo/Gaussian/DualNecessity.lean:180:0: 'Graviterra.Dual.power_support' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/DualNecessity.lean:181:0: 'Graviterra.Dual.paste' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/DualNecessity.lean:182:0: 'Graviterra.Dual.stable' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/DualNecessity.lean:183:0: 'Graviterra.Dual.descend' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/DualNecessity.lean:184:0: 'Graviterra.Dual.necessity' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [1618/1895] Replayed TetraStereo.Gaussian.DualFixed
+info: TetraStereo/Gaussian/DualFixed.lean:101:0: 'Graviterra.Dual.inversion_twice' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/DualFixed.lean:102:0: 'Graviterra.Dual.fixed_trace' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/DualFixed.lean:103:0: 'Graviterra.Dual.trace_coordinates' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/DualFixed.lean:104:0: 'Graviterra.Dual.fixed_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [1627/1895] Replayed TetraStereo.Gaussian.ScalarAdjoint
+info: TetraStereo/Gaussian/ScalarAdjoint.lean:111:0: 'Graviterra.ScalarAdjoint.bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/ScalarAdjoint.lean:112:0: 'Graviterra.ScalarAdjoint.half' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/ScalarAdjoint.lean:113:0: 'Graviterra.ScalarAdjoint.self_adjoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/ScalarAdjoint.lean:114:0: 'Graviterra.ScalarAdjoint.patch_unitary' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/ScalarAdjoint.lean:115:0: 'Graviterra.ScalarAdjoint.patch_distance' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/ScalarAdjoint.lean:116:0: 'Graviterra.ScalarAdjoint.region' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [1628/1895] Replayed TetraStereo.Gaussian.DualCorners
+info: TetraStereo/Gaussian/DualCorners.lean:138:0: 'Graviterra.Dual.Corner.embed_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/DualCorners.lean:139:0: 'Graviterra.Dual.Corner.action' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/DualCorners.lean:140:0: 'Graviterra.Dual.Corner.substitutions' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/DualCorners.lean:141:0: 'Graviterra.Dual.Corner.prescribed' depends on axioms: [propext, Quot.sound]
+info: TetraStereo/Gaussian/DualCorners.lean:142:0: 'Graviterra.Dual.Corner.commute_hidden' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/DualCorners.lean:143:0: 'Graviterra.Dual.Corner.extract' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [1630/1895] Replayed TetraStereo.Gaussian.DualSharp
+info: TetraStereo/Gaussian/DualSharp.lean:155:0: 'Graviterra.Dual.Normal.half' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/DualSharp.lean:156:0: 'Graviterra.Dual.Pieces.defect' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/DualSharp.lean:157:0: 'Graviterra.Dual.Pieces.bad_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/DualSharp.lean:158:0: 'Graviterra.Dual.Pieces.moved' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/DualSharp.lean:159:0: 'Graviterra.Dual.Pieces.simultaneous' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [1631/1895] Replayed TetraStereo.Gaussian.DualProduct
+info: TetraStereo/Gaussian/DualProduct.lean:126:0: 'Graviterra.Dual.fixed_sum' depends on axioms: [propext, Quot.sound]
+info: TetraStereo/Gaussian/DualProduct.lean:127:0: 'Graviterra.Dual.fixed_minus_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/DualProduct.lean:128:0: 'Graviterra.Dual.square_moves' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/DualProduct.lean:129:0: 'Graviterra.Dual.Corner.joint_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/DualProduct.lean:130:0: 'Graviterra.Dual.Corner.product' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [1966/1966] Built TetraStereo.Gaussian.DualObstruction (2.6s)
+info: TetraStereo/Gaussian/DualObstruction.lean:94:0: 'Graviterra.Dual.LocalSquares.large' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/DualObstruction.lean:95:0: 'Graviterra.Dual.roots_of_contraction' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/DualObstruction.lean:96:0: 'Graviterra.Dual.field_obstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/DualObstruction.lean:97:0: 'Graviterra.Dual.forced_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (1966 jobs).
+bounded Lean build: [9/9] TetraStereo/Gaussian/DualSubfield.lean
+ℹ [1610/1631] Replayed TetraStereo.Gaussian.DualNecessity
+info: TetraStereo/Gaussian/DualNecessity.lean:180:0: 'Graviterra.Dual.power_support' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/DualNecessity.lean:181:0: 'Graviterra.Dual.paste' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/DualNecessity.lean:182:0: 'Graviterra.Dual.stable' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/DualNecessity.lean:183:0: 'Graviterra.Dual.descend' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/DualNecessity.lean:184:0: 'Graviterra.Dual.necessity' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [1808/1808] Built TetraStereo.Gaussian.DualSubfield (2.3s)
+info: TetraStereo/Gaussian/DualSubfield.lean:113:0: 'Graviterra.Dual.Restriction.swap_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/DualSubfield.lean:114:0: 'Graviterra.Dual.Restriction.projection' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/DualSubfield.lean:115:0: 'Graviterra.Dual.Restriction.independent' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/DualSubfield.lean:116:0: 'Graviterra.Dual.Restriction.product' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (1808 jobs).
+bounded Lean build: completed [9/9] modules
+replaying TetraStereo.Gaussian.ScalarAdjoint
+replaying TetraStereo.Gaussian.DualFixed
+replaying TetraStereo.Gaussian.DualCorners
+replaying TetraStereo.Gaussian.DualSharp
+replaying TetraStereo.Gaussian.DualAll
+replaying TetraStereo.Gaussian.DualProduct
+replaying TetraStereo.Gaussian.DualNecessity
+replaying TetraStereo.Gaussian.DualObstruction
+replaying TetraStereo.Gaussian.DualSubfield
+MemoryPeak=515194880 SwapPeak=0

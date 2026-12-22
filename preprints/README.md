@@ -5,7 +5,7 @@
 | Subject | Start with |
 |---|---|
 | [Lattices and zero sums](#lattices-and-zero-sums) | [Averkov’s volume bound](averkov/2026-12-20/) · [Prime cutoff](zakharov/threshold-2026-12-16/) · [Vertex bounds](zakharov/endpoint-2026-12-16/) · [Empty simplices](empty-simplices/2026-12-15/) |
-| [Reconstruction](#reconstruction) | [Reversible moves](reversible-reconstruction/2026-12-18/) · [Prime rings](ring-order/2026-12-21/) · [Binary rings](ring-order/2026-12-16/) · [Prime periods](ring-witnesses/2026-12-16/) |
+| [Reconstruction](#reconstruction) | [Independent composition](reconstruction/2026-12-22/) · [Reversible moves](reversible-reconstruction/2026-12-18/) · [Prime rings](ring-order/2026-12-21/) · [Binary rings](ring-order/2026-12-16/) · [Prime periods](ring-witnesses/2026-12-16/) |
 | [Probability](#probability) | [Split Langevin dynamics](split-langevin/2026-12-22/) · [Gaussian filtrations](gaussian-flags/) · [Exact independence](gaussian-flags/rational-approximation/) |
 | [Spin and resonance](#spin-and-resonance) | [Two rounds versus three](quantum-rounds/2026-12-19/) · [Pauli measurements](clar-readout/2026-12-18/) · [Spin symmetry](spin-return/2026-12-18-v2/) · [Benzene](resonance/2026-12-17/) |
 | [Ring geometry and motion](#ring-geometry-and-motion) | [Symmetry and hydroquinone](ring-branching/2026-12-19/) · [Spatial lifts](four-marks/2026-12-16/) · [Four-cycle](ring-readings/2026-12-16/) · [Motion and measurement](#motion-and-measurement) |
@@ -95,6 +95,10 @@ This standalone draft develops [family 001](../families/001/). Its 51-module Lea
 For every odd prime <i>p</i>, all groups of at most <i>p</i> − 1 labels can pass, even with arbitrary prime-power counting precision, while every global selection fails. Testing unions of up to <i>p</i> labels guarantees that every selection works. [Result and scope](hollow-selection/2026-12-15/) · [Replay](hollow-selection/2026-12-15/REPLAY.md) · [Download](hollow-selection/2026-12-15/reproduction.zip)
 
 ## Reconstruction
+
+### Reconstruction under independent composition · 22 December 2026
+
+[**Six research papers**](reconstruction/2026-12-22/) Three Gaussian papers study scalar exchange, fractional prediction and one extra subspace. Three finite papers study convex closures, weighted delays and tensor recovery. The [integer delay supplement](reconstruction/2026-12-22/DELAY.md) explains why a simultaneous integer split fails and how a distribution on orders handles forests.
 
 ### Universal reconstruction of finite systems of reversible moves · 16 December 2026
 

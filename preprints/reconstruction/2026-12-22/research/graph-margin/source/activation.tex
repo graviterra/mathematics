@@ -1,0 +1,124 @@
+\section{Strict wins with arbitrary positive gains}\label{sec:active}
+The second reduction in Lemma~\ref{lem:compress} uses an exact unit benefit when testing two minimizing columns. If benefits vary, selecting the column with the least loss on a particular neighbor may also select a smaller benefit. We therefore work directly with individual occurrences in a winning word.
+
+Expand \(w\) into a set of \(\len\) distinguishable positions. Let \(W_i\) be the positions positive on row \(i\) and \(N_i=|W_i|\). These sets are disjoint. For a set of positions \(S\), write \(g_i(S)\) for its total score on row \(i\). In this section \(gw>0\).
+
+\subsection{A simultaneous count on all edges}
+\begin{lemma}[Activation]\label{lem:active}
+There exist nonnegative integers \(d_{ij}\), zero on the diagonal and off the edges, with
+\begin{equation}\label{eq:row}
+ X_i=1+\sum_j d_{ij}\le N_i .
+\end{equation}
+Each edge can be directed \(i\to j\) so that, with \(q=q_{ij}\),
+\begin{equation}\label{eq:edge}
+ X_i\le d_{ij}+d_{ji},\qquad qX_i\le(q+1)d_{ij}+d_{ji}.
+\end{equation}
+Every choice of directions satisfying these inequalities is acyclic.
+\end{lemma}
+
+\begin{proof}
+For each ordered pair keep a set \(E_{ij}\subseteq W_j\) of positions used to pay for gains on \(i\). Sets with the same first index are disjoint. There is no disjointness requirement across different first indices. Start with all sets empty and counts zero. Put \(D_i=\sum_jd_{ij}\). Maintain the following condition on each row. For any eligible set \(S\), we require
+\begin{equation}\label{eq:pay}
+ g_i(S)+\sum_j g_i(E_{ij})\le0
+ \qquad(S\subseteq W_i,\ |S|\le D_i).
+\end{equation}
+We keep \(E_{ii}=\varnothing\). Taking \(S=W_i\) would contradict strict victory since all omitted scores are nonpositive. Thus \(D_i<N_i\).
+
+Consider an edge \(ij\) for which both \(|E_{ji}|\le D_i\) and \(|E_{ij}|\le D_j\). Set \(A=W_i\setminus E_{ji}\), \(C=W_j\setminus E_{ij}\). Each row wins on \(A\cup C\). For row \(i\), remove \(E_{ji}\) and the sets \(E_{ik}\) from the word. Their combined score is nonpositive by \eqref{eq:pay}. Removing all remaining positions outside \(A\cup C\) discards only nonpositive entries. The argument for \(j\) is symmetric.
+
+Choose \(U\subseteq A\) and \(V\subseteq C\), starting with one position each. Take the largest gains on the respective owner rows, fixing a tie order. Run \(q\) tests. At each test the current \(U\cup V\) has size at most \(q+1\), so at least one of \(i,j\) has nonpositive score on it. Charge one such row. Unless this was the last test, append the next position from the charged row's list. If \(i\) is charged then \(U\ne A\), since \(g_i(A\cup C)>0\) and \(g_i(C\setminus V)\le0\). Thus the extension is possible, and likewise for \(j\).
+
+Let \(a,b\) count charges on \(i,j\) in these tests. At the last charge on \(i\), the then current \(U\) consists of the \(a\) largest gains in \(A\). Consequently final \(V\) pays for \emph{any} at most \(a\) positions of \(A\), since adding positions of \(C\) only decreases row \(i\)'s score. The claim is automatic if \(a=0\). Final \(U\) similarly pays for any at most \(b\) positions of \(C\).
+
+Increase \(d_{ij}\) by \(a\) and \(d_{ji}\) by \(b\), adjoining \(V\) to \(E_{ij}\) and \(U\) to \(E_{ji}\). To check \eqref{eq:pay} for row \(i\), take any \(S\subseteq W_i\) with \(|S|\le D_i+a\) using the old \(D_i\). Since \(|E_{ji}|\le D_i\) before the step, at least \(\max(0,|S|-D_i)\) elements of \(S\) belong to \(A\). Select exactly that many. The new \(V\) pays for them and the old sets pay for the rest. This also verifies the update on row \(j\).
+
+Every step adds \(q=a+b>0\) to the sum of counts, bounded by \(\sum_i(N_i-1)\). Moreover,
+\[
+ |U|\le q=a+b,\qquad q|U|\le q(a+1)=(q+1)a+b,
+\]
+with the symmetric bounds on \(V\). Summing on each edge gives these two inequalities for \(|E_{ji}|\) with \(a,b\) replaced by \(d_{ij},d_{ji}\). At termination each edge has an endpoint \(i\) with \(|E_{ji}|\ge D_i+1=X_i\). Direct it \(i\to j\), proving \eqref{eq:edge}.
+
+Finally assign rank \(R_i=\sum_{k\to i}d_{ik}\). Along every chosen arrow,
+\[
+ R_j\ge d_{ji}\ge X_i-d_{ij}=1+\sum_{k\ne j}d_{ik}>R_i .
+\]
+Strict increase excludes directed cycles.
+\end{proof}
+
+\subsection{Cuts and weighted odd cycles}
+Put \(B=m+\sum_{e\in E(G)}q_e\), counting each edge once. The second inequality of \eqref{eq:edge} gives on every arrow
+\begin{equation}\label{eq:extra}
+ d_{ij}+d_{ji}\ge q_{ij}\biggl(1+\sum_{k\ne j}d_{ik}\biggr).
+\end{equation}
+Summing and interchanging the sums gives
+\begin{equation}\label{eq:reserve}
+ \len\ge\sum_i X_i\ge B+\sum_{\{i,j\}\in E(G)} Z_{ij},\quad
+ Z_{ij}=d_{ij}U_{ij}+d_{ji}U_{ji},\quad
+ U_{ij}=\sum_{\substack{i\to k\\k\ne j}} q_{ik}.
+\end{equation}
+Each \(Z_{ij}\) is the extra cost that can be attributed to one unordered edge.
+
+\begin{theorem}[Weighted cut bound]\label{thm:cut}
+Choose any subgraph \(H\) of the positive support. Give its edges nonnegative integer prices \(p_{ij}=p_{ji}\) such that
+\(p_{ij}\le q_{ij}q_{ik}\)
+for every other edge \(ik\) of \(H\) at \(i\), with the same requirement at \(j\). Then
+\begin{equation}\label{eq:cut}
+ M(G)\ge B+\min_{\chi:I\to\{0,1\}}
+ \sum_{\substack{\{i,j\}\in E(H)\\\chi(i)=\chi(j)}}p_{ij}.
+\end{equation}
+The correction terms for several such subgraphs may be added if no edge has positive price twice.
+\end{theorem}
+\begin{proof}
+In decreasing rank, set \(\chi(i)=1\) if \(i\) has an outgoing neighbor of color zero in \(H\), and set it to zero otherwise. A monochromatic arrow \(i\to j\) in \(H\) must have both ends colored one. Each endpoint therefore has another outgoing edge in \(H\). Thus \(q_{ij}U_{ij}\) and \(q_{ij}U_{ji}\) are both at least \(p_{ij}\). Since \(d_{ij}+d_{ji}\ge q_{ij}\), we have \(Z_{ij}\ge p_{ij}\). Sum using \eqref{eq:reserve}, then take the minimum. The same numbers \(Z_{ij}\) work for all subgraphs, even though the colorings may differ. This proves additivity under the stated disjointness condition.
+\end{proof}
+
+\begin{corollary}\label{cor:cycle}
+If the support is bipartite then \(M=P=B\). If it is an odd cycle with arbitrary positive integer weights, then
+\[
+ M=P=B+\min_i q_{i-1,i}q_{i,i+1},
+\]
+where the indices follow the cycle.
+\end{corollary}
+\begin{proof}
+In the bipartite case put one class before the other. No increasing path uses two edges, so the bound \(B\) is attained. In an odd cycle, price every edge at the displayed minimum. Every coloring has a monochromatic edge. For the matching upper bound remove a minimizing vertex and two-color the remaining path. Its endpoints have different colors. Insert the removed vertex between the two color classes in the order. It is the only vertex with both incoming and outgoing edges, and the one path of two edges has exactly the minimum product. Apply \eqref{eq:upper}.
+\end{proof}
+
+\subsection{Dense graphs}
+Cuts account for selected paths of length two. To recover contributions of longer paths, use a second weighted graph on the same vertices. Choose a total order in which \(j\) precedes \(i\) for each arrow \(i\to j\) from Lemma~\ref{lem:active}. The reversal is intentional.
+
+\begin{lemma}[Comparison]\label{lem:comparison}
+Let \(0\le t_{ij}\le q_{ij}\) be symmetric integer weights and define
+\[
+ p_i=1+\sum_{i\to j} t_{ij}p_j .
+\]
+Suppose \(p_i\ge(t_{ij}+1)p_j\) on every arrow with \(t_{ij}>0\). Then
+\[
+ \len\ge\sum_i p_i+\sum_{e\in E(G)}(q_e-t_e).
+\]
+\end{lemma}
+\begin{proof}
+On \(i\to j\) write \(a=d_{ij}\), \(b=d_{ji}\), \(q=q_{ij}\), \(t=t_{ij}\). From \eqref{eq:extra} and \(X_i-a\ge1\),
+\[
+ a+b\ge q(X_i-a)\ge t(X_i-a)+(q-t).
+\]
+For \(t>0\) multiply by \(p_j\), use \(p_j\ge1\), and add \((p_i-p_j)a\ge t p_j a\). This gives
+\(p_i a+p_j b\ge t p_j X_i+(q-t)\), which also holds when \(t=0\) since \(a+b\ge q\). Summing yields
+\[
+ \sum_i p_i(X_i-1)\ge\sum_i (p_i-1)X_i+\sum_e(q_e-t_e).
+\]
+Cancel the common terms and use \(\len\ge\sum_iX_i\).
+\end{proof}
+
+\begin{theorem}[Complete support]\label{thm:clique}
+If every distinct pair has weight at least a common integer \(q\ge1\), then
+\[
+ M(G)\ge \sum_{k=0}^{m-1}(q+1)^k+\sum_e(q_e-q).
+\]
+If all weights equal \(q\) except for one pair of weight \(q+z\), \(z\ge0\), then
+\[
+ M(G)=P(G)=\sum_{k=0}^{m-1}(q+1)^k+z .
+\]
+\end{theorem}
+\begin{proof}
+Use \(t_e=q\) throughout. In the reversed order the successive \(p_i\) are \(1,q+1,\ldots,(q+1)^{m-1}\) by the recurrence, so the growth condition holds on every arrow. This proves the first assertion. Put the exceptional endpoints first and last. Any increasing path containing their edge consists of that edge alone. Its weight increases by \(z\), and the weight of every other path is unchanged. The construction in Section~\ref{sec:intro} attains the bound.
+\end{proof}

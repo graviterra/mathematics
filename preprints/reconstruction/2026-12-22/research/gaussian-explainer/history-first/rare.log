@@ -1,0 +1,4 @@
+m=1  controls=1  centres=2  positive rank=2  flip rate=1/2  syndrome covariance=0  coordinate covariance=0
+m=2  controls=3  centres=8  positive rank=4  flip rate=1/4  syndrome covariance=0  coordinate covariance=1/4
+m=3  controls=7  centres=128  positive rank=8  flip rate=1/8  syndrome covariance=0  coordinate covariance=1/2
+m=4  controls=15  centres=32768  positive rank=16  flip rate=1/16  syndrome covariance=0  coordinate covariance=11/16

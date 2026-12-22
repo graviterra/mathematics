@@ -1,0 +1,12 @@
+MemoryMax=4294967296 MemorySwapMax=0
+bounded Lean build: exact topological plan contains 4 modules
+bounded Lean build: dependency selection contains 1 modules
+bounded Lean build: [1/4] TetraStereo/Combinatorics/HistoryStar.lean
+ℹ [302/302] Built TetraStereo.Combinatorics.HistoryStar (793ms)
+info: TetraStereo/Combinatorics/HistoryStar.lean:111:0: 'Graviterra.HistoryStar.Chart.intrinsic' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/HistoryStar.lean:112:0: 'Graviterra.HistoryStar.Chart.same_space' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Combinatorics/HistoryStar.lean:113:0: 'Graviterra.HistoryStar.history_descent' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (302 jobs).
+bounded Lean build: completed [1/4] modules
+replaying TetraStereo.Combinatorics.HistoryStar
+MemoryPeak=338120704 SwapPeak=0

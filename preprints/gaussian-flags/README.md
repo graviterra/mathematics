@@ -1,5 +1,7 @@
 # What can two readings tell us about a third?
 
+[**Scalar exchange, prediction and one additional observation**](../reconstruction/2026-12-22/) The three Gaussian papers in the 22 December collection follow the seven-reading construction. [Proof guide](../reconstruction/2026-12-22/research/gaussian-intrinsic/INDEX.md) · [Scope and remaining questions](../reconstruction/2026-12-22/research/gaussian-intrinsic/CHECKPOINT.md)
+
 **Graviterra · Research with ChatGPT Astra · 16–20 December 2026**
 
 [**One geometry for overlapping observations**](product-paths/) You observe a coin and a dial. I observe the same dial and a switch. Our readings must agree about which dial we share. Lean constructs a single geometry for equal-cell paths across all finite supports from one signed table and coding clock. [Disjoint paths add](product-paths/lean/TetraStereo/Combinatorics/ScopeGlobal.lean#L17) and [independence is exact](product-paths/lean/TetraStereo/Combinatorics/ScopeIndependent.lean#L40). [Scope and remaining assumptions](product-paths/#what-remains)

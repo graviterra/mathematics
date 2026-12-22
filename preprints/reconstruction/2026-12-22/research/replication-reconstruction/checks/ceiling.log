@@ -1,0 +1,11 @@
+324 projected candidates, 36 survivors, 22 supports
+29 ordinary faces, 6 exceptional faces, 1 top fibre verified
+Parity, unimodularity and all affine cost gaps verified
+Five sign identities, eight cost identities and exit offsets verified
+d=4 N=29 rivals=14 first=(11, 7, 3, 9) max_score=300
+Exhaustive check of 40919 old and 5456 next count vectors
+d=5 N=56 rivals=30 first=(11, 7, 3, 9, 27) max_score=490
+d=6 N=65 rivals=62 first=(11, 7, 3, 9, 27, 9) max_score=2254
+d=7 N=74 rivals=126 first=(11, 7, 3, 9, 27, 9, 9) max_score=4312
+d=8 N=83 rivals=254 first=(11, 7, 3, 9, 27, 9, 9, 9) max_score=6370
+d=9 N=92 rivals=510 first=(11, 7, 3, 9, 27, 9, 9, 9, 9) max_score=8428

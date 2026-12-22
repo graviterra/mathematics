@@ -1,0 +1,86 @@
+Isolated replay <checkout>/tmp/replication-proof.DBzzZL85
+777aaf27ff23c2232feb80c0d9b9854b7b1c08c830913f68aad44a75c738844c  TetraStereo/Replication/Contact.lean
+8e278e4708c7d58da7cf51eeb49e6fd02a32b1be9d461e512d332383f7834eb7  TetraStereo/Replication/Missing.lean
+65a8c27894ef0ffe79d1d390541c789ac57a34db7313ba8a109a70b2f557cab4  TetraStereo/Replication/Parity.lean
+2458dda4c5b29845ab143df0b7d5954b289394321194c19a71d5879e0559507f  TetraStereo/Replication/WinRank.lean
+791cd49a894786848828db1489d94c128ccc310baa88bb1bcf449ae9262c5a8e  TetraStereo/Replication/Wins.lean
+bounded Lean build: exact topological plan contains 5 modules
+bounded Lean build: dependency selection contains 5 modules
+  TetraStereo.Replication.Contact
+  TetraStereo.Replication.Parity
+  TetraStereo.Replication.Wins
+  TetraStereo.Replication.Missing
+  TetraStereo.Replication.WinRank
+MemoryMax=3221225472 MemorySwapMax=0
+bounded Lean build: exact topological plan contains 5 modules
+bounded Lean build: dependency selection contains 5 modules
+bounded Lean build: [1/5] TetraStereo/Replication/Contact.lean
+ℹ [943/943] Built TetraStereo.Replication.Contact (1.0s)
+info: TetraStereo/Replication/Contact.lean:82:0: 'Replication.FiniteBudget.contacts' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (943 jobs).
+bounded Lean build: [2/5] TetraStereo/Replication/Parity.lean
+ℹ [942/974] Replayed TetraStereo.Replication.Contact
+info: TetraStereo/Replication/Contact.lean:82:0: 'Replication.FiniteBudget.contacts' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [987/987] Built TetraStereo.Replication.Parity (1.6s)
+info: TetraStereo/Replication/Parity.lean:214:0: 'Replication.FiniteBudget.budget_helly' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/Parity.lean:215:0: 'Replication.FiniteBudget.premise_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/Parity.lean:216:0: 'Replication.FiniteBudget.parity_injection' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/Parity.lean:217:0: 'Replication.FiniteBudget.finite_helly' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (987 jobs).
+bounded Lean build: [3/5] TetraStereo/Replication/Wins.lean
+ℹ [942/974] Replayed TetraStereo.Replication.Contact
+info: TetraStereo/Replication/Contact.lean:82:0: 'Replication.FiniteBudget.contacts' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [987/988] Replayed TetraStereo.Replication.Parity
+info: TetraStereo/Replication/Parity.lean:214:0: 'Replication.FiniteBudget.budget_helly' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/Parity.lean:215:0: 'Replication.FiniteBudget.premise_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/Parity.lean:216:0: 'Replication.FiniteBudget.parity_injection' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/Parity.lean:217:0: 'Replication.FiniteBudget.finite_helly' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [988/988] Built TetraStereo.Replication.Wins (1.1s)
+info: TetraStereo/Replication/Wins.lean:116:0: 'Replication.FiniteBudget.first_parity' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (988 jobs).
+bounded Lean build: [4/5] TetraStereo/Replication/Missing.lean
+ℹ [942/964] Replayed TetraStereo.Replication.Contact
+info: TetraStereo/Replication/Contact.lean:82:0: 'Replication.FiniteBudget.contacts' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [987/989] Replayed TetraStereo.Replication.Parity
+info: TetraStereo/Replication/Parity.lean:214:0: 'Replication.FiniteBudget.budget_helly' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/Parity.lean:215:0: 'Replication.FiniteBudget.premise_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/Parity.lean:216:0: 'Replication.FiniteBudget.parity_injection' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/Parity.lean:217:0: 'Replication.FiniteBudget.finite_helly' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [988/989] Replayed TetraStereo.Replication.Wins
+info: TetraStereo/Replication/Wins.lean:116:0: 'Replication.FiniteBudget.first_parity' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [989/989] Built TetraStereo.Replication.Missing (1.3s)
+info: TetraStereo/Replication/Missing.lean:96:0: 'Replication.FiniteBudget.missing_parity' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/Missing.lean:97:0: 'Replication.FiniteBudget.strict_parity' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (989 jobs).
+bounded Lean build: [5/5] TetraStereo/Replication/WinRank.lean
+ℹ [942/959] Replayed TetraStereo.Replication.Contact
+info: TetraStereo/Replication/Contact.lean:82:0: 'Replication.FiniteBudget.contacts' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [986/1404] Replayed TetraStereo.Replication.Parity
+info: TetraStereo/Replication/Parity.lean:214:0: 'Replication.FiniteBudget.budget_helly' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/Parity.lean:215:0: 'Replication.FiniteBudget.premise_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/Parity.lean:216:0: 'Replication.FiniteBudget.parity_injection' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/Parity.lean:217:0: 'Replication.FiniteBudget.finite_helly' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [987/1404] Replayed TetraStereo.Replication.Wins
+info: TetraStereo/Replication/Wins.lean:116:0: 'Replication.FiniteBudget.first_parity' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [1517/1517] Built TetraStereo.Replication.WinRank (1.9s)
+info: TetraStereo/Replication/WinRank.lean:106:0: 'Replication.FiniteBudget.rank_le_parities' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/WinRank.lean:107:0: 'Replication.FiniteBudget.first_rank' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (1517 jobs).
+bounded Lean build: completed [5/5] modules
+replaying TetraStereo.Replication.Contact
+replaying TetraStereo.Replication.Parity
+replaying TetraStereo.Replication.Wins
+replaying TetraStereo.Replication.WinRank
+replaying TetraStereo.Replication.Missing
+MemoryPeak=458035200 SwapPeak=0
+replaying TetraStereo.Replication.Contact
+replaying TetraStereo.Replication.Parity
+replaying TetraStereo.Replication.Wins
+replaying TetraStereo.Replication.WinRank
+replaying TetraStereo.Replication.Missing
+TetraStereo/Replication/Contact.lean: OK
+TetraStereo/Replication/Missing.lean: OK
+TetraStereo/Replication/Parity.lean: OK
+TetraStereo/Replication/WinRank.lean: OK
+TetraStereo/Replication/Wins.lean: OK
+Verified 5 modules from the same source snapshot

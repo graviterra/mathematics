@@ -1,0 +1,793 @@
+\documentclass[12pt,letterpaper]{article}
+\usepackage[left=65bp,right=65bp,top=67bp,bottom=64bp,headheight=15pt]{geometry}
+\usepackage{amsmath,amssymb,amsthm,xcolor,booktabs}
+\definecolor{ink}{HTML}{142C40}
+\definecolor{teal}{HTML}{006B65}
+\definecolor{rust}{HTML}{AC4527}
+\definecolor{quiet}{HTML}{456075}
+\usepackage[colorlinks=true,urlcolor=teal,linkcolor=teal,citecolor=teal]{hyperref}
+\hypersetup{pdftitle={Prediction and fractional degree in Gaussian rank geometry},
+ pdfauthor={Michael J Reale, Ph.D. and ChatGPT Astra},pdfsubject={Graviterra | Gaussian reconstruction}}
+\makeatletter
+\def\ps@journal{%
+  \def\@oddhead{\sffamily\small\color{teal}GRAVITERRA\hfill\rmfamily\color{quiet}Prediction and fractional degree}%
+  \def\@oddfoot{\small\color{quiet}M.~J.~Reale and ChatGPT Astra\hfill\color{teal}\thepage}%
+  \let\@evenhead\@oddhead\let\@evenfoot\@oddfoot}
+\makeatother
+\pagestyle{journal}
+\setlength{\parindent}{0pt}\setlength{\parskip}{5pt plus 1pt minus 1pt}
+\setlength{\emergencystretch}{2em}\raggedbottom
+\newcommand{\D}{\mathcal D}
+\newcommand{\A}{\mathcal A}
+\newcommand{\Q}{\mathbb Q}
+\newcommand{\R}{\mathbb R}
+\newcommand{\pp}[1]{\left(#1\right)_{+}}
+\newcommand{\G}{G_X}
+\newcommand{\rate}{\rho_X}
+\newcommand{\graph}{\operatorname{gr}}
+\newcommand{\Dref}[1]{\texttt{#1}}
+\newcommand{\topic}[1]{\section{\texorpdfstring{\color{ink}#1}{#1}}}
+\newcommand{\tagline}[1]{\par\smallskip{\sffamily\bfseries\color{teal}#1}\enspace}
+\newtheorem{thm}{Theorem}
+\newtheorem{lemma}[thm]{Lemma}
+\newtheorem{prop}[thm]{Proposition}
+\newtheorem{cor}[thm]{Corollary}
+\renewcommand{\baselinestretch}{1.06}
+\begin{document}
+\thispagestyle{empty}
+{\sffamily\small\bfseries\color{teal}GRAVITERRA\hfill 22 DECEMBER 2026}\par
+\smallskip\hrule\bigskip
+{\sffamily\bfseries\fontsize{20.74}{25}\selectfont\color{ink}
+Prediction and fractional degree\\in Gaussian rank geometry\par}
+\medskip
+{\large Michael J Reale, Ph.D. \quad and \quad ChatGPT Astra (AI)}\\
+{\sffamily\color{quiet}Graviterra}\par
+\bigskip
+\tagline{Abstract}
+Consider an operator on a rational vector space equipped with a family
+of observed subspaces and a normalized rank. How much of the operator
+can these relations predict on their quotients? We optimize over relations
+accepting consecutive iterates, charging a variable fraction of the last
+rank increment. The optimal gain is the integrated distribution function
+of a unique measure on $[1,\infty)$ of mass at most one.
+The lower endpoint of its support gives the sharp prediction rate. The curve at length
+two determines the distance of the operator graph from the observations.
+In a Gaussian function quotient, vanishing of the measure characterizes
+the orbit of a specified shear. In a shared family of twelve copies we
+exhibit conjugate operators with identical integer samples but prediction
+rates $5/12$ and $1/2$. They simultaneously realize the sharp lower
+and upper curves consistent with those samples.
+
+\topic{A distinction between three observations}
+Suppose the same observations are made on every copy of a system.
+On some copies let the evolution be the identity, on others doubling,
+and on the remainder a shear $U$. In the model below the counts can
+change under a rational change of coordinates preserving all the original
+relations. We compare two assignments.
+\begin{center}
+\begin{tabular}{lrrrrr}
+\toprule
+ & Identity & Doubling & Shear & Prediction rate & Gain at $12/5$\\
+\midrule
+$X_1$ &5&5&2&$5/12$&$0$\\
+$X_2$ &6&4&2&$1/2$&$1/5$\\
+\bottomrule
+\end{tabular}
+\end{center}
+Here $s_+=\max(s,0)$. All their integer gains agree. In fact both give
+$\pp{5m/6-2}$ at each positive integer $m$. A fractional length changes
+the price of the final coordinate in a finite test. Every tuple still
+has an integer number of entries.
+
+The distinction is between changing coordinates on vectors, optimizing
+over observed relations, and retaining the ranks of individual tests
+after the operator has been added. We prove that these procedures
+recover, respectively, the support of the three actions, the unordered
+pair of visible shares, and the ordered pair. Each statement uses the
+same family of shared observations.
+\newpage
+\topic{Rank, prediction and the degree law}
+\label{sec:rank}
+Let $W$ be a rational vector space. For each finite $I$, let
+$\A_I$ consist of distinguished linear subspaces of $W^I$, called
+arithmetic relations. Include the zero and full spaces and close under
+finite intersections, sums, and rational matrix images and inverse
+images across arities. Assume strictly increasing modular ranks $r$ with
+$r(0)=0$ and $r(W^I)=|I|$. Require rank-nullity for maps with
+distinguished graphs on distinguished domains, with images and kernels
+distinguished. These rules give additivity on products. Require
+completeness for the metric
+\[
+ d(P,Q)=r(P)+r(Q)-2r(P\cap Q).
+\]
+In particular increasing and decreasing sequences have limits, since
+their distances are differences of ranks. Inclusion passes to limits
+by continuity of intersection. Indeed intersection with any fixed
+subspace contracts $d$ by modularity. Projection does also, by rank-nullity. Require that
+the limit of a decreasing sequence is its set-theoretic intersection.
+
+A diagram $\D\subseteq\A$ of observations has the same closure properties
+and is closed for $d$. Call its members observed. A mark $X$ is a
+linear endomorphism with $\graph X\in\A_2$ such that $XP\subseteq P$
+for every $P\in\D$, acting coordinatewise. The condition
+$\graph X\in\D_2$ is stronger.
+
+\tagline{Prediction on a quotient}
+For $V=W^J$ in any finite width, take observed $Z\subseteq V$ and
+$R\subseteq V^2$ with $Z^2\subseteq R$ and
+$\{y:(0,y)\in R\}=Z$. Thus $R$ induces a single-valued map on a
+subspace of $V/Z$. Write $D_R$ for its domain upstairs and set
+\[
+ E_X(R)=\{x:(x,Xx)\in R\},\qquad
+ b=r(D_R)-r(Z),\qquad e_X=r(E_X(R))-r(Z).
+\]
+Here $0\le e_X\le b$. The \emph{prediction rate} $\rate$ is the least
+$c\ge0$ for which $e_X\le cb$ for all these tests. The inequality holds
+at the infimum and $0\le\rate\le1$. A mark $U$ with $\rho_U=0$ is
+called avoiding. We assume such a reference exists when relating
+the curve to prediction. Section~\ref{sec:model} specifies it for the
+Gaussian case.
+
+\tagline{Projected experiments}
+Fix $P\in\D_I$ and coordinate selections
+$B,A:W^I\to W^J$ and $L:W^I\to W^K$. Coordinates may repeat. Allowing
+rational matrices instead gives the same tests by introducing auxiliary
+coordinates. For an assignment $T$ define
+\[
+ F(T)=\{Lv:v\in P,\ Av=TBv\},\qquad S_T=r(F(T)).
+\]
+The score is used for marks, while $F(T)$ itself makes sense for any
+linear map preserving the diagram. Recording all coordinates gives
+the kernel rank. Projecting to fewer coordinates can change the sign
+of a score difference.
+\newpage
+
+\topic{The optimal gain from consecutive values}
+For $q=m+t$, $m\ge1$ integral and $0\le t\le1$, consider
+$P\in\D$ on $m+1$ entries in $V=W^J$. Write $BP$ for its projection
+to the first $m$ entries. Put
+\begin{align*}
+ y_X(P)&=r\{v\in V:(v,Xv,\ldots,X^m v)\in P\},\\
+ C_t(P)&=(1-t)r(BP)+t r(P),\\
+ H_X(P,q)&=q\,y_X(P)-C_t(P).
+\end{align*}
+For width one set $\G(q)=\sup_P H_X(P,q)$, and put $\G(q)=0$ for
+$q\le1$. At $t=0$, forgetting the final entry and then allowing it to
+be arbitrary cannot decrease gain. This gives the same optimum as
+$t=1$ at the preceding length when $m\ge2$. At $q=1$ the gain is
+nonpositive and $P=0$ attains zero.
+
+\begin{thm}[Fractional degree law]\label{thm:law}
+The maximum at width $J$ is $|J|\G(q)$. The curve is convex,
+nondecreasing and $1$-Lipschitz. There is a unique positive Borel
+measure $\mu_X$ on $[1,\infty)$ of mass at most one with
+\begin{equation}\label{eq:law}
+ \G(q)=\int_{[1,\infty)} (q-d)_+\,d\mu_X(d).
+\end{equation}
+For an avoiding reference $U$ we have
+\begin{align}
+ \G(q)=0 &\ \Longleftrightarrow\ q\rate\le1, \label{eq:rate}\\
+ q|S_X-S_U| &\le r(BP)+|J|\G(q) \quad (q\ge1).
+ \label{eq:estimate}
+\end{align}
+In \eqref{eq:estimate} the letters refer to an arbitrary projected
+experiment of Section~\ref{sec:rank}. Moreover
+\[
+ \min_{P\in\D_2}d(P,\graph X)=1-\G(2),
+ \qquad \graph X\in\D_2\ \Longleftrightarrow\ \mu_X=\delta_1.
+\]
+\end{thm}
+
+\tagline{Existence and width}
+For $m$ fixed the length test uses $B$ for the prefix and $A$
+for the suffix of length $m$. Its gain equals
+\[
+ q\,r(P\cap T_X)+(1-t)r(P\cap\ker B)-r(P),
+\]
+where $T_X$ is the space of trajectories. The first-coordinate projection
+identifies $P\cap T_X$ with the successful inputs. Each intersection
+term is supermodular in $P$ by modularity and inclusion of the sum of
+two intersections in the intersection of the sum. Consequently the
+nonnegative deficiency from the supremum is submodular and continuous.
+\newpage
+
+Choose relations whose deficiencies are at most $2^{-i}$.
+The join of a finite tail from $i$ through $j$ has deficiency at most
+$\sum_{k=i}^j2^{-k}$. First pass to the increasing limit in $j$, then
+to the decreasing limit in $i$. The result is a maximizer. Joins of
+maximizers maximize as well, so taking a sequence approaching the
+supremal rank of a maximizer and joining it gives the greatest maximizer.
+
+Project an arbitrary relation onto the trajectory of one coordinate
+of $J$. Apply rank-nullity to this projection on $P$, $P\cap T_X$ and
+$P\cap\ker B$. For each intersection its projected image is contained
+in the corresponding intersection of the projected relation. The
+kernel is the intersection with the relation having that coordinate
+identically zero. Hence the gain is at most the sum of the gains
+on the projection and the kernel, with the zero coordinate removed.
+Induction gives the bound $|J|\G(q)$. A product of optimizers attains it.
+
+\tagline{Why the curve is convex across integers}
+For an arithmetic $K\subseteq W$, let $E_j(K)$ be the least observed
+relation containing the trajectories of $K$ with $j$ entries.
+Such hulls exist by taking a decreasing sequence of finite intersections
+approaching the infimal rank and using strict increase of rank.
+Write $h_j=r(E_j(K))$ and $h_0=0$.
+
+The prefix of $E_{j+1}$ is exactly $E_j$, by minimality and inverse
+projection. Its suffix lies in $E_j$ since $X$ preserves $E_j$.
+Deleting the first coordinate therefore embeds the fibre over zero
+of the prefix map into the corresponding fibre for $E_j$.
+Consequently $h_{j+1}-h_j$ decreases. The linear interpolation $h(q)$
+of these ranks is concave and nondecreasing. We have
+\begin{equation}\label{eq:hull}
+ \G(q)=\sup_{K\in\A_1}\{q\,r(K)-h(q)\},\qquad q\ge1.
+\end{equation}
+Indeed $E_{m+1}(K)$ accepts $K$ and costs $h(q)$. Conversely for
+any $P$ choose its set of successful inputs as $K$. The hull then lies
+in $P$, reducing the charge. This proves \eqref{eq:hull}.
+
+Each function on the right is convex with upward slope at most one
+because $r(K)\le1$. The zero relation gives zero. Their supremum
+is convex and nonnegative, vanishes at $1$, and thus is nondecreasing
+to its right. Extension by zero gives the asserted global properties.
+
+\tagline{Recovering the measure}
+The right derivative $(\G)'_+$ is nondecreasing, right-continuous, zero
+below one, and bounded by one. Take its Stieltjes measure. Integrating
+the derivative and using Tonelli gives \eqref{eq:law}, and differentiating
+from the right recovers $\mu_X([1,q])$. This proves uniqueness.
+This is the integrated-distribution construction of \cite{GB} with the
+missing mass assigned to infinity. The rank optimization supplies the
+curve to which it applies.
+\newpage
+\topic{Why the prediction rate is exact}
+We prove \eqref{eq:rate} and \eqref{eq:estimate} in two directions.
+Quotient tests generate trajectories, and a reachability construction
+extracts a quotient test from any system of equations.
+
+\begin{lemma}[From predictions to trajectories]\label{lem:forward}
+For every observed quotient test $(R,Z)$ on $W^J$,
+\[
+ q e_X-b\le |J|\G(q)\qquad (q\ge1).
+\]
+\end{lemma}
+\begin{proof}
+Take the observed relation on $m+1$ entries with each consecutive
+pair in $R$. It accepts the trajectory of any $x\in E_X(R)$ since $X$
+preserves $R$. The first entry costs at most $r(D_R)$. Each further
+entry costs at most $r(Z)$ by the vertical condition on $R$ and rank-nullity
+for each prefix projection. Thus the interpolated charge is at most
+$r(D_R)+(q-1)r(Z)$. Subtract this from $q\,r(E_X(R))$ and use the
+width bound.
+\end{proof}
+
+\tagline{Reachability}
+For an observed $P$ and maps $B,A$ as in Section~\ref{sec:rank},
+put $P_Y=P\cap B^{-1}Y$ and take the increasing sequence
+\[
+ Z_0=0,\qquad Z_{i+1}=A P_{Z_i},\qquad Z=\lim_i Z_i.
+\]
+This is the second Wong sequence for the pair of maps on $P$,
+compare \cite[Section 2.2]{IQS}. Here the limit is in rank distance.
+The operations involved are continuous. For inverse images this follows
+by restricting to the image of the map and applying rank-nullity.
+In particular $A P_Z=Z$. More generally every mark $T$ satisfies
+\begin{equation}\label{eq:reach}
+ (A-TB)P_Z=Z.
+\end{equation}
+Indeed $(A-TB)P_{Z_i}\subseteq Z_{i+1}$ because $T$ preserves
+$Z_i$. At $i=0$ this is equality. Inductively the image contains $Z_i$
+from the previous step. Adding back $TBv\in Z_i$ for $v\in P_{Z_i}$
+proves equality at the next step. Passage to the limit gives
+\eqref{eq:reach}.
+
+Define $Q=P_Z$ and
+\[
+ R=(B,A)P+Z^2,\qquad K_T(P)=P\cap\ker(A-TB).
+\]
+Then $(R,Z)$ is an observed quotient test. Indeed the vertical
+condition follows from $A P_Z=Z$. Its input cost is
+\[
+ b=r(BP+Z)-r(Z)=r(P)-r(Q)\le r(BP).
+\]
+\newpage
+\begin{lemma}[Exact residual rank]\label{lem:residual}
+For this test and any mark $T$,
+\[
+ r(K_T(P))=r(Q)-r(Z)+e_T.
+\]
+In particular $r(K_U(P))\le r(P\cap\ker B)$ for an avoiding $U$.
+\end{lemma}
+\begin{proof}
+We have $E_T(R)=B K_T(P)+Z$. To see the nontrivial inclusion,
+represent a successful pair modulo $Z$ by $v\in P$. Its residual
+$(A-TB)v$ lies in $Z$ because $TZ\subseteq Z$. By \eqref{eq:reach}
+subtract a point of $Q$ with this residual, leaving the input unchanged
+modulo $Z$. Now $e_T$ is the rank increment of $B K_T(P)$ over its
+intersection with $Z$. By rank-nullity this is
+$r(K_T(P))-r(K_T(Q))$. Equation~\eqref{eq:reach} gives
+$r(K_T(Q))=r(Q)-r(Z)$. For $T=U$ the excess vanishes and
+$r(BQ)\le r(Z)$, giving the last assertion.
+\end{proof}
+
+\tagline{Completing the proof of Theorem~\ref{thm:law}}
+The last assertion, applied to prefix and suffix, bounds the accepted
+$U$-rank by the cost of the final fibre. Induction on the length,
+using that every successful trajectory has a successful prefix, gives
+$m y_U(P)\le r(BP)$ and $(m+1)y_U(P)\le r(P)$.
+Hence $q y_U(P)\le C_t(P)$ for every trajectory relation.
+
+For a trajectory test on $P$, use the same prefix and suffix maps to
+form $Q,R,Z$ as above. Then $y_X(P)-y_U(P)=e_X$. Restricting to $Q$
+keeps every successful $U$-trajectory, since $e_U=0$ and ranks are
+strict. The fibre of $B$ over zero is unchanged. Thus
+\[
+ q y_X(P)-C_t(P)
+ =q y_U(Q)-C_t(Q)+q e_X-b\le q e_X-b.
+\]
+This proves vanishing if $q\rate\le1$. The reverse follows from
+Lemma~\ref{lem:forward}. For $q\le1$ both sides hold automatically.
+
+For a projected experiment, subtract the kernel rank on
+$P\cap\ker L$ from that on $P$. Each kernel rank increases from $U$
+to $X$ by an excess $e_X\ge0$ for its own quotient test, with input
+cost at most $r(BP)$. Lemma~\ref{lem:forward} bounds each increase
+by $(r(BP)+|J|\G(q))/q$. The absolute difference satisfies the
+same bound, proving \eqref{eq:estimate}.
+
+Finally the gain on a binary relation at length two is
+$2r(P\cap\graph X)-r(P)=1-d(P,\graph X)$. Its maximum is attained.
+Equation~\eqref{eq:law} gives $\G(2)=1$ precisely for unit mass
+concentrated at one. This proves the distance and recognition formulas.
+\hfill$\square$
+\newpage
+\topic{A cost defined by the readout itself}
+For an experiment $F$ of Section~\ref{sec:rank}, take the least observed
+hull $H_j(F)$ of all lists
+\[
+ (y,Ty,\ldots,T^{j-1}y),\qquad y\in F(T),
+\]
+jointly over \emph{all} linear preservers $T$ of $\D$, including maps
+without arithmetic graph. Write $b_j=r(H_j(F))$ and
+\[
+ C(F)=\sup_{j\ge1}(b_j-jS_U).
+\]
+The same assignment of response subspaces to these maps gives the
+same cost, even if different witnesses present the experiment.
+
+\begin{thm}[Readout optimization]\label{thm:readout}
+For all $q\ge1$ and fixed output width $K$,
+\[
+ 0\le C(F)\le r(BP),\qquad
+ |K|\G(q)=\max_F\{q(S_X-S_U)-C(F)\}.
+\]
+\end{thm}
+\begin{proof}
+The generic trajectory bound on $H_j$ gives $b_j\ge jS_U$.
+For the opposite estimate, chain $j$ witnesses $v_i\in P$ with
+$Av_i=Bv_{i+1}$ for $i<j$ and $Av_j\in BP$. Their readouts contain
+$H_j$ as a subspace because $v,Tv,\ldots,T^{j-1}v$ are valid witnesses.
+Let $D_j$ be the possible first inputs of this chain and put $D_0=BP$.
+Then $D_j\subseteq D_{j-1}$ by truncation. With
+$P_j=P\cap A^{-1}D_{j-1}$ the possible first witnesses, the image
+$(A-UB)P_j$ lies in $D_{j-1}$ by preservation. Thus
+$r(P_j)\le r(D_{j-1})+r(K_U(P))$.
+Joining a first witness to the remaining chain subtracts
+$r(D_{j-1})$ from the sum of ranks for $j>1$, by the matching
+equation. The chain costs at most $r(BP)+j\,r(K_U(P))$.
+Its observed zero-readout subspace contains the $U$-trajectories
+from $K_U(P)\cap\ker L$. The generic trajectory bound gives a
+cost of at least $j$ times their starting rank.
+Subtraction gives $b_j\le r(BP)+jS_U$.
+
+As before, the prefix of $H_{j+1}$ is $H_j$ and the suffix lies in
+$H_j$. The increments of $b_j$ decrease to $S_U$ by these bounds.
+The test on $H_{m+1}$ accepts $F(X)$ and costs at most $C(F)+qS_U$,
+giving the upper bound for the maximum.
+
+Take a maximizing trajectory test $P$ at width $K$ with first-entry
+readout, input the prefix and output the suffix. Now $H_{m+1}\subseteq P$.
+The map $A-UB$ carries $H_{m+1}$ into $H_m$, and its kernel there
+injects by first projection into $F(U)$. Hence $b_{m+1}-b_m\le S_U$,
+forcing equality for all following increments. Thus $C(F)+qS_U=
+(1-t)b_m+t b_{m+1}\le C_t(P)$. This proves attainment.
+\end{proof}
+\newpage
+\topic{The Gaussian rank geometry}\label{sec:model}
+We recall the concrete input to the argument. Fix a cofinal ultrafilter
+$\mathcal U$ on the positive integers and a finite nonempty set of
+components $\Lambda$. At depth $N$ put
+\[
+ R_N=\mathbb Z/2^N\mathbb Z,\qquad M=2N^4,\qquad
+ V_N=\big((\textstyle\bigwedge R_N^3)^{\otimes M}\big)^\Lambda.
+\]
+Here the exterior algebra has the standard eight monomials.
+A vector is represented by a sequence of functions
+$f_N:V_N^N\to V_N$. Identify two sequences if their difference has
+zero length, where
+\[
+ \ell(f)=\lim_{\mathcal U}
+       \frac{\log|\operatorname{im} f_N|}{\log |V_N|}.
+\]
+The elementary inequality $\ell(f+g)\le\ell(f)+\ell(g)$ makes the
+quotient $W$ an additive group. For subgroups $P_N\le V_N^J$ form
+the arithmetic relation $\widehat P$ of tuples admitting representatives
+taking values jointly in $P_N$ at each depth. Its rank is
+\[
+ r(\widehat P)=\lim_{\mathcal U}\frac{\log|P_N|}{\log|V_N|}.
+\]
+We use the realization results in \Dref{HatLength}, \Dref{HatTable},
+\Dref{HatCompact} and \Dref{ShearFrames}. These relations form a
+complete ranked system as above. Multiplication by every nonzero
+integer is bijective on $W$, giving its rational structure. The
+automorphism $U$ comes from $v\mapsto v+2f$ fixing $f,r$ in an
+ordered basis $v,f,r$, extended to the exterior algebra and applied
+on every tensor factor of each component.
+
+\tagline{Two observation diagrams}
+In an invertible basis of the eight-dimensional module, repeated in
+each slot, index the basis by $\{0,1\}^3$. For a word $w$ retain
+only its coordinates satisfying
+\[
+ \sum_{i=1}^M\sum_{j=1}^3 c_j\,(-1)^{w_{ij}}\ \ge\ t N^2 .
+\]
+These cuts are lifted by the hat construction. All real $c_j,t$ and
+bases may vary with depth. Take rational operations and rank closure.
+
+In the \emph{shared} diagram every component uses the same basis and
+score at each depth. In the \emph{full} diagram they may vary by
+component and we also include graphs of component selectors
+(each output copies one input or takes zero). The original model
+has $\Lambda=\mathrm{GL}_3(\mathbb F_2)$, with $168$ elements.
+The twelve-copy example below uses the shared diagram with
+$|\Lambda|=12$. Its individual component selectors preserve the
+observations, but their graphs need not belong to them.
+\newpage
+\topic{Recognition and the role of the observations}
+Say $X\sim_{\D}Y$ when a rational bijection $j:W\to W$ satisfies
+$jX=Yj$ and $jP=P$ for every observed relation in every arity.
+This asks for a bijection of vectors. It does not require $j$ to
+preserve arithmetic predicates outside $\D$ or their ranks.
+
+\begin{thm}[Gaussian orbit criterion]\label{thm:orbit}
+In the full and shared diagrams, $U$ is an avoiding mark.
+For every mark $X$ the following conditions are equivalent.
+\[
+ X\sim_{\D} U
+ \ \Longleftrightarrow\ \mu_X=0
+ \ \Longleftrightarrow\ \rate=0
+ \ \Longleftrightarrow\ S_X=S_U\text{ in every projected experiment}.
+\]
+\end{thm}
+\begin{proof}
+We invoke two results of the Gaussian formalization. The shear has
+arithmetic graph, preserves the observations, and has $E_U(R)=Z$
+in every quotient test. See \Dref{ScalarSevenLaw} for the original
+model and \Dref{ScalarCycleCuts} for the shared diagram.
+The orbit theorem \Dref{ScalarAllOperators}, result
+\Dref{orbit\_tests}, applies in the arithmetic function quotient
+to a rank-closed rational diagram with such a reference. For an
+arithmetic mark it identifies conjugacy to $U$ with
+$E_X(R)=Z$ for every quotient test. This is the step that produces
+an actual bijection, beyond rank comparisons.
+
+Strict rank identifies this condition with $\rate=0$. Equations
+\eqref{eq:law} and \eqref{eq:rate} identify the latter with
+$\mu_X=0$. Equation~\eqref{eq:estimate} then gives score equality
+by letting $q$ tend to infinity. Conversely, the experiment with
+$P=R$ and first-entry readout gives $r(E_X(R))=r(E_U(R))$.
+\end{proof}
+
+\tagline{Three actions on shared components}
+Choose disjoint sets of components with fractions $a$ and $b$ of
+the total. Let $X$ act as $I$ on the first set, $2I$ on the second,
+and $U$ elsewhere. Each component mask preserves every shared
+relation. The coordinate formulas thus define a mark. For any
+fixed experiment,
+\begin{equation}\label{eq:mix}
+ S_X=aS_I+bS_{2I}+(1-a-b)S_U .
+\end{equation}
+Indeed witnesses can be masked and added independently, so the
+image is the direct sum of the corresponding masked images for
+the three uniform actions. In any uniform image all single components
+have equal rank by permutation symmetry. The masks are arithmetic,
+so rank additivity gives \eqref{eq:mix}. In particular the kernel
+ranks of $X-I$ and $X-2I$ are $a,b$ respectively, by avoidance.
+These two scores therefore determine every projected score.
+\newpage
+\topic{The curve of a mixture}
+\begin{thm}\label{thm:mix}
+Whenever \eqref{eq:mix} holds for every experiment with $a,b\ge0$,
+$a+b\le1$ and $U$ avoiding,
+\begin{align*}
+ \G(q)&=\pp{qa-1}+\pp{qb-1}, &\rate&=\max(a,b),\\
+ \mu_X&=a\delta_{1/a}+b\delta_{1/b}.
+\end{align*}
+Terms of weight zero are omitted. Equal shares contribute at a
+single location with their masses added.
+\end{thm}
+\begin{proof}
+Take a width-one trajectory test $P$ with $q\ge1$. Use its residual
+quotient relation of Lemma~\ref{lem:residual}, writing $c$ for
+its input cost to avoid confusion with the second share.
+For $\lambda=1,2$ let
+\[
+ e_\lambda=y_{\lambda I}(P)-y_U(P).
+\]
+These are the excess ranks of the corresponding quotient tests.
+In particular $0\le e_\lambda\le1$. The successful inputs modulo
+$Z$ for $I$ and $2I$ are disjoint except at zero since the relation
+is single-valued there. By modularity $e_1+e_2\le c$.
+The argument following Lemma~\ref{lem:residual} gives
+$q y_U(P)-C_t(P)\le-c$. Applying \eqref{eq:mix} to the first-entry
+readout now gives
+\[
+ H_X(P,q)\le q(ae_1+be_2)-c
+ \le (qa-1)e_1+(qb-1)e_2
+ \le \pp{qa-1}+\pp{qb-1}.
+\]
+
+For the reverse inequality select the letters $\lambda=1,2$ whose
+corresponding terms are strictly positive. Take the sum of their
+full trajectory spaces
+\[
+ \{(x,\lambda x,\ldots,\lambda^m x):x\in W\}.
+\]
+This is observed and its charge is at most the number of selected
+letters, even when the shorter prefix has length one. For each
+selected action all inputs succeed. By \eqref{eq:mix} the accepted
+rank is at least the sum of the selected shares. This realizes the
+upper bound. For $q\le1$ both sides vanish. Uniqueness of the measure
+and the vanishing criterion complete the proof.
+\end{proof}
+
+The curve thus recovers the unordered pair $\{a,b\}$ including
+multiplicities. At an atom $d$ the number of shares equal to $1/d$
+is $d\mu_X(\{d\})$. Fill any vacant positions with zero. The missing
+mass is exactly the share of the shear. Assigning the
+observed kernel ranks to their two specific equations recovers the
+ordered pair $(a,b)$.
+\newpage
+\topic{A collision in twelve copies}
+We first determine which changes in the fractions preserve the action
+on the observed vector space.
+
+\begin{prop}\label{prop:vector}
+Two assignments of the three actions to shared components are
+conjugate over $\D$ if and only if the sets of actions occurring
+in them coincide.
+\end{prop}
+\begin{proof}
+The presence of $I$ or $2I$ is detected by a nonzero eigenvector
+of the corresponding eigenvalue. The presence of $U$ is detected by
+$(X-I)(X-2I)\ne0$. Indeed $U-I$ and $U-2I$ are injective by
+avoidance. These are invariants of conjugacy.
+
+Use the finite-power theorem
+\Dref{Hat.FiniteCopies.charts} from \Dref{ScalarCopiesChart}.
+For every positive finite $k$ there is a bijection $W\to W^k$
+under which every arithmetic predicate holds exactly when it holds
+in each of the $k$ coordinates. The graphs of addition and rational
+scaling show that this map is rational linear. Arithmetic graphs
+also give intertwining of every uniform action.
+
+Write $C\subset W$ for vectors constant across components.
+Broadcasting a single component to all components is arithmetic,
+so the bijection restricts to $C\to C^k$ by the fixed-point
+equations for these broadcasts. Identify $W$ with $C^\Lambda$ by
+all broadcasts at once. The shared relations hold precisely when
+they hold on each broadcast, by preservation under selectors and
+reassembly by masks. Now take as common index set all pairs of
+components from the two assignments with the same action. Both
+projections have nonempty fibres. On either side use the indicated
+bijections of $C$ to split each component over its fibre.
+Both identifications give the same coordinatewise actions and
+predicates, hence give the required conjugacy.
+\end{proof}
+
+\tagline{The two marks}
+Return to the counts $(5,5,2)$ and $(6,4,2)$ on the first page.
+Both have all three actions. Theorem~\ref{thm:mix} gives
+\[
+ \mu_1=\tfrac56\delta_{12/5},\qquad
+ \mu_2=\tfrac12\delta_2+\tfrac13\delta_3,\qquad
+ \rho_1=\tfrac5{12},\qquad \rho_2=\tfrac12 .
+\]
+The curves $G_1,G_2$ vanish up to $2$ and coincide with $5q/6-2$
+from $3$ onward. Thus every integer sample agrees. At the fractional
+length $12/5$ their values are $0$ and $1/5$.
+The two actions are conjugate over the shared observations, while
+their projected scores already differ on the equation $Xx=x$.
+\newpage
+
+\topic{Sharp uncertainty between samples}
+For every mark the integer samples determine
+\[
+ p_k=\G(k+1)-2\G(k)+\G(k-1)
+     =\int(1-|d-k|)_+\,d\mu_X(d),\qquad k\ge1.
+\]
+This follows by taking the second difference of each hinge in
+\eqref{eq:law}. Conversely $G_X(0)=G_X(1)=0$, so the $p_k$
+determine all integer samples. Each unit of mass at $k+t$ is
+distributed to $k$ and $k+1$ in proportions $1-t,t$. For both
+examples only $p_2=1/2$ and $p_3=1/3$ are positive.
+
+\begin{thm}\label{thm:band}
+Every mark with $G_X(m)=(5m/6-2)_+$ at the positive integers obeys
+\[
+ G_1(q)\le\G(q)\le G_2(q)\quad(q\in\R),
+ \qquad 5/12\le\rate\le1/2 .
+\]
+The greatest possible difference between two such curves is $1/5$.
+\end{thm}
+\begin{proof}
+Monotonicity forces vanishing through $2$. Convexity forces
+linearity from $3$ onward since each triple of consecutive samples
+there is collinear. On $[2,3]$ use the chord between $2$ and $3$
+as upper bound and extrapolate the chord between $3$ and $4$
+to the left as lower bound. Including nonnegativity gives
+\[
+ \max(0,5q/6-2)\ \le\ \G(q)\ \le\ (q-2)/2 .
+\]
+The endpoints of this interval are exactly $G_1(q),G_2(q)$.
+Their gap reaches its maximum at $12/5$. Apply \eqref{eq:rate}
+to their zero sets for the rate bounds. Both endpoints are realized.
+\end{proof}
+
+\begin{center}
+\setlength{\unitlength}{1pt}
+\begin{picture}(340,158)
+\put(50,20){\color{quiet}\line(1,0){257}}
+\put(50,20){\color{quiet}\line(0,1){129}}
+\put(50,20){\color{teal}\linethickness{1.5pt}\line(2,1){240}}
+\put(50,20){\color{rust}\linethickness{1.5pt}\line(1,0){96}}
+\put(146,20){\color{rust}\linethickness{1.5pt}\line(6,5){144}}
+\put(146,20){\color{ink}\linethickness{0.6pt}\line(0,1){48}}
+\put(50,20){\color{ink}\circle*{4}}
+\put(146,20){\color{rust}\circle*{4}}
+\put(146,68){\color{teal}\circle*{4}}
+\put(290,140){\color{ink}\circle*{4}}
+\put(154,44){\makebox(0,0)[l]{\small$1/5$}}
+\put(50,8){\makebox(0,0){\small$2$}}
+\put(146,8){\makebox(0,0){\small$12/5$}}
+\put(290,8){\makebox(0,0){\small$3$}}
+\put(316,20){\makebox(0,0){\small$q$}}
+\put(41,20){\makebox(0,0)[r]{\small$0$}}
+\put(41,140){\makebox(0,0)[r]{\small$1/2$}}
+\put(58,143){\makebox(0,0)[l]{\small$G(q)$}}
+\put(178,101){\makebox(0,0){\color{teal}$G_2$}}
+\put(231,67){\makebox(0,0){\color{rust}$G_1$}}
+\end{picture}
+
+{\small\color{quiet}The two realizable bounds between the only consecutive samples that leave a gap.}
+\end{center}
+\newpage
+
+\topic{A continuum on the original space}
+The endpoint examples use a common sensor on twelve components.
+The following extension concerns the original full diagram. We give
+the analytic deduction and specify the separate construction on
+which it depends. The corresponding Lean files passed compilation.
+Independent kernel replay of this extension is outstanding.
+
+\tagline{Construction used}
+The results in \Dref{ProbabilityMaskGaussian} and
+\Dref{ProbabilityMaskOrbit} supply, for each
+$a\in[5/12,1/2]$, an invertible arithmetic mark $X_a$ on the
+$168$-component space satisfying \eqref{eq:mix} with $b=5/6-a$.
+Every two such marks are conjugate over the full observations.
+
+The splitting occurs inside the tensor coordinates. At depth $N$,
+distinguish the first bit of each of the first $N$ exterior symbols
+in the coordinate ordering of \Dref{ShearStage}. This gives $2^N$
+indices. Two disjoint portions have sizes
+$\lfloor 2^N a\rfloor$ and $\lfloor 2^N(5/6-a)\rfloor$. Apply the
+identity and doubling on these portions and the shear on the remainder,
+with the same rule in every frame component.
+
+The key geometric input is preservation by partial copies of the
+prefix indices. These operations commute with the shear, while
+changing only the first $N$ slots of a word of length $2N^4$.
+In any adapted basis, the possible displacement of the cut is
+confined to the corresponding score boundary strip. The vanishing
+rank estimate is used in \Dref{MatrixCuts}. The rank proportions
+and rearrangements are separate steps. The former give the mixture
+formula, while the latter give conjugacy since all three proportions
+are positive throughout this interval.
+
+\tagline{Consequences}
+Theorem~\ref{thm:mix} gives
+\[
+ G_{X_a}(q)=\pp{qa-1}+\pp{q(5/6-a)-1},
+ \qquad \rho_{X_a}=a .
+\]
+For $q\le2$ both terms vanish, and for $q\ge3$ both arguments
+are nonnegative. Thus the entire family has the same integer
+samples. At each fixed $q$ the value varies continuously with $a$
+and the two endpoint parameters realize $G_1(q)$ and $G_2(q)$.
+Theorem~\ref{thm:band} therefore gives the exact range at each $q$,
+even within this single orbit. One fractional sample identifies
+the parameter throughout this family, since
+\[
+ G_{X_a}(12/5)=\tfrac{12}5a-1,\qquad
+ a=\tfrac5{12}\big(1+G_{X_a}(12/5)\big).
+\]
+This recovery is specific to the displayed family. Pointwise
+attainability throughout a band does not imply that every convex
+curve inside it occurs as a degree curve on this space.
+\newpage
+\renewcommand{\baselinestretch}{1.04}\small
+\topic{Scope and proof record}
+\tagline{Relation to prior work}
+A modular lattice carrying a degree function and a rank also
+appears in Harder--Narasimhan theory for codes \cite{HR}. Our
+optimization varies the price of the final projection of a relation
+on iterates. The joining argument acts separately at each price.
+The hull formula then relates optimizations at different lengths.
+The residual calculation uses a Wong sequence \cite{IQS}.
+The convex reconstruction of a measure from its integrated
+distribution is classical \cite{GB}. Here the extra statements
+are the prediction threshold for the optimized function, its
+readout interpretation, and the distinct classifications and sharp
+sampling bounds realized by the Gaussian operators.
+
+\tagline{Formal results}
+The accompanying Lean modules have prefix
+\Dref{TetraStereo.Gaussian}. The arithmetic model in the files is
+\Dref{Hat.System}. Sections 2--5 give the rank arguments in general
+mathematical language. The formal statements are for the systems and
+hypotheses of their respective modules. A Lean column with $n$
+transitions has $m=n+1$ entries in the integer convention here.
+
+\begin{center}
+\small
+\begin{tabular}{@{}p{0.37\linewidth}p{0.57\linewidth}@{}}
+\toprule
+Result & Principal modules or declarations\\
+\midrule
+Degree, rate, distance, orbit &
+\Dref{ScalarSevenLaw} (\Dref{Seven.marked}), \Dref{ScalarAllOperators}\\
+Attainment and score bound &
+\Dref{ScalarRealMaximum}, \Dref{ScalarRealCalibration}\\
+Optimal readout &
+\Dref{ScalarSignalRecovery} (\Dref{Signal.recovery})\\
+Shared classification &
+\Dref{ScalarRealTwelve} (\Dref{Cycle.three\_levels})\\
+Integer collision and laws &
+\Dref{ScalarCopiesTwelve}, \Dref{ScalarRealTwelve}\\
+\midrule
+Band and original-space family &
+\raggedright 
+\Dref{ScalarRealBracket}, \Dref{ProbabilityMaskBand}, \Dref{ProbabilityMaskOneOrbit} (\Dref{Seven.one\_orbit})\tabularnewline
+\bottomrule
+\end{tabular}
+\end{center}
+
+Proof packages \Dref{marked}, \Dref{fine} and \Dref{signals} contain
+source manifests and independent kernel replay logs for the principal
+results above the dividing line. The last row is recorded at
+compilation level. Kernel replay checks formal declarations. It does
+not evaluate the exposition, attribution or priority claims.
+
+{\small\tagline{Authorship}
+Michael J Reale directed the research. ChatGPT Astra is an AI
+system used for mathematical development, Lean formalization,
+literature comparison and manuscript drafting.}
+
+\begingroup
+\small
+\begin{thebibliography}{3}\raggedright
+\setlength{\itemsep}{1pt}
+\bibitem{GB} A.~A. Gushchin and D.~A. Borzykh.
+Integrated quantile functions: properties and applications.
+\href{https://arxiv.org/abs/1801.00977}{arXiv:1801.00977}, Theorems 1--2.
+\bibitem{IQS} G. Ivanyos, Y. Qiao and K.~V. Subrahmanyam.
+Non-commutative Edmonds' problem and matrix semi-invariants.
+\href{https://arxiv.org/abs/1508.00690}{arXiv:1508.00690}.
+\bibitem{HR} H. Randriambololona.
+Harder--Narasimhan theory for linear codes.
+\href{https://arxiv.org/abs/1609.00738}{arXiv:1609.00738}.
+\end{thebibliography}
+\endgroup
+\end{document}

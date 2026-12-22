@@ -1,0 +1,80 @@
+\documentclass[11pt,letterpaper]{article}
+\usepackage[letterpaper,top=1.04in,bottom=1.03in,left=1.13in,right=1.13in,headheight=15pt,headsep=19pt]{geometry}
+\usepackage{amsmath,amssymb,amsthm,mathtools}
+\usepackage{xcolor,booktabs,tikz,fancyhdr,array}
+\usetikzlibrary{arrows.meta}
+\usepackage[no-math]{fontspec}
+\setmainfont{Liberation Serif}[Scale=1.07]
+\setsansfont{Lato Regular}[Scale=.94,BoldFont={Lato Bold}]
+\setmonofont{Liberation Mono}[Scale=.84]
+\usepackage{microtype}
+\usepackage{hyperref}
+\definecolor{ink}{HTML}{152E49}
+\definecolor{teal}{HTML}{006960}
+\definecolor{copper}{HTML}{A34021}
+\definecolor{fog}{HTML}{E6F3EF}
+\hypersetup{colorlinks=true,linkcolor=teal,citecolor=teal,urlcolor=teal,
+pdftitle={Sharp margins and integer delay under pairwise exclusions},
+pdfauthor={Michael J Reale, Ph.D. and ChatGPT Astra},
+pdfsubject={Quantitative convex geometry and weighted graph orientations}}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\footnotesize\sffamily\color{ink}SHARP MARGINS AND INTEGER DELAY}
+\fancyhead[R]{\footnotesize\sffamily\color{teal}REALE \enspace / \enspace CHATGPT ASTRA}
+\fancyfoot[L]{\footnotesize\sffamily\color{ink}Graviterra \enspace $\cdot$ \enspace Research draft \enspace $\cdot$ \enspace 22 December 2026}
+\fancyfoot[R]{\sffamily\bfseries\color{teal}\thepage}
+\renewcommand{\headrulewidth}{0.3pt}
+\fancypagestyle{firstpage}{\fancyhead{}\renewcommand{\headrulewidth}{0pt}}
+\newtheoremstyle{paper}{8pt}{7pt}{\itshape}{}{\bfseries\color{ink}}{.}{.5em}{}
+\theoremstyle{paper}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{corollary}[theorem]{Corollary}
+\renewcommand{\proofname}{\color{teal}\textit{Proof}}
+\renewcommand{\qedsymbol}{\color{teal}$\square$}
+\newcommand{\N}{\mathbb N}
+\newcommand{\R}{\mathbb R}
+\newcommand{\one}{\mathbf 1}
+\newcommand{\len}{\lvert w\rvert}
+\newcommand{\Mu}{M_{\mathrm{unif}}}
+\newcommand{\diag}[1]{\mathop{\mathrm{diag}}(#1)}
+\newcommand{\G}{\Gamma}
+\newcommand{\para}[1]{\par\smallskip\noindent{\bfseries\color{ink}#1.}\enspace}
+\newcommand{\doi}[1]{\href{https://doi.org/#1}{\textsf{doi}\,\nolinkurl{#1}}}
+\newcommand{\arx}[1]{\href{https://arxiv.org/abs/#1}{arXiv\,#1}}
+\setlength{\parindent}{1.25em}
+\setlength{\emergencystretch}{1.4em}
+\clubpenalty=10000\widowpenalty=10000
+\raggedbottom
+\begin{document}
+\thispagestyle{firstpage}
+\noindent{\small\sffamily\bfseries\color{teal}GRAVITERRA \enspace / \enspace QUANTITATIVE CONVEX GEOMETRY}
+\par\vspace{12pt}
+{\raggedright\fontsize{24}{27}\selectfont\bfseries\color{ink}
+Sharp margins and integer delay\\under pairwise exclusions\par}
+\vspace{14pt}
+\noindent{\large Michael J Reale, Ph.D.\quad and\quad ChatGPT Astra}\par
+\smallskip\noindent{\sffamily\color{teal}Graviterra}\par
+\vspace{12pt}
+\hrule height .5pt
+\vspace{11pt}
+\noindent\textbf{Abstract.}
+A finite set of probes assigns real gains to several rivals. Each probe beats at most one rival and gains at most one. For each pair \(i,j\), every word of at most \(q_{ij}+1\) probes must fail against at least one of them. How large a common gain can a probability distribution on probes guarantee?
+We prove that the sharp margin over all such experiments is \(1/P\), where \(P\) is the minimum total weight of increasing paths over vertex orders, including singleton paths. The same order gives the shortest strict win when positive gains are constant within each row, and the shortest word attaining any prescribed common positive integer target without that restriction.
+The proof converts the two-way losses of a compressed table into one-way losses without increasing the total cost. For arbitrary positive gains we determine the strict winning length on weighted odd cycles and on complete graphs with one heavier edge. We prove that any failure of the general equality produces unbounded additive gaps with fixed numbers of rivals and probes.
+\par\medskip
+\noindent{\small\textbf{Keywords.} Convex separation, weighted paths, graph orientations, integer multiplicities, finite games.}
+
+\section{From local exclusions to a common margin}\label{sec:intro}
+A family of open half-spaces cuts a probability simplex. We know that no vertex lies in two of the half-spaces. For certain pairs we know more. Their intersection misses all empirical distributions through a specified sample size. A common point of all the half-spaces may still exist. We ask how far inside it can lie, and how many samples are needed to reach it.
+
+One source of this question is an additive comparison of a proposed label with fixed rivals. Subtract each rival's score from the proposed label's score on each probe. A positive total against every rival separates the proposed label from their upper envelope in the chosen nonnegative direction. The rival is held fixed while the scores are added. This convention is essential to the linear inequalities below.
+
+\input{problem}
+\input{history}
+\input{normalization}
+\input{activation}
+\input{amplification}
+\input{criterion}
+\input{verification}
+\input{references}
+\end{document}

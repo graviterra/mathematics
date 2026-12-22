@@ -1,0 +1,24 @@
+bounded Lean build: exact topological plan contains 22 modules
+bounded Lean build: dependency selection contains 22 modules
+  TetraStereo.Replication.GraphBlocks
+  TetraStereo.Replication.ShapeCells
+  TetraStereo.Replication.GraphEdges
+  TetraStereo.Replication.GraphSupport
+  TetraStereo.Replication.GraphTables
+  TetraStereo.Replication.DelayPositions
+  TetraStereo.Replication.DelayPrefixCap
+  TetraStereo.Replication.DelayRace
+  TetraStereo.Replication.DelayPrefix
+  TetraStereo.Replication.DelayTriangleStep
+  TetraStereo.Replication.DelayTriangleRow
+  TetraStereo.Replication.DelayTriangleActive
+  TetraStereo.Replication.GraphOrder
+  TetraStereo.Replication.GraphSort
+  TetraStereo.Replication.GraphOptimum
+  TetraStereo.Replication.SplitFlow
+  TetraStereo.Replication.SplitPotential
+  TetraStereo.Replication.SplitReverse
+  TetraStereo.Replication.SplitUniform
+  TetraStereo.Replication.SplitDense
+  TetraStereo.Replication.SplitEnds
+  TetraStereo.Replication.SplitHeavy

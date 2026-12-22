@@ -1,0 +1,84 @@
+MemoryMax=3221225472 MemorySwapMax=0
+bounded Lean build: exact topological plan contains 4 modules
+bounded Lean build: dependency selection contains 4 modules
+bounded Lean build: [1/4] TetraStereo/Replication/Fiber.lean
+ℹ [1541/1541] Built TetraStereo.Replication.Fiber (2.1s)
+info: TetraStereo/Replication/Fiber.lean:264:0: 'Replication.Fiber.Moves.safe_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/Fiber.lean:265:0: 'Replication.Fiber.Moves.robust_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/Fiber.lean:266:0: 'Replication.Fiber.Moves.at_cap' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/Fiber.lean:267:0: 'Replication.Fiber.Moves.two_rounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/Fiber.lean:268:0: 'Replication.Fiber.Moves.compose_table' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/Fiber.lean:269:0: 'Replication.Fiber.Moves.order_effect' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (1541 jobs).
+bounded Lean build: [2/4] TetraStereo/Replication/FiberDual.lean
+ℹ [1540/1799] Replayed TetraStereo.Replication.Fiber
+info: TetraStereo/Replication/Fiber.lean:264:0: 'Replication.Fiber.Moves.safe_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/Fiber.lean:265:0: 'Replication.Fiber.Moves.robust_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/Fiber.lean:266:0: 'Replication.Fiber.Moves.at_cap' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/Fiber.lean:267:0: 'Replication.Fiber.Moves.two_rounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/Fiber.lean:268:0: 'Replication.Fiber.Moves.compose_table' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/Fiber.lean:269:0: 'Replication.Fiber.Moves.order_effect' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2168/2168] Built TetraStereo.Replication.FiberDual (2.9s)
+info: TetraStereo/Replication/FiberDual.lean:159:0: 'Replication.Fiber.support_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/FiberDual.lean:160:0: 'Replication.Fiber.Moves.height_table' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/FiberDual.lean:161:0: 'Replication.Fiber.Moves.cost_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/FiberDual.lean:162:0: 'Replication.Fiber.Moves.cost_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/FiberDual.lean:163:0: 'Replication.Fiber.Moves.support_robust' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (2168 jobs).
+bounded Lean build: [3/4] TetraStereo/Replication/FiberPrefix.lean
+ℹ [1540/1728] Replayed TetraStereo.Replication.Fiber
+info: TetraStereo/Replication/Fiber.lean:264:0: 'Replication.Fiber.Moves.safe_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/Fiber.lean:265:0: 'Replication.Fiber.Moves.robust_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/Fiber.lean:266:0: 'Replication.Fiber.Moves.at_cap' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/Fiber.lean:267:0: 'Replication.Fiber.Moves.two_rounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/Fiber.lean:268:0: 'Replication.Fiber.Moves.compose_table' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/Fiber.lean:269:0: 'Replication.Fiber.Moves.order_effect' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2168/2169] Replayed TetraStereo.Replication.FiberDual
+info: TetraStereo/Replication/FiberDual.lean:159:0: 'Replication.Fiber.support_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/FiberDual.lean:160:0: 'Replication.Fiber.Moves.height_table' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/FiberDual.lean:161:0: 'Replication.Fiber.Moves.cost_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/FiberDual.lean:162:0: 'Replication.Fiber.Moves.cost_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/FiberDual.lean:163:0: 'Replication.Fiber.Moves.support_robust' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2169/2169] Built TetraStereo.Replication.FiberPrefix (4.1s)
+info: TetraStereo/Replication/FiberPrefix.lean:218:0: 'Replication.Fiber.credit_mixture' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/FiberPrefix.lean:219:0: 'Replication.Fiber.allowance' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/FiberPrefix.lean:220:0: 'Replication.Fiber.words_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/FiberPrefix.lean:221:0: 'Replication.Fiber.Moves.robust_words' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/FiberPrefix.lean:222:0: 'Replication.Fiber.Moves.robust_prefix' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/FiberPrefix.lean:223:0: 'Replication.Fiber.sharp' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (2169 jobs).
+bounded Lean build: [4/4] TetraStereo/Replication/FiberEquality.lean
+ℹ [1540/1756] Replayed TetraStereo.Replication.Fiber
+info: TetraStereo/Replication/Fiber.lean:264:0: 'Replication.Fiber.Moves.safe_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/Fiber.lean:265:0: 'Replication.Fiber.Moves.robust_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/Fiber.lean:266:0: 'Replication.Fiber.Moves.at_cap' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/Fiber.lean:267:0: 'Replication.Fiber.Moves.two_rounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/Fiber.lean:268:0: 'Replication.Fiber.Moves.compose_table' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/Fiber.lean:269:0: 'Replication.Fiber.Moves.order_effect' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2168/2170] Replayed TetraStereo.Replication.FiberDual
+info: TetraStereo/Replication/FiberDual.lean:159:0: 'Replication.Fiber.support_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/FiberDual.lean:160:0: 'Replication.Fiber.Moves.height_table' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/FiberDual.lean:161:0: 'Replication.Fiber.Moves.cost_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/FiberDual.lean:162:0: 'Replication.Fiber.Moves.cost_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/FiberDual.lean:163:0: 'Replication.Fiber.Moves.support_robust' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2169/2170] Replayed TetraStereo.Replication.FiberPrefix
+info: TetraStereo/Replication/FiberPrefix.lean:218:0: 'Replication.Fiber.credit_mixture' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/FiberPrefix.lean:219:0: 'Replication.Fiber.allowance' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/FiberPrefix.lean:220:0: 'Replication.Fiber.words_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/FiberPrefix.lean:221:0: 'Replication.Fiber.Moves.robust_words' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/FiberPrefix.lean:222:0: 'Replication.Fiber.Moves.robust_prefix' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/FiberPrefix.lean:223:0: 'Replication.Fiber.sharp' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2170/2170] Built TetraStereo.Replication.FiberEquality (3.1s)
+info: TetraStereo/Replication/FiberEquality.lean:294:0: 'Replication.Fiber.necessary' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/FiberEquality.lean:295:0: 'Replication.Fiber.required_rivals' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/FiberEquality.lean:296:0: 'Replication.Fiber.realize' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/FiberEquality.lean:297:0: 'Replication.Fiber.unique_direction' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/FiberEquality.lean:298:0: 'Replication.Fiber.gap_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/FiberEquality.lean:299:0: 'Replication.Fiber.classification' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (2170 jobs).
+bounded Lean build: completed [4/4] modules
+replaying TetraStereo.Replication.Fiber
+replaying TetraStereo.Replication.FiberDual
+replaying TetraStereo.Replication.FiberPrefix
+replaying TetraStereo.Replication.FiberEquality
+MemoryPeak=582717440 SwapPeak=0

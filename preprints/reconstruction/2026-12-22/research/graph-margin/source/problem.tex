@@ -1,0 +1,77 @@
+\subsection{The experiment}
+Let \(I\) be a nonempty finite set of \(m\) rivals and \(G=(q_{ij})_{i,j\in I}\) a symmetric matrix of nonnegative integers with zero diagonal. Its edges are the unordered pairs with \(q_{ij}>0\). We allow any finite nonempty set \(J\) of probes. For a table \(g\in\R^{I\times J}\), a word \(w\in\N^J\) has length \(\len=\sum_{s\in J} w_s\) and score vector \(gw\). Here \(0\in\N\). We call \(g\) \emph{legal} if
+\begin{enumerate}
+\item \(g_{is}\le 1\) for every \(i,s\), and at most one entry of each column is positive,
+\item for \(i\ne j\) and every \(w\) with \(\len\le q_{ij}+1\),
+\(\min\{(gw)_i,(gw)_j\}\le0\).
+\end{enumerate}
+A zero weight allows a joint win as early as length two. Repetition is allowed in every test. Losses can have arbitrarily large magnitude.
+
+Write \(\Delta_J\) for the probability simplex. For nonempty words, the vectors \(w/\len\) are precisely the empirical distributions, with denominator \(\len\) before reduction. Define the margin and the strict integer delay by
+\[
+ \G(G)=\sup_{J,g,\,p\in\Delta_J}\min_{i\in I}(gp)_i,
+ \qquad M(G)=\min_{J,g,w}\{\len:gw>0\}.
+\]
+All table optimizations in this paper range over legal tables. Vector inequalities are componentwise. Let \(\Mu(G)\) impose the additional condition that, for each \(i\), all positive entries of row \(i\) have a common value \(c_i>0\). Finally, let \(M_t(G)\) minimize \(\len\) subject to \(gw\ge t\one\) for an integer \(t\ge1\), with arbitrary positive gains allowed.
+
+\subsection{The order formula}
+For a total order \(f\) write \(j<_f i\) when \(j\) precedes \(i\). Define
+\begin{equation}\label{eq:path}
+ a_i(f)=1+\sum_{j<_f i}q_{ij}a_j(f),\qquad
+ P(G)=\min_f\sum_{i\in I}a_i(f).
+\end{equation}
+Orient each edge from the earlier vertex to the later one. The summand \(a_i\) counts directed paths ending at \(i\), weighting each by the product of its edge weights. The singleton at \(i\) has weight one. Indeed, grouping all other paths by their last edge gives \eqref{eq:path}.
+
+\begin{theorem}[Sharp margin and delay]\label{thm:main}
+For every \(G\) as above the supremum is attained, and
+\begin{equation}\label{eq:main}
+ \G(G)=\frac{1}{P(G)},\qquad \Mu(G)=P(G),\qquad M_t(G)=tP(G).
+\end{equation}
+One table with \(m\) probes realizes all three optima. For each legal table \(g\) there is a probability vector \(\pi\in\Delta_I\) such that
+\(\sum_i\pi_i g_{is}\le 1/P(G)\) for every probe \(s\).
+\end{theorem}
+
+\para{The attaining table}
+Take any order and one probe for each vertex. Probe \(j\) scores one on \(j\), scores \(-q_{ij}\) on each later row \(i\), and scores zero on earlier rows. To beat \(j<_f i\) and \(i\) jointly requires a copy of \(j\) and at least \(q_{ij}+1\) copies of \(i\). Thus the table is legal. The word \(a(f)\) scores exactly one throughout. Moreover, induction in the order shows that any strict win on this table uses at least \(a_i(f)\) copies of each \(i\). Choosing a minimizing order and normalizing or multiplying this word gives the attaining examples in \eqref{eq:main}. In particular,
+\begin{equation}\label{eq:upper}
+ M(G)\le P(G).
+\end{equation}
+The converse for arbitrary positive gains is the open question of this paper. A strict win may leave less than one on every row. Even the formula for \(M_1\) therefore leaves a gap.
+
+\begin{figure}[ht]
+\centering
+\begin{minipage}[c]{.39\linewidth}\centering
+\begin{tikzpicture}[x=1cm,y=1cm,vertex/.style={circle,draw=ink,very thick,fill=white,minimum size=7.5mm,inner sep=0pt,font=\bfseries\small,text=ink},edge/.style={-{Stealth[length=2.6mm]},thick,ink},tag/.style={fill=white,inner sep=2pt,font=\small\bfseries}]
+\node[vertex,fill=fog] (a) at (0,1.55) {A};
+\node[vertex] (b) at (1.68,.38) {B};
+\node[vertex] (c) at (1.06,-1.53) {C};
+\node[vertex] (d) at (-1.06,-1.53) {D};
+\node[vertex] (e) at (-1.68,.38) {E};
+\draw[edge,copper,very thick] (e)--node[tag]{3} (a);
+\draw[edge,copper,very thick] (a)--node[tag]{2} (b);
+\draw[edge] (c)--node[tag]{5} (b);
+\draw[edge] (c)--node[tag]{3} (d);
+\draw[edge] (e)--node[tag]{4} (d);
+\end{tikzpicture}
+\end{minipage}\hfill
+\begin{minipage}[c]{.58\linewidth}\centering
+\small
+\begin{tabular}{@{}lrrrrr@{}}
+\toprule
+Order & E & C & A & B & D\\
+\midrule
+Singleton &1&1&1&1&1\\
+One edge &0&0&3&7&7\\
+Two edges &0&0&0&6&0\\
+\midrule
+Copies &1&1&4&14&8\\
+\bottomrule
+\end{tabular}
+\par\medskip
+\(P=5+17+6=28,\quad \G=1/28.\)
+\end{minipage}
+\caption{An optimal order for a weighted pentagon. The sole path with two edges is \(\mathrm E\to\mathrm A\to\mathrm B\). The $14$ copies of B pay for four copies of A at cost two each and one copy of C at cost five, leaving one. Corollary~\ref{cor:cycle} proves that even with unequal positive gains no shorter word wins.}\label{fig:pentagon}
+\end{figure}
+
+\para{Outline}
+Section~\ref{sec:history} locates the question among results on matrix games, directed paths and matchings. Section~\ref{sec:normal} proves Theorem~\ref{thm:main} by eliminating pairs that impose losses in both directions. Section~\ref{sec:active} replaces real coefficients by counts of actual positions and proves sharp unrestricted bounds for several graph families. Section~\ref{sec:gap} shows that a single failure of equality in \eqref{eq:upper} would rule out every additive error bound depending only on the numbers of rivals and probes. Section~\ref{sec:trade} gives a finite convex-hull test for equality on any specified graph with \(P\ge2\).

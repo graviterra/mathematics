@@ -1,0 +1,15 @@
+MemoryMax=4294967296 MemorySwapMax=0
+bounded Lean build: exact topological plan contains 4 modules
+bounded Lean build: dependency selection contains 1 modules
+bounded Lean build: [1/4] TetraStereo/Combinatorics/HistoryCollision.lean
+ℹ [302/302] Built TetraStereo.Combinatorics.HistoryCollision (870ms)
+info: TetraStereo/Combinatorics/HistoryCollision.lean:46:0: 'Graviterra.HistoryCollision.all_directions' depends on axioms: [propext]
+info: TetraStereo/Combinatorics/HistoryCollision.lean:47:0: 'Graviterra.HistoryCollision.mixes_pair' depends on axioms: [propext]
+info: TetraStereo/Combinatorics/HistoryCollision.lean:48:0: 'Graviterra.HistoryCollision.linear' depends on axioms: [propext]
+info: TetraStereo/Combinatorics/HistoryCollision.lean:49:0: 'Graviterra.HistoryCollision.changed' depends on axioms: [propext]
+info: TetraStereo/Combinatorics/HistoryCollision.lean:50:0: 'Graviterra.HistoryCollision.misses' does not depend on any axioms
+info: TetraStereo/Combinatorics/HistoryCollision.lean:51:0: 'Graviterra.HistoryCollision.forced_loss' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (302 jobs).
+bounded Lean build: completed [1/4] modules
+replaying TetraStereo.Combinatorics.HistoryCollision
+MemoryPeak=350261248 SwapPeak=0

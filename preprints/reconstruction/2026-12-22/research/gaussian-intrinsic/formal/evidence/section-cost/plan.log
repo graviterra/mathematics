@@ -1,0 +1,8 @@
+bounded Lean build: exact topological plan contains 6 modules
+bounded Lean build: dependency selection contains 6 modules
+  TetraStereo.Gaussian.QuantPolynomial
+  TetraStereo.Gaussian.ScalarPacking
+  TetraStereo.Gaussian.QuantSectionChains
+  TetraStereo.Gaussian.QuantSectionProfile
+  TetraStereo.Gaussian.QuantSectionCost
+  TetraStereo.Gaussian.QuantSectionInner

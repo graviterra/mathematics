@@ -1,0 +1,10 @@
+Graviterra | Discovery from exact maximum queries
+Rejected all 8 altered certificates
+one probe: d=1 k=1 f=1 queries=1 bound=1 longest=1
+dominated points: d=3 k=1 f=3 queries=8 bound=8 longest=255
+rational pair: d=2 k=2 f=3 queries=8 bound=10 longest=230
+redundant tie: d=2 k=2 f=3 queries=7 bound=10 longest=21
+opening example: d=3 k=5 f=11 queries=33 bound=40 longest=255
+All 273 nonempty binary families in dimensions one through three verified
+four-probes-seven.json: d=4 k=14 f=55 queries=148 bound=166 longest=27007
+four-probes-fourteen.json: d=4 k=15 f=72 queries=173 bound=191 longest=55419

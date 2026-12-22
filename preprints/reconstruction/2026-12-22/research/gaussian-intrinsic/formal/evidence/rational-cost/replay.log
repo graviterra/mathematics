@@ -1,0 +1,211 @@
+MemoryMax=5368709120 MemorySwapMax=0
+bounded Lean build: exact topological plan contains 9 modules
+bounded Lean build: dependency selection contains 9 modules
+bounded Lean build: [1/9] TetraStereo/Gaussian/ScalarPacking.lean
+ℹ [968/968] Built TetraStereo.Gaussian.ScalarPacking (1.4s)
+info: TetraStereo/Gaussian/ScalarPacking.lean:111:0: 'Graviterra.ScalarPacking.decode' depends on axioms: [propext, Quot.sound]
+info: TetraStereo/Gaussian/ScalarPacking.lean:112:0: 'Graviterra.ScalarPacking.packed' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/ScalarPacking.lean:113:0: 'Graviterra.ScalarPacking.packed_total' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/ScalarPacking.lean:114:0: 'Graviterra.ScalarPacking.error_range' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (968 jobs).
+bounded Lean build: [2/9] TetraStereo/Gaussian/QuantWire.lean
+ℹ [968/1163] Replayed TetraStereo.Gaussian.ScalarPacking
+info: TetraStereo/Gaussian/ScalarPacking.lean:111:0: 'Graviterra.ScalarPacking.decode' depends on axioms: [propext, Quot.sound]
+info: TetraStereo/Gaussian/ScalarPacking.lean:112:0: 'Graviterra.ScalarPacking.packed' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/ScalarPacking.lean:113:0: 'Graviterra.ScalarPacking.packed_total' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/ScalarPacking.lean:114:0: 'Graviterra.ScalarPacking.error_range' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [1163/1163] Built TetraStereo.Gaussian.QuantWire (2.3s)
+info: TetraStereo/Gaussian/QuantWire.lean:153:0: 'Graviterra.Quant.response_packed' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/QuantWire.lean:154:0: 'Graviterra.Quant.slice_ray_square' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/QuantWire.lean:155:0: 'Graviterra.Quant.ray_disjoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/QuantWire.lean:156:0: 'Graviterra.Quant.ray_complement' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/QuantWire.lean:157:0: 'Graviterra.Quant.slice_projection' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (1163 jobs).
+bounded Lean build: [3/9] TetraStereo/Gaussian/ScalarCauchy.lean
+ℹ [1026/1026] Built TetraStereo.Gaussian.ScalarCauchy (1.7s)
+info: TetraStereo/Gaussian/ScalarCauchy.lean:158:0: 'Graviterra.ScalarCauchy.projected' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/ScalarCauchy.lean:159:0: 'Graviterra.ScalarCauchy.cancel_transform' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/ScalarCauchy.lean:160:0: 'Graviterra.ScalarCauchy.kernel_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/ScalarCauchy.lean:161:0: 'Graviterra.ScalarCauchy.injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (1026 jobs).
+bounded Lean build: [4/9] TetraStereo/Gaussian/ScalarOrbit.lean
+ℹ [1157/1157] Built TetraStereo.Gaussian.ScalarOrbit (2.3s)
+info: TetraStereo/Gaussian/ScalarOrbit.lean:204:0: 'Graviterra.ScalarOrbit.initial_disjoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/ScalarOrbit.lean:205:0: 'Graviterra.ScalarOrbit.packing' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/ScalarOrbit.lean:206:0: 'Graviterra.ScalarOrbit.no_agreement' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/ScalarOrbit.lean:207:0: 'Graviterra.ScalarOrbit.orbit_same' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/ScalarOrbit.lean:208:0: 'Graviterra.ScalarOrbit.field_separated' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/ScalarOrbit.lean:209:0: 'Graviterra.ScalarOrbit.orbit_rank_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (1157 jobs).
+bounded Lean build: [5/9] TetraStereo/Gaussian/ScalarDegree.lean
+ℹ [1025/1103] Replayed TetraStereo.Gaussian.ScalarCauchy
+info: TetraStereo/Gaussian/ScalarCauchy.lean:158:0: 'Graviterra.ScalarCauchy.projected' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/ScalarCauchy.lean:159:0: 'Graviterra.ScalarCauchy.cancel_transform' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/ScalarCauchy.lean:160:0: 'Graviterra.ScalarCauchy.kernel_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/ScalarCauchy.lean:161:0: 'Graviterra.ScalarCauchy.injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [1199/1200] Replayed TetraStereo.Gaussian.ScalarOrbit
+info: TetraStereo/Gaussian/ScalarOrbit.lean:204:0: 'Graviterra.ScalarOrbit.initial_disjoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/ScalarOrbit.lean:205:0: 'Graviterra.ScalarOrbit.packing' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/ScalarOrbit.lean:206:0: 'Graviterra.ScalarOrbit.no_agreement' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/ScalarOrbit.lean:207:0: 'Graviterra.ScalarOrbit.orbit_same' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/ScalarOrbit.lean:208:0: 'Graviterra.ScalarOrbit.field_separated' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/ScalarOrbit.lean:209:0: 'Graviterra.ScalarOrbit.orbit_rank_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [1200/1200] Built TetraStereo.Gaussian.ScalarDegree (2.1s)
+info: TetraStereo/Gaussian/ScalarDegree.lean:115:0: 'Graviterra.ScalarDegree.wire_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/ScalarDegree.lean:116:0: 'Graviterra.ScalarDegree.relation_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/ScalarDegree.lean:117:0: 'Graviterra.ScalarDegree.generic_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/ScalarDegree.lean:118:0: 'Graviterra.ScalarDegree.total_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (1200 jobs).
+bounded Lean build: [6/9] TetraStereo/Gaussian/QuantEstimate.lean
+ℹ [968/1236] Replayed TetraStereo.Gaussian.ScalarPacking
+info: TetraStereo/Gaussian/ScalarPacking.lean:111:0: 'Graviterra.ScalarPacking.decode' depends on axioms: [propext, Quot.sound]
+info: TetraStereo/Gaussian/ScalarPacking.lean:112:0: 'Graviterra.ScalarPacking.packed' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/ScalarPacking.lean:113:0: 'Graviterra.ScalarPacking.packed_total' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/ScalarPacking.lean:114:0: 'Graviterra.ScalarPacking.error_range' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [1163/1236] Replayed TetraStereo.Gaussian.QuantWire
+info: TetraStereo/Gaussian/QuantWire.lean:153:0: 'Graviterra.Quant.response_packed' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/QuantWire.lean:154:0: 'Graviterra.Quant.slice_ray_square' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/QuantWire.lean:155:0: 'Graviterra.Quant.ray_disjoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/QuantWire.lean:156:0: 'Graviterra.Quant.ray_complement' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/QuantWire.lean:157:0: 'Graviterra.Quant.slice_projection' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [1172/1236] Replayed TetraStereo.Gaussian.ScalarCauchy
+info: TetraStereo/Gaussian/ScalarCauchy.lean:158:0: 'Graviterra.ScalarCauchy.projected' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/ScalarCauchy.lean:159:0: 'Graviterra.ScalarCauchy.cancel_transform' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/ScalarCauchy.lean:160:0: 'Graviterra.ScalarCauchy.kernel_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/ScalarCauchy.lean:161:0: 'Graviterra.ScalarCauchy.injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [1234/1236] Replayed TetraStereo.Gaussian.ScalarOrbit
+info: TetraStereo/Gaussian/ScalarOrbit.lean:204:0: 'Graviterra.ScalarOrbit.initial_disjoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/ScalarOrbit.lean:205:0: 'Graviterra.ScalarOrbit.packing' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/ScalarOrbit.lean:206:0: 'Graviterra.ScalarOrbit.no_agreement' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/ScalarOrbit.lean:207:0: 'Graviterra.ScalarOrbit.orbit_same' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/ScalarOrbit.lean:208:0: 'Graviterra.ScalarOrbit.field_separated' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/ScalarOrbit.lean:209:0: 'Graviterra.ScalarOrbit.orbit_rank_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [1235/1236] Replayed TetraStereo.Gaussian.ScalarDegree
+info: TetraStereo/Gaussian/ScalarDegree.lean:115:0: 'Graviterra.ScalarDegree.wire_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/ScalarDegree.lean:116:0: 'Graviterra.ScalarDegree.relation_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/ScalarDegree.lean:117:0: 'Graviterra.ScalarDegree.generic_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/ScalarDegree.lean:118:0: 'Graviterra.ScalarDegree.total_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [1236/1236] Built TetraStereo.Gaussian.QuantEstimate (2.3s)
+info: TetraStereo/Gaussian/QuantEstimate.lean:156:0: 'Graviterra.Quant.slice_ker' depends on axioms: [propext, Quot.sound]
+info: TetraStereo/Gaussian/QuantEstimate.lean:157:0: 'Graviterra.Quant.error_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/QuantEstimate.lean:158:0: 'Graviterra.Quant.two_slopes' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/QuantEstimate.lean:159:0: 'Graviterra.Quant.Trials.generic' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/QuantEstimate.lean:160:0: 'Graviterra.Quant.Trials.total_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/QuantEstimate.lean:161:0: 'Graviterra.Quant.Trials.lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (1236 jobs).
+bounded Lean build: [7/9] TetraStereo/Gaussian/QuantDegree.lean
+ℹ [968/1237] Replayed TetraStereo.Gaussian.ScalarPacking
+info: TetraStereo/Gaussian/ScalarPacking.lean:111:0: 'Graviterra.ScalarPacking.decode' depends on axioms: [propext, Quot.sound]
+info: TetraStereo/Gaussian/ScalarPacking.lean:112:0: 'Graviterra.ScalarPacking.packed' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/ScalarPacking.lean:113:0: 'Graviterra.ScalarPacking.packed_total' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/ScalarPacking.lean:114:0: 'Graviterra.ScalarPacking.error_range' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [1163/1237] Replayed TetraStereo.Gaussian.QuantWire
+info: TetraStereo/Gaussian/QuantWire.lean:153:0: 'Graviterra.Quant.response_packed' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/QuantWire.lean:154:0: 'Graviterra.Quant.slice_ray_square' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/QuantWire.lean:155:0: 'Graviterra.Quant.ray_disjoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/QuantWire.lean:156:0: 'Graviterra.Quant.ray_complement' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/QuantWire.lean:157:0: 'Graviterra.Quant.slice_projection' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [1172/1237] Replayed TetraStereo.Gaussian.ScalarCauchy
+info: TetraStereo/Gaussian/ScalarCauchy.lean:158:0: 'Graviterra.ScalarCauchy.projected' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/ScalarCauchy.lean:159:0: 'Graviterra.ScalarCauchy.cancel_transform' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/ScalarCauchy.lean:160:0: 'Graviterra.ScalarCauchy.kernel_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/ScalarCauchy.lean:161:0: 'Graviterra.ScalarCauchy.injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [1234/1237] Replayed TetraStereo.Gaussian.ScalarOrbit
+info: TetraStereo/Gaussian/ScalarOrbit.lean:204:0: 'Graviterra.ScalarOrbit.initial_disjoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/ScalarOrbit.lean:205:0: 'Graviterra.ScalarOrbit.packing' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/ScalarOrbit.lean:206:0: 'Graviterra.ScalarOrbit.no_agreement' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/ScalarOrbit.lean:207:0: 'Graviterra.ScalarOrbit.orbit_same' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/ScalarOrbit.lean:208:0: 'Graviterra.ScalarOrbit.field_separated' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/ScalarOrbit.lean:209:0: 'Graviterra.ScalarOrbit.orbit_rank_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [1235/1237] Replayed TetraStereo.Gaussian.ScalarDegree
+info: TetraStereo/Gaussian/ScalarDegree.lean:115:0: 'Graviterra.ScalarDegree.wire_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/ScalarDegree.lean:116:0: 'Graviterra.ScalarDegree.relation_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/ScalarDegree.lean:117:0: 'Graviterra.ScalarDegree.generic_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/ScalarDegree.lean:118:0: 'Graviterra.ScalarDegree.total_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [1236/1237] Replayed TetraStereo.Gaussian.QuantEstimate
+info: TetraStereo/Gaussian/QuantEstimate.lean:156:0: 'Graviterra.Quant.slice_ker' depends on axioms: [propext, Quot.sound]
+info: TetraStereo/Gaussian/QuantEstimate.lean:157:0: 'Graviterra.Quant.error_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/QuantEstimate.lean:158:0: 'Graviterra.Quant.two_slopes' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/QuantEstimate.lean:159:0: 'Graviterra.Quant.Trials.generic' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/QuantEstimate.lean:160:0: 'Graviterra.Quant.Trials.total_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/QuantEstimate.lean:161:0: 'Graviterra.Quant.Trials.lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [1237/1237] Built TetraStereo.Gaussian.QuantDegree (1.0s)
+info: TetraStereo/Gaussian/QuantDegree.lean:153:0: 'Graviterra.Quant.Problem.packing' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/QuantDegree.lean:154:0: 'Graviterra.Quant.Problem.fixed_sharp' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/QuantDegree.lean:155:0: 'Graviterra.Quant.Problem.sharp_degree' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/QuantDegree.lean:156:0: 'Graviterra.Quant.Problem.exact_graph' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (1237 jobs).
+bounded Lean build: [8/9] TetraStereo/Gaussian/QuantRoots.lean
+ℹ [1877/1877] Built TetraStereo.Gaussian.QuantRoots (2.8s)
+info: TetraStereo/Gaussian/QuantRoots.lean:139:0: 'Graviterra.Quant.Reduced.degree' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/QuantRoots.lean:140:0: 'Graviterra.Quant.Reduced.branch' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/QuantRoots.lean:141:0: 'Graviterra.Quant.Reduced.wronskian' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/QuantRoots.lean:142:0: 'Graviterra.Quant.Reduced.simple' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/QuantRoots.lean:143:0: 'Graviterra.Quant.Reduced.branches' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (1877 jobs).
+bounded Lean build: [9/9] TetraStereo/Gaussian/QuantRational.lean
+ℹ [967/1272] Replayed TetraStereo.Gaussian.ScalarPacking
+info: TetraStereo/Gaussian/ScalarPacking.lean:111:0: 'Graviterra.ScalarPacking.decode' depends on axioms: [propext, Quot.sound]
+info: TetraStereo/Gaussian/ScalarPacking.lean:112:0: 'Graviterra.ScalarPacking.packed' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/ScalarPacking.lean:113:0: 'Graviterra.ScalarPacking.packed_total' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/ScalarPacking.lean:114:0: 'Graviterra.ScalarPacking.error_range' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [1162/1272] Replayed TetraStereo.Gaussian.QuantWire
+info: TetraStereo/Gaussian/QuantWire.lean:153:0: 'Graviterra.Quant.response_packed' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/QuantWire.lean:154:0: 'Graviterra.Quant.slice_ray_square' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/QuantWire.lean:155:0: 'Graviterra.Quant.ray_disjoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/QuantWire.lean:156:0: 'Graviterra.Quant.ray_complement' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/QuantWire.lean:157:0: 'Graviterra.Quant.slice_projection' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [1171/1272] Replayed TetraStereo.Gaussian.ScalarCauchy
+info: TetraStereo/Gaussian/ScalarCauchy.lean:158:0: 'Graviterra.ScalarCauchy.projected' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/ScalarCauchy.lean:159:0: 'Graviterra.ScalarCauchy.cancel_transform' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/ScalarCauchy.lean:160:0: 'Graviterra.ScalarCauchy.kernel_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/ScalarCauchy.lean:161:0: 'Graviterra.ScalarCauchy.injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [1233/1272] Replayed TetraStereo.Gaussian.ScalarOrbit
+info: TetraStereo/Gaussian/ScalarOrbit.lean:204:0: 'Graviterra.ScalarOrbit.initial_disjoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/ScalarOrbit.lean:205:0: 'Graviterra.ScalarOrbit.packing' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/ScalarOrbit.lean:206:0: 'Graviterra.ScalarOrbit.no_agreement' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/ScalarOrbit.lean:207:0: 'Graviterra.ScalarOrbit.orbit_same' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/ScalarOrbit.lean:208:0: 'Graviterra.ScalarOrbit.field_separated' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/ScalarOrbit.lean:209:0: 'Graviterra.ScalarOrbit.orbit_rank_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [1234/1272] Replayed TetraStereo.Gaussian.ScalarDegree
+info: TetraStereo/Gaussian/ScalarDegree.lean:115:0: 'Graviterra.ScalarDegree.wire_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/ScalarDegree.lean:116:0: 'Graviterra.ScalarDegree.relation_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/ScalarDegree.lean:117:0: 'Graviterra.ScalarDegree.generic_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/ScalarDegree.lean:118:0: 'Graviterra.ScalarDegree.total_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [1235/1272] Replayed TetraStereo.Gaussian.QuantEstimate
+info: TetraStereo/Gaussian/QuantEstimate.lean:156:0: 'Graviterra.Quant.slice_ker' depends on axioms: [propext, Quot.sound]
+info: TetraStereo/Gaussian/QuantEstimate.lean:157:0: 'Graviterra.Quant.error_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/QuantEstimate.lean:158:0: 'Graviterra.Quant.two_slopes' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/QuantEstimate.lean:159:0: 'Graviterra.Quant.Trials.generic' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/QuantEstimate.lean:160:0: 'Graviterra.Quant.Trials.total_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/QuantEstimate.lean:161:0: 'Graviterra.Quant.Trials.lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [1236/1272] Replayed TetraStereo.Gaussian.QuantDegree
+info: TetraStereo/Gaussian/QuantDegree.lean:153:0: 'Graviterra.Quant.Problem.packing' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/QuantDegree.lean:154:0: 'Graviterra.Quant.Problem.fixed_sharp' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/QuantDegree.lean:155:0: 'Graviterra.Quant.Problem.sharp_degree' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/QuantDegree.lean:156:0: 'Graviterra.Quant.Problem.exact_graph' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [1902/1903] Replayed TetraStereo.Gaussian.QuantRoots
+info: TetraStereo/Gaussian/QuantRoots.lean:139:0: 'Graviterra.Quant.Reduced.degree' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/QuantRoots.lean:140:0: 'Graviterra.Quant.Reduced.branch' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/QuantRoots.lean:141:0: 'Graviterra.Quant.Reduced.wronskian' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/QuantRoots.lean:142:0: 'Graviterra.Quant.Reduced.simple' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/QuantRoots.lean:143:0: 'Graviterra.Quant.Reduced.branches' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [1903/1903] Built TetraStereo.Gaussian.QuantRational (3.5s)
+info: TetraStereo/Gaussian/QuantRational.lean:140:0: 'Graviterra.Quant.value_coefficients' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/QuantRational.lean:141:0: 'Graviterra.Quant.transc_translate' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/QuantRational.lean:142:0: 'Graviterra.Quant.outside' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/QuantRational.lean:143:0: 'Graviterra.Quant.Specialization.trials' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/QuantRational.lean:144:0: 'Graviterra.Quant.Specialization.problem' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/QuantRational.lean:145:0: 'Graviterra.Quant.Specialization.rational' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (1903 jobs).
+bounded Lean build: completed [9/9] modules
+replaying TetraStereo.Gaussian.ScalarPacking
+replaying TetraStereo.Gaussian.ScalarCauchy
+replaying TetraStereo.Gaussian.ScalarOrbit
+replaying TetraStereo.Gaussian.ScalarDegree
+replaying TetraStereo.Gaussian.QuantWire
+replaying TetraStereo.Gaussian.QuantEstimate
+replaying TetraStereo.Gaussian.QuantDegree
+replaying TetraStereo.Gaussian.QuantRoots
+replaying TetraStereo.Gaussian.QuantRational
+MemoryPeak=508088320 SwapPeak=0

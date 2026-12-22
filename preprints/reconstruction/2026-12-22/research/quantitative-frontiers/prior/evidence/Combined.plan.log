@@ -1,0 +1,12 @@
+bounded Lean build: exact topological plan contains 10 modules
+bounded Lean build: dependency selection contains 10 modules
+  TetraStereo.Replication.Fiber
+  TetraStereo.Replication.FiberDual
+  TetraStereo.Replication.MarginPotential
+  TetraStereo.Replication.MarginRounding
+  TetraStereo.Replication.MarginEntropy
+  TetraStereo.Replication.JointCertificate
+  TetraStereo.Replication.MarginCover
+  TetraStereo.Replication.MarginBinomial
+  TetraStereo.Replication.MarginCube
+  TetraStereo.Replication.MarginScores

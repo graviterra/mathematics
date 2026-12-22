@@ -1,0 +1,14 @@
+bounded Lean build: exact topological plan contains 12 modules
+bounded Lean build: dependency selection contains 12 modules
+  TetraStereo.Gaussian.Cone
+  TetraStereo.Gaussian.ConeMeasure
+  TetraStereo.Gaussian.Heat
+  TetraStereo.Gaussian.HeatRate
+  TetraStereo.Gaussian.HeatKernel
+  TetraStereo.Gaussian.Moment
+  TetraStereo.Gaussian.Pattern
+  TetraStereo.Gaussian.Sharp
+  TetraStereo.Gaussian.Sign
+  TetraStereo.Gaussian.SignRows
+  TetraStereo.Gaussian.SignPositive
+  TetraStereo.Gaussian.SignTilt

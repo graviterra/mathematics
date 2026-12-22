@@ -1,0 +1,6 @@
+d=3 T=48..59, all ranks verified in 36 constructions
+d=4 T=57..68, all ranks verified in 48 constructions
+d=5 T=66..77, all ranks verified in 60 constructions
+d=6 T=75..86, all ranks verified in 72 constructions
+d=7 T=84..95, all ranks verified in 84 constructions
+Exhaustive d=3, T=48, all ranks, 20824 vectors per table

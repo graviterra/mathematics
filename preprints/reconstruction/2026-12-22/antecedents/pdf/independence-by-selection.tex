@@ -1,0 +1,455 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[margin=26mm,top=25mm,bottom=25mm,headheight=15pt,headsep=8mm,footskip=13mm]{geometry}
+\usepackage{amsmath,amssymb,amsthm,mathtools,xcolor,fancyhdr,hyperref}
+\usepackage{microtype}
+\definecolor{ink}{HTML}{142C40}
+\definecolor{teal}{HTML}{30578D}
+\definecolor{muted}{HTML}{486071}
+\definecolor{pale}{HTML}{EEF3FA}
+\hypersetup{colorlinks=true,urlcolor=teal,linkcolor=teal,citecolor=teal,pdftitle={Independence by selection and the uniqueness of field objects},pdfauthor={Research note}}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{5pt plus 1pt minus 1pt}
+\setlength{\emergencystretch}{2em}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\sffamily\small\color{muted}GAUSSIAN FILTRATIONS}
+\fancyhead[R]{\sffamily\small\color{teal}Independence and uniqueness}
+\fancyfoot[L]{\sffamily\footnotesize\color{muted}Research note \enspace / \enspace 20 December 2026}
+\fancyfoot[R]{\sffamily\small\color{teal}\thepage}
+\renewcommand{\headrulewidth}{0.35pt}
+\renewcommand{\headrule}{\color{teal}\hrule width\headwidth height\headrulewidth}
+\newcommand{\R}{\mathbb R}
+\newcommand{\E}{\mathbb E}
+\newcommand{\PP}{\mathbb P}
+\newcommand{\one}{\mathbf 1}
+\newcommand{\rk}{\operatorname{rk}}
+\newcommand{\bv}{\boxplus}
+\newcommand{\ang}[2]{\langle #1,#2\rangle}
+\newcommand{\norm}[1]{\lVert#1\rVert}
+\newcommand{\sect}[2]{\par\noindent{\color{teal}\sffamily\bfseries\large #1\quad}{\color{ink}\bfseries\Large #2}\par\medskip}
+\newcommand{\head}[1]{\par\smallskip\noindent{\color{teal}\bfseries #1}\enspace}
+\newcommand{\paper}[2]{\href{https://www.ulam.ai/archive/shtukas-over-spec-z.pdf\#page=#1}{#2}}
+\newcommand{\result}[1]{\par\smallskip\begingroup\setlength{\fboxsep}{9pt}\noindent\colorbox{pale}{\parbox{\dimexpr\linewidth-2\fboxsep\relax}{#1}}\par\endgroup\smallskip}
+\allowdisplaybreaks[1]
+\raggedbottom
+\linespread{1.08}
+\begin{document}
+\color{ink}
+\thispagestyle{plain}
+{\sffamily\bfseries\color{teal} RESEARCH NOTE \quad / \quad 20 DECEMBER 2026}\par
+\vspace{2mm}
+{\fontsize{24}{28}\selectfont\bfseries Independence by selection\\ and the uniqueness of field objects\par}
+\smallskip
+{\large\color{muted}Gaussian filtrations over a field \quad / \quad A companion to the height argument}\par
+\vspace{2mm}
+Suppose the geometric laws of nested information hold on one rank structure. No independence is given for subspaces built from disjoint experiments. Can one arrange exact independence for \emph{every} such pair of constructions, simultaneously and in every matrix size?
+
+\result{\textbf{Theorem A.} Fix a field and the coordinate universe of \paper{11}{Definition 4.1 of \emph{Shtukas over Spec Z}}. The following existence statements are equivalent.
+\begin{enumerate}
+\item A mass-one field structure with the stated action and filtration assignment satisfies just relabeling (O1) and the chain law (O2).
+\item A field object satisfies all of (O1)--(O7), exact matrix independence (A2) and density (A3).
+\end{enumerate}
+If the input already satisfies (O1)--(O7), the new realization can retain \textbf{every two-flag law}, including the covariances of all incomparable paths.}
+
+We obtain this by maximizing ranks of homogeneous solution spaces. When a distant observation splits the ambient space into a subspace and a quotient, the weighted average of their solution ranks can only increase. At a suitably chosen table there is no room for this increase. The equality case gives independence, even when neither family of observations has a common splitting.
+
+\head{A consequence for two coins.} Whatever values the field axioms permit for the pairing of AND with the first bit, imposing (A2) and (A3) leaves that set unchanged. We also identify the largest possible pairing with a linear optimization over the two initial laws. We do not evaluate the optimum here.
+
+\head{Uniqueness.} In the literal categories of Definitions 4.1 and 5.2, we give negative answers to the two parts of \paper{54}{Question 2}, with the isomorphism convention made explicit in Section 9. The arithmetic example can keep \emph{all} reductions and the entire global object fixed. The examples use extra ambient structure. Uniqueness after generation requirements are imposed is a stronger problem.
+
+\head{Scope.} Theorem A changes the realization. It neither proves that every original table factors nor constructs the starting chain data from nothing. Over $\mathbb Q$ it reaches (A1)--(A3), without constructing (A4)--(A6). These are written arguments, without Lean verification.
+
+\newpage
+\sect{1}{The observable data}
+Use the field, coordinate universe, distinguished spaces, dimension axioms (D1)--(D5) and group action of \paper{4}{Ulam.ai, Sections 2--4}. A \emph{chain model} here has this underlying structure and satisfies (O1),(O2). A \emph{field object} has all seven laws. A construction starts from upper cuts $F(x)^t$ of admissible paths and zero spaces, and uses finite sums, intersections, scalar matrix images and inverse images. Its support is any finite set supporting its inputs. On separate supports, (A2) asks for
+\[
+ \dim(S\boxtimes T)=\dim S\,\dim T.
+\]
+For $S\subseteq W^a$ and $T\subseteq W^b$, the box consists of arrays with columns in $S$ and rows in $T$. We also use (A3), density of the constructions in the rank metric. Over any field these denote the same formulas as in \paper{13}{Definition 5.2}.
+
+\head{A solution test.} For cuts $U_i$ or whole spaces, put
+\[
+ C=\prod_{i=1}^m U_i,\quad D=C\cap\ker v,\quad
+ d(D)=\sum_i\dim U_i-\dim vC .                              \tag{1}
+\]
+Here $v$ is any scalar matrix. A general construction has the form $T=\pi D$. Use a separate variable for each occurrence of each input and each intermediate result. Sums and intersections introduce addition and equality constraints. Images introduce witnesses, and inverse images use the defining equation. Include output variables in the system. Thus
+\[
+ d(T)=d(D)-d(E),\qquad E=D\cap\ker\pi .
+\]
+Both $D$ and $E$ are solution tests. This explains why maximizing a list of such tests can control the entire table of construction ranks.
+
+\head{Inputs from the height argument.} We use the companion note \emph{Heights and Gaussian shifts in the filtration axioms} (H), Sections 1--4.1. Its results for a chain model are as follows.
+\begin{itemize}
+\item Disjoint paths add by the two-flag sum $\bv$. Their pairing is zero. Nonnegative combinations of paths in one chain use ordinary addition of quantile functions.
+\item For every construction $S\subset W^a$ and every external path cut $U$, meaning one supported away from $S$, we have
+\[
+ \dim(S\cap U^a)=\dim S\,\dim U.                             \tag{2}
+\]
+\end{itemize}
+The second statement treats one external cut at a time. The issue is whether it survives \emph{all} external systems of equations and projections. Equation (1) makes that an exact lifting problem.
+
+\newpage
+\sect{2}{Why the space of tables is compact}
+Fix $K$. For every finite term $T$ of arity $a$ record one number $d(T)\in[0,a]$. Use a set of representatives of finite index sets. We will use two compact convex classes of such tables.
+\begin{enumerate}
+\item All chain models.
+\item All field objects with a specified attainable family of pair laws.
+\end{enumerate}
+Here the pair laws include the intersections of all two cuts at all thresholds. The second class fixes no ranks on triples except those forced by the other requirements.
+
+\head{Closed linear constraints.} Require the dimensions of zero and whole, monotonicity for every universally valid inclusion of terms in vector spaces over $K$, modularity, and
+\[
+ d(tA+B)-d(B)=d(A)-d(A\cap t^{-1}B).
+\]
+Require nesting of cuts in the directed rank sense $d(A)=d(A\cap B)$ for a required $A\subseteq B$. Impose all translated term rank identities for (O1) and the prescribed rectangle ranks of (O2). In class 2 add all specified pair ranks and the matrix identities (O7). Include the triangle inequalities and nonexpansion in each argument of the operations for
+\[
+ \delta(A,B)=d(A)+d(B)-2d(A\cap B).
+\]
+These inequalities follow from modularity and the displayed matrix identity in every realization. For images, for example, the common image of the intersection is contained in the intersection of the images. For inverse images apply the matrix identity to the preimage of the first space against the second space. Universal term equalities are imposed in both directions.
+
+Take the quotient by zero distance and its metric completion in each arity. Operations extend by nonexpansion, so the identities survive. Dimension extends since its change is bounded by distance. On nested terms the distance is exactly rank difference. Thus order is separated, and bounded monotone sequences converge to their supremum or infimum as required by (D5). Defining relative rank by $d(A)-d(A\cap B)$ gives (D1)--(D4). These complete metric lattices can be represented by actual subspaces, as detailed on the next page.
+
+The group acts by relabeling terms, hence by isometries of the completion. The cut families are flags by nesting, the prescribed marginal laws and strict rank continuity. Zero paths use their exact degenerate distributions. We set $F$ equal to zero on inadmissible paths, which carry no required data. Both classes therefore have realizations satisfying (A3). Compactness and convexity follow from the closed linear constraints on a product of compact intervals. The representation step is essential here, since the spaces are required to be subspaces of a single vector space.
+
+\newpage
+\sect{2.1}{Realizing the completed data}
+For completeness, we give the argument behind the term realization used in the project's \emph{Extension} note. It is also valid over uncountable fields. It does not assert approximation by finite-dimensional spaces.
+
+Call an element of the completed lattice in arity $n$ a type for an $n$-tuple. Assign types to finite lists of distinct formal symbols, consistently under coordinate projections and reorderings. A tuple of linear combinations of the symbols has the type given by its matrix image from a list of the symbols involved. This is independent of enlarging the list by the projection identities. Start with a separate tuple of each possible type, using products between tuples and projections within them.
+
+For any tuple $b$ of combinations and any type $U$ with the type of $b$ contained in $tU$, we want witnesses $y$ of type contained in $U$ with $ty=b$. Introduce fresh symbols for $y$. On an old list of type $A$ containing the symbols of $b$, write $b=sz$ for the old tuple $z$. Give the enlarged list the type of the intersection of $A\times U$ with $sz=ty$. Its projection onto old coordinates is still $A$, by
+\[
+ \operatorname{pr}_1\{(z,y)\in A\times U:sz=ty\}
+           = A\cap s^{-1}(tU).
+\]
+This is a universal term identity. It remains true after completion. Impose any finite number of such witness requests simultaneously using separate tuples of new symbols. Forgetting one request does not constrain the others, by the same identity. Enlarging the old list and then projecting also preserves the assigned type, since the extra constraints use only the retained old variables. Partial witness lists are handled by projection. This gives a coherent next stage. Repeat in countably many rounds.
+
+Quotient the free vector space on the symbols by the combinations with zero type. Such combinations form a subspace by the product and image identities. Changing a tuple by one with zero type leaves its type unchanged, since the joint type lies in the product with zero. Interpret each $U$ by tuples whose type lies inside $U$. These form a subspace, again by the product and image rules. Meets and preimages are preserved by definition. Images are preserved by the witnesses, and sums by images of products. The initial tuple of each type reflects inclusion. This realizes the full completed structure.
+
+\head{The other object laws.} (O4) and (O5) follow from (O2) by H, Section 2. For (O6) translate the jump times of two paths on a common support by the same real parameter. Each runs on a complete geodesic by (O2), staying a fixed distance from the translated zero path on that support. Distance between the two geodesics is convex by the squared interpolation inequality of H, Section 1, and bounded above on the whole line. Hence it is constant. The formula for nonnegative lifts is addition on one chain. This completes the check of class 2.
+
+\newpage
+\sect{3}{What survives conditioning}
+Fix a construction $S\subset W^a$ on a reserved block, $s=d(S)$. Work on the coordinates outside the block. For a flag $X$ write $X^{\oplus a}$ for its identical copies in $W^a$. Use unnormalized dimension on $W^a$ for pairings. Equation (2) gives
+\[
+ \ang{\one_S}{X^{\oplus a}}=0
+\]
+for every external path flag, by centering. We need more for those pairs $X,Y$ whose joint laws are prescribed in the class under consideration.
+
+A family is compatible when every finite grid of its cuts admits a simultaneous splitting with the ranks of upper sets given by a joint law. Two flags always qualify. The equality lemma of H, Section 4, says that one can adjoin a test flag to a compatible list if its pairing with the sum equals the sum of its pairings with the entries. All these statements allow finite positive ambient mass by normalization.
+
+\head{Chain pairs.} For comonotone inputs on a common support, every positive weighted sum is itself a path flag, by (O2) and interpolation on that chain. Thus the pairing with $\one_S$ of the sum is zero. The equality lemma adjoins $\one_S$ to $X^{\oplus a},Y^{\oplus a}$. In this common law, every positive weighted sum has the same distribution conditional on $S$ as unconditionally, by (2). The two-score moment generating functions are finite everywhere by the Gaussian marginals and H\"older's inequality. Agreement on the open positive quadrant determines the joint law. This proves independence of the pair from $S$ in class 1.
+
+\head{A useful equality test.} Let a binary tree of sums have root $B$ and leaves $L_i$. The bound
+\[
+ \norm B^2\ge\sum_{i,j}\ang{L_i}{L_j}
+\]
+follows from the sum norm formula and superadditivity. Equality implies joint compatibility of the leaves. Indeed it forces equality in the two subtrees and in every cross estimate. Let their compatible lists be $X_i,Y_j$. First adjoin the total of the $X$ list to the $Y$ list using the equality lemma. Now adjoin the $Y_j$ successively to the original $X$ list. At each step the pairing with the current total is additive, since the total of $X$ is compatible with all the $Y$ entries and the separate cross estimates are equalities. This proves the assertion inductively without assuming associativity of arbitrary flag sums.
+
+For class 2 we must handle even two incomparable paths. Here we will use replication and the prescribed joint Gaussian law. This extra step is needed only to retain the input pair data, not for the first existence implication.
+
+\newpage
+\sect{3.1}{Preserving every prescribed Gaussian pair}
+Take any external pair $(X,Y)$ in class 2. Form $n$ disjoint copies $(X_j,Y_j)$ of this experiment outside the reserved block. For the tree first summing the $X_j$, then the $Y_j$ separately, then combining these totals, (O7) gives
+\[
+ \left\|\left(\mathop{\bv}_j X_j\right)\bv
+             \left(\mathop{\bv}_j Y_j\right)\right\|^2
+      =n\norm{X\bv Y}^2 .
+\]
+Use the two equal scalar columns to recover intersection ranks by modularity after normalized replication. The unnormalized totals consequently have the scaled pair law. Across different blocks pairings vanish. Thus the displayed quantity is exactly the sum of all ordered leaf pairings. Section 3 puts all $2n$ flags on a common grid.
+
+Set $B=(X\bv Y)^{\oplus a}$ and $b=\ang{\one_S}B$. By (2) and superadditivity $b\ge0$. The grid allows regrouping by copies. Each copy pairs to $b$ by symmetry, so
+\[
+ 0\le nb\le \sqrt{s}\sqrt n\,\norm B .
+\]
+Letting $n$ grow gives $b=0$. The equality lemma adjoins $\one_S$ to the pair. In fact it adjoins it to the whole list of copies. Apply the same zero-pairing conclusion to the pair of the two totals, which are themselves external path flags.
+
+In the resulting rank law, normalized to mass one, put $H_i=\exp(uX_i+vY_i)$ for arbitrary real $u,v$, suppressing identical powers. The sum of two different score pairs divided by $\sqrt2$ has exactly the original pair law by (O7). That pair is centered Gaussian. Hence
+\[
+ \E H_i H_j=(\E H_1)^2\quad(i\ne j),\qquad
+ \operatorname{Var}\left(n^{-1}\sum_i H_i\right)
+       =\operatorname{Var}(H_1)/n .
+\]
+The indicator of $S$ is fixed by copy permutations. Test the average against it and use Cauchy--Schwarz. As $n$ increases, the joint law of $\one_S,X_1,Y_1$ stays fixed. It follows that $\E(\one_S H_1)=(s/a)\E H_1$. Thus $S$ and the whole pair are independent in their rank law.
+
+\head{Why the quotient is safe.} On this grid, taking intersections with $S$ or projecting modulo $S$ computes respectively the law on the event and on its complement. In particular the projected pair intersection is the projection of the original intersection. This follows from distributivity on each finite grid and is potentially false for arbitrary subspaces. We have proved it for exactly the pairs needed to preserve the defining laws.
+
+\newpage
+\sect{4}{The one-sided inequality}
+Suppose $0<s<a$. From a table $d$ in either class, make two structures on the remaining coordinates, using
+\[
+ W_R=S,\qquad W_Q=W^a/S .
+\]
+In arity $m$ take the distinguished intervals below $S^m$ and above $S^m$, respectively, in $W^{am}$. In the second interval pass to the quotient. Normalize the old relative dimensions by $s$ and $a-s$ respectively. Replace each external input cut $U$ by
+\[
+ U_R=U^a\cap S,\qquad U_Q=(U^a+S)/S .
+\]
+Call the resulting tables $d_R,d_Q$.
+
+These are linear structures. Preimages on the restriction are intersected with the source power of $S$. Images on the quotient have the target power added before projecting. The dimension identity (D3) follows by using the original formula with these choices. The order, separation and monotone limits pass to the intervals. The cuts have the correct marginal laws and hence the required endpoints and left continuity by strict dimension.
+
+Identify the remaining universe with the original one by a bijection of coordinates preserving alphabet sizes. Every finite comparison with the old table is unchanged by this move, since on a finite set the bijection extends to a finite permutation. The new action is the old action away from the reserved block. The required pairs survive by Section 3. In class 2 the full (O7) passes too. Every new construction is an old finite construction using the fixed $S$, with quotient ranks computed by subtraction of the fixed subspace. Original (O7) preserves all finite ranks by (1), and one can keep the support of $S$ as an extra block with copy count one. Both tables therefore belong to the initial class.
+
+\head{A solution can gain witnesses after projection.} Take a solution test $D$ outside the reserved block as in (1). Write $D^{[a]}$ for $a$ parallel copies with variables grouped by column. The restriction gives $D_R=D^{[a]}\cap S^m$. The image of $D^{[a]}$ in $(W^a/S)^m$ lies inside $D_Q$. Rank subtraction gives
+\result{\[
+ \Delta(S,D)=s\,d_R(D)+(a-s)d_Q(D)-a\,d(D)\ \ge\ 0.           \tag{3}
+\]
+The difference is exactly the unnormalized rank of quotient solutions that fail to lift to original solutions. Equality is equivalent to surjectivity by strict rank.}
+Averaging the two conditional tables therefore need not reproduce the old table. The sign of their discrepancy is what permits the next step.
+
+\newpage
+\sect{5}{Select once, lift every solution}
+Well order the solution tests. Starting with the chosen nonempty compact class of tables, maximize the first rank, then maximize the next among previous maximizers, and continue. At limit stages intersect all preceding sets. These intersections are nonempty by compactness. Take a table $d$ surviving every stage. All solution ranks together determine the table by (1).
+
+For \emph{each} choice of $S$ as above, both conditional tables survive every stage. This is a transfinite induction. If they have survived to the current stage, neither can exceed the next maximum. Their weighted average is at least that maximum by (3) applied to the final table. Both equal it, and $\Delta(S,D)=0$ at this step. At a limit stage, survival follows by intersection. Thus
+\[
+ d_R=d_Q=d,\qquad
+ D^{[a]}\longrightarrow D_Q\text{ is onto for every solution test }D.
+\]
+No choice of a separate maximizing table for each $S$ has been made.
+
+\head{The step from equations to arbitrary outputs.} Let $T=\pi D$ have arity $b$ on the external block. Set $E=D\cap\ker\pi$. For an array $y\in S\boxtimes T$, choose $x\in D^{[a]}$ with $\pi x=y$. Its quotient class $\bar x$ lies in $E_Q$, since $y$ becomes zero there. Apply surjectivity to the \emph{augmented} solution test $E$. Lift $\bar x$ to $e\in E^{[a]}$. Now
+\[
+ x-e\in D^{[a]}\cap S^m=D_R,\qquad \pi(x-e)=y .
+\]
+The reverse inclusion is immediate, so $S\boxtimes T=\pi D_R$. Taking ranks yields
+\[
+ \boxed{\dim(S\boxtimes T)=s\,d_R(T)=d(S)\,d(T).}             \tag{4}
+\]
+If $s=0$ or $s=a$ this follows directly. Neither block was limited to a fixed number of paths or a compatible family. This proves (A2).
+
+\head{What has been obtained.} Every nonempty class in Section 2 contains an independent realization. Section 2 also gives (A3). In class 2 this proves the entire pair-preservation assertion of Theorem A. In class 1 it gives an independent chain model. We next derive the remaining two laws (O3) and (O7) in a limit of that model.
+
+The proof deliberately keeps the distinction between a table and its realization. The selected table can differ on higher ranks from an initial table supplying consistency. Exact independence of the initial table is a separate assertion.
+
+\newpage
+\sect{6}{Gaussian pairs from independent blocks}
+Use the independent chain model selected in class 1. For each $N$ identify the coordinate universe with $N$ disjoint copies of itself, preserving alphabet sizes. Each fixed placement of a finite diagram is implemented by a finite relabeling. With $H_N=\sum_{j=1}^N j^{-1}$ define
+\[
+ w_j=(j H_N)^{-1/2}\ (1\le j\le N),\qquad
+ x[w]=\sum_{j=1}^N w_j x_j,\qquad F_N(x)=F(x[w]).
+\]
+The $x_j$ are copies of $x$ on those blocks. The same placements are used throughout a diagram. Diagonal relabeling across the $N$ copies gives (O1). Every construction on a block now uses its enlarged block, so (A2) still holds.
+
+\head{Product of two-flag grids.} We detail a consequence of (A2). On each of two disjoint supports take a compatible finite grid of cuts, with spaces $U_I,V_J$ for upper sets. Then
+\[
+ \dim(U_I\cap V_J)=\dim U_I\,\dim V_J .
+\]
+Intersection with any one of these spaces distributes over upper-set sums on the other grid. This follows by applying the formula to two sets, their union and intersection, then using modularity. In a product upper set, write $J_e$ for its second-grid fiber above first-grid cell $e$. Add $U_{\ge e}\cap V_{J_e}$ in an order with higher cells first. Its overlap with earlier terms is exactly $U_{>e}\cap V_{J_e}$. One inclusion follows from the earlier first-grid prefix, the other from distribution and $J_f\supseteq J_e$ for $f>e$. Hence each increment is the first-cell mass times the second-fiber mass. This proves the product law and joint splitting. Iterate over blocks and use monotone cut limits. All finite upper-set spans used before taking limits are constructible.
+
+In particular the law for $F_N(x),F_N(y)$ is the law of
+\[
+ \sum_{j=1}^N w_j (X_j,Y_j)
+\]
+for independent copies of the original two-flag law, even if the original pair is incompatible with some third flag. The weights have squared sum one, so each covariance is unchanged. Every original chain pair is Gaussian and therefore retains its exact law. This proves (O2) at each stage. The two weighted product paths need not themselves lie on one chain.
+
+For any original pair and any real linear combination $L$ of its two scores, the Lindeberg sum at $\epsilon>0$ is bounded by
+$\E[L^2\one_{\{|L|>\epsilon/\max_j w_j\}}]$, tending to zero. The triangular array central limit theorem gives the Gaussian limit with the original covariance, including degenerate cases.
+
+\newpage
+\sect{6.1}{One limit for all replication tests}
+For a fixed replication count $q$ the ordered list of weights after copying is
+\[
+ (D_q w)_j=q^{-1/2}w_{\lceil j/q\rceil}
+\]
+with zero extension. On the first $N$ slots $D_qw\le w$ coordinatewise. Both lists have norm one. Thus
+\[
+ \|D_qw-w\|_2^2
+ \le 2\left(1-\frac{H_{\lfloor N/q\rfloor}}{H_N}\right)
+ \longrightarrow0 .                                          \tag{5}
+\]
+This is the logarithmic weight argument used in the project's replication note.
+
+Take one datum of (O7) with disjoint sources $I_j$, counts $q_j$, component paths $x_{ij}$ and scalar columns $v_i$. Compare the two systems after the preceding $N$-copy embedding. Each source contributes weights $w$ on one side, $D_{q_j}w$ on the other. Pad by unused blocks. The copy identifications in Definition 4.1 transport the whole block and its complement relations, hence identify the component chain by a single bijection of each finite block. A single permutation of a finite common enlargement realizes all these block matchings simultaneously for every column. Any unused equal-size remainders can be matched arbitrarily. Zero weights insert precisely the unused-coordinate convention, also at nonpositive times.
+
+By the disjoint coefficient isometry of H, Section 3, the squared distance of column $i$ after matching is
+\[
+ \sum_j \|x_{ij}\|^2\,\|D_{q_j}w-w\|_2^2 .
+\]
+For flags $P,Q$ and fixed threshold $b$, the two-flag measure gives
+\[
+ \delta(P^b,Q^b)\le \PP(|P-b|\le\epsilon)+d(P,Q)^2/\epsilon^2 .
+\]
+Each nonconstant column has a fixed continuous Gaussian marginal by (O2). A zero-variance column is literally zero on both sides. Thus all cut errors tend to zero, and the column sum rank error is at most their sum. This proves asymptotic (O7) for every fixed datum, including heterogeneous copy counts.
+
+\head{Take one joint cluster point.} Use a common subnet of all term ranks, in the compact product of Section 2. The Gaussian limits of Section 6 give (O3) at every pair of thresholds. A zero marginal has its exact deterministic cut throughout. Relation (5) gives (O7). The box identities pass to the limit because each is a polynomial equation on finitely many ranks. Realize the resulting table by Section 2.1, obtaining (A3) as well. This proves Theorem A. \hfill$\square$
+
+
+\newpage
+\sect{7}{Optimizing the two-coin pairing}
+For paths $x,y$ write $[x,y]$ for the covariance of the two flag scores. In a chain model both marginal laws are prescribed and centered. Their joint law need not be Gaussian.
+
+\result{\textbf{Theorem B.} For any finite list of path pairs and any $b_i\ge 0$, if a chain model exists then
+\[
+ \max_{\text{chain models}}\sum_i b_i[x_i,y_i]
+  =\max_{\substack{\text{field objects}\\\text{with (A2),(A3)}}}
+                  \sum_i b_i[x_i,y_i].
+\]
+The left side is a continuous affine optimization on the compact convex set of Section 2. The right side attains the same value with all the nonlinear independence identities imposed.}
+
+Indeed clip the two scores to $[-M,M]$ and round down on a mesh dividing this interval. Each resulting score is a constant plus a sum of upper-cut indicators with positive coefficients. Thus the expected product is a nonnegative combination of two-cut intersections plus constants, since the marginal ranks are fixed. Each intersection is a solution test, by equating two variables. The error tends uniformly to zero as the mesh shrinks and the cutoff grows, by Cauchy--Schwarz and the two fixed marginal second moments. This also proves continuity in the table topology.
+
+Consequently for $f(d)=\sum_i b_i[x_i,y_i]$,
+\[
+ a f(d)\le s f(d_R)+(a-s)f(d_Q).
+\]
+Maximize $f$ first in Section 5. The two conditional tables again survive this first stage. Continue through all solution ranks as before, then apply Sections 6--6.1. Every covariance of the selected model survives that last passage. This proves the equality. \hfill$\square$
+
+\head{The AND example.} Put $x=Z\land W$, $y=Z$ for independent fair bits, viewed as observation partitions. The largest possible $[x,y]$ is therefore the optimum of the linear rank constraints for just (O1),(O2). This is an infinite optimization. The sign argument gives no analogous minimization over chain models.
+
+For the full field axioms, Section 5 in class 2 is stronger. For \emph{each} attainable value of $[x,y]$, even after prescribing every other pair law, there is an independent dense realization. Thus a uniqueness or nonuniqueness proof for the numerical pairing cannot distinguish the field axioms by adding (A2),(A3) alone.
+
+\newpage
+\sect{8}{Which tables factor?}
+Fix either class of Section 2. Write $\mathcal P$ for the tables at which \emph{every} quotient solution lifts for every disjoint $S,D$. Write $\mathcal I$ for the tables satisfying (A2). The next result distinguishes existence of an independent realization from independence of a specified realization.
+
+\result{\textbf{Theorem C.} $\mathcal P$ is a closed face. Its extreme points are exactly $\mathcal I$. Each table in $\mathcal P$ is the barycenter of a unique regular Borel probability measure on $\mathcal I$. Every table in the original class is dominated on all solution ranks simultaneously by some table of $\mathcal P$.}
+
+Indeed, the numerator of the restricted solution rank is $d(S\boxtimes D)$. The quotient image of $vC$ has unnormalized rank $a\,d(vC)-d(S\boxtimes vC)$. Using (2) on the individual columns, (3) becomes
+\[
+ \Delta(S,D)=d(S\boxtimes D)+d(S\boxtimes vC)
+                     -d(S)\sum_i d(U_i).
+\]
+This includes the trivial endpoint cases. The last sum is a prescribed constant, hence this is a continuous affine nonnegative functional. Its zero set is a closed face. Intersect over all tests. Equation (1) gives $\mathcal I\subseteq\mathcal P$.
+
+At a table in $\mathcal P$ every conditioning gives a genuine convex decomposition
+\[
+ d=(s/a)d_R+(1-s/a)d_Q
+\]
+on solution tests and therefore on every term by subtraction. Both tables belong to the same face. If $d$ is extreme in $\mathcal P$, both agree with $d$, and the lifting argument of Section 5 gives (A2).
+
+\head{Simultaneous domination.} Above a given table impose lower bounds equal to each of its solution ranks. In this nonempty compact subset maximize solution ranks successively, as in Section 5. The resulting table cannot be improved on one solution rank while weakly increasing all the others. At this table the \emph{average} of the two conditional tables still lies in the subset, by (3). Hence every defect vanishes. This argument does not require the individual conditional tables to satisfy those lower bounds.
+
+Thus even outside the face, a single mixture of independent realizations can improve or preserve every solution rank at once. We next establish existence and uniqueness of the representing measure on the face.
+
+
+\newpage
+\sect{8.1}{A variance test for universal independence}
+The set $\mathcal I$ is compact by its polynomial equations. By Krein--Milman, $\mathcal P$ is the closed convex hull of its extreme points and hence of $\mathcal I$. Barycenters of regular Borel probabilities on $\mathcal I$ form a compact set by weak-star compactness, so every member of $\mathcal P$ has such a representation.
+
+Every mixed moment of the coordinate functions on $\mathcal I$ is already a single term rank. Relocate the specified terms to disjoint blocks and iterate $\boxtimes$. By (A2) the resulting rank is the product, including when a term is repeated. A barycenter therefore determines all these moments. The coordinate polynomials separate points and include constants, so real Stone--Weierstrass gives uniqueness of the measure. In particular a point of $\mathcal I$ has its own point mass as unique representation and is extreme. This proves Theorem C. \hfill$\square$
+
+\result{\textbf{Corollary.} In either nonempty class, every table satisfies (A2) if and only if there is exactly one table. More quantitatively, if a solution rank ranges from $L$ to $H$, then some table has
+\[
+ d(D\boxtimes D')-d(D)^2\ \ge\ (H-L)^2/4,
+\]
+where $D'$ is a relocated copy on a disjoint block.}
+
+Uniqueness implies independence by Section 5. For the converse any two different tables differ on a solution test by (1). At a maximizer of that test condition on $S=D'$ and use (3). Both conditional solution ranks are at most $H$, so the restricted rank is $H$, giving $d(D\boxtimes D')=H^2$. At a minimizer the restricted solution rank is at least $L$, giving $d(D\boxtimes D')\ge L^2$. Trivial conditioning cases have equality directly. The half mixture of the two tables gives the claimed bound by subtraction.
+
+\head{What uniqueness means here.} In class 2 the entire Gaussian pair kernel is fixed. If there is any remaining freedom in ranks of finite constructions, there must be a failure of independence somewhere in that class. For dense realizations equality of all term ranks induces an isometry on each generated lattice by the formula for $\delta$, extending to its completion. It preserves all matrix operations, admissible cuts and the action. This identifies the generated lattice data. The ambient vector space is a separate issue.
+
+
+\newpage
+\sect{9}{Question 2 and the meaning of isomorphism}
+\paper{54}{Question 2} asks whether the axioms determine a field object up to isomorphism, and whether an arithmetic object is unique. For linear structures we use the morphisms in \paper{4}{Definition 2.1}. For objects we require isomorphisms of the displayed data, preserving the relative dimensions, the named operations, the actions, the flags and the comparison maps. We allow compatible isomorphisms of the global and reduction objects. Primes are labeled. The paper gives no separate definition of arithmetic isomorphism. The distinctions below also obstruct stricter isomorphisms induced by ambient module isomorphisms.
+
+\result{\textbf{Theorem D.} Over any field admitting one field object there are at least continuum many pairwise nonisomorphic field objects, even with all finite construction ranks fixed. From one arithmetic object one obtains at least continuum many pairwise nonisomorphic arithmetic objects, fixing the entire global object, all reductions and all reduction maps. The same holds for shtukas in Definition 5.3.}
+
+\head{Fields.} Start with a dense realization as in Section 5. For $0<t\le 1/2$ take the ambient space $W\oplus W$ with distinguished spaces all direct pairs $(A,B)$ in each arity and rank $t\,d(A)+(1-t)d(B)$. Use the diagonal flags and componentwise action. The linear laws hold coordinatewise, with positive weights ensuring separation and monotone convergence. The filtration space has weighted sum of squared distances. Thus diagonal midpoints satisfy the required inequality even against nondiagonal test flags. All seven laws hold, and every construction is diagonal with its previous rank. This even preserves (A2).
+
+An invariant of the doubled object is
+\[
+ \sup_{P\in\mathrm{Sub}(*)}\ \inf_{C\in\mathrm{Con}(*)}\delta(P,C)=t .
+\]
+For $(A,B)$ approximate $B$ by a construction in the original model. The first coordinate contributes at most $t$, since the diameter in arity one is at most one. For $(W,0)$ the distance to a diagonal construction $(C,C)$ is $t+(1-2t)d(C)\ge t$. This proves the formula and distinguishes every parameter. It also exhibits exactly how density fails.
+
+\newpage
+\sect{9.1}{A minimal local structure}
+Fix a prime $\ell$ of an arithmetic object. Keep its ambient module and all other objects fixed. Consider subfamilies of the distinguished sorts $\mathrm{Sub},\mathrm{Cl},\mathrm{Lat}$ of \paper{12}{Definition 5.1} in every arity. Require the following closure properties.
+\begin{itemize}
+\item Retain all required constants, including zero and top in $\mathrm{Sub}$, the powers of $o$ in $\mathrm{Lat}$, all $\mathrm{sp}$ values in $\mathrm{Cl}$ and all $\lambda$ values in $\mathrm{Lat}$. Retain the inclusions of sorts.
+\item Close under all stated finite operations where required, including matrix operations, the maps $\pi^t$ and $a_g$ on $\mathrm{Sub}$, and $\sigma_s$ on $\mathrm{Lat}$. Include all output sort requirements of (T1)--(T7).
+\item Retain the witnesses of (D5) and (T9) for retained sequences. Impose (T3) whenever the candidate limit is in the retained $\mathrm{Sub}$.
+\end{itemize}
+
+These conditions pass to intersections. Indeed, by (D3) with the identity,
+\[
+ \operatorname{rel}(A,B)=\operatorname{rel}(A+B,B).
+\]
+Thus (D1),(D2) give monotonicity in the first variable and antitonicity in the second. For increasing (D5) witnesses $B,C$ of one sequence,
+$\operatorname{rel}(B,C)\le\operatorname{rel}(B,A_n)\to0$.
+Reverse their roles and apply (D4). The decreasing case is dual. Two (T9) witnesses have identical thickenings at every integer depth, so (T8) gives zero relative dimension both ways. This proves uniqueness. Condition (T3) itself is inherited by intersection.
+
+Take the intersection of all such families. It is an admissible local structure. All remaining universal identities restrict, including typicality and the action requirements. Continuity of $\lambda$ is unchanged and each required finite-step least upper bound remains least since the old bound is retained. The numerical comparisons of (A5),(A6) are unchanged.
+
+This structure is intrinsically minimal for these closure requirements. A smaller closed family in it would satisfy the same requirements in the original, by uniqueness of the witnesses. Minimality is invariant even if the comparison maps are intertwined by a change of global coordinates, since their full ranges are retained.
+
+\newpage
+\sect{9.2}{Changing one prime at a time}
+Replace this minimal local structure by its direct double. Use the direct sum of the ambient modules, pairs in each of the three sorts, the half-sum of the two relative dimensions, componentwise operations and actions, and diagonal $o,\mathrm{sp},\lambda$.
+
+\head{The local laws.} (D1)--(D4) and the finite identities (T1),(T2),(T4)--(T7) hold componentwise, with the normalization in (T4) preserved since the weights sum to one. Positive weights allow (D5) and (T3) to be applied in each coordinate. In (T8) the $n$th approximant can be written
+\[
+ \operatorname{rel}(S,S_1+\pi^n o^\iota).
+\]
+It is increasing since $\pi^n o^\iota=\sigma_{-n}o^\iota$ decreases. Thus the same $n$ may be used for the supremum in both components, including infinite limits. The (T9) lifts are paired, (T10) passes by addition, and typicality holds componentwise.
+
+For lattices $A,B$ the index difference $\operatorname{ind}A-\operatorname{ind}(A\cap B)$ equals $\operatorname{rel}(A,B)$, by (D1),(D2) using the common lower bound $A\cap B\cap o$. The integrands defining $X_T$ are therefore nonnegative. Membership is coordinatewise, and squared distances are half sums. Consequently diagonal $\lambda$ is continuous, with the asserted finite-step least upper bounds coordinatewise. Purity and rank for $\mathrm{sp}$ persist. This checks (A4). Every term of (A5),(A6) retains its value, and the Frobenius condition, if present, involves unchanged data.
+
+\head{The distinguishing property.} The double has a proper closed family containing the named data, namely the diagonal. Uniqueness of the witnesses proves closure also for sequences. The diagonal omits $(o,\sigma_1o)$ by (T4). Thus the double is not minimal. For any subset of primes take the double there and the minimal structure elsewhere. The subset is recovered by testing minimality prime by prime. This proves Theorem D. \hfill$\square$
+
+These distinctions use ambient freedom. They do not give two different numerical values of a pairing. In the other direction our companion on local lattices shows how much of the geometry can be recovered from \emph{any one prime}.
+
+
+\newpage
+\sect{10}{What the third observer gives us}
+There is a way to read matrix information from just sums and intersections of ordinary cuts. The key is the observer who knows whether two coins agree.
+
+\result{\textbf{Theorem E.} Over a prime field, the ranks of unary lattice expressions in admissible cuts determine the ranks of \emph{all} finite matrix constructions. This already holds for chain models.}
+
+Take two fair bits. Let $A,B,C$ be the flags for their two individual reports and their parity. Let $T,T^-$ be the positive and negative full flags of the two-bit block. Any two reports together are a relabeling of the two bits. Thus
+\[
+ A\bv B=A\bv C=B\bv C=T .
+\]
+Each report pairs with $T^-$ to $-\log 2$ by (O2), in natural units. Since $T\bv T^-=0$, equality in the pairing of $T^-$ with each displayed sum adjoins it to that pair. On the resulting grid its score is the negative of the sum of the two scores, by zero squared norm.
+
+Consider the three signed path flags
+\[
+ 2A\bv T^-,\qquad 2B\bv T^-,\qquad 2C\bv T^- .
+\]
+They are path flags by chain addition. On each pair's grid their scores are opposite differences. They have continuous nondegenerate centered normal marginals, so their upper cuts at zero, denoted $P,Q,R$, have rank $1/2$ and pairwise zero intersection. Any two therefore sum to $W$. In the splitting $W=P\oplus Q$, the third space $R$ is the graph of a linear isomorphism from $P$ to $Q$.
+
+\head{Respecting external observations.} For every unary construction $U$ on a disjoint block, the same decomposition holds inside $U$ with all three spaces intersected with $U$, by (2) and additivity. Hence the graph isomorphism carries $P\cap U$ onto $Q\cap U$.
+
+This is stronger than the three vanishing pairings of the original reports. Those give the same numbers as three unrelated bits. Here one report provides an actual identification of two complementary subspaces which works simultaneously for every observation outside the experiment.
+
+\newpage
+\sect{10.1}{Encoding a linear system in one space}
+Take $n$ disjoint fresh two-bit experiments. From the $i$th take either $P_i$ or $Q_i$, and intersect the choices to get $2^n$ axes $X_b$ indexed by bit strings $b$. By the preceding splitting applied repeatedly, the axes are a direct decomposition of $W$. Each has rank $2^{-n}$. This also decomposes each external cut $U$ by the spaces $X_b\cap U$.
+
+For neighboring strings take $R_i$ in the differing slot and the common choices in all other slots. By the same splitting this is a graph between two axes preserving every external label $U$. Choose a spanning tree, identify axes with one fixed axis $X$, and choose signs so the edge graphs are negative diagonals $\{(x,-x)\}$. The identifications respect all labels. For an edge $E\subseteq X_i+X_j$ the graph in $W^2$ is $(X_i\times X_j)\cap\{(u,v):u+v\in E\}$. Compositions and restrictions are projections of intersections. Both graph projections have zero kernel, so (D3) preserves distinguished ranks on tuples.
+
+Write $X_i$ for individual axes in this numbering and $G_{ij}$ for negative diagonals. For distinct $i,j,k$,
+\[
+ G_{ik}=(G_{ij}+G_{jk})\cap(X_i+X_k).
+\]
+This gives every negative diagonal along tree paths. Positive diagonals on $i,j$ are obtained using a spare $k$ by
+\[
+ (X_i+X_j)\cap\big(((G_{ik}+X_j)\cap(G_{jk}+X_i))+X_k\big).
+\]
+The sum of the positive diagonals on $i,k$ and $j,k$ imposes $x_i+x_j=x_k$ on these three axes.
+
+Take enough axes for all variables and auxiliaries in a solution test $D$ of (1). Clear denominators in characteristic zero and use integer representatives in prime characteristic. Encode all equations by copies, additions, negations and zeros with uniquely determined auxiliaries. Add the unrestricted axes to each constraint before intersecting. Impose each input label on its own axis and set unused axes to zero. The resulting unary lattice expression is identified with $D\cap X^m$, with uniquely defined auxiliary entries. Its rank is $2^{-n}d(D)$ by successive applications of (2). Indeed the graph of the identification is distinguished and both projections onto the two descriptions have zero kernel. Formula (1) now recovers every output rank. \hfill$\square$
+
+\newpage
+\sect{11}{Scope and sources}
+\head{Existence.} Theorem A reduces an existence problem. An input with the stated linear structure and action satisfying the chain laws must still be supplied. No finite-dimensional approximation theorem was used. Theorem B gives a linear optimization problem for upper bounds, without claiming that the optimal value has been calculated.
+
+\head{Three questions about uniqueness.}
+\begin{itemize}
+\item For isomorphism of all stated data the answer is negative in each nonempty category, by Theorem D. Its arithmetic construction preserves even the local relative dimensions of expressions made from the comparison maps.
+\item For uniqueness of all generated ranks at fixed pair data, Section 8.1 gives a criterion by independence. Over a prime field Theorem E reduces equality of these ranks to equality on unary lattice expressions.
+\item The numerical pairing for AND versus one bit under the unrestricted field laws is still undetermined here. The third-observer construction uses parity, a different report.
+\end{itemize}
+
+\head{Primary text.} Ulam.ai, \emph{Shtukas over Spec Z: Definition, calculus and use}, 15 December 2026. See \paper{4}{Sections 2--4}, \paper{12}{Definitions 5.1--5.3}, \paper{15}{Theorem 5.6} and \paper{54}{Question 2}. Theorem 5.6 reports existence from a formal source. We have not verified that source independently. The deductions here start from the explicit hypotheses above.
+
+\head{Companions.} \emph{Heights and Gaussian shifts in the filtration axioms}, Sections 1--4.1, gives the interpolation, equality and independence lemmas used here. \emph{The geometry at one prime} studies the information recoverable from the marked local lattices.
+
+\head{Earlier project arguments.} The realization in Section 2.1 draws on Graviterra's
+\href{https://github.com/graviterra/mathematics/blob/479af73eb082960b0f20e248779c6f71a94e5496/preprints/gaussian-flags/threshold/Extension.md}{extension note}.
+The weights in Section 6 come from the project's
+\href{https://github.com/graviterra/mathematics/blob/d27973dfe989a6cb87ef7d3ebf7c816dddff2543/preprints/gaussian-flags/absolute-independence/REPLICATION.md}{replication argument}.
+The selection step uses the one-sided behavior of solution ranks in order to obtain independence before applying these weights.
+\end{document}
+

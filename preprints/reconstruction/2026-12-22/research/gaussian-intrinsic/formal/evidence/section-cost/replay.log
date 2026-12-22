@@ -1,0 +1,105 @@
+MemoryMax=5368709120 MemorySwapMax=0
+bounded Lean build: exact topological plan contains 6 modules
+bounded Lean build: dependency selection contains 6 modules
+bounded Lean build: [1/6] TetraStereo/Gaussian/QuantPolynomial.lean
+ℹ [1077/1077] Built TetraStereo.Gaussian.QuantPolynomial (1.8s)
+info: TetraStereo/Gaussian/QuantPolynomial.lean:132:0: 'Graviterra.QuantPolynomial.node' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/QuantPolynomial.lean:133:0: 'Graviterra.QuantPolynomial.at_node' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/QuantPolynomial.lean:134:0: 'Graviterra.QuantPolynomial.cancel_top' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/QuantPolynomial.lean:135:0: 'Graviterra.QuantPolynomial.projection' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/QuantPolynomial.lean:136:0: 'Graviterra.QuantPolynomial.interpolate' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/QuantPolynomial.lean:137:0: 'Graviterra.QuantPolynomial.Trial.upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/QuantPolynomial.lean:138:0: 'Graviterra.QuantPolynomial.Trial.bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (1077 jobs).
+bounded Lean build: [2/6] TetraStereo/Gaussian/ScalarPacking.lean
+ℹ [968/968] Built TetraStereo.Gaussian.ScalarPacking (1.3s)
+info: TetraStereo/Gaussian/ScalarPacking.lean:111:0: 'Graviterra.ScalarPacking.decode' depends on axioms: [propext, Quot.sound]
+info: TetraStereo/Gaussian/ScalarPacking.lean:112:0: 'Graviterra.ScalarPacking.packed' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/ScalarPacking.lean:113:0: 'Graviterra.ScalarPacking.packed_total' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/ScalarPacking.lean:114:0: 'Graviterra.ScalarPacking.error_range' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (968 jobs).
+bounded Lean build: [3/6] TetraStereo/Gaussian/QuantSectionChains.lean
+ℹ [1077/1081] Replayed TetraStereo.Gaussian.QuantPolynomial
+info: TetraStereo/Gaussian/QuantPolynomial.lean:132:0: 'Graviterra.QuantPolynomial.node' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/QuantPolynomial.lean:133:0: 'Graviterra.QuantPolynomial.at_node' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/QuantPolynomial.lean:134:0: 'Graviterra.QuantPolynomial.cancel_top' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/QuantPolynomial.lean:135:0: 'Graviterra.QuantPolynomial.projection' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/QuantPolynomial.lean:136:0: 'Graviterra.QuantPolynomial.interpolate' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/QuantPolynomial.lean:137:0: 'Graviterra.QuantPolynomial.Trial.upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/QuantPolynomial.lean:138:0: 'Graviterra.QuantPolynomial.Trial.bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [1080/1081] Replayed TetraStereo.Gaussian.ScalarPacking
+info: TetraStereo/Gaussian/ScalarPacking.lean:111:0: 'Graviterra.ScalarPacking.decode' depends on axioms: [propext, Quot.sound]
+info: TetraStereo/Gaussian/ScalarPacking.lean:112:0: 'Graviterra.ScalarPacking.packed' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/ScalarPacking.lean:113:0: 'Graviterra.ScalarPacking.packed_total' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/ScalarPacking.lean:114:0: 'Graviterra.ScalarPacking.error_range' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [1081/1081] Built TetraStereo.Gaussian.QuantSectionChains (2.1s)
+info: TetraStereo/Gaussian/QuantSectionChains.lean:96:0: 'Graviterra.QuantSection.chains' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/QuantSectionChains.lean:97:0: 'Graviterra.QuantSection.pack_sections' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/QuantSectionChains.lean:98:0: 'Graviterra.QuantSection.Block.response_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (1081 jobs).
+bounded Lean build: [4/6] TetraStereo/Gaussian/QuantSectionProfile.lean
+ℹ [973/973] Built TetraStereo.Gaussian.QuantSectionProfile (1.8s)
+info: TetraStereo/Gaussian/QuantSectionProfile.lean:126:0: 'Graviterra.QuantSection.volume_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/QuantSectionProfile.lean:127:0: 'Graviterra.QuantSection.work_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/QuantSectionProfile.lean:128:0: 'Graviterra.QuantSection.cap_lub' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/QuantSectionProfile.lean:129:0: 'Graviterra.QuantSection.cap_work' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/QuantSectionProfile.lean:130:0: 'Graviterra.QuantSection.selection_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/QuantSectionProfile.lean:131:0: 'Graviterra.QuantSection.criterion' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (973 jobs).
+bounded Lean build: [5/6] TetraStereo/Gaussian/QuantSectionCost.lean
+ℹ [972/1271] Replayed TetraStereo.Gaussian.QuantSectionProfile
+info: TetraStereo/Gaussian/QuantSectionProfile.lean:126:0: 'Graviterra.QuantSection.volume_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/QuantSectionProfile.lean:127:0: 'Graviterra.QuantSection.work_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/QuantSectionProfile.lean:128:0: 'Graviterra.QuantSection.cap_lub' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/QuantSectionProfile.lean:129:0: 'Graviterra.QuantSection.cap_work' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/QuantSectionProfile.lean:130:0: 'Graviterra.QuantSection.selection_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/QuantSectionProfile.lean:131:0: 'Graviterra.QuantSection.criterion' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [1099/1271] Replayed TetraStereo.Gaussian.QuantPolynomial
+info: TetraStereo/Gaussian/QuantPolynomial.lean:132:0: 'Graviterra.QuantPolynomial.node' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/QuantPolynomial.lean:133:0: 'Graviterra.QuantPolynomial.at_node' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/QuantPolynomial.lean:134:0: 'Graviterra.QuantPolynomial.cancel_top' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/QuantPolynomial.lean:135:0: 'Graviterra.QuantPolynomial.projection' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/QuantPolynomial.lean:136:0: 'Graviterra.QuantPolynomial.interpolate' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/QuantPolynomial.lean:137:0: 'Graviterra.QuantPolynomial.Trial.upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/QuantPolynomial.lean:138:0: 'Graviterra.QuantPolynomial.Trial.bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [1102/1271] Replayed TetraStereo.Gaussian.ScalarPacking
+info: TetraStereo/Gaussian/ScalarPacking.lean:111:0: 'Graviterra.ScalarPacking.decode' depends on axioms: [propext, Quot.sound]
+info: TetraStereo/Gaussian/ScalarPacking.lean:112:0: 'Graviterra.ScalarPacking.packed' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/ScalarPacking.lean:113:0: 'Graviterra.ScalarPacking.packed_total' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/ScalarPacking.lean:114:0: 'Graviterra.ScalarPacking.error_range' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [1103/1271] Replayed TetraStereo.Gaussian.QuantSectionChains
+info: TetraStereo/Gaussian/QuantSectionChains.lean:96:0: 'Graviterra.QuantSection.chains' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/QuantSectionChains.lean:97:0: 'Graviterra.QuantSection.pack_sections' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/QuantSectionChains.lean:98:0: 'Graviterra.QuantSection.Block.response_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [1522/1522] Built TetraStereo.Gaussian.QuantSectionCost (3.2s)
+info: TetraStereo/Gaussian/QuantSectionCost.lean:165:0: 'Graviterra.QuantSection.Model.dimension' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/QuantSectionCost.lean:166:0: 'Graviterra.QuantSection.Model.necessary' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/QuantSectionCost.lean:167:0: 'Graviterra.QuantSection.Model.finite_stage' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/QuantSectionCost.lean:168:0: 'Graviterra.QuantSection.Model.assemble' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/QuantSectionCost.lean:169:0: 'Graviterra.QuantSection.Model.sufficient' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/QuantSectionCost.lean:170:0: 'Graviterra.QuantSection.Model.section_formula' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/QuantSectionCost.lean:171:0: 'Graviterra.QuantSection.Model.presentation' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/QuantSectionCost.lean:172:0: 'Graviterra.QuantSection.Model.rounded' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/QuantSectionCost.lean:173:0: 'Graviterra.QuantSection.Model.closed_sublevel' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (1522 jobs).
+bounded Lean build: [6/6] TetraStereo/Gaussian/QuantSectionInner.lean
+ℹ [973/974] Replayed TetraStereo.Gaussian.QuantSectionProfile
+info: TetraStereo/Gaussian/QuantSectionProfile.lean:126:0: 'Graviterra.QuantSection.volume_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/QuantSectionProfile.lean:127:0: 'Graviterra.QuantSection.work_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/QuantSectionProfile.lean:128:0: 'Graviterra.QuantSection.cap_lub' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/QuantSectionProfile.lean:129:0: 'Graviterra.QuantSection.cap_work' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/QuantSectionProfile.lean:130:0: 'Graviterra.QuantSection.selection_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/QuantSectionProfile.lean:131:0: 'Graviterra.QuantSection.criterion' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [974/974] Built TetraStereo.Gaussian.QuantSectionInner (1.6s)
+info: TetraStereo/Gaussian/QuantSectionInner.lean:78:0: 'Graviterra.QuantSection.fractional' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/QuantSectionInner.lean:79:0: 'Graviterra.QuantSection.test_dual' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Gaussian/QuantSectionInner.lean:80:0: 'Graviterra.QuantSection.optimal' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (974 jobs).
+bounded Lean build: completed [6/6] modules
+replaying TetraStereo.Gaussian.ScalarPacking
+replaying TetraStereo.Gaussian.QuantPolynomial
+replaying TetraStereo.Gaussian.QuantSectionChains
+replaying TetraStereo.Gaussian.QuantSectionProfile
+replaying TetraStereo.Gaussian.QuantSectionInner
+replaying TetraStereo.Gaussian.QuantSectionCost
+MemoryPeak=463732736 SwapPeak=0

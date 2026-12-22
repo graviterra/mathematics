@@ -1,0 +1,154 @@
+MemoryMax=3221225472 MemorySwapMax=0
+bounded Lean build: exact topological plan contains 10 modules
+bounded Lean build: dependency selection contains 10 modules
+bounded Lean build: [1/10] TetraStereo/Replication/Fiber.lean
+ℹ [1541/1541] Built TetraStereo.Replication.Fiber (1.9s)
+info: TetraStereo/Replication/Fiber.lean:264:0: 'Replication.Fiber.Moves.safe_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/Fiber.lean:265:0: 'Replication.Fiber.Moves.robust_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/Fiber.lean:266:0: 'Replication.Fiber.Moves.at_cap' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/Fiber.lean:267:0: 'Replication.Fiber.Moves.two_rounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/Fiber.lean:268:0: 'Replication.Fiber.Moves.compose_table' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/Fiber.lean:269:0: 'Replication.Fiber.Moves.order_effect' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (1541 jobs).
+bounded Lean build: [2/10] TetraStereo/Replication/FiberDual.lean
+ℹ [1540/1814] Replayed TetraStereo.Replication.Fiber
+info: TetraStereo/Replication/Fiber.lean:264:0: 'Replication.Fiber.Moves.safe_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/Fiber.lean:265:0: 'Replication.Fiber.Moves.robust_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/Fiber.lean:266:0: 'Replication.Fiber.Moves.at_cap' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/Fiber.lean:267:0: 'Replication.Fiber.Moves.two_rounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/Fiber.lean:268:0: 'Replication.Fiber.Moves.compose_table' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/Fiber.lean:269:0: 'Replication.Fiber.Moves.order_effect' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2168/2168] Built TetraStereo.Replication.FiberDual (2.0s)
+info: TetraStereo/Replication/FiberDual.lean:159:0: 'Replication.Fiber.support_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/FiberDual.lean:160:0: 'Replication.Fiber.Moves.height_table' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/FiberDual.lean:161:0: 'Replication.Fiber.Moves.cost_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/FiberDual.lean:162:0: 'Replication.Fiber.Moves.cost_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/FiberDual.lean:163:0: 'Replication.Fiber.Moves.support_robust' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (2168 jobs).
+bounded Lean build: [3/10] TetraStereo/Replication/MarginPotential.lean
+ℹ [2151/2151] Built TetraStereo.Replication.MarginPotential (3.2s)
+info: TetraStereo/Replication/MarginPotential.lean:193:0: 'Replication.Margin.round_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/MarginPotential.lean:194:0: 'Replication.Margin.round_cost_attained' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/MarginPotential.lean:195:0: 'Replication.Margin.choose_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (2151 jobs).
+bounded Lean build: [4/10] TetraStereo/Replication/MarginRounding.lean
+ℹ [2151/2152] Replayed TetraStereo.Replication.MarginPotential
+info: TetraStereo/Replication/MarginPotential.lean:193:0: 'Replication.Margin.round_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/MarginPotential.lean:194:0: 'Replication.Margin.round_cost_attained' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/MarginPotential.lean:195:0: 'Replication.Margin.choose_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2152/2152] Built TetraStereo.Replication.MarginRounding (2.1s)
+info: TetraStereo/Replication/MarginRounding.lean:119:0: 'Replication.Margin.balanced_subset' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (2152 jobs).
+bounded Lean build: [5/10] TetraStereo/Replication/MarginEntropy.lean
+ℹ [2151/2153] Replayed TetraStereo.Replication.MarginPotential
+info: TetraStereo/Replication/MarginPotential.lean:193:0: 'Replication.Margin.round_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/MarginPotential.lean:194:0: 'Replication.Margin.round_cost_attained' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/MarginPotential.lean:195:0: 'Replication.Margin.choose_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2152/2153] Replayed TetraStereo.Replication.MarginRounding
+info: TetraStereo/Replication/MarginRounding.lean:119:0: 'Replication.Margin.balanced_subset' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2153/2153] Built TetraStereo.Replication.MarginEntropy (3.9s)
+info: TetraStereo/Replication/MarginEntropy.lean:160:0: 'Replication.Margin.simultaneous' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/MarginEntropy.lean:161:0: 'Replication.Margin.loss_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/MarginEntropy.lean:162:0: 'Replication.Margin.entropy_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/MarginEntropy.lean:163:0: 'Replication.Margin.three_fifths' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (2153 jobs).
+bounded Lean build: [6/10] TetraStereo/Replication/JointCertificate.lean
+ℹ [1540/1775] Replayed TetraStereo.Replication.Fiber
+info: TetraStereo/Replication/Fiber.lean:264:0: 'Replication.Fiber.Moves.safe_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/Fiber.lean:265:0: 'Replication.Fiber.Moves.robust_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/Fiber.lean:266:0: 'Replication.Fiber.Moves.at_cap' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/Fiber.lean:267:0: 'Replication.Fiber.Moves.two_rounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/Fiber.lean:268:0: 'Replication.Fiber.Moves.compose_table' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/Fiber.lean:269:0: 'Replication.Fiber.Moves.order_effect' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2167/2233] Replayed TetraStereo.Replication.FiberDual
+info: TetraStereo/Replication/FiberDual.lean:159:0: 'Replication.Fiber.support_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/FiberDual.lean:160:0: 'Replication.Fiber.Moves.height_table' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/FiberDual.lean:161:0: 'Replication.Fiber.Moves.cost_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/FiberDual.lean:162:0: 'Replication.Fiber.Moves.cost_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/FiberDual.lean:163:0: 'Replication.Fiber.Moves.support_robust' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2361/2364] Replayed TetraStereo.Replication.MarginPotential
+info: TetraStereo/Replication/MarginPotential.lean:193:0: 'Replication.Margin.round_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/MarginPotential.lean:194:0: 'Replication.Margin.round_cost_attained' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/MarginPotential.lean:195:0: 'Replication.Margin.choose_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2362/2364] Replayed TetraStereo.Replication.MarginRounding
+info: TetraStereo/Replication/MarginRounding.lean:119:0: 'Replication.Margin.balanced_subset' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2363/2364] Replayed TetraStereo.Replication.MarginEntropy
+info: TetraStereo/Replication/MarginEntropy.lean:160:0: 'Replication.Margin.simultaneous' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/MarginEntropy.lean:161:0: 'Replication.Margin.loss_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/MarginEntropy.lean:162:0: 'Replication.Margin.entropy_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/MarginEntropy.lean:163:0: 'Replication.Margin.three_fifths' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2364/2364] Built TetraStereo.Replication.JointCertificate (4.2s)
+info: TetraStereo/Replication/JointCertificate.lean:137:0: 'Replication.Joint.normalize' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/JointCertificate.lean:138:0: 'Replication.Joint.frequency' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/JointCertificate.lean:139:0: 'Replication.Joint.mixture' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/JointCertificate.lean:140:0: 'Replication.Joint.protected_surplus' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/JointCertificate.lean:141:0: 'Replication.Joint.certificate' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (2364 jobs).
+bounded Lean build: [7/10] TetraStereo/Replication/MarginCover.lean
+ℹ [988/988] Built TetraStereo.Replication.MarginCover (1.4s)
+info: TetraStereo/Replication/MarginCover.lean:153:0: 'Replication.Margin.count_hits' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/MarginCover.lean:154:0: 'Replication.Margin.sign_cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (988 jobs).
+bounded Lean build: [8/10] TetraStereo/Replication/MarginBinomial.lean
+ℹ [987/1028] Replayed TetraStereo.Replication.MarginCover
+info: TetraStereo/Replication/MarginCover.lean:153:0: 'Replication.Margin.count_hits' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/MarginCover.lean:154:0: 'Replication.Margin.sign_cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [1897/1897] Built TetraStereo.Replication.MarginBinomial (4.1s)
+info: TetraStereo/Replication/MarginBinomial.lean:255:0: 'Replication.Margin.binomial_layer' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/MarginBinomial.lean:256:0: 'Replication.Margin.layer_share' depends on axioms: [propext, Quot.sound]
+info: TetraStereo/Replication/MarginBinomial.lean:257:0: 'Replication.Margin.enough_lists' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/MarginBinomial.lean:258:0: 'Replication.Margin.nearby_layer' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/MarginBinomial.lean:259:0: 'Replication.Margin.layer_lists' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/MarginBinomial.lean:260:0: 'Replication.Margin.cover_parameters' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/MarginBinomial.lean:261:0: 'Replication.Margin.odd_adjust' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (1897 jobs).
+bounded Lean build: [9/10] TetraStereo/Replication/MarginCube.lean
+ℹ [988/1016] Replayed TetraStereo.Replication.MarginCover
+info: TetraStereo/Replication/MarginCover.lean:153:0: 'Replication.Margin.count_hits' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/MarginCover.lean:154:0: 'Replication.Margin.sign_cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [1016/1016] Built TetraStereo.Replication.MarginCube (1.4s)
+info: TetraStereo/Replication/MarginCube.lean:100:0: 'Replication.Margin.cube_cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (1016 jobs).
+bounded Lean build: [10/10] TetraStereo/Replication/MarginScores.lean
+ℹ [987/993] Replayed TetraStereo.Replication.MarginCover
+info: TetraStereo/Replication/MarginCover.lean:153:0: 'Replication.Margin.count_hits' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/MarginCover.lean:154:0: 'Replication.Margin.sign_cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [1897/2157] Replayed TetraStereo.Replication.MarginBinomial
+info: TetraStereo/Replication/MarginBinomial.lean:255:0: 'Replication.Margin.binomial_layer' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/MarginBinomial.lean:256:0: 'Replication.Margin.layer_share' depends on axioms: [propext, Quot.sound]
+info: TetraStereo/Replication/MarginBinomial.lean:257:0: 'Replication.Margin.enough_lists' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/MarginBinomial.lean:258:0: 'Replication.Margin.nearby_layer' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/MarginBinomial.lean:259:0: 'Replication.Margin.layer_lists' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/MarginBinomial.lean:260:0: 'Replication.Margin.cover_parameters' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/MarginBinomial.lean:261:0: 'Replication.Margin.odd_adjust' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [1898/2157] Replayed TetraStereo.Replication.MarginCube
+info: TetraStereo/Replication/MarginCube.lean:100:0: 'Replication.Margin.cube_cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2154/2157] Replayed TetraStereo.Replication.MarginPotential
+info: TetraStereo/Replication/MarginPotential.lean:193:0: 'Replication.Margin.round_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/MarginPotential.lean:194:0: 'Replication.Margin.round_cost_attained' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/MarginPotential.lean:195:0: 'Replication.Margin.choose_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2155/2157] Replayed TetraStereo.Replication.MarginRounding
+info: TetraStereo/Replication/MarginRounding.lean:119:0: 'Replication.Margin.balanced_subset' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2156/2157] Replayed TetraStereo.Replication.MarginEntropy
+info: TetraStereo/Replication/MarginEntropy.lean:160:0: 'Replication.Margin.simultaneous' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/MarginEntropy.lean:161:0: 'Replication.Margin.loss_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/MarginEntropy.lean:162:0: 'Replication.Margin.entropy_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/MarginEntropy.lean:163:0: 'Replication.Margin.three_fifths' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2157/2157] Built TetraStereo.Replication.MarginScores (2.6s)
+info: TetraStereo/Replication/MarginScores.lean:183:0: 'Replication.Margin.distance_through' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/MarginScores.lean:184:0: 'Replication.Margin.Through.forced' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/MarginScores.lean:185:0: 'Replication.Margin.margin_construction' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Replication/MarginScores.lean:186:0: 'Replication.Margin.entropy_construction' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (2157 jobs).
+bounded Lean build: completed [10/10] modules
+replaying TetraStereo.Replication.Fiber
+replaying TetraStereo.Replication.FiberDual
+replaying TetraStereo.Replication.MarginPotential
+replaying TetraStereo.Replication.MarginRounding
+replaying TetraStereo.Replication.MarginEntropy
+replaying TetraStereo.Replication.MarginCover
+replaying TetraStereo.Replication.MarginBinomial
+replaying TetraStereo.Replication.MarginCube
+replaying TetraStereo.Replication.MarginScores
+replaying TetraStereo.Replication.JointCertificate
+MemoryPeak=646742016 SwapPeak=0
