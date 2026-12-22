@@ -1,0 +1,4 @@
+info: TetraStereo/Engine/RingRotorSplitAudit.lean:113:0: Checked 721 theorem entries (179 hidden) in 45 local modules. Axioms [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Engine/RingRotorSplitProof.lean:88:0: Checked 1801 theorem entries (402 hidden) in 110 local modules. Axioms [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Engine/RingRotorSplitSwitchAudit.lean:153:0: Checked 3004 theorem entries (693 hidden) in 242 local modules. Axioms [propext, Classical.choice, Quot.sound]
+info: TetraStereo/Engine/RingRotorSplitVerification.lean:16:0: Checked 1815 theorem entries (402 hidden) in 112 local modules. Axioms [propext, Classical.choice, Quot.sound]

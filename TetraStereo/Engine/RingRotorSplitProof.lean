@@ -1,0 +1,88 @@
+module
+
+public import TetraStereo.Engine.RingRotorSplitAudit
+public import TetraStereo.Engine.RingRotorSplitAnalyticNear
+public import TetraStereo.Engine.RingRotorSplitAnalyticGain
+public import TetraStereo.Engine.RingRotorSplitAnalyticThermal
+public import TetraStereo.Engine.RingRotorSplitAnalyticCountCylinder
+public import TetraStereo.Engine.RingRotorSplitClock
+public import TetraStereo.Engine.RingRotorSplitPaired
+public import TetraStereo.Engine.RingRotorSplitThermostat
+public import TetraStereo.Engine.RingRotorSplitTransition
+public import TetraStereo.Engine.RingRotorSplitClassification
+public import TetraStereo.Engine.RingRotorSplitExitGainLaw
+
+import all TetraStereo.Engine.RingRotorSplitAnalytic
+import all TetraStereo.Engine.RingRotorSplitAnalyticBinary
+import all TetraStereo.Engine.RingRotorSplitAnalyticCount
+import all TetraStereo.Engine.RingRotorSplitAnalyticCountAdaptive
+import all TetraStereo.Engine.RingRotorSplitAnalyticCountCylinder
+import all TetraStereo.Engine.RingRotorSplitAnalyticCountJacobian
+import all TetraStereo.Engine.RingRotorSplitAnalyticCountLayout
+import all TetraStereo.Engine.RingRotorSplitAnalyticCountPoles
+import all TetraStereo.Engine.RingRotorSplitAnalyticCountPoly
+import all TetraStereo.Engine.RingRotorSplitAnalyticCountVariation
+import all TetraStereo.Engine.RingRotorSplitAnalyticGain
+import all TetraStereo.Engine.RingRotorSplitAnalyticNear
+import all TetraStereo.Engine.RingRotorSplitAnalyticNormal
+import all TetraStereo.Engine.RingRotorSplitAnalyticOrbit
+import all TetraStereo.Engine.RingRotorSplitAnalyticThermal
+import all TetraStereo.Engine.RingRotorSplitAudit
+import all TetraStereo.Engine.RingRotorSplitClassification
+import all TetraStereo.Engine.RingRotorSplitClock
+import all TetraStereo.Engine.RingRotorSplitClockForecast
+import all TetraStereo.Engine.RingRotorSplitClockKernel
+import all TetraStereo.Engine.RingRotorSplitClockRates
+import all TetraStereo.Engine.RingRotorSplitClockTurns
+import all TetraStereo.Engine.RingRotorSplitCompact
+import all TetraStereo.Engine.RingRotorSplitDynamics
+import all TetraStereo.Engine.RingRotorSplitExcursion
+import all TetraStereo.Engine.RingRotorSplitExit
+import all TetraStereo.Engine.RingRotorSplitExitAverage
+import all TetraStereo.Engine.RingRotorSplitExitComparison
+import all TetraStereo.Engine.RingRotorSplitExitCov
+import all TetraStereo.Engine.RingRotorSplitExitDiagonal
+import all TetraStereo.Engine.RingRotorSplitExitEmpirical
+import all TetraStereo.Engine.RingRotorSplitExitError
+import all TetraStereo.Engine.RingRotorSplitExitGain
+import all TetraStereo.Engine.RingRotorSplitExitGainLaw
+import all TetraStereo.Engine.RingRotorSplitExitGainSupport
+import all TetraStereo.Engine.RingRotorSplitExitIID
+import all TetraStereo.Engine.RingRotorSplitExitInfo
+import all TetraStereo.Engine.RingRotorSplitExitJoint
+import all TetraStereo.Engine.RingRotorSplitExitLaw
+import all TetraStereo.Engine.RingRotorSplitExitMeet
+import all TetraStereo.Engine.RingRotorSplitExitMixture
+import all TetraStereo.Engine.RingRotorSplitExitPair
+import all TetraStereo.Engine.RingRotorSplitExitRate
+import all TetraStereo.Engine.RingRotorSplitExitScale
+import all TetraStereo.Engine.RingRotorSplitExitStair
+import all TetraStereo.Engine.RingRotorSplitExitTransition
+import all TetraStereo.Engine.RingRotorSplitExitTwo
+import all TetraStereo.Engine.RingRotorSplitExperiment
+import all TetraStereo.Engine.RingRotorSplitForced
+import all TetraStereo.Engine.RingRotorSplitInfinite
+import all TetraStereo.Engine.RingRotorSplitNoise
+import all TetraStereo.Engine.RingRotorSplitOneStep
+import all TetraStereo.Engine.RingRotorSplitPaired
+import all TetraStereo.Engine.RingRotorSplitPhases
+import all TetraStereo.Engine.RingRotorSplitPhysical
+import all TetraStereo.Engine.RingRotorSplitSimulation
+import all TetraStereo.Engine.RingRotorSplitStream
+import all TetraStereo.Engine.RingRotorSplitTesting
+import all TetraStereo.Engine.RingRotorSplitTestingLimit
+import all TetraStereo.Engine.RingRotorSplitTestingRecovery
+import all TetraStereo.Engine.RingRotorSplitTestingStream
+import all TetraStereo.Engine.RingRotorSplitThermostat
+import all TetraStereo.Engine.RingRotorSplitTransition
+import all TetraStereo.Engine.RingRotorSplitVary
+import all TetraStereo.Engine.RingRotorSplitWindow
+
+/-!
+# Combined audit of the scalar launch and switching results
+
+The previous audit supplies its full imports. Load the newly covered local
+modules in full as well, so private and generated proofs are checked again.
+-/
+
+run_cmd TetraStereo.checkSplitAxioms 110
