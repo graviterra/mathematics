@@ -57,7 +57,7 @@ Each forecast incurs exactly $C^4/(36\cdot5^n)$ more squared risk than its full-
 
 [Eight steps](lean/TetraStereo/Engine/RingRotorSplitSwitchOrderWitness.lean) suffice. Two schedules have the same multiset of rows, the same multiset of visited cumulative products and the same two comparison sums. For the scalar forced position law, halving the displacement noise leads to limiting gains **5/2 and 8/5**. There are finite witnesses strictly on opposite sides of two. The schedules have different baseline information. Their ratios become unbounded in the limit. See page 17 of the main paper.
 
-The revised proofs establish joint convergence of the information and marginal response under the stated clock invariance principle and horizon assumptions. They also bound crossings on certified partitions. A direct argument gives the retrospective means without any weak limit. The joint stopping law uses a clock invariance principle. Constructing the random partitions with high probability remains among the [open formalization steps](revision-2/claims.md).
+The revised proofs establish joint convergence of the information and marginal response under the stated clock invariance principle and horizon assumptions. They also construct a partition and locate every signed root under strict inequalities on the extrema of the limiting path. A direct argument gives the retrospective means without any weak limit. The joint stopping law uses a clock invariance principle. Deriving those inequalities almost surely and proving joint marked convergence remain among the [open formalization steps](revision-2/claims.md).
 
 These preprints and their proof supplement are dated 22 December 2026. No external peer review, historical priority or empirical validation is claimed.
 

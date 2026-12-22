@@ -235,9 +235,9 @@ the reverse bound.
 A positive-width cell contributes an open interval $L_jF_j(Q_j(r))$,
 since its image is open and connected. Its length is uniformly
 comparable to $m_j\|L_j\|$, using balls about the center and the
-two Lipschitz bounds. Hence $R_*\asymp H$. For a prefix through $n$
-containing a positive width, conditional on the reports the possible
-projected levels have the Lebesgue class on
+two Lipschitz bounds. Hence $R_*\asymp H$. If the first $n$ widths include a positive one, then for almost every
+report prefix the conditional law of the projected level has the
+Lebesgue class on
 \[
  \ell u+\sum_{j\le n}L_jF_j(Q_j(r_j)).
 \]
@@ -262,8 +262,10 @@ so the unsmoothed density is evaluated on compact intervals away from
 zero. The box can contain complete cells occupying a fixed fraction
 of its volume since the meshes are bounded. For uniform errors the
 probability is $1/4$. Iterated conditioning thus makes the accumulated
-available radius infinite almost surely. The finite-overlap argument
-transfers null events in both directions as before.
+two-sided radius infinite almost surely. Once it exceeds $\Delta$,
+the realized projected level lies in the interior for both launches.
+The common suffix kernel transfers null events in either direction
+on the countable union over such prefix lengths.
 
 \paragraph{Reading the correction when $H<\infty$.}
 We show that the reports alone determine, almost surely, the scalar

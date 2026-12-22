@@ -140,7 +140,7 @@ Specify the saved step, split times, force convention, coordinates and storage l
 
 Lean 4.28.0 covers \href{https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-22-000198\&version=1}{the exact classification} and minimax tests, scalar forced law and \href{https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-22-000199\&version=1}{two-scale law}, free kinetic comparison and common boost in normalized units. The joint limits in Theorem~\ref{thm:response} and Corollary~\ref{cor:extrema} assume functional clock convergence. The \href{https://hexagonmath.org/2612.06164}{companion paper} develops the switching law.
 
-Lean covers the storage, erasure and matrix classifications, rotating-axis laws, the product-law test for positive densities, vector recovery and both corrected-level decoders. Written steps include the full Hellinger estimate, finite-sample rates and projected-cell law comparison. We make no claim of priority or external peer review.
+Lean covers the storage, erasure and matrix classifications, rotating-axis laws, the product-law test for positive densities, the global Hellinger estimate, vector recovery and both corrected-level decoders. Written steps include finite-sample rates and projected-cell law comparison. We make no claim of priority or external peer review.
 
 \topic{A direct proof of convergence in law.}
 For Theorem~\ref{thm:response} the Lean argument avoids coupling. For a closed set of joint observations, take the closure $K_m$ of all interpolated paths producing such observations at any index $n\ge m$. The sets $K_m$ decrease. A path in their intersection is a locally uniform limit of qualifying paths along indices tending to infinity. At almost every Brownian path the deterministic estimates yield convergence of the observations along every such sequence. Thus the limiting observation belongs to the closed set there. Portmanteau bounds the upper limiting probability by $\Prob(B\in K_m)$ for each $m$. Letting $m\to\infty$ gives the claim by continuity from above. Measurability follows from countably many height evaluations, distances to a dense family in $L^1$ and the individual probes.
@@ -208,7 +208,7 @@ Joint series & \texttt{PowerJoint} & \texttt{joint\_criterion}\\
 \end{center}
 \clearpage
 \topic{Guide to the formal statements.}
-Each file name starts with \texttt{RingRotor}. The namespace prefix is \texttt{TetraStereo.Engine.RingSaddle}. The \href{https://github.com/graviterra/stereolib/blob/4714508427333adb11bafdfca0d6b0fe4b255691/TetraStereo/Engine/RingRotorSplitMolecularAudit.lean}{joint audit} checks dependencies of every local theorem, including private and generated declarations. For the unknown launch see \texttt{Missing.OU.classification} in \texttt{SplitMissing}.
+Each file name starts with \texttt{RingRotor}. The namespace prefix is \texttt{TetraStereo.Engine.RingSaddle}. The \href{https://github.com/graviterra/stereolib/blob/6da24d1c2e2551888d7de4f39a2ce26789474900/TetraStereo/Engine/RingRotorSplitRecordAudit.lean}{joint audit} checks dependencies of every local theorem, including private and generated declarations. For the unknown launch see \texttt{Missing.OU.classification} in \texttt{SplitMissing}.
 \begin{center}\small
 \setlength{\tabcolsep}{4pt}
 \renewcommand{\arraystretch}{1.06}

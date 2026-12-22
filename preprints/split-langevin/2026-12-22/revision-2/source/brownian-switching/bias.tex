@@ -184,7 +184,7 @@ give $S$ by the alternating sum above and every likelihood by
 \topic{Information.}
 On any compact parameter interval in $(0,\infty)$ choose a reference
 $\eta$ below it. With $H=S+\sum_j\min(R_j^2,R_j)$ the likelihood
-is bounded by $C\exp(-bH)$ for some $b>0$, while the first two
+is bounded by $C\exp(-a_0H)$ for some $a_0>0$, while the first two
 derivatives of its logarithm are bounded in absolute value by
 $C(1+H)$. Indeed $\log f(\delta x)-\log f(\eta x)$ is negative for
 $x>0$, of order $-x^2$ near zero and $-x$ at infinity, uniformly on
@@ -192,6 +192,11 @@ the interval. The derivative bounds follow from
 $\partial_\delta\log f(\delta x)=1/\delta-x\coth(\delta x)$ and its
 derivative. These bounds allow two differentiations of the integral
 of the likelihood and differentiation of its square root in $L^2$.
+This last conclusion holds for any positive reference drift $b$.
+Multiplication by $\sqrt{dP_\eta/dP_b}$ is an isometry from
+$L^2(P_\eta)$ to $L^2(P_b)$ and takes each square root to its
+counterpart. Thus four times the squared norm of the derivative
+equals the information for every such reference.
 The information is the expected negative second log derivative, so
 the mean counting measure gives
 \[

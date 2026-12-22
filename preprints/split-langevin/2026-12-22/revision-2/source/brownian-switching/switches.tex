@@ -428,20 +428,33 @@ exponential bounds away from switches. Thus the anchor errors
 converge to independent normals, also giving the assertion at
 fixed interior levels.
 
-Put $g(x)=\tfrac12\log(1+\exp(2x))$. From the left anchor to
-$s_j+x$, the smaller of the two differences above tends to $g(x)$.
-From $s_j+x$ to the right anchor it tends to $g(-x)$.
-To see this, integrate the smaller-slope contribution from the
-adjacent plateau using \eqref{eq:micro-profile} and the exponential
-bounds over the full switch neighborhood. On a rise, for example,
-the first difference from the left is the integral of the rising
-logistic from $-\infty$ to $x$. On a fall use $1-D_N$ instead.
-Formula~\eqref{eq:micro-cov} gives limiting correlations
-$\exp(-g(x))$ and $\exp(-g(-x))$ with those anchors. Their squares
-sum to one, proving the joint finite-dimensional form of
-\eqref{eq:micro-rotation}. Tightness on each compact offset interval
-follows from the covariance lower bound $1/\cosh((t-s)/2)$, which
-gives a uniform $O(|t-s|^2)$ bound on second moments of increments.
+\topic{A quantitative rotation bound.}
+Take $l<s_*<r$ in a single switch neighborhood. Suppose $F_N$
+differs from the half log of the model in \eqref{eq:micro-model}
+by at most $\epsilon$ on $[l,r]$. Write
+$(A_x,B_x)=(1,e^x)/\sqrt{1+e^{2x}}$. For every $s=s_*+x$ in this
+interval, conditionally on the clock,
+\begin{align*}
+ &\mathbb E\bigl[(Z_N(s)-A_x Z_N(l)-B_x Z_N(r))^2\bigr]\\
+ &\hspace{15mm}\le 3(e^{l-s_*}+e^{s_*-r})+5(e^{2\epsilon}-1).
+\end{align*}
+Indeed, for horizontal and vertical increments $d,h$ the covariance
+is $(e^{-h}+e^{h-d})/(1+e^{-d})$. Replacing $h$ by the model
+increment changes it by a factor of at most $e^{2\epsilon}$ in
+either direction. Both correlations are at most one. In both
+orientations the model gives $A_xA_y+B_xB_y$ at offsets $x,y$.
+Put $p=e^{l-s_*}$, $q=e^{s_*-r}$ and $u=e^{2\epsilon}-1$.
+The two correlations with the endpoints are at least $A_x-p-u$
+and $B_x-q-u$, and the endpoint correlation is at most $p+q+u$.
+Expanding the square and using $2A_xB_x\le1$ gives the bound.
+
+Choose $l=s_*-\eta L/2$ and $r=s_*+\eta L/2$ after shrinking $\eta$. The endpoint
+errors approach their respective interval anchors in mean square
+by the preceding argument. Since $s_j-s_*=o(1)$, the bound gives
+the joint finite-dimensional limit \eqref{eq:micro-rotation}.
+Tightness on compact offset intervals follows separately from the
+covariance lower bound $1/\cosh((t-s)/2)$, which gives a uniform
+$O(|t-s|^2)$ bound on second moments of increments.
 
 It remains to rule out extra zeros. Conditional on the clock, the
 expected number of zeros on any compact interval $[l,r]$ is
@@ -489,6 +502,25 @@ pathwise lower bound by the mesh counts give equality of the limiting
 mean and the expected zero count. The single-edge angle formula
 above gives \eqref{eq:micro-rice} and proves finiteness in the process.
 
+\newpage
+\topic{When the endpoint signs suffice.}
+Here is a finite bound for a single switch. Keep $p,q,u$ from
+the rotation estimate and suppose the slope differs from its model
+by at most $\tau$ on $[l,r]$. Let $M$ count the interior zeros
+and $I$ indicate opposite endpoint signs. Then
+\[
+ \Pr(M>I\mid\text{clock})\le
+ \frac{(r-l)\sqrt\tau+\arcsin(\min\{1,p+q+u\})}{\pi}.
+\]
+Indeed $M-I$ is a nonnegative integer almost surely. The function
+$y(1-y)$ is $1$-Lipschitz on $[0,1]$. The square root in
+\eqref{eq:micro-rice} thus exceeds its model value by at most
+$\sqrt\tau$. The model integral divided by $\pi$ is at most
+$1/2$, using the primitive $\arctan(e^x)$ before division.
+Subtract the endpoint disagreement probability and use the
+correlation bound above. The error vanishes exponentially on
+the local intervals just chosen.
+
 The exponential bounds in the switch proof show that
 \eqref{eq:micro-rice} over $[aL,bL]$ converges in the coupling to
 $K/2$. Each local profile contributes
@@ -515,6 +547,7 @@ All conditional convergence statements transfer to joint convergence
 by bounded convergence in the clock coupling.
 \end{proof}
 
+\newpage
 \subsection{A finite lower bound on crossing probability}
 \label{sec:finite-crossing}
 Fix a finite nonempty schedule. Choose two log inverse amplitudes $s<t$

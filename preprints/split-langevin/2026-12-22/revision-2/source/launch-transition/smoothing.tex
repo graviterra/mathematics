@@ -91,10 +91,11 @@ distance from its translate. Constants below may depend on the fixed
 density.
 
 \begin{lemma}\label{lem:kick-hellinger}
-For every $L<\infty$, uniformly in $0\le s\le1$ and $|t|\le L$,
+Uniformly in $0\le s\le1$ and $t\in\mathbf R$,
 \[
- H_s(t)\asymp_L\psi_s(t).
+ H_s(t)\asymp\min\{\psi_s(t),1\}.
 \]
+In particular $H_s(t)\asymp_L\psi_s(t)$ on every $|t|\le L<\infty$.
 \end{lemma}
 \begin{proof}
 For $s=0$ and $0<|t|<1/4$, the integral of the squared difference of
@@ -109,23 +110,23 @@ side and is integrable at infinity. Convolution contracts Hellinger
 distance by Cauchy--Schwarz, so $H_s(t)\le C_1 |t|^\kappa$ for all $s$,
 enlarging $C_1$ for larger translations.
 
-For $s>0$ a second bound is $H_s(t)\le t^2 J(f_s)/8$, where
-$J(g)=\int (g')^2/g$ with zero contribution at common zeros. This follows
-by integrating the derivative of $\sqrt{f_s}$ along the translation
-segment. To bound $J(f_s)$ choose a smooth cutoff $0\le\chi\le1$ vanishing
-on $[-1,1]$ and equal to one outside $[-2,2]$. Decompose
-$f=u+w$ with $w(x)=f(x)\chi(x/s)^2$. Then
-$\int u=O(s^\kappa)$ and $J(w)=4\int|(\sqrt w)'|^2=O(s^{\kappa-2})$
-by the derivative bound and the cutoff derivative on $s<|x|<2s$.
-For the centered Gaussian density $\phi_s$ of variance $s^2$,
+This suffices for $s\le |t|$. For $0<|t|<s$ put $h=s+|t|$.
+Given $X=x$, mark it with probability $\min(|x|/h,1)^2$.
+Write $w$ for the marked subdensity and $u=f-w$. On marked
+draws translate $X$ by $t$. On the remaining draws translate $G$
+by $t/s$. Both operations translate $X+sG$ by $t$. Discarding
+the mark and observing the sum contracts Hellinger distance. Hence
 \[
- J(f_s)\le J(u*\phi_s)+J(w*\phi_s)
- \le s^{-2}\int u+J(w)=O(s^{\kappa-2}).
+ 2H_s(t)\le \int(\sqrt{w(x+t)}-\sqrt{w(x)})^2\,dx
+        +2(1-e^{-t^2/(8s^2)})\int u .
 \]
-The first inequality is pointwise Cauchy--Schwarz. The next applies it
-inside each convolution, differentiating $\phi_s$ in the first and $w$
-in the second and then integrating. The lesser of the two upper bounds
-has the claimed order.
+Here $\int u=O(h^\kappa)$ and $\sqrt w$ vanishes continuously at
+zero. On $0<|x|\le h$ its squared derivative is bounded by
+$C h^{-2}|x|^{\kappa-1}$, using boundedness of a polynomial times
+the Gaussian tail. Outside, use $C|x|^{\kappa-3}$. Thus
+$\int|(\sqrt w)'|^2=O(h^{\kappa-2})$, and translation along the
+segment bounds the first term by $O(t^2h^{\kappa-2})$. The second
+has the same order since $h<2s$. This proves the upper estimate.
 
 For the lower bound, write $\zeta=X+sG$ and
 $w_0(z)=C\lambda_\pm^{(\kappa+1)/2}|z|^{\kappa-1}$ on the
@@ -186,7 +187,9 @@ When $h$ is bounded below, use $F(x)=x$ instead. The expectation
 difference has magnitude $|t|$, and the second moments are uniformly
 bounded for $s\le1$ and $|t|\le L$. Thus
 $H_s(t)\ge c_L t^2\ge c_L^\prime\,\psi_s(t)$ there as well.
-The case $t=0$ is immediate.
+The case $t=0$ is immediate. For large $|t|$, the same test
+gives $H_s(t)\ge c_2 t^2/(1+t^2)$ uniformly in $s$. Together
+with $H_s(t)\le1$ this proves the global estimate.
 \end{proof}
 
 \subsection{Decoding one direction at a time}
@@ -266,6 +269,21 @@ as required by the upper estimate. The finite-sample argument below
 retains the row bound.
 \end{proof}
 
+\paragraph{A second proof of the lower bound by repetition.}
+A qualitative statement about infinite records gives a uniform
+one-observation inequality. Write $e=\min\{\psi_s(t),1\}$.
+If no positive lower constant worked, for each $n\ge1$ we could
+choose a pair $(s_n,t_n)$ with $0<e_n$ and
+$H_{s_n}(t_n)<2^{-n}e_n$. Repeat that row independently
+$\lfloor 1/e_n\rfloor+1$ times. Each block has total capped cost
+between one and two. The scalar decoder distinguishes launches
+zero and one almost surely since the uncapped costs diverge.
+Yet the sum of the deficits is finite, so the product laws are
+equivalent. This contradiction proves the lower estimate. The
+argument uses only the decoder and the summable-deficit implication,
+both proved without the lower estimate.
+
+\newpage
 \subsection{Finite-sample accuracy}
 
 We give a second construction to control finite-sample errors.
@@ -314,6 +332,7 @@ Reindex this remaining sequence from one and use $E_N$ for its partial
 sums. Removing finitely many terms leaves $K$ unchanged. For all
 sufficiently large $N$ the first $N$ remaining rows span $U$.
 
+\newpage
 Fix an integer $m\ge1$. In the closed radius-$m$ ball of $U$ take a
 deterministic maximal net of points separated by $E_N(x-y)>1$.
 Compactness and continuity ensure finiteness, and every point of the ball
