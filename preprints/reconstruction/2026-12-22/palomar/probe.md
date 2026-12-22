@@ -4,11 +4,27 @@
 
 [Collection](../README.md) · [Manuscript](../probe/article.pdf) · [Registration overview](README.md) · [Source checksums](probe.sha256)
 
-## Proposed scope
+## Verified Lean 4.37.1 project
+
+[0d26e67c32f6212040c60870f96f7b9da27db3d1](https://github.com/graviterra/mathematics/tree/0d26e67c32f6212040c60870f96f7b9da27db3d1)
+
+[Statement](https://github.com/graviterra/mathematics/blob/0d26e67c32f6212040c60870f96f7b9da27db3d1/Challenge.lean) · [Proof](https://github.com/graviterra/mathematics/blob/0d26e67c32f6212040c60870f96f7b9da27db3d1/TetraStereo/Proof.lean) · [Metadata](https://github.com/graviterra/mathematics/blob/0d26e67c32f6212040c60870f96f7b9da27db3d1/formalization.yaml) · [Comparison](https://github.com/graviterra/mathematics/blob/0d26e67c32f6212040c60870f96f7b9da27db3d1/verification/report.json) · [Source archive](https://github.com/graviterra/mathematics/archive/0d26e67c32f6212040c60870f96f7b9da27db3d1.zip)
+
+**Theorem 1, the algebraic graph code**
+
+Let L be the fraction field of K[X]. Suppose an additive isomorphism of nonzero L-vector spaces respects constants and intertwines X with its e-th power for an integer e greater than one. Multiply both coordinates of its graph by the same nonzero element of L. Two such images agree exactly when the ratio of the multipliers lies in K. Otherwise they have zero intersection and span the whole product.
+
+* `Graviterra.Probe.graph_code`
+
+The additive isomorphism and the intertwining identities are hypotheses. Constructing a Gaussian realization, assigning ranks and proving a sharp error threshold require separate arguments.
+
+Local Comparator accepted the independent statement comparison, axiom check and all three kernel checks. This record contains no Palomar registration.
+
+## Earlier Lean 4.28.0 research targets
 
 State projective comparison using the image subspace, including both coefficient actions and the invariance of all previous observations. Give the general coefficient result its centrality hypothesis.
 
-These are target declarations in the existing archive. The numbered manuscript arguments can use different proofs. This file records source material for a future independent Challenge.
+The following list records the earlier research plan. Its declarations can differ in formulation and scope from the checked statements above.
 
 | Existing declaration | Exact source | Local dependency count including target |
 |---|---|---:|
@@ -19,5 +35,3 @@ These are target declarations in the existing archive. The numbered manuscript a
 ## Source inventory
 
 The union of local dependencies contains **153 modules** and 17,469 lines on Lean 4.28.0, counted once each. The [checksums](probe.sha256) use repository-root paths. Some dependencies serve several papers. The index covers the selected statements, so additional examples and lemmas may be outside this list.
-
-The future submission needs an isolated project, a supported toolchain, explicit module visibility, a separately stated Challenge and a tested Solution. The source paths here identify the current implementations before migration.

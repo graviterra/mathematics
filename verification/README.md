@@ -25,7 +25,7 @@ The original [Stereolib library](../preprints/library.csv) is pinned to revision
 
 [Edition checksums](records/reconstruction.sha256) · [Proof and source inventory](../preprints/reconstruction/2026-12-22/VERIFICATION.md) · [Palomar preparation](../preprints/reconstruction/2026-12-22/palomar/)
 
-This edition compares 833 local modules against archived replay records. An additional 162 modules remain outside that set. The paper on integer delay separates the new forest proof from earlier machine-checked bounds.
+Six [independent projects](../preprints/reconstruction/2026-12-22/palomar/) passed local Comparator checks for eight statements on Lean 4.37.1. The earlier collection compares 833 local modules against archived replay records. An additional 162 modules remain outside that set. The paper on integer delay separates the new forest proof from earlier machine-checked bounds.
 
 ## Reversible moves
 

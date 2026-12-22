@@ -2,7 +2,7 @@
 
 **Michael J Reale, Ph.D. and ChatGPT Astra (AI)** · **Graviterra** · 22 December 2026
 
-[Research archive](research/README.md) · [Integer delay](DELAY.md) · [Hexagon preparation](HEXAGON.md) · [Palomar dossiers](palomar/README.md) · [Module index](modules.csv) · [Verification](VERIFICATION.md)
+[**Publication files**](SUBMISSIONS.md) · [Research archive](research/README.md) · [Integer delay](DELAY.md) · [Hexagon preparation](HEXAGON.md) · [Palomar dossiers](palomar/README.md) · [Module index](modules.csv) · [Verification](VERIFICATION.md)
 
 Which generators can we recover after a measurement has combined their effects? The answer depends on what a copy preserves. A tensor records all its directions. A maximum of additive scores can hide one profile behind several others. In the Gaussian model even all the designated observations together can fail to distinguish two scalar actions.
 
@@ -21,7 +21,7 @@ Which generators can we recover after a measurement has combined their effects? 
 
 **Start with 1 for the main Gaussian result.** A large distance between two operators in a chosen arithmetic model does not make the ordinary scalar action identifiable from the observed relations. Paper 2 asks how much an operator can predict even when integer measurements coincide. Paper 3 enlarges the observation language and shows exactly what the extra image reveals. Its field and rank inputs are shared with Paper 1.
 
-**Start with 4 for the finite theory.** One alternative is held fixed while the scores of successive probes are added. At unlimited depth, the closure and its least generators are governed by anti-exchange. The quantitative part concerns what can be certified with limited observations. Paper 5 isolates the graph problem that occurs when short tests cannot beat two rivals at once. Its newest results are in Sections 8–10.
+**Start with 4 for the finite theory.** One alternative is held fixed while the scores of successive probes are added. At unlimited depth, the closure and its least generators are governed by anti-exchange. The quantitative part concerns what can be certified with limited observations. Paper 5 isolates the graph problem that occurs when short tests cannot beat two rivals at once. Sections 8–10 give the split obstruction and forest theorem. A [later supplement](CUTS.md) gives a necessary condition on every cut of a smallest counterexample to the equivalent prefix assertion.
 
 **Read 6 independently for the original question.** Tensor containment remembers the maximal subspaces. A finite law of orthogonal projectors adds a different question about recovering weights as well as support. The paper distinguishes the degree bound when both families have a size bound from recovery against unrestricted competitors.
 
@@ -31,6 +31,6 @@ The [earlier Gaussian questions](antecedents/README.md) and [focused graph draft
 
 These are research manuscripts. They do not claim external peer review, a global priority determination, a Hexagon deposit or a Palomar registration. The classification and tensor arguments have substantial classical antecedents. See the references in Papers 4 and 6 and the [prior-work review](research/replication-reconstruction/PRIORITY.md). The finite score model alone supplies no general theorem that every Gaussian replication law has that form.
 
-The [archived sources](research/README.md) include the earlier notes, quantitative extensions, checks and unfinished investigations. The [833 replayed modules](https://github.com/graviterra/stereolib/tree/416ef296bbcfe1cd9a39bcbd6043dd874c7225f2/TetraStereo) match their archived source hashes. A further 162 modules sit outside the replay set. The [module index](modules.csv) identifies them individually. The six dossiers describe 21 proposed registration targets. Draft arguments and formal statements have different scopes.
+The [archived sources](research/README.md) include the earlier notes, quantitative extensions, checks and unfinished investigations. The [833 replayed modules](https://github.com/graviterra/stereolib/tree/416ef296bbcfe1cd9a39bcbd6043dd874c7225f2/TetraStereo) match their archived source hashes. A further 162 modules sit outside the replay set. The [module index](modules.csv) identifies them individually. The earlier inventories list 21 possible targets. Six [standalone projects](palomar/README.md) now cover eight selected statements in Lean 4.37.1, with local statement comparison, axiom checks and three kernel reports per project. Draft arguments and formal statements have different scopes.
 
 The joint byline credits Michael J Reale, Ph.D. and ChatGPT Astra (AI) at Graviterra. Reale directed the research. ChatGPT Astra participated in mathematical exploration, formalization, checking and writing. Each Hexagon source package names Reale as the human contributor and credits Astra explicitly for AI collaboration under [Hexagon’s contributor rules](https://hexagonmath.org/about).

@@ -6,6 +6,8 @@
 
 **The universal equality remains open.** Paper 5 gives an exact finite criterion for a specified graph, a strong bound on all forests and an obstruction to a proposed proof on general graphs. The obstruction concerns the proof certificate. The example still satisfies the conjectured inequality.
 
+The [cut supplement](CUTS.md) gives a necessary condition on every cut simultaneously in a smallest counterexample to an equivalent priced problem. It also treats a cyclic instance that defeats the integer split certificate. These are written arguments outside the current Lean comparison.
+
 ## The question
 
 A probe scores at most one on each row, and positively on at most one row. Losses are unrestricted. A word may repeat probes. For each pair $i,j$ no word of at most $q_{ij}+1$ probes may have both totals positive. The weights are symmetric nonnegative integers and $q_{ii}=0$. Let $M$ be the smallest length of a joint strict win over all such tables. In any vertex order $f$ define

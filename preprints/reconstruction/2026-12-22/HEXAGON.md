@@ -2,7 +2,7 @@
 
 **Michael J Reale, Ph.D. and ChatGPT Astra (AI)** · Graviterra · 22 December 2026
 
-[Publication map](README.md) · [Formalization dossiers](palomar/README.md) · [Hexagon instructions](https://hexagonmath.org/about)
+[**Deposit previews, titles and abstracts**](SUBMISSIONS.md) · [Publication map](README.md) · [Formalization dossiers](palomar/README.md) · [Hexagon instructions](https://hexagonmath.org/about)
 
 Each row is a separate proposed deposit. The linked PDF is the joint-author research edition. Each ZIP contains its own main.tex at the root. The composition paper also needs the three included PDF figures. The other five archives are self-contained TeX. Paper 1 provides background for Papers 2 and 3. Paper 5 can be read independently of Paper 4. Paper 6 stands alone.
 

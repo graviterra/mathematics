@@ -1,0 +1,1 @@
+Sharp reconstruction from tensor powers and projector moments

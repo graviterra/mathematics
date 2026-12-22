@@ -1,5 +1,9 @@
 # Edition history
 
+## 22 December 2026 · Reconstruction proof projects and deposit files
+
+The [submission index](preprints/reconstruction/2026-12-22/SUBMISSIONS.md) pairs six Hexagon previews and source archives with [six standalone Lean projects](preprints/reconstruction/2026-12-22/palomar/). Local Comparator accepted eight statements. The [cut supplement](preprints/reconstruction/2026-12-22/CUTS.md) gives a written reduction of the open integer delay problem.
+
 ## 22 December 2026 · Reconstruction under independent composition
 
 The [six papers](preprints/reconstruction/2026-12-22/) cover Gaussian scalar exchange, fractional prediction, an added observation, convex geometry, delay and tensor recovery. The [delay supplement](preprints/reconstruction/2026-12-22/DELAY.md) gives the status of the general question. The [proof inventories](preprints/reconstruction/2026-12-22/palomar/) link 21 target declarations to the [Stereolib sources](https://github.com/graviterra/stereolib/commit/416ef296bbcfe1cd9a39bcbd6043dd874c7225f2). [Edition checksums](verification/records/reconstruction.sha256)
