@@ -1,0 +1,11 @@
+a=7/10, z=10^(-1), gains (2.2922729599391656, 1.733541115234033)
+a=7/10, z=10^(-2), gains (2.4851214001949478, 1.6095160566391724)
+a=7/10, z=10^(-4), gains (2.4998589811858656, 1.6000902515991755)
+a=7/10, z=10^(-8), gains (2.4999999859060393, 1.6000000090201347)
+turns 0 gains 0 0 5/16
+turns 1 gains 4/15 4/7 9/16
+turns 2 gains 8/25 24/35 49/80
+turns 10 gains 3255208/9765625 9765624/13671875 19531249/31250000
+k 0.0001 two signs, both tilts and integrated product pass
+k 0.7 two signs, both tilts and integrated product pass
+k 14.0 two signs, both tilts and integrated product pass

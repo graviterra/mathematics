@@ -1,0 +1,19 @@
+NumPy 2.3.5 Matplotlib 3.10.7+dfsg1
+Schedules 4096 Seed 481205 Damping 0.7
+Product checks 13116, max scaled residual 1.33e-15
+Direct forward checks 312, max relative error 1.27e-14
+Direct score and derivative tests 25, max scaled discrepancy 1.02e-12
+Seed 481205, left ends of root and zero brackets [55.625] [18.25 55.25]
+Seed 481210, left ends of root and zero brackets [22.   89.25] [23.75]
+L=16, final horizon 961, unresolved 0
+  mean depth (50%, 90%, certificate) [0.2973814  0.3583107  0.51506996]
+  Monte Carlo SE [0.0040881  0.00459246 0.0044635 ]
+  ratio of sample means 1.4374953422265755
+L=32, final horizon 3127, unresolved 0
+  mean depth (50%, 90%, certificate) [0.31155276 0.34435296 0.50982213]
+  Monte Carlo SE [0.00430652 0.0046739  0.00456739]
+  ratio of sample means 1.480521989225387
+L=64, final horizon 10011, unresolved 0
+  mean depth (50%, 90%, certificate) [0.31827414 0.33604026 0.50011402]
+  Monte Carlo SE [0.00439611 0.00454216 0.00445349]
+  ratio of sample means 1.48825627636214

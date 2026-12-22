@@ -1,0 +1,283 @@
+\section{Reading the clock from the information curve}
+\label{sec:inverse}
+
+Suppose the timing schedule is hidden. For each displacement amplitude
+we are told just one number, the exact information about a scalar launch
+velocity at known initial position. Can those numbers reveal the order of
+the steps? The answer depends sharply on what is known about the clock.
+For a binary clock a single well-chosen amplitude encodes the whole
+infinite sequence. For continuously varying drifts and damping, a record
+of length $N$ requires $2N-1$ readings in the worst case.
+
+A reading here is a property of a probability law. It could equivalently
+be specified by the exact optimal testing error for a fixed nonzero
+velocity difference. All readings use the same schedule. We assume access
+to these values, with no claim that one simulated trajectory supplies them.
+The recovery of coefficients from a scalar resolvent has a classical
+precedent in the inverse spectral analysis of Jacobi matrices by Gesztesy and Simon \cite{GS}. In our experiment a minimum
+on the positive variance axis identifies a particular physical step.
+
+\subsection{A noise level at which the future contributes nothing}
+
+Write $x=\epsilon^2>0$. At each step $i$ allow arbitrary positive drift
+ratio $r_i$, damping multiplier $\alpha_i$ and kick scale $\sigma_i$.
+The independent extra displacement has standard deviation
+$b_i\sigma_i\sqrt{x}$. We keep the position-dependent kicks and exact
+observations of the split experiment. Write $\sigma_{-1}=1$ in the
+chosen velocity units, so the first information is for the physical
+velocity. Introduce
+\[
+ u_i=\frac{\sigma_{i-1}}{\sigma_i}r_i,\qquad
+ v_i=\frac{\sigma_{i-1}}{\sigma_i}\alpha_i .
+\]
+Here $v_i$ denotes a coefficient. Let $K_i(x)$ be the
+information in the remaining record starting at $i$, for the incoming
+velocity in units of $\sigma_{i-1}$ with incoming position known. At
+constant unit kick scale $K_0(x)=J_N(\sqrt{x})$.
+
+\begin{theorem}[Inverse clock]\label{thm:clock-inversion}
+On an infinite schedule the curve $K_0$ determines every pair $(u_i,v_i)$.
+On a nonempty finite schedule it determines the length $N$, every pair
+before the last and exactly the sum $u_{N-1}+v_{N-1}$ at the last step.
+These quantities also suffice to specify the curve. The values on any
+set with an accumulation point in $(0,\infty)$ suffice for the same
+conclusions.
+\end{theorem}
+
+\begin{proof}
+Suppress the step index and write $K$ for its information and $W$ for
+the next information, taking $W=0$ for the empty tail. A unit incoming
+gap and next gap $y$ in their respective units give the cost
+$(y-v)^2+(y+u)^2/x+Wy^2$. Minimizing and rearranging gives
+\begin{align}
+ K(x)&=\frac{(u+v)^2+(u^2+xv^2)W(x)}{1+x+xW(x)},\label{eq:inverse-map}\\
+ (1+x)K(x)&=(u+v)^2+
+   \frac{(u-vx)^2W(x)}{1+x+xW(x)}.\label{eq:inverse-min}
+\end{align}
+The choice $y=0$ bounds $K(x)$ by $v^2+u^2/x$. The recursion therefore
+passes to infinite records by monotone limits of prefix information.
+
+A nonempty tail gives $W(x)>0$ for every $x>0$. Thus $(1+x)K(x)$ has
+a unique minimum at $x_*=u/v$, of value $(u+v)^2$. This gives both
+coefficients. At this particular variance the very first position already
+has the full information. Away from $x_*$ put
+\[
+ T(x)=\frac{(1+x)K(x)-(u+v)^2}{(u-vx)^2},\qquad
+ W(x)=\frac{(1+x)T(x)}{1-xT(x)} .
+\]
+The missing point is filled by continuity. A constant $(1+x)K(x)>0$
+signals the last step. These rules give the stated uniqueness by
+iteration. Conversely all finite prefix recursions, or the full finite
+recursion with the specified last sum, give sufficiency.
+
+To justify continuity and the assertion about accumulation points,
+remove the known force contributions and divide each adjusted displacement
+by its second drift and kick scale. The noise matrix from velocity draws
+is lower triangular $B$ with unit diagonal. The additional noise matrix
+is $\sqrt{x}$ times the identity. If $m$ is the mean change for unit
+incoming gap, finite information is
+\begin{equation}\label{eq:inverse-spectral}
+ m^\top(BB^\top+xI)^{-1}m=\sum_j\frac{w_j}{x+\lambda_j},
+ \qquad w_j\ge0,\quad \lambda_j>0 .
+\end{equation}
+For complex $z$ in the right half-plane its absolute value is bounded
+by the same expression at $\operatorname{Re}z$, hence by
+$v^2+u^2/\operatorname{Re}z$ uniformly in prefix length. Montel's theorem
+gives locally uniform subsequential limits. They agree on the positive
+axis and hence everywhere in the half-plane by the identity theorem.
+This proves analyticity and the assertion for any such set of readings.
+\end{proof}
+
+\topic{What a thermal calibration adds.}
+Known kick scales give $r_i,\alpha_i$ separately whenever their pair
+is identified. Without calibration, arbitrary replacements
+$\sigma_i\mapsto d_i\sigma_i$ with $d_i>0$, $d_{-1}=1$, accompanied by
+$(r_i,\alpha_i)\mapsto(d_i/d_{i-1})(r_i,\alpha_i)$ preserve every pair.
+These rescalings exhaust the ambiguity on an infinite schedule.
+For a thermal bath with known $\gamma,\kappa>0$,
+$\alpha_i=\exp(-\gamma h_i)$ and $\sigma_i^2=\kappa(1-\alpha_i^2)$,
+the elapsed times satisfy
+\[
+ \sum_{j=0}^n\left(\prod_{i=0}^j v_i\right)^{-2}
+ =\kappa\left[\exp\left(2\gamma\sum_{i=0}^n h_i\right)-1\right].
+\]
+Indeed the product telescopes to $(\prod_{i=0}^j\alpha_i)/\sigma_j$.
+The squared reciprocal is the
+difference of the two successive exponentials multiplied by $\kappa$.
+This recovers each duration for which the pair is identified, and hence
+the two drifts if their sum is $h_i$. At finite length a known total time
+also fixes the last duration and separates the last pair.
+
+\begin{corollary}[The halving curve alone]\label{cor:gain-inversion}
+Suppose $\sigma_i=1$, $\alpha_i=\alpha\in(0,1)$ is known and the
+positive ratios are bounded. Every schedule of length at least two,
+including an infinite one, is determined
+by $K_0(x/4)/K_0(x)$ on any set with an accumulation point in
+$(0,\infty)$. Thus the exact gain curve can distinguish clocks that
+have identical limiting switching laws.
+\end{corollary}
+\begin{proof}
+Write $K=K_0$. From \eqref{eq:inverse-spectral},
+$xK(x)\to\sum_{j<N}(r_j+\alpha)^2\alpha^{2j}$ as $x\to\infty$.
+Indeed the adjusted mean changes have entries $(r_j+\alpha)\alpha^j$.
+At infinite length the displayed convergent series
+bounds $xK(x)$ from above, and each finite prefix supplies its own
+lower bound in the limit. If two gain curves agree, analyticity gives
+agreement for all $x>0$. Hence $K(x)/\widetilde K(x)$ is unchanged by
+$x\mapsto4x$. Its positive limit at infinity forces a constant ratio.
+For length at least two the minimizing variance in
+\eqref{eq:inverse-min} determines $r_0$ because $\alpha$ is known.
+The minimum value then fixes the missing factor. A single-step record
+has the same gain curve for every first ratio.
+\end{proof}
+
+\subsection{An exact count for continuously varying clocks}
+
+\begin{theorem}[Sharp number of readings]\label{thm:clock-count}
+For a known finite length $N\ge1$ take the $2N-1$ parameters consisting
+of the first $N-1$ pairs and the last positive sum. Any $2N-1$ distinct
+positive variances identify these parameters, with nonsingular Jacobian
+everywhere. Fewer readings cannot guarantee identification, even with
+deterministic adaptive choices. The lower bound already holds with
+$\sigma_i=1$, freely varying $r_i>0$ and $0<\alpha_i<1$.
+\end{theorem}
+
+\begin{proof}
+For length $N$ the response has the form $P/Q$, with coprime
+polynomials of degrees $N-1,N$ respectively and $Q$ monic with
+$Q(0)=1$. Indeed, start with $(P,Q)=(0,1)$ for length zero and apply
+\[
+ (P,Q)\longmapsto
+ \big((u^2+xv^2)P+(u+v)^2 Q,\ xP+(1+x)Q\big).
+\]
+All coefficients stay nonnegative, giving the stated degrees and
+normalizations. The determinant $(u-vx)^2$ can vanish only at a positive
+argument where the new denominator is strictly positive. Thus the two
+new polynomials have no common zero. By \eqref{eq:inverse-spectral}
+there are exactly $N$ simple poles $-\lambda_j$ with positive residues,
+and $\prod_j\lambda_j=1$.
+
+Suppose another response $\widetilde P/\widetilde Q$ agrees at all
+$2N-1$ variances. If $P\widetilde Q-\widetilde P Q$ is nonzero, its degree
+is at most $2N-1$, so it has a strict constant sign on the negative
+axis. In particular no poles are shared. At the ordered poles of $P/Q$,
+$P(-\lambda_j)$ alternates in sign since each residue is positive.
+Thus $\widetilde Q$ must change sign in every gap. Interchanging the
+curves gives strict interlacing. All the ordered pole magnitudes of one
+curve are then larger than their counterparts, contradicting equality
+of the products. Apply Theorem~\ref{thm:clock-inversion}.
+
+For the Jacobian, suppose a parameter variation leaves all readings
+unchanged to first order. The numerator $\dot P Q-P\dot Q$ has the
+same degree bound. If nonzero it again has one strict sign on the
+negative axis. At $-\lambda_j$ its value is
+$-w_j\dot\lambda_j Q'(-\lambda_j)^2$. Thus all pole magnitudes would
+move strictly in the same direction, impossible at constant product.
+Consequently $\dot K=0$ as a function. The minimum in
+\eqref{eq:inverse-min} is nondegenerate whenever a tail exists, so
+differentiating its stationarity condition and value gives
+$\dot u=\dot v=0$. Invert away from the minimum and repeat. The final
+sum has zero variation too.
+
+Fix any transcript with fewer than $2N-1$ distinct variances. Extend its panel to $2N-1$ distinct positive variances and perturb one of the added answers, leaving all original answers fixed. By the inverse function theorem this is possible in every sufficiently small neighborhood of the original parameters. One may hold the ratio of the final pair fixed and preserve any strict upper bound on all damping coefficients. The deterministic rule asks exactly the same questions in order, since every answer it sees is unchanged. This proves ambiguity at each such transcript, even if a variance is queried repeatedly.
+\end{proof}
+
+\topic{An infinite clock can hide its entire tail.}
+Even with the whole positive sequence $(v_i)$ prescribed, every deterministic rule that terminates after finitely many readings on every infinite clock has a transcript constant on all continuations of a finite prefix. Indeed, at the next query $x$, set the next unused $u_i=xv_i$. This makes that step's response independent of its tail at $x$. All earlier answers were already fixed. If this construction continued forever, the resulting infinite clock would contradict termination. At the stopping prefix even changing a single later coefficient leaves the transcript unchanged. The statement concerns continuous choices of $u_i>0$.
+
+\subsection{One reading for a binary clock}
+
+\begin{theorem}[Binary identification]\label{thm:binary-inverse}
+Take $\sigma_i=1$, known constant $\alpha>0$ and ratios in
+$\{\ell,h\}$ with $0<\ell<h$. Any single variance
+$\ell/\alpha<x<h/\alpha$ identifies the entire clock, finite or infinite,
+including its length. In particular one can choose the midpoint of this interval
+without first estimating the tail.
+
+More precisely, at a fixed $x$ let $T_r$ be the map of the tail in
+\eqref{eq:inverse-map} with $u=r$, $v=\alpha$, and let $m,M$ be the
+positive fixed points of $T_\ell,T_h$, respectively. A reading identifies
+every infinite binary clock exactly when
+\[
+ x\notin\{\ell/\alpha,h/\alpha\}
+ \quad\text{and}\quad T_\ell(M)<T_h(m).
+\]
+\end{theorem}
+\begin{proof}
+Each map is nondecreasing and strictly increasing off its exceptional
+variance, by the squared determinant above. For any nonnegative tails $a,b$ and any $x$ in the open interval,
+the zero-gap trial and the zero-tail bound give
+\[
+ T_\ell(a)\le\alpha^2+\ell^2/x
+ <\alpha(\ell+\alpha)<\alpha(h+\alpha)
+ <\frac{(h+\alpha)^2}{1+x}\le T_h(b).
+\]
+The strict separation exceeds $\alpha(h-\ell)$ regardless of the tails.
+Neither map is constant in this interval, so we can invert successively. Zero is the
+empty record and every nonempty record gives a positive value.
+
+For the exact criterion, each map has a unique positive fixed point
+by its quadratic equation. The maps increase strictly with $r$, so
+$m<M$. Every infinite response lies in $[m,M]$ by comparison of
+finite prefixes to the two constant clocks iterated from zero. The
+two images of this interval are $[m,T_\ell(M)]$ and $[T_h(m),M]$.
+If they are disjoint and both maps are injective, the inverse works
+again. A constant map loses its whole tail. If the intervals overlap,
+they cover $[m,M]$. Every value in this interval admits a sequence
+of inverse choices. To see that its code gives that value, note that
+a positive fractional linear map $T$ here satisfies
+$0\le yT'(y)/T(y)<1$ for $y>0$ by direct differentiation. The two
+maps thus contract logarithmic distances by a common factor below
+one on $[m,M]$. Comparing the chosen inverse tail with the actual
+infinite tail shows that the discrepancy at the start vanishes.
+An overlap point therefore admits two distinct first symbols.
+\end{proof}
+
+There is also a variance at which a halving test can lose an infinite
+amount of detail. Let $h=4\ell$ and set $x=h/\alpha$. The denominator
+of $K_0(x/4)/K_0(x)$ loses all dependence on the tail at the first
+high symbol, and the numerator does so at the first low symbol.
+On infinite binary clocks the response therefore takes only countably
+many values. It depends at most on the first symbol and the length of
+its initial run, including an infinite run.
+
+\topic{How many symbols can one resolve?}
+Fix a variance in this open interval. Set
+\[
+ U=\alpha^2+h^2/x,\qquad
+ b=\frac{\min\{(\ell-\alpha x)^2,(h-\alpha x)^2\}}{(1+x+xU)^2}.
+\]
+Every suffix value lies in $[0,U]$ and $0<b<1$ since
+$0<\alpha x-\ell<h<1+h^2$. For $y,z$ in this interval,
+\[
+ |T_r(y)-T_r(z)|
+ =\frac{(r-\alpha x)^2|y-z|}{(1+x+xy)(1+x+xz)}\ge b|y-z|.
+\]
+For two infinite clocks first differing at index $m$ counted from zero,
+the initial readings thus differ by more than $b^m\alpha(h-\ell)$.
+Absolute error below $b^{m-1}\alpha(h-\ell)/2$ suffices to identify
+the first $m\ge1$ symbols. Conversely, choose one infinite extension
+per word of length $m$. Two of the $2^m$ values in $[0,U]$ are at most
+$U/(2^m-1)$ apart, so a worst-case error radius at least
+$U/[2(2^m-1)]$ prevents guaranteed recovery. Thus the number of
+symbols recoverable with a uniform guarantee grows logarithmically
+in the reciprocal error at fixed interior variance.
+
+\topic{The price of exactness.}
+A fixed positive variance gives exponential suppression of differences
+beyond a long common binary prefix, by the same contraction argument.
+Near the exceptional variance, the factor for the low symbol tends to
+zero. An amplitude that cleanly distinguishes the first step can make
+the rest exceptionally hard to read.
+For a uniform bound even over \emph{all} positive variances, take
+$0<r_i,\alpha_i\le\rho<1$ and unit kick scales. The tail derivative
+$(r_i-\alpha_i x)^2/(1+x+xW)^2$ is at most $\rho^2$.
+Also $(1+x)K_i\le4\rho^2+\rho^2(1+x)K_{i+1}$.
+Thus two clocks sharing their first $m$ steps satisfy
+\[
+ \sup_{x>0}(1+x)|K_0(x)-\widetilde K_0(x)|
+ \le\frac{4\rho^{2m+2}}{1-\rho^2}.
+\]
+This bound follows first for finite records and then by monotone
+limits. Exact identifiability does not guarantee recovery with
+finite precision.

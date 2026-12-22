@@ -1,0 +1,338 @@
+\section{When rotation, kick regularity and recording precision interact}
+\label{sec:joint}
+
+The same timing exponent enters two tests with different endpoint
+rules. A slowly decaying signal can still be recovered at the critical
+power for the bath. At the critical power for recording precision, the
+reported laws are already equivalent. We give both tests for a single
+experiment and determine the intermediate case of overlapping laws.
+
+\subsection{One experiment with three controls}
+
+Use the planar split and notation of Section~\ref{sec:rotating}.
+Freeze a schedule from Theorem~\ref{thm:persistence} for which
+$E_n-p\log n$ has a finite limit. Its proof gives this condition
+almost surely, including the two deterministic extremes. Write
+\[
+ p=\omega^2\frac{1+\rho\lambda}{1-\rho\lambda},\qquad
+ u=B_0^{-1}(q_0+A_0w_0).
+\]
+Use $D_n=\alpha I$, $\Sigma_n=\sigma I$ as there. Choose either
+standard Gaussian kicks $\xi_n$ or independent components in fixed
+laboratory coordinates with the law $X+s_nG$ of
+Section~\ref{sec:kick-smoothing}. In the latter case use the same
+density for both components. The turn signs of Appendix~B are now fixed.
+Here $s_n\in[0,1]$ denotes the smoothing
+scale, with $s_n\asymp n^{-q}$ for $n\ge1$,
+$q\ge0$, or take $s_n=0$ throughout. In all cases the draws are
+independent across steps. Define the limiting exponent
+\[
+ p_*=
+ \begin{cases}
+  1 & \text{Gaussian},\\
+  \min\{2/\kappa,\ 1+(2-\kappa)q\} & \text{smoothed density},\\
+  2/\kappa & \text{unsmoothed density}.
+ \end{cases}
+\]
+
+Report $r_j$ from $q_j$ by either observation rule in
+Section~\ref{sec:precision}, with bounded deterministic widths $m_j\ge0$.
+The open cells $Q_j(r)$ use these widths, with a singleton at zero
+width. Define
+\[
+ F_j(x)=(B_j^{-1}+R_jB_{j-1}^{-1})x+R_j(g_{j-1}+f_j)(x).
+\]
+Assume these maps are onto and uniformly bi-Lipschitz.
+This holds for zero forces since
+$R_j^{-1}B_j^{-1}+B_{j-1}^{-1}$ is symmetric positive definite with
+eigenvalues uniformly bounded above and away from zero. It persists
+under perturbations with sufficiently small uniform Lipschitz constant
+by the contraction argument in Section~\ref{sec:precision}.
+
+Use the nonzero linear functional $\ell$ constructed in the proof of
+Theorem~\ref{thm:rotating}, normalized there by $\ell(a)=1$.
+Let
+\[
+ L_j=(-1)^j\ell P_j^{-1},\qquad
+ H=\sum_{j\ge1}m_j j^{p/2},\qquad
+ R_*=\sum_{j\ge1}\sup_r\operatorname{osc}_{Q_j(r)}(L_jF_j).
+\]
+The supremum is over allowed reports. Rescaling $\ell$ changes both
+the scalar distance and the radius by the same factor.
+
+\newpage
+\begin{theorem}[Joint threshold]\label{thm:joint}
+The exact position record recovers $\ell u$ precisely for $p\le p_*$.
+For $p>p_*$ all launch laws are equivalent, even before reporting.
+For $p\le p_*$ let $\Delta=|\ell(u-u')|$.
+Then $R_*\asymp H$ and the reported laws are
+\begin{itemize}
+\item equivalent if $\Delta=0$ or $H=\infty$,
+\item overlapping and incomparable if $0<\Delta<R_*<\infty$,
+\item mutually singular if $\Delta>0$ and $\Delta\ge R_*$.
+\end{itemize}
+In particular, if $m_j\asymp j^{-s}$, $s\ge0$, sufficiently distant
+launches in the observable coordinate can be separated without error
+exactly when
+\[
+ \boxed{\qquad p\le p_*\quad\text{and}\quad p<2(s-1).\qquad}
+\]
+\end{theorem}
+
+For example, take $\rho=1/2$, $\omega=1$, Gaussian kicks and
+$s=4/3$. Both alternating turns ($p=1/3$) and independent fair turns
+after the first ($p=1$) permit exact recovery from the full positions.
+After rounding, only the alternating schedule still separates
+sufficiently distant launches. The two experiments agree on every
+drift eigenvalue, unsigned turn and mesh width.
+
+With persistent turns $p=3$. Changing to $\kappa=1/2$ and $q=2$
+gives $p_*=4$, so this schedule too reveals a coordinate from exact
+positions. Its rounded laws are all equivalent at $s=5/2$.
+A faster decrease in mesh width restores separation of distant launches.
+
+\subsection{How to read a level in the presence of small errors}
+
+The regime $p>1$ with a sufficiently irregular kick law needs an
+extra argument. Weighted means can fail here. We first construct a
+decoder stable under errors that may depend on the entire noise sequence.
+
+\begin{lemma}\label{lem:joint-robust}
+Let $d_n>0$ be deterministic and suppose $d_n,s_n\to0$ and
+$\sum_n\psi_{s_n}(d_n)=\infty$, with $\psi$ as in
+Section~\ref{sec:kick-smoothing}. For independent errors
+$\zeta_n=X_n+s_nG_n$ from that section there is a Borel rule which,
+on one event of noise probability one, recovers $t$ from
+\[
+ y_n=\zeta_n+d_n(t+e_n)
+\]
+for every real $t$ and every sequence $e_n\to0$.
+\end{lemma}
+
+\begin{proof}
+Put $h_n=d_n+s_n$ and $a_n=d_n/h_n$. The weights
+$w_n=a_n^2 h_n^\kappa$ have divergent sum. Pass to a deterministic
+subsequence along which $a_n\to a_\infty\in[0,1]$ and the sum still
+diverges. Indeed, bisect $[0,1]$ successively, retaining a nested
+interval of divergent weight each time, and choose successive finite
+blocks of weight at least one in the retained intervals. Reindex
+these observations. Let $D_N=\sum_{n\le N} w_n$ and use horizons
+$N_k$ with $D_{N_k}\ge k^2$.
+
+For a smooth compactly supported test $B$ observe
+\[
+ U_N(B)=D_N^{-1}\sum_{n\le N}a_n
+ \left[B(y_n/h_n)-\mathbb E B(\zeta_n/h_n)\right].
+\]
+By the scaling argument in Lemma~\ref{lem:kick-hellinger}, the
+measures $h_n^{-\kappa}\mathcal L(\zeta_n/h_n)$ converge on continuous
+compactly supported tests to the two-sided power density there
+convolved with the centered Gaussian of standard deviation
+$1-a_\infty$. Denote the limit by $\nu$. In particular for any fixed
+$M>0$ we have $\Pr\{|\zeta_n|\le Mh_n\}=O_M(h_n^\kappa)$.
+
+First take $e_n=0$ and fixed $t$. Dividing the expectation of each
+summand by $w_n$ gives the integral of
+$[B(z+a_nt)-B(z)]/a_n$ against the scaled measure. These test functions
+converge uniformly on a common compact support. Hence
+$\mathbb E U_N(B)\to b_B(t)$ where
+\[
+ b_B(t)=
+ \begin{cases}
+ \displaystyle\int\frac{B(z+a_\infty t)-B(z)}{a_\infty}\,d\nu(z)
+    & a_\infty>0,\\[5pt]
+ \displaystyle t\int B'(z)\,d\nu(z) & a_\infty=0.
+ \end{cases}
+\]
+The variance of $U_N(B)$ is $O_{B,t}(1/D_N)$ by independence and
+the compact-support mass bound. Along $N_k$, Chebyshev's inequality
+and Borel--Cantelli give this limit almost surely for all rational $t$
+and a countable family of smooth tests dense in the $C^1$ norm
+among tests supported on $[-m,m]$, for each positive integer $m$.
+The same variance estimate shows that
+\[
+ D_{N_k}^{-1}\sum_{n\le N_k} a_n^2
+ \mathbf 1_{\{|\zeta_n|\le Mh_n\}}
+\]
+is almost surely bounded for every positive integer $M$, since the
+means are bounded and $a_n\le1$.
+
+On this event, fix any $t$ and $e_n\to0$. For any nearby rational $t'$
+the difference of the unnormalized summands at $t+e_n$ and $t'$ is
+bounded by
+\[
+ \|B'\|_\infty a_n^2(|t-t'|+|e_n|)
+ \mathbf 1_{\{|\zeta_n|\le Mh_n\}}
+\]
+with a fixed sufficiently large $M$ for all nearby $t'$.
+The finitely many initial terms vanish after normalization.
+Taking a tail on which $|e_n|$ is arbitrarily small and then sending
+$t'$ to $t$ proves the same limit for every such perturbation.
+
+The continuous map $t\mapsto (b_B(t))_B$ is injective.
+For $a_\infty>0$ equality at different levels would force $\nu$ to
+have a nonzero period. For $a_\infty=0$ it would force its distributional
+derivative to vanish. Both were excluded in Lemma~\ref{lem:kick-hellinger}.
+The inverse on each compact interval's image is continuous, giving a
+Borel inverse on the union. Use zero for missing or inadmissible
+limits. This constructs the stated rule.
+\end{proof}
+
+\subsection{Proof of the joint threshold}
+
+\begin{proof}[Proof of Theorem~\ref{thm:joint}]
+Write $z_n=P_na$ as in the rotating-axis proof. There
+$\|z_n\|\asymp(n+1)^{-p/2}$, and $P_nv=z_n\ell(v)+O(e^{-\eta n}\|v\|)$.
+Consequently the exact reference rows $(-1)^nT_n$ have exponentially
+small action on $\ker\ell$, while
+$\|T_nv\|\asymp_v n^{-p/2}$ for any fixed $v$ outside this kernel.
+The Gaussian criterion gives the first test $p\le1$ for Gaussian
+kicks. For the other kicks the sum of $\psi_{s_n}$ over the two
+components of a vector is comparable to $\psi_{s_n}$ of its norm.
+This follows from monotonicity and the scaling bounds in
+Section~\ref{sec:kick-smoothing}. Apply Theorem~\ref{thm:kick-smoothing}
+to the two rows per step, keeping the signs on the rows so the
+noise law is unchanged. This gives precisely $p\le p_*$.
+The first kick has a density positive almost everywhere and does
+not affect these comparisons.
+
+Suppose henceforth that $p\le p_*$. Put
+\[
+ \theta_n=B_n^{-1}q_n+R_nw_n,\qquad R_0=B_0^{-1}A_0.
+\]
+Then $\theta_0=u$ and elimination gives
+\[
+ \theta_j=F_j(q_j)-R_j\theta_{j-1},\qquad
+ L_n\theta_n=\ell u+\sum_{j=1}^n L_jF_j(q_j).
+\]
+After any finite prefix, suffix laws with equal $L_n\theta_n$ are
+equivalent. Indeed, the products after restart are $P_kP_n^{-1}$,
+so the tail shift from a difference of restart levels with equal
+projection decays exponentially. The first remaining position still
+has a density positive almost everywhere. A measurable reference
+kernel at any projected level is obtained by taking
+$\theta_n=(-1)^nP_na$ times that level, $q_n=B_n\theta_n$
+and $w_n=0$.
+
+\paragraph{The inverse in the visible direction.}
+The least singular value of $P_n$ decays exponentially. The relevant
+inverse grows only polynomially. For $n\ge j\ge1$ we claim
+\begin{equation}\label{eq:joint-inverse}
+ \|L_j\|\asymp \|z_j\|^{-1},\qquad
+ \|P_nP_j^{-1}\|\le C\|z_n\|/\|z_j\|.
+\end{equation}
+Indeed $\|P_j\|\asymp\|z_j\|$ and
+$\|P_j^{-1}\|=\|P_j\|/\rho^j$ by the planar determinant formula.
+In the notation of the rotating-axis proof,
+$\|\ell_n-\ell_j\|\le C\rho^j/\|z_j\|^2$ by summing the increment
+bound from $j$ onwards, since successive norm ratios tend to one.
+Also $\ell_jP_j^{-1}=z_j^\top/\|z_j\|^2$. Thus
+$\|\ell_nP_j^{-1}\|\le C/\|z_j\|$, also in the limit $n\to\infty$.
+The reverse bound for $L_j$ follows from $|L_jz_j|=1$.
+For the component perpendicular to $z_n$, the area formula gives
+\[
+ \|r_n(P_j^{-1}v)\|\le
+ \rho^{n-j}\|z_j\|\|v\|/\|z_n\|.
+\]
+This is $O(\|z_n\|\|v\|/\|z_j\|)$ since the exponential dominates
+$(1+n-j)^p$. Here $r_n(\cdot)$ denotes the perpendicular remainder
+from the rotating-axis proof, distinct from the recorded position.
+This proves \eqref{eq:joint-inverse}.
+
+\paragraph{Cells and overlap.}
+A positive-width cell contributes an open interval $L_jF_j(Q_j(r))$,
+since its image is open and connected. Its length is uniformly
+comparable to $m_j\|L_j\|$, using balls about the center and the
+two Lipschitz bounds. Hence $R_*\asymp H$. For a prefix through $n$
+containing a positive width, conditional on the reports the possible
+projected levels have the Lebesgue class on
+\[
+ \ell u+\sum_{j\le n}L_jF_j(Q_j(r_j)).
+\]
+This is the open-sum argument of Theorem~\ref{thm:precision}, with
+each bi-Lipschitz image projected by a nonzero row. Projection preserves
+the volume class on the projected open set by integration on sections.
+Every finite position prefix has a positive density almost everywhere.
+Thus a strict overlap for some cells gives a positive-measure overlap
+of reports, by varying uniform-error centers slightly and keeping
+grid centers fixed. The common suffix kernel then gives overlap for the
+infinite records. Such a finite overlap exists whenever $\Delta<R_*$.
+
+For $H=\infty$ the middle-half argument in
+Theorem~\ref{thm:precision} again gives equivalence. In fact the
+symmetric interval available about a realized contribution at a
+middle-half point has radius at least $c m_j\|L_j\|$. Conditional on
+the preceding positions and reports, the probability of a middle-half
+point is bounded below uniformly at positive widths. For grids use a
+fixed large box translated by the conditional location, offset far
+enough from the coordinate axes in noise coordinates. On this box the
+noise densities have a common positive lower bound. For the altered
+kicks this follows by restricting $G$ to $[-1,1]$ in each component,
+so the unsmoothed density is evaluated on compact intervals away from
+zero. The box can contain complete cells occupying a fixed fraction
+of its volume since the meshes are bounded. For uniform errors the
+probability is $1/4$. Iterated conditioning thus makes the accumulated
+available radius infinite almost surely. The finite-overlap argument
+transfers null events in both directions as before.
+
+\paragraph{Reading the correction when $H<\infty$.}
+We show that the reports alone determine, almost surely, the scalar
+\begin{equation}\label{eq:joint-scalar}
+ t=\ell u+\sum_{j\ge1} L_j\big(F_j(q_j)-F_j(r_j)\big).
+\end{equation}
+The series has uniformly vanishing absolute tails. Run the reference
+reconstruction on the reports and denote the resulting kicks by
+$\widehat\xi_n(r)$. Write $V_j=F_j(q_j)-F_j(r_j)$.
+For $n\ge1$, subtracting the true update gives
+\[
+ \widehat\xi_n(r)=\xi_n+
+ (-1)^nT_n\left[u+\sum_{j=1}^{n-1}(-1)^jP_j^{-1} V_j\right]
+ +O(m_n+m_{n+1}).
+\]
+Indeed $w_n=B_{n-1}^{-1}q_n+(g_{n-1}+f_n)(q_n)-\theta_{n-1}$.
+Use this identity in
+$\Sigma_n\xi_n=B_n^{-1}(q_{n+1}-q_n)-(D_n+R_n)w_n$
+and expand both $\theta_{n-1}$ terms. The local remainder is uniform
+because $g_{n-1}+f_n$ is uniformly Lipschitz by the formula for $F_n$.
+
+Take a component $i_n$ of maximal magnitude in $T_na$, resolving ties
+deterministically, and put $d_n=|(T_na)_{i_n}|\asymp n^{-p/2}$,
+$\eta_n=\operatorname{sgn}((-1)^n(T_na)_{i_n})$. Then
+\[
+ (\widehat\xi_n(r))_{i_n}=(\xi_n)_{i_n}+\eta_n d_n(t+o(1)).
+\]
+For each fixed vector $v$, the ratio $(T_nv)_{i_n}/(T_na)_{i_n}$
+tends to $\ell(v)$ by the rank-one approximation. By
+\eqref{eq:joint-inverse} the $j$th contribution to the normalized sum
+is bounded by $C m_j/\|z_j\|$, a summable sequence. Dominated
+convergence gives the asserted limit, since the local remainder
+divided by $d_n$ also tends to zero.
+
+If $p\le1$, sum these observations with weights $\eta_n d_n$ and
+divide by $\sum d_n^2$. The unbiased noise part has variance at most
+a constant divided by that divergent sum. Use the subsequence
+argument of Section~\ref{sec:precision}. The weighted averages of the
+vanishing errors tend to zero. For $1<p\le p_*$ we necessarily have
+the altered kick law with $s_n\to0$ and
+$\sum_n\psi_{s_n}(d_n)=\infty$. Retain a deterministic subsequence
+with constant sign $\eta_n$ and divergent sum. Apply
+Lemma~\ref{lem:joint-robust} to recover that sign times $t$.
+This step allows the residuals and the target to depend on the noise.
+
+Finally, the correction $t-\ell u$ has common compact support for all
+launches by the finite-prefix density and uniform tail argument of
+Theorem~\ref{thm:precision}. Its translates exclude either direction of
+domination for $\Delta>0$. If any width is positive, its first
+positive-width open interval absorbs the vanishing tail, so the
+observable $t$ belongs eventually to
+\[
+ \ell u+\sum_{j\le n}\big(L_jF_j(Q_j(r_j))-L_jF_j(r_j)\big).
+\]
+The endpoints are measurable by taking infima and suprema on
+countable dense subsets of the cells. Two such memberships on a
+common record require $\Delta<R_*$ by openness. Thus at and above
+the positive radius the laws are singular. With all widths zero this
+follows directly from exact recovery. Equal projected levels give
+equivalence by the exact classification and the common observation
+channel. The power-law statement now follows by the series test.
+\end{proof}

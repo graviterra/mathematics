@@ -64,6 +64,10 @@ A family brings together arguments, examples and checks that address the same qu
 
 **Beyond the numbered families** · [Eight further studies in ring geometry](preprints/geometry/2026-12-15/) cover chirality, measurement error, clearance in cages and inverse design. The [supplementary register](preprints/geometry/2026-12-15/ASSERTIONS.md) connects 223 entry checks to their Lean statements.
 
+### Split Langevin dynamics
+
+How much information about a launch velocity survives in a position record? The [main paper](preprints/split-langevin/2026-12-22/launch-transition.pdf) studies a change in recoverability at midpoint timing. The [companion](preprints/split-langevin/2026-12-22/brownian-switching.pdf) prices the cost of deciding when to stop. See the [Brownian construction and the eight-step example](preprints/split-langevin/2026-12-22/switch-proofs.pdf) and the [proof map](preprints/split-langevin/2026-12-22/claims.md).
+
 ### Gaussian filtrations
 
 [**One geometry for overlapping observations**](preprints/gaussian-flags/product-paths/) · [Global addition](preprints/gaussian-flags/product-paths/lean/TetraStereo/Combinatorics/ScopeGlobal.lean#L17) · [Independence](preprints/gaussian-flags/product-paths/lean/TetraStereo/Combinatorics/ScopeIndependent.lean#L40) · [Replay](preprints/gaussian-flags/product-paths/reproduction.zip)

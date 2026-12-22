@@ -1,0 +1,103 @@
+\documentclass[11pt,letterpaper]{article}
+\usepackage[letterpaper,margin=1in,headheight=15pt,headsep=16pt,footskip=31pt]{geometry}
+\usepackage{amsmath,amssymb,amsthm,booktabs,graphicx,microtype,fancyhdr,xcolor}
+\usepackage{hyperref}
+\definecolor{ink}{HTML}{17354A}
+\definecolor{teal}{HTML}{006D67}
+\definecolor{rust}{HTML}{A64220}
+\definecolor{muted}{HTML}{415D6A}
+\hypersetup{colorlinks=true,linkcolor=teal,urlcolor=teal,citecolor=teal,
+pdftitle={A statistical phase transition in split Langevin molecular dynamics},
+pdfauthor={Michael J Reale and ChatGPT Astra}}
+\pagestyle{fancy}\fancyhf{}
+\lhead{\small\sffamily\color{teal}GRAVITERRA\quad / \quad MATHEMATICAL CHEMISTRY}
+\rhead{\small\sffamily\color{ink}LAUNCH INFORMATION}
+\lfoot{\footnotesize\sffamily\color{muted}REALE \quad AND \quad CHATGPT ASTRA \qquad / \qquad PREPRINT}
+\rfoot{\sffamily\bfseries\color{teal}\thepage}
+\renewcommand{\headrulewidth}{.35pt}
+\setlength{\parskip}{4pt plus 1pt minus 1pt}
+\setlength{\parindent}{0pt}
+\setlength{\emergencystretch}{1.5em}
+\renewcommand{\arraystretch}{1.16}
+\raggedbottom
+\newtheoremstyle{result}{7pt}{5pt}{\normalfont}{}{\bfseries\color{teal}}{.}{.5em}{}
+\theoremstyle{result}
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{corollary}[theorem]{Corollary}
+\newcommand{\R}{\mathbb R}
+\newcommand{\Prob}{\mathbb P}
+\newcommand{\E}{\mathbb E}
+\newcommand{\normal}{\mathcal N}
+\newcommand{\Var}{\operatorname{Var}}
+\newcommand{\doi}[2]{\href{https://doi.org/#1}{#2}}
+\newcommand{\arx}[1]{\href{https://arxiv.org/abs/#1}{arXiv:#1}}
+\newcommand{\topic}[1]{\textbf{\color{teal}#1}\enspace}
+\begin{document}
+\pdfbookmark[1]{Abstract}{opening}
+{\sffamily\small\bfseries\color{rust} MOLECULAR DYNAMICS \quad / \quad INVERSE PROBLEMS}\par
+\vspace{6pt}
+{\fontsize{25}{28}\selectfont\bfseries\color{ink}A statistical phase transition in split\\
+Langevin molecular dynamics\par}
+\vspace{4pt}
+{\large\color{muted}What one position record reveals about its initial velocity\par}
+\vspace{8pt}
+{\large Michael J Reale, Ph.D.\textsuperscript{1} \quad and \quad ChatGPT Astra}\par
+{\small\color{muted}\textsuperscript{1}Graviterra \qquad 22 December 2026 \qquad Preprint}\par
+\medskip
+\topic{Abstract.}
+How much can a position record reveal about the launch velocity?
+For the BAOAB integrator, one infinite record of exact post-launch positions recovers the position at the first thermostat and hence the initial velocity if the initial position is known.
+At fixed step and bath, any fixed split before the midpoint makes all launch laws equivalent. We characterize this transition for nonuniform splits with coupled Borel forces and give the exact finite testing risk.
+
+Independent Gaussian displacements of relative amplitude $\epsilon$ in the dynamics prevent perfect recovery. For known initial position, the infinite-record Fisher information $J(\epsilon)$ grows as $\epsilon^{-1}$ at midpoint timing. When the revealed log drift ratios satisfy a Brownian invariance principle, $\log J(\epsilon)/\log(1/\epsilon)$ converges in law to a uniform variable on $[0,2]$. Halving the noise on the same schedule gives a ratio $J(\epsilon/2)/J(\epsilon)$ whose limiting law puts equal mass on one and four. The rescaled log-information curve converges in law to the Brownian maximum at first attainment of a prescribed range. The limiting slope switches at Poisson times in log range.
+
+For a free particle with known starting position, one BAOAB position strictly dominates the entire exact phase trajectory from the same positive lag onward. This extends to a common boost as the only unknown in an isolated molecule with translation-invariant forces summing to zero and independent baths at common friction and temperature. When both free launch coordinates are unknown, the infinite BAOAB record and delayed exact future are incomparable. We also study rotations, non-Gaussian kicks and recording precision.
+
+\medskip
+{\color{teal}\hrule}
+\smallskip
+\topic{A practical consequence.}
+Two ways of saving a trajectory can lead to different answers even if the difference in storage is one frame. At a sufficiently small step for a globally Lipschitz acceleration, omitting a single BAOAB position makes the remaining infinite laws equivalent. Every pair of distinct velocities at a fixed starting position had singular laws before that omission.
+
+\smallskip
+{\small\color{muted}Keywords\quad Langevin splitting, identifiability, Gaussian shifts, trajectory storage.}
+
+\medskip
+{\small
+\begin{tabular*}{\linewidth}{@{}l@{\extracolsep{\fill}}lr@{}}
+\toprule
+\textbf{Where to start} & \textbf{Result} & \textbf{Page}\\
+\midrule
+Which launch coordinates are recoverable? & Theorem~\ref{thm:exact} & \pageref{thm:exact}\\
+What does a second noise source cost? & Theorem~\ref{thm:rec} & \pageref{thm:rec}\\
+Can one simulated frame outweigh an exact future? & Theorem~\ref{thm:advantage} & \pageref{thm:advantage}\\
+What happens on the same random schedule? & Theorem~\ref{thm:jointscales} & \pageref{thm:jointscales}\\
+What does halving the noise buy? & Theorem~\ref{thm:response} & \pageref{thm:response}\\
+How much precision must be saved? & Corollary~\ref{cor:extrema} & \pageref{cor:extrema}\\
+How do timing, kicks and rounding interact? & Theorem~\ref{thm:joint} & \pageref{thm:joint}\\
+\bottomrule
+\end{tabular*}}
+\clearpage
+\input{experiment}
+\input{bridge}
+\input{comparison}
+\input{disorder}
+\input{response}
+\input{discussion}
+\clearpage
+\input{references}
+\clearpage
+\appendix
+\phantomsection\label{supp}\pdfbookmark[1]{Mathematical supplement}{supplement}
+\rhead{\small\sffamily\color{ink}MATHEMATICAL SUPPLEMENT}
+{\Large\bfseries\color{ink}Mathematical supplement}\par
+Each appendix defines its own notation. In particular $A,B$ are kick fields in Appendix~A and drift matrices in Appendix~B. The schedules are known. Random schedules are revealed independently of the bath.
+\input{measurement}
+\clearpage
+\input{rotating}
+\clearpage
+\input{smoothing}
+\clearpage
+\input{joint}
+\end{document}

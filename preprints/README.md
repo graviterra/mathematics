@@ -6,7 +6,7 @@
 |---|---|
 | [Lattices and zero sums](#lattices-and-zero-sums) | [Averkov’s volume bound](averkov/2026-12-20/) · [Prime cutoff](zakharov/threshold-2026-12-16/) · [Vertex bounds](zakharov/endpoint-2026-12-16/) · [Empty simplices](empty-simplices/2026-12-15/) |
 | [Reconstruction](#reconstruction) | [Reversible moves](reversible-reconstruction/2026-12-18/) · [Prime rings](ring-order/2026-12-21/) · [Binary rings](ring-order/2026-12-16/) · [Prime periods](ring-witnesses/2026-12-16/) |
-| [Probability](#probability) | [Gaussian filtrations](gaussian-flags/) · [Exact independence](gaussian-flags/rational-approximation/) |
+| [Probability](#probability) | [Split Langevin dynamics](split-langevin/2026-12-22/) · [Gaussian filtrations](gaussian-flags/) · [Exact independence](gaussian-flags/rational-approximation/) |
 | [Spin and resonance](#spin-and-resonance) | [Two rounds versus three](quantum-rounds/2026-12-19/) · [Pauli measurements](clar-readout/2026-12-18/) · [Spin symmetry](spin-return/2026-12-18-v2/) · [Benzene](resonance/2026-12-17/) |
 | [Ring geometry and motion](#ring-geometry-and-motion) | [Symmetry and hydroquinone](ring-branching/2026-12-19/) · [Spatial lifts](four-marks/2026-12-16/) · [Four-cycle](ring-readings/2026-12-16/) · [Motion and measurement](#motion-and-measurement) |
 | [Constraints and uncertainty](#constraints-and-uncertainty) | [Strict inequalities](closed-search/2026-12-15/) · [Recovery rates](uncertainty-exponents/2026-12-15/) · [Triene circuits](triene-circuits/2026-12-15/) |
@@ -141,6 +141,12 @@ Three fixed pooled observations recover the original prime period of a binary 21
 On 1,470 sites two damaged patterns with different original prime periods agree on every pooled count. A four-site test gives 4,518 and 4,590. [Paper](ring-observations/2026-12-16/four-counts/four-counts.pdf) · [Lean statement](ring-observations/2026-12-16/lean/TetraStereo/Combinatorics/UniversalRecoverFourSites.lean#L29) · [Eight-ring example](ring-observations/2026-12-16/fiber-connected/)
 
 ## Probability
+
+### Launch information and Brownian switching · 22 December 2026
+
+[Two papers and proof supplement](split-langevin/2026-12-22/) · [Lean coverage](split-langevin/2026-12-22/claims.md) · [Reproduction archive](split-langevin/2026-12-22/reproduction.zip)
+
+What happens when a simulation halves its displacement noise? The [main paper](split-langevin/2026-12-22/launch-transition.pdf) finds a limiting information gain of one or four with equal probability for schedules satisfying the stated invariance principle. The [companion](split-langevin/2026-12-22/brownian-switching.pdf) relates the cost of stopping to Brownian range growth. At completion each additional retained turn removes four fifths of the remaining excess prediction risk. The [supplement](split-langevin/2026-12-22/switch-proofs.pdf) derives the switching law and constructs two schedules with identical visited heights and different gains.
 
 ### Gaussian filtrations and independence · 20 December 2026
 

@@ -1,0 +1,34 @@
+\clearpage
+\subsection{A finite record can have extra crossings}
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=\linewidth]{crossings.pdf}
+\caption{\textbf{Two examples using the same Gaussian draws across amplitudes.} The top panels show sensitivity of precision to reducing the noise. Dashed lines mark detected crossings of $D_N=1/2$. The lower panels show standardized estimation errors. Each column uses a separate clock and Gaussian sample.}
+\end{figure}
+The first example has an error sign change near $s=18.25$, where the response stays near zero. A second occurs near the prominent switch around $s=55.6$. The other example has two large switches, only the first of which accompanies a detected sign change. These are finite examples. The absence of extra crossings in the limiting point process need not hold at the plotted lengths.
+
+The examples use the original constant relative noise, $\alpha=0.7$, and 24,576 fair binary log ratios $\pm1$. We plotted $8\le s\le96$ in increments of $1/8$ and used adjacent sign changes. The seeds 481205 and 481210 were selected from six examples to show both behaviors. For a backward step with tail precision $x$ and tail score $V$ the new score is
+\[
+ (\alpha-\beta_i)\xi_i+\frac{\sqrt e(\alpha+r_i+r_i x)}{1+e+ex}\eta_i+\beta_i V,
+ \qquad \beta_i=\frac{e\alpha-r_i}{1+e+ex}.
+\]
+Indeed the minimum-norm innovation change for the unit mean derivative has these first two components, with tail change multiplied by $\beta_i$. Its scalar product with the noise vector is the score. The share of its squared norm contributed by the displacement draws is $D_N$. The calculation avoids subtracting nearly equal positions at small amplitudes. It assumes the innovations of the simulated model are available to generate the examples.
+
+\clearpage
+\subsection{The two switch profiles are dual}
+Return briefly to the symmetric noise calibration of Section~\ref{sec:mirror}, with ratios bounded above and away from zero and $N=\infty$. Write $D,\bar D$ for the two sensitivities. Logarithmic differentiation of the exact product gives
+\begin{equation}\label{eq:dual-slopes}
+ \frac{J}{J+d}D+\frac{\bar J}{\bar J+d}\bar D
+       =\frac{1}{1+d^2\exp(-2s)} .
+\end{equation}
+Dividing each observation in \eqref{eq:adjust} by $\sqrt{H(r_i)}$ restores a scalar displacement variance, so the spectral argument of Lemma~\ref{lem:micro-speed} applies. Assume the functional central limit theorem of Section~\ref{sec:microscopic} for the paired-root claims below. The proof of Theorem~\ref{thm:micro-switch} still works. Replace each resistance summand by $H(r_{j-1})\exp(-2S_j)$, and the single-step displacement variance in \eqref{eq:micro-high} by $H(r_i)\exp(-2s)$. The cost of the final jump to zero is divided by the corresponding $H$. These changes preserve all strict exponential separations. To exclude an identically half slope even before passage to the limit, try the successive gaps $\alpha^i$, starting at one. They have zero velocity cost. Since $2H(r)=(r+\alpha)^2+(1+\alpha r)^2$, their displacement cost gives
+\[
+ J_\infty(t)\le\frac{1}{t}\sum_{i\ge0}\alpha^{2i}
+ \frac{(r_i+\alpha)^2}{H(r_i)}
+ \le\frac{2}{t(1-\alpha^2)}.
+\]
+A constant half slope would require $J_\infty(t)$ proportional to $t^{-1/2}$, impossible as $t\to\infty$. Here the argument of $J_\infty$ denotes the variance multiplier.
+
+On each compact interval of positive scales both precisions grow at least exponentially in $L$ in the coupling. Indeed, before the smallest target range is reached, both signs of the Brownian path have already attained strictly positive heights in their respective orientations. Use the pre-range estimate of Theorem~\ref{thm:depth} at a sufficiently early rational time and monotonicity in $s$ and length. Thus \eqref{eq:dual-slopes} gives $D+\bar D=1+O(\exp(-\gamma L))$ uniformly there for some path-dependent $\gamma>0$.
+
+Consequently each rising root has a falling partner in the exchanged experiment, and conversely, with separation exponentially small even in the unscaled coordinate $s$. To see this, work on a slightly larger compact interval. The logistic profiles bound the absolute derivatives away from zero near the half levels, so the uniform complementary error bounds the displacement of the unique partner. There are almost surely no limiting switches at the prescribed endpoints. The two halving gains at these paired roots approach $5/2$ and $8/5$. Their product is four. The identity thus relates two different local mechanisms in the observations, one concentrating on a single spectral scale and the other splitting across two separated scales.

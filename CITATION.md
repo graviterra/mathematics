@@ -44,6 +44,10 @@ For an individual paper, use the title and attribution printed in that paper. Re
 
 For [Family 020](families/020/), give the numbered note and section, the repository revision and the specific evidence file when applicable. The [arithmetic notebook](preprints/arithmetic/) has its own [file digests](preprints/arithmetic/notes/SHA256SUMS). Cite the original authors identified in each note for the mathematical methods it uses.
 
+### Split Langevin dynamics and Brownian switching
+
+For the [two preprints and proof supplement](preprints/split-langevin/2026-12-22/), cite Michael J Reale and ChatGPT Astra, the title of the individual work, Graviterra, 22 December 2026, and the relevant theorem or page. For Lean results include the declaration, Git revision and [source archive checksum](verification/records/split-langevin.sha256). The [coverage table](preprints/split-langevin/2026-12-22/claims.md) distinguishes written arguments from formal proofs.
+
 ### Gaussian filtrations
 
 For the exact two-level infimum cite Graviterra (2026, December 18), [*Seven readings and a sharp two-level limit*](preprints/gaussian-flags/optimal-gap/), research with ChatGPT Astra. Cite the [lower bound](preprints/gaussian-flags/optimal-gap/POLAR.md) and [exterior realization](preprints/gaussian-flags/optimal-gap/RARE.md) together. The [arbitrary-score result](preprints/gaussian-flags/optimal-gap/TILT.md) is a separate lower bound.

@@ -1,0 +1,8 @@
+NumPy 2.3.5 Matplotlib 3.10.7+dfsg1
+Direct checks 100, max relative error 6.78e-13
+Closed form 77, max relative error 2e-15
+Binary clocks 2046, three levels each. Barrier, first exit and comparison passed.
+Seed 274109, 4096 schedules, 32768 steps, alpha 0.7
+L=16  quantiles 10/50/90 [0.1105928  0.50961459 0.90850876]  KS=0.02766
+L=64  quantiles 10/50/90 [0.11027209 0.51169577 0.89728223]  KS=0.01628
+Gain fractions below 0.05 and above 0.95 0.26806640625 0.269775390625

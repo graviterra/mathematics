@@ -1,0 +1,8 @@
+NumPy 2.3.5 Matplotlib 3.10.7+dfsg1
+Seed 891163, 4096 schedules, 32768 steps, alpha 0.7
+Levels [16.       22.627417 32.       45.254834 64.      ]
+Halving ratio range 1.0 4.000000000000003
+Fraction above 2 [0.48950195 0.48803711 0.49462891 0.49707031 0.49780273]
+Adjacent flips (limit 1/4) [0.25976562 0.2487793  0.24023438 0.26245117]
+Double-level flips (limit 3/8) [0.38989258 0.36791992 0.37719727]
+Four-block mean 0.26233662, SE 0.00887991, limit 0.27062891

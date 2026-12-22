@@ -1,0 +1,8 @@
+NumPy 2.3.5, 4096 clocks of 32768 steps
+Exact covariance matches 4356 forward, 4356 exchanged, 384 binary
+Kalman 274109   KS 0.02766 0.01628, medians 0.510 0.512
+Paired gain tails 1098 1105 of 4096
+Kalman 891163   high [2005 1999 2026 2036 2039] adjacent [1064 1019  984 1075] double [1597 1507 1545]
+Four-block mean 0.26233662, SE 0.00887991, nearest ratio to 2 differs by 0.00120767
+Scaled Fisher information, 4096 modes 1.368723569828
+Summed conditional time variance route 1.368723569826260952066404828178116657431653

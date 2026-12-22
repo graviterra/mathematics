@@ -1,0 +1,42 @@
+\subsection{One BAOAB position can outweigh a complete future}
+\label{sec:advantage}
+
+For the normalized free particle, compare a numerical step of duration $t$ to the exact process after the same delay. An experiment dominates another if one can simulate the latter's observation from the former's by a randomization independent of the unknown parameters. Such a simulation transfers every decision rule. This is the comparison of experiments of Blackwell \cite{Blackwell}.
+
+\begin{theorem}[The role of the missing initial position]\label{thm:advantage}
+Let $t>0$ and use the preceding $\alpha,\sigma,c,b_*$. In the numerical experiment use a thermostat with that same $\alpha,\sigma$ and no independent displacement.
+\begin{enumerate}
+\item If $q_0$ is known, a \emph{single} BAOAB position at time $t$ strictly dominates the complete exact phase trajectory from time $t$ onward for inference about $v_0$.
+\item If both $q_0,v_0$ are unknown, the infinite BAOAB position record and that exact future are incomparable.
+\item More generally let the first numerical drifts be $a,b>0$ with $a+b=t$. The numerical record dominates the exact future for unknown $(q_0,v_0)$ if and only if $a=c$ and the tail series in \eqref{eq:exposure} diverges. In that case domination is strict. A midpoint tail at fixed bath and step suffices. A zero limiting average of the log ratios alone does not suffice. For instance $r_n=n/(n+1)$ gives squared products $(n+1)^{-2}$ and finite exposure with bounded gains.
+\end{enumerate}
+\end{theorem}
+\begin{proof}
+By the Markov property the exact future is equivalent as an experiment to the first phase state. It gives independent observations
+\[
+ V'=\alpha v_0+\sigma\xi,\qquad Q'-cV'=q_0+c v_0+\sqrt{b_*}\,\eta.
+\]
+At fixed $q_0$ these give information $I_{\rm phase}=\alpha^2/\sigma^2+c^2/b_*$. A single BAOAB position is $q_0+(t/2)((1+\alpha)v_0+\sigma\xi)$ and gives $I_{\rm step}=(1+\alpha)^2/\sigma^2=2/c$.
+Since $c'=(1-c^2)/2$ as a function of $t$, the function $t-2c-2c^3/3$ vanishes at zero and has derivative $c^4>0$. As $0<c<1$,
+\[
+ I_{\rm phase}<\frac{(1-c)^2+3}{2c}<\frac{2}{c}=I_{\rm step}.
+\]
+Whitening and orthogonal projection reduce either experiment to a normal observation with mean $v_0$ and variance $1/I$, plus independent parameter-free noise. Add the variance difference to the more precise observation and restore the orthogonal noise to simulate the exact state. The reverse is impossible because the more precise normal has strictly smaller error for every pair of distinct velocities.
+
+For unknown $q_0$ and a visible tail, put $\theta=q_0+a v_0$. The numerical record is equivalent to observing
+\[
+ \theta\ \text{exactly},\qquad (q_1-\theta)/b=\alpha v_0+\sigma\xi.
+\]
+Indeed, \eqref{eq:read} generates the rest from these two observations and fresh noise. For $a=c$ the two observations generate the exact state by adding the independent residual. In the other direction every two exact laws are equivalent, whereas different $\theta$ give singular numerical laws.
+
+If $a\ne c$, change $v_0$ by $d\ne0$ and $q_0$ by $-ad$. For any tail the numerical squared distance is $\alpha^2d^2/\sigma^2$. The exact experiment adds the strictly positive $(c-a)^2d^2/b_*$. BAOAB has $a=t/2>c$ and a visible tail at every positive lag, proving the second assertion.
+
+Finally suppose $a=c$ but the tail sum is $H<\infty$. For a velocity change of one and a change $s$ in $\theta$, the numerical squared distance minus the exact one is
+\[
+ \frac{2\alpha s}{b\sigma^2}
+ +s^2\left(\frac{1}{b^2\sigma^2}+H-\frac{1}{b_*}\right).
+\]
+It is negative for small negative $s$. This rules out domination and proves necessity.
+\end{proof}
+
+At $t=1$ with known position, the information values are $4.328$ for one numerical position and $3.132$ for the entire delayed exact phase. For velocities one equilibrium standard deviation $1/\sqrt2$ apart the respective optimal errors are $0.231$ and $0.266$. This is excess information introduced by discretization. It provides no evidence of increased simulation fidelity.

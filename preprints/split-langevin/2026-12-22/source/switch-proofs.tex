@@ -1,0 +1,465 @@
+\documentclass[11pt,letterpaper]{article}
+\usepackage[letterpaper,margin=1in,headheight=15pt,headsep=16pt,footskip=31pt]{geometry}
+\usepackage{amsmath,amssymb,amsthm,booktabs,graphicx,microtype,fancyhdr,xcolor}
+\usepackage{hyperref}
+\definecolor{ink}{HTML}{17354A}
+\definecolor{teal}{HTML}{006D67}
+\definecolor{rust}{HTML}{A64220}
+\definecolor{muted}{HTML}{415D6A}
+\hypersetup{colorlinks=true,linkcolor=teal,urlcolor=teal,citecolor=teal,
+pdftitle={From Brownian turns to information profiles},
+pdfauthor={Michael J Reale and ChatGPT Astra}}
+\pagestyle{fancy}\fancyhf{}
+\lhead{\small\sffamily\color{teal}GRAVITERRA\quad / \quad MATHEMATICAL CHEMISTRY}
+\rhead{\small\sffamily\color{ink}PROOF SUPPLEMENT}
+\lfoot{\footnotesize\sffamily\color{muted}REALE \quad AND \quad CHATGPT ASTRA \qquad / \qquad PREPRINT}
+\rfoot{\sffamily\bfseries\color{teal}\thepage}
+\renewcommand{\headrulewidth}{.35pt}
+\setlength{\parskip}{4pt plus 1pt minus 1pt}
+\setlength{\parindent}{0pt}
+\setlength{\emergencystretch}{1.5em}
+\renewcommand{\arraystretch}{1.16}
+\raggedbottom
+\newtheoremstyle{result}{7pt}{5pt}{\normalfont}{}{\bfseries\color{teal}}{.}{.5em}{}
+\theoremstyle{result}
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{corollary}[theorem]{Corollary}
+\newcommand{\R}{\mathbb R}
+\newcommand{\Prob}{\mathbb P}
+\newcommand{\E}{\mathbb E}
+\newcommand{\normal}{\mathcal N}
+\newcommand{\Var}{\operatorname{Var}}
+\newcommand{\doi}[2]{\href{https://doi.org/#1}{#2}}
+\newcommand{\arx}[1]{\href{https://arxiv.org/abs/#1}{arXiv:#1}}
+\newcommand{\topic}[1]{\textbf{\color{teal}#1}\enspace}
+\begin{document}
+
+{\sffamily\small\bfseries\color{rust} SPLIT LANGEVIN DYNAMICS \quad / \quad PROOF SUPPLEMENT}\par
+\vspace{5pt}
+{\fontsize{24}{27}\selectfont\bfseries\color{ink}From Brownian turns to\\information profiles\par}
+\vspace{4pt}
+{\large Michael J Reale, Ph.D.\textsuperscript{1} \quad and \quad ChatGPT Astra}\par
+{\small\color{muted}\textsuperscript{1}Graviterra \qquad 22 December 2026 \qquad Supplement to the two preprints}\par
+\medskip
+{\color{teal}\hrule}
+\medskip
+Which end of a Brownian range will grow next? A stopped martingale
+determines the law of that choice, even given the observed past at a smaller range.
+For the molecular record a different question arises. Can two schedules
+with the same ratios and the same extreme heights respond differently
+to halving the noise? Eight steps suffice for opposite profiles. We
+give the proofs separately to identify where a probabilistic
+limit theorem is still needed.
+
+\section{The sign in the range clock}
+Let $B$ be a continuous adapted process starting at zero. For deterministic
+$0\le s\le t$, assume $B_t-B_s$ has law $\mathcal N(0,t-s)$ and is
+independent of the information at $s$. Write $\tau_c$ for the first time
+the range reaches $c>0$, $A(c)$ for the maximum then, and $Y(c)=1$ if
+the upper endpoint is reached, $-1$ otherwise. Let $W_c=B_{\tau_c}$.
+All marks here are incoming. At a turn this convention assigns the turn
+to the interval starting there. The manuscripts use outgoing signs.
+The two versions agree at each fixed positive range almost surely.
+
+\begin{theorem}
+For $0<c<d$ and any event $E$ known by $\tau_c$, let $N[c,d)$ count
+the changes of the growing endpoint, using its measurable version. Then
+\[
+ \Prob(E,\ N[c,d)=k)=\Prob(E)\frac cd\frac{\log^k(d/c)}{k!}.
+\]
+At every fixed positive range the sign is fair. In particular
+$\Prob\{Y(c)\ne Y(2c)\}=3/8$.
+\end{theorem}
+
+\topic{Path geometry.}
+Both extrema move monotonically as the range grows.
+An increase in range is the sum of their outward displacements. Thus $A$
+is 1-Lipschitz. At first attainment the path is at one endpoint. By
+continuity the opposite endpoint is fixed for a left neighborhood in range.
+Immediately to the right there is a single active side as well. Indeed
+the first time the range exceeds a given level, interpreted as an infimum,
+can begin expansion at only one of the separated endpoints. Local
+one-sided constancy excludes accumulation of turns on positive compact
+intervals. The left slope of $A$ equals $(1+Y)/2$, so
+\[
+   2W_c=2A(c)-c+cY(c),\qquad
+   2(W_d-W_c)=dY(d)-cY(c)+\int_c^dY(x)\,dx.
+\]
+
+\clearpage
+\section{Conditioning without choosing a random turn}
+\topic{Sampling.}
+First range attainment is a stopping time. On each deterministic interval
+the range is measurable by taking a supremum over a countable dense set.
+The martingales $B_t$ and $B_t^2-t$ follow from the two increment moments.
+Stop the second one at $\tau_c\wedge T$. Since $|B|\le c$ up to that time,
+$\E(\tau_c\wedge T)\le c^2$, giving finite arrival almost surely. Applying
+this to integer ranges gives a single event of unbounded range.
+
+Here is a detail about optional sampling. Round a bounded stop up on a
+deterministic grid ending at $T$. For a martingale $M$ with continuous
+paths, test the stopped identity on a known event intersected with
+the event that $|M|\le R$ at the rounded stop.
+The two sides are dominated by $R$ and $|M_T|$. If the actual stopped
+value lies inside $(-R,R)$, passage to the limit removes the multiplier.
+For successive range stops, intersect the earlier event with arrival by
+$T$ before truncating both times. Letting $T$ increase now gives
+$\E[\mathbf1_E(W_x-W_c)]=0$ for every $x\ge c$.
+
+\topic{The integral equation.}
+Put $f(x)=\E[\mathbf1_EY(x)]$. Joint measurability follows from left
+grid approximations on the common full-measure event. Integrate the path
+identity and apply Fubini to obtain
+\[
+ x f(x)+F(x)=c f(c), \qquad F(x)=\int_c^x f(u)\,du.
+\]
+This first makes $f$ continuous on $[c,d]$. Now $(x F(x))'=c f(c)$,
+so $d^2 f(d)=c^2 f(c)$. For $E$ the whole space, taking $c$ down to
+zero forces $\E Y(d)=0$. For general $E$, split it according to the two
+values of $Y(c)$. On each part the identity determines both sign probabilities.
+Adding the two contributions gives
+\[
+ \Prob(E,\ Y(d)\ne Y(c))=\tfrac12\Prob(E)\big(1-(c/d)^2\big).
+\]
+
+\topic{Counting all turns.}
+On a grid of $n$ equal log intervals of total length $h=\log(d/c)$,
+the number of observed changes has binomial masses with
+$p_n=(1-e^{-2h/n})/2$, even conditional on the earlier information.
+The proof iterates the event identity above. Since $np_n\to h$, the
+masses converge to $e^{-h}h^k/k!$. Every sufficiently fine grid recovers
+the actual count pathwise, including a turn on a grid point. Its lower
+limit gives a measurable version. Bounded convergence proves the theorem.
+
+The rate-one log-range law belongs to the classical range decomposition
+of \href{https://doi.org/10.1016/0304-4149(94)00044-T}{Vallois (1995)}.
+See also \href{https://doi.org/10.1007/s10959-006-0012-7}{Tanr\'e and Vallois (2006)}.
+The argument above uses the stopped position and the endpoint integral
+instead of a restart at a change of side.
+
+\clearpage
+\section{Two times from the observed turns}
+Write $T=\tau_1$ and let $S$ be the earlier of the two first extremum
+times at unit range. The first-attainment convention matters here. The
+earlier extremum is first reached at the last turning range $R<1$.
+The path subsequently crosses back to the opposite endpoint before that
+endpoint expands. Thus $S=\tau_R$ refers to the beginning of this
+crossing.
+
+\begin{theorem}
+With $U$ uniform on $(0,1]$ independent of the Brownian path,
+$S$ has the distribution of $\tau_U$. In particular
+$\E S=1/6$, whereas $\E T=1/2$. For $k=\sqrt{2s}$ and $s>0$,
+\[
+ \E e^{-sT}=\frac{2}{1+\cosh k},\qquad
+ \E e^{-sS}=\frac{2\tanh(k/2)}{k}.
+\]
+\end{theorem}
+
+\topic{Replacing the random index.}
+For each rational $q\in(0,1)$, let $D_q$ be the event of at least one
+turn in $[q,1)$. For $E_q$ known by $\tau_q$ the count law gives
+$\Prob(E_q\cap D_q)=(1-q)\Prob(E_q)$.
+In particular a turn exists almost surely. For any finite intersection
+the largest $q$ is the only turn threshold that matters, and all the
+other tests are known by then. These intersections have exactly the same
+probabilities if $D_q$ is replaced by $\{U>q\}$. Inclusion-exclusion
+and continuity from below give the result for countable unions. Use
+$E_q=\{\tau_q>u\}$ and left continuity of the range times. The union
+tests $S>u$ in the first model and $\tau_U>u$ in the second. This
+argument avoids assuming that $R$ is independent of the path.
+
+\topic{The transform.}
+At range $c$, put $X=A(c)$ and $M_k=\exp(kW_c-k^2\tau_c/2)$.
+The stopped exponential martingale gives $\E M_k=1$. Using opposite
+tilts at the first exit from $(x-c,x)$ yields, for $0<x<c$ and $k\ne0$,
+\[
+ \E[M_k\mathbf1_{\{X>x\}}]=
+ \frac{e^{2kc}-e^{2kx}}{e^{2kc}-1}.
+\]
+Indeed the ratio of the two exponentials is fixed on each of the two
+boundary events. Under zero tilt, the upper exit coincides almost surely
+with $X>x$ by the uniform law of $X$. Integration gives
+$\E[M_k e^{-kX}]=2/(1+e^{kc})$.
+Since $W_c-X$ is zero or $-c$, solving the equations at $k$ and $-k$
+for the two endpoint contributions gives
+$\E e^{-s\tau_c}=2/(1+\cosh(kc))$. Integrating over $c\in(0,1]$
+gives the earlier transform. The means follow from
+$\E\tau_c=c^2/2$ and the same uniform mixture.
+
+\clearpage
+\section{A discounted transition at two ranges}
+The finish sign alone is independent of duration. A pair of signs can
+reveal when a long crossing was necessary.
+For $0<c<d$, let $E$ be any event known by $\tau_c$, and fix $k>0$.
+Write $Z_x=e^{-k^2\tau_x/2}$ and let
+\[
+ u(x)=\E[\mathbf1_E Z_x\mathbf1_{\{Y(x)=1\}}],\qquad
+ v(x)=\E[\mathbf1_E Z_x\mathbf1_{\{Y(x)=-1\}}].
+\]
+\begin{theorem}
+The two eigenvalues of propagation from $c$ to $d$ are
+\[
+ a=\frac{\cosh^2(kc/2)}{\cosh^2(kd/2)},\qquad
+ b=\frac{\sinh^2(kc/2)}{\sinh^2(kd/2)}.
+\]
+More precisely, $(u+v)(d)=a(u+v)(c)$ and
+$(u-v)(d)=b(u-v)(c)$.
+\end{theorem}
+\begin{proof}
+The incoming derivative of $A$ is the upper indicator. Multiply the
+increment of $e^{-kA}$ from $c$ to $x$ by
+$M_x=Z_x e^{kW_x}$. In the integral of the derivative, sampling replaces
+$M_x$ by $M_z$ at every $z\in[c,x]$ after taking expectation against
+$\mathbf1_E$. This also replaces $M_x$ by $M_c$ in the initial term.
+All factors have deterministic bounds here since $|W_z|,A(z)\le d$.
+Left grid approximation gives the joint measurability needed for Fubini.
+Using $W_z-A(z)=0$ at an upper finish and $-z$ at a lower one, we get
+\[
+ H_-(x)=H_-(c)-k\int_c^x u(z)\,dz,\qquad
+ H_+(x)=H_+(c)+k\int_c^x u(z)\,dz,
+\]
+where $H_\pm(x)=u(x)+e^{\pm kx}v(x)$ and the second equation uses
+the opposite tilt. Inversion gives continuity of $u,v$ on $[c,d]$.
+Both $H_-+H_+$ and $e^{kx}H_-+e^{-kx}H_+$ are constant by differentiation.
+Adding and subtracting the conserved quantities gives the two multipliers.
+\end{proof}
+
+\topic{What a single observation contributes.}
+The discounted masses for retaining and changing the sign are proportional
+to $(a+b)/2$ and $(a-b)/2$. Divide by the corresponding centered
+probabilities $(1\pm(c/d)^2)/2$. Both ratios are in $(0,1]$. Iterating
+these ratios along a finite grid and multiplying by
+$2/(1+\cosh(kc))$ at the first observation gives the conditional
+transform of $\tau_d$ on that grid. Testing on every atom and adding proves the integral identity on
+all grid events, including null events.
+
+\topic{The time between extrema.}
+Here is why the joint law requires one more argument. Write
+$S_C$ for the earlier extremum time and $D=\tau_C-S_C$.
+Use the notation of Section 5. For $s,t>0$ the resulting identity is
+\[
+ \E[e^{-sS_C-tD}\mid\mathcal G_C]=L_s F_t(C).
+\]
+At a deterministic $q<C$ weight both sides of the forecast at $q$
+by $e^{-t(\tau_C-\tau_q)}$. This preserves equality on later sign
+cylinders by iterating the discounted transition above. Each future
+step depends only on the current sign and the two levels. To obtain
+the transform of the increment on a stopped event, cancel the earlier
+discount first on $\{\tau_q\le m\}$, then let $m$ increase.
+Taking the left approximation of Section 5 now gives
+$L_s\E[e^{-tD}\mid\mathcal G_C]$ for the joint transform.
+At $s=t$ the completion formula makes this $L_t F_t(C)$.
+Cancellation is legitimate since $L_t>0$. Both axes follow by
+continuity. Uniqueness of Laplace transforms gives independence of the
+final duration from the pair $(\mathcal G_C,S_C)$ in the sense of
+the joint generated field.
+
+\clearpage
+\section{From a grid to the complete upper curve}
+Let $R_1>R_2>\cdots$ be the successive turning ranges below $C$,
+$R_0=C$, $S_C=\tau_{R_1}$ and $\mathcal G_C=\sigma(A(x):0<x\le C)$.
+For $s>0$ put $k=\sqrt{2s}$, $F_s(x)=kx/\sinh(kx)$ and
+$L_s=\prod_{j\ge1}F_s(R_j)$.
+\begin{theorem}
+The conditional transforms of $\tau_C$ and $S_C$ given $\mathcal G_C$
+are $F_s(C)L_s$ and $L_s$, respectively.
+\end{theorem}
+\begin{proof}
+Fix $0<c<C$ first. In each cell $[x,y]$ divide the observed ratio
+of Section 4 by $F_s(y)/F_s(x)$. For equal signs the result is
+\[
+ \frac{1+(\cosh(k(y-x))-1)/(\sinh(kx)\sinh(ky))}
+      {1+(y-x)^2/(2xy)}.
+\]
+Its logarithm is uniformly $O((y-x)^2)$ for $c\le x<y\le C$.
+For different signs the result is
+\[
+ \frac{2xy}{x+y}\frac{\cosh(ky)-\cosh(kx)}
+ {(y-x)\sinh(kx)\sinh(ky)}.
+\]
+As the mesh shrinks this tends to $F_s(r)$ in the cell containing
+a turn $r$. Count the turn in $[x,y)$. Eventually every cell contains
+at most one turn, and their total number stays finite. Restoring the
+telescoping factors gives the limit
+\[
+ \frac{2}{1+\cosh(kc)}\frac{F_s(C)}{F_s(c)}
+       \prod_{c\le R_j<C} F_s(R_j).
+\]
+For a finite set of test levels in $[c,C]$, grid readings from the left
+eventually agree with every incoming sign. Dominated convergence passes
+the integral identity on these events to the limit. Now let $c\downarrow0$.
+The ratios $R_j/R_{j-1}$ are independent uniforms by the count law, so
+$\E\sum R_j^2=C^2/2$. Thus $L_s$ converges and is positive.
+Finite sign events generate the observations. Indeed incoming slopes
+are read from the upper curve and integrating the slopes recovers it.
+Counting on rational subintervals recovers the ordered turns.
+
+For deterministic $q<C$, conditioning $\exp(-s\tau_q)$ on the later
+signs adds no information once the earlier signs are observed, by the
+sign transition law. Approximate $R_1$ strictly from below with countably
+many such $q$, testing on each selection event first. Eventually
+$R_2<q<R_1$. The endpoint factor tends to $F_s(R_1)$ and the remaining
+turn product contains exactly the factors from $R_2$ onward.
+Left continuity and bounded convergence give the second identity.
+\end{proof}
+
+\clearpage
+\section{The value of retaining another turn}
+Put $Q=\sum_{j\ge1}R_j^2$ and $I=\mathbf1_{\{Y(C)=1\}}$.
+The first time of the maximum $\xi_C$ is $\tau_C$ if $I=1$ and $S_C$
+otherwise. For $n\ge0$ keep just the $n$ largest turns and set
+\[
+ Q_n=\sum_{j=1}^n R_j^2+\frac{R_n^2}{2}.
+\]
+\begin{theorem}
+These forecasts minimize squared risk given the retained levels and $I$.
+Only the last uses the bit.
+The fraction of the variance saved relative to prediction by the
+unconditional mean is as follows.
+\begin{center}
+\begin{tabular}{@{}lccc@{}}
+\toprule
+Time & Estimate & Saved with $n$ turns & Full curve\\
+\midrule
+$\tau_C$ & $(C^2+Q_n)/3$ & $(1-5^{-n})/3$ & $1/3$\\[3pt]
+$S_C$ & $Q_n/3$ & $5(1-5^{-n})/7$ & $5/7$\\[3pt]
+$\xi_C$ & $(IC^2+Q_n)/3$ & $5/8-5/(16\cdot 5^n)$ & $5/8$\\
+\bottomrule
+\end{tabular}
+\end{center}
+\end{theorem}
+\begin{proof}
+For the full curve use $Q$ throughout. Euler's identity gives
+\[
+ F_s(x)=\prod_{m\ge1}\left(1+\frac{2sx^2}{\pi^2m^2}\right)^{-1}.
+\]
+The first two coefficients of the transforms give the moments. In particular the first
+moment contributed by a factor at $x$ is $x^2/3$. The first two
+predictors follow, and the bit selects the third. The unconditional
+variances of the three times are $C^4/12$, $7C^4/180$, and $4C^4/45$.
+The terminal sign is independent of the turns. Since $\Var Q=C^4/4$,
+the three forecast variances are $C^4/36,C^4/36,C^4/18$.
+
+Conditional on the retained levels, the omitted square sum has the
+law of $R_n^2$ times an independent unit-range square sum. Its conditional
+mean is $R_n^2/2$ and its conditional variance is $R_n^4/4$.
+The bit is independent of all levels, so these projections still hold given $I$.
+Each uniform ratio has fourth moment $1/5$, so the expected residual
+variance is $C^4/(4\cdot 5^n)$. Each forecast changes by $(Q_n-Q)/3$. Orthogonality to the full forecast error
+therefore adds exactly $C^4/(36\cdot5^n)$ to each squared risk.
+\end{proof}
+
+For one retained turn, the saved fractions are $4/15$, $4/7$ and
+$9/16$. At zero turns, the terminal bit alone saves $5/16$ for $\xi_C$.
+These are predictions from the limiting curve through completion.
+They give no guarantee for a stopping rule on a finite trajectory.
+
+\clearpage
+\section{A bound for every continuation}
+Fix a known initial position and a scalar launch in thermostat units.
+Let $a\ge0$ be the damping coefficient. Each row of the revealed schedule
+contains a positive drift ratio $r$ and nonnegative normalized displacement
+variance $e$. With future information $x$, the current information is
+\[
+   T_{r,e}(x)=\frac{(r+a)^2+(r^2+ea^2)x}{1+e+ex}.
+\]
+The launch manuscript derives this recursion for the score of the
+position record under measurable deterministic kicks. Write $J(u)$
+for the information in a finite word $u$, with $J(\varnothing)=0$.
+
+For a prefix $u$ of length $m$ put $p_0=1$, $p_{i+1}=p_i r_i$ and
+\[
+   P=p_m^2,\qquad W=\sum_{i<m}(r_i+a)^2p_i^2,\qquad
+   Q=\sum_{i<m}\frac{e_i}{p_{i+1}^2},\qquad g_q(x)=\frac{x}{1+qx}.
+\]
+Here $W$ denotes a direct sum of information contributions. The symbol
+$Q$ denotes a weighted sum of displacement variances, distinct from the
+sum of squared Brownian turns in the prediction problem.
+
+\begin{theorem}
+For every continuation $v$, with $x=J(v)$,
+\[
+   \boxed{\quad g_Q(W+Px)\ \le\ J(uv)\ \le\ W+g_Q(Px).\quad}
+\]
+In particular $W/(1+QW)\le J(uv)$, and $J(uv)\le W+1/Q$ if $Q>0$.
+\end{theorem}
+\begin{proof}
+For $A=(r+a)^2$, direct multiplication gives
+\[
+ g_{e/r^2}(A+r^2 x)\le T_{r,e}(x)\le A+r^2g_e(x).
+\]
+For the lower inequality use $A\ge r^2$. For the upper one use
+$A\ge a^2$ and replace the denominator by $1+ex$. The maps $g_q$ are
+increasing, $g_q\circ g_s=g_{q+s}$ and
+$r^2g_q(x)=g_{q/r^2}(r^2x)$. Finally
+$g_q(x+y)\le x+g_q(y)$ for $x,y\ge0$.
+Induct on the prefix by prepending a row. Its new sums are
+$A+r^2W$ and $(e+Q)/r^2$, and its product is $r^2P$.
+The last inequality moves the additive term outside the map for the upper
+bound and inside for the lower bound.
+\end{proof}
+
+\topic{Two possible limits.}
+Divide all variances by $t>0$ and denote the result by $J_t$.
+Normalize information by $b>0$. Suppose along a sequence
+$W/b\to A$, $Qb\to R$, and $P J_t(v)/b\to X$ with finite limits.
+The normalized bounds converge to $g_{R/t}(A+X)$ and
+$A+g_{R/t}(X)$. If $AR=0$ they agree. The order of the two
+contributions then determines the entire pointwise profile.
+
+\clearpage
+\section{Same eight rows, opposite responses}
+Put $D=1+a^2$, $0<z<1$, $e=z^4/D$ and $b=D/z^2$. Every row has the
+same variance $e$ before rescaling. Write $L(r)$ for the two consecutive
+ratios $(r,1/r)$, and set
+\[
+  U=L(z^{-1}),\qquad V=L(z),\qquad
+  U_2=L(z^{-2}),\qquad V_2=L(z^2).
+\]
+Each pair returns the prefix product to one. Its sums are
+$W=D(1+r^2)+4ar$ and $Q=e(1+r^{-2})$. Both sums therefore add exactly
+over the four pairs in any order. Even the multiset of cumulative
+products is identical, since each pair visits $r$ and then 1.
+
+\begin{theorem}
+As $z$ decreases to zero, for each fixed $t>0$, the two orderings have
+the following limits. The response is $tJ_t'/J_t$. Halving the displacement
+amplitude changes the inverse variance multiplier from 1 to 4.
+\begin{center}
+\begin{tabular}{@{}lccc@{}}
+\toprule
+Order & $J_t/b$ & Response & $J_4/J_1$\\
+\midrule
+$U\,V\,U_2\,V_2$ & $1+t$ & $t/(1+t)$ & $5/2$\\[3pt]
+$V\,U\,V_2\,U_2$ & $t/(1+t)$ & $1/(1+t)$ & $8/5$\\
+\bottomrule
+\end{tabular}
+\end{center}
+\end{theorem}
+\begin{proof}
+For $U$ the pair $(W/b,Qb)$ tends to $(1,0)$, and for $V$ to $(0,1)$.
+Consider first the remaining word $V U_2 V_2$. Its prefix $V U_2$
+has $b/W\to0$ and $Qb\to1$. The lower bound after division by $b$ is
+$1/(b/W+Qb/t)\to t$. The upper bound from $V$ alone tends to $t$ too.
+Prepending $U$ yields $1+t$.
+
+For $U V_2 U_2$, the lower bound from $U$ tends to 1 in these units.
+The prefix $U V_2$ has $W/b\to1$ and $1/(Qb)\to0$, so its upper bound
+also tends to 1. Prepending $V$ now yields $g_{1/t}(1)=t/(1+t)$.
+
+For the slope, write $G=J_{kt}/J_t$ with $k>1$. The upper support and polarized lower bound
+from the innovation minimum yield
+\[
+  \frac{G-1}{k-1}\le\frac{tJ_t'}{J_t}\le k\,\frac{G-1}{k-1}.
+\]
+Take the schedule limit first and then $k\downarrow1$. The last column
+follows by taking the ratio at the two indicated multipliers.
+\end{proof}
+\topic{Scope.}
+These are fixed-length triangular arrays with unbounded log ratios.
+They show exactly what the unordered data lose. The transfer from
+a random clock to the full marked process of half-response crossings
+requires further estimates.
+\end{document}

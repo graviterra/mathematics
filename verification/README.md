@@ -6,7 +6,7 @@
 |---|---|
 | Lattice and finite geometry | [Averkov](#averkovs-conjecture-8) · [Zakharov](#zakharovs-conjecture-in-dimension-five) · [Empty simplices](#empty-lattice-simplices) |
 | Reconstruction | [Reversible moves](#reversible-moves) · [Binary rings](#binary-rings) · [Arithmetic](#check-the-arithmetic-in-family-020) |
-| Probability and physics | [Gaussian filtrations](#gaussian-filtrations) · [Spin and resonance](#spin-and-resonance) |
+| Probability and physics | [Split Langevin](#split-langevin-dynamics) · [Gaussian filtrations](#gaussian-filtrations) · [Spin and resonance](#spin-and-resonance) |
 | Geometry | [Rings](#ring-geometry) · [Constraints](#constraints-and-uncertainty) · [Rounded distances](#check-a-molecular-shape-after-rounding) · [Families 012–019](#study-packages) |
 
 ## Start with the offline checks
@@ -50,6 +50,10 @@ The supplements on prime-ring recovery share a nested set of Lean sources. Each 
 [Ring observations and motion](../preprints/ring-observations/2026-12-16/) · 15 source packages with [SHA-256 checksums](records/ring-observations.sha256). Run `sha256sum --check verification/records/ring-observations.sha256` from the repository root, then verify the enclosed manifests after extracting each ZIP separately. The [1,470-site verification](../preprints/ring-observations/2026-12-16/four-counts/) includes an exact calculation with a saved output.
 
 [Three counts recover the prime period of a damaged ring](../preprints/ring-witnesses/2026-12-16/REPLAY.md) · Separate kernel replay of 371 modules, 104 fixed-pair witnesses, a partial adaptive obstruction and six registered-site strategies. [Archive checksum](records/ring-witnesses.sha256)
+
+## Split Langevin dynamics
+
+[Two papers and proof supplement](../preprints/split-langevin/2026-12-22/) · [Reproduction guide](../preprints/split-langevin/2026-12-22/verification.md) · [Source archive](../preprints/split-langevin/2026-12-22/reproduction.zip) · [Checksums](records/split-langevin.sha256). Run `sha256sum --check verification/records/split-langevin.sha256` from the repository root, then follow the guide in a fresh extraction. The package includes the 243 replayed Lean files, the audit and numerical checks.
 
 ## Gaussian filtrations
 

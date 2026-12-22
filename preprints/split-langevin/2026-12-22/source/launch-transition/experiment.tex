@@ -1,0 +1,75 @@
+\section{The experiment}
+\label{sec:experiment}
+A simulation saves the position after every step. It discards the launch frame, the velocities and the random numbers. We know the integrator, its parameters and the force. Which functions of the initial state could one read without error from an indefinitely long record?
+
+A free particle illustrates the puzzle. Let $b>0$ be a half step and $v_{n+1}=\alpha v_n+\sigma\xi_n$ with $0<\alpha<1$ and independent standard Gaussian $\xi_n$. Then $q_{n+1}-q_n=b(v_n+v_{n+1})$. If $q_0$ is known, any guess for $v_0$ gives a compatible sequence of velocities. An error $d$ in the guess produces errors $-d,d,-d,\ldots$ in the reconstruction. The discrepancy in reconstructed kicks alternates forever. Averaging with the same signs detects it with vanishing error. If the drifts have lengths $a,b$ instead, the multiplier is $-a/b$. Whether that discrepancy is square summable decides the experiment.
+
+BAOAB splits the evolution into a force kick, a drift, a thermostat, a drift and a force kick \cite{LM}. Eliminating velocities and obtaining two consecutive noise terms is familiar \cite{GJ}. Indeed the free displacements $d_n=(q_{n+1}-q_n)/b$ satisfy
+\[
+ d_n-\alpha d_{n-1}=\sigma(\xi_n+r\xi_{n-1}),\qquad r=a/b,\quad n\ge1 .
+\]
+A unit moving-average root and the initial innovation have a substantial statistical literature \cite{DS}. Here the unknown is a fixed launch, with the filter known. Our question runs forward from a boundary value. We also hold the force fixed, unlike path reweighting across potentials \cite{KGK}. The shift criterion itself is classical \cite{Kak,Shepp}. Our contribution lies in the reduction of the launch experiment, its sensitivity to timing, and the quantitative laws when the ideal observation or update changes.
+
+\subsection{A schedule and its measured coordinate}
+Take $q_n,v_n\in\R^d$, $d<\infty$, in unwrapped Cartesian coordinates. Let $f_n,g_n$ be known finite Borel velocity increments, and $D_n,\Sigma_n$ diagonal with entries $\alpha_{i,n}\ge0$, $\sigma_{i,n}>0$. Fix positive drift lengths $a_n,b_n$. One step with independent standard Gaussian vectors $\xi_n$ is
+\begin{equation}\label{eq:scheme}
+\begin{aligned}
+ w_n&=v_n+f_n(q_n), & t_{n+1}&=D_n w_n+\Sigma_n\xi_n,\\
+ q_{n+1}&=q_n+a_n w_n+b_n t_{n+1},&
+ v_{n+1}&=t_{n+1}+g_n(q_{n+1}).
+\end{aligned}
+\end{equation}
+BAOAB has $a_n=b_n=h/2$, $f_n=g_n=hF/2$ for acceleration $F$. A scalar friction $\gamma>0$ gives $\alpha=e^{-\gamma h}$ and $\sigma_i^2=(1-\alpha^2)k_BT/m_i$ in consistent units. Arbitrary splits in this paper are mathematical modifications. We assume neither equilibrium nor long-time accuracy.
+
+Put $\theta=q_0+a_0 w_0$, the position just before the first thermostat. For $n\ge1$ set
+\begin{equation}\label{eq:exposure}
+ r_n=\frac{a_n}{b_n},\qquad
+ c_{i,n}=\frac{r_n+\alpha_{i,n}}{b_0\sigma_{i,n}}\prod_{k=1}^{n-1} r_k,
+ \qquad I=\left\{i:\sum_{n\ge1} c_{i,n}^2=\infty\right\}.
+\end{equation}
+The empty product is one. The first split enters $\theta$ and $b_0$. The product starts at step one because the initial position is absent. Write $\Pi$ for projection onto the coordinates in $I$.
+
+\begin{theorem}[Information in one exact record]\label{thm:exact}
+Two fixed launches have equivalent record laws precisely when their $\Pi\theta$ agree. Otherwise the laws are mutually singular. A Borel decoder recovers $\Pi\theta$ for every launch on one common event of bath probability one. A Borel function of the launch with values in a standard Borel space is recoverable almost surely for every launch precisely when it is constant on the fibres of $\Pi\theta$.
+
+For any two initial distributions independent of the bath, absolute continuity in either direction and mutual singularity of their record laws are exactly those of their $\Pi\theta$ distributions.
+\end{theorem}
+
+\begin{proof}
+Use the reference launch $q_0=w_0=0$. Given a position record, solve successively for the reference $t_{n+1}$ using the position equation, and then for the reference innovation $\widehat\xi_n$ using the thermostat equation. Forward simulation is the Borel inverse, for every prefix as well as the infinite record.
+
+The true minus reference velocity gap after matching $q_1$ is $-\theta/b_0$. At matched positions both kick fields cancel, even if they couple all the coordinates. To keep the next positions equal the gap must be multiplied by $-r_n$. Substitution gives the independent observations
+\begin{equation}\label{eq:read}
+ \widehat\xi_0=\xi_0+\underbrace{\Sigma_0^{-1}(D_0w_0+\theta/b_0)}_{m},
+ \qquad (-1)^n\widehat\xi_{i,n}=c_{i,n}\theta_i+(-1)^n\xi_{i,n},\quad n\ge1 .
+\end{equation}
+The first draw contributes only a finite shift. The affinity of two unit-variance normals separated by $s$ is $\exp(-s^2/8)$. The product criterion \cite{Kak} gives the dichotomy.
+
+For $i\in I$ multiply the later observations by $c_{i,n}$, sum and divide by the corresponding sum of squares. At deterministic horizons where the denominator first exceeds $k^2$, the variance is at most $k^{-2}$. Chebyshev and Borel--Cantelli give a limit $\theta_i$. The centered errors depend only on the bath. Intersect these finitely many events, and define the decoder to be zero on failure of convergence. Equivalence forces every exactly recoverable answer to agree within each fibre. Conversely a Borel representative of a fibre with visible value $y$ sets the other positions to zero, uses $q_{0,I}=y$ and sets $v_0=-f_0(q_0)$.
+
+Conditional on any launch, replace its law by that of this representative. This preserves null events by integration for each initial distribution. The resulting mixtures use a common kernel given $y$, with $y$ still readable almost surely. Integrating sections transfers domination, and pulling back separating sets transfers singularity from $y$. Conversely, a separating event in records gives a kernel probability equal to one for almost every $y$ of the first distribution and zero for almost every $y$ of the second. Reading $y$ transfers domination back as well.
+\end{proof}
+
+\subsection{Rates and the meaning of the boundary}
+Equivalence means agreement about impossible events. Equivalent laws may be easy to distinguish at small positive error. For two launches and $N$ saved positions put
+\begin{equation}\label{eq:risk}
+ D_N^2=\|\Delta m\|^2+\sum_i(\Delta\theta_i)^2\sum_{n=1}^{N-1}c_{i,n}^2 .
+\end{equation}
+The optimal equal-prior testing error is $\Phi(-D_N/2)$, where $\Phi$ is the standard normal cdf. In \eqref{eq:read}, project on the difference of the two means and threshold at their midpoint. If $D_N=0$, random guessing is optimal. The infinite risk is the limit by convergence of conditional class probabilities on increasing prefix sigma fields. Every finite prefix has positive density in the original coordinates by sequential conditioning.
+
+Suppose the gains $(r_n+\alpha_{i,n})/\sigma_{i,n}$ stay bounded above and away from zero. The following table gives orders of the tail sum in \eqref{eq:risk}, with $N$ large.
+\begin{center}
+\begin{tabular}{lll}
+\toprule
+Ratio for $n\ge1$ & Information order & Recovery of $\theta_i$\\
+\midrule
+$r_n=r<1$ & bounded & no\\
+$r_n=1$ & $N$ & yes\\
+$r_n=r>1$ & $r^{2N}$ & yes\\
+$r_n=(n/(n+1))^p$ & $N^{1-2p}$ if $p<1/2$ & yes\\
+ & $\log N$ if $p=1/2$ & yes\\
+ & bounded if $p>1/2$ & no\\
+\bottomrule
+\end{tabular}
+\end{center}
+The last product telescopes to $n^{-p}$. A schedule approaching the midpoint from below can lie on either side of the transition. When $q_0$ is known, $\theta$ determines $v_0$. Otherwise even the full midpoint leaves a continuum of launches. In contrast, if $D_0$ is invertible, the \emph{joint distribution} of just the first two positions identifies any independent launch distribution. Equation~\eqref{eq:read} gives a Gaussian convolution of an invertible linear image of $(w_0,\theta)$. Divide characteristic functions by the nowhere-zero Gaussian factor and recover $q_0=\theta-a_0w_0$. This is an injectivity assertion with no numerical stability guarantee.

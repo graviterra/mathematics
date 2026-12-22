@@ -1,0 +1,296 @@
+Running as unit: run-p1921663-i6160441.scope; invocation ID: ce2b42eb3dd94a178ab2e439dabe26c6
+6442450944
+0
+bounded Lean build: exact topological plan contains 243 modules
+bounded Lean build: dependency selection contains 243 modules
+bounded Lean build: [1/243] cached TetraStereo/KernelOnly.lean
+bounded Lean build: [2/243] cached TetraStereo/Engine/RingRotorCylinders.lean
+bounded Lean build: [3/243] cached TetraStereo/Engine/RingRotorGaussianBound.lean
+bounded Lean build: [4/243] cached TetraStereo/Engine/RingRotorGaussianStream.lean
+bounded Lean build: [5/243] cached TetraStereo/Engine/RingRotorGaussianTest.lean
+bounded Lean build: [6/243] cached TetraStereo/Engine/RingRotorInnovation.lean
+bounded Lean build: [7/243] cached TetraStereo/Engine/RingRotorThermal.lean
+bounded Lean build: [8/243] cached TetraStereo/Engine/RingRotorSplit.lean
+bounded Lean build: [9/243] cached TetraStereo/Engine/RingRotorSplitLaw.lean
+bounded Lean build: [10/243] cached TetraStereo/Engine/RingRotorExposure.lean
+bounded Lean build: [11/243] cached TetraStereo/Engine/RingRotorReadLaw.lean
+bounded Lean build: [12/243] cached TetraStereo/Engine/RingRotorPopulation.lean
+bounded Lean build: [13/243] cached TetraStereo/Engine/RingRotorSampled.lean
+bounded Lean build: [14/243] cached TetraStereo/Engine/RingRotorSampledOU.lean
+bounded Lean build: [15/243] cached TetraStereo/Engine/RingRotorSampledPrecision.lean
+bounded Lean build: [16/243] cached TetraStereo/Engine/RingRotorSplitAdvantage.lean
+bounded Lean build: [17/243] cached TetraStereo/Engine/RingRotorSplitBridge.lean
+bounded Lean build: [18/243] cached TetraStereo/Engine/RingRotorSplitInverse.lean
+bounded Lean build: [19/243] cached TetraStereo/Engine/RingRotorSplitInverseFinite.lean
+bounded Lean build: [20/243] cached TetraStereo/Engine/RingRotorSplitInverseLimit.lean
+bounded Lean build: [21/243] cached TetraStereo/Engine/RingRotorSplitAnalyticNormal.lean
+bounded Lean build: [22/243] cached TetraStereo/Engine/RingRotorSplitAnalytic.lean
+bounded Lean build: [23/243] cached TetraStereo/Engine/RingRotorSplitInverseBinary.lean
+bounded Lean build: [24/243] cached TetraStereo/Engine/RingRotorSplitAnalyticOrbit.lean
+bounded Lean build: [25/243] cached TetraStereo/Engine/RingRotorSplitAnalyticBinary.lean
+bounded Lean build: [26/243] cached TetraStereo/Engine/RingRotorSplitAnalyticCountPoly.lean
+bounded Lean build: [27/243] cached TetraStereo/Engine/RingRotorSplitAnalyticCountPoles.lean
+bounded Lean build: [28/243] cached TetraStereo/Engine/RingRotorSplitAnalyticCount.lean
+bounded Lean build: [29/243] cached TetraStereo/Engine/RingRotorSplitAnalyticCountVariation.lean
+bounded Lean build: [30/243] cached TetraStereo/Engine/RingRotorSplitAnalyticCountJacobian.lean
+bounded Lean build: [31/243] cached TetraStereo/Engine/RingRotorSplitAnalyticCountLayout.lean
+bounded Lean build: [32/243] cached TetraStereo/Engine/RingRotorSplitAnalyticCountAdaptive.lean
+bounded Lean build: [33/243] cached TetraStereo/Engine/RingRotorSplitAnalyticCountCylinder.lean
+bounded Lean build: [34/243] cached TetraStereo/Engine/RingRotorSplitAnalyticGain.lean
+bounded Lean build: [35/243] cached TetraStereo/Engine/RingRotorSplitAnalyticNear.lean
+bounded Lean build: [36/243] cached TetraStereo/Engine/RingRotorSplitAnalyticThermal.lean
+bounded Lean build: [37/243] cached TetraStereo/Engine/RingRotorSplitTiming.lean
+bounded Lean build: [38/243] cached TetraStereo/Engine/RingRotorSplitBoundary.lean
+bounded Lean build: [39/243] cached TetraStereo/Engine/RingRotorSplitMirror.lean
+bounded Lean build: [40/243] cached TetraStereo/Engine/RingRotorSplitLimit.lean
+bounded Lean build: [41/243] cached TetraStereo/Engine/RingRotorSplitCost.lean
+bounded Lean build: [42/243] cached TetraStereo/Engine/RingRotorSplitZeta.lean
+bounded Lean build: [43/243] cached TetraStereo/Engine/RingRotorSplitFisher.lean
+bounded Lean build: [44/243] cached TetraStereo/Engine/RingRotorSplitInverseBounds.lean
+bounded Lean build: [45/243] cached TetraStereo/Engine/RingRotorSplitInverseDepth.lean
+bounded Lean build: [46/243] cached TetraStereo/Engine/RingRotorSplitLattice.lean
+bounded Lean build: [47/243] cached TetraStereo/Engine/RingRotorStreamRead.lean
+bounded Lean build: [48/243] cached TetraStereo/Engine/RingRotorStreamAmplitude.lean
+bounded Lean build: [49/243] cached TetraStereo/Engine/RingRotorSplitDecode.lean
+bounded Lean build: [50/243] cached TetraStereo/Engine/RingRotorSplitExact.lean
+bounded Lean build: [51/243] cached TetraStereo/Engine/RingRotorSplitPopulation.lean
+bounded Lean build: [52/243] cached TetraStereo/Engine/RingRotorSplitPower.lean
+bounded Lean build: [53/243] cached TetraStereo/Engine/RingRotorSplitPowerJoint.lean
+bounded Lean build: [54/243] cached TetraStereo/Engine/RingRotorSplitPredict.lean
+bounded Lean build: [55/243] cached TetraStereo/Engine/RingRotorSplitRange.lean
+bounded Lean build: [56/243] cached TetraStereo/Engine/RingRotorSplitSpectral.lean
+bounded Lean build: [57/243] cached TetraStereo/Engine/RingRotorSplitSpectralCrossings.lean
+bounded Lean build: [58/243] cached TetraStereo/Engine/RingRotorSplitTime.lean
+bounded Lean build: [59/243] cached TetraStereo/Engine/RingRotorSplitTimeBias.lean
+bounded Lean build: [60/243] cached TetraStereo/Engine/RingRotorSplitTimeExit.lean
+bounded Lean build: [61/243] cached TetraStereo/Engine/RingRotorSplitAudit.lean
+bounded Lean build: [62/243] cached TetraStereo/Engine/RingRotorSplitNoise.lean
+bounded Lean build: [63/243] cached TetraStereo/Engine/RingRotorSplitExperiment.lean
+bounded Lean build: [64/243] cached TetraStereo/Engine/RingRotorSplitForced.lean
+bounded Lean build: [65/243] cached TetraStereo/Engine/RingRotorSplitSimulation.lean
+bounded Lean build: [66/243] cached TetraStereo/Engine/RingRotorSplitInfinite.lean
+bounded Lean build: [67/243] cached TetraStereo/Engine/RingRotorSplitCompact.lean
+bounded Lean build: [68/243] cached TetraStereo/Engine/RingRotorSplitStream.lean
+bounded Lean build: [69/243] cached TetraStereo/Engine/RingRotorSplitTesting.lean
+bounded Lean build: [70/243] cached TetraStereo/Engine/RingRotorSplitTestingLimit.lean
+bounded Lean build: [71/243] cached TetraStereo/Engine/RingRotorSplitTestingRecovery.lean
+bounded Lean build: [72/243] cached TetraStereo/Engine/RingRotorSplitTestingStream.lean
+bounded Lean build: [73/243] cached TetraStereo/Engine/RingRotorSplitOneStep.lean
+bounded Lean build: [74/243] cached TetraStereo/Engine/RingRotorSplitClassification.lean
+bounded Lean build: [75/243] cached TetraStereo/Engine/RingRotorSplitClockRates.lean
+bounded Lean build: [76/243] cached TetraStereo/Engine/RingRotorSplitClockKernel.lean
+bounded Lean build: [77/243] cached TetraStereo/Engine/RingRotorSplitClockForecast.lean
+bounded Lean build: [78/243] cached TetraStereo/Engine/RingRotorSplitClockTurns.lean
+bounded Lean build: [79/243] cached TetraStereo/Engine/RingRotorSplitClock.lean
+bounded Lean build: [80/243] cached TetraStereo/Engine/RingRotorSplitConcave.lean
+bounded Lean build: [81/243] cached TetraStereo/Engine/RingRotorSplitConcaveSlope.lean
+bounded Lean build: [82/243] cached TetraStereo/Engine/RingRotorSplitConcaveLimit.lean
+bounded Lean build: [83/243] cached TetraStereo/Engine/RingRotorSplitConcaveGain.lean
+bounded Lean build: [84/243] cached TetraStereo/Engine/RingRotorSplitConcaveSpeed.lean
+bounded Lean build: [85/243] cached TetraStereo/Engine/RingRotorSplitDelay.lean
+bounded Lean build: [86/243] cached TetraStereo/Engine/RingRotorSplitDynamics.lean
+bounded Lean build: [87/243] cached TetraStereo/Engine/RingRotorSplitExcursion.lean
+bounded Lean build: [88/243] cached TetraStereo/Engine/RingRotorSplitExit.lean
+bounded Lean build: [89/243] cached TetraStereo/Engine/RingRotorSplitExitInfo.lean
+bounded Lean build: [90/243] cached TetraStereo/Engine/RingRotorSplitExitLaw.lean
+bounded Lean build: [91/243] cached TetraStereo/Engine/RingRotorSplitExitRate.lean
+bounded Lean build: [92/243] cached TetraStereo/Engine/RingRotorSplitExitCov.lean
+bounded Lean build: [93/243] cached TetraStereo/Engine/RingRotorSplitExitAverage.lean
+bounded Lean build: [94/243] cached TetraStereo/Engine/RingRotorSplitExitComparison.lean
+bounded Lean build: [95/243] cached TetraStereo/Engine/RingRotorSplitExitScale.lean
+bounded Lean build: [96/243] cached TetraStereo/Engine/RingRotorSplitExitEmpirical.lean
+bounded Lean build: [97/243] cached TetraStereo/Engine/RingRotorSplitExitIID.lean
+bounded Lean build: [98/243] cached TetraStereo/Engine/RingRotorSplitExitMeet.lean
+bounded Lean build: [99/243] cached TetraStereo/Engine/RingRotorSplitExitError.lean
+bounded Lean build: [100/243] cached TetraStereo/Engine/RingRotorSplitExitPair.lean
+bounded Lean build: [101/243] cached TetraStereo/Engine/RingRotorSplitExitJoint.lean
+bounded Lean build: [102/243] cached TetraStereo/Engine/RingRotorSplitExitTwo.lean
+bounded Lean build: [103/243] cached TetraStereo/Engine/RingRotorSplitExitTransition.lean
+bounded Lean build: [104/243] cached TetraStereo/Engine/RingRotorSplitExitMixture.lean
+bounded Lean build: [105/243] cached TetraStereo/Engine/RingRotorSplitExitStair.lean
+bounded Lean build: [106/243] cached TetraStereo/Engine/RingRotorSplitExitDiagonal.lean
+bounded Lean build: [107/243] cached TetraStereo/Engine/RingRotorSplitExitGain.lean
+bounded Lean build: [108/243] cached TetraStereo/Engine/RingRotorSplitExitGainSupport.lean
+bounded Lean build: [109/243] cached TetraStereo/Engine/RingRotorSplitExitGainLaw.lean
+bounded Lean build: [110/243] cached TetraStereo/Engine/RingRotorSplitExtrema.lean
+bounded Lean build: [111/243] cached TetraStereo/Engine/RingRotorSplitExtremaSlope.lean
+bounded Lean build: [112/243] cached TetraStereo/Engine/RingRotorSplitExtremaMesh.lean
+bounded Lean build: [113/243] cached TetraStereo/Engine/RingRotorSplitExtremaApprox.lean
+bounded Lean build: [114/243] cached TetraStereo/Engine/RingRotorSplitExtremaLast.lean
+bounded Lean build: [115/243] cached TetraStereo/Engine/RingRotorSplitPoisson.lean
+bounded Lean build: [116/243] cached TetraStereo/Engine/RingRotorSplitPoissonPath.lean
+bounded Lean build: [117/243] cached TetraStereo/Engine/RingRotorSplitPoissonMesh.lean
+bounded Lean build: [118/243] cached TetraStereo/Engine/RingRotorSplitPoissonUniform.lean
+bounded Lean build: [119/243] cached TetraStereo/Engine/RingRotorSplitPoissonProcess.lean
+bounded Lean build: [120/243] cached TetraStereo/Engine/RingRotorSplitPoissonLaw.lean
+bounded Lean build: [121/243] cached TetraStereo/Engine/RingRotorSplitPoissonActual.lean
+bounded Lean build: [122/243] cached TetraStereo/Engine/RingRotorSplitPoissonRatios.lean
+bounded Lean build: [123/243] cached TetraStereo/Engine/RingRotorSplitSwitch.lean
+bounded Lean build: [124/243] cached TetraStereo/Engine/RingRotorSplitSwitchSign.lean
+bounded Lean build: [125/243] cached TetraStereo/Engine/RingRotorSplitSwitchLaw.lean
+bounded Lean build: [126/243] cached TetraStereo/Engine/RingRotorSplitSwitchBinomial.lean
+bounded Lean build: [127/243] cached TetraStereo/Engine/RingRotorSplitSwitchGrid.lean
+bounded Lean build: [128/243] cached TetraStereo/Engine/RingRotorSplitSwitchMesh.lean
+bounded Lean build: [129/243] cached TetraStereo/Engine/RingRotorSplitSwitchPath.lean
+bounded Lean build: [130/243] cached TetraStereo/Engine/RingRotorSplitWiener.lean
+bounded Lean build: [131/243] cached TetraStereo/Engine/RingRotorSplitWienerBounded.lean
+bounded Lean build: [132/243] cached TetraStereo/Engine/RingRotorSplitWienerNested.lean
+bounded Lean build: [133/243] cached TetraStereo/Engine/RingRotorSplitWienerProcess.lean
+bounded Lean build: [134/243] cached TetraStereo/Engine/RingRotorSplitWienerRange.lean
+bounded Lean build: [135/243] cached TetraStereo/Engine/RingRotorSplitWienerArrival.lean
+bounded Lean build: [136/243] cached TetraStereo/Engine/RingRotorSplitWienerSeen.lean
+bounded Lean build: [137/243] cached TetraStereo/Engine/RingRotorSplitSwitchHistory.lean
+bounded Lean build: [138/243] cached TetraStereo/Engine/RingRotorSplitWienerSampling.lean
+bounded Lean build: [139/243] cached TetraStereo/Engine/RingRotorSplitSwitchBrownian.lean
+bounded Lean build: [140/243] cached TetraStereo/Engine/RingRotorSplitPoissonBrownian.lean
+bounded Lean build: [141/243] cached TetraStereo/Engine/RingRotorSplitExtremaCylinder.lean
+bounded Lean build: [142/243] cached TetraStereo/Engine/RingRotorSplitExtremaCylinderLater.lean
+bounded Lean build: [143/243] cached TetraStereo/Engine/RingRotorSplitPoissonKernel.lean
+bounded Lean build: [144/243] cached TetraStereo/Engine/RingRotorSplitPoissonMeshRatio.lean
+bounded Lean build: [145/243] cached TetraStereo/Engine/RingRotorSplitWienerTiming.lean
+bounded Lean build: [146/243] cached TetraStereo/Engine/RingRotorSplitWienerExit.lean
+bounded Lean build: [147/243] cached TetraStereo/Engine/RingRotorSplitWienerBarrier.lean
+bounded Lean build: [148/243] cached TetraStereo/Engine/RingRotorSplitWienerUniform.lean
+bounded Lean build: [149/243] cached TetraStereo/Engine/RingRotorSplitWienerDuration.lean
+bounded Lean build: [150/243] cached TetraStereo/Engine/RingRotorSplitWienerJoint.lean
+bounded Lean build: [151/243] cached TetraStereo/Engine/RingRotorSplitWienerWeight.lean
+bounded Lean build: [152/243] cached TetraStereo/Engine/RingRotorSplitWienerTilt.lean
+bounded Lean build: [153/243] cached TetraStereo/Engine/RingRotorSplitWienerLayer.lean
+bounded Lean build: [154/243] cached TetraStereo/Engine/RingRotorSplitWienerLaplace.lean
+bounded Lean build: [155/243] cached TetraStereo/Engine/RingRotorSplitExtremaDiscount.lean
+bounded Lean build: [156/243] cached TetraStereo/Engine/RingRotorSplitSwitchWeighted.lean
+bounded Lean build: [157/243] cached TetraStereo/Engine/RingRotorSplitSwitchMass.lean
+bounded Lean build: [158/243] cached TetraStereo/Engine/RingRotorSplitSwitchDiscount.lean
+bounded Lean build: [159/243] cached TetraStereo/Engine/RingRotorSplitSwitchKernel.lean
+bounded Lean build: [160/243] cached TetraStereo/Engine/RingRotorSplitSwitchCell.lean
+bounded Lean build: [161/243] cached TetraStereo/Engine/RingRotorSplitSwitchAtoms.lean
+bounded Lean build: [162/243] cached TetraStereo/Engine/RingRotorSplitExtremaCylinderWeight.lean
+bounded Lean build: [163/243] cached TetraStereo/Engine/RingRotorSplitPoissonMeshIncrement.lean
+bounded Lean build: [164/243] TetraStereo/Engine/RingRotorSplitExtremaCylinderIncrement.lean
+✔ [3091/3091] Built TetraStereo.Engine.RingRotorSplitExtremaCylinderIncrement (5.5s)
+Build completed successfully (3091 jobs).
+bounded Lean build: [165/243] cached TetraStereo/Engine/RingRotorSplitExtremaObserved.lean
+bounded Lean build: [166/243] cached TetraStereo/Engine/RingRotorSplitExtremaField.lean
+bounded Lean build: [167/243] cached TetraStereo/Engine/RingRotorSplitExtremaTransfer.lean
+bounded Lean build: [168/243] cached TetraStereo/Engine/RingRotorSplitPoissonBrownianFair.lean
+bounded Lean build: [169/243] cached TetraStereo/Engine/RingRotorSplitPoissonBrownianPrediction.lean
+bounded Lean build: [170/243] cached TetraStereo/Engine/RingRotorSplitPoissonBrownianEvents.lean
+bounded Lean build: [171/243] cached TetraStereo/Engine/RingRotorSplitExtremaTransferForecast.lean
+bounded Lean build: [172/243] cached TetraStereo/Engine/RingRotorSplitPoissonRetention.lean
+bounded Lean build: [173/243] cached TetraStereo/Engine/RingRotorSplitPoissonMeshLocal.lean
+bounded Lean build: [174/243] cached TetraStereo/Engine/RingRotorSplitPoissonMeshBound.lean
+bounded Lean build: [175/243] cached TetraStereo/Engine/RingRotorSplitPoissonMeshError.lean
+bounded Lean build: [176/243] cached TetraStereo/Engine/RingRotorSplitPoissonMeshLimit.lean
+bounded Lean build: [177/243] cached TetraStereo/Engine/RingRotorSplitSwitchPartition.lean
+bounded Lean build: [178/243] cached TetraStereo/Engine/RingRotorSplitSwitchCut.lean
+bounded Lean build: [179/243] cached TetraStereo/Engine/RingRotorSplitSwitchCutLaw.lean
+bounded Lean build: [180/243] cached TetraStereo/Engine/RingRotorSplitWienerProduct.lean
+bounded Lean build: [181/243] cached TetraStereo/Engine/RingRotorSplitWienerProductRates.lean
+bounded Lean build: [182/243] cached TetraStereo/Engine/RingRotorSplitWienerProductBrownian.lean
+bounded Lean build: [183/243] cached TetraStereo/Engine/RingRotorSplitWienerProductCutoff.lean
+bounded Lean build: [184/243] cached TetraStereo/Engine/RingRotorSplitSwitchTransform.lean
+bounded Lean build: [185/243] cached TetraStereo/Engine/RingRotorSplitWienerProductEarlier.lean
+bounded Lean build: [186/243] cached TetraStereo/Engine/RingRotorSplitWienerProductPrior.lean
+bounded Lean build: [187/243] cached TetraStereo/Engine/RingRotorSplitWienerProductSelect.lean
+bounded Lean build: [188/243] cached TetraStereo/Engine/RingRotorSplitWienerProductEvent.lean
+bounded Lean build: [189/243] cached TetraStereo/Engine/RingRotorSplitSwitchForecast.lean
+bounded Lean build: [190/243] TetraStereo/Engine/RingRotorSplitSwitchRank.lean
+✔ [3117/3117] Built TetraStereo.Engine.RingRotorSplitSwitchRank (3.4s)
+Build completed successfully (3117 jobs).
+bounded Lean build: [191/243] TetraStereo/Engine/RingRotorSplitExtremaRank.lean
+✔ [3118/3118] Built TetraStereo.Engine.RingRotorSplitExtremaRank (3.2s)
+Build completed successfully (3118 jobs).
+bounded Lean build: [192/243] TetraStereo/Engine/RingRotorSplitExtremaRankIndep.lean
+✔ [2890/2890] Built TetraStereo.Engine.RingRotorSplitExtremaRankIndep (1.8s)
+Build completed successfully (2890 jobs).
+bounded Lean build: [193/243] cached TetraStereo/Engine/RingRotorSplitPhysical.lean
+bounded Lean build: [194/243] cached TetraStereo/Engine/RingRotorSplitPaired.lean
+bounded Lean build: [195/243] cached TetraStereo/Engine/RingRotorSplitWindow.lean
+bounded Lean build: [196/243] cached TetraStereo/Engine/RingRotorSplitPhases.lean
+bounded Lean build: [197/243] TetraStereo/Engine/RingRotorSplitPoissonBiasModel.lean
+✔ [2934/2934] Built TetraStereo.Engine.RingRotorSplitPoissonBiasModel (4.6s)
+Build completed successfully (2934 jobs).
+bounded Lean build: [198/243] TetraStereo/Engine/RingRotorSplitPoissonBiasLayer.lean
+✔ [2935/2935] Built TetraStereo.Engine.RingRotorSplitPoissonBiasLayer (3.1s)
+Build completed successfully (2935 jobs).
+bounded Lean build: [199/243] TetraStereo/Engine/RingRotorSplitPoissonBias.lean
+✔ [2936/2936] Built TetraStereo.Engine.RingRotorSplitPoissonBias (2.0s)
+Build completed successfully (2936 jobs).
+bounded Lean build: [200/243] TetraStereo/Engine/RingRotorSplitPoissonBiasCurve.lean
+✔ [3082/3082] Built TetraStereo.Engine.RingRotorSplitPoissonBiasCurve (2.8s)
+Build completed successfully (3082 jobs).
+bounded Lean build: [201/243] TetraStereo/Engine/RingRotorSplitPoissonCheck.lean
+✔ [962/962] Built TetraStereo.Engine.RingRotorSplitPoissonCheck (2.9s)
+Build completed successfully (962 jobs).
+bounded Lean build: [202/243] TetraStereo/Engine/RingRotorSplitPoissonMeshTail.lean
+✔ [2962/2962] Built TetraStereo.Engine.RingRotorSplitPoissonMeshTail (3.4s)
+Build completed successfully (2962 jobs).
+bounded Lean build: [203/243] cached TetraStereo/Engine/RingRotorSplitVary.lean
+bounded Lean build: [204/243] cached TetraStereo/Engine/RingRotorSplitThermostat.lean
+bounded Lean build: [205/243] cached TetraStereo/Engine/RingRotorSplitTransition.lean
+bounded Lean build: [206/243] cached TetraStereo/Engine/RingRotorSplitProof.lean
+bounded Lean build: [207/243] cached TetraStereo/Engine/RingRotorSplitSwitchBounds.lean
+bounded Lean build: [208/243] cached TetraStereo/Engine/RingRotorSplitSwitchPrefix.lean
+bounded Lean build: [209/243] cached TetraStereo/Engine/RingRotorSplitSwitchGain.lean
+bounded Lean build: [210/243] cached TetraStereo/Engine/RingRotorSplitSwitchAsymptotic.lean
+bounded Lean build: [211/243] cached TetraStereo/Engine/RingRotorSplitSwitchProfile.lean
+bounded Lean build: [212/243] cached TetraStereo/Engine/RingRotorSplitSwitchOrder.lean
+bounded Lean build: [213/243] cached TetraStereo/Engine/RingRotorSplitSwitchOrderSums.lean
+bounded Lean build: [214/243] cached TetraStereo/Engine/RingRotorSplitSwitchOrderTail.lean
+bounded Lean build: [215/243] cached TetraStereo/Engine/RingRotorSplitSwitchOrderLimit.lean
+bounded Lean build: [216/243] cached TetraStereo/Engine/RingRotorSplitSwitchOrderSlope.lean
+bounded Lean build: [217/243] cached TetraStereo/Engine/RingRotorSplitSwitchOrderWitness.lean
+bounded Lean build: [218/243] cached TetraStereo/Engine/RingRotorSplitSwitchPlateau.lean
+bounded Lean build: [219/243] TetraStereo/Engine/RingRotorSplitSwitchLikelihood.lean
+✔ [3117/3117] Built TetraStereo.Engine.RingRotorSplitSwitchLikelihood (3.2s)
+Build completed successfully (3117 jobs).
+bounded Lean build: [220/243] TetraStereo/Engine/RingRotorSplitSwitchTilt.lean
+✔ [3120/3120] Built TetraStereo.Engine.RingRotorSplitSwitchTilt (3.1s)
+Build completed successfully (3120 jobs).
+bounded Lean build: [221/243] cached TetraStereo/Engine/RingRotorSplitVerification.lean
+bounded Lean build: [222/243] cached TetraStereo/Engine/RingRotorSplitWienerLast.lean
+bounded Lean build: [223/243] cached TetraStereo/Engine/RingRotorSplitWienerMatch.lean
+bounded Lean build: [224/243] cached TetraStereo/Engine/RingRotorSplitWienerRead.lean
+bounded Lean build: [225/243] cached TetraStereo/Engine/RingRotorSplitWienerEarlier.lean
+bounded Lean build: [226/243] cached TetraStereo/Engine/RingRotorSplitWienerEarlyMean.lean
+bounded Lean build: [227/243] cached TetraStereo/Engine/RingRotorSplitWienerEarlyClosed.lean
+bounded Lean build: [228/243] cached TetraStereo/Engine/RingRotorSplitWienerMoments.lean
+bounded Lean build: [229/243] cached TetraStereo/Engine/RingRotorSplitWienerSplit.lean
+bounded Lean build: [230/243] cached TetraStereo/Engine/RingRotorSplitWienerBalanced.lean
+bounded Lean build: [231/243] cached TetraStereo/Engine/RingRotorSplitWienerTest.lean
+bounded Lean build: [232/243] cached TetraStereo/Engine/RingRotorSplitWienerSymmetry.lean
+bounded Lean build: [233/243] cached TetraStereo/Engine/RingRotorSplitWienerMaximum.lean
+bounded Lean build: [234/243] cached TetraStereo/Engine/RingRotorSplitWienerMaximumLaw.lean
+bounded Lean build: [235/243] cached TetraStereo/Engine/RingRotorSplitWienerConditional.lean
+bounded Lean build: [236/243] TetraStereo/Engine/RingRotorSplitWienerProductIncrement.lean
+✔ [3102/3102] Built TetraStereo.Engine.RingRotorSplitWienerProductIncrement (4.4s)
+Build completed successfully (3102 jobs).
+bounded Lean build: [237/243] TetraStereo/Engine/RingRotorSplitWienerProductCancel.lean
+✔ [3103/3103] Built TetraStereo.Engine.RingRotorSplitWienerProductCancel (4.5s)
+Build completed successfully (3103 jobs).
+bounded Lean build: [238/243] TetraStereo/Engine/RingRotorSplitWienerProductJoint.lean
+✔ [3106/3106] Built TetraStereo.Engine.RingRotorSplitWienerProductJoint (5.0s)
+Build completed successfully (3106 jobs).
+bounded Lean build: [239/243] TetraStereo/Engine/RingRotorSplitWienerProductCurve.lean
+✔ [3120/3120] Built TetraStereo.Engine.RingRotorSplitWienerProductCurve (4.7s)
+Build completed successfully (3120 jobs).
+bounded Lean build: [240/243] TetraStereo/Engine/RingRotorSplitWienerProductUniqueness.lean
+✔ [3121/3121] Built TetraStereo.Engine.RingRotorSplitWienerProductUniqueness (2.4s)
+Build completed successfully (3121 jobs).
+bounded Lean build: [241/243] TetraStereo/Engine/RingRotorSplitWienerProductWeights.lean
+✔ [3122/3122] Built TetraStereo.Engine.RingRotorSplitWienerProductWeights (2.3s)
+Build completed successfully (3122 jobs).
+bounded Lean build: [242/243] TetraStereo/Engine/RingRotorSplitWienerProductIndep.lean
+✔ [3124/3124] Built TetraStereo.Engine.RingRotorSplitWienerProductIndep (3.8s)
+Build completed successfully (3124 jobs).
+bounded Lean build: [243/243] TetraStereo/Engine/RingRotorSplitSwitchAudit.lean
+ℹ [2978/3264] Replayed TetraStereo.Engine.RingRotorSplitAudit
+info: TetraStereo/Engine/RingRotorSplitAudit.lean:26:0: Checked 693 theorem entries in 45 local modules. Axioms [propext, Quot.sound, Classical.choice]
+ℹ [3167/3264] Replayed TetraStereo.Engine.RingRotorSplitProof
+info: TetraStereo/Engine/RingRotorSplitProof.lean:21:0: Checked 1727 theorem entries in 110 local modules. Axioms [propext, Quot.sound, Classical.choice]
+ℹ [3169/3264] Replayed TetraStereo.Engine.RingRotorSplitVerification
+info: TetraStereo/Engine/RingRotorSplitVerification.lean:12:0: Checked 1741 theorem entries in 112 local modules. Axioms [propext, Quot.sound, Classical.choice]
+ℹ [3303/3303] Built TetraStereo.Engine.RingRotorSplitSwitchAudit (3.8s)
+info: TetraStereo/Engine/RingRotorSplitSwitchAudit.lean:21:0: Checked 2931 theorem entries in 242 local modules. Axioms [propext, Quot.sound, Classical.choice]
+Build completed successfully (3303 jobs).
+bounded Lean build: completed [243/243] modules

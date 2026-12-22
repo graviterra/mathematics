@@ -1,5 +1,9 @@
 # Edition history
 
+## 22 December 2026 · Split Langevin dynamics and Brownian switching
+
+[Two preprints and a proof supplement](preprints/split-langevin/2026-12-22/) connect recoverability from position records, the cost of deciding when to stop and prediction from Brownian turns. The [reproduction archive](preprints/split-langevin/2026-12-22/reproduction.zip) includes 243 Lean sources, the replay records, six numerical programs and the TeX sources. The [coverage table](preprints/split-langevin/2026-12-22/claims.md) lists the formalization status of all 37 numbered results in the papers.
+
 ## 21 December 2026 · Twelve offsets determine a binary ring of prime length
 
 The [research manuscript](preprints/ring-order/2026-12-21/) proves the universal upper bound twelve and gives a family requiring at least six at every prime congruent to one modulo five. The [proof archive](preprints/ring-order/2026-12-21/REPLAY.md) now includes Lean proofs of ten offsets from a nonzero primitive pair coefficient and six offsets for a centred minority with sufficient multiplicative symmetry and two active quotient frequencies. All 646 local modules passed independent kernel replay, including 34 added in this revision. The [73-site theorem](preprints/ring-order/2026-12-16/lean/TetraStereo/Combinatorics/FourLawRingProof.lean#L84) proves that six offsets recover a word whose primitive pair coefficient vanishes. The unrestricted six-offset question remains open.

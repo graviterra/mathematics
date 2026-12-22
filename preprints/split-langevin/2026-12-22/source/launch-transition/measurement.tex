@@ -1,0 +1,297 @@
+% Include with \input{measurement} in an article using amsmath, amssymb,
+% amsthm and theorem, lemma, corollary environments.
+\section{A second threshold for the precision of saved positions}
+\label{sec:precision}
+
+At the critical drift schedule the exact trajectory still identifies
+the initial thermostat position. Even a grid whose spacing decreases as
+$j^{-3/2}$ can remove that distinction. We give the sharp boundary for a
+class of coupled nonlinear forces. The result compares null events of
+infinite records from two fixed launches. Equivalence still permits large
+differences in probabilities.
+
+\subsection{Model and result}
+Let the initial phase be $(q_0,v_0)\in\mathbb R^{2d}$, $d\ge1$. At
+steps $n=0,1,\ldots$ use known Borel velocity kicks $B_n,A_n$ and
+independent standard Gaussian vectors $\xi_n$ in $\mathbb R^d$. Write
+\begin{align*}
+w_n&=v_n+B_n(q_n), & z_n&=q_n+a_nw_n,\\
+v_n^+&=\alpha_nw_n+\sigma_n\xi_n, &
+q_{n+1}&=z_n+b_nv_n^+,\qquad v_{n+1}=v_n^++A_n(q_{n+1}).
+\end{align*}
+The schedule is deterministic. The scalars $a_n,b_n,\sigma_n$ lie in a
+compact subinterval of $(0,\infty)$ and $0\le\alpha_n\le1$. The first
+saved position is $q_1$. Define
+\begin{align*}
+G_j(x)&=(1+a_j/b_{j-1})x+a_j\bigl(A_{j-1}(x)+B_j(x)\bigr),\\
+P_0&=1,\qquad P_j=\prod_{k=1}^j(-a_k/b_{k-1}),\qquad j\ge1.
+\end{align*}
+Assume every $G_j$ is a homeomorphism onto $\mathbb R^d$ and that a
+single constant $L$ bounds the Lipschitz constants of all $G_j$ and
+$G_j^{-1}$. For example, it suffices that
+\[
+\inf_j\bigl(1+a_j/b_{j-1}-a_j\operatorname{Lip}(A_{j-1}+B_j)\bigr)>0.
+\]
+The reverse triangle inequality gives the lower bound and contraction
+solves $G_j(x)=y$. Such a hypothesis needs separate justification for a
+molecular force field. It excludes an uncancelled singular repulsive core in the combined kick.
+
+At each $j\ge1$ use one of two prescribed observation rules. Round to a
+nearest Cartesian grid point with mesh $\delta_j$, or add an independent
+uniform error in $[-\delta_j/2,\delta_j/2]^d$. The errors are independent
+across steps and independent of the bath. The bounded widths
+$\delta_j\ge0$, the grid origins and the choice of rule are fixed in
+advance. At zero width save the exact value. For a reported value $r$
+let $Q_j(r)=r+(-\delta_j/2,\delta_j/2)^d$ at positive width and
+$Q_j(r)=\{r\}$ otherwise. The possible centers $r$ range over the given
+grid for rounding and over all of $\mathbb R^d$ otherwise. Boundaries of
+positive-width cells have probability zero.
+
+For sets $S,T$, write $S-T=\{x-y:x\in S,\ y\in T\}$ and use the
+corresponding convention for sums. Set
+\begin{align*}
+H&=\sum_{j\ge1}\frac{\delta_j}{|P_j|},&
+D_j&=\bigcup_r \frac{G_j(Q_j(r))-G_j(Q_j(r))}{P_j},&
+D&=\bigcup_{m\ge1}(D_1+\cdots+D_m).
+\end{align*}
+Thus $D_j=\{0\}$ at exact frames. Positive-width frames allow a
+neighborhood of zero. The set $D$ retains the geometry of the force
+inside individual cells.
+
+\begin{theorem}\label{thm:precision}
+Suppose $\sum_{n\ge1}|P_n|^2=\infty$, the regime in which the full
+exact record recovers $z_0$. Put $\Delta=z_0'-z_0$ for the two launches.
+The reported records have equivalent laws if $\Delta=0$ or $H=\infty$.
+For $\Delta\ne0$ and $H<\infty$ neither law is absolutely continuous
+with respect to the other. In that case they are mutually singular
+exactly when $\Delta\notin D$.
+
+If $\sum_{n\ge1}|P_n|^2<\infty$, all reported laws are equivalent.
+\end{theorem}
+
+\begin{corollary}\label{cor:precision-clock}
+Suppose $a_n/b_n=(n/(n+1))^p$ for $n\ge1$ and
+$\delta_j\asymp j^{-s}$ with $s\ge0$. For $p>1/2$ even the exact laws
+are equivalent. For $p\le1/2$ the exact record recovers $z_0$, yet the
+reported laws are equivalent for all launches exactly when $s\le1+p$.
+For $s>1+p$ in this visible regime, nearby distinct pre-thermostat positions have
+overlapping incomparable laws and sufficiently separated ones have
+mutually singular laws.
+\end{corollary}
+\begin{proof}
+Telescoping gives $|P_n|=(b_n/b_0)(n+1)^{-p}$. Apply the two series
+tests. For finite $H$ the set $D$ lies in a ball of radius
+$L\sqrt d\,H$ and contains a ball of positive radius since some width
+is positive.
+\end{proof}
+
+In dimension one put
+\[
+R=\sum_{j:\delta_j>0}\frac{\sup_r\operatorname{osc}_{Q_j(r)}G_j}{|P_j|},
+\]
+where oscillation is the supremum minus the infimum.
+If $R>0$ then $D=(-R,R)$ since each cell image is an open interval.
+Equality $|\Delta|=R$ is on the singular side. If $R=0$ then $D=\{0\}$.
+For example, with constant full step $h$, equal half drifts and
+$A_n(x)=B_n(x)=-h\omega^2x/2$, one has
+$R=2|1-h^2\omega^2/4|\sum_j\delta_j$ when $|h\omega|\ne2$.
+At resonance the homeomorphism hypothesis fails.
+
+\subsection{Exact observations and restart}
+Define $\lambda_n=b_n\alpha_n/a_n$, $\tau_n=b_n\sigma_n$,
+$\beta_n=(1+\lambda_n)P_n$, and
+$C_n(q)=\sum_{j=1}^nG_j(q_j)/P_j$. Direct elimination gives
+\[
+z_n/P_n=z_0+C_n(q),\qquad
+q_{n+1}=(1+\lambda_n)z_n-\lambda_n q_n+\tau_n\xi_n.
+\]
+In particular, for $n\ge1$,
+\begin{equation}\label{eq:precision-y}
+Y_n(q)=\frac{q_{n+1}+\lambda_nq_n}{\beta_n}-C_n(q)
+=z_0+\frac{\tau_n}{\beta_n}\xi_n.
+\end{equation}
+The change from the positions to $q_1,Y_1,Y_2,\ldots$ is triangular
+and bimeasurable. The variables on the right are independent of $q_1$.
+Although $P_n$ uses drifts from adjacent steps, the coefficient
+\[
+\frac{\beta_n}{\tau_n}
+=-\frac{a_n/b_n+\alpha_n}{b_0\sigma_n}
+  \prod_{k=1}^{n-1}(-a_k/b_k)
+\]
+uses the drift ratios within steps. Under our compact bounds,
+$|\beta_n/\tau_n|\asymp |P_n|$.
+
+Write $J_N=\sum_{n=1}^N(\beta_n/\tau_n)^2$. If $J_N$ diverges,
+average the $Y_n$ with weights $(\beta_n/\tau_n)^2$ through a
+deterministic subsequence of horizons with $J_N\ge k^2$ at its
+$k$th term. Coordinate variances are $1/J_N$, so Chebyshev's
+inequality and Borel--Cantelli give almost sure recovery of $z_0$.
+If $J_\infty$ is finite, the Gaussian shifts are square summable and
+all exact laws are equivalent by the Gaussian product criterion. At
+equal midpoints only the first draw differs and its density is positive.
+Common reporting channels preserve equivalence.
+
+Restarting after any finite prefix of length $m$ divides subsequent
+coefficients by the nonzero constant $P_m$ and removes finitely many
+terms. The new record starts at $q_{m+1}$. The statements above apply
+to $z_m$, including for a random phase independent of the future bath.
+In particular the null events of the remaining reports depend only on
+$z_m$. A measurable reference kernel for any such midpoint is obtained
+by starting at $q_m=z_m$ with velocity $-B_m(z_m)$ and applying the
+same reporting rules to the future.
+
+\subsection{Proof of Theorem~\ref{thm:precision}}
+\begin{proof}
+It remains to treat distinct midpoints when $J_N$ diverges.
+Consider a prefix through $m$ containing a positive width. The joint
+law of the reports $r_1,\ldots,r_m$ and $t=z_m/P_m$ has the same
+null events as product reference measure restricted to
+\begin{equation}\label{eq:precision-open}
+t\in z_0+\sum_{j\le m}G_j(Q_j(r_j))/P_j.
+\end{equation}
+Use counting measure on grids and Lebesgue measure for the other
+reports and for $t$. Indeed, sequential nonsingular Gaussian densities
+give every true finite position prefix a strictly positive density.
+After fixing the reports, the positive-width positions have the
+Lebesgue class in the product of the open cells. Bi-Lipschitz changes
+preserve that class. Summation gives the volume class on the open sum
+of their images. This follows by integrating the nonempty open sections
+after an invertible linear change. The exact terms translate this sum.
+All sets in \eqref{eq:precision-open} are measurable jointly in the
+reports and $t$. For example, vary all but one of the positive-width
+inputs over a countable dense set in their cells and solve for the last
+by its continuous inverse. Openness of the cells makes this test exact.
+The conditional suffix law is equivalent to the common reference
+kernel at $P_m t$ by the restart argument. This replacement preserves
+null events by integration.
+
+If $\Delta\in D$, some finite choice of cells makes the two sets in
+\eqref{eq:precision-open} overlap. Their intersection is open in $t$.
+For uniform errors the chosen true positions remain interior when the
+centers vary in a neighborhood. Exact reports translate both sets
+equally. The overlap therefore has positive reference measure.
+Extending by the common suffix kernel and then dropping $t$ preserves
+overlap of the two laws.
+
+\medskip\noindent\emph{Divergent $H$.}
+Put $s_j=\delta_j/|P_j|$. Let $I_j$ indicate that a positive-width
+position lies in the middle half of its cell in every coordinate.
+Conditional on bath draws through $\xi_{j-2}$ and readout errors through frame $j-1$, the probability of this event at a
+positive width is at least $c>0$ uniformly in $j$. For uniform errors
+it is $2^{-d}$. For grids, take a box centered at the conditional
+Gaussian mean with fixed side exceeding four times the maximum mesh
+bound. Complete cells in this box have total volume bounded below and
+the Gaussian density has a uniform positive lower bound there. Use the
+middle fraction $2^{-d}$ of their volume.
+
+Iterated conditioning gives
+\[
+\mathbb E\exp\left(-\sum_{j\le m}s_j I_j\right)
+\le\prod_{j\le m}\bigl(1-c(1-e^{-s_j})\bigr).
+\]
+The product tends to zero for divergent $H$, so
+$\sum_j s_j I_j=\infty$ almost surely. At each such interior position,
+varying $q_j$ inside the same cell changes $G_j(q_j)/P_j$ by any
+vector of norm less than $s_j/(4L)$. The balls add. At some finite
+$m$ the actual $t$ for the first launch thus also belongs to the open
+set for the second launch at the same reports. On this overlap the
+joint laws have the same null events, including after adjoining the
+remaining reports. A null event of the second report law therefore
+has zero probability under the first law on each of these finite
+overlaps. Their countable union has full probability under the first
+launch. Interchanging launches proves equivalence.
+
+\medskip\noindent\emph{Finite $H$.}
+Compute the same subsequential weighted limit from $Y_n(r)$ as in
+\eqref{eq:precision-y}, using zero if the limit fails. Almost surely
+the resulting observable satisfies
+\begin{equation}\label{eq:precision-t}
+T(r)=z_0+\sum_j\frac{G_j(q_j)-G_j(r_j)}{P_j}.
+\end{equation}
+The series has deterministic absolute tail bound
+$L\sqrt d\sum_{j>m}s_j/2$. The direct errors in the first fraction in
+\eqref{eq:precision-y} are bounded by a constant times
+$s_n+s_{n+1}$ because $|P_{n+1}/P_n|$ is bounded. They tend to zero.
+Weighted averages preserve convergence since the positive weights
+have divergent sum.
+
+The correction $T-z_0$ has the same compact support under all launches.
+Finite correction sums have common supports by positive prefix densities
+and common sensors. They approximate the limiting support to within the
+uniform tail bound in Hausdorff distance. A nonempty compact set cannot
+be contained in a nontrivial translate of itself, as seen by projection
+along the translation. Neither law therefore dominates the other.
+
+If every width vanishes, exact recovery proves singularity.
+Otherwise let $j_*$ be the first positive width. Almost surely, for all
+sufficiently large $m$,
+\[
+T(r)-z_0\in
+\sum_{j\le m}\bigl(G_j(Q_j(r_j))-G_j(r_j)\bigr)/P_j.
+\]
+Indeed, the actual contribution at $j_*$ lies inside an open set of
+admissible contributions, so it can absorb the entire vanishing tail
+in \eqref{eq:precision-t}. This eventual membership is a measurable
+report event by the test following \eqref{eq:precision-open}.
+If the event held for both midpoints on one report, subtracting the
+memberships at a common large $m$ would give $\Delta\in D$.
+Thus $\Delta\notin D$ implies singularity. The earlier finite overlap
+argument proves the converse.
+\end{proof}
+
+\newpage
+\subsection{A finite number of lost frames}
+The following conclusion requires only positive drifts and noise, Borel
+kicks and nonnegative damping. Allow diagonal damping and noise, with
+$\beta_{i,n},\tau_{i,n}$ defined by the corresponding coordinate
+formulas. Project by $\Pi$ onto the coordinates for which
+$\sum_{n\ge1}(\beta_{i,n}/\tau_{i,n})^2=\infty$.
+
+\begin{theorem}\label{thm:precision-erase}
+Erase a finite set $E$ of post-launch positions. For arbitrary launch
+distributions independent of the bath, domination in either direction
+and mutual singularity of the remaining records are exactly those of
+the laws of
+\[
+U=\Pi z_0+\sum_{j\in E}\Pi G_j(X_j)/P_j
+\]
+with independent standard normal vectors $X_j$ independent of the
+launch. Independent additive readout errors of everywhere positive
+density on those same frames give the same classification.
+\end{theorem}
+\begin{proof}
+Take $m=\max(E\cup\{0\})$. Restart on the exact suffix to recover
+$\Pi z_m$, divide by $P_m$ and subtract the retained terms. This reads
+the actual residue with $q_j$ in place of $X_j$. The positive density
+of each finite prefix conditional on a launch lets us replace that
+prefix, for null events, by independent standard normals independent of
+the launch. The retained reference prefix is now independent of $U$.
+For each projected restart midpoint use the reference kernel obtained
+by setting the other coordinates to zero and cancelling the opening
+kick. The exact coordinate classification gives equivalent suffix laws
+within each projected class. This kernel depends only on the residue
+and retained prefix. Adjoining that independent prefix and the kernel
+preserves domination and singularity in the forward direction, since
+the residue remains readable. Reading the residue proves the reverse
+implications. Finally the corrupted positions, conditional on the true
+record, have a joint law equivalent to a product of standard normals
+independent of that record. Discarding or restoring these reference
+draws preserves the comparisons.
+\end{proof}
+
+If just one erased $G_j$ is bi-Lipschitz onto, every launch then gives
+equivalent records. Its projected term has the Lebesgue class, preserved
+under addition of independent terms. Further losses preserve
+equivalence. This explains how even an arbitrarily small independent
+Gaussian error in one frame can change the infinite-record
+classification. The argument compares null events only. It gives no
+uniform lower bound on testing error as the sensor scale vanishes.
+
+For BAOAB with acceleration $F$, the relevant map is
+$G(x)=2x+(h^2/2)F(x)$. Thus $h^2\operatorname{Lip}(F)<4$
+suffices for the one-frame statement on the first page. Every proper
+deterministic subset of saved positions then has equivalent laws across
+all launches by projection. This includes every stride of two or more.
+At the harmonic boundary $F(x)=-4x/h^2$ one has $G=0$. The residue
+then equals the original projected level regardless of which finite set
+was erased. The force assumption cannot simply be dropped.
