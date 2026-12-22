@@ -60,34 +60,47 @@ the observations to
 The first vector contributes finite translation energy. The Gaussian
 shift criterion gives the asserted comparison of laws.
 
-Set $C_N=(I+H_N)^{-1}$ with $C_0=I$. These matrices decrease in the
-positive semidefinite order and converge to $C$. For $m\le N$,
-$C_NH_mC_N\le C_N-C_N^2\le I$. Passing to the limit at fixed $m$ shows
-that $\operatorname{ran}C\subseteq K$. Conversely, for $0\ne a\in K$,
-Cauchy--Schwarz gives
+Index the scalar rows of $T_n$ by $i=(j,n)$, and write $t_i$
+for the corresponding vector in the launch space. For a finite set
+$F$ of rows define
 \[
- a^\top C a\ \ge\
- \frac{\|a\|^4}{\|a\|^2+\sup_N a^\top H_Na}>0.
+ B_F(x,y)=\langle x,y\rangle+
+       \sum_{i\in F}\langle t_i,x\rangle\langle t_i,y\rangle,
+ \qquad B_F(C_Fv,y)=\langle v,y\rangle.
 \]
-Thus $C$ is injective on $K$ and its range equals $K$.
+The positive definite form gives a unique $C_F$, equal to
+$(I+H_N)^{-1}$ on the first $N$ complete blocks. For $F\subseteq G$,
+expanding $B_F$ and using $B_F\le B_G$ on the diagonal gives
+\[
+ \|C_Gv-C_Fv\|^2
+ \le B_F(C_Gv-C_Fv,C_Gv-C_Fv)
+ \le \langle v,C_Fv\rangle-\langle v,C_Gv\rangle .
+\]
+The last two scalar terms are nonnegative and decrease as rows
+are added. Thus $C_Fv$ converges, independently of the exhaustion,
+to a self-adjoint linear map applied to $v$, denoted by $Cv$.
 
-The estimator
+Fix $F$. The bound $B_F(C_Gv,C_Gv)\le\langle v,C_Gv\rangle$
+passes to the limit, so $Cv\in K$. Conversely take $u\in K$
+and $v$ orthogonal to the range of $C$, hence $Cv=0$.
+Expand $B_F(u-aC_Fv,u-aC_Fv)\ge0$ and pass to the limit to get
 \[
- \widehat u_N=\Pi C_N\sum_{n=1}^N T_n^\top Y_n
+  2a\langle v,u\rangle
+  \le \|u\|^2+\sum_i\langle t_i,u\rangle^2,\qquad a\in\mathbb R .
 \]
-converges almost surely along the whole sequence. To see this, put
-$Z_N=C_N(\xi_0+\sum_{n=1}^N T_n^\top\epsilon_n)$.
-For $m\le N$, $\operatorname{Cov}(Z_m,Z_N)=C_N$.
-The Gaussian increments $Z_n-Z_{n+1}$ are therefore independent and
-their covariance matrices sum to $I-C$. The finite-variance series
-criterion gives almost sure convergence. Since
-$\mathbb E\|\Pi Z_N\|^2=\operatorname{tr}(\Pi C_N\Pi)\to0$, the
-projected limit is zero. Now
-\[
- \widehat u_N-\Pi u=\Pi Z_N-\Pi C_N(\xi_0+u).
-\]
-The same event works for every $u$. Taking the limit where it exists
-and zero elsewhere defines a Borel decoder. Equivalent laws force any
+This forces $\langle v,u\rangle=0$. The range is closed in finite
+dimension, proving the assertion.
+
+For each member $v$ of an orthonormal basis of $K^\perp$ use
+$\sum_{i\in F}\langle t_i,C_Fv\rangle Y_i$ on successive complete
+blocks, with $Y_i$ denoting a scalar reading. Its deterministic part
+is $\langle v-C_Fv,u\rangle$. Its noise variance is at most
+$\langle v,C_Fv\rangle\to0$. Choose a deterministic subsequence
+for each basis member with summable variances. Chebyshev's inequality
+and Borel--Cantelli give convergence of the noise to zero on a common
+event independent of $u$. Take the coordinate limits where they exist
+and use zero elsewhere. The resulting Borel decoder recovers $\Pi u$.
+Equivalent laws force any
 recoverable question to be constant on each fibre. A Borel section for
 $y\in K^\perp$ is $q_0=B_0y,\ v_0=-f_0(q_0)$, proving sufficiency.
 \end{proof}

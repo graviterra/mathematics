@@ -467,6 +467,28 @@ rotational symmetry. Expanding \eqref{eq:micro-cov} at $t=s$ gives
 $1-\tfrac12 D_N(s)(1-D_N(s))(t-s)^2+o((t-s)^2)$ uniformly on
 compacts. The Riemann sums give \eqref{eq:micro-rice}.
 
+\topic{A finite-record proof without a simplicity assumption.}
+For finite $N$, write $Z_N(s)=\langle v(s),w\rangle$ with $w$
+a single standard Gaussian vector and $\|v(s)\|=1$. Its covariance
+with $Z_N(0)$ is strictly positive by \eqref{eq:micro-cov}.
+On a compact interval the minimum of $Z_N$ therefore increases
+strictly when $w$ moves in direction $v(0)$. The event of a zero
+minimum has disjoint translates along this line. Gaussian translations
+in finite dimensions preserve null sets, so the event is null.
+Apply the same argument to the maximum and take all rational
+intervals. Almost surely every neighborhood of every interior zero
+contains both signs.
+
+On any fixed sequence of uniform meshes with spacing tending to
+zero, grid values are almost surely nonzero. Each sign change gives
+a distinct interior zero. Conversely, in disjoint neighborhoods
+of any finite selection of interior zeros, every sufficiently fine
+mesh detects at least one change per neighborhood. Thus the counts
+converge even if the meshes are not nested. Fatou's lemma and the
+pathwise lower bound by the mesh counts give equality of the limiting
+mean and the expected zero count. The single-edge angle formula
+above gives \eqref{eq:micro-rice} and proves finiteness in the process.
+
 The exponential bounds in the switch proof show that
 \eqref{eq:micro-rice} over $[aL,bL]$ converges in the coupling to
 $K/2$. Each local profile contributes
@@ -481,14 +503,18 @@ compact interval. Equal signs have no crossing with probability
 tending to one. Conditional on the limiting switches, adjacent
 sign disagreements are independent fair bits, since the first sign
 and all these bits determine the original independent signs.
-Independent thinning gives the Poisson law. The ratio of two
+For a partition, concatenate the bits in order. An interval
+containing $n$ turns uses the next $n$ bits and shares its last
+normal with the following interval. A prescribed bit string still
+has probability $2^{-\sum n}$ conditional on all block sizes.
+Splitting each Poisson count now gives independent retained and
+discarded counts on all intervals, each at half intensity. The ratio of two
 independent standard normals is standard Cauchy, and the signs are
 independent of the magnitudes, giving the offset density.
 All conditional convergence statements transfer to joint convergence
 by bounded convergence in the clock coupling.
 \end{proof}
 
-\clearpage
 \subsection{A finite lower bound on crossing probability}
 \label{sec:finite-crossing}
 Fix a finite nonempty schedule. Choose two log inverse amplitudes $s<t$

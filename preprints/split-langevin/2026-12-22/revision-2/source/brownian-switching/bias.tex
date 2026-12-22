@@ -152,23 +152,34 @@ sequence. The limit is strictly positive, so inversion covers the
 other ordering. In particular $dP_\delta/dP_\eta\le\delta/\eta$
 when $\delta\ge\eta$.
 
-\topic{Minimality.}
-Any sufficient statistic must make the likelihood ratios to $P_1$
-measurable for all positive rational $\delta$, up to a common null
-set. For such a sequence of ratios, $\delta$ divided by the likelihood
-ratio extends to an entire function of the complex variable $\delta$,
-proportional to
+\topic{Minimality from two sequences of drift comparisons.}
+Fix any positive reference drift $b$ and put $L_x=dP_x/dP_b$.
+We use the likelihood factorization criterion for sufficiency.
+It suffices to recover the turns from the pairs $L_x,L_{2x}$
+at $x=1/(n+1)$, $n=0,1,\dots$. For any fixed choices of the versions, the identities for this countable
+list hold outside one null set. The identity $f(u)/f(2u)=\cosh u$
+gives
 \[
- \exp(\delta S)\prod_{j\ge1}\frac{\sinh(\delta R_j)}{\delta R_j}.
+ 2L_x/L_{2x}=G(x),\qquad
+ G(z)=\exp(zS)\prod_{j\ge1}\cosh(zR_j).
 \]
-Local uniform convergence follows from square summability, and the
-product is nonzero away from the zeros of its factors. The nearest
-zero on the positive imaginary axis is at $i\pi/R_1$. Dividing out
-the corresponding factor and repeating recovers every $R_j$.
-This separation is measurable. The map from decreasing positive
-square-summable sequences to their countable lists of likelihood
-ratios is Borel and injective, hence has a Borel inverse on its image.
-Thus every sufficient statistic recovers the sequence almost surely.
+On each compact disk the tail satisfies
+$|\cosh(zR_j)-1|\le |zR_j|^2$. Square summability gives local
+uniform convergence and the product is nonzero wherever no factor
+vanishes. Thus $G$ is entire. The samples accumulate at zero and
+determine $G$. Its nearest zero on the positive imaginary axis is
+$i\pi/(2R_1)$. Cancel that factor at the positive sample points
+and repeat, recovering each $R_j$. With these factors known, a
+single positive evaluation also determines $S$.
+
+For measurability, the pairs of a real number and a strictly
+decreasing positive square-summable sequence form a Borel set.
+The map sending this pair to the samples of $G$ is Borel by finite
+products and limits. Its injectivity gives a Borel inverse on its
+image. Every statistic through which all the likelihoods factor
+therefore recovers the turns almost surely. Conversely the turns
+give $S$ by the alternating sum above and every likelihood by
+\eqref{eq:bias-likelihood}. This proves minimality.
 
 \topic{Information.}
 On any compact parameter interval in $(0,\infty)$ choose a reference
@@ -199,6 +210,92 @@ $h(x)=4\sum_{k\ge1} k\exp(-2kx)$ makes the second term tend to
 $\sum_{k\ge1}k^{-3}=\zeta(3)$. The exponential density of $S$ gives
 its separate information.
 \end{proof}
+
+\topic{Equivalence directly from stopped windows.}
+We give another proof that the positive-drift experiments are equivalent.
+It uses neither the counting intensity of the turns nor the decomposition
+at the ultimate minimum. Write $V_c=W_{\tau_c}$ for the location at the
+first attainment of range $c$. At any deterministic $c>0$ its sign
+is read from the upper curve by the incoming slope. Apply the Gaussian
+shift on deterministic time intervals and stop on the event that
+$\tau_c$ is reached by the interval's end. Exhaustion and the unit mass
+of the stopped tilt identify the law of the actual drifted path on
+the stopped history. Conditioning on the upper curve through $c$ now
+gives the following version, under the centered law, of its finite-window
+density at drift $x>0$, divided by $x$.
+\[
+ \mathcal L_c(x)=
+   \frac{2c\exp\{x(V_c-c)\}}{1-\exp(-2xc)}
+   \prod_{0<r<c:\,r\ {\rm a\ turn}} f(xr),
+ \qquad f(u)=u/\sinh u .
+\]
+Here $V_c\le c$. The factor from the deterministic terminal range
+is included in the prefactor. The product is well defined by the
+centered finite-window square-summability result.
+
+In addition to decreasing in $x$, $\mathcal L_c(x)$ satisfies
+\[
+ \mathcal L_c(z)^2\le \mathcal L_c(x)\mathcal L_c(y),\qquad x,y,z>0,\qquad 2z^2=x^2+y^2.
+\]
+Indeed the Euler factors $(1+x^2r^2/(\pi k)^2)^{-1}$ have this
+property by arithmetic and geometric means. The exponential does too,
+since $2z\ge x+y$. With $D(x)=1-\exp(-2xc)$ one has
+$D(x)D(y)\le D((x+y)/2)^2\le D(z)^2$ by expanding the square.
+
+For every finite-window event $E$ we therefore have
+\[
+ P_y(E)\le(y/x)P_x(E)\quad(y\ge x),\qquad
+ 2b P_z(E)/z\le P_x(E)/x+b^2/y\quad(b\in\mathbb R)
+\]
+by integration, since $2b\mathcal L_c(z)\le \mathcal L_c(x)+b^2\mathcal L_c(y)$.
+Both inequalities extend to every event of the full curve by approximation
+in symmetric difference for the sum of the measures occurring in each inequality.
+Indeed the union of the finite-window sigma fields is an algebra generating
+that of the curve. Taking $b=yP_z(E)/z$ gives
+\[
+ y\bigl(P_z(E)/z\bigr)^2\le P_x(E)/x.
+\]
+A null event at $x$ is thus null at $4x/5$, using $y=\sqrt7\,x/5$.
+Iteration and the first inequality give nullity at every positive drift.
+This proves mutual absolute continuity and the claimed domination.
+
+\topic{A likelihood limit.}
+The finite-window ratios $y\mathcal L_c(y)/(x\mathcal L_c(x))$ are versions of the
+conditional expectations under $P_x$ of $dP_y/dP_x$ given the curve
+through $c$. The integer windows exhaust the full curve. Thus for
+each pair of positive drifts these ratios converge $P_x$-almost surely
+as $c$ tends to infinity through the positive integers, with limit
+$dP_y/dP_x>0$.
+
+
+\topic{Doubling identifies the terminal regime.}
+Let $R_c$ be the largest turn strictly below $c$. All integer windows
+simultaneously have strictly decreasing, positive, square-summable
+enumerations of their turns under drift $x$, by absolute continuity
+on each stopped history. The elementary identity
+$f(2u)/f(u)=1/\cosh u$ gives
+\[
+  \exp\{x(c-V_c)\}\cosh(xR_c)\mathcal L_c(2x)\le \mathcal L_c(x).
+\]
+The ratio $2\mathcal L_c(2x)/\mathcal L_c(x)$ tends to a strictly positive limit, so
+both $c-V_c$ and $R_c$ stay bounded along the integer windows.
+The latter bound excludes all switches above a finite random level,
+because each turn occurs in some integer window. The former bound
+forces eventual upper attainment, since a lower record is nonpositive.
+Consequently $A(c)=c-S$ on the final leg, with
+$S=-\inf_{t\ge0}W_t$. Indeed the lower record stays constant there,
+and range times exhaust physical time by boundedness of continuous
+paths on compact intervals. All turns now lie in one integer window,
+so their squared ranges sum to a finite value. In the likelihood
+ratio the factor $D(x)/D(y)$ tends to one and all remaining factors
+stabilize. We obtain
+\[
+  \frac{dP_y}{dP_x}
+    =\frac yx\exp\{-(y-x)S\}
+       \prod_{r:\,r\ {\rm a\ turn}}\frac{f(yr)}{f(xr)} .
+\]
+Here the product over the set of turns converges independently of
+ordering, by division of the two positive convergent Euler products.
 
 \topic{A check from the switch rates.}
 Write $x=\delta c$, $b=\coth x$ and $p=(1+b-xh(x))/2$. By the
@@ -297,6 +394,111 @@ of the path score. By conditional variance decomposition the loss
 of information is $\delta^2\E_\delta[\Var_\delta(\rho\mid A)]$,
 giving the formula.
 \end{proof}
+
+\topic{Conditional time of the minimum from the stopped windows.}
+Write $T_c$ for the earlier first-attained extremum of the path at the
+range stopping time $\tau_c$. For $s,t>0$, the centered joint transform
+given the curve through $c$ is
+\[
+ \mathbb E_0[\exp\{-sT_c-t\tau_c\}\mid A|_{(0,c]}]
+ = f(\sqrt{2t}\,c)\prod_{0<r<c:\,r\ {\rm a\ turn}} f(\sqrt{2(s+t)}\,r).
+\]
+At $t=x^2/2$ the drift tilt multiplies the discounted integrand by
+$\exp(xV_c)$, a curve observable. Dividing by the centered conditional
+expectation of the tilt cancels this observable and the deterministic
+terminal factor. Under drift $x>0$ the conditional transform of $T_c$
+is therefore
+\[
+ \prod_{0<r<c:\,r\ {\rm a\ turn}}
+    \frac{f(\sqrt{x^2+2s}\,r)}{f(xr)} .
+\]
+Along integer windows the earlier time is eventually the time of the
+first ultimate minimum, and the products eventually include all turns.
+Test on any bounded-window curve event and use bounded convergence, then
+extend from this algebra to all curve events. This proves the conditional
+transform of the ultimate time. In the log product each original mean
+$a=2r^2/(\pi k)^2$, $k\ge1$, changes to $a/(1+x^2a/2)$. The new means are
+summable by comparison with the old ones. Thus their reciprocals are exactly
+the rates $(x^2+\pi^2 k^2/r^2)/2$.
+
+\topic{Identifying the law.}
+For completeness, realize the candidate conditional time as
+$\sum_{r,k}a_{r,k}Z_{r,k}$, where the $Z_{r,k}$ are independent
+unit-rate exponentials and the coefficients are the shifted means above.
+The random variables are independent here on the auxiliary product space
+for a fixed curve. Nonnegativity, unit mean, Tonelli's theorem and
+summability give almost sure convergence. Independence gives the finite
+Laplace products, which pass to the limit by bounded convergence. The
+regular conditional law of the actual time is supported on $[0,\infty)$.
+Take all positive integer Laplace arguments on one common event of
+probability one. After applying $u\mapsto e^{-u}$, the conditional law
+and the auxiliary law thus agree on all moments on $[0,1]$, including
+mass. Polynomial approximation identifies the laws on that interval,
+and injectivity identifies the original laws.
+
+\topic{Information from the curve and one retrospective time.}
+Here is a derivation of the information in $(A,\rho)$ without assuming
+a path decomposition at the minimum. Use $x>0$ for the drift and
+$P_x$ for the law of the curve. For $0\le t\le c$ the stopped-window
+formula gives
+\[
+ \Pr_x\{c-A(c)<t\}=\frac{1-e^{-2xt}}{1-e^{-2xc}} .
+\]
+Along integer ranges $c$ this offset eventually equals
+$S=-\inf W$, almost surely. Thus $S$ is observed and has exponential
+law of rate $2x$. For $s,t\ge0$ put $z=\sqrt{x^2+2s}$. The conditional
+transform of $\rho$ and the likelihood on the full curve give
+\[
+ \mathbb E_x[e^{-s\rho}\mid A]
+ =\frac{x}{z}e^{(z-x)S}\frac{dP_z}{dP_x}(A).
+\]
+Consequently for every curve event $E$,
+\[
+ \mathbb E_x[\mathbf1_E e^{-s\rho-tS}]
+ =\frac{x}{z}\mathbb E_z[\mathbf1_E e^{(z-x-t)S}].
+\]
+The last expectation is finite since $z-x-t<2z$.
+Taking $E$ to be the whole space gives the joint transform
+\[
+ \mathbb E_x[e^{-s\rho-tS}]=\frac{2x}{x+\sqrt{x^2+2s}+t}.
+\]
+In particular $\mathbb E_x\rho=1/(2x^2)$ by nonnegative differences
+at zero.
+
+Let $Q_x$ denote the law of $(A,\rho)$. For $y\ge x$, compare the
+identity on $E$ for $x$ with arguments $(s+(y^2-x^2)/2,y-x)$ and
+for $y$ with arguments $(s,0)$. They use the same
+$z=\sqrt{y^2+2s}$, giving
+\[
+ \mathbb E_x[\mathbf1_E Z_{xy}e^{-s\rho}]
+ =\mathbb E_y[\mathbf1_E e^{-s\rho}],\qquad
+ Z_{xy}=\frac yx\exp\!\left(-(y-x)S-\frac{y^2-x^2}{2}\rho\right).
+\]
+The weight is bounded by $y/x$. For each $E$, integer $s\ge0$
+identify the two finite measures on $e^{-\rho}\in[0,1]$ by polynomial
+approximation. Hence the measures agree on all rectangles and
+$dQ_y/dQ_x=Z_{xy}$. Positivity gives the reverse ordering by inversion.
+
+The score at $x$ is $1/x-D$, where $D=S+x\rho$. Both score moments
+can be checked without interchanging derivatives and expectations.
+Write $d_s(u)=(1-e^{-su})/s$ for $s>0$. From the joint transform,
+\[
+ F(s)=\mathbb E_x d_s(D)
+ =\frac{1+2x/(x+\sqrt{x^2+2sx})}{x+\sqrt{x^2+2sx}+s}.
+\]
+This extends smoothly at zero with $F(0)=1/x$ and
+$F'(0)=-5/(4x^2)$. Since $d_s(D)$ increases to $D$ as $s$ decreases
+to zero and $d_s(D)^2=2(d_s(D)-d_{2s}(D))/s$,
+\[
+ \mathbb E_x D=1/x,\qquad
+ \mathbb E_x D^2=\lim_{s\downarrow0}\frac{2(F(s)-F(2s))}{s}
+ =\frac{5}{2x^2}.
+\]
+Equivalently, one may apply Fatou's lemma to the squares to prove
+integrability first, then dominated convergence using $0\le d_s(D)\le D$.
+Thus the score is centered and its second moment is $3/(2x^2)$.
+This calculation concerns exactly $(A,\rho)$ and never stops a
+martingale at $\rho$.
 
 \subsection{What survives finite resolution?}
 

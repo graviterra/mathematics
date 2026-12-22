@@ -31,12 +31,13 @@ Indeed, \eqref{eq:read} generates the rest from these two observations and fresh
 
 If $a\ne c$, change $v_0$ by $d\ne0$ and $q_0$ by $-ad$. For any tail the numerical squared distance is $\alpha^2d^2/\sigma^2$. The exact experiment adds the strictly positive $(c-a)^2d^2/b_*$. BAOAB has $a=t/2>c$ and a visible tail at every positive lag, proving the second assertion.
 
-Finally suppose $a=c$ but the tail sum is $H<\infty$. For a velocity change of one and a change $s$ in $\theta$, the numerical squared distance minus the exact one is
+For a finite tail sum $H$ the loss has an explicit size, valid for every first split. Change the velocity by one and $\theta$ by $s=-\alpha b/(1+b^2\sigma^2H)$. The numerical squared distance becomes
 \[
- \frac{2\alpha s}{b\sigma^2}
- +s^2\left(\frac{1}{b^2\sigma^2}+H-\frac{1}{b_*}\right).
+ \left(\frac{\alpha}{\sigma}+\frac{s}{b\sigma}\right)^2+s^2H
+ =\frac{\alpha^2}{\sigma^2}
+  -\frac{\alpha^2}{\sigma^2(1+b^2\sigma^2H)}.
 \]
-It is negative for small negative $s$. This rules out domination and proves necessity.
+This falls strictly below the squared distance for the exact terminal velocity alone. Thus visibility is necessary even when $a=c$.
 \end{proof}
 
 At $t=1$ with known position, the information values are $4.328$ for one numerical position and $3.132$ for the entire delayed exact phase. For velocities one equilibrium standard deviation $1/\sqrt2$ apart the respective optimal errors are $0.231$ and $0.266$. This is excess information introduced by discretization. It provides no evidence of increased simulation fidelity.

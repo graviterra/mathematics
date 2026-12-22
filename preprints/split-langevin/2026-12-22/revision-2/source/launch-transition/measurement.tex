@@ -215,83 +215,94 @@ $s_n+s_{n+1}$ because $|P_{n+1}/P_n|$ is bounded. They tend to zero.
 Weighted averages preserve convergence since the positive weights
 have divergent sum.
 
-The correction $T-z_0$ has the same compact support under all launches.
-Finite correction sums have common supports by positive prefix densities
-and common sensors. They approximate the limiting support to within the
-uniform tail bound in Hausdorff distance. A nonempty compact set cannot
-be contained in a nontrivial translate of itself, as seen by projection
-along the translation. Neither law therefore dominates the other.
+Choose a signed coordinate where the two initial levels satisfy
+$a>b$ and suppose the first report law is absolutely continuous
+with respect to the second. Truncate the correction with tail at
+most $\eta<(a-b)/2$. The two truncated corrections $U,V$ in this
+coordinate are bounded with equivalent laws by positive prefix
+densities and the common reporting mechanism. If $V\le M$ almost
+surely, the signed coordinate of $T$ is at most $b+M+\eta$ under
+both launches. Hence $a+U-\eta\le b+M+\eta$ and the improved
+bound $M-(a-b-2\eta)$ transfers from $U$ to $V$. Iteration
+contradicts the lower bound. Reversing the signed coordinate
+excludes the other direction of absolute continuity.
 
-If every width vanishes, exact recovery proves singularity.
-Otherwise let $j_*$ be the first positive width. Almost surely, for all
-sufficiently large $m$,
-\[
-T(r)-z_0\in
-\sum_{j\le m}\bigl(G_j(Q_j(r_j))-G_j(r_j)\bigr)/P_j.
-\]
-Indeed, the actual contribution at $j_*$ lies inside an open set of
-admissible contributions, so it can absorb the entire vanishing tail
-in \eqref{eq:precision-t}. This eventual membership is a measurable
-report event by the test following \eqref{eq:precision-open}.
-If the event held for both midpoints on one report, subtracting the
-memberships at a common large $m$ would give $\Delta\in D$.
-Thus $\Delta\notin D$ implies singularity. The earlier finite overlap
-argument proves the converse.
+For singularity, restrict both inputs to Borel sets of full measure
+where \eqref{eq:precision-t} and cell membership hold. One report in
+both images would give $\Delta=\sum_j(G_j(q_j)-G_j(q'_j))/P_j$.
+If $\Delta\ne0$, a nonzero summand is interior to its row difference
+set. It can absorb the entire tail after a sufficiently large
+truncation. Thus $\Delta\in D$. Outside $D$ the images are disjoint
+analytic sets, so Lusin separation gives a Borel separating event.
+The finite overlap argument proves the converse.
 \end{proof}
 
 \newpage
 \subsection{A finite number of lost frames}
-The following conclusion requires only positive drifts and noise, Borel
-kicks and nonnegative damping. Allow diagonal damping and noise, with
-$\beta_{i,n},\tau_{i,n}$ defined by the corresponding coordinate
-formulas. Project by $\Pi$ onto the coordinates for which
+Use positive drifts, Borel kicks, nonnegative diagonal damping and positive
+diagonal noise. With coordinatewise coefficients let $\Pi$ keep the axes with
 $\sum_{n\ge1}(\beta_{i,n}/\tau_{i,n})^2=\infty$.
 
 \begin{theorem}\label{thm:precision-erase}
 Erase a finite set $E$ of post-launch positions. For arbitrary launch
-distributions independent of the bath, domination in either direction
+distributions independent of the bath, absolute continuity in either direction
 and mutual singularity of the remaining records are exactly those of
 the laws of
 \[
 U=\Pi z_0+\sum_{j\in E}\Pi G_j(X_j)/P_j
 \]
 with independent standard normal vectors $X_j$ independent of the
-launch. Independent additive readout errors of everywhere positive
-density on those same frames give the same classification.
+launch. Additive readout errors on those frames give the same classification
+if their joint law is independent of the record and has a density
+positive almost everywhere. Errors at different frames may be dependent.
 \end{theorem}
 \begin{proof}
-Take $m=\max(E\cup\{0\})$. Restart on the exact suffix to recover
-$\Pi z_m$, divide by $P_m$ and subtract the retained terms. This reads
-the actual residue with $q_j$ in place of $X_j$. The positive density
-of each finite prefix conditional on a launch lets us replace that
-prefix, for null events, by independent standard normals independent of
-the launch. The retained reference prefix is now independent of $U$.
-For each projected restart midpoint use the reference kernel obtained
-by setting the other coordinates to zero and cancelling the opening
-kick. The exact coordinate classification gives equivalent suffix laws
-within each projected class. This kernel depends only on the residue
-and retained prefix. Adjoining that independent prefix and the kernel
-preserves domination and singularity in the forward direction, since
-the residue remains readable. Reading the residue proves the reverse
-implications. Finally the corrupted positions, conditional on the true
-record, have a joint law equivalent to a product of standard normals
-independent of that record. Discarding or restoring these reference
-draws preserves the comparisons.
+Choose $m>\max(E\cup\{0\})$. Replace the first $m$ bath rows by the
+realized positions $q_1,\ldots,q_m$, leaving all later innovations
+unchanged. This preserves the product null sets conditional on any
+launch. Indeed, replacing rows in reverse time order makes each
+replacement a translation and nonsingular diagonal rescaling of
+an independent Gaussian row given the preceding rows. The inverse
+recovers the kicks successively. Thus for null events we can prescribe
+the first $m$ positions by independent standard normals, independent
+also of the launch and future bath.
+
+Fill the missing frames with zero. At the same time change the
+initial pre-thermostat position to
+\[
+ z_0^*=z_0+\sum_{j\in E}\frac{G_j(q_j)-G_j(0)}{P_j}.
+\]
+The identity for $z_m/P_m$ shows that this leaves $z_m$ unchanged.
+Since $q_m$ is retained, every later position is unchanged with the
+same future kicks. The corrected level $\Pi z_0^*$ is $U$ minus a
+known constant. The remaining prescribed prefix and future bath are
+independent of this level.
+
+On this experiment a common decoder reads $\Pi z_0^*$ by using only
+innovations after the prescribed prefix in the exact-record decoder.
+Conversely the suffix can be replayed at any change of the invisible
+coordinates of $z_0^*$ by the same square-summable Gaussian translation
+as for exact records, restricted to the future rows. Thus the null
+events conditional on the original launch and omitted draws depend
+only on $U$. The common decoder and this conditional comparison give
+both equivalences after integration over the launch and omitted draws.
+
+Finally a joint additive error independent of the clean record with
+positive density almost everywhere on the affected frames remains in
+the same measure class after every translation. Conditional on the
+clean record one can therefore replace the corrupted entries by an
+independent draw from a fixed such density. Discarding or appending
+that draw preserves both comparisons.
 \end{proof}
 
-If just one erased $G_j$ is bi-Lipschitz onto, every launch then gives
-equivalent records. Its projected term has the Lebesgue class, preserved
-under addition of independent terms. Further losses preserve
-equivalence. This explains how even an arbitrarily small independent
-Gaussian error in one frame can change the infinite-record
-classification. The argument compares null events only. It gives no
-uniform lower bound on testing error as the sensor scale vanishes.
+One erased bi-Lipschitz onto $G_j$ suffices for equivalence across
+all launches. Its projected term has the Lebesgue class, which survives
+addition of independent terms. Further losses preserve equivalence.
+Even a tiny Gaussian error on one frame can thus change the null sets.
+There is no uniform testing bound as that error vanishes.
 
-For BAOAB with acceleration $F$, the relevant map is
-$G(x)=2x+(h^2/2)F(x)$. Thus $h^2\operatorname{Lip}(F)<4$
-suffices for the one-frame statement on the first page. Every proper
-deterministic subset of saved positions then has equivalent laws across
-all launches by projection. This includes every stride of two or more.
-At the harmonic boundary $F(x)=-4x/h^2$ one has $G=0$. The residue
-then equals the original projected level regardless of which finite set
-was erased. The force assumption cannot simply be dropped.
+For BAOAB, $G(x)=2x+(h^2/2)F(x)$, so $h^2\operatorname{Lip}(F)<4$
+suffices. Every proper subset of the frames then gives equivalent laws
+by projection, including any stride of two or more. At the harmonic
+boundary $F(x)=-4x/h^2$ one has $G=0$ and every finite erasure leaves
+the original projected level intact.

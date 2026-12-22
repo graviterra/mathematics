@@ -162,3 +162,151 @@ Let $\rho_r$ be the first time the range reaches $r>0$. Take $W=V_L\wedge n\wedg
 For a reliable rule, $r=(1-\eta)L$ and $n=\lceil AL^2\rceil$, the probability vanishes by the exit argument above. Send $A$ to infinity and then $\eta$ to zero. The lower bound $1/2$ still holds if the cost is capped at $\lceil L^3\rceil$.
 
 Conversely take $W=n\wedge\rho_r$. Since $Q_W\le R_W^2$ and $R_W\le r+K$, monotone convergence gives $2v\E\rho_r\le(r+K)^2+K(r+K)$. Range $L+b$ suffices for both schedules, so $v\E\max(T_L^\beta,\bar T_L^\beta)/L^2\to1/2$.
+
+\subsection{A discrete proof of the price of hindsight}
+The factor $3/2$ between online and retrospective expected lengths
+has a direct explanation on the walk. A cubic in the drawdown measures
+the number of steps saved by looking into the future. This proof of
+the means uses no weak convergence of stopping times.
+Set $D_n=M_n-S_n$ and fix $0<\eta<1$. Put $r=(1-\eta)L$,
+$N=\lceil L^{5/2}\rceil$, $m=\lceil L^3\rceil$ and
+$W=\min(T_L^\beta,\rho_r,N)$.
+The probability $p$ that $R_W<r$ tends to zero. Indeed the
+early-stop estimate applies to $T_L^\beta$, first up to $AL^2$. The remaining probability is $O(1/A)$ by the certificate mean bound. Let $A$ grow. Also,
+$T_L^\beta\ge N$ has probability $O(L^{-1/2})$.
+The stopped square estimate gives
+$r^2(1-p)\le 2v\E W$.
+Together with the online upper bound, this yields
+$v\E W/L^2=1/2+O(\eta)+o(1)$.
+
+The potential $F(x)=x^3-rx^2$ vanishes at both possible
+drawdowns at an exact range hit. For $X=S_{n+1}-S_n$,
+\[
+ F(D_{n+1})-F(D_n)
+ =(2rD_n-3D_n^2)X+(3D_n-r)X^2+\Delta_n,
+\quad |\Delta_n|\le K^3+K(r+K)(M_{n+1}-M_n)
+\]
+before $W$. At the stopping index,
+$\E|F(D_W)|\le K(r+K)^2+r^3p$. Taking expectations therefore gives
+\[
+ v\bigg|3\E\sum_{n<W}D_n-r\E W\bigg|
+ \le K^3\E W+2K(r+K)^2+r^3p.
+\]
+
+On $A_n=\{n<W\}$ freeze the old maximum and look forward
+starting with step $n$ itself until exit from $[h-L,h)$ or the absolute deadline $m$,
+using $h=M_n\pm\eta L$. If $S_n\ge h$, the test exits at once at the top. For the plus sign an upper exit forces
+$H_L^\beta>n$. For the minus sign a lower exit forces
+$H_L^\beta\le n$. To see the latter, if $k$ is the lower exit,
+the whole suffix can add at most
+$4(k+1)\exp(2h)$ to $J_n$. Indeed the backward updates have
+Lipschitz constants at most $r_i^2$ for large $L$, and the tail can be
+cut to zero at $k$ in the variational upper bound, retaining the displacement cost at $k-1$. The prefix already supplies
+$\exp(2M_n)$ divided by a polynomial in $m$, since its maximum
+occurred strictly before $n$ and its range is below $r$.
+For the plus test, the walk before $n$ stays above $h-L$ by the
+range bound. Until the upper exit the remaining steps stay in the
+band. The upper-exit bound gives at least $\exp(2h)$ divided by a
+polynomial in $m$ for the full information, whereas the old prefix
+costs at most a polynomial times $\exp(2M_n)$.
+
+The stopped future displacement has mean zero on $A_n$. If either
+test is still live at $m$, the entire walk has stayed in $[-2L,2L)$
+through $m$. By the stopped square bound that event has probability
+$O(1/L)$. After the starting step, overshoots are at most $K$.
+An immediate upper exit in the minus test strengthens the lower bound.
+The two comparisons give
+\[
+ \big|L\Prob(A_n,H_L^\beta\le n)-\E[\mathbf1_{A_n}D_n]\big|
+ \le (\eta L+K)\Prob(A_n)+O(1)
+\]
+uniformly in $n<N$. The $O(1)$ term is the product of $L$ and
+the probability bound for the unfinished test. Sum over $n$ and
+use $\sum_{n<W}\mathbf1_{\{H_L^\beta\le n\}}=(W-H_L^\beta)^+$.
+The cubic bound then yields
+$v\E(W-H_L^\beta)^+/L^2=1/6+O(\eta)+o(1)$.
+Since $0\le H_L^\beta-\min(H_L^\beta,W)\le T_L^\beta-W$,
+letting $\eta\downarrow0$ proves the mean $1/3$.
+Apply the same calculation to $-S$ and subtract the later mean
+$1/2$ from the sum of the two means to obtain $1/6$ for the earlier
+record.
+
+\topic{Joint convergence from one-sided bounds.}
+Here is an alternative proof using the discrete means. The invariance
+principle supplies weak convergence of the interpolated clocks. Along
+any deterministic sequence of bounded-increment schedules for which
+these clocks converge locally uniformly to a continuous path of
+unbounded range, the liminf of each normalized retrospective time
+is at least the first time of its maximum through unit range. Indeed,
+the peak through any earlier fixed time is smaller by a strictly
+positive margin. Test the upper exit at the old peak plus a small
+fraction of this margin, in units of $L$. The limiting path reaches
+the upper boundary strictly before it can cross the lower boundary.
+The same is true of the approximating schedules for large $L$. The
+upper exit comparison gives the claimed lower bound.
+
+The certificate also forces retrospective success on the exchanged
+schedule at fraction $\beta^2 c/(c+d)$, where $c>0$ is a uniform
+lower bound on the first reading and $d$ is the mirror offset.
+Indeed write $P,Q$ for the two full information values and $x,y$ for
+the corresponding partial ones. The certificate inequality gives
+$\beta(P+d)(Q+d)\le (x+\beta d)(y+d)$, hence
+$\beta Q\le y+d\le (1+d/c)y$. One of the two first extremum
+times equals the unit-range hitting time. Therefore this time is a
+lower bound on the liminf of every normalized certificate time.
+
+For a finite vector of these times let $s$ be the sum of its
+coordinates. If $z_i$ and $z$ are the corresponding realized vectors
+in the preceding sequential comparison, then
+$\|z_i-z\|_\infty\le s(z_i)-s(z)+o(1)$.
+For any bounded Lipschitz test $g$ with constant $A$, both
+$As\pm g$ satisfy the sequential lower bound. Apply the lower
+integral inequality for weak convergence to these functions after
+adding a constant to make them nonnegative. For each level $t$ take the closure of the union, over indices
+$i\ge m$, of the admissible input paths whose test value is at most
+$t$. Up to a null set their decreasing intersection lies in the
+limiting sublevel set by the sequential bound. Apply the closed-set
+inequality for each $m$, let $m$ tend to infinity, then integrate
+the complementary tail bounds. The expected costs converge by the discrete mean identities
+and the Brownian means. Subtraction gives convergence for $g$,
+as required.
+
+\topic{A one-sided proof of the fixed-time law.}
+There are no deterministic atoms in either time. For $\tau=u$,
+a rational separator $s$ strictly between the two extrema gives
+$B_u=M(s)-1$ or $B_u=1+m(s)$. Each equality has probability zero
+by the independent diffuse increment after $s$. For $\xi=u<\tau$,
+consider the shifted process $B_{u+t}-B_u$. Its maximum up to
+each positive rational range is strictly positive almost surely
+by the uniform maximum law. Since the process is nonzero at every
+positive rational time almost surely, those positive maxima occur
+arbitrarily soon, ruling out $\xi=u$.
+
+The lower bounds on the two stopping times force $J_n/J_\infty\to0$
+before $\xi$ and $C_n\to0$ before $\tau$ along any converging
+sequence as above. After $\tau$ the range has passed one strictly
+almost surely, so the certificate tends to one at both amplitudes.
+For the gain comparison, use that the step cost decreases with
+displacement variance. The calibrated variances lie between two
+positive constants times $\exp(-2L)$, at either fixed amplitude
+factor. Before unit range both comparison scores are asymptotic to
+$W_n$, by bounding the error using a sampled range $p<1$ reached
+after $u$. After unit range at lower completion, both infinite
+comparison scores are asymptotic to the unit-factor constant-noise
+score by the inactive-endpoint gain estimate. At upper completion
+apply this argument to the exchanged record and use the exact
+infinite mirror product. The positive maximum ensures divergence
+of the original information, so its additive offset disappears.
+These give the asserted gain limits.
+
+To finish, put $Y=J_n/J_\infty$ and $Y'=\mathbf1_{\{\xi<u\}}$.
+For $0<b<1$, threshold inversion gives
+$\{Y\ge b\}=\{vH_L^b/L^2\le u\}$. Thus the stopping-time
+limit gives $\liminf\E Y\ge b\E Y'$. Conversely, the pathwise
+vanishing before $\xi$ gives
+$\liminf\E(1-Y)\ge\E(1-Y')$. Letting $b$ increase to one
+yields convergence of the expected deficits. Along each converging
+sequence the sup norm of the discrepancy of the triples is at most
+$(1-Y)-(1-Y')+o(1)$. Indeed the other two coordinates converge,
+and either $Y'=1$ or $Y\to0$. Applying the same Lipschitz-test
+argument with the deficit as cost proves the triple law.

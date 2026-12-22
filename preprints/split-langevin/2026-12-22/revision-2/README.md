@@ -5,20 +5,21 @@
 | Manuscript | Revised PDF | TeX and figures | Hexagon record |
 |---|---|---|---|
 | A statistical phase transition in split Langevin molecular dynamics | [42 pages](launch-transition.pdf) | [Source](source/launch-transition/launch-transition.tex) · [ZIP](launch-transition.zip) | [2612.06161](https://hexagonmath.org/2612.06161) |
-| Brownian switching in split Langevin dynamics | [36 pages](brownian-switching.pdf) | [Source](source/brownian-switching/brownian-switching.tex) · [ZIP](brownian-switching.zip) | [2612.06164](https://hexagonmath.org/2612.06164) |
+| Brownian switching in split Langevin dynamics | [41 pages](brownian-switching.pdf) | [Source](source/brownian-switching/brownian-switching.tex) · [ZIP](brownian-switching.zip) | [2612.06164](https://hexagonmath.org/2612.06164) |
 
 These are the authors’ second revisions on GitHub. Both Hexagon records showed version 1 when this edition was prepared. The [eight-page proof supplement](../switch-proofs.pdf) is unchanged. The [first edition](../) preserves the original texts, numerical examples and reproduction files.
 
 ## What changed
 
-**Launch information, pp. 3, 12–15 and 21–22.** Theorem 3.4 now treats the whole response curve together with any countable list of prescribed positive scales and noise divisors. On each interval where the limiting slope is zero or one, the derivative error has a fixed sign. This turns a bound on the height error into an integral bound on the slope error. The revised proof guide gives a direct convergence-in-law argument and covers the two-launch minimax test for a full record.
+**Launch information.** Theorem 2.2 explains why a single saved position can be more informative than a full delayed trajectory when the starting position is known. When both launch coordinates are unknown, neither experiment can always simulate the other in the equal split. The revision gives the exact criterion for the numerical record to dominate the delayed path. The appendices explain how erasures affect the law and how to recover every visible linear direction in the matrix model, even with singular drifts.
 
-**Brownian switching, pp. 9, 11 and 36.** Section 3.3 proves directly on the walk that requiring the two opposite certificates costs the same to leading order as requiring one. Lemma 4.1 now isolates the exceptional infinite schedule with marginal response identically one half. The final section separates the online cost proof from the remaining weak limits for retrospective stopping.
+**Brownian switching.** The new discrete proof of Section 3 gives expected costs of 1/6, 1/3 and 1/2 for the earlier, specified and later retrospective records in the units of the paper. The online cost is 1/2. Section 4 separates crossings on a finite spectral curve from independent thinning of the limiting switches. Section 6 explains how countably many likelihood comparisons recover the turns, then derives the conditional law of the first ultimate minimum time and the information carried by observing it with the curve.
 
 ## What readers can check
 
-- The [table of all 37 numbered results](claims.md) records the hypotheses and the remaining written steps. The [proof guide](proofs.md) explains the new arguments and the verification procedure.
-- The [Lean 4.28.0 source archive](joint-response-lean.zip) includes 318 modules, the build plan and replay records. The [maintained source snapshot](https://github.com/graviterra/stereolib/blob/2a788fa0de41afb8dfc9ecf7d02fcd3c87f77f3c/TetraStereo/Engine/RingRotorSplitExtensionAudit.lean) fixes the exact proof revision. The standalone Lean 4.37.1 comparisons linked in the [first edition](../#standalone-lean-4371-proofs) apply to five specific statements.
+- [Coverage of all 37 numbered results](claims.md) identifies the hypotheses and the remaining written steps. The [proof guide](observations.md) explains the arguments and how to replay the proofs.
+- The [Lean 4.28.0 source archive](observation-lean.zip) includes 485 modules, a build plan, an audit of 4,904 theorem entries in 484 imports and a separate replay of all 485 modules. The [maintained source snapshot](https://github.com/graviterra/stereolib/blob/f6a54da6ef7bab9ec7d5de13d5feb521e5344d13/TetraStereo/Engine/RingRotorSplitEvidenceAudit.lean) fixes the exact revision. The [preceding archive](joint-response-lean.zip) and its [guide](proofs.md) document the earlier 318-module stage.
+- The [standalone Lean 4.37.1 comparisons](../#standalone-lean-4371-proofs) cover five statements. Two of these have permanent registry records here. [Palomar · switching](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-22-000174&version=1) · [Palomar · prediction](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-22-000175&version=1)
 - For the original synthetic examples and figure calculations, use the [numerical files](../numerics/) and [reproduction archive](../reproduction.zip). The figures in these two source ZIPs are unchanged.
 
 Verify the [checksums](SHA256SUMS) from this directory before generating new files. Each manuscript archive has its main TeX file at the root. Run the following in a fresh copy with Tectonic available.

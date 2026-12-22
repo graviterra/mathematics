@@ -2,7 +2,7 @@
 
 **Michael J Reale, Ph.D. and ChatGPT Astra** · Graviterra · 22 December 2026
 
-**[Revision 2](revision-2/)** · [Launch information](revision-2/launch-transition.pdf) · [Brownian switching](revision-2/brownian-switching.pdf) · [Updated coverage of all 37 results](revision-2/claims.md) · [Lean archive and replay](revision-2/joint-response-lean.zip)
+**[Revision 2](revision-2/)** · [Launch information](revision-2/launch-transition.pdf) · [Brownian switching](revision-2/brownian-switching.pdf) · [Updated coverage of all 37 results](revision-2/claims.md) · [Lean archive and replay](revision-2/observation-lean.zip)
 
 The Hexagon records are [2612.06161](https://hexagonmath.org/2612.06161) and [2612.06164](https://hexagonmath.org/2612.06164). The files below preserve the first edition and its original verification record.
 
@@ -57,7 +57,7 @@ Each forecast incurs exactly $C^4/(36\cdot5^n)$ more squared risk than its full-
 
 [Eight steps](lean/TetraStereo/Engine/RingRotorSplitSwitchOrderWitness.lean) suffice. Two schedules have the same multiset of rows, the same multiset of visited cumulative products and the same two comparison sums. For the scalar forced position law, halving the displacement noise leads to limiting gains **5/2 and 8/5**. There are finite witnesses strictly on opposite sides of two. The schedules have different baseline information. Their ratios become unbounded in the limit. See page 17 of the main paper.
 
-The revised proofs establish joint convergence of the information and marginal response under the stated clock invariance principle and horizon assumptions. They also bound crossings on certified partitions. Constructing those partitions with high probability and proving the retrospective weak stopping limits are among the [remaining steps](revision-2/claims.md).
+The revised proofs establish joint convergence of the information and marginal response under the stated clock invariance principle and horizon assumptions. They also bound crossings on certified partitions. A direct argument gives the retrospective means without any weak limit. The joint stopping law uses a clock invariance principle. Constructing the random partitions with high probability remains among the [open formalization steps](revision-2/claims.md).
 
 These preprints and their proof supplement are dated 22 December 2026. No external peer review, historical priority or empirical validation is claimed.
 
@@ -66,6 +66,8 @@ These preprints and their proof supplement are dated 22 December 2026. No extern
 Cite the named authors, individual title, 22 December 2026 edition and the theorem or page used. For reproducibility include the Git revision and the [reproduction archive digest](../../../verification/records/split-langevin.sha256). See [licenses by material](../../../CITATION.md#licenses-by-material) for the writing, figures and software.
 
 ## Standalone Lean 4.37.1 proofs
+
+[Palomar · switching](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-22-000174&version=1) · [Palomar · prediction](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-22-000175&version=1)
 
 Each linked project contains a statement built from Mathlib definitions, a separate proof, a comparison configuration and a verification report. The challenge file leaves the designated proof blank by design. Comparator matched each statement against its proved version, checked the permitted axioms and accepted the exported declarations under Lean, NanoDa and con-ron. The report in each row records the local check. The two workflow links lead to the public preflight in this repository and the separate verification run launched by Palomar. A successful run verifies the specified formal statement. Editorial review and permanent registration are separate steps.
 
