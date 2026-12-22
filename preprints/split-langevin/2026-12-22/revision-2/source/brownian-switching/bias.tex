@@ -619,7 +619,7 @@ $(\zeta(3)+1/6)/\delta^2$ as the expected negative second derivative of the log 
 
 \subsection{What survives finite resolution?}
 
-For integers $L\ge3$ let $N=N_L\ge L^3+1$ be finite, $\alpha$ fixed
+For integers $L\ge3$ let $N=N_L\ge L^3$ be finite, $\alpha>0$ fixed
 and known, and the log ratios $X_i=\log r_i$ independent with
 \[
   \Prob_\delta(X_i=1)=\frac{1+\delta/L}{2},\qquad
@@ -697,66 +697,79 @@ Let $L$ tend to infinity and then send $m$ to infinity. Both conclusions
 for the exact reading already follow under $L^2/N\to0$.
 
 \topic{Coupling on growing intervals.}
-Take $C=L^{1/4}$ and change the drift for the embedding to
-$y=L\operatorname{arctanh}(\delta/L)$. Then $y\ge\delta$ and
-$y-\delta=O(L^{-2})$ uniformly for $1\le\delta\le2$. By the
-event bound above, $\|P_y-P_\delta\|_{\rm TV}=O(L^{-2})$.
-Write $A_y$ for the curve at this adjusted drift. We can arrange
+Put $u=\delta/L$, $d=(L/2)\log((1+u)/(1-u))$. Then
+$\delta\le d$ and $(d-\delta)/d\le u^2$, by integrating
+$(1-v^2)^{-1}$ from $0$ to $u$. Use $W_t=B_t+dt$ for this
+coupling and denote its curve by $A_d$. Starting at $T_0=0$, let
+$T_{j+1}$ be the first time after $T_j$ at which
+$|W_t-W_{T_j}|=1/L$. Set
+\[
+ X_j=L(W_{T_{j+1}}-W_{T_j}),\quad 0\le j<N,\qquad
+ S_j=\sum_{i=0}^{j-1}X_i=LW_{T_j},\quad 0\le j\le N .
+\]
+The $T_j$ are stopping times by continuity and adaptedness of
+$W_t-W_{t\wedge T_j}$. Each is finite since the range is
+unbounded. The signs have exactly the required joint law.
+For each prefix $E=\{X_i=\xi_i,\ 0\le i<j\}$ put
+$z=L^{-1}\sum_{i<j}\xi_i$. Its mass at drift $-d$ equals
+$\exp(-2dz)$ times its mass at drift $d$.
+This follows from the two stopped path densities
+$\exp(\pm d W_{T_j}-d^2T_j/2)$ relative to drift zero.
+Stopping is justified by $|W_{t\wedge T_j}|\le j/L$ and bounded
+convergence. If the next up and down extensions of $E$ have masses $x,y$ at drift
+$d$, summing their masses at drift $-d$ gives
+\[
+ e^{-2d/L}x+e^{2d/L}y=x+y,\qquad x=(1+u)(x+y)/2 .
+\]
+Iteration proves the product law without conditioning on a
+zero-probability prefix.
+
+Let $1\le M\le N$ and $CL\le M/(2L)$. Since
+$\E S_M=M\delta/L$ and $\Var S_M\le M$,
+$\Prob(S_M<CL)\le4L^2/M$. On the complementary event,
+simultaneously for $0<c\le C$,
 \begin{equation}\label{eq:bias-coupling}
- \sup_{0<c\le C}|H_L(c)-A_y(c)|=O((\log L)/L)
+ |H_L(c)-A_d(c)|\le\frac{4+\log(2M(1+\alpha)^2)}{2L}.
 \end{equation}
-outside an event of probability $O(1/L)$, uniformly in $\delta$.
+Indeed the first range hit $\tau_c$ lies in $[T_{k-1},T_k]$
+for some $1\le k\le M$. Write $b=LA_d(c)$, $a=b-cL$.
+All $S_i$, $0\le i\le k$, belong to $[a-2,b+2]$ and each
+extremum $a,b$ lies within two of some $S_i$, $1\le i\le k$.
+This includes an extremum attained at time zero, since on
+$[T_{i-1},T_i]$ one has $|LW_t-S_i|\le2$.
 
-Embed the walk in Brownian motion with drift $y$ by waiting for each
-move of distance $1/L$ from the preceding sampled value. The signs are
-independent by the strong Markov property. By the exit formula their
-positive probability is $(1+\tanh(y/L))/2=(1+\delta/L)/2$ exactly.
-Put $M=L^3$, $S_j=\sum_{i=1}^j X_i$, $S_0=0$, and $k_*=\lceil CL\rceil$.
-If the range has not reached $k_*$ by $M$, then $S_M<k_*$.
-Since $\mathbb E S_M=\delta L^2$ and $\operatorname{Var} S_M\le M$,
-the probability of failure is at most $M/(\delta L^2-k_*)^2=O(1/L)$
-for large $L$.
-
-On success take any $0<c\le C$. At the first
-index $t$ attaining range $k=\lceil cL\rceil$ let $m,b$ be the
-running minimum and maximum of the walk. Through the corresponding
-embedding time the Brownian path stays in
-$[(m-1)/L,(b+1)/L]$ and attains range at least $c$. Thus
+With $D=k(1+\alpha)^2$, the sums $W=W_{0k}$ and $R=R_{0k}$
+therefore satisfy
 \[
- c+(m-1)/L\le A_y(c)\le(b+1)/L,\qquad |A_y(c)-b/L|\le2/L.
+ e^{2(b-2)}\le W\le D e^{2(b+2)},\qquad
+ e^{-2(a+2)}\le R\le D e^{-2(a-2)}.
 \]
-To bound the actual precision put $e=\exp(-2cL)$ and use the
-one-step formula, valid with constants independent of $c,L$,
+At $s=cL$ we have
 \[
- \max\left(\kappa,\frac{r^2x}{1+ex}\right)
- \le T_{r,e}(x)\le K_0+r^2\min(x,1/e),\qquad x\ge0 .
+ \frac{W}{1+e^{-2s}RW}\le\mathcal J_N(s)\le W+e^{2s}/R .
 \]
-Here $\kappa>0$ exists by monotonicity and the finite alphabet.
-The second lower bound drops the velocity cost and the upper bound
-uses next gap $-r$ or zero for unit incoming gap.
-Iterating gives, for $0\le u<N$, $1\le w\le N$,
-\[
- J_N^{-1}\le\kappa^{-1}\exp(-2S_u)+e\sum_{j=1}^u\exp(-2S_j),
- \qquad
- J_N\le K_0\sum_{i<w}\exp(2S_i)+\exp(2S_w)/e .
-\]
-Choose $u\le t$ attaining $b$ and $w\le t$ attaining $m$ if $m<0$,
-taking $w=1$ if $m=0$. Since $t\le M<N$ and $k-1<cL\le k$,
-$J_N/\exp(2b)$ and its reciprocal are bounded by a constant times
-$M+1$. This proves \eqref{eq:bias-coupling} simultaneously at all
-the indicated levels.
+The lower bound follows from \eqref{eq:micro-peak} and
+Cauchy--Schwarz. The upper bound interpolates from one to zero
+in $R_{0i}$ through index $k$ and stays zero thereafter.
+Substitution gives \eqref{eq:bias-coupling}.
 
 \topic{Noisy readings.}
-Let $\widetilde G_L$ be the same noisy observations made on $A$.
-Conditional on coupled curves the Gaussian shifts have total
-variation at most the Euclidean distance of their means divided
-by $2\rho_L$. The channel producing a noisy panel contracts total variation,
-so returning from $y$ to $\delta$ costs $O(L^{-2})$. Hence
+Write $\widetilde G_L$ for the ideal noisy panel on $A$.
+For $m$ levels in $(0,C]$ and common standard deviation $\rho>0$,
+the conditional Gaussian shift costs at most the Euclidean
+distance of the means divided by $2\rho$ in total variation.
+Changing the ideal drift from $d$ back to $\delta$ costs at most
+$(d-\delta)/d$, since \eqref{eq:bias-likelihood} gives
+$P_d\le(d/\delta)P_\delta$. Thus
 \[
- \sup_\delta\|G_{L,\delta}-\widetilde G_{L,\delta}\|_{\rm TV}
- =O\left(L^{-1}+\frac{\sqrt{m_L}\log L}{L\rho_L}\right)=o(1).
+ \|G_{L,\delta}-\widetilde G_{L,\delta}\|_{\rm TV}
+ \le \frac{4L^2}{M}
+ +\frac{\sqrt m\,[4+\log(2M(1+\alpha)^2)]}{4\rho L}
+ +\frac4{L^2}.
 \]
-We can generate $\widetilde G_L$ from $P$ directly.
+With $M=L^3$, $C=L^{1/4}$ and the stated $m_L,\rho_L$, this
+is $O(L^{-1/4}\log L)$ uniformly. We can generate
+$\widetilde G_L$ from $P$ directly.
 
 For the converse take a finite partition $\mathcal D$ of the curve
 space by thresholds on finitely many positive rational evaluations.

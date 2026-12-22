@@ -74,7 +74,7 @@ Apply Theorem~\ref{thm:precision}. At finite positive radius only sufficiently d
 \end{proof}
 
 \subsection{Three controls with two distinct endpoints}
-The appendices develop three changes to the experiment, then combines them in Theorem~\ref{thm:joint}. First, a missing frame and a frame read with any independent full-density error give the same null-event classification under the hypotheses of Theorem~\ref{thm:precision-erase}. A bounded cell behaves differently. Its total effect depends on the widths weighted by the inverse drift products. For $r_n=(n/(n+1))^p$, $p\le1/2$, a mesh of order $n^{-s}$ eliminates all perfect pair separation at $s\le 1+p$ under the stated uniform bounds.
+The appendices develop three changes to the experiment, then combine them in Theorem~\ref{thm:joint}. First, a missing frame and a frame read with any independent full-density error give the same null-event classification under the hypotheses of Theorem~\ref{thm:precision-erase}. A bounded cell behaves differently. Its total effect depends on the widths weighted by the inverse drift products. For $r_n=(n/(n+1))^p$, $p\le1/2$, a mesh of order $n^{-s}$ eliminates all perfect pair separation at $s\le 1+p$ under the stated uniform bounds.
 
 Second, in two dimensions let each drift ratio matrix have eigenvalues $1,\rho$ with $0<\rho<1$ and turn by signed angles of magnitude $|\omega|/\sqrt n$. Let the relative signs of successive turns be independent with mean $\lambda$. The effective information exponent is
 \[
@@ -103,20 +103,44 @@ This example distinguishes recovering a coordinate for all launches from decidin
 \subsection{A molecular coordinate to which the free comparison applies}
 
 \begin{corollary}[A common boost]\label{cor:boost}
-Consider an isolated, unconstrained system of particles of positive masses $m_i$ with globally defined dynamics, translation-invariant position forces of zero total force and independent isotropic Langevin baths at common positive temperature and positive friction rate. Assume unique dynamics and use the same force convention for BAOAB, with exact unwrapped positions and no center-of-mass removal. Fix all initial data except for a common velocity boost in a known direction. A single BAOAB center-of-mass position strictly dominates the entire exact molecular phase path from the same positive lag onward for estimating that boost. Saving only positions relative to the center of mass erases all boost information in either scheme.
+Fix a common velocity boost $du$ with known unit vector $u$ for
+unconstrained particles of positive masses $m_i$ in independent
+isotropic Langevin baths at common positive temperature and friction.
+All other launch data are known. The position forces are invariant
+under common translations along $u$. Assume measurable global
+solutions for the full and transverse baths described below, with
+pathwise uniqueness for each full launch. Use the same forces for
+BAOAB and exact unwrapped positions. One BAOAB center-of-mass
+position strictly dominates the exact molecular phase path from the
+same positive lag onward for estimating $d$. Centering all positions
+at the center of mass erases the boost in either scheme.
 \end{corollary}
 \begin{proof}
-In mass-weighted coordinates project onto the unit particle vector $(\sqrt{m_i})_i/\sqrt{\sum_i m_i}$ in each spatial component. The projection equals the center of mass multiplied by the square root of total mass. The projected force vanishes by the zero-force sum. Translation invariance makes the orthogonal dynamics autonomous. The mass-weighted Gaussian bath is isotropic, so the projected and orthogonal noises are independent, both in continuous time and at every thermostat step. Thus all other components of the exact trajectory have an independent, boost-free law. In friction and noise units the remaining component is the normalized free experiment of Theorem~\ref{thm:advantage}. Append the independent components after using its simulation kernel. Centering retains only the boost-free components.
+In normalized friction and noise units put $M=\sum m_i$ and
+$a_i=\sqrt{m_i/M}\,u$. In mass-weighted coordinates the projection
+along $a$ equals $\sqrt M$ times the center-of-mass component along
+$u$. At lag $t$ subtract from it the known projection of
+$q_0+t(1+e^{-t})w_0/2$, with $w_0$ the half-kicked velocity before
+adding the boost. This leaves the scalar first-position experiment
+at launch $\sqrt M d$.
+
+The longitudinal Brownian motion and the transverse bath are
+independent by joint Gaussianity. To the unboosted solution driven by
+the transverse bath add, along $a$, the free scalar solution from
+$(0,\sqrt M d)$ driven by the longitudinal motion. Invariance and
+uniqueness identify the sum with the full solution. Thus the delayed
+free path simulates the delayed molecular path by drawing the residual
+independently. A reverse simulation of the numerical reading would
+contradict Theorem~\ref{thm:advantage}. Centering cancels the added
+mode, also step by step in BAOAB. No force balance is required.
 \end{proof}
 
-This isolates a translation mode even with nonlinear internal interactions. A comparison for unknown \emph{internal} velocities in an interacting molecule would require a separate argument.
-
 \subsection{Interpretation and verification}
-A record must specify the saved step, split times, force convention, coordinates and storage losses. The results assume ideal random numbers, exact arithmetic in the dynamics and known dynamics shared by the competing launches. Unknown schedules, wrapping, constraints, projected contacts and uncertain forces are separate inverse problems. The global Lipschitz conditions for bounded cells need proof for the intended force field. They exclude important singular interactions. No change of integrator is recommended on the basis of launch information alone.
+Specify the saved step, split times, force convention, coordinates and storage losses. The dynamics use exact arithmetic and ideal randomness. Global Lipschitz assumptions exclude important singular forces. Launch information alone does not assess sampling accuracy.
 
-The Lean 4.28.0 proofs cover exact classification and minimax tests, two-frame population identification for invertible $D_0$, the scalar forced law, critical window, noise regimes and exponent laws. From Brownian increments they derive the free kinetic solution, restart and comparisons of Theorem~\ref{thm:advantage}. The \href{https://hexagonmath.org/2612.06164}{companion paper} develops the switching law. The joint limits in Theorem~\ref{thm:response} and Corollary~\ref{cor:extrema} take the functional clock limit as input. The physical log-sum bounds hold at all sufficiently large horizons.
+Lean 4.28.0 covers \href{https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-22-000198\&version=1}{the exact classification} and minimax tests, scalar forced law and \href{https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-22-000199\&version=1}{two-scale law}, free kinetic comparison and common boost in normalized units. The joint limits in Theorem~\ref{thm:response} and Corollary~\ref{cor:extrema} assume functional clock convergence. The \href{https://hexagonmath.org/2612.06164}{companion paper} develops the switching law.
 
-Lean covers finite erasures, mixed rounding and uniform errors, the scalar radius endpoint, matrix visibility, rotation and sign persistence. In Theorem~\ref{thm:joint} it gives the inverse bounds and normalized kick limit at finite weighted width, with one corrected-level decoder for Gaussian kicks and $p\le1$. The irregular decoder assumes a local scaling limit and one suitable test. The common boost and parts of Appendices~C and D remain on paper. We make no claim of priority or external peer review.
+Lean covers the storage, erasure and matrix classifications, rotating-axis laws, the product-law test for positive densities, vector recovery and both corrected-level decoders. Written steps include the full Hellinger estimate, finite-sample rates and projected-cell law comparison. We make no claim of priority or external peer review.
 
 \topic{A direct proof of convergence in law.}
 For Theorem~\ref{thm:response} the Lean argument avoids coupling. For a closed set of joint observations, take the closure $K_m$ of all interpolated paths producing such observations at any index $n\ge m$. The sets $K_m$ decrease. A path in their intersection is a locally uniform limit of qualifying paths along indices tending to infinity. At almost every Brownian path the deterministic estimates yield convergence of the observations along every such sequence. Thus the limiting observation belongs to the closed set there. Portmanteau bounds the upper limiting probability by $\Prob(B\in K_m)$ for each $m$. Letting $m\to\infty$ gives the claim by continuity from above. Measurability follows from countably many height evaluations, distances to a dense family in $L^1$ and the individual probes.
@@ -169,19 +193,22 @@ Readout errors & \texttt{StorageErrors} & \texttt{errors}\\
 Matrix decoder & \texttt{MatrixDecode} & \texttt{universal\_decoder}\\
 Resolvent & \texttt{MatrixGram} & \texttt{resolvent\_limit}\\
 Rotating split & \texttt{MatrixRotate} & \texttt{rotating}\\
+Common boost & \texttt{BoostMolecule} & \texttt{molecule}\\
 Random signs & \texttt{MatrixPersistence} & \texttt{persistence}\\
 \midrule
-Smoothing series & \texttt{Power} & \texttt{smoothed\_phase}\\
+Product laws & \texttt{AffinityDichotomy} & \texttt{dichotomy}\\
+Vector recovery & \texttt{DirectionCusp} & \texttt{recovery}\\
 \midrule
 Reported kicks & \texttt{MatrixPhysical} & \texttt{physical}\\
 Gaussian level & \texttt{MatrixOutput} & \texttt{gaussian}\\
+Power density & \texttt{MatrixRecover} & \texttt{cusp}\\
 Joint series & \texttt{PowerJoint} & \texttt{joint\_criterion}\\
 \bottomrule
 \end{tabular}
 \end{center}
 \clearpage
 \topic{Guide to the formal statements.}
-Each file name starts with \texttt{RingRotor}. The namespace prefix is \texttt{TetraStereo.Engine.RingSaddle}. The \href{https://github.com/graviterra/stereolib/blob/f77e77694a5b773914ce160b3ce188de58433b71/TetraStereo/Engine/RingRotorSplitPublicationAudit.lean}{joint audit} checks dependencies of every local theorem, including private and generated declarations. For the unknown launch see \texttt{Missing.OU.classification} in \texttt{SplitMissing}.
+Each file name starts with \texttt{RingRotor}. The namespace prefix is \texttt{TetraStereo.Engine.RingSaddle}. The \href{https://github.com/graviterra/stereolib/blob/4714508427333adb11bafdfca0d6b0fe4b255691/TetraStereo/Engine/RingRotorSplitMolecularAudit.lean}{joint audit} checks dependencies of every local theorem, including private and generated declarations. For the unknown launch see \texttt{Missing.OU.classification} in \texttt{SplitMissing}.
 \begin{center}\small
 \setlength{\tabcolsep}{4pt}
 \renewcommand{\arraystretch}{1.06}

@@ -127,82 +127,148 @@ inside each convolution, differentiating $\phi_s$ in the first and $w$
 in the second and then integrating. The lesser of the two upper bounds
 has the claimed order.
 
-For the lower bound take $t>0$ by symmetry of $H_s$. First consider
-$R=s+t\to0$. Along a subsequence let $u=t/R\to u_0\in[0,1]$.
-The measures
-\[
- \nu_R(dz)=R^{1-\kappa} f_s(Rz)\,dz
-\]
-converge on continuous compactly supported tests to the convolution of
-$w_0(z)\,dz$, where $w_0(z)=C\lambda_\pm^{(\kappa+1)/2}|z|^{\kappa-1}$
-on the respective half-lines, with the centered Gaussian of standard
-deviation $1-u_0$ (a point mass at zero if $u_0=1$). Indeed, for a test
-$B$, integrate $\mathop{\rm E} B(z+(1-u)G)$ against
-$w_0(z)\exp(-\lambda_\pm R^2 z^2)\,dz$. The Gaussian tail gives an
-integrable majorant outside twice the support radius, and $w_0$ is
-locally integrable. Call the limit measure $\nu$.
+For the lower bound, write $\zeta=X+sG$ and
+$w_0(z)=C\lambda_\pm^{(\kappa+1)/2}|z|^{\kappa-1}$ on the
+respective half-lines. For every continuous compactly supported $F$,
+\begin{equation}\label{eq:kick-tangent}
+ h^{-\kappa}\mathop{\rm E} F(\zeta/h)
+ \longrightarrow \int w_0(z)F(z)\,dz
+ \qquad\text{as } (h,s/h)\to(0,0),\quad h>0 .
+\end{equation}
+Indeed, substitute $x=hz$ in the expectation. Integrate
+$w_0(z)e^{-\lambda_\pm h^2z^2}F(z+(s/h)G)$ against Lebesgue measure
+and the Gaussian law. For $s/h\le1$ this integrand is bounded
+in absolute value by a constant times
+$|z|^{\kappa-1}(1+G^2)/(1+z^2)$, using boundedness of
+$(1+2x^2)F(x)$. This is integrable since $0<\kappa<2$.
 
-There is a smooth compactly supported $B$ for which
+One test suffices. Set $A(z)=(1-|z-2|)_+$, choose $b=2$ if
+$\kappa\ne1$ and $b=-1$ otherwise, and put
 \[
- \lim_{R\to0}\int\frac{B(z)-B(z+u)}{u}\,d\nu_R(z)\ne0
+ D(z)=A(z)-|b|A(bz),\qquad B(z)=\int_{-3}^z D(v)\,dv .
 \]
-along this subsequence. For $u_0>0$, failure for all $B$ would make
-$\nu$ periodic with period $u_0$. For $u_0=0$, the quotient converges
-uniformly to $-B'$ on a common compact support, so failure would give
-zero distributional derivative and hence constant density.
-Neither is possible. For $\kappa\ne1$ the masses of unit intervals at
-$+\infty$ tend to zero or infinity according to the sign of $\kappa-1$.
-This follows by conditioning on a Gaussian displacement of size at most
-half the distance to the origin, with the remaining contribution
-exponentially small by the Gaussian tail and the polynomial growth of
-unit-interval masses. For $\kappa=1$ the limiting masses at the two ends
-are different.
-
-Set $P(x)=f_s(x)$ and $Q(x)=f_s(x-t)$. The last nonzero limit implies
+Since $\int D=0$, both $D$ and $B$ are supported in $[-3,3]$.
+With $m=\int w_0 A>0$, a change of variables gives
 \[
- \left|\int B(x/R)(P-Q)\,dx\right|\ge c R^\kappa u .
+ c=\int w_0 B'=
+ \begin{cases}
+ m(1-2^{1-\kappa})&\kappa\ne1,\\
+ m(1-\lambda_-/\lambda_+)&\kappa=1 .
+ \end{cases}
 \]
-On the other hand the square of the left side is bounded by
-$4H_s(t)\int B(x/R)^2(P+Q)\,dx=O(H_s(t)R^\kappa)$.
-Thus $H_s(t)\ge c' R^\kappa u^2=c'\psi_s(t)$ along the subsequence.
-A sequence with ratio tending to zero is impossible.
+Thus $c\ne0$. The derivative $D$ is Lipschitz with constant $1+b^2$.
+Taking $K(z)=(2+b^2)(5-|z|)_+$ gives, for $|u|\le1$,
+\begin{equation}\label{eq:kick-envelope}
+ |D(z)|\le K(z),\qquad
+ |B(z+u)-B(z)-uD(z)|\le u^2 K(z).
+\end{equation}
 
-Finally, on a compact set with $R$ bounded away from zero,
-$H_s(t)$ is continuous by $L^1$ continuity of Gaussian smoothing
-(including the approximate identity at zero) and of translations.
-For $t>0$ it is positive because a probability density cannot be periodic.
-If $t\to0$ while $s\to s_*>0$, use a smooth compactly supported $B$
-with $\int B' f_{s_*}\ne0$ and the same Cauchy--Schwarz bound at unit
-scale to get $H_s(t)\ge c'' t^2$. This covers every remaining limit.
+Set $P(x)=f_s(x)$ and $Q(x)=f_s(x-t)$. Factoring $P-Q$ and
+applying Cauchy--Schwarz gives
+\[
+ \left|\int F(P-Q)\right|^2\le4H_s(t)\int F^2(P+Q).
+\]
+For $t\ne0$ take $h=M(s+|t|)$ with $M\ge1$ a sufficiently large
+fixed constant, and set $\delta=t/h$, $Z=\zeta/h$.
+For small $h$ and large $M$, \eqref{eq:kick-tangent} gives
+$|\mathop{\rm E} D(Z)|\ge |c|h^\kappa/2$ and
+$\mathop{\rm E}[K(Z)+K(Z)^2+B(Z)^2]\le C_0 h^\kappa$
+with $C_0$ independent of $M$. Fix such an $M$ with
+$C_0/M\le|c|/4$. By \eqref{eq:kick-envelope},
+\[
+ |\mathop{\rm E}[B(Z+\delta)-B(Z)]|\ge |c\delta|h^\kappa/4,
+ \qquad
+ \mathop{\rm E}B(Z+\delta)^2=O(h^\kappa).
+\]
+Using $F(x)=B(x/h)$ in the preceding inequality yields
+$H_s(t)\ge c_1\delta^2h^\kappa=c_1 M^{\kappa-2}\psi_s(t)$.
+When $h$ is bounded below, use $F(x)=x$ instead. The expectation
+difference has magnitude $|t|$, and the second moments are uniformly
+bounded for $s\le1$ and $|t|\le L$. Thus
+$H_s(t)\ge c_L t^2\ge c_L^\prime\,\psi_s(t)$ there as well.
+The case $t=0$ is immediate.
 \end{proof}
 
-\subsection{From pairwise tests to one decoder}
+\subsection{Decoding one direction at a time}
 
 \begin{proof}[Proof of Theorem~\ref{thm:kick-smoothing}]
-For $a\ge1$ we have
+For $a\ge1$ and a finite prefix,
 \[
  a^\kappa E_N(v)\le E_N(av)\le a^2 E_N(v),\qquad
  E_N(v+w)\le 4(E_N(v)+E_N(w)).
 \]
-The last estimate follows by bounding each absolute scalar sum by twice
-the larger summand. These inequalities and monotonicity under contraction
-make $K$ a linear subspace.
+Indeed each cost increases with absolute displacement, and the
+absolute sum is bounded by twice the larger magnitude. The scaling
+bounds follow from the denominator in $\psi$. Thus $K$ is a subspace.
 
-The equivalence assertion follows from Kakutani's product criterion
-\cite{Kak} and Lemma~\ref{lem:kick-hellinger}.
-For completeness, let $L_N$ be the likelihood ratio of the first $N$
-observations at $\theta'$ relative to $\theta$. Under $\theta$,
-$\sqrt{L_N}$ has unit $L^2$ norm, and for $M>N$ its inner product
-with $\sqrt{L_M}$ is
+\paragraph{Equivalent shifts.}
+For $\theta'-\theta\in K$ the Hellinger deficits are summable by
+the upper bound in Lemma~\ref{lem:kick-hellinger}. This gives
+equivalence by Kakutani's criterion \cite{Kak}. Here is a direct proof.
+Write $P,Q$ for the two product laws, $R_I$ for the square root of
+the likelihood of $Q$ relative to $P$ on a finite set of rows $I$,
+and $H_j$ for their individual deficits. Independence gives
 \[
- \prod_{j=N+1}^M\left(1-H_{s_j}(b_j^\top(\theta'-\theta))\right).
+ \int (R_I-R_J)^2\,dP
+ =2\left[1-\prod_{j\in I\setminus J}(1-H_j)\right]
+ \le 2\sum_{j\notin J} H_j,\qquad J\subseteq I .
 \]
-When $\theta'-\theta\in K$ the deficits are summable, so the square roots
-are Cauchy in $L^2$. Thus $L_N$ converges in $L^1$ to a density that gives
-the law at $\theta'$ on all cylinders and hence on all Borel sets.
-Interchanging the parameters proves equivalence. The decoder below gives
-singularity for all other pairs.
+Enlarge $I$ to contain $J$ and the support of any cylinder event $A$.
+Then $Q(A)\le2\int_A R_J^2\,dP+4\sum_{j\notin J} H_j$.
+For fixed $J$ the inequality extends to the entire product sigma field
+by the monotone class theorem. For $P(A)=0$ let $J$ exhaust the rows.
+This proves $Q\ll P$, and interchanging the laws gives equivalence.
 
+\paragraph{A scalar observation.}
+Write $\zeta_j=X_j+s_jG_j$. Whenever
+$\sum_j\psi_{s_j}(d_j)=\infty$ for deterministic signed $d_j$,
+a single Borel rule recovers $t$ from $\zeta_j+d_j(t+e_j)$ on one
+event for all $t$ and all $e_j\to0$. If $\sum d_j^2=\infty$, use
+the weighted mean with numerator $\sum d_jY_j$ and denominator
+$\sum d_j^2$ at deterministic horizons where the denominator
+exceeds $k^2$. The noise variances are bounded, so Chebyshev and
+Borel--Cantelli suffice. Otherwise $d_j\to0$. On $s_j\ge1/k$
+the total cost is finite since it is bounded by
+$k^{2-\kappa}\sum d_j^2$. For successive $k$ choose finite sets of indices, each beyond the preceding set, of nonzero coefficients with $s_j<1/k$
+and cost at least one per block. Apply Lemma~\ref{lem:joint-robust}
+to this subsequence. Its proof uses only the density and the
+local estimate above.
+
+\paragraph{The residual space.}
+Call $W$ admissible if a Borel estimate $D(Y)$ leaves
+$\theta-D(Y)\in W$ on one noise event of probability one for all
+$\theta$. Choose an admissible subspace of least dimension. The
+whole space is admissible. If $W\not\subseteq K$, restrict each row
+to $W$ and write this functional as $d_j a_j$, with $d_j$ its norm
+and $a_j$ of unit norm when $d_j>0$. Take $a_j=0$ otherwise.
+Then $\sum_j\psi_{s_j}(d_j)=\infty$, since finite cost would imply
+finite cost for every $v\in W$ by the scaling bound.
+
+Some unit functional $a$ has infinite weight in every neighborhood
+for the masses $\psi_{s_j}(d_j)$ at $a_j$. Otherwise a finite cover
+of the unit sphere would give finite total weight. Choose finite sets, each beyond the preceding set,
+of weight at least one with $\|a_j-a\|<1/k$ in block
+$k$. On the resulting subsequence
+\[
+ Y_j-b_j^\top D(Y)=\zeta_j+d_j a_j(\theta-D(Y)).
+\]
+The scalar rule therefore reads $a(\theta-D(Y))$ on the common event.
+The residual can depend on every noise coordinate. Pick $z\in W$
+with $a(z)=1$ and add the decoded scalar times $z$ to $D(Y)$.
+This leaves the residual in $\ker(a)\subsetneq W$, a contradiction.
+Hence $W\subseteq K$. Projecting $D(Y)$ onto $K^\perp$ gives the
+desired decoder and separates the laws for differences outside $K$.
+The decoder uses no Hellinger lower bound. Even the row bound can
+be dropped for this infinite-record theorem. Indeed for $|t|\ge1$
+and $s\le1$ we have $\psi_s(t)\ge 2^{\kappa-2}|t|^\kappa$.
+For differences in $K$ the displacements are therefore bounded,
+as required by the upper estimate. The finite-sample argument below
+retains the row bound.
+\end{proof}
+
+\subsection{Finite-sample accuracy}
+
+We give a second construction to control finite-sample errors.
 \paragraph{A finite test.}
 We give the details since pairwise singularity alone would not construct
 the claimed decoder. We use bounded comparisons of square-root densities
@@ -276,25 +342,6 @@ point lost to $x$. In particular,
  \Pr_u\{ E_N(\widehat u-u)>4(R+1)\}
        \le C_m'\exp(-c_m'R).
 \end{equation}
-
-\paragraph{One event for all launches.}
-Choose $R_m$ making the last bound at most $2^{-m}$. On
-\[
- \{v\in U:\|v\|\le2m,\ \|P_{K^\perp}v\|\ge 1/m\}
-\]
-the continuous functions $E_N$ increase to infinity uniformly by
-compactness. Choose deterministic increasing $N_m$ so that every point
-there has energy greater than $4(R_m+1)$.
-Apply the radius-$m$ net estimator to the centered data through $N_m$.
-Conditionally on $W$, the parameter $-W$ belongs to these balls eventually.
-The summable bound and Borel--Cantelli give
-$P_{K^\perp}(\widehat u+W)\to0$ almost surely. All centered data and
-the error $W$ are functions of the noise alone. Hence the limit of
-$P_{K^\perp}(Z+\widehat u)$ recovers $P_{K^\perp}\theta$ simultaneously
-for every $\theta$ on that same event. Assigning zero off the Borel
-convergence set gives a Borel decoder. Different decoded constants
-separate the laws, as claimed.
-\end{proof}
 
 \paragraph{Finite precision of estimation.}
 In the scalar model \eqref{eq:kick-model} with $K=\{0\}$, define
