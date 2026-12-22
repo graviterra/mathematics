@@ -1,0 +1,97 @@
+\section{An independent displacement changes the experiment}
+\label{sec:bridge}
+
+Consider one coordinate with known $q_0$ and constant $\sigma>0$, $0<\alpha<1$. Add an independent displacement to the \emph{dynamics} at every step, before computing the final kick. Thus
+\[
+ t_{n+1}=\alpha w_n+\sigma\xi_n,\qquad
+ q_{n+1}=q_n+a_nw_n+b_nt_{n+1}+b_n\sigma\epsilon\eta_n ,
+\]
+where $\xi_n,\eta_n$ are independent standard normals. We still read the resulting positions exactly. This construction includes a particular exact free diffusion transition below. A sensor error added only to a stored position is treated separately in Appendix~A.
+
+Write $r_n=a_n/b_n$ now starting at $n=0$. Let $J_N$ be the Fisher information about $v_0/\sigma$ from $N$ positions, conditional on the full revealed schedule. The reduction uses $b_n$ separately, even though only $r_n$ enters the recursion. A difference $d$ in this normalized velocity gives optimal error $\Phi(-|d|\sqrt{J_N}/2)$. The reduction and formula hold coordinatewise in several dimensions with independent baths, even with coupled force fields.
+
+\begin{theorem}[Backward recursion]\label{thm:rec}
+Put $e=\epsilon^2$. For a chronological list of ratios define $J(\varnothing)=0$ and
+\begin{equation}\label{eq:riccati}
+ J(r,\text{tail})=T_r(J(\text{tail})),\qquad
+ T_r(x)=\frac{(r+\alpha)^2+(r^2+e\alpha^2)x}{1+e+ex}.
+\end{equation}
+Then $J_N=J(r_0,\ldots,r_{N-1})$. The nondecreasing limit $J_\infty$ is finite for every $\epsilon>0$, regardless of subsequent timing.
+\end{theorem}
+\begin{proof}
+First remove the forces. Define $k_0=f_0(q_0)$ and $k_{n+1}=\alpha k_n+g_n(q_{n+1})+f_{n+1}(q_{n+1})$. The free velocity $u_n=w_n-k_n$ evolves by $u_{n+1}=\alpha u_n+\sigma\xi_n$ with $u_0=v_0$. The adjusted displacement
+\[
+ (q_{n+1}-q_n)/b_n-(r_n+\alpha)k_n
+   = r_nu_n+u_{n+1}+\sigma\epsilon\eta_n
+\]
+is a triangular Borel change with Borel inverse. Each new position can be recovered before $k_{n+1}$ is needed. The resulting Gaussian experiment has covariance independent of the launch and full row rank, since the $\xi_n$ enter with a triangular nonsingular coefficient.
+
+For a noise matrix $M$ of full row rank and mean gap $m$, the squared whitened distance is $\min_{Mz=m}\|z\|^2=m^\top(MM^\top)^{-1}m$ by the least-norm solution. With current normalized velocity gap $d$ and next gap $y$, matching observations costs
+\[
+ (y-\alpha d)^2+(y+rd)^2/e +xy^2
+\]
+including a remaining information coefficient $x$. The minimizer is $(e\alpha-r)d/(1+e+ex)$ and substitution gives $T_r(x)d^2$. At $e=0$ the second term imposes $y=-rd$, giving the same recursion. Information cannot decrease with length. It can plateau, for instance if $r_0=e\alpha$, since then $T_{r_0}$ is constant. Choosing $y=0$ on the first step bounds $J_N$ by $\alpha^2+r_0^2/e$ for $e>0$.
+\end{proof}
+
+At positive $\epsilon$ the first complete phase state already has a strictly positive density by the two independent noises. Conditioning on this state and appending the common Markov future gives equivalent infinite record laws. A finite information ceiling thus has a direct interpretation as a positive minimum error for each fixed pair.
+
+\topic{A single perturbation at an arbitrary step.}
+In fact the displacement variances $e_i\ge0$ can vary without a common lower bound. In the scalar model a single measurable decoder recovers every normalized launch almost surely under its own law exactly when
+\[
+ e_i=0\quad\text{for all }i,\qquad
+ \sum_{i\ge0}(r_i+\alpha)^2\prod_{j<i}r_j^2=\infty.
+\]
+One positive displacement variance at any finite index prevents perfect recovery, however small it is and even if every other variance vanishes.
+
+To see this, if $e_k>0$, bound the remaining information starting at step $k$ by $\alpha^2+r_k^2/e_k$. Propagate that finite bound back through the preceding nondecreasing maps in \eqref{eq:riccati}. If all $e_i=0$, the same recursion gives the displayed partial sums exactly. When information diverges, select prefixes with information at least $4^k$. On these prefixes the score at zero divided by information estimates the normalized launch with variance at most $4^{-k}$ and zero bias. Its almost sure limit gives one decoder by Chebyshev and Borel--Cantelli.
+
+\label{page:bounded}Conversely write $P_d$ for the full record law at normalized launch $d$. If $J_n\le B$ for all $n$, the finite likelihood of $d$ relative to $u$ has second moment $\exp((d-u)^2J_n)$ under $P_u$. Thus for any prefix event $A$,
+\[
+ P_d(A)^2\le \exp((d-u)^2B)\,P_u(A).
+\]
+This inequality passes to all measurable events by the monotone class theorem. All launch laws are then equivalent. A single decoder for distinct launches would give disjoint sets of full measure for equivalent laws.
+
+\subsection{The constant split and its critical window}
+For constant $r$ write
+\[
+ A=1+e,\quad B=r^2+e\alpha^2,\quad g=(r+\alpha)^2,\quad
+ D=A-B,\quad \Delta=\sqrt{D^2+4eg}.
+\]
+If $\Delta>0$, let $\lambda_\pm=(A+B\pm\Delta)/2$ and $z_N=(\lambda_-/\lambda_+)^N$. For $N\ge1$,
+\begin{equation}\label{eq:closed}
+ J_N=\frac{2g(1-z_N)}{(D+\Delta)+(\Delta-D)z_N}.
+\end{equation}
+Indeed the matrix $\left(\begin{smallmatrix}B&g\\e&A\end{smallmatrix}\right)$ acts by $T_r$. Its determinant is $(r-e\alpha)^2$. The ratio of the top and bottom entries in the last column of its $N$th power gives \eqref{eq:closed} by the two eigenvalues. At $\Delta=0$ one has $r=1$, $e=0$ and $J_N=Ng$.
+
+For $\epsilon>0$ take $N\to\infty$ first. The positive fixed point gives the three small-noise regimes
+\begin{equation}\label{eq:phases}
+ J_\infty=\frac{2g}{D+\Delta}\ \sim\
+ \begin{cases}
+     g/(1-r^2) & r<1,\\
+     (1+\alpha)/\epsilon & r=1,\\
+     (r^2-1)/\epsilon^2 & r>1 .
+ \end{cases}
+\end{equation}
+There is also a joint finite-length limit. For $N(r-1)\to u$ and $N(1+\alpha)\epsilon\to z\ge0$, set $w=\sqrt{u^2+z^2}$. Then
+\begin{equation}\label{eq:window}
+ \frac{J_N}{N(1+\alpha)^2}\longrightarrow
+   \frac{1}{w\coth w-u},\qquad 0\coth 0:=1 .
+\end{equation}
+Indeed $ND\to-2u$, $N\Delta\to2w$ and $z_N\to e^{-2w}$, where the exponential uses Euler's number. At $w=0$, $1-z_N\sim N\Delta$ along nondegenerate terms by $\lambda_+\to1$ and $N\Delta\to0$. This also gives the specified continuous value. At the midpoint the effective crossover length is of order $1/((1+\alpha)\epsilon)$.
+
+\subsection{What a positive sampling delay does}
+For $dQ=V\,dt,\ dV=-V\,dt+dW$, take a fixed lag $t>0$, $\alpha=\exp(-t)$,
+\[
+ \sigma^2=(1-\alpha^2)/2,\qquad c=(1-\alpha)/(1+\alpha),\qquad b_* = t-2c .
+\]
+The exact transition is
+\[
+ V'=\alpha V+\sigma\xi,\qquad Q'=Q+c(V+V')+\sqrt{b_*}\,\eta .
+\]
+Indeed the two stochastic integral kernels at time $s$ before the endpoint are $\exp(-s)$ and $1-\exp(-s)$. Regressing the second on the first gives coefficient $c$ and residual variance $b_*>0$ since $\tanh(t/2)<t/2$. Setting $a=b=c$ and $\epsilon=\sqrt{b_*}/(c\sigma)$ in the preceding result gives the physical velocity information
+\[
+ J_\infty/\sigma^2=\sqrt{t/(t-2\tanh(t/2))}-1 .
+\]
+It is finite for every fixed lag. Omitting the independent residual alone would give unbounded information.
+
+More generally, for a globally defined kinetic Langevin diffusion on Euclidean phase space with smooth position force, scalar friction and nondegenerate isotropic velocity noise, the positive transition density result of Lelièvre, Ramil and Reygner \cite[Remark 2.21]{LRR} applies. At any first positive sampling time the complete phase laws are equivalent. Extending by the common Markov future preserves equivalence by integration, and so does projecting to positions. This argument concerns delayed observation. Observations accumulating at time zero recover the starting position and its right derivative.

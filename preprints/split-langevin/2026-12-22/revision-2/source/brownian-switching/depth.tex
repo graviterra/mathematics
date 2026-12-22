@@ -1,0 +1,164 @@
+\section{When is the record long enough?}
+\label{sec:depth}
+Fix a fraction $0<\beta<1$, put $\epsilon=\exp(-L)$ and let $L$ tend to infinity. Keep the calibration of Theorem~\ref{thm:mirror}. The schedule is now drawn independently of both baths. Let the log ratios be bounded iid with mean zero and variance $v>0$. Compare two lengths,
+\[
+ H_L^\beta=\min\{n:J_n\ge\beta J_\infty\},\qquad
+ T_L^\beta=\min\{n:C_n\ge\beta\}.
+\]
+The first may use the entire realized schedule in hindsight. The second uses only the first $n$ steps at time $n$. Both ask how much information the prescribed fixed-schedule prefix contains. They assign no extra information to the act of stopping.
+
+For standard Brownian motion $B$ let $\tau$ be the first time its range reaches one, and $\xi$ the time of the maximum through $\tau$. Use $I=1$ when the upper endpoint expands at $\tau$ and $I=0$ otherwise. The maximum time is almost surely unique. At upper attainment the maximum is new, and at lower attainment any tie would contradict uniqueness on some deterministic rational horizon strictly between the tie and $\tau$.
+
+\begin{theorem}[Cost of deciding as the schedule unfolds]\label{thm:depth}
+Jointly for any finite selection of fixed fractions,
+\[
+ \frac{v}{L^2}(H_L^\beta,T_L^\beta)\Longrightarrow(\xi,\tau),
+ \qquad
+ \frac{v}{L^2}(\E H_L^\beta,\E T_L^\beta)\longrightarrow(1/3,1/2).
+\]
+For every sequence of stopping times $V_L$ with
+$\Prob(J_{V_L}\ge\beta J_\infty)\to1$,
+\[
+ \liminf_{L\to\infty}\frac{v}{L^2}\E V_L\ \ge\ \frac12 .
+\]
+The filtration reveals each ratio when used and may include independent randomization and bath draws through that step. At every step the entire sequence of future ratios must be independent of all information revealed so far.
+\end{theorem}
+
+\topic{Two kinds of saturation.}
+At fixed scaled time $u>0$, $n=\lfloor uL^2/v\rfloor$, the proof gives the joint limit
+\begin{equation}\label{eq:time}
+ \left(\frac{J_n}{J_\infty}, C_n,
+ \frac{J_n(\epsilon/k)}{J_n(\epsilon)}\right)
+ \Longrightarrow
+ \left(\mathbf1_{\{\xi<u\}},\mathbf1_{\{\tau<u\}},
+ k^{2I\mathbf1_{\{\tau<u\}}}\right),\quad k>1 .
+\end{equation}
+Thus the high gain occurs in a fraction $\Prob(\tau<u)/2$ of schedules in the limit. For half the paths, the informative maximum occurred earlier than the time at which the prefix can certify sufficiency. The two lengths have the same limit on the other half.
+
+
+\begin{proof}
+Use the functional central limit theorem and a Skorokhod coupling to make the interpolated $S_j/L$ at times $jv/L^2$ converge locally uniformly almost surely to $B$. Write $M(u),m(u)$ for its extrema through $u$. For fixed $u$ the range is almost surely different from one, by the continuous distribution of the Brownian range \cite{Imhof}. The condition on $\alpha e_i/r_i$ in Lemma~\ref{lem:range} holds uniformly for large $L$ by bounded log ratios. Since $J_n$ is bounded below by the first reading uniformly for $n\ge1$ and large $L$, the identity
+\[
+ C_n=\frac{tJ_n(\bar J_n+d)}{tJ_n(\bar J_n+d)+g_n}
+\]
+and \eqref{eq:range} give $C_n\to0$ before $\tau$ and $C_n\to1$ after $\tau$. In the latter case $tJ_n(\bar J_n+d)=(1-g_n)J_n(\bar J_n+d)/(J_n\bar J_n+d(J_n+\bar J_n))$ stays bounded away from zero. In particular $J_n/J_\infty\to1$ there.
+
+\topic{Before the full range.}
+Let $W_n=\sum_{i<n}(r_i+\alpha)^2\exp(2S_i)$. If $u<\tau$, then
+\[
+ J_n\sim W_n,\qquad \frac{\log W_n}{2L}\to M(u).
+\]
+Indeed put the successive gaps in \eqref{eq:step} equal to $(-1)^i\exp(S_i)z_i$ with $z_0=1$. Taking all $z_i=1$ gives $J_n\le W_n$. The displacement terms and Cauchy--Schwarz at the optimizer give
+\[
+ \max_{j\le n}|z_j-1|^2\le
+ J_n\sum_{j=1}^n e_{j-1}\exp(-2S_j)
+ \le {\rm const}\, n^2 t\exp(2R_n).
+\]
+This tends to zero exponentially. The velocity costs alone now give $(1-o(1))W_n$. Bounded log ratios and the dense time grid give the second limit. The same equivalence holds for $\epsilon/k$.
+
+If $u<\xi$, a later time strictly before $\tau$ has a larger running maximum. The preceding estimate at that time forces $J_n/J_\infty\to0$. If $\xi<u<\tau$, the lower endpoint finishes the range. Just after $\tau$ choose $h$ with $B_h<m(\tau)$ and $\max_{[u,h]}B<M(\tau)$, using uniqueness and immediate crossing at the stopping time. At index $j=\lfloor hL^2/v\rfloor$ set $z$ to zero permanently, keeping it at one before then. This bounds $J_\infty$ by $W_n$ plus the intervening velocity costs and $\exp(2S_j)/e_{j-1}$. Both additions are exponentially smaller than $W_n$, since $1+m(\tau)=M(\tau)$. Thus $J_n/J_\infty\to1$ also in this case.
+
+\topic{After the full range.}
+When $\tau<u$ and the lower end finishes the range, the same argument from a time in $(\xi,\tau)$ gives a limiting gain of one. When the upper end finishes it, use the lower case on the exchanged schedule, whose walk is $-S$. The swapped information diverges since its maximum at completion is strictly positive, as does the original information by comparison with a prefix before $\tau$. Applying \eqref{eq:prod} at both amplitudes, and the certificate for both prefixes, gives gain $k^2$. This proves \eqref{eq:time}. There is no atom of $\xi$ at a fixed $u$, since Brownian motion almost surely immediately exceeds $B_u$ after $u$ and $\tau$ has no such atom. Intersect the statements at rational $u$ and use monotonicity in length to obtain joint convergence of the two hitting times.
+
+\topic{Legitimacy of the means.}
+For some fixed $b$ depending on $\beta$ and the model bounds, $R_n\ge L+b$ implies $C_n\ge\beta$ by the first range bound and the uniform first-step lower bound. Independent blocks of $\lceil L^2/v\rceil$ steps have probability bounded below of exceeding $L+b$ in absolute net displacement, by the central limit theorem. This gives a geometric tail in blocks and uniform integrability of both rescaled times.
+
+\topic{Why no reliable rule is earlier to leading order.}
+Fix $0<\eta<1$ and $A>0$. On the event that a proposed rule stops at $n\le A L^2$ with $R_n<(1-\eta)L$, the future walk has conditional probability bounded below of reaching
+$M_n+\eta L/4$ before $m_n-\eta L/4$ within $B_0 L^2$ more steps, for a fixed $B_0$. Indeed the centered walk stopped on exit has mean $S_n$ and bounded overshoot, so the upper exit probability is at least $\eta/5$ for large $L$. Stopping its squared displacement minus $v$ times elapsed steps first at bounded times gives expected exit time $O(L^2)$ uniformly. Increase $B_0$ and use Markov's inequality.
+
+On this upper exit the range through the hit is at most $(1-\eta/2)L+O(1)$. The deterministic argument for $J\sim W$ above holds uniformly for these lengths and ranges. The hit makes the new $W$ at least $\exp(2M_n+\eta L/2)$ by the final incoming term, whereas $J_n\le4n\exp(2M_n)$. Thus stopping before this excursion fails the fraction test with conditional probability bounded away from zero. Reliability forces the probability of the proposed early stop to vanish. Comparing with the first range $(1-\eta)L$ truncated at $AL^2$, then taking $A\to\infty$ and $\eta\downarrow0$, proves the lower bound by Brownian scaling and the next calculation.
+
+
+\topic{The two time laws.}
+Let $\lambda>0$, $k=\sqrt{2\lambda}$ and $D_u=M(u)-B_u$. Since $dM$ is supported on $D=0$, It\^o's formula gives a bounded stopped martingale $\exp(-\lambda(u\wedge\tau))\cosh(kD_{u\wedge\tau})$. At $\tau$ the drawdown is zero or one. Reflection makes $I$ fair and independent of $\tau$, giving the classical transform
+\[
+ f(\lambda)=\E\exp(-\lambda\tau)=\frac{2}{1+\cosh k} .
+\]
+For $u<\tau$ the probability that the current maximum is final is $D_u$ by the Brownian exit formula in $[M(u)-1,M(u)]$. Reaching the old maximum first leads immediately to an increase. Hence
+\[
+ \Prob(\xi\le u\mid\mathcal F_u)=D_{u\wedge\tau}+I\mathbf1_{\{\tau\le u\}} .
+\]
+Taking expectations and using optional stopping gives
+$\Prob(\xi\le u)=\E M(u\wedge\tau)+\tfrac12\Prob(\tau\le u)$.
+By reflection the first term is half the expected stopped range, equal to
+$\tfrac12\int_0^1\Prob(c^2\tau\le u)\,dc$ by scaling. Therefore
+\begin{equation}\label{eq:times}
+ \E\exp(-\lambda\xi)=\tfrac12 f(\lambda)+
+ \tfrac12\int_0^1 f(\lambda c^2)\,dc
+ =\tfrac12 f(\lambda)+\frac{\tanh(k/2)}{k}.
+\end{equation}
+The means are $\E\tau=1/2$ and $\E\xi=1/3$. In particular conditional on lower completion $I=0$, $\xi$ has the law of $V^2\tau'$ for a uniform $V$ on $[0,1]$ independent of a copy $\tau'$ of $\tau$. Its conditional mean is $1/6$, one third of the high-gain mean.
+\end{proof}
+
+\begin{corollary}[The two records finish at opposite extrema]\label{cor:opposite}
+Let $\bar H_L^\beta$ be the retrospective length for the exchanged schedule. Then
+\[
+ \frac{v}{L^2}\left(T_L^\beta-\max(H_L^\beta,\bar H_L^\beta)\right)
+ \longrightarrow 0 \quad\text{in }L^1 .
+\]
+The expected earlier and later retrospective lengths in these units tend to $1/6$ and $1/2$ respectively.
+\end{corollary}
+\begin{proof}
+The exchanged walk is precisely $-S$. Apply the same pathwise argument in the same coupling to both records. Their limiting lengths are the times of the maximum and minimum through $\tau$. The later is $\tau$. The earlier has mean $2/3-1/2$. Uniform integrability gives the claims.
+
+There is a direct check of both means. Let $U=B-m$ denote drawup and $D=M-B$ drawdown, both stopped at $\tau$. Apply It\^o's formula to their squares up to $u\wedge\tau$. Each regulator acts only at zero. The stopped squares are bounded, so bounded convergence on the left and monotone convergence on the right give $\E U_\tau^2=\E D_\tau^2=\E\tau$. Their sum at termination is one. Moreover, adding the upper and lower integrated conditional exit identities and subtracting $\Prob(\tau\le u)$ gives the earlier time's distribution function $\E[U_u+D_u]$. By scaling this is the law of $V^2\tau'$ with the independent variables of \eqref{eq:times}. This is a distributional identity, with no assertion of independent factors on the original path.
+\end{proof}
+
+This identifies the price of online reliability with the wait for a second extremum. Neither a second physical simulation nor knowledge of the future is needed to issue the certificate.
+
+\clearpage
+\subsection{Numerical comparison}
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=\linewidth]{length.pdf}
+\caption{\textbf{How long to record.} Left, empirical mean lengths scaled by $L^2$ with $v=1$. Dotted lines give limiting means. Right, empirical transforms (points) and the limits for $\xi$ and $\tau$ (curves). Here $T$ denotes the indicated scaled length.}
+\label{fig:depth}
+\end{figure}
+
+We used 4,096 independent schedules of fair $\log r_i=\pm1$, seed 481205 and $\alpha=0.7$, reusing the schedules at each $L$. The forward matrix products produced the following means. Parentheses give Monte Carlo standard errors in the last digits.
+\begin{center}
+\small
+\begin{tabular}{@{}rcccc@{}}
+\toprule
+$L$ & $H_L^{0.5}/L^2$ & $H_L^{0.9}/L^2$ & $T_L^{0.9}/L^2$ & Ratio of 90\% means\\
+\midrule
+16&0.2974(41)&0.3583(46)&0.5151(45)&1.4375\\
+32&0.3116(43)&0.3444(47)&0.5098(46)&1.4805\\
+64&0.3183(44)&0.3360(45)&0.5001(45)&1.4883\\
+Limit & $1/3$ & $1/3$ & $1/2$ & $1.5$\\
+\bottomrule
+\end{tabular}
+\end{center}
+We continued until every computed $C_n$ exceeded $1-10^{-10}$. Taking $J_n$ and $U_n$ in turn as the target total gave identical first passages for both retrospective fractions in every trial. This is a floating-point comparison. The two rules in the table both use unshifted information. The records were generated from the schedule formula, without estimating a covariance from a molecular sample.
+
+\clearpage
+\subsection{The same stopping cost at constant relative noise}
+The time laws and optimality in Theorem~\ref{thm:depth} also hold for the original $e_i=t$ scheme with a different certificate. More generally take $e_i=t h_i$ with $h_i$ known as each step arrives and bounded above and away from zero. Retain the independence from future ratios. Write
+\[
+ \begin{pmatrix}A&B\\ C&D\end{pmatrix}=
+ \prod_{i=0}^{n-1}\begin{pmatrix}
+ r_i^2+\alpha^2 e_i &(r_i+\alpha)^2\\ e_i &1+e_i
+ \end{pmatrix}
+\]
+in chronological order. For $n\ge1$ any nonnegative tail gives an information value between $B/D$ and $A/C$. Thus use $\widetilde C_n=BC/(AD)$ as the certified fraction. It increases with $n$, since the image intervals for possible tails are nested.
+
+For large $L$ the determinant is at most $\exp(2S_n)$. The upper excursion argument of Lemma~\ref{lem:range} yields $D\ge 1+c_0 t\exp(2R_n)$ if the minimum precedes the maximum, for some $c_0>0$ using the bounded ratios. If the maximum comes first at $j$ and the minimum at $k$, take the path in $A$ leaving the first coordinate at $j$ and returning at $k-1$. Relative to $\exp(2S_n)$ its contribution is at least $(r_j+\alpha)^2 e_{k-1}\exp(2(S_j-S_k))$ when $k\ge j+2$. For adjacent indices use $r_j^2+\alpha^2 e_j$ directly. Hence $1-\widetilde C_n=\det/(AD)\le(1+c_0 t\exp(2R_n))^{-1}$ with a possibly smaller constant. Constant prefixes of the walk satisfy the same estimate by a diagonal term.
+
+The pre-range comparison with $W_n$, the trial jump after a lower finish and the reliability lower bound use only the uniform bounds on $h_i$. Thus the first certified length is bounded above by the first range $L+O(1)$ and cannot precede the first range $(1-\eta)L$ by the reliability argument, for every fixed $\eta>0$ on bounded rescaled time intervals, except with vanishing probability. This proves the same joint and mean limits. The exact product \eqref{eq:prod} still requires the specified calibration.
+
+\subsection{Waiting for both certificates}
+Return to Theorem~\ref{thm:depth} and let $\bar T_L^\beta$ denote the exchanged certificate time. Waiting for both costs the same to leading order. We can see this directly on the walk. Put $u_j=S_j-m_j$, $d_j=M_j-S_j$ and $Q_j=u_j^2+d_j^2$. For a step $X=S_{j+1}-S_j$ with $|X|\le K$, squaring gives
+\[
+ Q_{j+1}-Q_j=2(u_j-d_j)X+2X^2-(R_{j+1}-R_j)^2 .
+\]
+Since $0\le R_{j+1}-R_j\le K$, the squared overshoots sum to at most $K R_W$ through any bounded stopping time $W$. Conditioning each step on the past gives $2v\E W-K\E R_W\le\E Q_W\le2v\E W$.
+
+Let $\rho_r$ be the first time the range reaches $r>0$. Take $W=V_L\wedge n\wedge\rho_r$. At a range extension $Q=R^2$. Since $\Prob(V_L>n)\le\E(V_L\wedge n)/n$, we obtain
+\[
+ (2v+r^2/n)\E(V_L\wedge n)\ge r^2\big[1-\Prob(V_L\le n,\ R_{V_L}<r)\big].
+\]
+For a reliable rule, $r=(1-\eta)L$ and $n=\lceil AL^2\rceil$, the probability vanishes by the exit argument above. Send $A$ to infinity and then $\eta$ to zero. The lower bound $1/2$ still holds if the cost is capped at $\lceil L^3\rceil$.
+
+Conversely take $W=n\wedge\rho_r$. Since $Q_W\le R_W^2$ and $R_W\le r+K$, monotone convergence gives $2v\E\rho_r\le(r+K)^2+K(r+K)$. Range $L+b$ suffices for both schedules, so $v\E\max(T_L^\beta,\bar T_L^\beta)/L^2\to1/2$.

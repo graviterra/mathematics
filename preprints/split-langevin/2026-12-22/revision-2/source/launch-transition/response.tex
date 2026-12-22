@@ -1,0 +1,184 @@
+\subsection{Halving the noise on a single schedule}
+\label{sec:response}
+Squaring $\epsilon$ probes a large change in noise. What happens if we merely halve it? The logarithmic error in Lemma~\ref{lem:compare} is too large to decide this. At constant midpoint timing the information doubles asymptotically. At random timing the same change can be almost useless or nearly quadruple the information. The choice between these outcomes persists over a random interval of noise levels.
+
+Write $J_N(\epsilon)$ with the amplitude explicit. Set
+\[
+ F_N(s)=\tfrac12\log J_N(\exp(-s)),\qquad
+ D_N(s)=F_N'(s),\qquad H_L(c)=F_N(cL)/L .
+\]
+We use the same clock for every $c$. Here we only need a functional central limit theorem for the clock. Assume that for some $v>0$ the piecewise linear interpolation of $S_j/L$ at times $jv/L^2$ converges in law on compact time intervals to standard Brownian motion $B$. For instance $X_n=Z_n+\lambda Z_{n-1}$ works for centered iid finite-variance $Z_n$ of positive variance, $\lambda\ne-1$, with $v=(1+\lambda)^2\Var Z_0$. The boundary terms divided by $L$ vanish uniformly in probability over $O(L^2)$ indices since $u^2\Prob(|Z_0|>u)\to0$.
+
+For $c>0$ stop $B$ the first time $\tau_c$ that its running maximum minus its minimum reaches $c$. Let $A(c)$ be that maximum. Let $I(c)$ be one if the upper end is expanding and zero if the lower end is expanding, using the outgoing choice at switches. The proof supplement uses incoming signs at first attainment. The two choices agree almost everywhere in range and almost surely at every fixed positive level.
+
+\clearpage
+\begin{theorem}[Information and its marginal response]\label{thm:response}
+Under the preceding invariance principle, let $L\to\infty$ with $N/L^2\to\infty$, allowing $N=\infty$. Jointly on compact intervals in $0<c<\infty$,
+\[
+ H_L\Longrightarrow A\quad\text{in the uniform norm},\qquad
+ D_N(L\,\cdot\,)\Longrightarrow I\quad\text{in }L^1 .
+\]
+The following limits hold jointly with the curves over any countable family of prescribed pairs $(c,k)$ with $c,k>0$. At each pair $H_L(c)\Longrightarrow A(c)$, $D_N(Lc)\Longrightarrow I(c)$ and
+\[
+ \boxed{\quad\frac{J_N(\exp(-cL)/k)}{J_N(\exp(-cL))}
+       \ \Longrightarrow\ k^{2I(c)}.\quad}
+\]
+The curve $A$ has slope $I$ between switches. In $\log c$ the slope alternates between zero and one at the points of a rate-one Poisson process, with a fair choice at each fixed level.
+\end{theorem}
+
+In particular, at a single scale the limit for $k=2$ puts equal probability on $1$ and $4$. For two scales $c<d$, the probability of different limiting responses is the probability of an odd number of switches,
+\[
+ \Prob\{I(c)\ne I(d)\}=\tfrac12\big(1-(c/d)^2\big).
+\]
+Thus the responses disagree with probability $3/8$ when the second amplitude is the square of the first. These probabilities describe the distribution over revealed schedules.
+
+\topic{Brownian precedent.}
+The Poisson law for switching ranges is classical \cite{Vallois,TV}. The step needed here is to transfer the growing endpoint to the local change in the actual information. Convergence of the logarithm divided by $L$ alone would lose this quantity.
+
+\topic{A deterministic bound for the slope error.}
+Fix $0<b<d$ and let $m$ be the number of switches in $(b,d)$. For the curves above,
+\[
+ \int_b^d |D_N(Lc)-I(c)|\,dc
+ \le 2(m+1)\,\sup_{b\le c\le d}|H_L(c)-A(c)|.
+\]
+Indeed $H_L'(c)=D_N(Lc)$ lies in $[0,1]$ by the cost comparison and differentiability proved below. Cut $[b,d]$ at the switches. On each resulting interval $[u,w]$, $A'=I$ is either zero or one in the interior. Hence $D_N(Lc)-I(c)$ has a fixed sign there. Its absolute integral is exactly $|(H_L-A)(w)-(H_L-A)(u)|$. Summing gives the bound. Switch values themselves do not affect the integral. This estimate controls the whole slope curve in $L^1$. The gain at a single scale still needs a local argument.
+
+\topic{The joint observation.}
+For a countable list $(c_i,k_i)_{i\in\mathcal I}$ the space is
+\[
+ C([b,d])\times L^1((b,d])\times(\R^3)^{\mathcal I}.
+\]
+Each triple records height, slope and gain at a scale that may lie outside $[b,d]$. The triples carry the product topology. The separate slope readings matter since an $L^1$ class has no specified point values. The incoming and outgoing signs agree simultaneously almost surely at all prescribed scales.
+
+\clearpage
+\begin{proof}[Proof of Theorem~\ref{thm:response}]
+Couple the interpolated walks to $B$ with almost sure locally uniform convergence by the Skorokhod representation theorem, along any sequence $L\to\infty$. On bounded time intervals $\max |X_j|=o(L)$ by continuity. Fix a deterministic $c>0$ and take $s=cL+O(1)$. Write $M=A(c)$ and $m=M-c$. Almost surely $m<0<M$. At the stopping time the path reaches one endpoint and immediately crosses it.
+
+Use the normalized gaps from Theorem~\ref{thm:rec} and put $d_i=(-1)^i\exp(S_i)z_i$, $z_0=1$. For finite $N$, $J_N(\exp(-s))$ is the minimum of $P+Q$, where
+\[
+ P=\sum_{i=0}^{N-1}\exp(2S_i)(\alpha z_i+r_i z_{i+1})^2,\qquad
+ Q=\exp(2s)\sum_{j=1}^N\exp(2S_j)(z_j-z_{j-1})^2 .
+\]
+The minimizer is unique by strict convexity. Differentiating at the minimum gives $D_N=Q/J_N$. Two estimates hold there. With $R_j=\sum_{\ell=1}^j\exp(-2S_\ell)$, Cauchy--Schwarz and one-step minimization give
+\[
+ |1-z_j|^2\le Q\exp(-2s)R_j,\qquad
+ J_N\ge\frac{(r_i+\alpha)^2\exp(2S_i)}{1+\exp(-2s)}z_i^2\qquad (i<N).
+\]
+Below, times $u,h$ in subscripts or sums stand for indices $\lfloor uL^2/v\rfloor,\lfloor hL^2/v\rfloor$. Eventually $N>h$ in this convention. Sums over such intervals have only $O(L^2)$ terms.
+
+\topic{Lower endpoint.}
+Choose $0<u<\tau_c<h$ and $\delta>0$ with
+\[
+ \min_{[0,u]}B>m+\delta,\quad \max_{[u,h]}B<M-\delta,\quad B_h<m-\delta.
+\]
+Indeed the maximum has already occurred, the minimum has not been reached before $\tau_c$, and $h$ may be taken arbitrarily close to $\tau_c$. Set $P_u=\sum_{i<u}(r_i+\alpha)^2\exp(2S_i)=\exp(2ML+o(L))$. Trying $z_j=1$ for $j<h$ and zero thereafter gives $J_N\le(1+o(1))P_u$. The extra velocity terms and the jump cost at $h$ are exponentially smaller. The first estimate forces $z_j=1+o(1)$ uniformly through $u$ since $M-c=m$. Positivity of both coefficients gives $P\ge(1-o(1))P_u$. Thus $J_N\sim P_u$ and $D_N\to0$.
+
+\topic{Upper endpoint.}
+Now choose $0<u<\tau_c<h$ and $\delta>0$ with
+\[
+ \max_{[0,u]}B<M-\delta,\quad \min_{[u,h]}B>m+\delta,\quad B_h>M+\delta.
+\]
+Then $R_h\sim R_u=\exp(-2mL+o(L))$. Take $z_j=1-R_j/R_u$ through $u$, then zero. This gives $Q=\exp(2s)/R_u$ and exponentially smaller $P$. The second estimate at $h$ forces $z_h=o(1)$ for the minimizer. Hence $Q\ge\exp(2s)(1-z_h)^2/R_h$, so $J_N\sim\exp(2s)/R_u$ and $D_N\to1$. In both cases the relative estimates are uniform over bounded offsets in $s$ and all $N>h$. Comparing offsets $0$ and $\log k$ proves the fixed-factor assertion.
+
+\clearpage
+\topic{Infinite records.}
+For fixed $s$, these uniform estimates pass to the limit in $N$. To pass derivatives too, diagonalize the covariance of the adjusted displacements at zero displacement noise, in units of $\sigma$. This gives $J_N=\sum_j w_j/(\lambda_j+\exp(-2s))$ with $w_j\ge0$, $\lambda_j>0$ independent of $s$. Then $D_N$ is the average of $p_j=\exp(-2s)/(\lambda_j+\exp(-2s))$ under weights proportional to the summands. Its derivative is $-2\E[p(1-p)]+2\Var(p)$ under these weights, uniformly bounded. Thus every subsequence has a locally uniformly convergent subsequence of derivatives. Integrating identifies its limit with $F_\infty'$, since $F_N$ converges pointwise. This proves the derivative assertion also for infinite records.
+
+\topic{Joint convergence.}
+The two cases give $H_L(c)\to A(c)$, $D_N(cL)\to I(c)$ and the stated gain limit almost surely in the coupling at each fixed pair. Intersect over the prescribed pairs and all rational $c>0$ with $k=2$. The curves $H_L$ are nondecreasing and 1-Lipschitz by cost comparison. So is $A$, since a range increase splits between the two endpoints. Hence convergence of heights is uniform on compact intervals. The deterministic bound above gives $L^1$ convergence once we establish local finiteness of the switches.
+
+\topic{Switches.}
+For completeness, start at range $c$ with the upper end active. Until the old minimum is hit only the maximum grows. For $d>c$ the chance of reaching range $d$ before that hit is $c/d$ by Brownian exit probabilities. When the old minimum is hit, the lower end immediately grows. Restart there by the strong Markov property, now with reversed sign. Thus the successive gaps in log range are independent mean-one exponentials. At a switching range the first attainment records the previous endpoint. Taking the outgoing version changes no deterministic-level law. Reflection gives the fair initial sign.
+\end{proof}
+
+\topic{What the last measurement misses.}
+Put $Y_t=\exp(-t)A(\exp t)$ and $I_t=I(\exp t)$. Brownian scaling makes the pair stationary, and $Y_t'=I_t-Y_t$ away from switches. For every continuously differentiable $f$ on $[0,1]$, differentiating $\E f(Y_t)$ gives $\E[f'(Y_t)(I_t-Y_t)]=0$, so $\Prob(I_t=1\mid Y_t)=Y_t$. The marginal $Y_t$ is uniform by Theorem~\ref{thm:uniform} applied to any one admissible iid clock and the common Brownian limit. In the limiting experiment, given exponent $Y_t=x$, the conditional probability of a fourfold gain on halving the noise is $x$. The past curve already determines the active endpoint by its left derivative. The future right derivative reveals it as well. Thus $Y$ alone is not Markov, while the pair $(Y,I)$ is.
+
+The same argument explains the two atoms in Theorem~\ref{thm:jointscales}. With probability $1/c$ there is no switch between ranges $1$ and $c$. Then the limiting normalized gain equals the initial slope. Any switch strictly inside this interval produces a gain strictly between zero and one.
+
+\topic{A consequence for estimating the launch velocity.}
+At known initial position the Gaussian experiment has minimax root mean squared error $1/\sqrt{J_N}$ in units of $\sigma$. At finite horizons the projection estimator attains it. With a centered Gaussian prior of precision $a>0$, the posterior variance is $1/(J_N+a)$. This also holds for the full record by convergence of conditional moments. Let $a$ decrease to zero for a lower bound, and use arbitrarily long prefixes for the matching upper bound. Halving the displacement amplitude therefore either leaves that error nearly unchanged or cuts it nearly in half in the limit. At fixed midpoint timing the limiting factor is $1/\sqrt{2}$ when the record is long enough to reach the ceiling in \eqref{eq:phases}. This calculation concerns an extra independent noise in the integrator. Changing the precision of a saved file has a separate threshold.
+
+\clearpage
+\subsection{A numerical check across five noise levels}
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=\linewidth]{response.pdf}
+\caption{\textbf{One change in amplitude, two possible limiting gains.}
+The ordinate in A and the abscissa in B are $J_N(\epsilon/2)/J_N(\epsilon)$. \textbf{A} The first four schedules in the sample, each evaluated at 385 equally spaced values of $s=\log(1/\epsilon)$. At finite length the curves are smooth. \textbf{B} The empirical distribution across 4,096 independent schedules. The dashed line is the limiting cdf.}
+\label{fig:response}
+\end{figure}
+
+We drew $N=32{,}768$ independent fair log ratios in $\{-1,1\}$ per schedule, with $\alpha=0.7$ and NumPy seed 891163. At $s_i=16q^i$, $q=\sqrt{2}$, $i=0,\ldots,4$, we classified a response as high when the ratio exceeded two. Each comparison uses the same schedule. The table counts changes in that classification between two levels. Multiple switches between them can cancel.
+\begin{center}
+\small
+\begin{tabular}{@{}llc@{}}
+\toprule
+Event & Counts out of 4,096 by starting index & Limiting probability\\
+\midrule
+High response & 2005,\ 1999,\ 2026,\ 2036,\ 2039 & $1/2$\\
+Change from $s_i$ to $qs_i$ & 1064,\ 1019,\ 984,\ 1075 & $1/4$\\
+Change from $s_i$ to $2s_i$ & 1597,\ 1507,\ 1545 & $3/8$\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+A check without a classification threshold uses all five levels. Define
+\[
+ Z_i=2\frac{F_N(s_{i+1})-F_N(s_i)}{s_{i+1}-s_i}-1,\quad 0\le i<4 .
+\]
+As the starting level grows in the regime of Theorem~\ref{thm:response}, each $Z_i$ converges jointly to the average of $2I-1$ over $[q^i,q^{i+1}]$. These variables are bounded by one in magnitude. At ordered points $a<b<c<d$ the expected product of the four signs is $(a/b)^2(c/d)^2$ by independent Poisson increments. Integrating over the four blocks gives
+\[
+ \lim\E[Z_0Z_1Z_2Z_3]
+ =\left(\frac{\int_1^q a^2\,da\int_q^{q^2}b^{-2}\,db}{(q-1)(q^2-q)}\right)^2
+ =\left(\frac{1+q+q^2}{3q^3}\right)^2\approx 0.27063
+\]
+The sample mean was $0.26234$, with estimated Monte Carlo standard error $0.00888$ using one product per independent schedule. This comparison leaves finite-level bias unestimated.
+
+\clearpage
+\topic{What the order of eight steps can change.}
+The two extreme heights of a log ratio walk ignore the order of its
+excursions. Even a list of \emph{every} visited height, with multiplicity,
+can lose information about the response. Here is an explicit construction
+for the same position law as Theorem~\ref{thm:rec}.
+
+Fix $\alpha\ge0$, $D=1+\alpha^2$, $0<z<1$ and a common displacement
+variance $\epsilon^2=z^4/D$. Put $b=D/z^2$ and write
+$L(r)=(r,1/r)$ for a pair of steps. Consider
+\[
+ U=L(1/z),\qquad V=L(z),\qquad U_2=L(1/z^2),\qquad V_2=L(z^2).
+\]
+Compare the words $U V U_2 V_2$ and $V U V_2 U_2$. Each pair returns
+the walk to height zero. The two words have identical multisets of
+ratios and visited heights, and the same final height. They also have
+the same two unrestricted sums from the comparison argument. In fact
+the contributions of one pair to the signal sum and the
+variance-weighted reciprocal sum are
+\[
+ W(r)=D(1+r^2)+4\alpha r,\qquad Q(r)=\epsilon^2(1+r^{-2}).
+\]
+
+Write $J(t)=J_8(\epsilon/\sqrt t)$, so halving the amplitude changes
+$t=1$ to $t=4$. The limits for fixed $t>0$ as $z\downarrow0$ are
+\begin{center}
+\begin{tabular}{@{}lccc@{}}
+\toprule
+Order & $J(t)/b$ & $tJ'(t)/J(t)$ & $J(4)/J(1)$\\
+\midrule
+$U V U_2 V_2$ & $1+t$ & $t/(1+t)$ & $5/2$\\[3pt]
+$V U V_2 U_2$ & $t/(1+t)$ & $1/(1+t)$ & $8/5$\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+The mechanism is visible at the first pair. In units of $b$, prepending
+$U$ adds one to a finite limiting tail value $x$. Prepending $V$
+sends it to $tx/(t+x)$. The remaining three pairs force the respective
+inputs $t$ and $1$. Sections 7--8 of the proof supplement derive
+these limits and the derivatives by bounding every continuation.
+
+At $t=1$ both limiting slopes equal $1/2$. The slopes then move in
+opposite directions. The baseline informations already differ, so
+the example concerns the loss of order in the schedule summaries.
+The ratios grow without bound along this family. The example has a
+fixed number of steps and makes no appeal to a random-clock limit.

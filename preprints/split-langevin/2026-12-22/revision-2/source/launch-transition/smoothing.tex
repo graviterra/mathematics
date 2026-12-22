@@ -1,0 +1,317 @@
+% Include with \input after loading amsmath and amsthm and defining theorem, lemma and corollary.
+\section{How smoothing a non-Gaussian kick moves the transition}
+\label{sec:kick-smoothing}
+
+Does the half-power threshold depend on the bath? We change the law of
+the random velocity kick while retaining the split update and exact position
+observations. This is a sensitivity analysis of a numerical scheme.
+These altered kicks need not preserve a Maxwellian velocity law.
+
+Consider independent scalar observations
+\begin{equation}\label{eq:kick-model}
+ Y_j=b_j^\top\theta+X_j+s_j G_j,\qquad j\ge 1 .
+\end{equation}
+Here $\theta\in\mathbf R^d$ is unknown, the known rows $b_j^\top$ are
+uniformly bounded, $0\le s_j\le 1$, and all $X_j,G_j$ are independent.
+The $G_j$ are standard normal. Fix $0<\kappa<2$. The $X_j$ have common density
+\[
+ f(x)=C\,\lambda_\pm^{(\kappa+1)/2}
+       |x|^{\kappa-1} \exp(-\lambda_\pm x^2),\qquad
+ \pm x>0 ,
+\]
+with normalizing constant $C$ and positive $\lambda_+,\lambda_-$.
+Require $\lambda_+\ne\lambda_-$ when $\kappa=1$. The two half-line first
+moments cancel by scaling. The density has a pole for $\kappa<1$, a jump for
+$\kappa=1$ and a zero for $\kappa>1$. It is positive almost everywhere.
+The variance is finite. If the kick is divided by its standard deviation,
+multiply that observation by the same standard deviation to return to
+\eqref{eq:kick-model}. The row is rescaled by a factor bounded above and
+away from zero.
+
+For the split dynamics one can read the kicks back from positions using a
+fixed reference launch. The displacement of this reconstructed kick from
+the actual one is deterministic. In a scalar channel write $a_n,c_n$ for
+the drift lengths before and after the thermostat, $\alpha_n$ for its
+velocity multiplier, and $\sigma_n$ for the noise amplitude, with
+$c_n\sigma_n\ne0$. Number the steps from zero. If $\theta$ denotes the
+difference of the pre-thermostat launch positions, matching the first
+position gives velocity gap $-\theta/c_0$. Each succeeding matched step
+multiplies the gap by $-a_n/c_n$ as the common position forces cancel.
+Consequently the reference readout of kick $j\ge1$ has the form
+\eqref{eq:kick-model} with
+\[
+ b_j=-\frac{\alpha_j+a_j/c_j}{c_0\sigma_j}
+            \prod_{i=1}^{j-1}(-a_i/c_i).
+\]
+This reduction uses no Gaussian assumption. The omitted first readout,
+for kick zero, is an independent random variable with an almost everywhere
+positive translated density. Adjoining it preserves equivalence and
+singularity. The reference recursion is invertible by forward simulation.
+Multiple coordinates can be listed as successive scalar rows.
+
+Define
+\[
+ \psi_s(t)=\frac{t^2}{(s+|t|)^{2-\kappa}},\qquad
+ \psi_s(0)=0,\qquad
+ E_N(v)=\sum_{j=1}^N\psi_{s_j}(b_j^\top v),\qquad
+ K=\{v:\sup_N E_N(v)<\infty\}.
+\]
+
+\begin{theorem}[Smoothing the kicks]\label{thm:kick-smoothing}
+The set $K$ is a linear subspace. Record laws at $\theta$ and $\theta'$
+are mutually absolutely continuous if $\theta-\theta'\in K$ and mutually
+singular otherwise. A single Borel decoder recovers the orthogonal
+projection of $\theta$ onto $K^\perp$ for all $\theta$ simultaneously on
+one event of probability one in the noise variables.
+\end{theorem}
+
+\begin{corollary}[Two exponents]\label{cor:kick-power}
+In one dimension suppose $|b_j|\asymp j^{-p}$ and $s_j\asymp j^{-q}$
+for $p,q\ge0$. Exact recovery holds precisely when
+\[
+ p\le \min\left\{\frac{1}{\kappa},
+                  \frac{1+(2-\kappa)q}{2}\right\}.
+\]
+For $s_j=0$ throughout the boundary is $p=1/\kappa$. Any fixed positive
+smoothing restores the half-power boundary. All finite prefixes have
+equivalent laws throughout these regimes.
+\end{corollary}
+\begin{proof}
+For nonzero scalar $v$ the summands are comparable to
+$j^{-2p+(2-\kappa)\min(p,q)}$. Divergence includes the harmonic case.
+With zero smoothing the summands are $|b_j v|^\kappa$. Finite
+equivalence follows from positivity almost everywhere.
+\end{proof}
+
+\subsection{A uniform estimate for translated densities}
+
+Write $f_s$ for the density of $X+sG$ and
+$H_s(t)=1-\int\sqrt{f_s(x)f_s(x-t)}\,dx$ for its squared Hellinger
+distance from its translate. Constants below may depend on the fixed
+density.
+
+\begin{lemma}\label{lem:kick-hellinger}
+For every $L<\infty$, uniformly in $0\le s\le1$ and $|t|\le L$,
+\[
+ H_s(t)\asymp_L\psi_s(t).
+\]
+\end{lemma}
+\begin{proof}
+For $s=0$ and $0<|t|<1/4$, the integral of the squared difference of
+the two square roots over $|x|\le 2|t|$ is $O(|t|^\kappa)$ by the mass
+bound there. Outside that interval Cauchy--Schwarz on the translation
+segment bounds the integral by
+\[
+ t^2\int_{|x|\ge |t|}|(\sqrt f)'(x)|^2\,dx=O(|t|^\kappa).
+\]
+Indeed the squared derivative is $O(|x|^{\kappa-3})$ near zero on either
+side and is integrable at infinity. Convolution contracts Hellinger
+distance by Cauchy--Schwarz, so $H_s(t)\le C_1 |t|^\kappa$ for all $s$,
+enlarging $C_1$ for larger translations.
+
+For $s>0$ a second bound is $H_s(t)\le t^2 J(f_s)/8$, where
+$J(g)=\int (g')^2/g$ with zero contribution at common zeros. This follows
+by integrating the derivative of $\sqrt{f_s}$ along the translation
+segment. To bound $J(f_s)$ choose a smooth cutoff $0\le\chi\le1$ vanishing
+on $[-1,1]$ and equal to one outside $[-2,2]$. Decompose
+$f=u+w$ with $w(x)=f(x)\chi(x/s)^2$. Then
+$\int u=O(s^\kappa)$ and $J(w)=4\int|(\sqrt w)'|^2=O(s^{\kappa-2})$
+by the derivative bound and the cutoff derivative on $s<|x|<2s$.
+For the centered Gaussian density $\phi_s$ of variance $s^2$,
+\[
+ J(f_s)\le J(u*\phi_s)+J(w*\phi_s)
+ \le s^{-2}\int u+J(w)=O(s^{\kappa-2}).
+\]
+The first inequality is pointwise Cauchy--Schwarz. The next applies it
+inside each convolution, differentiating $\phi_s$ in the first and $w$
+in the second and then integrating. The lesser of the two upper bounds
+has the claimed order.
+
+For the lower bound take $t>0$ by symmetry of $H_s$. First consider
+$R=s+t\to0$. Along a subsequence let $u=t/R\to u_0\in[0,1]$.
+The measures
+\[
+ \nu_R(dz)=R^{1-\kappa} f_s(Rz)\,dz
+\]
+converge on continuous compactly supported tests to the convolution of
+$w_0(z)\,dz$, where $w_0(z)=C\lambda_\pm^{(\kappa+1)/2}|z|^{\kappa-1}$
+on the respective half-lines, with the centered Gaussian of standard
+deviation $1-u_0$ (a point mass at zero if $u_0=1$). Indeed, for a test
+$B$, integrate $\mathop{\rm E} B(z+(1-u)G)$ against
+$w_0(z)\exp(-\lambda_\pm R^2 z^2)\,dz$. The Gaussian tail gives an
+integrable majorant outside twice the support radius, and $w_0$ is
+locally integrable. Call the limit measure $\nu$.
+
+There is a smooth compactly supported $B$ for which
+\[
+ \lim_{R\to0}\int\frac{B(z)-B(z+u)}{u}\,d\nu_R(z)\ne0
+\]
+along this subsequence. For $u_0>0$, failure for all $B$ would make
+$\nu$ periodic with period $u_0$. For $u_0=0$, the quotient converges
+uniformly to $-B'$ on a common compact support, so failure would give
+zero distributional derivative and hence constant density.
+Neither is possible. For $\kappa\ne1$ the masses of unit intervals at
+$+\infty$ tend to zero or infinity according to the sign of $\kappa-1$.
+This follows by conditioning on a Gaussian displacement of size at most
+half the distance to the origin, with the remaining contribution
+exponentially small by the Gaussian tail and the polynomial growth of
+unit-interval masses. For $\kappa=1$ the limiting masses at the two ends
+are different.
+
+Set $P(x)=f_s(x)$ and $Q(x)=f_s(x-t)$. The last nonzero limit implies
+\[
+ \left|\int B(x/R)(P-Q)\,dx\right|\ge c R^\kappa u .
+\]
+On the other hand the square of the left side is bounded by
+$4H_s(t)\int B(x/R)^2(P+Q)\,dx=O(H_s(t)R^\kappa)$.
+Thus $H_s(t)\ge c' R^\kappa u^2=c'\psi_s(t)$ along the subsequence.
+A sequence with ratio tending to zero is impossible.
+
+Finally, on a compact set with $R$ bounded away from zero,
+$H_s(t)$ is continuous by $L^1$ continuity of Gaussian smoothing
+(including the approximate identity at zero) and of translations.
+For $t>0$ it is positive because a probability density cannot be periodic.
+If $t\to0$ while $s\to s_*>0$, use a smooth compactly supported $B$
+with $\int B' f_{s_*}\ne0$ and the same Cauchy--Schwarz bound at unit
+scale to get $H_s(t)\ge c'' t^2$. This covers every remaining limit.
+\end{proof}
+
+\subsection{From pairwise tests to one decoder}
+
+\begin{proof}[Proof of Theorem~\ref{thm:kick-smoothing}]
+For $a\ge1$ we have
+\[
+ a^\kappa E_N(v)\le E_N(av)\le a^2 E_N(v),\qquad
+ E_N(v+w)\le 4(E_N(v)+E_N(w)).
+\]
+The last estimate follows by bounding each absolute scalar sum by twice
+the larger summand. These inequalities and monotonicity under contraction
+make $K$ a linear subspace.
+
+The equivalence assertion follows from Kakutani's product criterion
+\cite{Kak} and Lemma~\ref{lem:kick-hellinger}.
+For completeness, let $L_N$ be the likelihood ratio of the first $N$
+observations at $\theta'$ relative to $\theta$. Under $\theta$,
+$\sqrt{L_N}$ has unit $L^2$ norm, and for $M>N$ its inner product
+with $\sqrt{L_M}$ is
+\[
+ \prod_{j=N+1}^M\left(1-H_{s_j}(b_j^\top(\theta'-\theta))\right).
+\]
+When $\theta'-\theta\in K$ the deficits are summable, so the square roots
+are Cauchy in $L^2$. Thus $L_N$ converges in $L^1$ to a density that gives
+the law at $\theta'$ on all cylinders and hence on all Borel sets.
+Interchanging the parameters proves equivalence. The decoder below gives
+singularity for all other pairs.
+
+\paragraph{A finite test.}
+We give the details since pairwise singularity alone would not construct
+the claimed decoder. We use bounded comparisons of square-root densities
+as in the testing approach to estimation of Baraud, Birgé and Sart
+\cite[Sect.~6]{BBS}.
+For a finite set of independent observations let $p_j,q_j,r_j$ denote
+the densities under two candidates and the truth. Put
+\[
+ D=\tfrac12\sum_j\int(\sqrt{p_j}-\sqrt{q_j})^2,\qquad
+ A=\tfrac12\sum_j\int(\sqrt{p_j}-\sqrt{r_j})^2 .
+\]
+Use the statistic $T=\sum_j T_j(Y_j)$ with
+$T_j=(\sqrt{q_j}-\sqrt{p_j})/(\sqrt{q_j}+\sqrt{p_j})$,
+taking a fixed finite positive density version at exceptional points.
+Select $q$ above the midpoint of the expectations under $p$ and $q$ and
+$p$ below, breaking ties in a fixed order. Direct multiplication gives
+$\mathop{\rm E}_q T-\mathop{\rm E}_p T=2D$. Also
+\[
+ \sum_j\int T_j^2p_j\le2D,\qquad
+ \sum_j\int T_j^2r_j\le4D+4A,\qquad
+ |\mathop{\rm E}_r T-\mathop{\rm E}_p T|
+ \le \sqrt{2A(12D+8A)} .
+\]
+The second estimate uses $r_j\le2p_j+2(\sqrt{r_j}-\sqrt{p_j})^2$ and
+$|T_j|\le1$. The third follows by factoring $r_j-p_j$ and applying
+Cauchy--Schwarz. If $A\le D/1000$ and $D>0$, the true expectation lies
+at least $D/2$ below the threshold. The variance is at most $5D$ and
+each centered summand is bounded in absolute value by two. Bernstein's
+inequality bounds the probability of selecting $q$ by $\exp(-D/50)$.
+The reversed bound holds when the truth is close to $q$ instead.
+
+\paragraph{Finite nets with controlled numbers of competitors.}
+The spans of the rows in successive infinite tails eventually stabilize
+at a space $U$. All directions in $U^\perp$ belong to $K$. Ignore the
+finite initial segment before stabilization. If $U$ is zero the constant
+decoder suffices. Otherwise choose a finite block spanning $U$ and solve
+on a basis of its rows to obtain an anchor
+$Z=P_U\theta+W$, where $P_U$ denotes orthogonal projection and the error
+$W$ is independent of all subsequent observations. In those observations
+subtract $b_j^\top Z$. Their new parameter in $U$ is
+$u=P_U\theta-Z=-W$, independent of the subsequent noise.
+Reindex this remaining sequence from one and use $E_N$ for its partial
+sums. Removing finitely many terms leaves $K$ unchanged. For all
+sufficiently large $N$ the first $N$ remaining rows span $U$.
+
+Fix an integer $m\ge1$. In the closed radius-$m$ ball of $U$ take a
+deterministic maximal net of points separated by $E_N(x-y)>1$.
+Compactness and continuity ensure finiteness, and every point of the ball
+has a net point within energy one. The number of net points within
+energy $R\ge1$ of any point is at most $C_d(R+1)^{d/\kappa}$, with the
+constant also allowed to depend on $\kappa$. Indeed translates of
+$\{v\in U:E_N(v)\le1/16\}$ around these points are disjoint and contained
+in a translate of $\{v\in U:E_N(v)\le4(R+1)\}$. The smaller set has
+positive finite volume because the rows span $U$. Dilating it by
+$[64(R+1)]^{1/\kappa}$ covers the larger set by the scaling bounds.
+Volume comparison proves the claim.
+
+Test each pair of net points. For each point take the largest energy
+distance to a point defeating it, assigning zero if none does.
+Let $\widehat u$ minimize that number with deterministic ties. For each
+$u$ in the ball fix a net point $x$ with $E_N(u-x)\le1$.
+By Lemma~\ref{lem:kick-hellinger} and bounded rows the test against any
+other point $y$ has $A\le C_m$ and $D\ge c_m E_N(y-x)$.
+Consequently the probability that some $y$ with $E_N(y-x)>R$ defeats
+$x$ is at most $C_m'\exp(-c_m' R)$ for $R$ large enough, uniformly in
+$N$ and $u$. This follows by summing the exponential test bound over
+integer energy shells using the polynomial count. Outside that event
+$\widehat u$ lies within energy $R$ of $x$, since every more distant
+point lost to $x$. In particular,
+\begin{equation}\label{eq:kick-net}
+ \Pr_u\{ E_N(\widehat u-u)>4(R+1)\}
+       \le C_m'\exp(-c_m'R).
+\end{equation}
+
+\paragraph{One event for all launches.}
+Choose $R_m$ making the last bound at most $2^{-m}$. On
+\[
+ \{v\in U:\|v\|\le2m,\ \|P_{K^\perp}v\|\ge 1/m\}
+\]
+the continuous functions $E_N$ increase to infinity uniformly by
+compactness. Choose deterministic increasing $N_m$ so that every point
+there has energy greater than $4(R_m+1)$.
+Apply the radius-$m$ net estimator to the centered data through $N_m$.
+Conditionally on $W$, the parameter $-W$ belongs to these balls eventually.
+The summable bound and Borel--Cantelli give
+$P_{K^\perp}(\widehat u+W)\to0$ almost surely. All centered data and
+the error $W$ are functions of the noise alone. Hence the limit of
+$P_{K^\perp}(Z+\widehat u)$ recovers $P_{K^\perp}\theta$ simultaneously
+for every $\theta$ on that same event. Assigning zero off the Borel
+convergence set gives a Borel decoder. Different decoded constants
+separate the laws, as claimed.
+\end{proof}
+
+\paragraph{Finite precision of estimation.}
+In the scalar model \eqref{eq:kick-model} with $K=\{0\}$, define
+$\rho_N>0$ by $E_N(\rho_N)=1$ using all $N$ rows for sufficiently large
+$N$. This solution is unique and tends to zero. On any fixed interval
+$[-m,m]$ with $m\ge1$ the minimax expected absolute error is comparable to
+$\rho_N$. For the upper bound use the net estimator directly on this
+interval without anchoring. Since $E_N(t\rho_N)\ge t^\kappa$ for
+$t\ge1$, integrating \eqref{eq:kick-net} gives the upper bound.
+For the lower bound compare $0$ with $\epsilon\rho_N$ for small fixed
+$\epsilon>0$. The squared Hellinger distance of the product laws is at
+most the sum of the marginal deficits, bounded by $C_m\epsilon^\kappa$.
+Cauchy--Schwarz bounds total variation by the square root of twice this
+quantity, hence by $1/2$ for sufficiently small $\epsilon$. The optimal
+equal-prior error is therefore at least $1/4$. Choosing the nearer
+parameter from any estimator gives a test that can err only if its
+absolute error is at least $\epsilon\rho_N/2$, proving the lower bound.
+For unsmoothed kicks this yields
+$\rho_N=(\sum_{j\le N}|b_j|^\kappa)^{-1/\kappa}$.
+For this unsmoothed power schedule at $p=1/\kappa$ the error decreases only as $(\log N)^{-1/\kappa}$.

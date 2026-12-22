@@ -1,0 +1,457 @@
+\section{How much of a timing bias can the response reveal?}
+\label{sec:bias}
+
+Here the unknown is a parameter of the \emph{schedule distribution}.
+Imagine receiving a report of launch precision at several noise levels
+for one common schedule. The reported precision is conditional on the
+schedule. The schedule itself is withheld. This differs from estimating
+a launch velocity from a sample of molecular positions.
+
+Write $W_t=B_t+\delta t$ for Brownian motion of unit variance rate with
+drift $\delta$. At the first time $\tau_c$ its range reaches $c$, let
+$A(c)$ be its running maximum and $I(c)$ the active slope of $A$,
+equal to one at an expanding maximum. Use the outgoing slope at turns.
+Let $P_\delta$ be the law of the entire continuous curve $A$ on $c>0$.
+The range variables below are the maximal ranges of Tanr\'e and
+Vallois \cite[Theorem~2.2 and Remark~2.3]{TV}. We use their laws
+to calculate the likelihood of an observed curve.
+
+Our results distinguish three observations. One bit suffices for an
+optimal decision between opposite biases at a prescribed range. Over
+all ranges, the entire sequence of turns is minimal sufficient for
+estimating a positive bias, yet carries finite Fisher information.
+For the prelimit precision, the available information depends sharply
+on how finely one reads the curve. The clock time of the ultimate
+minimum gives a benchmark for the information retained by the limit.
+
+\subsection{The sign of a bias}
+
+For $\delta>0$ the switch rates per unit range, from upper to lower
+and from lower to upper respectively, are
+\[
+ q_+(c)=\frac{2\delta}{\exp(2\delta c)-1},\qquad
+ q_-(c)=q_+(c)+2\delta .
+\]
+Indeed, starting at the upper end at range $c$, the probability of
+remaining there as the growing end until range $d>c$ is
+$(1-\exp(-2\delta c))/(1-\exp(-2\delta d))$. This is the exit
+probability before hitting the old minimum. Reflect for the other end,
+differentiate in $d$ at $c$, and restart at each turn. The formulas
+have the common zero-drift limit $1/c$. The turn process at nonzero
+drift is not Poisson \cite[Remark~2.3]{TV}.
+
+\begin{theorem}[One decision at a prescribed range]\label{thm:onebit}
+For equal prior probabilities of $\delta$ and $-\delta$, $\delta>0$,
+the test choosing positive drift when $I(C)=1$ is optimal for the
+entire curve through $C$, even for the Brownian path stopped at
+$\tau_C$. Its error probability is
+\[
+ \frac{1+(t-1)\exp(t)}{(\exp(t)-1)^2},\qquad t=2\delta C.
+\]
+\end{theorem}
+\begin{proof}
+Under negative drift the likelihood ratio for positive drift through
+time $u$ is $\exp(2\delta W_u)$ by the Gaussian increment densities.
+Stop this martingale at $\tau_C$, using $|W_{u\wedge\tau_C}|\le C$
+and almost sure finiteness of the stopping time. At this deterministic
+range the path almost surely stops at a strictly positive maximum
+or a strictly negative minimum. The sign gives the stated test and
+the left derivative of $A$ reads it. Indeed there is almost surely no
+switch at $C$, by the continuous exit laws.
+
+Under positive drift $A(C)\ge x$ for $0<x<C$ precisely up to null
+events when $W$ reaches $x$ before $x-C$. Hitting the latter first
+makes a lower minimum immediately, precluding the upper target before
+the range stops. The exit formula gives density
+$2\delta\exp(2\delta x)/(\exp(2\delta C)-1)$ on $(0,C)$.
+Thus $\E_\delta A(C)=C/(1-\exp(-2\delta C))-1/(2\delta)$.
+Differentiating this expectation gives $\Prob_\delta\{I(C)=1\}$
+by the unit Lipschitz bound. Reflection gives the same error under
+negative drift.
+\end{proof}
+
+For a clock with scaled partial sums converging to $W$ on compact
+time intervals and $N/L^2\to\infty$, the response argument at fixed
+$C$ applies unchanged. Its path conditions have probability one
+under either drift by absolute continuity on every finite time interval,
+then exhaustion over integer times. Thus the bit
+\[
+ \mathbf 1\{J_N(\exp(-CL)/2)>2J_N(\exp(-CL))\}
+\]
+attains this error in the limit. Optimality here refers to the stopped
+Brownian experiment and equal-prior sign loss. The decision rule is
+independent of the magnitude of the bias. It remains optimal for
+any common prior on its positive magnitude under the two signs,
+with error obtained by averaging the formula above.
+
+\subsection{The likelihood of all turns}
+
+For positive drift there is almost surely a last switch, after which
+the upper end grows forever. Write the successive switch ranges in
+\emph{decreasing} order as $R_1>R_2>\cdots\downarrow0$. On each
+bounded physical time interval the drifted and centered path laws
+are equivalent. Hence the usual local finiteness away from zero and
+accumulation at zero persist. The ultimate minimum occurs at finite
+time since $W_t\to+\infty$. This gives the last switch when the
+subsequent ascent returns to the preceding maximum. The curve and
+the ordered sequence determine each other, by taking slope changes
+in one direction and integrating alternating slopes in the other.
+In particular
+\[
+ S=\lim_{c\to\infty}(c-A(c))
+   =R_1-R_2+R_3-\cdots=-\inf_{t\ge0}W_t
+\]
+has exponential law of rate $2\delta$ by the exit formula.
+Negative drift reflects the curve to $c-A(c)$. The eventual slope,
+or perpetual switching for zero drift, identifies the sign class.
+
+\begin{theorem}[Finite information in the whole limiting curve]
+\label{thm:bias-info}
+For $\delta,\eta>0$ the laws $P_\delta,P_\eta$ are equivalent.
+With $f(u)=u/\sinh u$ and $f(0)=1$ their likelihood ratio is
+\begin{equation}\label{eq:bias-likelihood}
+ \frac{dP_\delta}{dP_\eta}
+ =\frac{\delta}{\eta}\exp(-(\delta-\eta)S)
+   \prod_{j\ge1}\frac{f(\delta R_j)}{f(\eta R_j)} .
+\end{equation}
+The sequence of all switch ranges is minimal sufficient up to null
+sets. The Fisher information about $\delta$ in one curve is
+\[
+ \boxed{\quad \mathcal I(\delta)=\frac{\zeta(3)+1/6}{\delta^2} .\quad}
+\]
+The terminal offset $S$ alone gives $1/\delta^2$.
+\end{theorem}
+
+\begin{proof}
+Tanr\'e and Vallois give the joint density of the first $n$ ranges
+and the mean counting measure \cite[Eqs.~(2.3), (2.5)]{TV}.
+In our notation the latter is
+\[
+ \nu_\eta(dx)=\eta^2 x\,(\sinh(\eta x))^{-2}\,dx .
+\]
+Consequently $\sum_j R_j^2<\infty$ almost surely and the log of the
+displayed product converges absolutely. To see how the infinite
+likelihood follows, put
+\[
+ g_\pm(u)=\frac{\exp(\pm 2u)-1\mp2u}{\sinh^2 u},\qquad
+ g_\pm(0)=2 .
+\]
+Dividing the two finite densities gives
+\[
+ \frac{\delta}{\eta}
+ \exp\left((\delta-\eta)\sum_{j<n}(-1)^jR_j\right)
+ \prod_{j<n}\frac{f(\delta R_j)}{f(\eta R_j)}
+ \frac{g_{(-1)^n}(\delta R_n)}{g_{(-1)^n}(\eta R_n)} .
+\]
+The last quotient tends to one. For $\delta\ge\eta$ it is bounded
+since $g_+(u)\to4$ and $g_-(u)\sim8u\exp(-2u)$ at infinity. Also,
+the alternating partial sum is nonpositive and $f$ decreases on
+the positive axis. Dominated convergence under $P_\eta$ therefore
+proves \eqref{eq:bias-likelihood} on cylinders, hence on the entire
+sequence. The limit is strictly positive, so inversion covers the
+other ordering. In particular $dP_\delta/dP_\eta\le\delta/\eta$
+when $\delta\ge\eta$.
+
+\topic{Minimality.}
+Any sufficient statistic must make the likelihood ratios to $P_1$
+measurable for all positive rational $\delta$, up to a common null
+set. For such a sequence of ratios, $\delta$ divided by the likelihood
+ratio extends to an entire function of the complex variable $\delta$,
+proportional to
+\[
+ \exp(\delta S)\prod_{j\ge1}\frac{\sinh(\delta R_j)}{\delta R_j}.
+\]
+Local uniform convergence follows from square summability, and the
+product is nonzero away from the zeros of its factors. The nearest
+zero on the positive imaginary axis is at $i\pi/R_1$. Dividing out
+the corresponding factor and repeating recovers every $R_j$.
+This separation is measurable. The map from decreasing positive
+square-summable sequences to their countable lists of likelihood
+ratios is Borel and injective, hence has a Borel inverse on its image.
+Thus every sufficient statistic recovers the sequence almost surely.
+
+\topic{Information.}
+On any compact parameter interval in $(0,\infty)$ choose a reference
+$\eta$ below it. With $H=S+\sum_j\min(R_j^2,R_j)$ the likelihood
+is bounded by $C\exp(-bH)$ for some $b>0$, while the first two
+derivatives of its logarithm are bounded in absolute value by
+$C(1+H)$. Indeed $\log f(\delta x)-\log f(\eta x)$ is negative for
+$x>0$, of order $-x^2$ near zero and $-x$ at infinity, uniformly on
+the interval. The derivative bounds follow from
+$\partial_\delta\log f(\delta x)=1/\delta-x\coth(\delta x)$ and its
+derivative. These bounds allow two differentiations of the integral
+of the likelihood and differentiation of its square root in $L^2$.
+The information is the expected negative second log derivative, so
+the mean counting measure gives
+\[
+ \delta^2\mathcal I(\delta)
+ =1+\int_0^\infty x h(x)\bigl(1-x^2h(x)\bigr)\,dx,\qquad
+ h(x)=(\sinh x)^{-2}.
+\]
+Since $h''=4h+6h^2$, integration by parts on $[a,\infty)$ gives
+\[
+ \int_a^\infty xh(x)(1-x^2h(x))\,dx
+ =\frac{a^3 h'(a)-3a^2h(a)}6+
+    \frac23\int_a^\infty x^3 h(x)\,dx.
+\]
+The boundary term tends to $-5/6$. The expansion
+$h(x)=4\sum_{k\ge1} k\exp(-2kx)$ makes the second term tend to
+$\sum_{k\ge1}k^{-3}=\zeta(3)$. The exponential density of $S$ gives
+its separate information.
+\end{proof}
+
+\topic{A check from the switch rates.}
+Write $x=\delta c$, $b=\coth x$ and $p=(1+b-xh(x))/2$. By the
+one-bit calculation $p$ is the probability of upper expansion.
+For a jump out of the upper or lower state the respective log-rate
+derivatives with respect to $\log\delta$, at fixed range, are
+$1-x(b+1)$ and $1-x(b-1)$. Multiplying their squares by the expected
+jump counts per unit $x$ gives
+\[
+ H(x)=p(b-1)(1-x(b+1))^2+(1-p)(b+1)(1-x(b-1))^2 .
+\]
+This local computation can be checked on any closed subinterval
+of positive ranges. On a small range increment of length $dc$ the
+conditional probability of one jump is $q_\pm(c)\,dc+O(dc^2)$,
+and of two or more is $O(dc^2)$, uniformly on that interval.
+The no-jump log-probability derivative is $O(dc)$, and successive
+conditional scores are orthogonal since their conditional means vanish.
+The initial state contributes separately. Its Bernoulli information
+tends to zero as the starting range decreases to zero, since
+$p=1/2+O(x)$ and $x p'(x)=O(x)$ there.
+
+The agreement with the preceding likelihood calculation is exact.
+Using $b^2=1+h$ and $h'=-2bh$ gives
+\[
+ H(x)-xh(x)(1-x^2h(x))=-\frac{d}{dx}\bigl(x^2h(x)\bigr).
+\]
+The endpoint values of $x^2h(x)$ are one and zero. The additional
+one in the curvature calculation is precisely this boundary term.
+Both integrals therefore give $\zeta(3)+1/6$ on the log-drift scale.
+
+\subsection{How much elapsed time does the curve retain?}
+
+Let $\rho$ be the time of the ultimate minimum of $W$ for
+$\delta>0$. This is a retrospective time. One cannot recognize it
+as it occurs. The path through $\rho$ determines the entire curve
+since after $\rho$ the range grows only at the upper end.
+Tanr\'e and Vallois give a decomposition of the path conditional
+on successive extrema \cite[Theorem~2.4]{TV}. The likelihood gives
+a short route to the conditional law of the total time.
+
+\begin{corollary}[Time of the ultimate minimum]\label{cor:bias-time}
+Given the curve under drift $\delta>0$, $\rho$ has the law of
+a sum of conditionally independent exponential variables
+\[
+ \rho\ \big|\ A\ \stackrel{\rm law}{=}
+ \sum_{j,k\ge1} E_{jk},\qquad
+ \operatorname{rate}(E_{jk}\mid A)
+ =\tfrac12\left(\delta^2+\frac{\pi^2k^2}{R_j^2}\right).
+\]
+The Brownian path through $\rho$ has Fisher information
+$3/(2\delta^2)$. The curve retains a fraction
+$\tfrac23(\zeta(3)+1/6)$, about $91.25\%$, and
+\[
+ \E_\delta\big[\Var_\delta(\rho\mid A)\big]
+ =\frac{4/3-\zeta(3)}{\delta^4}.
+\]
+\end{corollary}
+
+\begin{proof}
+Use the decomposition at the minimum \cite[Proposition~3.1]{TV}.
+Conditional on $S=s$, the initial path through $\rho$ has the law
+of Brownian motion of drift $-\delta$ until first hitting $-s$.
+For $\gamma\ge\delta$ the likelihood ratio of drift $-\gamma$
+to $-\delta$ at this hit is
+$\exp((\gamma-\delta)s-(\gamma^2-\delta^2)\rho/2)$.
+The stopped exponential martingale is bounded by
+$\exp((\gamma-\delta)s)$ for fixed $s$. Multiplying by the
+ratio of the exponential densities of $S$ gives the path likelihood
+\[
+ \frac{\gamma}{\delta}
+ \exp\left(-(\gamma-\delta)S-\tfrac12(\gamma^2-\delta^2)\rho\right).
+\]
+Condition on $A$ and compare with \eqref{eq:bias-likelihood}.
+For $\lambda\ge0$, $\gamma=\sqrt{\delta^2+2\lambda}$, this gives
+\[
+ \E_\delta[\exp(-\lambda\rho)\mid A]
+ =\prod_{j\ge1}\frac{f(\gamma R_j)}{f(\delta R_j)}
+ =\prod_{j,k\ge1}\left(1+\frac{2\lambda}
+ {\delta^2+\pi^2 k^2/R_j^2}\right)^{-1}.
+\]
+The last equality uses Euler's product for $\sinh$. Square summability
+of the ranges ensures the exponential sum has finite conditional
+mean. Taking rational $\lambda$ and then using continuity proves
+the conditional law.
+
+The hit has mean $s/\delta$ given $S=s$, for example by
+differentiating the conditional likelihood identity at
+$\gamma=\delta$ from the right. Hence $\E_\delta\rho=1/(2\delta^2)$.
+The path score is $1/\delta-S-\delta\rho$ and the expected
+negative second derivative of the log likelihood is
+$1/\delta^2+\E_\delta\rho$. These differentiations and conditioning
+of the score are justified by using a fixed reference drift below
+the parameter interval, so the path likelihood decays exponentially
+in both $S$ and $\rho$. The curve score is the conditional mean
+of the path score. By conditional variance decomposition the loss
+of information is $\delta^2\E_\delta[\Var_\delta(\rho\mid A)]$,
+giving the formula.
+\end{proof}
+
+\subsection{What survives finite resolution?}
+
+For integers $L\ge3$ let $N=N_L\ge L^3+1$ be finite, $\alpha$ fixed
+and known, and the log ratios $X_i=\log r_i$ independent with
+\[
+  \Prob_\delta(X_i=1)=\frac{1+\delta/L}{2},\qquad
+  \Prob_\delta(X_i=-1)=\frac{1-\delta/L}{2},\qquad 1\le\delta\le2.
+\]
+Write $H_L(c)=(2L)^{-1}\log J_N(\exp(-cL))$ for this schedule.
+The usual diffusive scaling of the partial sums gives the drifted
+Brownian motion above, since the centered increments are bounded
+with variances tending to one. We ask whether observing $H_L$ for
+inference about $\delta$ can be replaced by observing $A$.
+
+For experiments $U,V$ on this parameter interval define the directed
+comparison error
+\[
+ d(U,V)=\inf_K\sup_\delta \|K U_\delta-V_\delta\|_{\rm TV},
+ \qquad \|\mu-\nu\|_{\rm TV}=\sup_E|\mu(E)-\nu(E)| .
+\]
+Here $K$ ranges over randomized procedures taking a $U$ observation
+to the observation space of $V$ without knowing $\delta$. Let $P$
+denote observation of the entire limiting curve. Consider two ways
+to report finite precision curves.
+\begin{itemize}
+\item $Q_L$ reports one exact value $H_L(c)$ at a fixed $c\in[1,4]$.
+\item $G_L$ reports $m_L=\lfloor L^{1/2}\rfloor$ values
+\[
+ Y_j=H_L(j/L^{1/4})+\rho_L Z_j,\qquad
+ 1\le j\le m_L,\quad \rho_L=L^{-1/2},
+\]
+where the $Z_j$ are independent standard normals independent of the
+schedule. The errors here are added to the reported log precision.
+\end{itemize}
+
+\begin{theorem}[Two resolutions of the same response]\label{thm:bias-resolution}
+Outside a countable set of choices of $c$,
+\[
+ d(P,Q_L)\longrightarrow1,\qquad d(Q_L,P)\longrightarrow0 .
+\]
+The noisy panels satisfy
+\[
+ d(P,G_L)\longrightarrow0,\qquad d(G_L,P)\longrightarrow0.
+\]
+\end{theorem}
+
+\begin{proof}
+\topic{Exact reading.}
+By Section~\ref{sec:inverse} different finite binary schedules give
+different rational functions of the displacement variance. Thus,
+for each $L$, distinct schedules can agree at only finitely many
+$c$'s. Take the union over $L$. Off that countable set the reading
+recovers the schedule, giving the unbiased estimator
+$\widehat\delta=L\sum_{i=0}^{N-1}X_i/N$ of variance at most $L^2/N$.
+Conversely, for any randomized estimator based on $P$ its probability
+of estimating $\delta$ within $a>0$, averaged over uniform
+$\delta\in[1,2]$, is at most $4a$. Indeed $P_\delta\le2P_1$ by
+\eqref{eq:bias-likelihood}, and a given estimate covers an interval
+of length at most $2a$. Applying this bound to any simulation of the
+exact reading followed by $\widehat\delta$, Chebyshev's inequality
+yields
+\[
+ d(P,Q_L)\ge 1-4a-\frac{L^2}{Na^2}.
+\]
+Take $a=(L^2/N)^{1/3}$. In the reverse direction, clip the estimate
+to $[1,2]$ and draw a curve at that drift. This works uniformly by
+consistency and the uniform total variation continuity of
+$\delta\mapsto P_\delta$ on $[1,2]$, which follows by domination
+and continuity in \eqref{eq:bias-likelihood}.
+
+\topic{Coupling on growing intervals.}
+For $C=L^{1/4}$ we can couple the actual and limiting curves with
+\begin{equation}\label{eq:bias-coupling}
+ \sup_{0<c\le C}|H_L(c)-A(c)|=O((\log L)/L)
+\end{equation}
+outside an event of probability $O(L^{-1/2})$, uniformly in $\delta$.
+Embed a walk in $W$ by waiting for each move of distance $1/L$ from
+the preceding sampled value. The signs are independent by strong
+Markov, and positive with probability $(1+\tanh(\delta/L))/2$ by
+the exit formula. Its difference from the clock probability is
+$O(L^{-3})$. The one-step squared Hellinger distance is $O(L^{-6})$
+since both probabilities stay away from zero and one. Multiplying
+Hellinger affinities gives total variation $O(L^{-3/2})$ on the
+first $M=L^3$ signs. Couple these blocks to agree with probability
+at least one minus this error and extend the clock independently.
+
+Write $S_j=\sum_{i<j}X_i$, $S_0=0$. With $k_*=\lceil CL\rceil$
+the clock reaches range $k_*$ by time $M$ except with probability
+at most $2k_*^2/M$. Indeed $S_j-\min_{i\le j}S_i$ is a reflected
+walk whose square has expected increment at least $1/2$ until
+hitting $k_*$. Stop at the lesser of that hit and $M$. Its expected
+stopping time is at most $2k_*^2$ and the range hits no later.
+
+On success in both comparisons take any $0<c\le C$. At the first
+index $t$ attaining range $k=\lceil cL\rceil$ let $m,b$ be the
+running minimum and maximum of the walk. Through the corresponding
+embedding time the Brownian path stays in
+$[(m-1)/L,(b+1)/L]$ and attains range at least $c$. Thus
+\[
+ c+(m-1)/L\le A(c)\le(b+1)/L,\qquad |A(c)-b/L|\le2/L.
+\]
+To bound the actual precision put $e=\exp(-2cL)$ and use the
+one-step formula, valid with constants independent of $c,L$,
+\[
+ \max\left(\kappa,\frac{r^2x}{1+ex}\right)
+ \le T_{r,e}(x)\le K_0+r^2\min(x,1/e),\qquad x\ge0 .
+\]
+Here $\kappa>0$ exists by monotonicity and the finite alphabet.
+The second lower bound drops the velocity cost and the upper bound
+uses next gap $-r$ or zero for unit incoming gap.
+Iterating gives, for $0\le u<N$, $1\le w\le N$,
+\[
+ J_N^{-1}\le\kappa^{-1}\exp(-2S_u)+e\sum_{j=1}^u\exp(-2S_j),
+ \qquad
+ J_N\le K_0\sum_{i<w}\exp(2S_i)+\exp(2S_w)/e .
+\]
+Choose $u\le t$ attaining $b$ and $w\le t$ attaining $m$ if $m<0$,
+taking $w=1$ if $m=0$. Since $t\le M<N$ and $k-1<cL\le k$,
+$J_N/\exp(2b)$ and its reciprocal are bounded by a constant times
+$M+1$. This proves \eqref{eq:bias-coupling} simultaneously at all
+the indicated levels.
+
+\topic{Noisy readings.}
+Let $\widetilde G_L$ be the same noisy observations made on $A$.
+Conditional on coupled curves the Gaussian shifts have total
+variation at most the Euclidean distance of their means divided
+by $2\rho_L$. Hence
+\[
+ \sup_\delta\|G_{L,\delta}-\widetilde G_{L,\delta}\|_{\rm TV}
+ =O\left(L^{-1/2}+\frac{\sqrt{m_L}\log L}{L\rho_L}\right)=o(1).
+\]
+We can generate $\widetilde G_L$ from $P$ directly.
+
+For the converse use the conditional law of $A$ given the noisy
+panel $Y$ from $\widetilde G_L$ at reference drift one. Such a
+kernel exists on these standard Borel spaces. Writing
+$p_\delta=dP_\delta/dP_1$, its error applied to the panel at
+drift $\delta$ is bounded by
+\[
+ \E_1\big|p_\delta(A)-\E_1[p_\delta(A)\mid Y]\big|.
+\]
+Indeed the true joint law has density $p_\delta(A)$ relative to
+the reference joint law, while the regenerated joint law has density
+$\E_1[p_\delta(A)\mid Y]$. By total variation continuity the family
+$\{p_\delta\}$ is compact in $L^1(P_1)$. For any tolerance we can
+therefore approximate every member within that tolerance by one of
+finitely many bounded Lipschitz functions of finitely many fixed
+evaluations of $A$. Such functions are dense since the evaluations
+at positive rational levels generate the curve sigma field and
+bounded Lipschitz functions are dense for finite-dimensional laws.
+Replace those evaluations by the nearest noisy readings. Each
+replacement has vanishing $L^1$ error by the unit Lipschitz bound,
+the shrinking mesh, growing range and $\rho_L\to0$. Conditional
+expectation contracts $L^1$, so the displayed bound tends to zero
+uniformly in $\delta$. Transferring this kernel to $G_L$ by the
+preceding total variation estimate completes the proof.
+\end{proof}

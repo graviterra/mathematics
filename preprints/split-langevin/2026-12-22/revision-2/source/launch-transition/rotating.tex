@@ -1,0 +1,224 @@
+\section{The direction of a timing error matters}
+\label{sec:rotating}
+
+Two schedules can have the same drift eigenvalues at every step
+and turn their axes through the same unsigned angles, yet reveal
+different amounts of the launch. In the example below one schedule
+makes all record laws equivalent. The other allows exact recovery
+of one real coordinate. We first construct a decoder for general
+matrix drifts. We then follow a vector close to the slowly turning
+axis. Its lag behind that axis determines the loss of information,
+and area contraction shows why a single vector suffices.
+
+\subsection{Matrix drifts and a decoder}
+
+In $\mathbb R^d$ take the update
+\begin{align*}
+ w_n&=v_n+f_n(q_n), & t_{n+1}&=D_n w_n+\Sigma_n\xi_n,\\
+ q_{n+1}&=q_n+A_n w_n+B_n t_{n+1},&
+ v_{n+1}&=t_{n+1}+g_n(q_{n+1}).
+\end{align*}
+All matrices and Borel kick fields are known and fixed in advance,
+$B_n$ and $\Sigma_n$ are invertible, and the $\xi_n$ are independent
+standard Gaussian vectors. We observe $q_1,q_2,\ldots$ in full.
+Write
+\[
+ u=B_0^{-1}(q_0+A_0w_0),\qquad
+ R_n=B_n^{-1}A_n,\quad P_0=I,\quad P_n=R_nP_{n-1}\quad(n\ge1).
+\]
+Define the matrices and subspace
+\[
+ T_n=\Sigma_n^{-1}(D_n+R_n)P_{n-1},\quad
+ H_N=\sum_{n=1}^N T_n^\top T_n,\quad
+ K=\{a:\sup_N a^\top H_Na<\infty\}.
+\]
+Let $\Pi$ be the orthogonal projection onto $K^\perp$.
+
+\begin{theorem}[Observable subspace]\label{thm:matrix-visibility}
+Two record laws are equivalent exactly when their values of $\Pi u$
+agree. Otherwise they are mutually singular. One Borel decoder recovers
+$\Pi u$ on a common event of bath probability one for every launch.
+A measurable launch question can be recovered almost surely for
+every launch exactly when it is constant on the fibres of $\Pi u$.
+The limit $C=\lim_N(I+H_N)^{-1}$ exists and has range $K$.
+\end{theorem}
+
+\begin{proof}
+Reconstruct the noise from the observed positions using the reference
+launch $q_0=w_0=0$. Given a current state and the next position, solve
+first for $t_{n+1}$ and then for $\xi_n$. These operations are Borel,
+and replay inverts them. Denote the reconstructed noise by
+$\widehat\xi_n$. The true minus reference gap in $w_1$ is $-u$.
+Thereafter the kicks cancel at matched positions, so the gap in
+$w_n$ is $(-1)^nP_{n-1}u$ for $n\ge1$. Thus a Borel bijection sends
+the observations to
+\begin{align*}
+ \widehat\xi_0&=\xi_0+\Sigma_0^{-1}(D_0w_0+u),\\
+ Y_n&=(-1)^n\widehat\xi_n=T_nu+\epsilon_n,\qquad
+ \epsilon_n=(-1)^n\xi_n\quad(n\ge1).
+\end{align*}
+The first vector contributes finite translation energy. The Gaussian
+shift criterion gives the asserted comparison of laws.
+
+Set $C_N=(I+H_N)^{-1}$ with $C_0=I$. These matrices decrease in the
+positive semidefinite order and converge to $C$. For $m\le N$,
+$C_NH_mC_N\le C_N-C_N^2\le I$. Passing to the limit at fixed $m$ shows
+that $\operatorname{ran}C\subseteq K$. Conversely, for $0\ne a\in K$,
+Cauchy--Schwarz gives
+\[
+ a^\top C a\ \ge\
+ \frac{\|a\|^4}{\|a\|^2+\sup_N a^\top H_Na}>0.
+\]
+Thus $C$ is injective on $K$ and its range equals $K$.
+
+The estimator
+\[
+ \widehat u_N=\Pi C_N\sum_{n=1}^N T_n^\top Y_n
+\]
+converges almost surely along the whole sequence. To see this, put
+$Z_N=C_N(\xi_0+\sum_{n=1}^N T_n^\top\epsilon_n)$.
+For $m\le N$, $\operatorname{Cov}(Z_m,Z_N)=C_N$.
+The Gaussian increments $Z_n-Z_{n+1}$ are therefore independent and
+their covariance matrices sum to $I-C$. The finite-variance series
+criterion gives almost sure convergence. Since
+$\mathbb E\|\Pi Z_N\|^2=\operatorname{tr}(\Pi C_N\Pi)\to0$, the
+projected limit is zero. Now
+\[
+ \widehat u_N-\Pi u=\Pi Z_N-\Pi C_N(\xi_0+u).
+\]
+The same event works for every $u$. Taking the limit where it exists
+and zero elsewhere defines a Borel decoder. Equivalent laws force any
+recoverable question to be constant on each fibre. A Borel section for
+$y\in K^\perp$ is $q_0=B_0y,\ v_0=-f_0(q_0)$, proving sufficiency.
+\end{proof}
+
+\subsection{A rotating split with constant eigenvalues}
+
+In the plane let $0<\rho<1$ and let $R_n$ have eigenvalues $1,\rho$
+in the orthonormal frame at angle $\phi_n$ for $n\ge1$.
+Take $D_n=\alpha I$, $\Sigma_n=\sigma I$ with
+$0<\alpha<1$, $\sigma>0$. A fixed total drift $hI$, $h>0$, is
+realized by the positive definite matrices
+\[
+ B_n=h(I+R_n)^{-1},\qquad A_n=hI-B_n\quad(n\ge1),\qquad
+ A_0=B_0=(h/2)I .
+\]
+The force fields may couple the two coordinates. One direction uses
+the midpoint, the other a contracting split. This is a directional
+modification of the integrator. In general successive $R_n$ do not
+commute.
+
+Let $\delta_n=\phi_{n+1}-\phi_n$. For $N\ge1$ set
+\[
+ E_N=\sum_{j,k=1}^{N}\rho^{|j-k|}\delta_j\delta_k,\qquad E_0=0.
+\]
+
+\begin{theorem}[Rotating axes]\label{thm:rotating}
+Suppose $\sum_n|\delta_n|^4<\infty$. Exactly one independent linear
+coordinate of $u$ survives if $\sum_{N\ge0}\exp(-E_N)=\infty$.
+Otherwise all record laws are equivalent. In the first case
+$H_N/\sum_{j=0}^{N-1}\exp(-E_j)$ converges to a nonzero rank-one
+matrix whose range is the observable line.
+\end{theorem}
+
+\begin{proof}
+Choose a large $m$ and a vector $a$ with $P_ma$ equal to the unit
+first axis at step $m$. This is possible since $\rho>0$. Write
+$z_n=P_na$. Let $\beta_n$ be the signed angle from $z_{n-1}$ to the
+first axis at step $n$. Starting with $\beta_{m+1}=\delta_m$,
+\begin{align*}
+ \beta_{n+1}&=\delta_n+\arctan(\rho\tan\beta_n),\\
+ \frac{\|z_n\|^2}{\|z_{n-1}\|^2}
+   &=1-(1-\rho^2)\sin^2\beta_n .
+\end{align*}
+For large enough $m$ these angles stay near zero. Indeed the arctangent
+term has derivative $\rho<1$ at zero, and $\delta_n\to0$. Comparison
+with a geometric convolution gives $(\beta_n)\in\ell^4$.
+
+Set $b_1=0$ and $b_{n+1}=\delta_n+\rho b_n$.
+Then $b\in\ell^4$ and $\beta-b\in\ell^{4/3}$ on the tail, since the
+difference obeys a stable linear recursion with error $O(|\beta_n|^3)$.
+H\"older's inequality gives $\sum_{n>m}|\beta_n^2-b_n^2|<\infty$.
+Taking logarithms of the norm ratios costs a summable fourth-order
+remainder. Expanding the geometric convolution gives the exact identity
+\[
+ (1-\rho^2)\sum_{j=1}^{N+1} b_j^2=E_N-\rho^2 b_{N+1}^2.
+\]
+Since $b_n\to0$ and $E_N-E_{N-1}=\delta_N^2+2\rho\delta_Nb_N\to0$,
+we obtain $\|z_N\|^2\sim c\exp(-E_N)$ for some $c>0$.
+In particular $\log\|z_N\|=o(N)$.
+
+For any vector $v$ write $P_nv=\ell_n(v) z_n+r_n(v)$ with
+$r_n(v)\perp z_n$. Area contraction gives
+\[
+ \|r_n(v)\|=\frac{\rho^n|\det(a,v)|}{\|z_n\|},
+ \qquad
+ |\ell_{n+1}(v)-\ell_n(v)|\le\frac{\|r_n(v)\|}{\|z_{n+1}\|}.
+\]
+Both bounds decay exponentially, uniformly on the unit ball.
+Thus $\ell_n\to\ell$, $\ell(a)=1$, and
+$P_nv=\ell(v) z_n+O(e^{-\eta n}\|v\|)$ for some $\eta>0$.
+As $\beta_n\to0$, this proves
+\[
+ \frac{T_n^\top T_n}{\exp(-E_{n-1})}
+ \longrightarrow c\,\frac{(1+\alpha)^2}{\sigma^2}\,\ell^\top\ell.
+\]
+On $\ker\ell$ the series of squared exposures converges exponentially.
+Off that line it has the same convergence criterion as the scalar
+series in the statement. Weighted averaging gives the asserted matrix
+limit when the series diverges. Apply Theorem~\ref{thm:matrix-visibility}.
+\end{proof}
+
+\newpage
+\subsection{A sharp dependence on the signs of the turns}
+
+Let $\delta_n=\omega s_n/\sqrt n$ with $s_n\in\{-1,1\}$.
+To interpolate between persistent and alternating turns, fix $s_1$,
+draw independent signs $r_n$ with common mean $\lambda$ for $n\ge2$,
+and set $s_n=r_ns_{n-1}$. Reveal the schedule before sampling the
+independent bath. All claims below are conditional on that known
+schedule.
+
+\begin{theorem}[Persistence threshold]\label{thm:persistence}
+For almost every such schedule, one coordinate is recoverable exactly
+when
+\[
+ p=\omega^2\,\frac{1+\rho\lambda}{1-\rho\lambda}\le1.
+\]
+The largest eigenvalue of $H_N$ grows as a positive constant times
+$N^{1-p}$ for $p<1$ and as a positive constant times $\log N$ for
+$p=1$. For $p>1$ it stays bounded.
+\end{theorem}
+\begin{proof}
+Put $M_1=0$ and
+$M_n=\sum_{k=1}^{n-1}\rho^{n-k}s_ns_k$.
+Then
+\[
+ E_N=\omega^2\sum_{n=1}^N\frac{1+2M_n}{n}+c_0+o(1).
+\]
+Indeed replacing $1/\sqrt{nk}$ by $1/n$ in the off-diagonal terms
+costs an absolutely summable error. For $k\ge n/2$ this error before
+weighting is $O((n-k)/n^2)$, and the other terms have geometrically
+small weights.
+
+Now $M_n=\rho r_n(1+M_{n-1})$. With
+$\mu=\rho\lambda/(1-\rho\lambda)$ and $X_n=M_n-\mu$,
+\[
+ X_n=\rho\lambda X_{n-1}+U_n,\qquad
+ U_n=\rho(r_n-\lambda)(1+M_{n-1}).
+\]
+The $U_n$ are bounded martingale differences, so
+$\sum_{n\ge2}U_n/n$ converges almost surely by the square-integrable
+martingale convergence theorem. The series
+$\sum_{n\ge2}(X_n-X_{n-1})/n$ converges by summation by parts since
+$X_n$ is bounded. Hence $\sum X_n/n$ converges almost surely and
+$E_N-p\log N$ has a finite limit. The conclusion follows from
+Theorem~\ref{thm:rotating}.
+\end{proof}
+
+For $\rho=1/2$ and $\omega=1$, persistent turns give $p=3$,
+fair independent turns after the first give $p=1$, and alternating turns give
+$p=1/3$. These schedules have identical drift spectra and identical
+unsigned changes of axis at each step. The correlation between turns
+determines whether the data accumulate finite, logarithmic or
+polynomial information about the most visible direction.

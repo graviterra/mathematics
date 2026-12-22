@@ -1,0 +1,156 @@
+\clearpage
+\section{What survives recording?}
+\label{sec:storage}
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=\linewidth]{transition.pdf}
+\caption{\textbf{Two ways to approach the transition.}
+\textbf{A} The theoretical limit of $J_N/[N(1+\alpha)^2]$ in \eqref{eq:window}, on a log scale. Here $z$ is the limiting scaled displacement noise.
+\textbf{B} Empirical distribution of $U_N(L)$ on the same 4,096 schedules for both noise levels. Each of the 32,768 log ratios is independently $+1$ or $-1$ with equal probability. The diagonal is the limiting cdf, extended by zero and one outside the unit interval.}
+\label{fig:clocks}
+\end{figure}
+
+\topic{Finite checks.}
+For Figure~\ref{fig:clocks}B we used $\alpha=0.7$ and iterated \eqref{eq:riccati} with NumPy seed 274109. At $L=16$ and $64$, the empirical cdf distances from the uniform law were $0.02766$ and $0.01628$. The respective median exponents were $0.510$ and $0.512$. These are descriptive checks at finite horizons. The asymptotic theorem does not supply a small error guarantee at those particular horizons.
+
+A second implementation propagated the initial signal and all independent noise directions in a free trajectory, then solved the least-norm system directly. Across 100 settings its largest discrepancy relative to the recursion was below $7\times10^{-13}$. We also compared 77 constant schedules to \eqref{eq:closed} and tested \eqref{eq:exit} and Lemma~\ref{lem:compare} on all 2,046 binary schedules through ten steps at $L=1,2,4$, including endpoint ties. The calculations test the formulas. They contain no measured molecular trajectories.
+
+\subsection{The two extrema of the same walk}
+There is an exact connection to a disordered spin chain. For $N\ge2$ give the last spin a fixed boundary condition and use the ratio of transverse field to interaction
+\[
+ h_j/J_j^{\rm spin}=r_{j-1}\frac{r_j+\alpha}{r_{j-1}+\alpha},\qquad 1\le j<N .
+\]
+The standard surface magnetization formula \cite[Eq.~(2.10)]{IR} is $m_s^{-2}=1+\sum_{k=1}^{N-1}\prod_{j=1}^k(h_j/J_j^{\rm spin})^2$. Telescoping and \eqref{eq:walk} give the exact identity $m_s=(r_0+\alpha)/\sqrt{J_N}$ at zero displacement noise. The spin ratios here generally share adjacent clock variables. The identity concerns a boundary statistic. It implies no thermodynamic transition in the simulated molecule.
+
+With positive displacement noise the matrix for \eqref{eq:riccati} acting on the rescaled precision $\epsilon J$ becomes
+\[
+ \begin{pmatrix}r^2+\epsilon^2\alpha^2&\epsilon(r+\alpha)^2\\
+ \epsilon&1+\epsilon^2\end{pmatrix}.
+\]
+Centered log ratios balance the diagonal growth at $\epsilon=0$. Related transfer products occur in random-field Ising models \cite{GG,CGGH}. In fact the \emph{stationary marginal} in Theorem~\ref{thm:uniform} has a direct antecedent. Divide this matrix by $r-\epsilon^2\alpha$, positive uniformly for small $\epsilon$. Factoring out $\operatorname{diag}(r,1/r)$ on the right leaves the identity plus
+\[
+ \epsilon\begin{pmatrix}0&(r+\alpha)^2\\r^{-2}&0\end{pmatrix}
+ +O(\epsilon^2).
+\]
+Both off-diagonal coefficients are uniformly positive. This is the confined case of De Moor, Sadel and Schulz-Baldes \cite[Eqs.~(1), (7)--(9), Theorem~3]{DMS}. The law of $\epsilon J_\infty$ is stationary by independence of the first ratio and the tail. Strict positivity gives a unique stationary direction in the positive cone by projective contraction for each fixed small $\epsilon$. In their coordinates $x=-\epsilon J_\infty$, $z=1-2U_\infty$. Their uniform law on interior intervals of $(-1,1)$ thus already gives the uniform weak limit. Our comparison provides a direct finite-horizon bound, couples noise scales on the same schedule and gives a testing interpretation. We make no claim of priority for the stationary uniform law.
+
+The \emph{opposite} extremum matters for storage. Return to exact dynamics with no extra displacement, $a_n+b_n=h$, and the same centered iid log ratios. Let $P_j=\prod_{k=1}^{j}(-a_k/b_{k-1})$ as in Appendix~A. In one dimension, rounding with mesh $m_j$ permits a shift in the initial thermostat position through the unknown true position in that cell. Let $R_N$ be the sum of the largest possible cell oscillations of $G_j/P_j$ through $N$, as defined there. This is a radius of possible corrections from those cells, not a finite-record testing error.
+
+\begin{corollary}[Precision and storage]\label{cor:extrema}
+Assume the uniform bi-Lipschitz hypothesis of Appendix~A and $m_j\asymp j^{-s}$, $s\ge0$. With $v=\Var X_0>0$,
+\[
+ \left(\frac{\log J_N}{2\sqrt{Nv}},\frac{\log R_N}{\sqrt{Nv}}\right)
+ \ \Longrightarrow\
+ \left(\max_{0\le t\le1} B_t,-\min_{0\le t\le1} B_t\right)
+\]
+for one standard Brownian motion $B$. Almost surely all polynomially shrinking meshes give equivalent reported laws, even though the exact positions recover the launch velocity at fixed $q_0$. For $m_j=\exp(-c j^\gamma)$ with $c,\gamma>0$, all reported laws are equivalent exactly when $\gamma\le1/2$.
+\end{corollary}
+\begin{proof}
+Bounded increments imply $|P_j|=(b_j/b_0)\exp(S_{j+1}-X_0)\asymp \exp(S_j)$ uniformly in $j$. Bi-Lipschitz bounds give $R_N\asymp\sum_{j=1}^N m_j\exp(-S_j)$. The log sum differs from $-\min_{0\le j\le N} S_j$ by $O(\log(N+1))$ for polynomial meshes. Apply the functional central limit theorem jointly with \eqref{eq:walk}. The law of the iterated logarithm gives arbitrarily large negative excursions of order $\sqrt{j\log\log j}$ and an eventual absolute bound of that order. Thus the radius diverges for all polynomial meshes and for $\gamma\le1/2$, and is finite for $\gamma>1/2$. Apply Theorem~\ref{thm:precision}. At finite positive radius only sufficiently distant projected values are perfectly separable.
+\end{proof}
+
+\subsection{Three controls with two distinct endpoints}
+The supplement develops three changes to the experiment, then combines them in Theorem~\ref{thm:joint}. First, a missing frame and a frame read with any independent full-density error give the same null-event classification under the hypotheses of Theorem~\ref{thm:precision-erase}. A bounded cell behaves differently. Its total effect depends on the widths weighted by the inverse drift products. For $r_n=(n/(n+1))^p$, $p\le1/2$, a mesh of order $n^{-s}$ eliminates all perfect pair separation at $s\le 1+p$ under the stated uniform bounds.
+
+Second, in two dimensions let each drift ratio matrix have eigenvalues $1,\rho$ with $0<\rho<1$ and turn by signed angles of magnitude $|\omega|/\sqrt n$. Let the relative signs of successive turns be independent with mean $\lambda$. The effective information exponent is
+\[
+ p_{\rm rot}=\omega^2(1+\rho\lambda)/(1-\rho\lambda).
+\]
+Third, replacing the Gaussian kicks with a density having a power singularity, jump or zero changes the threshold $p_*$ for exact recovery. For the family in Appendix~C with exponent $\kappa$ and Gaussian smoothing of order $n^{-q}$, $p_*=\min(2/\kappa,1+(2-\kappa)q)$. For ordinary Gaussian kicks $p_*=1$.
+
+With the uniform geometric assumptions in Appendix~D, the combined criterion for perfect separation of sufficiently distant launches along the surviving direction is
+\[
+ \boxed{\quad p_{\rm rot}\le p_* \qquad\text{and}\qquad p_{\rm rot}<2(s-1).\quad}
+\]
+Equality keeps the signal in the first test and destroys it in the second. For Gaussian kicks, $\rho=1/2$, $\omega=1$ and $s=4/3$, consider three schedules with the same eigenvalues, unsigned turns and mesh widths.
+\begin{center}
+\begin{tabular}{lcll}
+\toprule
+Turn signs & $p_{\rm rot}$ & Exact positions & Rounded positions\\
+\midrule
+Persistent & $3$ & equivalent & equivalent\\
+Fair after the first & $1$ & one coordinate & equivalent\\
+Alternating & $1/3$ & one coordinate & distant pairs separable\\
+\bottomrule
+\end{tabular}
+\end{center}
+This example distinguishes recovering a coordinate for all launches from deciding a particular pair. Any positive cell width in the last row leaves sufficiently nearby values with overlapping laws.
+
+\subsection{A molecular coordinate to which the free comparison applies}
+
+\begin{corollary}[A common boost]\label{cor:boost}
+Consider an isolated, unconstrained system of particles of positive masses $m_i$ with globally defined dynamics, translation-invariant position forces of zero total force and independent isotropic Langevin baths at common positive temperature and positive friction rate. Assume unique dynamics and use the same force convention for BAOAB, with exact unwrapped positions and no center-of-mass removal. Fix all initial data except for a common velocity boost in a known direction. A single BAOAB center-of-mass position strictly dominates the entire exact molecular phase path from the same positive lag onward for estimating that boost. Saving only positions relative to the center of mass erases all boost information in either scheme.
+\end{corollary}
+\begin{proof}
+In mass-weighted coordinates project onto the unit particle vector $(\sqrt{m_i})_i/\sqrt{\sum_i m_i}$ in each spatial component. The projection equals the center of mass multiplied by the square root of total mass. The projected force vanishes by the zero-force sum. Translation invariance makes the orthogonal dynamics autonomous. The mass-weighted Gaussian bath is isotropic, so the projected and orthogonal noises are independent, both in continuous time and at every thermostat step. Thus all other components of the exact trajectory have an independent, boost-free law. In friction and noise units the remaining component is the normalized free experiment of Theorem~\ref{thm:advantage}. Append the independent components after using its simulation kernel. Centering retains only the boost-free components.
+\end{proof}
+
+This isolates a translation mode even with nonlinear internal interactions. A comparison for unknown \emph{internal} velocities in an interacting molecule would require a separate argument.
+
+\subsection{Interpretation and verification}
+A file intended for inference must specify which step was saved, the split times, the force convention, the coordinate representation and any losses in storage. The results assume ideal random numbers, exact arithmetic in the dynamics and known dynamics shared by the competing launches. Unknown schedules, wrapping, constraints, projected contacts and uncertain forces are separate inverse problems. The global Lipschitz conditions for bounded cells need proof for the intended force field. They exclude important singular interactions. No change of integrator is recommended on the basis of launch information alone.
+
+The Lean 4.28.0 proofs cover the exact classification, finite and full-record minimax tests, two-frame population identification for invertible $D_0$, scalar forced law, critical window, three small-noise regimes, empirical exponent law and two-scale survival limit. They derive the Brownian switching law and prove the joint law in Theorem~\ref{thm:response} under its invariance principle. The \href{https://hexagonmath.org/2612.06164}{companion paper (Hexagon 2612.06164)} and its supplement develop the switching law and compare two eight-step schedules. Open formal steps include unknown-position comparisons, storage geometry and parts of the appendices. We make no claim of priority or external peer review.
+
+\topic{A direct proof of convergence in law.}
+For Theorem~\ref{thm:response} the Lean argument avoids coupling. For a closed set of joint observations, take the closure $K_m$ of all interpolated paths producing such observations at any index $n\ge m$. The sets $K_m$ decrease. A path in their intersection is a locally uniform limit of qualifying paths along indices tending to infinity. At almost every Brownian path the deterministic estimates yield convergence of the observations along every such sequence. Thus the limiting observation belongs to the closed set there. Portmanteau bounds the upper limiting probability by $\Prob(B\in K_m)$ for each $m$. Letting $m\to\infty$ gives the claim by continuity from above. Measurability follows from countably many height evaluations, distances to a dense family in $L^1$ and the individual probes.
+
+\topic{Authorship and data.}
+Michael J Reale (Graviterra) directed the research. ChatGPT Astra and collaborating AI agents developed arguments, formalizations, numerical checks, literature comparisons and text. No experimental data were collected.
+
+\topic{How the record law is checked.}
+The formal proof builds the measured trajectory from two independent Gaussian innovations per step. The score is reconstructed from the positions. Under launch $d$ its zero-launch version has mean $J_n d$ and variance $J_n$. The likelihood relative to launch zero is the exponential of $d$ times this statistic minus $d^2J_n/2$. This identity gives both the Fisher integral and the optimal two-launch test without a covariance inversion.
+
+If the prefix informations are bounded, the finite likelihood bound on page~\pageref{page:bounded} passes to compact sets by taking decreasing cylinders, then to Borel sets by regularity. The finite likelihoods are conditional expectations of the full likelihood. Their almost sure convergence at unit launch yields the limit score by taking logarithms. Characteristic functions identify its Gaussian law. For unbounded information the formal proof instead constructs a single decoder along a subsequence chosen without the launch.
+
+\clearpage
+\topic{Guide to the formal statements.}
+Each file name starts with \texttt{RingRotor}. The namespace prefix is \texttt{TetraStereo.Engine.RingSaddle}. The \href{https://github.com/graviterra/stereolib/blob/2a788fa0de41afb8dfc9ecf7d02fcd3c87f77f3c/TetraStereo/Engine/RingRotorSplitExtensionAudit.lean}{joint audit} checks 3,575 theorem entries across its 317 imports. The count includes private and generated declarations. The kernel replay covers all 318 modules.
+\begin{center}\small
+\setlength{\tabcolsep}{4pt}
+\renewcommand{\arraystretch}{1.06}
+\begin{tabular}{@{}lll@{}}
+\toprule
+Argument & File suffix & Declaration\\
+\midrule
+\multicolumn{3}{@{}l}{\textit{Exact records}\quad\texttt{Split.Schedule}}\\
+Reconstruct the kicks & \texttt{Split} & \texttt{replay}, \texttt{recover}\\
+Compare laws & \texttt{SplitLaw} & \texttt{dichotomy}\\
+Retained coordinates & \texttt{Exposure} & \texttt{classification}\\
+One decoder & \texttt{SplitDecode} & \texttt{universal\_decoder}\\
+Measurable questions & \texttt{SplitExact} & \texttt{recoverable\_iff}\\
+Random launches & \texttt{SplitPopulation} & \texttt{ensemble}\\
+Finite test & \texttt{SplitLaunchNewFinite} & \texttt{exact\_position\_error}\\
+Full minimax risk & \texttt{SplitLaunchNewSwap} & \texttt{exact\_record\_minimax}\\
+Two frames & \texttt{SplitLaunchNewPopulation} & \texttt{two\_frame\_identification}\\
+Fixed split & \texttt{SplitTiming} & \texttt{fixed\_timing}\\
+Power schedule & \texttt{SplitBoundary} & \texttt{power\_timing}\\
+\midrule
+\multicolumn{3}{@{}l}{\textit{Delayed free experiment}\quad\texttt{Sampled}}\\
+Explicit Gaussian kernel & \texttt{SampledOU} & \texttt{free\_sameNull}\\
+Position cost limit & \texttt{SampledPrecision} & \texttt{velocityInfo\_limit}\\
+Strict inequality & \texttt{SplitAdvantage} & \texttt{phase\_lt\_one\_position}\\
+Markov continuation & \texttt{SplitDelay} & \texttt{strict\_future}\\
+\midrule
+\multicolumn{3}{@{}l}{\textit{Independent displacement}\quad\texttt{Bridge}}\\
+One-step cost & \texttt{SplitBridge} & \texttt{step\_minimum}\\
+Finite minimum & \texttt{SplitCost} & \texttt{matching\_minimum}\\
+Finite comparison & \texttt{SplitBridge} & \texttt{sandwich}\\
+\multicolumn{3}{@{}l}{\textit{Exit problem}\quad\texttt{SplitTime}}\\
+Clipped walk & \texttt{SplitTimeExit} & \texttt{log\_exit}\\
+\multicolumn{3}{@{}l}{\textit{Scalar position laws}\quad\texttt{Launch.Scheme}}\\
+Physical likelihood & \texttt{SplitForced} & \texttt{forced}\\
+Recovery criterion & \texttt{SplitClassification} & \texttt{recover\_iff}\\
+Full record & \texttt{SplitStream} & \texttt{infinite}\\
+Joint critical window & \texttt{SplitTransition} & \texttt{crossover}\\
+Random exponent & \texttt{SplitTransition} & \texttt{transition}\\
+\multicolumn{3}{@{}l}{\textit{Two resolutions}\quad\texttt{SplitExit}}\\
+Stopped sums & \texttt{SplitExitMeet} & \texttt{Clock.intersection}\\
+Joint survival & \texttt{SplitExitMixture} & \texttt{two\_scale\_exponents}\\
+\multicolumn{3}{@{}l}{\textit{Molecular response}\quad\texttt{Response}, \texttt{Wiener.Process}}\\
+Slope error & \texttt{SplitResponseTransfer} & \texttt{error\_bound}\\
+Coupled limit & \texttt{SplitResponseJoint} & \texttt{joint\_response}\\
+Joint weak law & \texttt{SplitResponseProcess} & \texttt{response\_law}\\
+\bottomrule
+\end{tabular}
+\end{center}

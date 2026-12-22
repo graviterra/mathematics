@@ -1,0 +1,88 @@
+\documentclass[11pt,letterpaper]{article}
+\usepackage[letterpaper,margin=1in,headheight=15pt,headsep=16pt,footskip=31pt]{geometry}
+\usepackage{amsmath,amssymb,amsthm,booktabs,graphicx,microtype,fancyhdr,xcolor}
+\usepackage{hyperref}
+\definecolor{ink}{HTML}{17354A}
+\definecolor{teal}{HTML}{006D67}
+\definecolor{rust}{HTML}{A64220}
+\definecolor{muted}{HTML}{415D6A}
+\hypersetup{colorlinks=true,linkcolor=teal,urlcolor=teal,citecolor=teal,
+pdftitle={Brownian switching in split Langevin dynamics},
+pdfauthor={Michael J Reale and ChatGPT Astra}}
+\pagestyle{fancy}\fancyhf{}
+\lhead{\small\sffamily\color{teal}GRAVITERRA\quad / \quad MATHEMATICAL CHEMISTRY}
+\rhead{\small\sffamily\color{ink}BROWNIAN SWITCHING}
+\lfoot{\footnotesize\sffamily\color{muted}REALE \quad AND \quad CHATGPT ASTRA \qquad / \qquad PREPRINT}
+\rfoot{\sffamily\bfseries\color{teal}\thepage}
+\renewcommand{\headrulewidth}{.35pt}
+\setlength{\parskip}{4pt plus 1pt minus 1pt}
+\setlength{\parindent}{0pt}
+\setlength{\emergencystretch}{1.5em}
+\renewcommand{\arraystretch}{1.16}
+\raggedbottom
+\newtheoremstyle{result}{7pt}{5pt}{\normalfont}{}{\bfseries\color{teal}}{.}{.5em}{}
+\theoremstyle{result}
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{corollary}[theorem]{Corollary}
+\newcommand{\R}{\mathbb R}
+\newcommand{\Prob}{\mathbb P}
+\newcommand{\E}{\mathbb E}
+\newcommand{\normal}{\mathcal N}
+\newcommand{\Var}{\operatorname{Var}}
+\newcommand{\doi}[2]{\href{https://doi.org/#1}{#2}}
+\newcommand{\arx}[1]{\href{https://arxiv.org/abs/#1}{arXiv:#1}}
+\newcommand{\topic}[1]{\textbf{\color{teal}#1}\enspace}
+\begin{document}
+\pdfbookmark[1]{Abstract}{opening}
+{\sffamily\small\bfseries\color{rust} MOLECULAR DYNAMICS \quad / \quad STATISTICAL MECHANICS}\par
+\vspace{6pt}
+{\fontsize{26}{29}\selectfont\bfseries\color{ink}Brownian switching in split\\Langevin dynamics\par}
+\vspace{5pt}
+{\large\color{muted}When can a position record tell us it is long enough?\par}
+\vspace{7pt}
+{\large Michael J Reale, Ph.D.\textsuperscript{1} \quad and \quad ChatGPT Astra}\par
+{\small\color{muted}\textsuperscript{1}Graviterra \qquad 22 December 2026 \qquad Companion preprint, revision 2}\par
+\medskip
+\topic{Abstract.}
+How many positions must a molecular dynamics simulation retain to preserve its information about the launch velocity? Consider split Langevin dynamics with known initial position, revealed drift lengths and independent Gaussian displacements of amplitude proportional to $\epsilon$. Under a symmetric variance calibration, exchanging the drift lengths at each step gives an exact product identity for the two shifted Fisher information values. It certifies a lower bound on the fraction retained for every continuation of a prefix.
+
+For bounded independent identically distributed log drift ratios of mean zero and variance $v>0$, put $L=\log(1/\epsilon)$. In hindsight the expected length needed to capture any fixed fraction $\beta\in(0,1)$ of the eventual information is asymptotic to $L^2/(3v)$. A rule that sees the schedule only as it unfolds and succeeds with probability tending to one needs at least $L^2/(2v)$ frames to leading order in expectation. The certificate attains this bound. In the Brownian limit, squared switch ranges predict one third of the variation in certification time and five sevenths of the variation in the earlier of the two retrospective times.
+
+The response to reducing the noise changes when the growing endpoint of a Brownian range switches. Each switch approaches a logistic profile of the narrowest possible width. Under common Gaussian draws, successive intervals have independent limiting standardized velocity errors. In the limit, zero crossings of these errors retain each switch independently with probability $1/2$. An exact precision curve can reveal step parameters that disappear from the limiting curve. With a small timing bias we calculate the Fisher information in the complete limiting curve and quantify the effect of finite reporting precision.
+
+\medskip
+{\color{teal}\hrule}
+\smallskip
+\topic{Reading guide.}
+Sections~\ref{sec:model}--\ref{sec:depth} treat trajectory length. Section~\ref{sec:microscopic} resolves individual switches. Sections~\ref{sec:inverse} and~\ref{sec:bias} ask what can be inferred about the schedule itself.
+\medskip
+
+{\small
+\begin{tabular*}{\linewidth}{@{}l@{\extracolsep{\fill}}lr@{}}
+\toprule
+Question & Result & Page\\
+\midrule
+What does exchanging the drifts preserve? & Theorem~\ref{thm:mirror} & \pageref{thm:mirror}\\
+What is the cost of deciding in real time? & Theorem~\ref{thm:depth} & \pageref{thm:depth}\\
+How narrow can a switch be? & Theorem~\ref{thm:micro-switch} & \pageref{thm:micro-switch}\\
+When does the estimated velocity cross the truth? & Theorem~\ref{thm:micro-score} & \pageref{thm:micro-score}\\
+How many exact readings identify the clock? & Theorem~\ref{thm:clock-count} & \pageref{thm:clock-count}\\
+What survives the Brownian limit? & Theorem~\ref{thm:bias-info} & \pageref{thm:bias-info}\\
+What can switch locations predict? & Theorem~\ref{thm:predict} & \pageref{thm:predict}\\
+\bottomrule
+\end{tabular*}}
+\clearpage
+\input{mirror}
+\input{depth}
+\clearpage
+\input{switches}
+\input{crossing-check}
+\clearpage
+\input{inverse}
+\clearpage
+\input{bias}
+\input{predict}
+\clearpage
+\input{scope}
+\end{document}

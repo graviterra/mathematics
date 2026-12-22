@@ -2,6 +2,12 @@
 
 **Michael J Reale, Ph.D. and ChatGPT Astra** · Graviterra · 22 December 2026
 
+**[Revision 2](revision-2/)** · [Launch information](revision-2/launch-transition.pdf) · [Brownian switching](revision-2/brownian-switching.pdf) · [Updated coverage of all 37 results](revision-2/claims.md) · [Lean archive and replay](revision-2/joint-response-lean.zip)
+
+The Hexagon records are [2612.06161](https://hexagonmath.org/2612.06161) and [2612.06164](https://hexagonmath.org/2612.06164). The files below preserve the first edition and its original verification record.
+
+## First edition
+
 | Paper | Question | Source |
 |---|---|---|
 | [A statistical phase transition in split Langevin molecular dynamics](launch-transition.pdf) · 42 pages | Can positions alone reveal the launch velocity? | [TeX](source/launch-transition/launch-transition.tex) |
@@ -20,7 +26,7 @@ The companion studies the cost of deciding when to stop. Assume the symmetric ca
 
 ## What has been checked?
 
-The [maintained Stereolib sources](https://github.com/graviterra/stereolib/blob/main/TetraStereo/Engine/RingRotorSplitSwitchAudit.lean) share the import paths of this [dated snapshot](lean/TetraStereo/Engine/). The [Lean audit](lean/TetraStereo/Engine/RingRotorSplitSwitchAudit.lean) covers 2,931 theorem entries in 242 local imports. The [kernel replay](verification.md) also covers the audit module, for 243 sources in total. The [coverage table](claims.md) identifies the written arguments, including the full molecular response limit and the stopping asymptotics. The [numerical tests](numerics/) use synthetic trajectories and schedules.
+The [maintained Stereolib sources](https://github.com/graviterra/stereolib/blob/main/TetraStereo/Engine/RingRotorSplitSwitchAudit.lean) share the import paths of this [dated snapshot](lean/TetraStereo/Engine/). The [Lean audit](lean/TetraStereo/Engine/RingRotorSplitSwitchAudit.lean) covers 2,931 theorem entries in 242 local imports. The [kernel replay](verification.md) also covers the audit module, for 243 sources in total. The original [coverage table](claims.md) describes this snapshot. The [revision 2 proof guide](revision-2/proofs.md) extends it to 318 modules, including the joint molecular response limit and the optimal online stopping cost. The [numerical tests](numerics/) use synthetic trajectories and schedules.
 
 The central Brownian construction and the centered curve prediction theorem now follow from the assumptions in [Wiener.Process](lean/TetraStereo/Engine/RingRotorSplitWienerProcess.lean). The clock supplies continuous paths adapted to a filtration, starts at zero and has independent centered Gaussian increments of the specified variances. These hypotheses describe the limiting random schedule. The independent Gaussian noise in the molecular integrator plays a different role.
 
@@ -51,7 +57,7 @@ Each forecast incurs exactly $C^4/(36\cdot5^n)$ more squared risk than its full-
 
 [Eight steps](lean/TetraStereo/Engine/RingRotorSplitSwitchOrderWitness.lean) suffice. Two schedules have the same multiset of rows, the same multiset of visited cumulative products and the same two comparison sums. For the scalar forced position law, halving the displacement noise leads to limiting gains **5/2 and 8/5**. There are finite witnesses strictly on opposite sides of two. The schedules have different baseline information. Their ratios become unbounded in the limit. See page 17 of the main paper.
 
-The main gap in the Lean formalization is the passage from a general functional central limit assumption on the revealed schedule to convergence of the full information and derivative processes, including localization of the half-response crossings. The two papers give the arguments in writing. The scalar exponent and two-scale laws have separate Lean proofs under the hypotheses in the table. Other remaining arguments are listed by result in [the coverage table](claims.md).
+The revised proofs establish joint convergence of the information and marginal response under the stated clock invariance principle and horizon assumptions. They also bound crossings on certified partitions. Constructing those partitions with high probability and proving the retrospective weak stopping limits are among the [remaining steps](revision-2/claims.md).
 
 These preprints and their proof supplement are dated 22 December 2026. No external peer review, historical priority or empirical validation is claimed.
 
@@ -73,7 +79,7 @@ Each linked project contains a statement built from Mathlib definitions, a separ
 
 The [full Lean 4.37.1 port](https://github.com/graviterra/mathematics/tree/42e264c2a53ced8bc0c3845fba078e57368a44dd) preserves the paths of all 243 source modules. Standalone kernel replay covered every module. The audit of the 242 imports counted 3,004 theorem entries, including 693 hidden from public lookup. The difference from the 4.28.0 count includes compiler-generated declarations.
 
-The five projects share 145 distinct source modules with this port. Only the five linked statements underwent these specific comparisons. The [claim table](claims.md) identifies the parts of both papers that still rely on written arguments.
+The five projects share 145 distinct source modules with this port. Only the five linked statements underwent these specific comparisons. The [updated claim table](revision-2/claims.md) identifies the parts of both papers that still rely on written arguments.
 
 ## Why a finite experiment can miss an infinite tail
 

@@ -1,0 +1,537 @@
+\section{How fast can the information change?}
+\label{sec:microscopic}
+
+On the original noise scale the response is smooth. We show that
+each Brownian switch is resolved by a transition at the fastest rate
+allowed by \emph{any} schedule. The direction of a transition matters
+even at its halfway point. There, halving the noise multiplies
+information asymptotically by $5/2$ on a rise and $8/5$ on a fall.
+
+\subsection{A sharp bound for every clock}
+
+Fix $0<\alpha<1$ and positive finite ratios $r_i$. Write
+$S_j=\sum_{i=0}^{j-1}\log r_i$ and $S_0=0$. At relative displacement
+amplitude $\exp(-s)$ use normalized velocity information
+$\mathcal J_N(s)=J_N(\exp(-s))$, $F_N=\tfrac12\log\mathcal J_N$
+and $D_N=F_N'$. Thus $D_N$ measures sensitivity to a fractional
+reduction of the displacement noise. The adjusted Gaussian
+observations are $r_i u_i+u_{i+1}+\exp(-s)\eta_i$ with
+$u_{i+1}=\alpha u_i+\xi_i$, parameter $u_0$ and independent
+standard normals $\xi_i,\eta_i$. We allow any positive record length
+$N$ and also the increasing information limit at $N=\infty$.
+
+\begin{lemma}[Maximum rate of change]\label{lem:micro-speed}
+For every clock, $0\le D_N\le1$ and
+\[
+             -2D_N(1-D_N)\le D_N'\le 2D_N(1-D_N).
+\]
+In either direction a passage between $d$ and $1-d$, $0<d<1/2$,
+requires an interval of length at least $\log((1-d)/d)$ in $s$.
+The roots of $D_N=1/2$ are locally finite.
+\end{lemma}
+
+\begin{proof}
+For finite $N$ diagonalize the covariance at zero displacement
+noise. Its eigenvalues $\lambda_j$ are positive by triangularity
+of the velocity innovations. Let $w_j$ be the squared components of
+the derivative of the mean in this basis. Put $e=\exp(-2s)$. Then
+\[
+ \mathcal J_N(s)=\sum_j\frac{w_j}{\lambda_j+e},\qquad
+ p_j=\frac{e}{\lambda_j+e},\qquad
+ \pi_j=\frac{w_j}{(\lambda_j+e)\mathcal J_N(s)} .
+\]
+The law $\pi$ weights a direction by its share of information.
+We have $D_N=\mathbb E_\pi p$, $\pi_j'=2(p_j-D_N)\pi_j$ and
+$p_j'=-2p_j(1-p_j)$, so
+\begin{equation}\label{eq:micro-speed}
+ D_N'= -2D_N(1-D_N)+4\operatorname{Var}_\pi p
+     = 2D_N(1-D_N)-4\mathbb E_\pi[p(1-p)] .
+\end{equation}
+The absolute derivative of $\log(D_N/(1-D_N))$ is thus at most
+two wherever $0<D_N<1$, giving the claimed width.
+
+For infinite records use the law $\mu_N$ of $p$ at $s=0$ to write
+\[
+ \frac{\mathcal J_N(s)}{\mathcal J_N(0)}
+    =\int_0^1\frac{d\mu_N(t)}{1-t+et}.
+\]
+The first-step choice of zero next velocity gap gives
+$\mathcal J_N(s)\le\alpha^2+r_0^2/e$. Any subsequential weak limit
+of $\mu_N$ on $[0,1]$ gives the same representation at infinity.
+The integral is real analytic locally in $e>0$ by geometric expansion.
+The identities extend with $p=et/(1-t+et)$ and weights proportional to
+$(1-t+et)^{-1}d\mu(t)$. In particular the derivatives of $D_N$ of
+every fixed order are bounded uniformly in $s,N$ and the clock by
+iterating the differentiation rules for moments of $p\in[0,1]$.
+
+It remains to exclude $D_N\equiv1/2$, immediate for $N=1$.
+Otherwise this would give $\mathcal J_N=C/\sqrt e$. With $x$ the
+tail information, the one-step minimum at $r=r_0$ gives
+\[
+ (1+e)\mathcal J_N=(r+\alpha)^2+
+ \frac{(r-e\alpha)^2x}{1+e+ex}.
+\]
+The left side would have its unique minimum at $e=1$, while the right
+side is minimized at $r/\alpha$. Hence $r=\alpha$, $C=2\alpha^2$.
+Substitution forces $x=2/\sqrt e$ for $e\ne1$ and then by continuity
+at $1$. Repeating the argument rules out every finite record, since
+it would end with a one-step tail. Even allowing positive stepwise
+dampings $\alpha_i$, an infinite record must start with
+$(r_0,\alpha_0)=(a,a)$ for some $a>0$ and have
+$(r_i,\alpha_i)=(1,1)$ thereafter. Conversely the unit tail has
+information $2/\sqrt e$, the unique positive fixed point of the recursion,
+giving $2a^2/\sqrt e$ at the start. Common damping below one excludes
+this family. Analyticity now implies local finiteness.
+\end{proof}
+
+\subsection{The number and shape of transitions}
+
+Assume that the linearly interpolated clock $S_j/L$ at times $jv/L^2$
+converges in distribution, locally uniformly, to standard Brownian
+motion $B$ for some $v>0$. Let $N/L^2\to\infty$, allowing $N=\infty$.
+Use the same realized clock for every $s$. At the first attainment
+of range $c>0$ by $B$ write $A(c)$ for its running maximum.
+The active endpoint is upper when the slope of $A$ is one and
+lower when it is zero. Call a change of endpoint a switch.
+
+\begin{theorem}[Profiles at the switches]\label{thm:micro-switch}
+Fix $0<a<b<\infty$. The points $s/L\in[a,b]$ at which $D_N(s)=1/2$,
+marked by the direction of crossing, converge in law to the switches
+of $A$ with those directions. These form a Poisson process of intensity
+$dc/c$ with alternating marks and fair first direction. With probability
+tending to one all roots in this interval are simple (ties may be marked arbitrarily).
+About each root $s_\circ$, with mark $\nu=+1$ for rising and $-1$ for
+falling, the profile is
+\begin{equation}\label{eq:micro-profile}
+ D_N(s_\circ+x)=\frac{1}{1+\exp(-2\nu x)}+o(1).
+\end{equation}
+The errors, including any fixed number of derivatives in $x$, tend to
+zero in probability uniformly over bounded $x$ and all the roots.
+For each fixed $0<d<1/2$, with probability tending to one there is
+just one passage between $d$ and $1-d$ per root and no other passage.
+Their widths are $\log((1-d)/d)+o(1)$ in probability. Jointly,
+\begin{equation}\label{eq:micro-count}
+ \left(2\int_{aL}^{bL}D_N(1-D_N)\,ds,\
+       \int_{aL}^{bL}|D_N'|\,ds\right)
+ \ \Longrightarrow\ (K,K),\qquad K\sim\mathrm{Poisson}(\log(b/a)).
+\end{equation}
+\end{theorem}
+
+In particular the transition between $10\%$ and $90\%$ response spans
+an asymptotic factor of nine in displacement amplitude. For a reduction
+by $k>1$ starting at the halfway point, integrating
+\eqref{eq:micro-profile} gives information ratios
+$(1+k^2)/2$ on a rise and $2k^2/(1+k^2)$ on a fall.
+
+\subsection{The two local costs}
+
+\begin{proof}[Proof of Theorem~\ref{thm:micro-switch}]
+Along any sequence $L\to\infty$ couple the interpolated clocks to $B$
+with almost sure locally uniform convergence by the Skorokhod
+representation theorem. All estimates below hold on a full-probability
+set in this coupling. Exponentially small errors are
+$O(\exp(-\gamma L))$ with some path-dependent $\gamma>0$ which may
+decrease between estimates. No rate of clock convergence is assumed.
+
+\paragraph{Energy estimates.}
+Write the normalized velocity gap as $(-1)^i\exp(S_i)z_i$, $z_0=1$.
+For finite $N$, $\mathcal J_N(s)$ is the minimum of
+\[
+ P+Q=\sum_{i=0}^{N-1}\exp(2S_i)(\alpha z_i+r_i z_{i+1})^2
+    +\exp(2s)\sum_{j=1}^N\exp(2S_j)(z_j-z_{j-1})^2 .
+\]
+Indeed the Gaussian squared distance is the minimum squared norm of
+an innovation change matching the two means. The two terms are the
+velocity and displacement costs. For $k<l$ define
+\[
+ W_{kl}=\sum_{i=k}^{l-1}(r_i+\alpha)^2\exp(2S_i),\qquad
+ R_{kl}=\sum_{j=k+1}^{l}\exp(-2S_j).
+\]
+Write $P_{kl}$ for the first energy restricted to $k\le i<l$.
+For any candidate we have
+\begin{align}
+ \max_{k\le j\le l}|z_j-z_k|
+   &\le \exp(-s)\sqrt{R_{kl}Q},\label{eq:micro-gap}\\
+ \left|\sqrt{P_{kl}}-|z_k|\sqrt{W_{kl}}\right|
+   &\le \sqrt{W_{kl}}\exp(-s)\sqrt{R_{kl}Q}.
+   \label{eq:micro-peak}
+\end{align}
+The first estimate is Cauchy--Schwarz. The second applies the reverse
+triangle inequality to the vector of velocity changes. At the
+minimizer, minimizing just step $i<N$ over its next gap gives
+\begin{equation}\label{eq:micro-high}
+ |z_i|\le
+ \frac{\sqrt{1+\exp(-2s)}}{(r_i+\alpha)\exp(S_i)}
+ \sqrt{\mathcal J_N(s)} .
+\end{equation}
+For fixed endpoints $z_k,z_l$ the least displacement cost on the
+interval is $\exp(2s)(z_l-z_k)^2/R_{kl}$. Linear interpolation
+in $R_{kj}$ attains it, taking $R_{kk}=0$.
+
+A time $u$ used as an index means $\lfloor uL^2/v\rfloor$.
+On any fixed interval $[u,w]$ of positive length, including
+intervals chosen from the limiting path,
+\begin{equation}\label{eq:micro-extrema}
+ \frac{\log W_{uw}}{2L}\longrightarrow\max_{[u,w]}B,\qquad
+ \frac{\log R_{uw}}{2L}\longrightarrow-\min_{[u,w]}B .
+\end{equation}
+There are $O(L^2)$ terms, the maximal step of $S$ is $o(L)$ on
+bounded time intervals, and the grid becomes dense.
+
+\paragraph{Ordering the extrema.}
+Start at the first attainment of range $a/2$. If the upper endpoint
+is active, follow the path until its first return to the old minimum.
+The maximum attained on this segment sets the next switching range.
+Starting at range $c$, the probability of extending it to $d>c$
+before that return is $c/d$ by the Brownian exit formula. The return
+is a stopping time and Brownian motion immediately moves past the
+opposite endpoint. Repeat with endpoints reversed. The strong Markov
+property gives independent mean-one exponential spacings in log
+range and reflection gives the fair sign. In particular there are
+finitely many switches on $[a,b]$ and none at its endpoints almost
+surely.
+
+Fix a switch at $c_*=M-m$, with maximum $M$ and minimum $m$.
+There are times $0<u<w<h$ satisfying the following separations.
+Each pair in the first two columns gives the minimum and maximum
+on that interval.
+\[
+\begin{array}{c|cc|cc}
+ & [0,u]&[u,w]& \text{on }[w,h]&B_h\\ \hline
+ \text{rise }(0\to1)&(>m,M)&(m,<M)&\min B>m &>M\\
+ \text{fall }(1\to0)&(m,<M)&(>m,M)&\max B<M &<m
+\end{array}
+\]
+For a rise, the path is extending its lower endpoint before returning
+to the old maximum. Take $u$ at attainment of an intermediate range
+strictly between the preceding starting range and $c_*$. Take $w$
+after the last minimum on the segment, before the return, and $h$
+just after the return where the path has exceeded $M$. Continuity
+gives all the strict inequalities. Reflection gives the other row.
+In particular we need no immediate crossing at the random time of
+first attainment of the switching range.
+
+Choose $P_*,R_*$ according to the order of the extrema.
+\[
+ \begin{array}{c|cc}
+  &P_*&R_*\\ \hline
+  \text{rise}&W_{0u}&R_{uw}\\
+  \text{fall}&W_{uw}&R_{0u}
+ \end{array}
+ \qquad
+ Q_*=\exp(2s)/R_*,\quad s_*=\tfrac12\log(P_* R_*).
+\]
+Equation~\eqref{eq:micro-extrema} gives $s_*/L\to c_*$.
+We claim that on some fixed neighborhood $|s/L-c_*|<\eta$,
+uniformly in finite $N>h$,
+\begin{equation}\label{eq:micro-model}
+ \mathcal J_N(s)=(1+O(\exp(-\gamma L)))
+ \begin{cases}
+ P_*+Q_* &\text{on a rise},\\[2pt]
+ (P_*^{-1}+Q_*^{-1})^{-1} &\text{on a fall}.
+ \end{cases}
+\end{equation}
+Take $\eta>0$ sufficiently small relative to all strict gaps in the
+table. At $s/L=c_*$ both costs have log divided by $2L$ tending to
+$M$. Varying $s/L$ by $\eta$ changes the scaled log of $Q_*$ by at
+most $\eta$.
+
+\paragraph{Rise.}
+Use $z=1$ through $u$, interpolate to zero in resistance on $[u,w]$,
+then stay at zero. The cost is at most $P_*+Q_*+W_{uw}$, where
+$W_{uw}/P_*$ is exponentially small. At the minimizer
+\eqref{eq:micro-peak} yields
+\[
+ \sqrt{P_*}\le\sqrt P+
+ \exp(-s)\sqrt{P_* R_{0u}}\sqrt Q .
+\]
+The coefficient of $\sqrt Q$ is exponentially small because
+$\min_{[0,u]} B>m$. Also \eqref{eq:micro-gap} through $h$ gives
+\[
+ \sqrt{Q_*}\le
+ \sqrt{R_{0h}/R_*}\sqrt Q+\sqrt{Q_*}|z_h|.
+\]
+The ratio $R_{0h}/R_*$ equals one up to exponentially small error by
+the two strict minimum gaps outside $[u,w]$.
+By \eqref{eq:micro-high} and $B_h>M$, the last term is at most an
+exponentially small multiple of $\sqrt{\mathcal J_N}$.
+Taking the Euclidean norm of the two inequalities gives the required
+lower bound.
+
+\paragraph{Fall.}
+Use a free level $y\in[0,1]$. Interpolate from one to $y$ in
+resistance through $u$, keep $y$ until $h-1$, and set $z=0$ from
+$h$ onwards. The cost is at most
+\[
+ P_* y^2+Q_*(1-y)^2+
+ W_{0u}+W_{wh}+\exp(2s+2S_h).
+\]
+The three error terms are exponentially small relative to
+$\min(P_*,Q_*)$ by the two maximum gaps and $B_h<m$.
+Minimizing the quadratic gives the second expression in
+\eqref{eq:micro-model}. Conversely, at the true minimizer,
+\begin{align*}
+ \sqrt{P_*}|z_u|&\le\sqrt P+
+   \exp(-s)\sqrt{P_*R_{uw}}\sqrt Q,\\
+ \sqrt{Q_*}|1-z_u|&\le\sqrt Q.
+\end{align*}
+The coefficient of $\sqrt Q$ in the first line is exponentially
+small since $\min_{[u,w]} B>m$. The norm of the left side is at
+least the square root of the minimum of the same quadratic, even
+when $z_u$ is unrestricted. This proves the claim.
+
+\paragraph{Away from switches.}
+For $c$ strictly inside an interval of lower growth choose
+$u,h$ at the first attainments of smaller and larger ranges within
+that interval. Write $M=A(c)$, $m=M-c$. Then
+$\max_{[0,u]}B=M$, $\min_{[0,u]}B>m$,
+$\max_{[u,h]}B<M$ and $B_h<m$. Staying at one until $h-1$ then
+dropping to zero gives cost at most
+$W_{0u}+W_{uh}+\exp(2s+2S_h)$. The last two terms are exponentially
+small relative to $W_{0u}$ for $s/L$ near $c$.
+Equation~\eqref{eq:micro-peak} through $u$ gives the matching lower
+bound. For upper growth the reversed inequalities give
+$\min_{[0,u]}B=m$, $\max_{[0,u]}B<M$,
+$\min_{[u,h]}B>m$ and $B_h>M$.
+Interpolate to zero in resistance through $u$. The cost is at most
+$\exp(2s)/R_{0u}+W_{0u}$, and the second term is exponentially small
+relative to the first. The bound
+$1\le\exp(-s)\sqrt{R_{0h}Q}+|z_h|$ and
+\eqref{eq:micro-high} give the reverse bound with the same precision.
+These comparisons use the entire open interval between returns, so
+they apply to all nonswitch levels there, including random ones.
+
+\paragraph{Excluding extra roots.}
+All cost estimates pass to $N=\infty$ by taking limits.
+After taking half logarithms the errors remain exponentially small.
+On slightly smaller neighborhoods this also holds for each fixed
+positive derivative. Indeed the comparison functions have bounded
+derivatives of all positive orders, as do the actual $F_N$ by
+Lemma~\ref{lem:micro-speed}. For an error bounded by
+$O(\exp(-\gamma L))$ with bounded second derivative, use a difference
+quotient of step $\exp(-\gamma L/2)$, then iterate for higher
+derivatives.
+
+The two half logarithms in \eqref{eq:micro-model} have derivatives
+$1/(1+\exp(-2\nu(s-s_*)))$. Take disjoint neighborhoods of the
+finitely many switches and a finite cover of the compact remainder
+by the nonswitch estimates. Shrink neighborhoods before taking the
+cover to leave room for differentiation. Outside the switch
+neighborhoods $D_N$ is exponentially close to zero or one and
+$D_N'$ is exponentially small. In each switch neighborhood,
+$D_N-1/2$ has opposite signs at $s_*-1$ and $s_*+1$ and no zero
+farther from $s_*$. Its derivative has strict sign $\nu$ between
+these two points and is bounded away from zero in magnitude.
+Thus there is exactly one root and
+\[
+                 s_\circ=s_*+O(\exp(-\gamma L)).
+\]
+This proves the marked convergence and profile statement.
+For fixed $d$ the same argument on a sufficiently large bounded
+interval about $s_*$ gives the two level crossings and their width.
+Finally the logistic profile $f$ satisfies
+$|f'|=2f(1-f)$ and $\int_{\mathbb R}|f'|=1$. The exponentially small
+errors integrated over length $O(L)$ vanish. Each switch therefore
+contributes one to each integral in \eqref{eq:micro-count}, with
+vanishing contribution from the complement.
+\end{proof}
+
+\subsection{What carries the information at a switch?}
+
+For finite records the two orientations have sharply different
+spectral signatures. At a root $s_\circ$ draw an eigenvalue with the
+information weights $\pi$ of Lemma~\ref{lem:micro-speed} and put
+$p=1/(1+\lambda\exp(2s_\circ))$. At a rising root the law of $p$
+approaches $(\delta_0+\delta_1)/2$. At a falling root it approaches
+$\delta_{1/2}$. Indeed $\mathbb E_\pi p=1/2$ at the root and
+$D_N'(s_\circ)$ tends to $1/2$ or $-1/2$. Equation~\eqref{eq:micro-speed}
+makes $\mathbb E_\pi[p(1-p)]$ exponentially small in the first case
+and $\operatorname{Var}_\pi p$ exponentially small in the second,
+in the coupling of the proof. On a rise the information is split
+between eigenvalues far below and far above the displacement variance.
+On a fall it concentrates at that variance in relative units.
+These conclusions weight directions by their contribution to inference.
+They impose no multiplicity assertion on the unweighted spectrum.
+
+\subsection{When does an estimated velocity cross the true velocity?}
+\label{sec:micro-score}
+
+Compare simulations at different amplitudes using the \emph{same}
+clock and the \emph{same} two Gaussian sequences, independent of the
+clock. At each amplitude separately form the generalized least-squares
+estimate $\widehat u_N(s)$ of the normalized launch velocity.
+Write
+\[
+ Z_N(s)=\sqrt{\mathcal J_N(s)}\,(\widehat u_N(s)-u_0).
+\]
+This experiment describes repeated evaluations with common random
+numbers. Replacing the noise draws at each evaluation changes the
+joint law. For an infinite record use the continuously differentiable
+version constructed in the proof.
+
+\begin{theorem}[Crossings of the true velocity]\label{thm:micro-score}
+Under the assumptions of Theorem~\ref{thm:micro-switch}, assign
+independent standard normals $Z_0,\ldots,Z_K$ to the successive
+intervals of $[a,b]$ separated by the limiting switches, independently
+of the switches. At any finite list of fixed interior levels the errors
+$Z_N(cL)$ converge jointly to the normals of their respective
+intervals. Centered at the $j$th actual response root $s_j$, the local
+error process converges to
+\begin{equation}\label{eq:micro-rotation}
+ Z_N(s_j+x)\ \Longrightarrow\
+ \frac{Z_{j-1}+\exp(x)Z_j}{\sqrt{1+\exp(2x)}} .
+\end{equation}
+The convergence is joint with the response roots and uniform on
+compact $x$ intervals in distribution, using their increasing order.
+
+The points $s/L\in[a,b]$ where $\widehat u_N(s)=u_0$ converge to a
+Poisson process of intensity $dc/(2c)$. It retains precisely the
+limiting switches at which the adjacent normals have opposite signs.
+For each retained switch the limiting offset of that crossing from
+$s_j$ in the original $s$ coordinate is
+$\log|Z_{j-1}/Z_j|$, with marginal density $1/(\pi\cosh x)$.
+Adjacent offsets may share a normal.
+\end{theorem}
+
+\begin{proof}
+Condition on the clock. At amplitudes $u=\exp(-s)$ and $w=\exp(-t)$
+the two errors are centered Gaussian with unit variance. In the
+eigenbasis of Lemma~\ref{lem:micro-speed} their underlying observation
+noises have cross covariance $\lambda_j+uw$ in direction $j$. Thus
+\begin{align}
+ \mathbb E[Z_N(s)Z_N(t)\mid\text{clock}]
+ &=\frac{u\mathcal J_N(s)+w\mathcal J_N(t)}
+ {(u+w)\sqrt{\mathcal J_N(s)\mathcal J_N(t)}}\notag\\
+ &=\frac{\cosh(F_N(t)-F_N(s)-(t-s)/2)}{\cosh((t-s)/2)} .
+ \label{eq:micro-cov}
+\end{align}
+The first identity uses the decomposition of
+$(\lambda+uw)/((\lambda+u^2)(\lambda+w^2))$ into the two reciprocal
+denominators with weights $u/(u+w)$ and $w/(u+w)$.
+For $N=\infty$ use the mean-square limit of the estimates.
+Indeed, at a fixed amplitude the scores
+$\sqrt{\mathcal J_N}Z_N$ at nested lengths $N\le M$ have covariance
+$\mathcal J_N$. Multiplying the larger inverse covariance by the
+cross covariance of the two records simply restricts its mean
+derivative to the prefix. Bounded information gives the asserted
+limit and \eqref{eq:micro-cov} passes to it.
+
+Work in the clock coupling of Theorem~\ref{thm:micro-switch}.
+Use one anchor in each interval, for example the midpoint between
+successive scaled roots, including $a,b$ as outer boundaries.
+For $s<t$ in the interiors of distinct limiting intervals both
+$F_N(t)-F_N(s)$ and $t-s-F_N(t)+F_N(s)$ tend to infinity when
+$s/L,t/L$ have limits in those interiors. Indeed the intervening
+path contains a positive length in each slope. Within a single
+interval one of these two differences tends to zero by the
+exponential bounds away from switches. Thus the anchor errors
+converge to independent normals, also giving the assertion at
+fixed interior levels.
+
+Put $g(x)=\tfrac12\log(1+\exp(2x))$. From the left anchor to
+$s_j+x$, the smaller of the two differences above tends to $g(x)$.
+From $s_j+x$ to the right anchor it tends to $g(-x)$.
+To see this, integrate the smaller-slope contribution from the
+adjacent plateau using \eqref{eq:micro-profile} and the exponential
+bounds over the full switch neighborhood. On a rise, for example,
+the first difference from the left is the integral of the rising
+logistic from $-\infty$ to $x$. On a fall use $1-D_N$ instead.
+Formula~\eqref{eq:micro-cov} gives limiting correlations
+$\exp(-g(x))$ and $\exp(-g(-x))$ with those anchors. Their squares
+sum to one, proving the joint finite-dimensional form of
+\eqref{eq:micro-rotation}. Tightness on each compact offset interval
+follows from the covariance lower bound $1/\cosh((t-s)/2)$, which
+gives a uniform $O(|t-s|^2)$ bound on second moments of increments.
+
+It remains to rule out extra zeros. Conditional on the clock, the
+expected number of zeros on any compact interval $[l,r]$ is
+\begin{equation}\label{eq:micro-rice}
+ \frac1\pi\int_l^r\sqrt{D_N(s)(1-D_N(s))}\,ds .
+\end{equation}
+This is the Gaussian crossing formula in arc-length form
+(see Edelman and Kostlan \cite{EK}). We give the argument here.
+The smooth covariance \eqref{eq:micro-cov} gives a continuously
+differentiable version even at infinite length. Indeed the mean-square
+derivative exists by differentiating the covariance. It has increment
+second moments $O(|t-s|^2)$ on compacts, so has a continuous version,
+whose integral restores the process by mean-square differentiation.
+Almost surely every zero is simple. A double zero would put a mesh
+value within $\epsilon h$ of zero for all sufficiently small spacings
+$h$, by continuity of the derivative. The union bound and bounded
+unit normal density give probability $O(\epsilon)$ on a fixed
+interval. Let $\epsilon$ decrease to zero.
+Thus sign changes on dyadic refinements increase to the zero count
+almost surely. Two unit Gaussian readings of correlation $r_0$
+have sign disagreement probability $\arccos(r_0)/\pi$ by planar
+rotational symmetry. Expanding \eqref{eq:micro-cov} at $t=s$ gives
+$1-\tfrac12 D_N(s)(1-D_N(s))(t-s)^2+o((t-s)^2)$ uniformly on
+compacts. The Riemann sums give \eqref{eq:micro-rice}.
+
+The exponential bounds in the switch proof show that
+\eqref{eq:micro-rice} over $[aL,bL]$ converges in the coupling to
+$K/2$. Each local profile contributes
+$\pi^{-1}\int_{\mathbb R}(2\cosh x)^{-1}\,dx=1/2$.
+The number of adjacent anchor disagreements is a lower bound on
+the zero count and its conditional expectation has the same limit.
+Their nonnegative difference therefore vanishes in conditional
+probability. For each opposite-sign pair, the limiting local curve
+has exactly one simple zero, giving the stated offset by uniform
+convergence in law on compacts followed by enlargement of the
+compact interval. Equal signs have no crossing with probability
+tending to one. Conditional on the limiting switches, adjacent
+sign disagreements are independent fair bits, since the first sign
+and all these bits determine the original independent signs.
+Independent thinning gives the Poisson law. The ratio of two
+independent standard normals is standard Cauchy, and the signs are
+independent of the magnitudes, giving the offset density.
+All conditional convergence statements transfer to joint convergence
+by bounded convergence in the clock coupling.
+\end{proof}
+
+\clearpage
+\subsection{A finite lower bound on crossing probability}
+\label{sec:finite-crossing}
+Fix a finite nonempty schedule. Choose two log inverse amplitudes $s<t$
+without inspecting the Gaussian draws. Suppose the two endpoint values of
+$D_N$ are $d$ and $1-d$ in either order, $0<d<1/2$. Then
+\[
+ \Prob\{Z_N(s)Z_N(t)<0\mid\text{clock}\}
+ \ \ge\ \frac12-\frac{2}{\pi}\arcsin\sqrt d .
+\]
+For a passage from $0.1$ to $0.9$ the bound is approximately $0.2952$.
+It bounds both the probability of at least one crossing and the expected
+number of crossings from below. No assumption on the distribution of the
+clock enters this bound.
+
+To see this, represent each standardized error by a unit vector acting on
+the common Gaussian draws. The two blocks corresponding to velocity and
+displacement innovations have squared norms $1-D_N$ and $D_N$, respectively,
+by the spectral formula. Cauchy--Schwarz on each block bounds the correlation
+above by $2\sqrt{d(1-d)}$. For a centered Gaussian pair with unit variances
+and correlation $r$, the polar angle in the plane of the two coefficient
+vectors is uniform. The sectors with opposite signs have total angle
+$2\arccos r$. Dividing by $2\pi$ proves the bound. For one spectral line,
+the error has the sign of $\sqrt{\lambda}X+\exp(-s)Y$ with independent
+standard normals $X,Y$. Both block bounds are equalities and almost surely
+there is at most one zero, so all three lower bounds are sharp.
+
+There is a second way to see the expected-count bound. The angle
+$\theta(s)=\arcsin\sqrt{D_N(s)}$ measures the split between the two
+noise blocks. For a finite record both blocks have positive squared norm
+at every finite $s$. Lemma~\ref{lem:micro-speed} gives
+\[
+ |\theta'(s)|=\frac{|D_N'(s)|}{2\sqrt{D_N(s)(1-D_N(s))}}
+ \le \sqrt{D_N(s)(1-D_N(s))}.
+\]
+The integral on the right is the arc length of the standardized score
+curve between the two amplitudes. By the crossing formula in the proof
+of Theorem~\ref{thm:micro-score}, the conditional mean number of zeros
+is this length divided by $\pi$. A complete passage changes the angle
+by $\pi/2-2\arcsin\sqrt d$ in absolute value, giving the same bound.
+
+The two arguments distinguish a probability from a mean. A lower
+bound on the mean alone could be explained by a few samples with
+many zeros. The endpoint argument rules out that explanation here.
+Both arguments require the endpoints to be chosen independently of the
+bath conditional on the schedule. Selecting a passage after inspecting
+the velocity estimates can change their conditional distribution.

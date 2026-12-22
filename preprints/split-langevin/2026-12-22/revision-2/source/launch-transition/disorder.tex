@@ -1,0 +1,142 @@
+\section{Random timing produces a distribution of exponents}
+\label{sec:disorder}
+Take a fixed total drift $h$ and let $a_n=hr_n/(1+r_n)$ and $b_n=h/(1+r_n)$. Draw the schedule independently of the bath and reveal it. Randomness in $J_N$ below comes entirely from the choice of schedule. The two launch hypotheses always use the same schedule. We do not integrate out unknown time steps.
+
+Write $X_n=\log r_n$ and $S_k=\sum_{n=0}^{k-1}X_n$, with $S_0=0$. With no second displacement, \eqref{eq:riccati} gives
+\begin{equation}\label{eq:walk}
+ J_N=\sum_{k=0}^{N-1}(r_k+\alpha)^2\exp(2S_k).
+\end{equation}
+For bounded iid $X_n$, negative mean gives a finite ceiling and positive mean gives exponential growth by the strong law. At zero mean and positive variance the walk reaches arbitrarily high levels almost surely, so recovery holds. In fact at zero mean and variance $v>0$, $\log J_N/(2\sqrt{Nv})$ converges in law to the maximum of standard Brownian motion on $[0,1]$ by the invariance principle. The difference of $\tfrac12\log J_N$ and $\max_{k<N}S_k$ is $O(\log(N+1))$.
+
+A second displacement changes the maximum into a competition between two exits. Put $\epsilon=\exp(-L)$ and
+\[
+ U_N(L)=\frac{\log J_N}{2L},\qquad N\in\{1,2,\ldots,\infty\}.
+\]
+The constant midpoint has $U_\infty(L)\to1/2$. Randomizing about the same logarithmic center gives a different answer.
+
+\begin{theorem}[Random precision exponent]\label{thm:uniform}
+Let $X_n$ be iid with $|X_n|\le K$, $\E X_n=0$ and $\Var X_n=v>0$. For $L\to\infty$, uniformly in $N\ge\lceil L^3\rceil+1$ including infinity,
+\[
+ \sup_{x\in\R}\left|\Prob\{U_N(L)\le x\}-\min(1,\max(0,x))\right|
+     =O\left(\frac{\log L}{L}\right).
+\]
+Thus $\log J_\infty/\log(1/\epsilon)$ converges in law to the uniform distribution on $[0,2]$. For any fixed $c>1$, on almost every \emph{single} infinite schedule the empirical distribution of $U_\infty(c^n)$, $1\le n\le m$, converges weakly to the uniform law on $[0,1]$ as $m\to\infty$.
+\end{theorem}
+
+A consequence at the scale of a decision is particularly simple. Take normalized launch velocities separated by $\epsilon^x$, $0<x<1$. Conditional on the clock the optimal error is $\Phi(-\exp(L(U_N-x))/2)$. Its average over clocks tends to $x/2$. Indeed outside an arbitrarily small interval around $x$ the error approaches either $1/2$ or zero uniformly. For the \emph{infinite} midpoint record, \eqref{eq:phases} gives zero for $x<1/2$, $\Phi(-\sqrt{1+\alpha}/2)$ at $x=1/2$ and $1/2$ for $x>1/2$. The length matters. At the allowed horizon $N=\lceil L^3\rceil+1$ we have $N\epsilon\to0$. Equation~\eqref{eq:window} then gives $J_N\sim N(1+\alpha)^2$ at the midpoint, so its error tends to $1/2$ for every $x>0$.
+
+\subsection{From the recursion to an exit problem}
+For a list of ratios define
+\[
+ W(\varnothing)=0,\qquad
+ W(r,\text{tail})=\max\{1,r^2\min(W(\text{tail}),1/e)\},\qquad e=\epsilon^2>0 .
+\]
+Use $W_N$ for the first $N$ ratios. The empty list has zero weight, so the last ratio in a nonempty list produces $W_1=1$.
+
+\begin{lemma}[Deterministic comparison]\label{lem:compare}
+Suppose $C\ge1$ satisfies $(r+\alpha)^2\le C$ and $1+e\le C(r+\alpha)^2$ at every step. For $N\ge1$,
+\[
+ (CN)^{-1}W_N\le J_N\le CN W_N.
+\]
+One $C$ works for all $L>0$ and $|\log r|\le K$.
+\end{lemma}
+\begin{proof}
+For $x\ge0$ the minimization in Theorem~\ref{thm:rec} gives
+\[
+ T_r(x)\le g+r^2\min(x,1/e),\qquad
+ T_r(x)\ge 1/C,\qquad T_r(x)(1+ex)\ge r^2x ,
+ \quad g=(r+\alpha)^2 .
+\]
+For the upper bounds try $y=-r$ and $y=0$ at $d=1$. For the lower bounds discard respectively the remaining cost or the velocity term before minimizing. For length one the comparison follows. Suppose a nonempty tail has length $n$, information $x$ and weight $w$. Put $m=\min(w,1/e)$. Then $\min(x,1/e)\le n C m$ and
+\[
+ m(1+ex)\le n C x+x .
+\]
+Using the upper bound gives $T_r(x)\le(n+1)C\max(1,r^2m)$. Multiplying the last display by $r^2$ and using the lower bounds gives $\max(1,r^2m)\le(n+1)CT_r(x)$.
+\end{proof}
+
+Set $b_N=\frac12\log W_N$. The recursion starts at zero for one step, then works backwards by $b\mapsto \max(0,X_n+\min(L,b))$. For $0<x<1$,
+\begin{equation}\label{eq:exit}
+ b_N\ge xL
+ \quad\Longleftrightarrow\quad
+ \exists k<N:\ S_k\ge xL,\quad \min_{0\le j\le k}S_j\ge(x-1)L .
+\end{equation}
+To check this, propagate the required threshold forward. After $j$ ratios the outstanding amount is $xL-S_j$. A nonpositive amount succeeds immediately. An amount greater than $L$ fails because the next value is clipped at $L$. A remaining positive requirement at the one-step base fails. A tie at the lower endpoint is still admissible, a distinction for discrete clocks.
+
+\begin{proof}[Proof of Theorem~\ref{thm:uniform}]
+Let $\tau$ be the first $k$ with $S_k\ge xL$ or $S_k<(x-1)L$. Stop $S_k^2-vk$ at $\tau\wedge n$. Bounded overshoot gives $\E\tau\le(L+K)^2/v$. Stopping $S_k$ itself and passing to the limit gives $\E S_\tau=0$, hence the upper exit event $A_L(x)$ satisfies
+\[
+ |\Prob(A_L(x))-(1-x)|\le K/L.
+\]
+These estimates also prove the earlier assertion about unbounded maxima by keeping the upper target fixed and moving the lower one to $-\infty$.
+
+Let $M=\lceil L^3\rceil+1$. Except with probability $O(1/L)$ the exit occurs before $M$. On upper exit \eqref{eq:exit} gives $J_N\ge J_M\ge\exp(2xL)/(CM)$ for all $N\ge M$. A finite-prefix upper bound alone would leave the infinite continuation uncontrolled. On lower exit, use $y=-r_nd$ until the step ending at $\tau$, and on that step set $y=0$. All later costs vanish. The velocity costs through that step total at most $C\tau\exp(2xL)$ since the incoming gaps have magnitudes $\exp(S_j)$, $j<\tau$. The last displacement cost is $\exp(2S_\tau+2L)\le\exp(2xL)$. Hence
+\[
+ A_L(x)\ \Longrightarrow\ U_N\ge x-\delta_L,\qquad
+ A_L(x)^c\ \Longrightarrow\ U_N\le x+\delta_L,\qquad
+ \delta_L=\frac{\log(CM+1)}{2L},
+\]
+on $\tau<M$. Use these implications at $x\pm 2\delta_L$ in the interior and monotonicity near and beyond the endpoints. This proves the uniform distribution estimate.
+
+For the fixed-schedule assertion fix rational $x\in(0,1)$, put $L_n=c^n$ and write $I_n=\mathbf 1_{A_{L_n}(x)}$. For $m>n$ sufficiently far apart, $\min(x,1-x)L_m>L_n+K$. The larger interval then contains the entire walk through the smaller exit time $\tau_n$. Restarting there and using the same overshoot estimate gives
+\[
+ \Prob(A_{L_m}(x)\mid\mathcal F_{\tau_n})
+ =1-x+S_{\tau_n}/L_m+O(K/L_m).
+\]
+Consequently $|\operatorname{Cov}(I_n,I_m)|\le C_x c^{n-m}$ after enlarging the constant for bounded gaps. The variance of the first $m$ indicators' average is $O_x(1/m)$. Chebyshev along the squares, Borel--Cantelli and boundedness between consecutive squares give limiting frequency $1-x$. Also $\tau_n<\lceil L_n^3\rceil+1$ eventually almost surely by the summable tail estimate. Intersect over rational $x$ and squeeze with nearby rational thresholds. The comparison above transfers these frequencies to $U_\infty(L_n)$.
+\end{proof}
+
+\subsection{Two noise levels on the same schedule}
+The one-level limit has a precedent in the stationary random-matrix result of De Moor, Sadel and Schulz-Baldes \cite[Theorem~3]{DMS}. We give the change of variables in Section~\ref{sec:storage}. A marginal distribution alone leaves open how much a particular schedule benefits when the second displacement is reduced. The next law answers that question.
+
+\begin{theorem}[Two scales]\label{thm:jointscales}
+Under the centered assumptions of Theorem~\ref{thm:uniform}, fix $c>1$. On the same clock, the pair $(U_\infty(L),U_\infty(cL))$ converges in law to $(X,Y)$ with $X$ uniform on $[0,1]$. Given $X=x$, put $a=x/c$, $b=1-(1-x)/c$. Then
+\[
+ \mathcal L(Y\mid X=x)=
+ \frac{1-x}{c}\,\delta_a+\mathbf 1_{(a,b)}(y)\,dy+\frac{x}{c}\,\delta_b .
+\]
+The continuous part has density one on its interval. The same limit holds with a common finite horizon $N$ if $N/L^2\to\infty$.
+\end{theorem}
+\begin{proof}
+For $0<x,y<1$ compare the exit intervals $[(x-1)L,xL)$ and $[c(y-1)L,cyL)$. For fixed thresholds the corresponding upper exit indicators agree with the tests $U\ge x$ and $U\ge y$ up to events of probability tending to zero. Indeed the proof above bounds a discrepancy by a late exit or a shrinking neighborhood of the threshold, which has vanishing mass by the continuous marginal limit. For finite horizons use $M=\min(N,\lceil L^3\rceil+1)$ in that proof.
+
+There is a common calculation for all orderings of the four boundaries. Write $Z_I(n)$ for the sum at $n$ stopped on first leaving a half-open interval $I$ and let $I,J$ be the two intervals above. For every integer $n\ge0$,
+\begin{equation}\label{eq:meet}
+ \E[Z_I(n)Z_J(n)] = \E[Z_{I\cap J}(n)^2].
+\end{equation}
+Both sides start at zero. The increment of either expectation is $v$ times the probability that both walks are still running just before the step. The mixed terms vanish by centering and independence. This argument also works with a step-dependent variance common to the two walks.
+
+Take $n=M-1$. Write $p=\min(x,cy)$ and $q=\min(1-x,c(1-y))$. The intersection has endpoints $-qL,pL$. Its stopped sum has mean zero, bounded overshoot, and probability $O(L^2/n)$ of no exit. Hence its second moment divided by $L^2$ tends to $pq$, by expanding $(Z_{I\cap J}(n)/L+q)(Z_{I\cap J}(n)/L-p)$. Likewise the upper exit indicators differ in mean square by $o(1)$ from $1-x+Z_I(n)/L$ and $1-y+Z_J(n)/(cL)$. These approximants are bounded. Applying \eqref{eq:meet} gives joint survival $(1-x)(1-y)+pq/c$, or equivalently
+\[
+ \Prob(X\ge x,Y\ge y)=
+ \begin{cases}
+  1-x & cy\le x,\\
+  (1-x)(1-y+x/c) & x<cy<x+c-1,\\
+  1-y & cy\ge x+c-1 .
+ \end{cases}
+\]
+This continuous function determines the joint limit. Its negative derivative in $x$ in the middle region is $1-y+(2x-1)/c$. The jumps of this conditional survival function at $x/c$ and $1-(1-x)/c$ give the displayed endpoint masses.
+\end{proof}
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=\linewidth]{paired.pdf}
+\caption{\textbf{The two-scale prediction.} Each dot pairs the same schedule at two amplitudes. The two lines carry singular mass in the limit. The right panel compares the empirical gain with the limiting cdf including both endpoint jumps. The 4,096 clocks use the simulation protocol of Figure~\ref{fig:clocks}.}
+\label{fig:paired}
+\end{figure}
+
+For instance, squaring the noise amplitude corresponds to $c=2$. On the scale of logarithmic information, the gain
+\[
+ G_L=\frac{\log J_\infty(\epsilon^c)-\log J_\infty(\epsilon)}
+                {2(c-1)\log(1/\epsilon)}
+ \ \Longrightarrow\ \frac{cY-X}{c-1}
+\]
+uses the argument of $J_\infty$ here to indicate the noise amplitude. The bounds $0\le G_L\le1$ hold even at finite horizons. Indeed every candidate cost in the minimization increases by a factor between one and $\epsilon^{-2(c-1)}$, and these bounds survive minimization and passage to the limit. The limiting law assigns mass $1/(2c)$ to each of zero and one, with the remaining mass uniform between them. At $c=2$, one quarter of the mass sits at each extreme. An atom at zero means subleading logarithmic gain. It does not say that two finite positive precisions are equal. In Figure~\ref{fig:paired}, the fractions below $0.05$ and above $0.95$ are $0.268$ and $0.270$, against a limiting $0.275$ each.
+
+\subsection{Bias and observation length}
+The uniform law belongs to a one-parameter family. Let $X_n=Z_n+\mu/L$ where the $Z_n$ obey the centered hypotheses of Theorem~\ref{thm:uniform}. For fixed $\mu\ne0$ and horizons as in the theorem the limiting density on $0<x<1$ is
+\begin{equation}\label{eq:tilt}
+ \frac{\beta\,\exp(\beta x)}{\exp(\beta)-1},\qquad \beta=2\mu/v.
+\end{equation}
+Indeed, stopping $S_k-\mu k/L$ at $\tau\wedge n$ gives $\E\tau=O(L^2)$ using the absolute bound on the stopped position. Strict convexity and Taylor expansion give a nonzero root of $\E\exp(t_L X_0)=1$ with $t_L=-2\mu/(vL)+O(L^{-2})$. To see this, divide the expansion minus one by $t$ and solve $\mu/L+(v+O(L^{-2}))t/2+O(t^2)=0$ near zero. Stop $\exp(t_LS_k)$ at exit. Bounded overshoot then gives upper probability converging to $(\exp(\beta)-\exp(\beta x))/(\exp(\beta)-1)$. The same deterministic estimates transfer this to precision.
+
+The power three in the horizon bound is convenient for the rate. The limit alone holds for $N/L^2\to\infty$, by using $M=\min(N,\lceil L^3\rceil+1)$ in the proof. At $N/L^2\to t\in(0,\infty)$ the limiting upper tail at $x\in(0,1)$ is the probability that $\sqrt v\,B_s+\mu s$ reaches $x$ before $x-1$ and by time $t$, with $B$ standard Brownian motion. Indeed the rescaled polygonal walks converge on compact time intervals by the functional central limit theorem. Almost surely a Brownian path crosses the first boundary immediately after hitting it, never hits both endpoints simultaneously, and has no first hit exactly at $t$ since its value there has a density. These facts give continuity of the exit decision almost surely. Equation~\eqref{eq:exit} and the $O(\log N/L)$ comparison finish the argument.

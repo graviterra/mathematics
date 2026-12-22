@@ -148,9 +148,9 @@ On 1,470 sites two damaged patterns with different original prime periods agree 
 
 ### Launch information and Brownian switching · 22 December 2026
 
-[Two papers and proof supplement](split-langevin/2026-12-22/) · [Lean coverage](split-langevin/2026-12-22/claims.md) · [Reproduction archive](split-langevin/2026-12-22/reproduction.zip)
+[Revised papers and proof supplement](split-langevin/2026-12-22/revision-2/) · [Lean coverage](split-langevin/2026-12-22/revision-2/claims.md) · [Lean sources and replay](split-langevin/2026-12-22/revision-2/joint-response-lean.zip) · [Original reproduction archive](split-langevin/2026-12-22/reproduction.zip)
 
-What happens when a simulation halves its displacement noise? The [main paper](split-langevin/2026-12-22/launch-transition.pdf) finds a limiting information gain of one or four with equal probability for schedules satisfying the stated invariance principle. The [companion](split-langevin/2026-12-22/brownian-switching.pdf) relates the cost of stopping to Brownian range growth. At completion each additional retained turn removes four fifths of the remaining excess prediction risk. The [supplement](split-langevin/2026-12-22/switch-proofs.pdf) derives the switching law and constructs two schedules with identical visited heights and different gains.
+What happens when a simulation halves its displacement noise? The [main paper](split-langevin/2026-12-22/revision-2/launch-transition.pdf) finds a limiting information gain of one or four with equal probability for schedules satisfying the stated invariance principle. The [companion](split-langevin/2026-12-22/revision-2/brownian-switching.pdf) relates the cost of stopping to Brownian range growth. At completion each additional retained turn removes four fifths of the remaining excess prediction risk. The [supplement](split-langevin/2026-12-22/switch-proofs.pdf) derives the switching law and constructs two schedules with identical visited heights and different gains.
 
 ### Gaussian filtrations and independence · 20 December 2026
 

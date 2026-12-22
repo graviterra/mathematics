@@ -1,0 +1,120 @@
+\section{From a molecular record to two scalar costs}
+\label{sec:model}
+A molecule is prepared at a known position. The initial velocity is unknown. Suppose we receive an unwrapped position after each step, together with the integrator parameters used at that step. We would like to stop saving positions as soon as further frames can add little information. That decision is harder than identifying a sufficient prefix after the simulation.
+
+Our earlier study \cite{launch} showed that, for centered random timing, the information response to lowering an extra noise amplitude changes according to the extrema of a Brownian path. The Brownian range and its decomposition are classical \cite{Imhof,ImhofB,Vallois,TV}. We ask what can be determined at finite length, how the changes take place, and how much of the original schedule can be recovered from the response. We distinguish two experiments throughout. A molecular observation is a random position record conditional on its schedule. An information reading is a property of that conditional law. Only the latter is given in the inverse problems in Sections~\ref{sec:inverse} and~\ref{sec:bias}.
+
+\subsection{Observation model}
+Use two positive drift lengths $a_i,b_i$, a fixed velocity multiplier $0<\alpha<1$ and kick scale $\sigma>0$. At step $i=0,1,\ldots$, let
+\[
+ \begin{aligned}
+ w_i&=v_i+f_i(q_i), & u_{i+1}^+&=\alpha w_i+\sigma\xi_i,\\
+ q_{i+1}&=q_i+a_iw_i+b_i u_{i+1}^++b_i\sigma\sqrt{e_i}\eta_i,
+ &v_{i+1}&=u_{i+1}^++g_i(q_{i+1}).
+ \end{aligned}
+\]
+The two noise sequences are independent standard Gaussian vectors, independent of the schedule. The extra displacement acts in the dynamics, before the last position-dependent kick. All components of $q_1,\ldots,q_N$ are measured exactly. The known Borel increments $f_i,g_i$ may couple the coordinates. There are no other constraints. Equal drifts and half force kicks give the BAOAB ordering \cite{LM}. The changes of timing and extra displacement define a family of observation experiments without a claim of sampling accuracy.
+
+Write $r_i=a_i/b_i$. Put $k_0=f_0(q_0)$ and $k_{i+1}=\alpha k_i+g_i(q_{i+1})+f_{i+1}(q_{i+1})$. Subtracting the known kicks is an invertible triangular transformation of the record. In a single coordinate the resulting data are
+\begin{equation}\label{eq:adjust}
+ Y_i=\frac{(q_{i+1}-q_i)/b_i-(r_i+\alpha)k_i}{\sigma}
+     =r_i u_i+u_{i+1}+\sqrt{e_i}\eta_i,\quad
+ u_i=\frac{w_i-k_i}{\sigma},\quad u_{i+1}=\alpha u_i+\xi_i .
+\end{equation}
+Indeed, each $q_{i+1}$ is recovered before $k_{i+1}$ is needed. The parameter is $u_0=v_0/\sigma$. The same calculation in every coordinate gives independent Gaussian experiments after transformation. In particular this reduction applies to an internal Cartesian velocity when all positions and forces are available, even if the particle interactions are nonlinear.
+
+\subsection{Information in a prefix}
+Write $J_N$ for the Fisher information about $u_0$. Observing $N$ positions is equivalent for this parameter to one normal observation of variance $1/J_N$ and mean $u_0$ by whitening and projection. Given a tail information $x$, the least squared innovation change needed to match the records for a unit incoming velocity gap is
+\begin{equation}\label{eq:step}
+ T_{r,e}(x)=\min_y\left((y-\alpha)^2+\frac{(y+r)^2}{e}+xy^2\right)
+ =\frac{(r+\alpha)^2+(r^2+e\alpha^2)x}{1+e+ex}.
+\end{equation}
+The first two terms pay for the two noises and $y$ is the next gap. The minimizer is $(e\alpha-r)/(1+e+ex)$. For a full row rank noise matrix $M$ and mean gap $m$, the least squared norm solving $Mz=m$ equals $m^\top(MM^\top)^{-1}m$, justifying the cost. Full rank follows from the triangular velocity innovations. Thus $J_N=T_{r_0,e_0}\circ\cdots\circ T_{r_{N-1},e_{N-1}}(0)$. It is nondecreasing in $N$ and is bounded by $\alpha^2+r_0^2/e_0$ for $e_0>0$ by taking the first $y=0$.
+
+We will use two calibrations. In Sections~\ref{sec:mirror}--\ref{sec:depth} the noise has a symmetric variance in position units. Starting with Section~\ref{sec:microscopic}, $e_i=\epsilon^2$ is constant in the units of \eqref{eq:adjust}. The two choices differ at finite noise. Bounded ratios bounded away from zero make their variance multipliers uniformly comparable.
+
+\section{An exact identity under exchange of the drifts}
+\label{sec:mirror}
+Form a second, hypothetical schedule by interchanging $a_i$ and $b_i$ at each step in the original order. Use
+\[
+ d=\frac{1-\alpha^2}{2},\quad
+ H(r)=\frac{(1+\alpha^2)(1+r^2)}{2}+2\alpha r,\qquad
+ t=\epsilon^2>0,\qquad e_i=tH(r_i).
+\]
+The displacement has variance $\sigma^2t\,b_i^2 H(r_i)$ in position units. The identity
+\[
+ b_i^2H(r_i)=\tfrac14\big[(1+\alpha)^2(a_i+b_i)^2+
+                             (1-\alpha)^2(a_i-b_i)^2\big]
+\]
+shows that exchanging the drifts leaves this physical variance unchanged. Its normalized value becomes $e_i/r_i^2$. Let $J_n,\bar J_n$ denote the two information values and set $K=t^{-1}+d^2$.
+
+\begin{theorem}[Exchange identity]\label{thm:mirror}
+For every deterministic schedule of positive finite ratios, with $q=\max(\alpha^2,(1+t/2)^{-1})<1$,
+\[
+ 0\le K-(J_n+d)(\bar J_n+d)\le t^{-1} q^n .
+\]
+Consequently
+\begin{equation}\label{eq:prod}
+ \boxed{\qquad (J_\infty+d)(\bar J_\infty+d)=t^{-1}+d^2 .\qquad}
+\end{equation}
+\end{theorem}
+
+\begin{proof}
+For $G(x,y)=K-(x+d)(y+d)$ direct expansion gives
+\begin{equation}\label{eq:gap}
+ G(T_{r,e}(x),T_{1/r,e/r^2}(y))
+ =\frac{(r-\alpha e)^2\,G(x,y)}
+ {(1+e+ex)(r^2+e+ey)} .
+\end{equation}
+Here the calibration enters through $e/t=H(r)$. For $x,y\ge0$ the factor is at most $q$, since $(r-\alpha e)^2\le r^2+\alpha^2e^2$ and $q(1+e)\ge1$. Start from $G(0,0)=t^{-1}$ and iterate backwards. Both limits exist by monotonicity and boundedness. The denominators in the two updates are positive and the derivative numerator is the square $(r-\alpha e)^2$, so extending a prefix cannot lower its value. Since $d>0$, the product bound itself bounds each factor by $K/d$. Let $n\to\infty$ to obtain \eqref{eq:prod}.
+\end{proof}
+
+\topic{How the calibration arises.}
+Seek an invariant curve $(x+d)(y+d)=K$ by asking that the decreasing involution $U(x)=K/(x+d)-d$ intertwine the two updates. Write $p=K-d^2$. With the second update matrix multiplied by $r^2$, the matrix identity is
+\[
+ \begin{pmatrix}-d&p\\1&d\end{pmatrix}
+ \begin{pmatrix}r^2+e\alpha^2&(r+\alpha)^2\\e&1+e\end{pmatrix}
+ =
+ \begin{pmatrix}1+e\alpha^2&(1+r\alpha)^2\\e&r^2+e\end{pmatrix}
+ \begin{pmatrix}-d&p\\1&d\end{pmatrix}.
+\]
+Matching lower left entries gives $2d=1-\alpha^2$. The upper left then gives $pe=H(r)$. The remaining entries agree. This explains both the offset and the schedule-dependent noise scale.
+
+\begin{corollary}[Two independent launches with the same unknown velocity]\label{cor:pair}
+Use two independent baths with the same parameter and initial position, one for each schedule. The combined infinite experiment dominates two independent midpoint records at the same $\epsilon$. This remains true if both original schedules instead use the smaller physical displacement variance of the midpoint with the same step durations.
+\end{corollary}
+\begin{proof}
+At the midpoint the two factors coincide, giving $J_{\rm mid}=\sqrt K-d$. The arithmetic--geometric mean inequality gives $J_\infty+\bar J_\infty\ge2J_{\rm mid}$. Independent Gaussian precisions add. Extra Gaussian noise simulates the less precise observation. The midpoint variance is the minimum in the symmetric formula above. After transformation \eqref{eq:adjust}, adding the difference in variances simulates the prescribed calibration from the smaller one. This also holds for full sequences by consistency of the coordinatewise construction. For the infinite Gaussian reduction, the finite scores are a bounded-in-$L^2$ martingale under zero launch, converging to a normal score of variance $J_\infty$. Their exponential likelihoods are uniformly integrable by their bounded second moments for each fixed parameter. Thus the limit score is sufficient, with a conditional reconstruction kernel on the standard Borel record space.
+\end{proof}
+
+\subsection{A certificate that needs no second trajectory}
+Compute $\bar J_n$ from the schedule alone. For every continuation of the current prefix,
+\begin{equation}\label{eq:certificate}
+ J_n\le J_\infty\le U_n=\frac{K}{\bar J_n+d}-d,\qquad
+ C_n=\frac{J_n}{U_n}\le \frac{J_n}{J_\infty}.
+\end{equation}
+Only two products of $2\times2$ matrices need to be carried forward. The test $C_n\ge0.9$ guarantees at least $90\%$ of the unshifted information. It requires no samples from the exchanged protocol.
+
+For small noise the geometric bound of Theorem~\ref{thm:mirror} can be very loose. A sharper estimate comes from the running range of
+\[
+ S_j=\sum_{i=0}^{j-1}\log r_i,\quad S_0=0,\quad
+ M_n=\max_{0\le j\le n}S_j,\quad m_n=\min_{0\le j\le n}S_j,\quad R_n=M_n-m_n.
+\]
+Set $g_n=tG(J_n,\bar J_n)$ and note that $g_n$ decreases with $n$.
+\begin{lemma}[Range bound]\label{lem:range}
+For $n\ge1$, if $\alpha e_i/r_i\le2$ through the prefix, then
+\begin{equation}\label{eq:range}
+ g_n\le (1+\tfrac12 t\exp(2R_n))^{-1},\qquad
+ 1-g_n\le(4n+1)^2t\exp(2R_n).
+\end{equation}
+The second bound holds without the ratio condition.
+\end{lemma}
+\begin{proof}
+Let $D_n$ be the lower right entry of the chronological product of the first update matrices in the intertwining identity. Use the unscaled swapped matrices, with parameters $1/r_i,e_i/r_i^2$, for $\bar D_n$. Iterating \eqref{eq:gap} telescopes the denominators to give
+\[
+ g_n=\frac{\prod_{i<n}(1-\alpha e_i/r_i)^2}{D_n\bar D_n}.
+\]
+The numerator is at most one. Each lower right entry is at least one. For $j<k\le n$ a path in the product for $D_n$ goes from row two to column one at $j$, stays in the first coordinate, and returns at $k-1$. When $k\ge j+2$ it contributes at least
+$e_j\prod_{i=j+1}^{k-1}r_i^2\ge(t/2)\exp(2(S_k-S_j))$.
+The path remaining in the second coordinate gives the initial one and also suffices for adjacent indices since $1+e_j\ge1+tr_j^2/2$. Apply this to the larger excursion in the original or exchanged schedule. For the other bound, choosing the successive gaps $(-1)^i\exp(S_i)$ makes the displacement cost zero, so $J_n\le4n\exp(2M_n)$ and $\bar J_n\le4n\exp(-2m_n)$. Substitute into $1-g_n=t(J_n\bar J_n+d(J_n+\bar J_n))$.
+\end{proof}
