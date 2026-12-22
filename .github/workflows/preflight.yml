@@ -1,0 +1,18 @@
+name: Langevin two-scale preflight
+on:
+  push:
+    branches:
+      - "codex/palomar-two-scale-preflight"
+permissions:
+  contents: read
+jobs:
+  palomar-preflight:
+    uses: PalomarRegistry/PalomarSubmission/.github/workflows/submission.yml@44e9b92236abf993fa0e97c7d01046bd661a8d61
+    with:
+      repository: ${{ github.repository }}
+      commit: 29d6c51202619f6414bad2bdac0e2164173da6e3
+      pipeline_commit: 44e9b92236abf993fa0e97c7d01046bd661a8d61
+      request_id: twoscale0001
+      mode: full
+      execution_profile: palomar-standard-v1
+      options: '{"comparator_config_path":"langevin-two-scale.json","authorization_relationship":"I am a responsible author or maintainer"}'
