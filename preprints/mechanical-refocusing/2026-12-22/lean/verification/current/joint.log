@@ -1,0 +1,8 @@
+Running as unit: run-p2055474-i6296001.scope; invocation ID: 8152f51a4c7248e0be7a5687df6710a9
+replaying TetraStereo.Engine.RingRotorRefMixedRateResonance
+replaying TetraStereo.Engine.RingRotorRefMixedRateVelocity
+replaying TetraStereo.Engine.RingRotorRefWeightDrift
+replaying TetraStereo.Engine.RingRotorRefWeightSpatial
+replaying TetraStereo.Engine.RingRotorRefMixedRateNetwork
+replaying TetraStereo.Engine.RingRotorRefRigidityRates
+replaying TetraStereo.Engine.RingRotorRefRigidityOptimal

@@ -1,0 +1,23 @@
+Running as unit: run-p1993516-i6161927.scope; invocation ID: b38ec56e4b604bc186e7860382055a0d
+replaying TetraStereo.Engine.RingRotorRefRigidityFixed
+replaying TetraStereo.Engine.RingRotorRefRigidityArc
+replaying TetraStereo.Engine.RingRotorRefRigidityBlock
+replaying TetraStereo.Engine.RingRotorRefVolumeDefs
+replaying TetraStereo.Engine.RingRotorRefVolumeRay
+replaying TetraStereo.Engine.RingRotorRefRigidityCurvature
+replaying TetraStereo.Engine.RingRotorRefVolumeMean
+replaying TetraStereo.Engine.RingRotorRefRigidityDefect
+replaying TetraStereo.Engine.RingRotorRefRigidityMean
+replaying TetraStereo.Engine.RingRotorRefRigidityNewton
+replaying TetraStereo.Engine.RingRotorRefRigiditySign
+replaying TetraStereo.Engine.RingRotorRefRigidityZero
+replaying TetraStereo.Engine.RingRotorRefVolumeGap
+replaying TetraStereo.Engine.RingRotorRefVolumeMomentum
+replaying TetraStereo.Engine.RingRotorRefVolumeBlowup
+replaying TetraStereo.Engine.RingRotorRefVolumeVirial
+replaying TetraStereo.Engine.RingRotorRefVolumeSlope
+replaying TetraStereo.Engine.RingRotorRefVolumePower
+replaying TetraStereo.Engine.RingRotorRefVolumeScale
+replaying TetraStereo.Engine.RingRotorRefVolumeLaw
+replaying TetraStereo.Engine.RingRotorRefRigiditySmooth
+replaying TetraStereo.Engine.RingRotorRefRigidityReports

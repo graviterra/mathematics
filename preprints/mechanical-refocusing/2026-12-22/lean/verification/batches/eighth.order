@@ -1,0 +1,11 @@
+TetraStereo.Engine.RingRotorRefFourierTuning
+TetraStereo.Engine.RingRotorRefFourierTuningPositive
+TetraStereo.Engine.RingRotorRefModalStar
+TetraStereo.Engine.RingRotorRefModalPivot
+TetraStereo.Engine.RingRotorRefModalCycle
+TetraStereo.Engine.RingRotorRefModalMatching
+TetraStereo.Engine.RingRotorRefModalExtend
+TetraStereo.Engine.RingRotorRefRouteGain
+TetraStereo.Engine.RingRotorRefRouteDerivative
+TetraStereo.Engine.RingRotorRefRouteChord
+TetraStereo.Engine.RingRotorRefRouteReversal

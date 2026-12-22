@@ -1,0 +1,7 @@
+TetraStereo.Engine.RingRotorRefMixedRateResonance
+TetraStereo.Engine.RingRotorRefMixedRateVelocity
+TetraStereo.Engine.RingRotorRefWeightDrift
+TetraStereo.Engine.RingRotorRefWeightSpatial
+TetraStereo.Engine.RingRotorRefMixedRateNetwork
+TetraStereo.Engine.RingRotorRefRigidityRates
+TetraStereo.Engine.RingRotorRefRigidityOptimal

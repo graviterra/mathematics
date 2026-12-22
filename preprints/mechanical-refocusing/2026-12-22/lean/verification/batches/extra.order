@@ -1,0 +1,8 @@
+TetraStereo.Engine.RingRotorRefOrderPointParity
+TetraStereo.Engine.RingRotorRefOrderPointAffine
+TetraStereo.Engine.RingRotorRefOrderPointFixed
+TetraStereo.Engine.RingRotorRefOrderPointRepeat
+TetraStereo.Engine.RingRotorRefOrderPointBound
+TetraStereo.Engine.RingRotorRefOrderPointProbes
+TetraStereo.Engine.RingRotorRefOrderPointSimultaneous
+TetraStereo.Engine.RingRotorRefRadialExtra

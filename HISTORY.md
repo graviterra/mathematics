@@ -1,5 +1,9 @@
 # Edition history
 
+## 22 December 2026 · Mechanical refocusing
+
+Hexagon published [Mechanical refocusing and the forces a ring can hide](https://hexagonmath.org/2612.06111v1). [Palomar verified the graph-rank assertion of Theorem E5a](https://github.com/PalomarRegistry/PalomarSubmission/actions/runs/51122275141). The [paper and proof guide](preprints/mechanical-refocusing/2026-12-22/) links to the published edition, the complete TeX upload and the Lean study.
+
 ## 22 December 2026 · Reconstruction proof projects and deposit files
 
 The [submission index](preprints/reconstruction/2026-12-22/SUBMISSIONS.md) pairs six Hexagon previews and source archives with [six standalone Lean projects](preprints/reconstruction/2026-12-22/palomar/). Local Comparator accepted eight statements. The [cut supplement](preprints/reconstruction/2026-12-22/CUTS.md) gives a written reduction of the open integer delay problem.
