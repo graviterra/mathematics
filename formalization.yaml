@@ -1,0 +1,95 @@
+version: v0.4
+project:
+  name: Independent score composition, anti-exchange and least generators
+  description: For a closure operator on finite subsets, anti-exchange is equivalent to the existence
+    of a least generator for each closed set. For a finite ground set on which the empty set is closed,
+    anti-exchange is also equivalent to realization by a separated integral score table. Each word repeats
+    tests while keeping the candidate fixed. The same table recovers the closure both on one-letter
+    tests and on all finite words.
+  authors:
+  - Michael J Reale
+  responsible_maintainers:
+  - Michael J Reale
+  license: Apache-2.0
+classification:
+  arxiv:
+  - math.CO
+  msc2020:
+  - 06A15
+  - 52A01
+sources:
+- title: One more copy. How independent tests reveal hidden generators
+  authors:
+  - Michael J Reale
+  contributors:
+  - name: ChatGPT Astra (AI)
+    role: AI collaborator credited on the Graviterra research edition
+  type: paper
+  id: https://github.com/graviterra/mathematics/blob/340eb06d84a75202bb7d98f8c9bbce17e10fc7d3/preprints/reconstruction/2026-12-22/composition/article.pdf
+  location: Classification and least generators, page 2
+  relationship: formalizes
+  note: Graviterra research edition of 22 December 2026. The formalization and manuscript are part of
+    the same project.
+related_formalizations:
+- id: https://github.com/graviterra/stereolib/blob/416ef296bbcfe1cd9a39bcbd6043dd874c7225f2/TetraStereo/Replication/Realize.lean
+  relationship: adapts
+  note: Adapts the Graviterra Basis, Ranking, Amplify and Realize proof development. The representation
+    and least-generator equivalence have classical antecedents, including Richter and Rogers, and Kempner
+    and Levit, as discussed in the manuscript. No priority claim is made here.
+status:
+  scope: Classification and least generators, page 2
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms:
+  - propext
+  - Classical.choice
+  - Quot.sound
+  main_results:
+  - declaration: Replication.antiExchange_iff_leastBases
+    file: TetraStereo/Proof.lean
+    comparator_config: comparator.json
+    sorry_count: 0
+    axioms:
+    - propext
+    - Classical.choice
+    - Quot.sound
+    literature_dependencies: []
+  - declaration: Replication.independent_iff_antiExchange
+    file: TetraStereo/Proof.lean
+    comparator_config: comparator.json
+    sorry_count: 0
+    axioms:
+    - propext
+    - Classical.choice
+    - Quot.sound
+    literature_dependencies: []
+automation:
+  methods:
+  - method: agent
+    models:
+    - ChatGPT Astra
+    framework: ChatGPT
+    tool_setup: Mathematical exploration, proof development, Lean formalization and manuscript preparation.
+    prompting_notes: Michael J Reale directed the reconstruction research at Graviterra.
+  - method: agent
+    models:
+    - GPT-6
+    framework: Codex
+    tool_setup: Lean port, independent statement, internal review and verification.
+    prompting_notes: Prepare the independent statement and checked proof for Palomar.
+  notes: The manuscript credits Michael J Reale, Ph.D. and ChatGPT Astra (AI). Human direction came
+    from Michael J Reale. AI agents developed the arguments, code and text.
+fidelity:
+  divergences: The first statement uses finite subsets and permits an infinite ground type. The realization
+    statement adds a finite ground type and an empty closed set. Additive scores are exponentiated with
+    base two, preserving comparisons and changing addition into multiplication. These equivalences do
+    not include the finite-budget estimates in the paper.
+review:
+  status: agent-reviewed
+  reviewers:
+  - OpenAI Codex agents
+  notes: A separate agent reviewed the source pair. Local Comparator matched the statements, checked
+    axiom use and accepted the exported solution with Lean, NanoDa and con-ron. No human peer review
+    or registry approval is asserted.
+repository:
+  role: substantive-development
