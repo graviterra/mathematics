@@ -18,6 +18,12 @@ A separate agent read all 34 additions, traced both final statements back to the
 
 Two additional readers challenged the revised mathematical arguments. They checked the exceptional degrees and determinant in the ten-offset proof, equality at the size threshold and the small quotient cases at six. A final source review checked the arithmetic corollary and the 73-site example.
 
+## Review of the released proof archive
+
+Three readers independently checked the ten-offset implication, the symmetric six-offset theorem and example, and the archive. The archive review found that a secondary build guide still selected the 612-module predecessor. The corrected guide and module catalogue point to `FourLawRingProof`, whose import closure contains 646 modules. The 34 additional modules all occur in batch 06.
+
+A further review checked the effect of multiplicative symmetry on the primitive pair test. The length-73 example proves recovery at six despite a zero primitive pair coefficient. It makes no claim about the minimum order for that word. Repeating offsets lets the ten-offset table recover every six-offset reading.
+
 ## Corrections to attribution and scope
 
 The background now gives the group-action argument for eighteen and cites the earlier prime translation and cyclic deck results. It also identifies the classical inclusion-matrix theorem used in the distinct-site argument. The lower proof uses vanishing fifth finite differences of degree-four polynomials.

@@ -14,6 +14,8 @@
 'TetraStereo.Four.Law.Spectral.Split.Fourfold.primitive_ten' depends on axioms: [propext, Classical.choice, Quot.sound]
 'TetraStereo.Four.Law.Spectral.Split.Fourfold.primitive_mixed_ten' depends on axioms: [propext, Classical.choice, Quot.sound]
 'TetraStereo.Four.SixGrid.sixth_root' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TetraStereo.Four.PrimeRing.pair_zero_of_symmetry' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TetraStereo.Four.PrimeRing.six_without_primitive' depends on axioms: [propext, Classical.choice, Quot.sound]
 'TetraStereo.Four.PrimeRing.ten_moments' depends on axioms: [propext, Classical.choice, Quot.sound]
 'TetraStereo.Four.Law.Spectral.Binary.Cyclic.At73.recovered' depends on axioms: [propext, Classical.choice, Quot.sound]
 'TetraStereo.Four.PrimeRing.residue_cover' depends on axioms: [propext, Classical.choice, Quot.sound]

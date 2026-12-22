@@ -26,6 +26,7 @@ Under these assumptions it excludes every inequivalent rival.
 The hypotheses are tests on the reference word. Their disjunction
 with other known sufficient conditions has not been shown to be exhaustive.
 
+\newpage
 \paragraph{Verification and scope.}
 The proof package uses Lean and mathlib 4.28.0. The entry point
 \texttt{TetraStereo.Combinatorics.FourLawRingProof} imports the
@@ -34,24 +35,25 @@ theorem proofs and checks their transitive axioms. In particular
 \texttt{PrimeRing.distinct} uses one calibration and the sizes \(r-2,r\)
 with \(r=\min(12,\max(2,2\lfloor(p+1)/4\rfloor))\). This also covers
 small primes by the minority argument. The empty level adds no information.
-The proof archive records the build plan, source hashes and kernel replay.
-The three permitted axioms are propositional extensionality, classical
-choice and the quotient soundness principle.
+The proof archive records the build plan and source hashes. Lean's
+\texttt{leanchecker} replayed all 646 local modules against their pinned
+imports. This count excludes mathlib. The three permitted axioms are
+propositional extensionality, classical choice and quotient soundness.
 
 For ten offsets, \texttt{PrimeRing.residue\_cover} derives the support
 condition from the primitive pair coefficient.
 Theorem~\ref{thm:ring-primitive-ten} is \texttt{PrimeRing.ten\_primitive}.
+The arithmetic test is \texttt{PrimeRing.ten\_moments}.
 
 The statement \texttt{PrimeRing.six\_symmetric} takes a centred
 minority view of the reference word satisfying the hypotheses of
 Theorem~\ref{thm:ring-cyclic-six}. Its conclusion compares the nonzero-step
-tables with an arbitrary rival. The formal proof also gives the independent
-cyclic reconstruction theorem in Section~\ref{sec:ring-cyclic}.
+tables with an arbitrary rival. The cyclic reconstruction theorem in
+Section~\ref{sec:ring-cyclic} is \texttt{two\_fourier\_orders}.
 No experimental interpretation of
 the counts, robustness under noise or optimal query complexity is claimed.
 
 
-\newpage
 \paragraph{Authors and contributions.}
 Michael J Reale, Ph.D., directed the research at Graviterra.
 \mbox{ChatGPT Astra} is the AI coauthor. Its contributions included

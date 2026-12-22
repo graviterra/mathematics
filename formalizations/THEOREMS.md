@@ -101,6 +101,7 @@ The names below are relative to `TetraStereo.Combinatorics.UniversalStereo.MolMi
 - [Eight and ten offsets](../preprints/ring-order/2026-12-16/lean/TetraStereo/Combinatorics/FourLawExtension.lean) and [mixed odd support](../preprints/ring-order/2026-12-16/lean/TetraStereo/Combinatorics/FourLawPrimitiveTen.lean) give conditional results.
 - [`PrimeRing.ten_primitive`](../preprints/ring-order/2026-12-16/lean/TetraStereo/Combinatorics/FourLawRingProof.lean) At an odd prime, a nonzero primitive pair coefficient suffices for ten offsets. The same file proves `residue_cover`.
 - [`PrimeRing.six_symmetric`](../preprints/ring-order/2026-12-16/lean/TetraStereo/Combinatorics/FourLawRingSix.lean) Six offsets suffice for a centred nonempty minority with [the required symmetry and two active quotient coefficients](../preprints/ring-order/2026-12-16/lean/TetraStereo/Combinatorics/FourLawCycSix.lean). The rival is unrestricted.
+- [`PrimeRing.six_without_primitive`](../preprints/ring-order/2026-12-16/lean/TetraStereo/Combinatorics/FourLawRingProof.lean#L84) The 73-site example has zero primitive pair coefficient and is recoverable at six. [`pair_zero_of_symmetry`](../preprints/ring-order/2026-12-16/lean/TetraStereo/Combinatorics/FourLawRingProof.lean#L60) proves the vanishing rule for any dilation symmetry of a view.
 
 [Measurement model and paper](../preprints/ring-order/2026-12-16/) · Names here belong to `TetraStereo.Four`. The [Fourier supplement](../preprints/ring-order/2026-12-16/fourier/) discharges both reconstruction hypotheses.
 

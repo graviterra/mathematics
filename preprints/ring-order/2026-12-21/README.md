@@ -35,4 +35,6 @@ There is a short arithmetic test for ten offsets. For $k$ marks at positions $a$
 
 The [73-site example](../2026-12-16/lean/TetraStereo/Combinatorics/FourLawCycExample.lean) shows the six-offset test in action. Its 18 marks occupy six consecutive cosets of the subgroup $\{1,8,64\}$. The cyclic list has active Fourier orders 24 and 12 even though orders 6 and 3 vanish.
 
+**Why can the six-offset test succeed when the ten-offset test fails?** A symmetry of order $h$ forces all pair frequencies outside the multiples of $h$ to vanish. Here $h=3$, so frequency 2 vanishes on the full group. The two coefficients required on the quotient both survive. [Lean proves both vanishing and recovery](../2026-12-16/lean/TetraStereo/Combinatorics/FourLawRingProof.lean#L84). Ten offsets still recover this word by appending two equal pairs to any six-offset list.
+
 [Verification scope](COVERAGE.md) · [Adversarial review](REVIEW.md) · [Earlier ring results](../2026-12-16/) · [Stereolib sources](https://github.com/graviterra/stereolib/blob/main/TetraStereo/Combinatorics/FourLawRingProof.lean)

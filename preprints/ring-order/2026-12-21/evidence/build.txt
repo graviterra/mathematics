@@ -581,8 +581,7 @@ bounded Lean build: [578/748] cached TetraStereo/Combinatorics/FourLawSZRegister
 bounded Lean build: [579/748] cached TetraStereo/Combinatorics/FourLawSZTwelve.lean
 bounded Lean build: [580/748] cached TetraStereo/Combinatorics/FourLawSZCounts.lean
 bounded Lean build: [581/748] cached TetraStereo/Combinatorics/FourLawCycSix.lean
-bounded Lean build: [582/748] TetraStereo/Combinatorics/FourLawCycExample.lean
-Build completed successfully (3828 jobs).
+bounded Lean build: [582/748] cached TetraStereo/Combinatorics/FourLawCycExample.lean
 bounded Lean build: [583/748] cached TetraStereo/Combinatorics/FourLawTop.lean
 bounded Lean build: [584/748] cached TetraStereo/Combinatorics/FourLawIncidence.lean
 bounded Lean build: [585/748] cached TetraStereo/Combinatorics/FourLawSZBounds.lean

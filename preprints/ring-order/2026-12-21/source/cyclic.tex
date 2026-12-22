@@ -48,6 +48,25 @@ although orders \(6\) and \(3\) are absent. The formal example uses
 in \texttt{FourLawCycExample.lean} proves recovery for these eighteen
 marks against every rival.
 
+\paragraph{Why the two tests differ.}
+Let \(Z\) be the original marked set. A view is \(aZ+b\) or its
+complement, with \(a\ne0\). If multiplication by \(u\) of order \(h\)
+preserves the view, it preserves \(aZ+b\) in either case. Thus
+\(z\mapsto uz+a^{-1}(u-1)b\) preserves \(Z\). This map sends pairs
+at step \(d\) bijectively to pairs at step \(ud\). Hence
+\[
+ \widehat A_Z(s)=\sum_{d\in G}\chi_s(ud)A_Z(ud)
+               =\chi_s(u)\widehat A_Z(s).
+\]
+Thus \(h\nmid s\) forces \(\widehat A_Z(s)=0\). In particular, every
+such symmetry of order \(h>2\) rules out the hypothesis of
+Theorem~\ref{thm:ring-primitive-ten}. In the example at \(73\), the
+pair coefficient at frequency \(2\) on \(G\) vanishes, while both required
+frequencies survive on \(G/H\). Ten offsets still recover this word
+by padding a six-offset list with two equal pairs. Lean proves the
+vanishing rule in \texttt{PrimeRing.pair\_zero\_of\_symmetry} and the
+example in \texttt{PrimeRing.six\_without\_primitive}.
+
 \subsection{Recovering the cyclic three-deck}
 
 \begin{lemma}\label{lem:ring-cyclic-deck}
