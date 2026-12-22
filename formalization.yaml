@@ -1,0 +1,86 @@
+version: v0.4
+project:
+  name: A sharp bound for projected ranks in a linear pencil
+  description: Let A and J map a vector space X to Y, and let B map X to Z over the same field. At a
+    scalar a observe only the B-image of the kernel of A − aJ. Suppose this projected rank agrees with
+    its reference value along an infinite injective sequence. Under explicit monotonicity, closure and
+    rank-nullity hypotheses, the sum of the absolute deviations over any finite set of parameters is
+    at most the rank of the image of J. The estimate is attained when A equals J, B and J have the same
+    kernel, the reference differs from one and the sample contains one.
+  authors:
+  - Michael J Reale
+  responsible_maintainers:
+  - Michael J Reale
+  license: Apache-2.0
+classification:
+  arxiv:
+  - math.RA
+  msc2020:
+  - 15A03
+  - 15A22
+sources:
+- title: Scalar exchange in the seven-reading Gaussian geometry
+  authors:
+  - Michael J Reale
+  contributors:
+  - name: ChatGPT Astra (AI)
+    role: AI collaborator credited on the Graviterra research edition
+  type: paper
+  id: https://github.com/graviterra/mathematics/blob/340eb06d84a75202bb7d98f8c9bbce17e10fc7d3/preprints/reconstruction/2026-12-22/exchange/article.pdf
+  location: Section 4, Projected specialization, algebraic estimate and equality case
+  relationship: formalizes
+  note: Graviterra research edition of 22 December 2026. The formalization and manuscript are part of
+    the same project.
+related_formalizations:
+- id: https://github.com/graviterra/stereolib/blob/416ef296bbcfe1cd9a39bcbd6043dd874c7225f2/TetraStereo/Gaussian/ScalarPencil.lean
+  relationship: adapts
+  note: Adapts the rank accounting in ScalarPencil to constant projected ranks. The equality clause
+    makes the sharpness example explicit.
+status:
+  scope: Section 4, Projected specialization, algebraic estimate and equality case
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms:
+  - propext
+  - Classical.choice
+  - Quot.sound
+  main_results:
+  - declaration: Graviterra.Exchange.projected_specialization
+    file: TetraStereo/Proof.lean
+    comparator_config: comparator.json
+    sorry_count: 0
+    axioms:
+    - propext
+    - Classical.choice
+    - Quot.sound
+    literature_dependencies: []
+automation:
+  methods:
+  - method: agent
+    models:
+    - ChatGPT Astra
+    framework: ChatGPT
+    tool_setup: Mathematical exploration, proof development, Lean formalization and manuscript preparation.
+    prompting_notes: Michael J Reale directed the reconstruction research at Graviterra.
+  - method: agent
+    models:
+    - GPT-6
+    framework: Codex
+    tool_setup: Lean port, independent statement, internal review and verification.
+    prompting_notes: Prepare the independent statement and checked proof for Palomar.
+  notes: The manuscript credits Michael J Reale, Ph.D. and ChatGPT Astra (AI). Human direction came
+    from Michael J Reale. AI agents developed the arguments, code and text.
+fidelity:
+  divergences: The comparison proves the linear algebra estimate under the displayed hypotheses. In
+    the Gaussian application X is the constrained domain, J is the input projection, B is the readout
+    and the field contains the shear. The arithmetic field action, the calibration sequence and the
+    involution exchanging the shear with a scalar require additional arguments.
+review:
+  status: agent-reviewed
+  reviewers:
+  - OpenAI Codex agents
+  notes: A separate agent reviewed the source pair. Local Comparator matched the statements, checked
+    axiom use and accepted the exported solution with Lean, NanoDa and con-ron. No human peer review
+    or registry approval is asserted.
+repository:
+  role: substantive-development
