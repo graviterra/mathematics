@@ -1,12 +1,10 @@
 \section{Six offsets and two Fourier orders on a quotient}\label{sec:ring-cyclic}
 
-Suppose that, after centring, the marks form a union of multiplicative
-cosets away from zero. We first show that sufficiently large cosets let us
-recover the cyclic three-deck of the list of occupied cosets. We then give
-a condition on just two Fourier coefficients of a binary list that makes
-its three-deck determine a single shift. The proof in this section is
-written mathematics. The polynomial argument on two six-cycles also has
-a Lean proof.
+A multiplicative symmetry of a centred word lets us describe the word
+by its centre bit and a binary list on a smaller cyclic group. If the
+symmetry group is large enough, six offsets recover the centre bit and
+the three-deck of this list. For even list length, two specified nonzero
+Fourier coefficients then suffice to recover the list up to a shift.
 
 For an odd prime \(p\), write \(G=\mathbb F_p^\times\), \(N=p-1\),
 and fix a generator \(g\) of \(G\).
@@ -32,18 +30,23 @@ If
 \[
                 \widehat f_X(1)\widehat f_X(2)\ne0 ,
 \]
-the six-offset parity table determines the word up to affine permutation
-and global colour exchange. There is no symmetry hypothesis on the rival.
+then any other binary word on \(\mathbb F_p\) has the same six-offset parity table
+if and only if the two words differ by an affine permutation and
+possibly a global colour exchange.
 \end{theorem}
 
-The characters at frequencies \(1\) and \(2\) have orders \(n\) and \(n/2\). Their nonvanishing
-is independent of the generator and the primitive root, by cyclotomic
-conjugation. For example, take \(p=73\), \(h=3\), \(n=24\), and mark
+The characters at frequencies \(1\) and \(2\) have orders \(n\) and \(n/2\).
+Changing \(g\) or \(\eta\) permutes the Fourier coefficients by a unit
+multiplier, so cyclotomic conjugation preserves the nonvanishing test.
+For example, take \(p=73\), \(h=3\), \(n=24\), and mark
 the six cosets \(g^jH\) for \(0\le j<6\). Each coset sums to zero in the
 field, so the eighteen marks are already centred. We have \(3^4>72\).
 The geometric sum of six powers of a nontrivial root vanishes exactly
 when its order divides six. Orders \(24\) and \(12\) therefore occur
-although orders \(6\) and \(3\) are absent.
+although orders \(6\) and \(3\) are absent. The formal example uses
+\(g=5\) and \(H=\{1,8,64\}\). The theorem \texttt{At73.recovered}
+in \texttt{FourLawCycExample.lean} proves recovery for these eighteen
+marks against every rival.
 
 \subsection{Recovering the cyclic three-deck}
 
@@ -54,145 +57,153 @@ If \(H\) preserves \(X\), \(h\ge2\), and \(h^4\ge N\), then \(H\) preserves
 \end{lemma}
 
 \begin{proof}
-By Lemma~\ref{lem:moment}, \(X,Y\) have common size \(k\). With the notation
-of Section~\ref{sec:ring-twelve}, the numbers
-\(\lvert\widehat T_Z(s,l)\rvert^2\) are affine-invariant polynomials
-of degree at most six in the bits of \(Z\). They therefore agree for
-\(Z=X,Y\). For \(u\in H\), the equality \(uX=X\) implies
-\(\widehat T_X(s,l)=\chi_s(u)\widehat T_X(s,l)\).
-The same vanishing when \(\chi_s(u)\ne1\) holds for \(Y\), so inversion
-gives \(T_{uY}(d,l)=T_Y(d,l)\) for every \(d,l\). These counts give
-the translation three-deck, since any nonconstant ordered triple can
-be translated and reordered into \((0,d,ld)\), and a constant triple
-has count \(k\). By the prime translation theorem
-\cite[Theorem 3]{zn}, \(uY\) is a translate of \(Y\). Both sums of
-marks are zero and \(k\ne0\) in the field, so the translation is zero.
-All orbits off zero have size \(h\). Thus the centre bit of each set
-is the residue of \(k\) modulo \(h\).
+By Lemma~\ref{lem:moment}, \(X,Y\) have common size \(k\) with
+\(0<2k<p\). We first transfer the symmetry to \(Y\). For \(u\in H\)
+consider the translation three-deck and its squared distance from
+the deck after dilation,
+\[
+ R_Z(r,s)=\sum_{t\in\mathbb F_p}1_Z(t+r)1_Z(t)1_Z(t+s),\qquad
+ \sum_{r,s\in\mathbb F_p}\bigl(R_Z(r,s)-R_{uZ}(r,s)\bigr)^2 .
+\]
+The distance is an affine-invariant polynomial of degree at most six.
+Translations leave both decks unchanged and a dilation permutes their
+indices in the same way. The distance is zero for \(X\), hence also for
+\(Y\). Thus \(R_Y=R_{uY}\) over the integers.
+
+For \(Z=Y,uY\), the moments of Section~\ref{sec:ring-twelve} satisfy
+\[
+ \sum_{r,s} R_Z(r,s)r^j(1,r-2s)
+   =\bigl(kB_Z(j),H_Z(j)\bigr)=k\bigl(B_Z(j),C_Z(j)\bigr)
+   \qquad(j\ge0)
+\]
+in \(\mathbb F_p\). Indeed \(r=a-b,\ s=c-b\) give \(r-2s=a+b-2c\),
+and both sets are centred. Since \(k\) is invertible, the two sets
+have identical \(B,C\). The power-sum recurrence in the proof of
+Lemma~\ref{lem:ring-first} gives \(uY=Y\).
 
 \medskip
-\noindent\emph{Polynomials from free positions.}
-Each affine orbit of ordered six-tuples contains equally many tuples
-in \(X^6\) and \(Y^6\). Indeed the marked count of the underlying
-positions from Lemma~\ref{lem:moment} counts each orbit image with
-the same stabilizer multiplicity. Divide in the integers before
-passing to \(\mathbb F_p\). Consequently the sums of any field-valued
-affine-invariant weight on six entries agree. Write \(\delta\) for the
-sum over \(X\) minus the sum over \(Y\), with the summation variables
-indicated in each application.
+\noindent\emph{Free positions.}
+Write \(\delta_q[W]\) for the sum of a weight \(W\) over \(X^q\)
+minus its sum over \(Y^q\). The positions are independent and may
+repeat. For any affine-invariant weight on six positions we have
+\(\delta_6[W]=0\), even with values in \(\mathbb F_p[T]\).
+Indeed, if \(S\) is the set of entries of an ordered six-tuple,
+\(N_Z(S)\) counts each tuple of its affine orbit in \(Z^6\) with
+multiplicity equal to the order of the pointwise stabilizer of \(S\).
+Lemma~\ref{lem:moment} gives equal counts. We divide by this multiplicity
+in the integers before taking polynomial weights.
 
-First take six independent marks \(a_i\) and form
+Designate \(m\) positions \(z_1,\ldots,z_m\) as free and one of the
+remaining positions as \(c\). Let \(W\) be homogeneous of degree \(d\)
+in differences among the \(6-m\) remaining positions. Choose \(0\le r<p\)
+with \(N\mid r+d\). For arbitrary \(w_j\in\mathbb F_p\) set
+\(v_j=w_j+T^j\) and form the polynomial
 \[
-                  \delta\bigg[\bigg(\sum_{i=1}^6 U_i a_i\bigg)^N\bigg].
+ P(U)=\delta_6\left[\left(cU+\sum_{j=1}^m z_jv_j\right)^r W\right].
 \]
-It vanishes on \(\sum_i U_i=0\), since translations then cancel and a
-nonzero scalar has \(N\)-th power one. This gives polynomial divisibility
-by the linear form. Indeed after eliminating \(U_1\) the restriction
-vanishes on the whole field grid and has degree at most \(N<p\) in
-each variable, so interpolation makes it the zero polynomial.
-Scaling the last five marks independently by elements of \(H\) gives
-\(h^5\) distinct linear factors, each with coefficient one at \(U_1\).
-Their product divides the polynomial and \(h^5>N\), so it vanishes
-identically. All multinomial coefficients in degree \(N\) are units in
-the field. Comparing coefficients gives
-\begin{equation}\label{eq:ring-cyclic-product}
-       \prod_{i=1}^6 S_X(e_i)=\prod_{i=1}^6 S_Y(e_i)
-       \qquad(e_i\ge0,\ \textstyle\sum_i e_i=N),
-\end{equation}
-where \(S_Z(e)=\sum_{a\in Z}a^e\), with zeroth powers one. We may
-drop factors of order zero by cancelling \(k\).
-
-Now fix a nonconstant ordered list \(t=(t_1,\ldots,t_s)\) with \(s=2\)
-or \(3\). Restrict the first \(s\) marks to \(a_i=b+dt_i\), \(d\in G\).
-Such a placement has unique \(b,d\). Sum over all these placements and
-all choices of the remaining marks to form
-\[
-      P_t(U,V,W)=
-      \delta\bigg[\bigg(bU+dV+\sum_{i>s}a_iW_i\bigg)^N\bigg].
-\]
-Under the affine map \(a\mapsto c+ua\), the placement parameters
-become \(c+ub,ud\). Hence on \(U+\sum_{i>s} W_i=0\) the weight,
-extended by zero off the prescribed shape, is affine-invariant.
-The same interpolation and scaling argument
-now shows that
+For \(\mathbf u=(u_1,\ldots,u_m)\in H^m\), substitute
+\(U=-\sum_j u_jv_j\) and reindex the free marks by \(z_j\mapsto u_jz_j\).
+This preserves each sum by the symmetry of both sets. The linear form
+becomes \(\sum_j u_j(z_j-c)v_j\), so translations leave the weight
+unchanged and a dilation by \(q\in G\) multiplies it by \(q^{r+d}=1\).
+Thus the substituted value of \(P\) is zero. The coefficients of \(T^j\)
+distinguish the \(h^m\) roots. Over \(\mathbb F_p(T)\) we obtain
 \begin{equation}\label{eq:ring-cyclic-factors}
-          \prod_{(u_{s+1},\ldots,u_6)\in H^{6-s}}
-               \bigg(U+\sum_{i>s}u_iW_i\bigg)
-          \quad\text{divides }P_t.
+ \prod_{\mathbf u\in H^m}\left(U+\sum_{j=1}^m u_jv_j\right)
+ \quad\text{divides }P(U).
 \end{equation}
-In particular the divisor is independent of \(V\).
+If \(r<h^m\), then \(P=0\). We can now set \(T=0\) and compare
+coefficients in \(U\), even if the roots coincide after specialization.
 
 \medskip
-\noindent\emph{Centred pairs.}
-Write
+\noindent\emph{Products of total degree \(N\).}
+Write \(S_Z(i)=\sum_{a\in Z}a^i\), with zeroth powers equal to one.
+Take five free marks, \(r=N,\ W=1\) and
+\((w_1,\ldots,w_5)=(t,1,0,0,0)\). Since \(h^5>N\),
+\eqref{eq:ring-cyclic-factors} gives
+\(\delta_6[(cU+z_1t+z_2)^N]=0\) for every \(t\in\mathbb F_p\).
+This is a polynomial identity in \(t\) since its degree is less than \(p\).
+Comparing coefficients of \(U^it^j\) yields
+\begin{equation}\label{eq:ring-cyclic-product}
+ S_X(i)S_X(j)S_X(l)=S_Y(i)S_Y(j)S_Y(l)
+ \qquad(i,j,l\ge0,\ i+j+l=N).
+\end{equation}
+We cancel \(k^3\) from the unused positions and the multinomial
+coefficient, which is nonzero since \(N<p\). Setting one or two indices to zero
+gives equality of pair products at total degree \(N\) and
+\(S_X(N)=S_Y(N)\). In particular the centre bits agree because
+\(1_Z(0)=k-S_Z(N)\) in the field.
+
+\medskip
+\noindent\emph{Products of total degree \(2N\).}
+For \(0\le x,y\le N\), put
 \[
- M_{s,Z}(t)=\sum_{d\in G}\prod_{i=1}^s1_Z(dt_i).
+ E(x,y)=S_X(x)S_X(y)S_X(2N-x-y)-S_Y(x)S_Y(y)S_Y(2N-x-y).
 \]
-For \(s=2\), \(P_t\) is zero if \(h^4>N\). At equality it is a scalar
-multiple of the product in~\eqref{eq:ring-cyclic-factors}. Setting
-\(W_6=1\) and every other variable to zero makes all factors nonzero.
-The value of \(P_t\) there is zero because the total placement counts,
-\(k\), and the numbers of nonzero marks agree. This proves vanishing
-also at equality. The coefficient of \(U^N\) counts the difference of
-placements with \(b\ne0\), times \(k^4\), in the field. Cancelling this
-factor and subtracting from
-the equal total counts yields \(M_{2,X}(t)=M_{2,Y}(t)\) modulo \(p\),
-hence over the integers since the counts lie in \([0,N]\). Constant
-pairs agree by the common centre bit and weight.
+When \(x+y<N\), the last exponent can be reduced by \(N\) while
+remaining positive. Thus \(E(x,y)=0\) by~\eqref{eq:ring-cyclic-product}.
+When \(x+y=N\), \(x=N\) or \(y=N\), use the pair products and equality
+at \(N\). Also \(S_Z(x)=0\) unless \(h\mid x\), by rescaling the marks
+by a generator of \(H\). Hence the support of \(E\) lies in the triangle
+\[
+ x=hA,\quad y=hB,\quad 0<A,B<n,\quad A+B>n.
+\]
+
+Now take three free marks and call the others \(a,b,c\).
+For \(i,j\ge0\) with \(i+j<n\), use
+\(r=i+j\) and \(W=(a-c)^{N-i}(b-c)^{N-j}\).
+Here \(r+d=2N\) and \(r<n\le h^3\), including when \(h^4=N\).
+Taking the coefficient of \(U^r\) and cancelling \(k^3\) gives
+\[
+ \delta_3\left[c^{i+j}(a-c)^{N-i}(b-c)^{N-j}\right]=0.
+\]
+Put \(L_m(x)=(-1)^{m-x}\binom{m}{x}\) for \(0\le x\le m\), and zero
+otherwise. In the expansion the term with \(a^xb^y\) has \(c\)-exponent
+\(2N-x-y\). Hence
+\[
+ \sum_{x,y=0}^N E(x,y)L_{N-i}(x)L_{N-j}(y)=0,\qquad i+j<n.
+\]
+The binomial identity
+\[
+ (x-t)L_m(x)=(m-t)L_m(x)+mL_{m-1}(x)\qquad(m\ge1)
+\]
+shows that multiplying \(E\) by \(x-t\) preserves the tests with
+\(i+j<n-1\), by combining the tests at \((i,j)\) and \((i+1,j)\).
+The same holds for \(y-t\).
+
+If \(E\ne0\), choose a support point \((hA,hB)\) minimizing \(A+B\).
+Multiply \(E\) by
+\[
+ \prod_{A<s<n}(x-hs)\prod_{B<s<n}(y-hs).
+\]
+Every other support point has a larger first or second coordinate,
+so the product kills it. All factors are nonzero at the chosen point
+since the grid coordinates lie in \([0,N]\). There are only
+\(2n-2-A-B<n\) factors, so the test at \(i=j=0\) still holds.
+Its sole surviving term is nonzero because \(L_N(hA)L_N(hB)\ne0\).
+This contradiction proves \(E=0\).
 
 \medskip
 \noindent\emph{Centred triples.}
-Reduce \(\Delta(t)=M_{3,X}(t)-M_{3,Y}(t)\) in the field. We use the
-polynomial of degree at most \(N\) in each variable obtained by writing
+For any \(a,b,c\in\mathbb F_p\), count the multipliers
 \[
-       1_Z(v)=\sum_{a\in Z}\bigl(1-(v-a)^N\bigr).
+ M_Z(a,b,c)=\sum_{d\in G}1_Z(da)1_Z(db)1_Z(dc).
 \]
-Its constant coefficient is \(1_Z(0)\) and the coefficient of \(v^e\)
-for \(1\le e\le N\) is \(-S_Z(N-e)\), since
-\(\binom Ne=(-1)^e\) in \(\mathbb F_p\). Only multiples of \(h\)
-occur by \(H\)-invariance. In \(\Delta\), terms with individual exponent
-zero or \(N\) cancel by the common centre bit, common leading coefficient
-\(-k\), and the centred pair equalities, which hold polynomially by
-interpolation. Here \(d^N=1\) for every slope. Summing powers of \(d\)
-over \(G\) leaves only total degrees \(N,2N\). At total degree \(2N\)
-the three complementary exponents \(N-e_i\) sum to \(N\), so
-\eqref{eq:ring-cyclic-product} cancels these terms. Hence
+In the field,
 \[
-               \Delta(t)=F(t_1^h,t_2^h,t_3^h)
+ 1_Z(da)=k-\sum_{v\in Z}(v-da)^N
+         =k-\sum_{i=0}^N S_Z(i)L_N(i)(da)^{N-i}.
 \]
-for a homogeneous polynomial \(F\) of degree \(n\), with every monomial
-divisible by all three variables.
-
-For \(0\le i\le n\) with \(i<h^3\), the coefficient of \(V^{N-i}\)
-in \(P_t\) has degree at most \(i\) and is divisible by the product
-of \(h^3\) factors in~\eqref{eq:ring-cyclic-factors}. Thus it vanishes.
-Take its \(U^i\) coefficient and cancel \(k^3\binom Ni\).
-With \(z=b/d\) we have \(b^i d^{N-i}=z^i\) and \(b+dt_j=d(t_j+z)\).
-Grouping placements by \(z\) now gives
-\[
-       \sum_{z\in\mathbb F_p}z^i\Delta(t+z\mathbf1)=0 ,
-       \qquad \mathbf1=(1,1,1).
-\]
-This also holds for constant \(t\), by the common centre bit and weight.
-The identity is polynomial in \(t\) by interpolation. For a multi-index
-\(\alpha\) of total degree \(i\), the coefficient of \(t^\alpha\) in
-\(\Delta(t+z\mathbf1)\) is \(z^{N-i}\) times the corresponding
-coefficient of \(\Delta(t+\mathbf1)\), by homogeneity. Since
-\(\sum_z z^N=-1\), every such coefficient of
-\(\Delta(t+\mathbf1)\) vanishes.
-
-The substitution \(t_j\mapsto(1+t_j)^h-1\) preserves the lowest
-nonzero total degree, since its linear term is \(ht_j\) and \(p\nmid h\).
-Thus every term of \(F(\mathbf1+t)\) of degree less than \(h^3\) vanishes.
-We have \(h^3\ge n\). At strict inequality \(F=0\) follows immediately.
-At equality \(F(\mathbf1+t)\) can only be homogeneous of degree \(n\),
-yet is divisible by \(1+t_1\). A homogeneous polynomial vanishing at
-\(t_1=-1\) is zero, since each monomial in \(t_2,t_3\) occurs with only
-one possible power of \(t_1\). This finishes the equality case.
-
-The centred triple counts now agree as integers, again by the bound \(N\).
-Finally \(M_{3,Z}(1,g^a,g^b)=hD_{f_Z}(a,b)\), since every coset has
-\(h\) elements. Dividing gives the common cyclic three-deck.
+Write the initial \(k\) as \(S_Z(0)d^N\). In the product of three
+expansions the power of \(d\) is \(3N-i-j-l\). Summing over \(G\)
+leaves only totals \(i+j+l\) divisible by \(N\). At \(0,3N\) the
+products agree by equality at \(0,N\). At \(N\) they agree by
+\eqref{eq:ring-cyclic-product} and at \(2N\) by \(E=0\).
+Thus the counts agree modulo \(p\), hence as integers since they
+belong to \([0,N]\). Finally
+\(M_Z(1,g^a,g^b)=hD_{f_Z}(a,b)\) for any integer offsets \(a,b\),
+because each coset contains \(h\) choices of multiplier. Dividing
+gives the claimed equality of cyclic three-decks.
 \end{proof}
 
 \subsection{The cyclic argument}
@@ -237,68 +248,63 @@ If \(x,x-v,x+v\) are units, the two splittings of the active index
 We will remove one character so that the phases on the units depend
 only on the residue modulo \(\gcd(6,n)\).
 
-Use prime-power coordinates and vary only the coordinate of modulus
-\(m=\ell^a\), keeping the other unit coordinates fixed. Write \(L(t)\)
-for the resulting phases. For \(\ell=2\), equation~\eqref{eq:ring-cyclic-mid}
-makes the ratio \(L(t+2)/L(t)\) constant on the odd residues. Its order
-divides \(m/2\) by going once around the cycle. For \(\ell=3\), the
-same reasoning with step three gives a ratio of order dividing \(m/3\)
-on each of the two unit classes modulo three.
-
-For \(\ell\ge5\), the adjacent ratios are constant on each run of
-\(\ell-1\) consecutive units. To cross a missing multiple of \(\ell\),
-temporarily label it zero and let \(R\) be the ratio on its left.
-Midpoints at \(-1\) with increments two and three give
+Fix a prime-power factor \(m=\ell^a\) of \(n\) with
+\(\gcd(m,n/m)=1\). Set \(b=\gcd(\ell,6)\) and vary just this coordinate,
 \[
-       L(1)=L(-1)^2/L(-3)=L(-1)R^2,\qquad
-       L(2)=L(-1)^2/L(-4)=L(-1)R^3 .
+ u_j\equiv1+bj\pmod m,\qquad u_j\equiv1\pmod{n/m}.
 \]
-All the arguments are units even when \(\ell=5\). Thus the next run
-has the same ratio and the gap contributes two steps. A full circuit
-gives \(R^m=1\).
+Write \(L_j=\lambda_{u_j}\) when \(u_j\) is a unit. The first two terms
+exist, and we claim that \(L_j=L_0 R^j\) whenever \(j\ge0\) and \(u_j\)
+is a unit, with \(R=L_1/L_0\).
 
-In all cases the ratios are independent of the fixed coordinates.
-Indeed a unit multiplier carrying those coordinates to any other
-choice can be taken equal to one modulo \(m\). Its automorphism fixes
-all \(m\)-th roots of unity. At three, global negation and
-\(\lambda_{-s}=\lambda_s^{-1}\) carry a forward ratio in one class to
-a forward ratio in the other, with the other coordinates negated.
-Thus the two ratios agree.
+For \(j\ge2\), choose \(e\) such that \(j-2e\ge0\) and both
+\(u_{j-e},u_{j-2e}\) are units. The choice \(e=1\) always works for
+\(\ell=2,3\). For \(\ell\ge5\) it fails only if \(\ell\mid j\)
+or \(\ell\mid j-1\). In the first case take \(e=2\), since \(j\ge5\)
+and the two residues modulo \(\ell\) are \(-1,-3\). In the second
+take \(e=3\), since \(j\ge6\) and the residues are \(-1,-4\).
+Now~\eqref{eq:ring-cyclic-mid} gives \(L_j=L_{j-e}^2/L_{j-2e}\),
+proving the claim by induction. Returning to \(u_{m/b}=1\) shows
+\(R^{m/b}=1\), so \(R=c_m^b\) for some \(m\)-th root of unity \(c_m\).
 
-If the step was \(b=1,2\) or \(3\), the ratio has order dividing
-\(m/b\). It is therefore the value at \(b\) of a character of
-\(\mathbb Z/m\mathbb Z\), since the \(b\)-th powers of the \(m\)-th
-roots are all the \((m/b)\)-th roots. Divide by the product of these
-characters across coordinates. This is a single shift and gives the
-claimed constancy on unit classes modulo \(\gcd(6,n)\).
+Let \(u\) be a unit congruent to one modulo \(\gcd(6,n)\).
+By the Chinese remainder theorem it is the product of the units
+\(v_m\) equal to \(u\) modulo \(m\) and to one modulo \(n/m\), over
+all prime-power coordinates \(m\). Each \(v_m\) is of the form
+\(u_j\) above, so \(\lambda_{v_m}=c_m^{u-1}\lambda_1\).
+If \(v\) is a product of other factors then \(v\equiv1\pmod m\).
+Thus \(\sigma_v\) fixes \(c_m\) and gives
+\(\lambda_{vv_m}=c_m^{u-1}\lambda_v\). Combining the coordinates yields
+\[
+ \lambda_u=c^{u-1}\lambda_1,\qquad c=\prod_m c_m,\qquad c^n=1 .
+\]
+Choose \(a\) with \(c=\eta^a\). Replacing \(f'(x)\) by \(f'(x+a)\)
+divides each \(\lambda_s\) by \(c^s\). We keep the same notation for
+the shifted list and phases. The unit phases in the class of one now
+coincide, and negation gives their reciprocals in the class of minus one.
 
 \medskip
 \noindent\emph{All active indices.}
-Every even index is a sum of two units. Choose the first summand
-avoiding zero and the target at each odd prime, and choose it odd at
-two. Every odd index is a unit plus twice a unit. Choose the second
-unit avoiding zero and half the target at each odd prime, and choose
-it odd at two. Both constructions use the Chinese remainder theorem.
-If \(3\nmid n\), all unit phases are now a common sign by negation.
-A further shift by \(n/2\) if needed removes it. The doubles then
-have phase one, and the two representations give phase one at all
-active indices, as required.
+Write each even \(s\) as \(u+v\) and each odd \(s\) as \(u+2v\)
+with \(u,v\) units modulo \(n\). Indeed choose \(v\) odd and avoid
+\(0,s\) or \(0,s/2\), respectively, at each odd prime dividing \(n\).
+Since the units and their doubles are active, for active \(s\) this gives
+\(\lambda_s=\lambda_u\lambda_v\) or \(\lambda_u\lambda_v^2\),
+respectively. If \(3\nmid n\), the common unit phase is its own
+reciprocal. A further shift by \(n/2\) removes a negative sign if
+needed. All active phases are then one, so inversion gives equality.
 
-Suppose \(6\mid n\), and let \(z\) denote the phase of units congruent
-to one modulo six. The other unit phase is \(z^{-1}\). The two
-representations show that every active \(s\) outside residue three
-has phase
+Suppose \(6\mid n\). The unit phases in classes \(1,-1\) modulo six
+are \(z,z^{-1}\) for some \(z\ne0\). The two representations give
+for every active \(s\not\equiv3\pmod6\)
 \[
       \lambda_s=z^{e(s)},\qquad
       e(s)\in\{-2,-1,0,1,2\},\qquad e(s)\equiv s\pmod6 .
 \]
-Indeed two unit exponents sum to \(0,\pm2\), and a unit exponent plus
-twice another sums to \(\pm1,\pm3\). An active \(s\equiv3\pmod6\)
-can be written as a unit plus twice a unit with both units congruent
-to one modulo six, and also with both congruent to minus one. Prescribe
-the second unit at three and the first automatically has the same
-residue there. The other prime coordinates are chosen as before.
-Such an \(s\) would therefore give \(z^3=z^{-3}\).
+Indeed the even exponents are \(0,\pm2\), and the odd ones are
+\(\pm1,\pm3\). For \(s\equiv3\pmod6\) the representation \(u+2v\)
+allows either sign for \(v\) modulo three and forces the same sign
+for \(u\). Thus any active index in this class gives \(z^3=z^{-3}\).
 
 \medskip
 \noindent\emph{Two rotations of a six-cycle.}
@@ -325,17 +331,31 @@ Fourier inversion gives the asserted shift.
 \end{proof}
 
 \begin{proof}[Proof of Theorem~\ref{thm:ring-cyclic-six}]
-Orient the rival by Lemma~\ref{lem:moment} and translate it to mean zero.
-Lemma~\ref{lem:ring-cyclic-deck} gives the common centre bit and cyclic
-three-deck. Theorem~\ref{thm:ring-cyclic-two}
-gives a single shift of the coset list. This is multiplication by a
-power of \(g\) on the nonzero sites, and it fixes zero. Undoing the
-translations and colour choices proves equivalence.
+Given equal tables, choose the rival's minority colour by
+Lemma~\ref{lem:moment} and centre its marked set \(Y\).
+Lemma~\ref{lem:ring-cyclic-deck} gives the common centre bit and
+cyclic three-deck. By Theorem~\ref{thm:ring-cyclic-two},
+\(f_Y(j)=f_X(j+a)\) for some \(a\). Hence \(g^aY=X\), including
+at zero. Undoing the translations and colour choices proves equivalence.
+Conversely, affine permutations reindex the frames and colour exchange
+preserves parity at even order.
 \end{proof}
 
 \begingroup\small\raggedright\paragraph{Correspondence with the formal proof.}
-In \texttt{FourLawSixGrid.lean}, \texttt{SixGrid.nine\_samples}
-and \texttt{SixGrid.sixth\_root} prove the polynomial implication
-used on the two rotations. The reduction to these samples and the
-two reconstruction theorems of this section are written arguments.
+The symmetry transfer is \texttt{SixCounts.stabilizer} in
+\texttt{FourLawSZShiftSymmetry.lean}. The five \texttt{FourLawFree}
+modules prove the interpolation and triangular argument through
+\texttt{Free.diagonals}, then recover all centred triple counts in
+\texttt{Free.deck}. The factor \(h\) and the resulting quotient deck
+are \texttt{multiplicity} and \texttt{coset\_deck} in
+\texttt{FourLawCycCosets.lean}.
+
+The cyclic theorem is \texttt{two\_fourier\_orders} in
+\texttt{FourLawCycLists.lean}. Lean first proves that the phase at one
+is a root of unity. It uses \texttt{odd\_extra} for an active odd multiple
+of three and \texttt{rotations} with \texttt{SixGrid.sixth\_root}
+for the remaining case. Then \texttt{even\_powers} extends the phase
+to all active indices. The exposition instead computes the normalized
+phases directly. The final nonzero-step statement is
+\texttt{PrimeRing.six\_symmetric} in \texttt{FourLawRingSix.lean}.
 \par\endgroup

@@ -110,7 +110,7 @@ Two different systems can agree on every walk tested separately. Count how many 
 
 Michael J Reale, Ph.D. and ChatGPT Astra · Graviterra · [**Research draft**](ring-order/2026-12-21/) · [PDF](ring-order/2026-12-21/prime-rings.pdf) · [Lean replay](ring-order/2026-12-21/REPLAY.md)
 
-Twelve offsets suffice at every prime. Four fail at infinitely many primes. For prime lengths above twenty, a single two-site reading and the tables on distinct ten- and twelve-site sets suffice. The universal six-site bound remains open.
+Twelve offsets suffice at every prime. Four fail at infinitely many primes. For prime lengths above twenty, a single two-site reading and the tables on distinct ten- and twelve-site sets suffice. [Ten offsets](ring-order/2026-12-16/lean/TetraStereo/Combinatorics/FourLawRingProof.lean) suffice with a nonzero primitive pair coefficient. [Six offsets](ring-order/2026-12-16/lean/TetraStereo/Combinatorics/FourLawRingSix.lean) suffice under the symmetry and coset Fourier hypotheses. The universal six-site bound remains open.
 
 ### How many sites determine a ring? · 16 December 2026
 

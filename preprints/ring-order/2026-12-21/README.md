@@ -4,7 +4,7 @@
 
 Graviterra · 21 December 2026 · Research draft
 
-[**Read the manuscript**](prime-rings.pdf) · [LaTeX](source/prime-rings.tex) · [Proof entry point](../2026-12-16/lean/TetraStereo/Combinatorics/FourLawPublication.lean) · [Download the proof](reproduction.zip) · [Replay](REPLAY.md)
+[**Read the manuscript**](prime-rings.pdf) · [LaTeX](source/prime-rings.tex) · [Proof entry point](../2026-12-16/lean/TetraStereo/Combinatorics/FourLawRingProof.lean) · [Download the proof](reproduction.zip) · [Replay](REPLAY.md)
 
 **Every prime length admits order twelve. Four fails at infinitely many primes.** Thus the largest necessary even order over prime lengths lies between 6 and 12. Whether six always suffice is open.
 
@@ -25,10 +25,14 @@ The lower bound works at every prime congruent to 1 modulo 5. At length 11 take 
 | One two-site calibration and distinct sets of sizes ten and twelve | Reconstruction at every prime above 20, with shorter levels for smaller primes | [Lean](../2026-12-16/lean/TetraStereo/Combinatorics/FourLawPublication.lean) |
 | Primitive pair coefficient and its double when the half-order is even | Eight offsets suffice | [Lean](../2026-12-16/lean/TetraStereo/Combinatorics/FourLawExtension.lean) |
 | Primitive pair coefficient with the stated fourth-order or mixed triple support test | Ten offsets suffice | [Lean](../2026-12-16/lean/TetraStereo/Combinatorics/FourLawPrimitiveTen.lean) |
-| Primitive pair coefficient alone | Ten offsets suffice | [Written proof](source/mixed.tex), with a [precise formal hypothesis](../2026-12-16/lean/TetraStereo/Combinatorics/FourLawPublication.lean) |
-| Centred multiplicative symmetry of order $h$ with $h^4\ge p-1$, even quotient and nonzero quotient coefficients 1 and 2 | Six offsets suffice | [Written proof](source/cyclic.tex) with [polynomial lemma in Lean](../2026-12-16/lean/TetraStereo/Combinatorics/FourLawSixGrid.lean) |
+| Nonzero primitive pair coefficient alone, odd prime | Ten offsets suffice | [Lean theorem](../2026-12-16/lean/TetraStereo/Combinatorics/FourLawRingProof.lean) · [Proof](source/mixed.tex) |
+| Nonempty centred minority with multiplicative symmetry of order $h\ge 2$, $h^4\ge p-1$, even quotient size and nonzero quotient coefficients 1 and 2 | Six offsets suffice | [Lean theorem](../2026-12-16/lean/TetraStereo/Combinatorics/FourLawRingSix.lean) · [Hypotheses](../2026-12-16/lean/TetraStereo/Combinatorics/FourLawCycSix.lean) · [Proof](source/cyclic.tex) |
 | Two nonzero field moments and a coverage condition on pair frequencies | Six offsets suffice | [Lean](../2026-12-16/lean/TetraStereo/Combinatorics/FourLawSZAutomatic.lean) |
 
 The primitive coefficient is the Fourier coefficient at frequency 2 on the full multiplicative group. Its character generates the dual of steps modulo sign. It can vanish. The proof of universal twelve uses no support test on the input.
 
-[Verification scope](COVERAGE.md) · [Adversarial review](REVIEW.md) · [Earlier ring results](../2026-12-16/) · [Stereolib sources](https://github.com/graviterra/stereolib/blob/main/TetraStereo/Combinatorics/FourLawPublication.lean)
+There is a short arithmetic test for ten offsets. For $k$ marks at positions $a$, compute $k\sum a^2-(\sum a)^2$ modulo $p$. A nonzero result suffices. [The proof](../2026-12-16/lean/TetraStereo/Combinatorics/FourLawRingProof.lean) works directly in the original coordinates.
+
+The [73-site example](../2026-12-16/lean/TetraStereo/Combinatorics/FourLawCycExample.lean) shows the six-offset test in action. Its 18 marks occupy six consecutive cosets of the subgroup $\{1,8,64\}$. The cyclic list has active Fourier orders 24 and 12 even though orders 6 and 3 vanish.
+
+[Verification scope](COVERAGE.md) · [Adversarial review](REVIEW.md) · [Earlier ring results](../2026-12-16/) · [Stereolib sources](https://github.com/graviterra/stereolib/blob/main/TetraStereo/Combinatorics/FourLawRingProof.lean)

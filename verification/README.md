@@ -31,7 +31,7 @@ The original [Stereolib library](../preprints/library.csv) is pinned to revision
 
 [Exact order of binary ring measurements](../preprints/ring-order/2026-12-16/REPLAY.md) · [Three archive checksums](records/ring-order.sha256). The package contains 294 Lean modules, a separate replay for the 15 additions, an integer census through length 21 and a direct check through length 13.
 
-The supplements on prime-ring recovery share a nested set of Lean sources. Each archive preserves its own build plan, kernel replay log and hash manifest.
+The supplements on prime-ring recovery share a nested set of Lean sources. Each archive preserves its own build plan, kernel replay log and hash manifest. In the twelve-offset revision all 646 modules were replayed, including the 156 additions since the direction release.
 
 | Study | Lean modules | Additions replayed | Archive checksum |
 |---|---:|---:|---|
@@ -39,7 +39,7 @@ The supplements on prime-ring recovery share a nested set of Lean sources. Each 
 | [Quadratic decoder](../preprints/ring-order/2026-12-16/decoder/REPLAY.md) | 456 | 35 | [SHA-256](records/ring-order-decoder.sha256) |
 | [Return and obstruction](../preprints/ring-order/2026-12-16/return/REPLAY.md) | 471 | 15 | [SHA-256](records/ring-order-return.sha256) |
 | [Direction selection and growth](../preprints/ring-order/2026-12-16/direction/REPLAY.md) | 490 | 19 | [SHA-256](records/ring-order-direction.sha256) |
-| [Twelve offsets at every prime](../preprints/ring-order/2026-12-21/REPLAY.md) | 612 | 122 | [SHA-256](records/ring-order-twelve.sha256) |
+| [Twelve offsets at every prime](../preprints/ring-order/2026-12-21/REPLAY.md) | 646 | 156 | [SHA-256](records/ring-order-twelve.sha256) |
 
 [Safe primes, selector failure and phase consistency](../preprints/ring-order/2026-12-16/selector/REPLAY.md) · [Archive checksum](records/ring-order-selector.sha256). The supplement contains 392 Lean modules. All 42 additions passed a separate kernel replay.
 

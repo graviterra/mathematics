@@ -93,13 +93,9 @@ The scanner statements are \texttt{triangle\_ten} and
 
 The next two lemmas use only one word. Together they show that a
 primitive pair coefficient forces one of the two ten-offset tests
-to hold. The lemmas and the resulting removal of the extra test are
-written arguments. The file \texttt{FourLawPrimeEvidence.lean}
-verifies the cubic identity, the normalising scalar, the three-row
-determinant with its nonvanishing range, and the final binary polynomial
-step. The Fourier and series arguments connecting these facts remain
-outside the kernel proof. The missing implication is stated explicitly
-as \texttt{PrimeRing.ResidueCover}.
+to hold. The first lemma uses additive Fourier transforms to detect
+an odd multiple of three. The second uses moments in the prime field
+to detect an odd frequency prime to three.
 
 \begin{lemma}[Equilateral triples]\label{lem:ring-equilateral}
 Let \(12\mid N\), \(2\in\Sigma_2(X)\), and suppose no member of
@@ -119,7 +115,8 @@ the first plus \(td\). Multiply by \(\chi_{a+b}(d)\chi_b(r)\) and
 sum over \(d,r\). The left side gives
 \(\widehat M_X(a,L)\widehat M_X(b,L')\), proving the inclusion.
 Since \(\pm2\in\Sigma_2(X)\), the missing residue excludes
-\(\pm4\) as well as \(6\) from the pair support modulo twelve. Hence
+\(\pm4\) as well as \(6\) from the pair support modulo twelve.
+All pair frequencies are even because \(A_X(-d)=A_X(d)\). Hence
 \begin{equation}\label{eq:ring-pairband}
                  \Sigma_2(X)\subseteq\{0,2,-2\}\pmod {12}.
 \end{equation}
@@ -187,202 +184,226 @@ Since \(\Sigma_3(X)\subseteq\Sigma_4(X)\), we have
 In particular the triple coefficients in classes \(4,-4\) are still
 permitted. We show that a binary word cannot meet these restrictions.
 Replace \(X\) by its complement if necessary so \(0<2k<p\), where
-\(k=|X|\). Recall that \(c=g^{N/12}\) and \(h=c^4\).
+\(k=|X|\). The primitive pair coefficient excludes constant words.
+Translate \(X\) so that \(\sum_{a\in X}a=0\) in \(\mathbb F_p\).
+Both operations preserve the support sets. Recall that \(c=g^{N/12}\)
+and \(h=c^4\).
+
+\emph{Pair and triple moments.}
+Work over \(\mathbb F_p\) through degree \(N=p-1\) in \(t\).
+For an indeterminate \(Y\) put
+\[
+ \begin{aligned}
+ f(t)&=\sum_{i=0}^N f_i t^i, & f_i&=\frac{1}{k\,i!}\sum_{a\in X}a^i,\\
+ P(t)&=f(t)f(-t), & V(t,Y)&=f(t)f(-(1+Y)t)f(Yt).
+ \end{aligned}
+\]
+Thus \(f_0=1\) and \(f_1=0\). Nonzero coefficients of \(P,V\) can
+occur only in the respective degree classes of~\eqref{eq:ring-finalband}.
+Indeed, for \(n>0\),
+\[
+ k^3 n!\,[t^n]V=\sum_{a,b,u\in X}\big((a-b)+(u-b)Y\big)^n .
+\]
+For \(0\le i<n\) the mixed moment multiplying \(\binom ni Y^i\) is
+\[
+ \sum_{a,b,u\in X}(a-b)^{n-i}(u-b)^i
+   =\sum_{l\in\mathbb F_p}l^i\sum_{d\in G}d^n T_X(d,l).
+\]
+Here \(d=a-b\) and \(l=(u-b)/d\). The terms with \(a=b\) vanish.
+If \(n\notin\Sigma_3(X)\), each inner sum vanishes by reduction
+of the complex coefficient under \(\zeta\mapsto g\), as in
+Lemma~\ref{lem:ring-triples}. Interchanging \(a,u\) treats \(i=n\).
+The pair identity \(k^2 n!\,[t^n]P=\sum_{d\in G}d^n A_X(d)\)
+gives the other restriction.
+
+For the rest of this proof \(q\) indexes powers of \(Y\). Define
+\[
+ C_{n,q}(f)=\sum_{i=0}^n(-1)^i\binom iq f_i f_{n-i}.
+\]
+Expanding the second factor in \(V\) gives
+\[
+ [t^n]P=C_{n,0}(f),\qquad
+ [Y^q t^n]V=\sum_{\ell=0}^q f_\ell C_{n-\ell,q-\ell}(f)
+ \qquad(0\le q\le n).
+\]
+We abbreviate \(C_{n,q}(f)\) to \(C_{n,q}\). Call \(n\) forbidden
+if \(1\le n\le N\) is odd and prime to three. At such a degree
+every coefficient in \(Y\) vanishes.
 
 \emph{The first two degrees.}
-Translate \(X\) so its mean in \(\mathbb F_p\) is zero. All power
-series below are computed in characteristic \(p\) through degree
-\(N=p-1\), so the factorials and the denominators for logarithms are
-invertible. Define
-\[
- f(t)=\frac1k\sum_{a\in X}\exp(at),\qquad
- \log f(t)=\sum_{n=2}^{N} b_n t^n.
-\]
-For indeterminates \(x,y\) and \(w=-x-y\), set
-\[
- P(t)=f(t)f(-t),\qquad
- V(t)=f(xt)f(yt)f(wt),\qquad L_n=x^n+y^n+w^n.
-\]
-Nonzero coefficients of \(P,V\) can occur only in the respective
-classes of~\eqref{eq:ring-finalband}. To verify this for \(V\),
-its degree-\(n\) coefficient for \(n>0\) is
-\[
- \frac{1}{k^3 n!}\sum_{a,b,d\in X}((a-d)x+(b-d)y)^n.
-\]
-Partition the pairs of differences into nonzero scalar rays.
-On a ray with representative \((u,v)\), the sum before normalisation is
-\((ux+vy)^n\sum_{e\in G}e^n M_X(e,(0,u,v))\).
-If \(n\notin\Sigma_3\), the latter sum vanishes by reduction of
-the complex coefficient under \(\zeta\mapsto g\), as in
-Lemma~\ref{lem:ring-triples}. The same argument applies to pairs.
+Let \(r\) be the least odd index with \(f_r\ne0\), and \(d\) the
+least index prime to three with \(f_d\ne0\). Both exist and are at
+most \(k\). Otherwise the power sums through degree \(k\) would
+agree for \(X,-X\) or for \(X,hX\), respectively. Newton's identities
+would give \(X=-X\) or \(X=hX\). The first symmetry excludes every
+odd triple frequency, and the second excludes the pair frequency
+\(2\) since \(\chi_2(h)\ne1\).
 
-There is a first odd \(r\le k\) with \(b_r\ne0\), and a first
-\(d\le k\) prime to three with \(b_d\ne0\). Otherwise comparison
-through degree \(k\) of \(f(t)\) with \(f(-t)\) or \(f(ht)\),
-respectively, gives \(X=-X\) or \(X=hX\) by Newton's identities.
-The first equality contradicts the odd triple support and the second
-contradicts the primitive pair coefficient.
+At either \(n=r\) or \(n=d\), no two positive indices of nonzero
+coefficients can sum to \(n\), by minimality. Hence if either degree
+were forbidden, the coefficient of \(Yt^n\) would give
+\(0=C_{n,1}=-nf_n\). Thus \(3\mid r\) and \(d\) is even.
+Also \(d\ne4\), since in that case \([t^4]P=2f_4\ne0\).
 
-Since \(V=\exp(\sum_n b_n L_n t^n)\), its degree-\(r\) term is
-\(b_r L_r\ne0\), whence \(3\mid r\). Similarly its first term in
-a degree prime to three is \(b_d L_d\ne0\), so \(d\) is even.
-Here \(L_n\ne0\) for \(2\le n\le N\) by the coefficient of
-\(x^{n-1}y\). All odd \(n<r+d\) prime to three have \(b_n=0\).
-Indeed, in the absence of earlier such terms, any nonlinear
-contribution at \(n\) needs an odd degree at least \(r\) and a
-distinct factor of degree at least \(d\) prime to three.
-At the forbidden degree \(r+d\le2k\le N\) we obtain
+Every forbidden \(n<r+d\) has \(f_n=0\). Indeed, assume this holds
+at all smaller forbidden degrees. In a decomposition of \(n\) into
+two positive indices of nonzero coefficients, the odd summand must
+be divisible by three. The other must then be prime to three.
+Their sum is at least \(r+d\), so again \(0=C_{n,1}=-nf_n\).
+
+Now \(n=r+d\le2k\le N\) is forbidden. The same argument shows
+that the only pairs of positive indices contributing to \(C_{n,q}\)
+are \((r,d)\) and \((d,r)\). Comparing \(Y\) and \(Y^3\) gives
 \[
-                    b_{r+d}L_{r+d}+b_r b_d L_r L_d=0 .
+ \begin{aligned}
+ 0&=-nf_n+(d-r)f_rf_d,\\
+ 0&=-\binom n3 f_n+\left(\binom d3-\binom r3\right)f_rf_d
+       +f_2 C_{n-2,1}+f_3 C_{n-3,0}.
+ \end{aligned}
 \]
-Compare coefficients of \(y^3\) divided by those of \(y\) at \(x=1\).
-For \(L_{r+d}\) the ratio is \((r+d-1)(r+d-2)/6\). For \(L_r L_d\)
-it is
+The last two terms are \(-r f_rf_d\,\mathbf1_{d=2}\) and
+\(2 f_rf_d\,\mathbf1_{r=3}\) by minimality. Eliminating \(f_n\)
+and dividing by \(r f_r f_d\) after clearing denominators yields
 \[
- \frac{(r-1)(r-2)}6-\frac{\mathbf1_{r=3}}r+
- \frac{d(r-1)}4+\frac{d(d-1)}4+\frac{\mathbf1_{d=2}}2.
+              d(d-r)+6\mathbf1_{d=2}-4\mathbf1_{r=3}=0 .
 \]
-Equality forces \(d(d-r)-4\mathbf1_{r=3}+6\mathbf1_{d=2}=0\).
-If \(r>3\), this gives \(d=r\) for \(d>2\) or \(r=5\) for
+If \(r>3\), this forces \(d=r\) for \(d>2\) or \(r=5\) for
 \(d=2\), both impossible. Hence \(r=3\). For \(d>2\) the equation
-becomes \((d-4)(d+1)=0\), so \(d=4\), excluded since then
-\([t^4]P=2b_4\ne0\). Thus \(d=2\).
+becomes \((d-4)(d+1)=0\), impossible since \(d\ne4\) and \(d+1<p\).
+Thus \(d=2\), and \(f_2,f_3\) are both nonzero.
 
 \emph{Choice of translation.}
-Write \(a=b_2\), \(b=b_3\), both nonzero, and
-\(u=xy+yw+wx\), \(v=xyw\). The absent degrees four and six in
-\(P=\exp(2\sum_{n\text{ even}} b_n t^n)\) give
-\(b_4=-a^2\), \(b_6=4a^3/3\). The coefficient of \(v^2t^6\)
-in \(V\) is \(3b_6+9b^2/2=0\), since \(L_3=3v\) and
-\(L_6=-2u^3+3v^2\). These coefficient comparisons use the algebraic
-independence of \(u,v\). Indeed over the algebraic closure the roots of \(z^3+uz-v\)
-realise any prescribed pair.
-Put \(e=-3b/(2a)\). Then \(e^2=-2a\) and \(e^3=3b\).
-Thus \(f_0(t)=(1+et)\exp(-et)\) has the same logarithm through
-degree three as \(f\), and its triple product is
-\(1+e^2ut^2+e^3vt^3\).
-
-Define \(H(t^{12})\) by retaining from \(\exp(et)f(t)\) exactly
-the degrees divisible by twelve. Thus \(H(0)=1\). Put
+The pair coefficients at degrees four and six and the coefficient
+of \(Y^2t^6\) in \(V\) vanish. They give
 \[
- A(t)=\frac{\exp(et)f(t)}{H(t^{12})}=1+et+\sum_{i\ge4}a_i t^i .
+ \begin{aligned}
+ 0&=2f_4+f_2^2,\\
+ 0&=2f_6+2f_2 f_4-f_3^2,\\
+ 0&=15f_6+7f_2 f_4-3f_3^2+f_2 C_{4,0}.
+ \end{aligned}
 \]
-Here \(a_{12i}=0\) for \(i>0\) since division by \(H(t^{12})\)
-acts separately on each residue. The restrictions~\eqref{eq:ring-finalband}
-on \(P,V\) still hold for \(A(t)A(-t)\) and \(A(xt)A(yt)A(wt)\).
-The exponentials cancel and division by the \(H\) factors preserves
-each residue.
+Since \(C_{4,0}=0\), elimination gives \(8f_2^3+9f_3^2=0\).
+Put \(e=-3f_3/(2f_2)\). Then \(e\ne0\), \(e^2=-2f_2\) and
+\(e^3=3f_3\). The series of \(X+e\) is \(F(t)=\exp(et)f(t)\)
+through degree \(N\). Its coefficients at \(t,t^2,t^3\) are
+\(e,0,0\). Its pair and triple products are unchanged because the
+arguments in each product sum to zero. The pair coefficient at
+degree four now gives \(2F_4=0\), and the triple coefficient at
+\(Yt^5\) gives \(-5F_5=0\).
 
-\emph{The first correction.}
-Suppose the first nonzero \(a_j\) occurs at \(4\le j\le N-3\).
-At degrees \(j\le n\le j+3\), all contributions from the correction
-are linear since \(2j>j+3\). Set \(a_i=0\) for \(i<4\).
-The degree-\(n\) coefficients of the pair and triple products are
-respectively
+Retain in \(F\) just the degrees divisible by twelve to form
+\(H(t^{12})\). Since \(H(0)=1\), we can write
+\[
+ A(t)=F(t)/H(t^{12})=1+et+\sum_{i=6}^N A_i t^i
+                       \pmod{t^{N+1}}.
+\]
+Division preserves each residue class separately, so \(A_{12i}=0\)
+for \(i>0\) in our range. The same reasoning applied to the pair and
+triple products preserves the restrictions~\eqref{eq:ring-finalband}.
+
+\emph{Three coefficient comparisons.}
+Call a nonzero term \(A_i t^i\) with \(i\ge2\) a correction.
+At a forbidden degree \(n\ge5\), put
+\[
+                 x=A_n-eA_{n-1},\qquad y=e^2 A_{n-2}.
+\]
+Consider first the case where no two correction degrees sum to
+\(n\) or \(n-1\), allowing repetitions. Put \(z=0\), so the choice
+of \(j\) below is immaterial. We also need the case where \(j\) is the first
+correction degree, \(j\) is even, \(A_{j+1}=0\) and \(n=2j+1\).
+Then put \(z=e A_j^2\). In both cases the coefficients at
+\(q=1,3,5\) give
 \begin{equation}\label{eq:ring-linear}
- (1+(-1)^n)(a_n-ea_{n-1}),\qquad
- (a_n-ea_{n-1})L_n+e^2a_{n-2}vL_{n-3}.
+ \begin{aligned}
+ n x+2y&=z,\\
+ \binom nq x+\binom{n-2}{q-1}y&=\binom j{q-1}z
+                                      \qquad(q=3,5).
+ \end{aligned}
 \end{equation}
-For example, the correction to the first triple factor is multiplied
-by \(1-ext+e^2yw t^2\). At \(n=j\), the pair and triple restrictions
-therefore give \(j\equiv2,3,9,10\pmod{12}\).
+Indeed, \(A_2=\cdots=A_5=0\), so the coefficient at \(Y^q t^n\)
+is \(C_{n,q}(A)+e C_{n-1,q-1}(A)\). The indices \(0,1\) and their
+partners contribute
+\[
+ -\binom nq x-\left(\binom{n-2}{q-1}+\binom1{q-1}\right)y
+\]
+by Pascal's identity. In the second case the only other contribution
+comes from the two indices \(j,j\) in \(C_{n-1,q-1}(A)\), giving
+\(\binom j{q-1}z\).
+Eliminating \(x\) from the first two rows yields
+\[
+ (n-2)(n-7)y=\big(3j(j-1)-(n-1)(n-2)\big)z.
+\]
+When \(z=0\) and \(9\le n\le N\), the factors \(n-2,n-7,n\)
+are all nonzero. Thus \(y=x=0\), giving
+\[
+                    A_n=eA_{n-1},\qquad A_{n-2}=0.
+\]
 
-For odd \(9\le n\le N\), the polynomials \(L_n,vL_{n-3}\) are linearly
-independent. To see this, use
+\emph{Where a correction can occur.}
+Suppose \(A_j\ne0\), \(2\le j\le N-3\), and every earlier correction
+degree is \(2\) modulo twelve. Suppose also that no two correction
+degrees sum to at most \(j+3\). We claim that
 \[
-            \sum_{n=1}^N L_n t^n/n=-\log(1+ut^2-vt^3)
-                    \pmod {t^{N+1}}.
+                  j\equiv2\pmod{12},\qquad A_{j+1}=0 .
 \]
-For odd \(n\) the first two terms in powers of \(v\) are
-\[
- n(-u)^{(n-3)/2}v+
- \frac{n(n-5)(n-7)}{24}(-u)^{(n-9)/2}v^3 .
-\]
-For even \(m\ge6\) they are
-\[
- 2(-u)^{m/2}+\frac{m(m-4)}4(-u)^{(m-6)/2}v^2 .
-\]
-Taking \(m=n-3\), proportionality would require
-\((n-7)(n-2)=0\), impossible in this range.
+We have \(j\ge6\) and \(12\nmid j\). If \(j\) is odd and divisible
+by three, the forbidden degree \(j+2\ge11\) forces \(A_j=0\).
+If \(j\) is odd and prime to three, then \(A_{j-1}=0\) by the
+hypothesis on earlier corrections. For \(j\ge9\) the comparison at
+\(j\) gives \(A_j=eA_{j-1}=0\). For \(j=7\) the first row
+of~\eqref{eq:ring-linear} gives \(7A_7=0\) since \(A_5=A_6=0\).
+Thus \(j\) is even. Outside residues \(2,10\) the pair coefficient
+at \(j\) would give \(2(A_j-eA_{j-1})=0\) with \(A_{j-1}=0\).
+For either remaining residue the forbidden degree \(j+3\) gives
+\(A_{j+1}=0\). Residue \(10\) is impossible since \(j+1\) would
+also be forbidden, giving \(A_{j+1}=eA_j\ne0\). This proves the claim.
 
-For \(j\equiv3,9\), the forbidden degree \(n=j+2\) in the triple
-product now gives \(a_j=0\), a contradiction. For \(j\equiv10\),
-degree \(j+1\) first gives \(a_{j+1}=ea_j\), while the forbidden
-degree \(j+3\) gives \(a_{j+1}=0\). Thus necessarily \(j\equiv2\),
-so \(j\ge14\). In that case \(j+3\) is also forbidden and gives
-\(a_{j+1}=0\).
-
-\emph{The first quadratic contribution at an odd degree.}
-We claim \(2j+1>N\). Otherwise \(2j+1\equiv5\pmod{12}\), so the
-triple coefficient vanishes at this degree. Its linear terms are
-still given by~\eqref{eq:ring-linear}. Since \(a_{j+1}=0\), the
-only other terms use two corrections at degree \(j\) and one factor
-of degree one. Put \(m=j-1\) and
-\(K_m=(xy)^m+(yw)^m+(wx)^m\). We obtain
+\emph{The first quadratic contribution.}
+If two correction degrees sum to at most \(N\), the first correction
+degree \(j\) satisfies \(2j\le N\). Since \(j+3<2j\), the claim gives
+\(j\equiv2\pmod{12}\) and \(A_{j+1}=0\). In particular \(j\ge14\)
+and \(2j\ne N\). Hence \(n=2j+1\le N\) is forbidden, and the second
+case of~\eqref{eq:ring-linear} applies. Eliminating \(x\) from the
+first and third rows gives
 \[
- 0=(a_{2j+1}-ea_{2j})L_{2j+1}
-     +e^2 a_{2j-1}vL_{2j-2}+e a_j^2 v K_m .
+ \begin{aligned}
+ (3n-23)(n-2)(n-3)(n-4)y
+ &=\big(5j(j-1)(j-2)(j-3)\\
+ &\qquad -(n-1)(n-2)(n-3)(n-4)\big)z .
+ \end{aligned}
 \]
-The three polynomials are linearly independent. Here are details of
-the coefficient test. Divide the three polynomials by \(v\) and
-read the coefficients of
+Eliminating \(y\) with the earlier equation and substituting \(n=2j+1\)
+gives
 \[
-             (-u)^m,\qquad (-u)^{m-3}v^2,\qquad (-u)^{m-6}v^4 .
+             2j(j-6)(j-1)^2(j+1)(2j-1)z=0 .
 \]
-For each polynomial divide the resulting row by its first entry,
-which is \(2j+1,2,(-1)^m\), respectively. The three rows are
-\(O(2j+1),E(2j-2),C(j-1)\), where
-\[
-\begin{aligned}
- O(n)&=\left(1,\frac{(n-5)(n-7)}{24},
-        \frac{(n-7)(n-9)(n-11)(n-13)}{1920}\right),\\
- E(n)&=\left(1,\frac{n(n-4)}8,
-        \frac{n(n-6)(n-8)(n-10)}{384}\right),\\
- C(m)&=\left(1,-m,\frac{m(m-5)}2\right).
-\end{aligned}
-\]
-The first two follow by expanding the logarithm above one term
-further. The third uses
-\(\sum_{m=1}^N K_m t^m/m=-\log(1-ut-v^2t^3)\)
-through degree \(N\), since \(xy,yw,wx\) have elementary symmetric
-functions \(u,0,v^2\). Expanding the determinant gives
-\[
- \det\begin{pmatrix}O(2j+1)\\ E(2j-2)\\ C(j-1)\end{pmatrix}
-          =\frac{j(j-6)(j-1)^2(j+1)(2j-1)}{720}\ne0 .
-\]
-Indeed \(j\ge14\) and \(2j+1\le p-1\). This contradicts
-\(ea_j^2\ne0\) and proves the claim.
-
-Since \(j\equiv2\pmod{12}\) and \(12\mid N\), we cannot have
-\(2j=N\). Thus \(2j>N\), so all corrections enter linearly through
-degree \(N\). Delete from \(A\) every correction of degree
-\(i\equiv2\pmod{12}\). This preserves the forbidden coefficients.
-Indeed such a term can affect only degree \(i\) in the pair product
-and degrees \(i,i+1,i+2\) in the triple product, all allowed.
-If any correction remained through degree \(N-3\), the first
-correction argument would force its degree to be \(2\) modulo twelve,
-a contradiction. We conclude that through degree \(N-3\) the
-original \(A(t)\) is supported in classes \(0,1,2\). This also
-holds trivially if there was no correction through degree \(N-3\)
-to begin with.
+Every factor is nonzero since \(14\le j\), \(2j+1<p\) and
+\(z=eA_j^2\ne0\). This contradiction shows that no two correction
+degrees sum to at most \(N\). The claim now applies inductively to
+every correction through degree \(N-3\). All such degrees are
+\(2\) modulo twelve.
 
 \emph{The binary constraint.}
-Translate the marks by \(e\). The normalised series of \(X+e\)
-is \(A(t)H(t^{12})\), so it has the same support restriction
-through degree \(N-3\). On \(G\), the multiplicative Fourier
-coefficients over \(\mathbb F_p\) of its indicator are the power sums
-over the nonzero marks. Omitting a marked origin can change only the
-zeroth power sum, which is unrestricted.
-Of the degrees
-\(0,\ldots,N-1\), only those congruent to \(0,1,2\) modulo twelve
-and the two untested degrees \(N-2,N-1\) can survive. By inversion,
-on every coset of \(\langle c\rangle\) the indicator is a Laurent
-polynomial \(W\) with exponents in \([-2,2]\). It takes values in
-\(\{0,1\}\) at twelve distinct points. The polynomial
-\(T^4(W(T)^2-W(T))\) has degree at most eight, so vanishes identically.
-The Laurent polynomial ring is a domain, hence \(W\) is constant.
-Every nonzero coset is therefore full or empty and has marked sum
-zero. The origin contributes zero too, contradicting the nonzero sum
+Multiplying by \(H(t^{12})\) shows that \(F\) is supported through
+degree \(N-3\) in classes \(0,1,2\). Thus for \(U=X+e\) the power sum
+\(S_U(i)=\sum_{a\in U}a^i\) vanishes outside those classes for
+\(0\le i\le N-3\). Fix \(x\in G\). For \(T^{12}=1\) in \(\mathbb F_p\),
+Fermat's little theorem gives
+\[
+ \begin{aligned}
+ T^2 1_U(xT)
+ &=T^2\left(k-\sum_{a\in U}(a-xT)^N\right)\\
+ &=kT^2-\sum_{i=0}^N\binom Ni S_U(i)(-x)^{N-i}T^{N-i+2}.
+ \end{aligned}
+\]
+Every surviving exponent reduces modulo twelve to one of
+\(0,1,2,3,4\), including those for \(i=N-2,N-1,N\). Thus the right
+side agrees with a polynomial \(W(T)\) of degree at most four on
+the twelve distinct roots. The polynomial \(W(T)(W(T)-T^2)\)
+vanishes there and has degree at most eight, so it is identically
+zero. Hence \(W=0\) or \(W=T^2\). Each coset of \(\langle c\rangle\)
+is full or empty and contributes zero to the sum of the marks.
+The origin contributes zero too, contradicting the nonzero sum
 \(ke\) of the translated marks.
 \end{proof}
 
@@ -399,3 +420,35 @@ remaining case Lemmas~\ref{lem:ring-equilateral} and
 \ref{lem:ring-odd-prime} give both odd frequencies required by
 Theorem~\ref{thm:ring-mixed}.
 \end{proof}
+
+\begin{corollary}[A test using two sums]\label{cor:ring-moments}
+For an odd prime, let \(k=|Z|\). Ten offsets suffice if
+\[
+       k\sum_{a\in Z}a^2\ne\left(\sum_{a\in Z}a\right)^2
+       \qquad\text{in }\mathbb F_p.
+\]
+\end{corollary}
+
+\begin{proof}
+Twice the difference is \(B_Z(2)=\sum_{a,b\in Z}(a-b)^2\).
+If \(\widehat A_Z(2)=0\), reduction as in Lemma~\ref{lem:ring-triples}
+gives \(\sum_{d\in G}d^2 A_Z(d)=B_Z(2)=0\), a contradiction.
+Apply Theorem~\ref{thm:ring-primitive-ten}.
+\end{proof}
+
+\begingroup\small\raggedright\paragraph{Correspondence with the formal proof.}
+In Lean, \texttt{Rings.equilateral} proves
+Lemma~\ref{lem:ring-equilateral}. The results
+\texttt{Rings.pair\_gap} and \texttt{Rings.triple\_gap} turn
+the excluded frequencies into moment identities.
+The proof of \texttt{Series.rigid} uses \texttt{first\_pair}
+for the first two degrees, \texttt{Shape.rows} for
+\eqref{eq:ring-linear}, \texttt{Shape.support} for the restriction
+on corrections and \texttt{binary} for the last step.
+In \texttt{FourLawRingProof.lean}, \texttt{PrimeRing.residue\_cover}
+combines the two lemmas and \texttt{PrimeRing.ten\_primitive}
+proves Theorem~\ref{thm:ring-primitive-ten} for nonzero steps.
+The two-sum test is \texttt{PrimeRing.ten\_moments}. The formal
+\texttt{pairFourier} uses the conjugate character, which gives the
+same nonvanishing test since the counts are real.
+\par\endgroup

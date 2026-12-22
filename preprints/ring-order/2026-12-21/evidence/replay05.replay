@@ -1,0 +1,14 @@
+Aggregate MemoryMax 5368709120, MemorySwapMax 0
+replaying TetraStereo.Combinatorics.FourLawSZMixed
+replaying TetraStereo.Combinatorics.FourLawSZFourfold
+replaying TetraStereo.Combinatorics.FourLawZFamily
+replaying TetraStereo.Combinatorics.FourLawZMirror
+replaying TetraStereo.Combinatorics.FourLawZAlign
+replaying TetraStereo.Combinatorics.FourLawZOrders
+replaying TetraStereo.Combinatorics.FourLawZPowers
+replaying TetraStereo.Combinatorics.FourLawZConjugate
+replaying TetraStereo.Combinatorics.FourLawYChannels
+replaying TetraStereo.Combinatorics.FourLawYAudit
+replaying TetraStereo.Combinatorics.FourLawYSixteen
+replaying TetraStereo.Combinatorics.FourLawYMirror
+exit 0

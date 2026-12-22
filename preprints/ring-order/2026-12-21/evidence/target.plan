@@ -1,5 +1,5 @@
-bounded Lean build: exact topological plan contains 612 modules
-bounded Lean build: dependency selection contains 612 modules
+bounded Lean build: exact topological plan contains 646 modules
+bounded Lean build: dependency selection contains 646 modules
   TetraStereo.KernelOnly
   TetraStereo.Combinatorics.FourBase
   TetraStereo.Combinatorics.UniversalRecoverDefectGap
@@ -286,8 +286,7 @@ bounded Lean build: dependency selection contains 612 modules
   TetraStereo.Combinatorics.FourLawCutoff
   TetraStereo.Combinatorics.FourLawFeatures
   TetraStereo.Combinatorics.FourLawComposition
-  TetraStereo.Combinatorics.FourLawDiagonal
-  TetraStereo.Combinatorics.FourLawRSNineMoments
+  TetraStereo.Combinatorics.FourLawRUCancelDominance
   TetraStereo.Combinatorics.FourLawFLinear
   TetraStereo.Combinatorics.FourLawFDeck
   TetraStereo.Combinatorics.FourLawFInvert
@@ -306,6 +305,7 @@ bounded Lean build: dependency selection contains 612 modules
   TetraStereo.Combinatorics.FourLawFInner
   TetraStereo.Combinatorics.FourLawFChannels
   TetraStereo.Combinatorics.FourLawFOuter
+  TetraStereo.Combinatorics.FourLawDiagonal
   TetraStereo.Combinatorics.FourLawEuler
   TetraStereo.Combinatorics.FourLawPolynomial
   TetraStereo.Combinatorics.FourLawPrimes
@@ -394,9 +394,6 @@ bounded Lean build: dependency selection contains 612 modules
   TetraStereo.Combinatorics.FourLawQPatterns
   TetraStereo.Combinatorics.FourLawQCensus
   TetraStereo.Combinatorics.FourLawVOrbit
-  TetraStereo.Combinatorics.FourLawRSNineOrbit
-  TetraStereo.Combinatorics.FourLawTop
-  TetraStereo.Combinatorics.FourLawIncidence
   TetraStereo.Combinatorics.FourLawVUniform
   TetraStereo.Combinatorics.FourLawVLoss
   TetraStereo.Combinatorics.FourLawVWeighted
@@ -520,24 +517,6 @@ bounded Lean build: dependency selection contains 612 modules
   TetraStereo.Combinatorics.FourLawZAlign
   TetraStereo.Combinatorics.FourLawZMirror
   TetraStereo.Combinatorics.FourLawZFamily
-  TetraStereo.Combinatorics.FourLawSZFourfold
-  TetraStereo.Combinatorics.FourLawSZMixed
-  TetraStereo.Combinatorics.FourLawSZShift
-  TetraStereo.Combinatorics.FourLawSZShiftScalar
-  TetraStereo.Combinatorics.FourLawSZShiftNewton
-  TetraStereo.Combinatorics.FourLawSZShiftGap
-  TetraStereo.Combinatorics.FourLawSZShiftTriples
-  TetraStereo.Combinatorics.FourLawSZShiftOrbit
-  TetraStereo.Combinatorics.FourLawSZMarks
-  TetraStereo.Combinatorics.FourLawSZReduce
-  TetraStereo.Combinatorics.FourLawSZPhase
-  TetraStereo.Combinatorics.FourLawSZRegister
-  TetraStereo.Combinatorics.FourLawSZTwelve
-  TetraStereo.Combinatorics.FourLawSZBounds
-  TetraStereo.Combinatorics.FourLawDistinct
-  TetraStereo.Combinatorics.FourLawSZReduceRing
-  TetraStereo.Combinatorics.FourLawSZReduceOrder
-  TetraStereo.Combinatorics.FourLawRUCancelDominance
   TetraStereo.Combinatorics.FourLawZNorm
   TetraStereo.Combinatorics.FourLawZDyadic
   TetraStereo.Combinatorics.FourLawZAlternating
@@ -550,7 +529,35 @@ bounded Lean build: dependency selection contains 612 modules
   TetraStereo.Combinatorics.FourLawRUCancelAlign
   TetraStereo.Combinatorics.FourLawRUCancelResidues
   TetraStereo.Combinatorics.FourLawRUCancelWide
+  TetraStereo.Combinatorics.FourLawSixGrid
+  TetraStereo.Combinatorics.FourLawCycLocal
+  TetraStereo.Combinatorics.FourLawCycCRT
+  TetraStereo.Combinatorics.FourLawCycGalois
+  TetraStereo.Combinatorics.FourLawCycUnits
+  TetraStereo.Combinatorics.FourLawCycSupport
+  TetraStereo.Combinatorics.FourLawCycSamples
+  TetraStereo.Combinatorics.FourLawCyc
+  TetraStereo.Combinatorics.FourLawCycLists
+  TetraStereo.Combinatorics.FourLawSZShift
+  TetraStereo.Combinatorics.FourLawSZShiftScalar
+  TetraStereo.Combinatorics.FourLawSZShiftNewton
+  TetraStereo.Combinatorics.FourLawSZShiftGap
+  TetraStereo.Combinatorics.FourLawSZShiftLaw
+  TetraStereo.Combinatorics.FourLawSZShiftSym
+  TetraStereo.Combinatorics.FourLawSZShiftTransfer
+  TetraStereo.Combinatorics.FourLawSZShiftAnchors
+  TetraStereo.Combinatorics.FourLawSZShiftFinal
+  TetraStereo.Combinatorics.FourLawSZShiftTriples
+  TetraStereo.Combinatorics.FourLawSZShiftSymmetry
+  TetraStereo.Combinatorics.FourLawFreeRoots
+  TetraStereo.Combinatorics.FourLawFreeTriangle
+  TetraStereo.Combinatorics.FourLawFreeWeights
+  TetraStereo.Combinatorics.FourLawFreeProducts
+  TetraStereo.Combinatorics.FourLawFreeDeck
+  TetraStereo.Combinatorics.FourLawCycCosets
   TetraStereo.Combinatorics.FourLawRUCancelFull
+  TetraStereo.Combinatorics.FourLawRSNineMoments
+  TetraStereo.Combinatorics.FourLawRSNineOrbit
   TetraStereo.Combinatorics.FourLawRUCross
   TetraStereo.Combinatorics.FourLawRUMoment
   TetraStereo.Combinatorics.FourLawRUWeighted
@@ -564,12 +571,23 @@ bounded Lean build: dependency selection contains 612 modules
   TetraStereo.Combinatorics.FourLawRURigid
   TetraStereo.Combinatorics.FourLawRURecovery
   TetraStereo.Combinatorics.FourLawSZAnchors
-  TetraStereo.Combinatorics.FourLawSZShiftLaw
-  TetraStereo.Combinatorics.FourLawSZShiftSym
-  TetraStereo.Combinatorics.FourLawSZShiftTransfer
-  TetraStereo.Combinatorics.FourLawSZShiftAnchors
-  TetraStereo.Combinatorics.FourLawSZShiftFinal
+  TetraStereo.Combinatorics.FourLawSZFourfold
+  TetraStereo.Combinatorics.FourLawSZMixed
+  TetraStereo.Combinatorics.FourLawSZShiftOrbit
+  TetraStereo.Combinatorics.FourLawSZMarks
+  TetraStereo.Combinatorics.FourLawSZReduce
+  TetraStereo.Combinatorics.FourLawSZPhase
+  TetraStereo.Combinatorics.FourLawSZRegister
+  TetraStereo.Combinatorics.FourLawSZTwelve
   TetraStereo.Combinatorics.FourLawSZCounts
+  TetraStereo.Combinatorics.FourLawCycSix
+  TetraStereo.Combinatorics.FourLawCycExample
+  TetraStereo.Combinatorics.FourLawTop
+  TetraStereo.Combinatorics.FourLawIncidence
+  TetraStereo.Combinatorics.FourLawSZBounds
+  TetraStereo.Combinatorics.FourLawDistinct
+  TetraStereo.Combinatorics.FourLawSZReduceRing
+  TetraStereo.Combinatorics.FourLawSZReduceOrder
   TetraStereo.Combinatorics.FourLawSZShiftRaw
   TetraStereo.Combinatorics.FourLawSZShiftEight
   TetraStereo.Combinatorics.FourLawSZShiftVander
@@ -578,7 +596,6 @@ bounded Lean build: dependency selection contains 612 modules
   TetraStereo.Combinatorics.FourLawSZAutomatic
   TetraStereo.Combinatorics.FourLawExtension
   TetraStereo.Combinatorics.FourLawPanels
-  TetraStereo.Combinatorics.FourLawSixGrid
   TetraStereo.Combinatorics.FourLawPrimeEvidence
   TetraStereo.Combinatorics.FourLawPrimitiveTen
   TetraStereo.Combinatorics.FourLawRWCrossing
@@ -592,7 +609,6 @@ bounded Lean build: dependency selection contains 612 modules
   TetraStereo.Combinatorics.FourLawSZOrbitRowsLaw
   TetraStereo.Combinatorics.FourLawSZOrbitSym
   TetraStereo.Combinatorics.FourLawSZReducePrime
-  TetraStereo.Combinatorics.FourLawSZShiftSymmetry
   TetraStereo.Combinatorics.FourLawSZSixtyOne
   TetraStereo.Combinatorics.FourLawSZTests
   TetraStereo.Combinatorics.FourLawSZRegistration
@@ -612,3 +628,21 @@ bounded Lean build: dependency selection contains 612 modules
   TetraStereo.Combinatorics.FourLawSZThree
   TetraStereo.Combinatorics.FourLawSZResults
   TetraStereo.Combinatorics.FourLawPublication
+  TetraStereo.Combinatorics.FourLawRingBand
+  TetraStereo.Combinatorics.FourLawRingShift
+  TetraStereo.Combinatorics.FourLawRingAdditive
+  TetraStereo.Combinatorics.FourLawRingCube
+  TetraStereo.Combinatorics.FourLawRingEquilateral
+  TetraStereo.Combinatorics.FourLawRingCenter
+  TetraStereo.Combinatorics.FourLawRingMoments
+  TetraStereo.Combinatorics.FourLawRingSix
+  TetraStereo.Combinatorics.FourLawSeriesBinary
+  TetraStereo.Combinatorics.FourLawSeriesCore
+  TetraStereo.Combinatorics.FourLawSeriesMoments
+  TetraStereo.Combinatorics.FourLawSeriesEdges
+  TetraStereo.Combinatorics.FourLawSeriesFirst
+  TetraStereo.Combinatorics.FourLawSeriesShift
+  TetraStereo.Combinatorics.FourLawSeriesRows
+  TetraStereo.Combinatorics.FourLawSeriesSupport
+  TetraStereo.Combinatorics.FourLawSeries
+  TetraStereo.Combinatorics.FourLawRingProof

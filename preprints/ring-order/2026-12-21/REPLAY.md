@@ -2,7 +2,7 @@
 
 [Download the source archive](reproduction.zip) · [Axiom output](evidence/axioms.txt) · [Selected sources](evidence/sources.sha256) · [Release checksum](../../../verification/records/ring-order-twelve.sha256)
 
-The archive contains the 612 local Lean modules used by the named target. It includes the 490 modules of the prior direction release unchanged and 122 additions. The recorded workspace plan selected 612 of 714 local modules. The smaller extract has the same selected names. Its full project count is 612. The build used a warm dependency cache. Independent kernel replay covered all 122 additions in three batches. Earlier replay evidence is preserved with the [direction release](../2026-12-16/direction/REPLAY.md).
+The named target selects 646 local modules. These comprise 490 modules from the [direction release](../2026-12-16/direction/REPLAY.md), 122 from the first twelve-offset draft and [34 new modules](evidence/replay06.list) for the ten- and six-offset proofs. All 646 were independently replayed in this revision. The focused workspace plan selects 646 of 748 local modules. The extracted project contains only that selection. The original three replay receipts are retained for the earlier 122 additions.
 
 ## Prerequisites
 
@@ -20,7 +20,7 @@ sha256sum --check --quiet ../evidence/sources.sha256
 git init -q
 git add --intent-to-add TetraStereo tools validation
 python3 -B tools/repository_index.py --check
-target=TetraStereo.Combinatorics.FourLawPublication
+target=TetraStereo.Combinatorics.FourLawRingProof
 python3 -B tools/build_lean_project_bounded.py --check --module "$target" > local.plan
 diff -u ../evidence/target.plan local.plan
 head -n 2 local.plan
@@ -31,8 +31,7 @@ Inspect this plan. The last module is the named publication target. Build only u
 
 ```bash
 bash scope python3 -B tools/build_lean_project_bounded.py --module "$target" > local.log 2>&1
-grep 'FourLawPublication.lean:.*depends on axioms' local.log
-for batch in base new final
+for batch in replay{00..10}
 do
   mapfile -t modules < "../evidence/$batch.list"
   bash scope lake env leanchecker -v "${modules[@]}" > "$batch.log" 2>&1
@@ -43,6 +42,6 @@ done
 sha256sum --check --quiet ../evidence/sources.sha256
 ```
 
-The replay lists contain 112, 8 and 2 unique names respectively. The distributed receipts retain the resource limits, replayed names and exit status. The workspace scope identifiers are omitted. The build summary retains helper progress and Lake completion lines. Axiom reports join wrapped lines. The only permitted axioms are `propext`, `Classical.choice` and `Quot.sound`. Kernel replay checks compiled declarations. Comparing the statements to the mathematical problem remains a separate task.
+Batches 00 and 01 each contain 102 modules. Batches 02 to 05 have 12 each. Batch 06 covers the 34 new modules and batches 07 to 10 contain 90 each. Their disjoint union is exactly the named target and its local dependencies. The build used a warm cache. A fresh extraction will compile more modules. The recorded axiom report includes both scanner statements and the supporting cyclic and residue theorems. The distributed receipts retain the resource limits, replayed names and exit status. The workspace scope identifiers are omitted. The build summary retains helper progress and Lake completion lines. Axiom reports join wrapped lines. The only permitted axioms are `propext`, `Classical.choice` and `Quot.sound`. Kernel replay checks the compiled local declarations against the pinned imports. The 646 modules exclude external dependencies such as mathlib. Comparing the statements to the mathematical problem remains a separate task.
 
 The manuscript can be typeset independently from its source directory with `tectonic -X compile prime-rings.tex`.

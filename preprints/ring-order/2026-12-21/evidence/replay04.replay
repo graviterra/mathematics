@@ -1,0 +1,14 @@
+Aggregate MemoryMax 5368709120, MemorySwapMax 0
+replaying TetraStereo.Combinatorics.FourLawVResults
+replaying TetraStereo.Combinatorics.FourLawVNecessary
+replaying TetraStereo.Combinatorics.FourLawVImproved
+replaying TetraStereo.Combinatorics.FourLawVSchur
+replaying TetraStereo.Combinatorics.FourLawVResidual
+replaying TetraStereo.Combinatorics.FourLawVSpread
+replaying TetraStereo.Combinatorics.FourLawVOrder
+replaying TetraStereo.Combinatorics.FourLawVTail
+replaying TetraStereo.Combinatorics.FourLawVJoint
+replaying TetraStereo.Combinatorics.FourLawVLimit
+replaying TetraStereo.Combinatorics.FourLawVSum
+replaying TetraStereo.Combinatorics.FourLawVSymmetry
+exit 0

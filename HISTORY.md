@@ -2,7 +2,7 @@
 
 ## 21 December 2026 · Twelve offsets determine a binary ring of prime length
 
-The [research manuscript](preprints/ring-order/2026-12-21/) proves the universal upper bound twelve and gives a family requiring at least six at every prime congruent to one modulo five. The [proof archive](preprints/ring-order/2026-12-21/REPLAY.md) adds 122 independently replayed modules to the 490-module direction release. The unrestricted six-offset question remains open.
+The [research manuscript](preprints/ring-order/2026-12-21/) proves the universal upper bound twelve and gives a family requiring at least six at every prime congruent to one modulo five. The [proof archive](preprints/ring-order/2026-12-21/REPLAY.md) now includes Lean proofs of ten offsets from a nonzero primitive pair coefficient and six offsets for a centred minority with sufficient multiplicative symmetry and two active quotient frequencies. All 646 local modules passed independent kernel replay, including 34 added in this revision. The unrestricted six-offset question remains open.
 
 ## 21 December 2026 · Two Lean proofs registered with Palomar
 

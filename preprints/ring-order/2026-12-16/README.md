@@ -1,6 +1,6 @@
 # How many sites determine a binary ring?
 
-[**Twelve offsets suffice at every prime**](../2026-12-21/) · [Manuscript](../2026-12-21/prime-rings.pdf) · [612-module proof](../2026-12-21/reproduction.zip) · [Lean statements](lean/TetraStereo/Combinatorics/FourLawPublication.lean)
+[**Twelve offsets suffice at every prime**](../2026-12-21/) · [Manuscript](../2026-12-21/prime-rings.pdf) · [646-module proof](../2026-12-21/reproduction.zip) · [Lean statements](lean/TetraStereo/Combinatorics/FourLawRingProof.lean)
 
 [**When decay turns into growth**](direction/) · [490-module archive](direction/reproduction.zip) · [Lean proof](lean/TetraStereo/Combinatorics/FourLawXResults.lean) · [29-site calculation](direction/TURN.md)
 
