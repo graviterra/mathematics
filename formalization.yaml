@@ -1,0 +1,84 @@
+version: v0.4
+project:
+  name: Sharp interpolation of a convex gain curve from integer readings
+  description: Consider a convex, nondecreasing, 1-Lipschitz real function that vanishes through one
+    and takes the values max(5n/6 − 2, 0) at positive integers n. The possible parameters a for which
+    its zeros are precisely the x satisfying ax ≤ 1 form the interval [5/12, 1/2]. We determine every
+    feasible value at each real argument. The widest gap between the envelopes is 1/5, attained only
+    at 12/5. An explicit family of sums of two positive parts attains every point of this band. For
+    this family the reading at 12/5 recovers a.
+  authors:
+  - Michael J Reale
+  responsible_maintainers:
+  - Michael J Reale
+  license: Apache-2.0
+classification:
+  arxiv:
+  - math.CA
+  msc2020:
+  - 26A51
+sources:
+- title: Prediction and fractional degree in Gaussian rank geometry
+  authors:
+  - Michael J Reale
+  contributors:
+  - name: ChatGPT Astra (AI)
+    role: AI collaborator credited on the Graviterra research edition
+  type: paper
+  id: https://github.com/graviterra/mathematics/blob/340eb06d84a75202bb7d98f8c9bbce17e10fc7d3/preprints/reconstruction/2026-12-22/prediction/article.pdf
+  location: Sections 10–11, the sharp band and the analytic consequences of the two-share formula
+  relationship: formalizes
+  note: Graviterra research edition of 22 December 2026. The formalization and manuscript are part of
+    the same project.
+related_formalizations:
+- id: https://github.com/graviterra/stereolib/blob/416ef296bbcfe1cd9a39bcbd6043dd874c7225f2/TetraStereo/Gaussian/ScalarRealWidth.lean
+  relationship: adapts
+  note: Combines and extends the scalar curve bounds from the ScalarReal development into one analytic
+    statement.
+status:
+  scope: Sections 10–11, the sharp band and the analytic consequences of the two-share formula
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms:
+  - propext
+  - Classical.choice
+  - Quot.sound
+  main_results:
+  - declaration: Graviterra.Prediction.sharp_band
+    file: TetraStereo/Proof.lean
+    comparator_config: comparator.json
+    sorry_count: 0
+    axioms:
+    - propext
+    - Classical.choice
+    - Quot.sound
+    literature_dependencies: []
+automation:
+  methods:
+  - method: agent
+    models:
+    - ChatGPT Astra
+    framework: ChatGPT
+    tool_setup: Mathematical exploration, proof development, Lean formalization and manuscript preparation.
+    prompting_notes: Michael J Reale directed the reconstruction research at Graviterra.
+  - method: agent
+    models:
+    - GPT-6
+    framework: Codex
+    tool_setup: Lean port, independent statement, internal review and verification.
+    prompting_notes: Prepare the independent statement and checked proof for Palomar.
+  notes: The manuscript credits Michael J Reale, Ph.D. and ChatGPT Astra (AI). Human direction came
+    from Michael J Reale. AI agents developed the arguments, code and text.
+fidelity:
+  divergences: The comparison concerns real convex functions. The operator realization of these functions,
+    their prediction interpretation and the Gaussian conjugacies lie outside this statement. The formula
+    recovering a from one sample is asserted for the explicit family.
+review:
+  status: agent-reviewed
+  reviewers:
+  - OpenAI Codex agents
+  notes: A separate agent reviewed the source pair. Local Comparator matched the statements, checked
+    axiom use and accepted the exported solution with Lean, NanoDa and con-ron. No human peer review
+    or registry approval is asserted.
+repository:
+  role: substantive-development
