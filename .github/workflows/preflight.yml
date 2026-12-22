@@ -1,0 +1,18 @@
+name: Inverse readings preflight
+on:
+  push:
+    branches:
+      - "codex/palomar-inverse-readings-preflight"
+permissions:
+  contents: read
+jobs:
+  palomar-preflight:
+    uses: PalomarRegistry/PalomarSubmission/.github/workflows/submission.yml@44e9b92236abf993fa0e97c7d01046bd661a8d61
+    with:
+      repository: ${{ github.repository }}
+      commit: 3b23999ac42967d6eabb6de38953480430c5f9a9
+      pipeline_commit: 44e9b92236abf993fa0e97c7d01046bd661a8d61
+      request_id: inverse00001
+      mode: full
+      execution_profile: palomar-standard-v1
+      options: '{"comparator_config_path":"inverse-readings.json","authorization_relationship":"I am a responsible author or maintainer"}'
