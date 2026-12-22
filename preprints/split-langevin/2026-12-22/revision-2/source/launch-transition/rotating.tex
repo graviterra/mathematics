@@ -135,51 +135,75 @@ matrix whose range is the observable line.
 \end{theorem}
 
 \begin{proof}
-Choose a large $m$ and a vector $a$ with $P_ma$ equal to the unit
-first axis at step $m$. This is possible since $\rho>0$. Write
-$z_n=P_na$. Let $\beta_n$ be the signed angle from $z_{n-1}$ to the
-first axis at step $n$. Starting with $\beta_{m+1}=\delta_m$,
+Choose $0<q<1$ with $q^3>\rho$, and $0<d<1$ with
+$\rho+d\le(1-d)q$. We use the same bound for the linear and nonlinear lags. Put
+\[
+ g_1=1,\qquad g_{n+1}=\max\{qg_n,|\delta_n|/d\},\qquad
+ b_1=0,\qquad b_{n+1}=\delta_n+\rho b_n.
+\]
+Then $\sum g_n^4<\infty$ by summing
+$g_{n+1}^4\le q^4g_n^4+|\delta_n|^4/d^4$.
+Moreover $|\delta_n|+(\rho+d)g_n\le g_{n+1}$, so
+$|b_n|\le g_n$.
+
+Take $m$ large enough that $g_n\le1/2$ and $g_n^2\le d$ for
+$n\ge m+1$. Choose $a$ so that $z_m=P_ma$ is the unit first
+axis at step $m+1$. Each factor is invertible. Starting with
+$\beta_{m+1}=0$, let $\beta_n$ be the signed angle from
+$z_{n-1}=P_{n-1}a$ to the first axis at step $n$. Resolving along
+the two axes gives
 \begin{align*}
- \beta_{n+1}&=\delta_n+\arctan(\rho\tan\beta_n),\\
- \frac{\|z_n\|^2}{\|z_{n-1}\|^2}
-   &=1-(1-\rho^2)\sin^2\beta_n .
+ F(x)&=\arctan(\rho\tan x),\qquad
+ \beta_{n+1}=\delta_n+F(\beta_n),\\
+ \|z_n\|^2/\|z_{n-1}\|^2&=1-(1-\rho^2)\sin^2\beta_n.
 \end{align*}
-For large enough $m$ these angles stay near zero. Indeed the arctangent
-term has derivative $\rho<1$ at zero, and $\delta_n\to0$. Comparison
-with a geometric convolution gives $(\beta_n)\in\ell^4$.
+For $|x|\le1/2$, $|F(x)-\rho x|\le|x|^3$.
+Indeed $0\le F(x)\le x$ for $x\ge0$ in this interval.
+Apply $y\le\tan y\le y+y^3$ to both $x$ and $F(x)$ and use
+oddness. Induction gives $|\beta_n|\le g_n$ on the tail. Also
+$|\beta_n-b_n|\le Dg_n^3$ for some $D$. Choose $D$ to cover the
+initial discrepancy and satisfy $D(q^3-\rho)\ge1$. Each step
+then costs at most $(1+\rho D)g_n^3\le Dg_{n+1}^3$.
 
-Set $b_1=0$ and $b_{n+1}=\delta_n+\rho b_n$.
-Then $b\in\ell^4$ and $\beta-b\in\ell^{4/3}$ on the tail, since the
-difference obeys a stable linear recursion with error $O(|\beta_n|^3)$.
-H\"older's inequality gives $\sum_{n>m}|\beta_n^2-b_n^2|<\infty$.
-Taking logarithms of the norm ratios costs a summable fourth-order
-remainder. Expanding the geometric convolution gives the exact identity
+Taking logarithms of the norm ratios now costs a summable error.
+Indeed the error from replacing $\beta_n^2$ by $b_n^2$ is bounded
+by $2Dg_n^4$ and the logarithmic expansion has remainder
+$O(g_n^4)$. Expanding the linear recursion gives
 \[
- (1-\rho^2)\sum_{j=1}^{N+1} b_j^2=E_N-\rho^2 b_{N+1}^2.
+ E_N=(1-\rho^2)\sum_{n=1}^N b_n^2+b_{N+1}^2.
 \]
-Since $b_n\to0$ and $E_N-E_{N-1}=\delta_N^2+2\rho\delta_Nb_N\to0$,
-we obtain $\|z_N\|^2\sim c\exp(-E_N)$ for some $c>0$.
-In particular $\log\|z_N\|=o(N)$.
+Since $b_n\to0$, $\log\|z_N\|^2+E_N$ tends to a finite limit.
+Thus $\|z_N\|^2\sim c\exp(-E_N)$ for some $c>0$.
 
-For any vector $v$ write $P_nv=\ell_n(v) z_n+r_n(v)$ with
-$r_n(v)\perp z_n$. Area contraction gives
+In fact the last stage only needs
+$\|z_n\|^2/\|z_{n+1}\|^2\to1$. Put
+$d_n=\rho^n/\|z_n\|^2$. Since $d_{n+1}/d_n\to\rho$,
+$d_n=O(r^n)$ for every $\rho<r<1$.
+Write $P_nv=\ell_n(v)z_n+r_n(v)$ with $r_n(v)\perp z_n$.
+Area contraction and orthogonal projection give
 \[
- \|r_n(v)\|=\frac{\rho^n|\det(a,v)|}{\|z_n\|},
- \qquad
- |\ell_{n+1}(v)-\ell_n(v)|\le\frac{\|r_n(v)\|}{\|z_{n+1}\|}.
+ \|z_n\|\,\|r_n(v)\|=\rho^n|\det(a,v)|,\qquad
+ |\ell_{n+1}(v)-\ell_n(v)|\le
+ \frac{d_{n+1}}{\rho}|\det(a,v)|.
 \]
-Both bounds decay exponentially, uniformly on the unit ball.
-Thus $\ell_n\to\ell$, $\ell(a)=1$, and
-$P_nv=\ell(v) z_n+O(e^{-\eta n}\|v\|)$ for some $\eta>0$.
-As $\beta_n\to0$, this proves
-\[
- \frac{T_n^\top T_n}{\exp(-E_{n-1})}
- \longrightarrow c\,\frac{(1+\alpha)^2}{\sigma^2}\,\ell^\top\ell.
-\]
-On $\ker\ell$ the series of squared exposures converges exponentially.
-Off that line it has the same convergence criterion as the scalar
-series in the statement. Weighted averaging gives the asserted matrix
-limit when the series diverges. Apply Theorem~\ref{thm:matrix-visibility}.
+Since $\|z_n\|\le\|a\|$, both errors decay geometrically.
+Thus $\ell_n\to\ell$, $\ell(a)=1$, and on $\ker\ell$ both
+$P_n v$ and $T_{n+1}v$ decay geometrically. For the reference
+trajectory we have the exact identity
+\begin{align*}
+ (1+\rho)\sigma^2 \|T_{n+1}a\|^2
+ &= \big((1+\rho)\alpha^2+2\rho\alpha\big)\|z_n\|^2\\
+ &\quad+(1+\rho+2\alpha)\|z_{n+1}\|^2 .
+\end{align*}
+Indeed $(1+\rho)R_{n+1}=R_{n+1}^2+\rho I$. It follows that
+$\|T_{n+1}a\|^2\sim c(1+\alpha)^2\exp(-E_n)/\sigma^2$.
+If the scalar series converges all shifts have finite energy. If it
+diverges the finite-energy subspace is $\ker\ell$. In this case
+sum the reference asymptotic and decompose any vector into
+$\ell(v)a$ and a vector in $\ker\ell$. Cauchy--Schwarz makes the
+mixed terms negligible after division by the diverging sum. This
+gives the stated rank-one limit and Theorem~\ref{thm:matrix-visibility}
+gives the recovery criterion.
 \end{proof}
 
 \newpage
@@ -203,30 +227,33 @@ $N^{1-p}$ for $p<1$ and as a positive constant times $\log N$ for
 $p=1$. For $p>1$ it stays bounded.
 \end{theorem}
 \begin{proof}
-Put $M_1=0$ and
-$M_n=\sum_{k=1}^{n-1}\rho^{n-k}s_ns_k$.
-Then
+Use $h_n=\omega/\sqrt n$ and put $M_n=s_nb_n$ with $b_n$ as
+in the preceding proof. The resulting recurrence and energy are exact.
 \[
- E_N=\omega^2\sum_{n=1}^N\frac{1+2M_n}{n}+c_0+o(1).
+ M_1=0,\quad M_{n+1}=r_{n+1}(h_n+\rho M_n),\qquad
+ E_N=\sum_{n=1}^N(h_n^2+2\rho h_nM_n).
 \]
-Indeed replacing $1/\sqrt{nk}$ by $1/n$ in the off-diagonal terms
-costs an absolutely summable error. For $k\ge n/2$ this error before
-weighting is $O((n-k)/n^2)$, and the other terms have geometrically
-small weights.
+Set $U_n=h_n(h_n+\rho M_n)(r_{n+1}-\lambda)$. Then
+\[
+ (1-\rho\lambda)E_N=(1+\rho\lambda)\sum_{n=1}^N h_n^2
+ +2\rho\sum_{n=1}^N\bigl(U_n-h_n(M_{n+1}-M_n)\bigr).
+\]
+The $U_n$ are martingale differences. The deterministic envelope
+from the previous proof depends only on the absolute turns, and
+$|M_n|\le g_n$. Hence $|h_n|+\rho|M_n|\le g_{n+1}$ and
+$|U_n|\le2g_{n+1}^2$. The partial sums of $U_n$ are bounded in
+$L^2$ since $\sum g_n^4<\infty$, so they converge almost surely.
+The sum of the terms involving the increments of $M_n$ converges by summation by parts since $h_n$ has finite
+variation and $M_n\to0$. The harmonic series formula now gives
+$E_N-p\log N\to C$ almost surely for a finite random $C$.
 
-Now $M_n=\rho r_n(1+M_{n-1})$. With
-$\mu=\rho\lambda/(1-\rho\lambda)$ and $X_n=M_n-\mu$,
-\[
- X_n=\rho\lambda X_{n-1}+U_n,\qquad
- U_n=\rho(r_n-\lambda)(1+M_{n-1}).
-\]
-The $U_n$ are bounded martingale differences, so
-$\sum_{n\ge2}U_n/n$ converges almost surely by the square-integrable
-martingale convergence theorem. The series
-$\sum_{n\ge2}(X_n-X_{n-1})/n$ converges by summation by parts since
-$X_n$ is bounded. Hence $\sum X_n/n$ converges almost surely and
-$E_N-p\log N$ has a finite limit. The conclusion follows from
-Theorem~\ref{thm:rotating}.
+Thus $\exp(-E_n)\sim e^{-C}n^{-p}$. The previous theorem gives
+the recovery threshold. In the divergent cases the normalized largest
+eigenvalue lies between the normalized Rayleigh quotient in the visible
+direction and the normalized trace. Both converge to the same positive
+number by the rank-one limit. The usual power-sum equivalents give
+the stated growth. In the convergent case finite energy in each
+coordinate bounds the trace and hence the largest eigenvalue.
 \end{proof}
 
 For $\rho=1/2$ and $\omega=1$, persistent turns give $p=3$,

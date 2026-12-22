@@ -259,6 +259,42 @@ A null event at $x$ is thus null at $4x/5$, using $y=\sqrt7\,x/5$.
 Iteration and the first inequality give nullity at every positive drift.
 This proves mutual absolute continuity and the claimed domination.
 
+\topic{From a single occupied interval to the mean count.}
+Use the incoming mark at each end, so that an interval $[c,d)$ owns
+a turn at $c$ but excludes a turn at $d$. Let $0<c<d$ and write
+$N[c,d)$ for the number of turns there. For drift $x>0$ we claim
+\[
+ \mathbb P_x\{N[c,d)>0\}=xc\big(\coth(xc)-\coth(xd)\big).
+\]
+To see this, let $B$ be the event of no turn in $[c,d)$ and put
+$D(r)=1-e^{-2xr}$. Under zero drift, $B$ has conditional probability
+$c/d$ given the full stopped history at $c$, by the centered count law.
+On $B$, the turn products in $\mathcal L_c(x)$ and $\mathcal L_d(x)$ agree. If the
+incoming mark at $c$ is upper, $V_d-V_c=d-c$.
+If it is lower, $V_d-V_c=-(d-c)$. Consequently on $B$,
+\[
+ \mathcal L_d(x)=\frac d c\frac{D(c)}{D(d)} \mathcal L_c(x)
+ \bigl(1-D(d-c)\mathbf 1_{\{\mathrm{lower\ at\ }c\}}\bigr).
+\]
+The event $B$ is read from the turns below $d$ by checking whether
+the largest of them is below $c$. Integrating on $B$ and using the probability $p_-(c)$ from Theorem~\ref{thm:onebit} for the lower mark gives
+\[
+ \mathbb P_x(B)=\frac{D(c)}{D(d)}\bigl(1-D(d-c)p_-(c)\bigr).
+\]
+Substitution gives the claimed identity for the complement.
+
+Now put $H(r)=x\coth(xr)$ and use uniform partitions of $[c,d)$.
+The sum of the occupied-cell indicators never exceeds $N[c,d)$.
+It eventually equals this count on each locally finite path.
+Its expectation is exactly the sum of $u(H(u)-H(v))$ over cells
+$[u,v)$. Since $-H'(r)=x^2/\sinh^2(xr)$, the difference between
+$\int_c^d r(-H'(r))\,dr$ and this sum lies between zero and the
+mesh width times $H(c)-H(d)$. Fatou gives integrability of the count,
+then dominated convergence gives
+\[
+ \mathbb E_x N[c,d)=\int_c^d\frac{x^2 r}{\sinh^2(xr)}\,dr.
+\]
+
 \topic{A likelihood limit.}
 The finite-window ratios $y\mathcal L_c(y)/(x\mathcal L_c(x))$ are versions of the
 conditional expectations under $P_x$ of $dP_y/dP_x$ given the curve
@@ -500,6 +536,87 @@ Thus the score is centered and its second moment is $3/(2x^2)$.
 This calculation concerns exactly $(A,\rho)$ and never stops a
 martingale at $\rho$.
 
+\topic{The path through the minimum.}
+The same likelihood $Z_{xy}$ applies to the whole path through $\rho$.
+Indeed it applies to $(S,\rho)$ alone by projection. At a deterministic
+time $t\ge0$ put $W'_u=W_{t+u}-W_t$ and denote the depth and first
+minimum time of this new path by $S'$ and $\rho'$. By independent
+increments, the likelihood for the past through $t$ and the pair
+$(S',\rho')$ is
+\[
+ \exp\!\left((y-x) W_t-\tfrac12(y^2-x^2)t\right)
+ \frac yx \exp\!\left(-(y-x) S'-\tfrac12(y^2-x^2)\rho'\right).
+\]
+Now $\rho>t$ exactly when $S'>W_t-\min_{0\le u\le t}W_u$.
+This strict inequality assigns ties to the earlier time. On this
+event $S=S'-W_t$ and $\rho=t+\rho'$, so the display equals $Z_{xy}$.
+This proves the change of measure on $\{\rho>t\}$ for every test
+of the past and $(S,\rho)$.
+
+To extend to any finite set of deterministic sample times, partition
+according to the last of these times strictly preceding $\rho$.
+On each piece take this last time as $t$. The remaining stopped
+coordinates all equal $-S$ and the piece itself is specified by
+$\rho$. If no sample time precedes $\rho$, use the pair $(S,\rho)$
+alone. Hence the change of measure holds for all cylinder tests of
+$(S,\rho,(W_{u\wedge\rho})_{u\ge0})$ and therefore for the entire
+observation by a monotone class argument. Continuity determines the
+stopped path from rational times. The terminal value gives $-S$ and
+its first attainment gives $\rho$. Since the likelihood depends only
+on $(S,\rho)$, the entire stopped path also has Fisher information
+$3/(2x^2)$.
+
+\topic{From occupancies to conditional variance.}
+List the switches in decreasing order using the limit of the lists
+truncated at successive integer ranges. Each coordinate eventually
+stabilizes, almost surely, and is measurable. By Tonelli and uniqueness
+of measures on half-open intervals bounded away from zero, for any
+nonnegative Borel function $g$,
+\[
+ \E_\delta\sum_j g(R_j)=\int_0^\infty
+    g(r)\frac{\delta^2 r}{\sinh^2(\delta r)}\,dr.
+\]
+Put $C_y=\sum_j[1-(yR_j)^2/\sinh^2(yR_j)]$ and
+$D_y=\sum_j(1/y-R_j\coth(yR_j))$. For $u>0$,
+$1\le u\coth u$ and $(u\coth u)^2=u^2+u^2/\sinh^2u\le1+u^2$.
+Thus $0\le1-u^2/\sinh^2u\le u^2$ and $0\le u\coth u-1\le u^2$.
+The first two log derivatives of the individual factors $f(yr)$ are
+bounded in absolute value by $yr^2$ and $r^2$. Square summability
+justifies termwise differentiation locally uniformly for $y>0$,
+giving $D'_y=-C_y/y^2$. The intensity calculation above and the
+integral evaluation in the proof of Theorem~\ref{thm:bias-info} give
+$\E_\delta C_\delta=\zeta(3)-5/6$.
+
+Differentiate the conditional transform
+\[
+ \E_\delta[e^{-(y^2-\delta^2)\rho/2}\mid A]
+     =\prod_j f(yR_j)/f(\delta R_j)
+\]
+twice from the right at $y=\delta$. On $[\delta,L]$ the derivatives
+inside the expectation are bounded by $L\rho$ and $L^2\rho^2+\rho$,
+both integrable by the joint moment calculation. For either derivative
+one can take a countable sequence of positive increments decreasing
+to zero. Conditional expectations of the difference quotients converge
+in $L^1$, so an almost surely convergent subsequence identifies the
+pointwise derivative. This argument avoids a common exceptional set
+indexed by uncountably many parameter values. It yields
+\[
+ D_\delta=-\delta\E_\delta[\rho\mid A],\qquad
+ \delta^2\Var_\delta(\rho\mid A)=
+     \E_\delta[\rho\mid A]-C_\delta/\delta^2 .
+\]
+In particular the derivative of the explicit curve log likelihood is
+\[
+ \frac1\delta-S+D_\delta
+   =\E_\delta[1/\delta-S-\delta\rho\mid A].
+\]
+It is therefore observable up to null sets, centered and square
+integrable. Using $\E_\delta\rho=1/(2\delta^2)$ gives
+$\E_\delta\Var_\delta(\rho\mid A)=(4/3-\zeta(3))/\delta^4$.
+The variance decomposition subtracts $\delta^2$ times this last
+quantity from $3/(2\delta^2)$, yielding the same information
+$(\zeta(3)+1/6)/\delta^2$ as the expected negative second derivative of the log likelihood.
+
 \subsection{What survives finite resolution?}
 
 For integers $L\ge3$ let $N=N_L\ge L^3+1$ be finite, $\alpha$ fixed
@@ -522,7 +639,9 @@ comparison error
 \]
 Here $K$ ranges over randomized procedures taking a $U$ observation
 to the observation space of $V$ without knowing $\delta$. Let $P$
-denote observation of the entire limiting curve. Consider two ways
+denote observation of the entire limiting curve with its coordinate
+sigma field. On continuous curves this is also the Borel sigma field
+for uniform convergence on compact intervals. Consider two ways
 to report finite precision curves.
 \begin{itemize}
 \item $Q_L$ reports one exact value $H_L(c)$ at a fixed $c\in[1,4]$.
@@ -554,52 +673,57 @@ for each $L$, distinct schedules can agree at only finitely many
 $c$'s. Take the union over $L$. Off that countable set the reading
 recovers the schedule, giving the unbiased estimator
 $\widehat\delta=L\sum_{i=0}^{N-1}X_i/N$ of variance at most $L^2/N$.
-Conversely, for any randomized estimator based on $P$ its probability
-of estimating $\delta$ within $a>0$, averaged over uniform
-$\delta\in[1,2]$, is at most $4a$. Indeed $P_\delta\le2P_1$ by
-\eqref{eq:bias-likelihood}, and a given estimate covers an interval
-of length at most $2a$. Applying this bound to any simulation of the
-exact reading followed by $\widehat\delta$, Chebyshev's inequality
-yields
+This argument only uses pairwise independence and the prescribed means.
+Here is a comparison that works for any family $Q_L$ with estimates
+taking values in $[1,2]$ and uniform mean-square error at most $b_L$.
+Clipping the preceding estimate gives $b_L=L^2/N$.
+
+Take $m$ drifts $\delta_i=1+i/m$, $0\le i<m$.
+Let $E_i$ be the event that the estimate lies strictly within
+$1/(2m)$ of $\delta_i$. The events are disjoint, and
+$Q_{L,\delta_i}(E_i)\ge1-4m^2b_L$. By the likelihood bound,
+$P_{\delta_i}\le2P_1$. Every simulator $K$ therefore satisfies
+$\sum_i KP_{\delta_i}(E_i)\le2$, so
 \[
- d(P,Q_L)\ge 1-4a-\frac{L^2}{Na^2}.
+ d(P,Q_L)\ge 1-4m^2 b_L-2/m.
 \]
-Take $a=(L^2/N)^{1/3}$. In the reverse direction, clip the estimate
-to $[1,2]$ and draw a curve at that drift. This works uniformly by
-consistency and the uniform total variation continuity of
-$\delta\mapsto P_\delta$ on $[1,2]$, which follows by domination
-and continuity in \eqref{eq:bias-likelihood}.
+In the other direction the same likelihood bound gives
+$P_x\ge(x/y)P_y$ for $1\le x\le y\le2$. Applying it to an
+event and its complement gives
+$\|P_x-P_y\|_{\rm TV}\le1-x/y\le y-x$.
+Drawing a curve at the estimated drift is thus a measurable procedure
+with total variation error at most $\sqrt{b_L}$ by Cauchy--Schwarz.
+Let $L$ tend to infinity and then send $m$ to infinity. Both conclusions
+for the exact reading already follow under $L^2/N\to0$.
 
 \topic{Coupling on growing intervals.}
-For $C=L^{1/4}$ we can couple the actual and limiting curves with
+Take $C=L^{1/4}$ and change the drift for the embedding to
+$y=L\operatorname{arctanh}(\delta/L)$. Then $y\ge\delta$ and
+$y-\delta=O(L^{-2})$ uniformly for $1\le\delta\le2$. By the
+event bound above, $\|P_y-P_\delta\|_{\rm TV}=O(L^{-2})$.
+Write $A_y$ for the curve at this adjusted drift. We can arrange
 \begin{equation}\label{eq:bias-coupling}
- \sup_{0<c\le C}|H_L(c)-A(c)|=O((\log L)/L)
+ \sup_{0<c\le C}|H_L(c)-A_y(c)|=O((\log L)/L)
 \end{equation}
-outside an event of probability $O(L^{-1/2})$, uniformly in $\delta$.
-Embed a walk in $W$ by waiting for each move of distance $1/L$ from
-the preceding sampled value. The signs are independent by strong
-Markov, and positive with probability $(1+\tanh(\delta/L))/2$ by
-the exit formula. Its difference from the clock probability is
-$O(L^{-3})$. The one-step squared Hellinger distance is $O(L^{-6})$
-since both probabilities stay away from zero and one. Multiplying
-Hellinger affinities gives total variation $O(L^{-3/2})$ on the
-first $M=L^3$ signs. Couple these blocks to agree with probability
-at least one minus this error and extend the clock independently.
+outside an event of probability $O(1/L)$, uniformly in $\delta$.
 
-Write $S_j=\sum_{i<j}X_i$, $S_0=0$. With $k_*=\lceil CL\rceil$
-the clock reaches range $k_*$ by time $M$ except with probability
-at most $2k_*^2/M$. Indeed $S_j-\min_{i\le j}S_i$ is a reflected
-walk whose square has expected increment at least $1/2$ until
-hitting $k_*$. Stop at the lesser of that hit and $M$. Its expected
-stopping time is at most $2k_*^2$ and the range hits no later.
+Embed the walk in Brownian motion with drift $y$ by waiting for each
+move of distance $1/L$ from the preceding sampled value. The signs are
+independent by the strong Markov property. By the exit formula their
+positive probability is $(1+\tanh(y/L))/2=(1+\delta/L)/2$ exactly.
+Put $M=L^3$, $S_j=\sum_{i=1}^j X_i$, $S_0=0$, and $k_*=\lceil CL\rceil$.
+If the range has not reached $k_*$ by $M$, then $S_M<k_*$.
+Since $\mathbb E S_M=\delta L^2$ and $\operatorname{Var} S_M\le M$,
+the probability of failure is at most $M/(\delta L^2-k_*)^2=O(1/L)$
+for large $L$.
 
-On success in both comparisons take any $0<c\le C$. At the first
+On success take any $0<c\le C$. At the first
 index $t$ attaining range $k=\lceil cL\rceil$ let $m,b$ be the
 running minimum and maximum of the walk. Through the corresponding
 embedding time the Brownian path stays in
 $[(m-1)/L,(b+1)/L]$ and attains range at least $c$. Thus
 \[
- c+(m-1)/L\le A(c)\le(b+1)/L,\qquad |A(c)-b/L|\le2/L.
+ c+(m-1)/L\le A_y(c)\le(b+1)/L,\qquad |A_y(c)-b/L|\le2/L.
 \]
 To bound the actual precision put $e=\exp(-2cL)$ and use the
 one-step formula, valid with constants independent of $c,L$,
@@ -626,34 +750,38 @@ the indicated levels.
 Let $\widetilde G_L$ be the same noisy observations made on $A$.
 Conditional on coupled curves the Gaussian shifts have total
 variation at most the Euclidean distance of their means divided
-by $2\rho_L$. Hence
+by $2\rho_L$. The channel producing a noisy panel contracts total variation,
+so returning from $y$ to $\delta$ costs $O(L^{-2})$. Hence
 \[
  \sup_\delta\|G_{L,\delta}-\widetilde G_{L,\delta}\|_{\rm TV}
- =O\left(L^{-1/2}+\frac{\sqrt{m_L}\log L}{L\rho_L}\right)=o(1).
+ =O\left(L^{-1}+\frac{\sqrt{m_L}\log L}{L\rho_L}\right)=o(1).
 \]
 We can generate $\widetilde G_L$ from $P$ directly.
 
-For the converse use the conditional law of $A$ given the noisy
-panel $Y$ from $\widetilde G_L$ at reference drift one. Such a
-kernel exists on these standard Borel spaces. Writing
-$p_\delta=dP_\delta/dP_1$, its error applied to the panel at
-drift $\delta$ is bounded by
+For the converse take a finite partition $\mathcal D$ of the curve
+space by thresholds on finitely many positive rational evaluations.
+Choose thresholds outside the countable sets of atoms of the
+corresponding marginals under $P_1$. For any $\epsilon>0$ we can
+choose this one partition so that, with $p_\delta=dP_\delta/dP_1$,
 \[
- \E_1\big|p_\delta(A)-\E_1[p_\delta(A)\mid Y]\big|.
+ \sup_\delta\mathbb E_1|p_\delta-\mathbb E_1[p_\delta\mid\mathcal D]|
+ <\epsilon .
 \]
-Indeed the true joint law has density $p_\delta(A)$ relative to
-the reference joint law, while the regenerated joint law has density
-$\E_1[p_\delta(A)\mid Y]$. By total variation continuity the family
-$\{p_\delta\}$ is compact in $L^1(P_1)$. For any tolerance we can
-therefore approximate every member within that tolerance by one of
-finitely many bounded Lipschitz functions of finitely many fixed
-evaluations of $A$. Such functions are dense since the evaluations
-at positive rational levels generate the curve sigma field and
-bounded Lipschitz functions are dense for finite-dimensional laws.
-Replace those evaluations by the nearest noisy readings. Each
-replacement has vanishing $L^1$ error by the unit Lipschitz bound,
-the shrinking mesh, growing range and $\rho_L\to0$. Conditional
-expectation contracts $L^1$, so the displayed bound tends to zero
-uniformly in $\delta$. Transferring this kernel to $G_L$ by the
-preceding total variation estimate completes the proof.
+Indeed total variation continuity gives a finite $L^1(P_1)$ net
+of likelihoods. The threshold events generate the curve sigma field
+up to completion since the curves are continuous and the permitted
+thresholds are dense. Finite simple functions from this algebra are
+dense. Approximate the net, refine the partitions and use the $L^1$
+contraction of conditional expectation.
+
+Given the correct cell, draw a curve from $P_1$ restricted to that
+cell and normalized. On null cells draw from $P_1$ itself. The resulting
+law has density $\mathbb E_1[p_\delta\mid\mathcal D]$. Estimate the
+cell from the nearest noisy readings for each prescribed evaluation.
+Under $P_1$ the probability of any misclassification tends to zero
+by the unit Lipschitz bound, shrinking grid spacing, increasing range,
+vanishing noise and the choice of thresholds. Under every other drift
+it is at most twice as large by domination. The same finite procedure
+applied to $G_L$ costs at most the preceding total variation error.
+Since $\epsilon$ is arbitrary this proves the reverse limit.
 \end{proof}

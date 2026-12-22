@@ -34,10 +34,12 @@ Centered log ratios balance the diagonal growth at $\epsilon=0$. Related transfe
 \]
 Both off-diagonal coefficients are uniformly positive. This is the confined case of De Moor, Sadel and Schulz-Baldes \cite[Eqs.~(1), (7)--(9), Theorem~3]{DMS}. The law of $\epsilon J_\infty$ is stationary by independence of the first ratio and the tail. Strict positivity gives a unique stationary direction in the positive cone by projective contraction for each fixed small $\epsilon$. In their coordinates $x=-\epsilon J_\infty$, $z=1-2U_\infty$. Their uniform law on interior intervals of $(-1,1)$ thus already gives the uniform weak limit. Our comparison provides a direct finite-horizon bound, couples noise scales on the same schedule and gives a testing interpretation. We make no claim of priority for the stationary uniform law.
 
-The \emph{opposite} extremum matters for storage. Return to exact dynamics with no extra displacement, $a_n+b_n=h$, and the same centered iid log ratios. Let $P_j=\prod_{k=1}^{j}(-a_k/b_{k-1})$ as in Appendix~A. In one dimension, rounding with mesh $m_j$ permits a shift in the initial thermostat position through the unknown true position in that cell. Let $R_N$ be the sum of the largest possible cell oscillations of $G_j/P_j$ through $N$, as defined there. This is a radius of possible corrections from those cells, not a finite-record testing error.
+The \emph{opposite} extremum matters for storage. Return to exact dynamics with no extra displacement, $a_n+b_n=h$, and the same centered iid log ratios. Let $P_j=\prod_{k=1}^{j}(-a_k/b_{k-1})$ as in Appendix~A. In one dimension, rounding with mesh $m_j$ permits a shift in the initial thermostat position through the unknown true position in that cell. Let $R_N$ sum the largest cell oscillations of $G_j/P_j$ through $N$, as defined there. This is a radius of possible corrections from those cells, not a finite-record testing error.
 
 \begin{corollary}[Precision and storage]\label{cor:extrema}
-Assume the uniform bi-Lipschitz hypothesis of Appendix~A and $m_j\asymp j^{-s}$, $s\ge0$. With $v=\Var X_0>0$,
+Assume the uniform bounds of Appendix~A, including both Lipschitz
+bounds. Let drift lengths and forces at each fixed position depend
+measurably on the clock. Take $m_j\asymp j^{-s}$, $s\ge0$. With $v=\Var X_0>0$,
 \[
  \left(\frac{\log J_N}{2\sqrt{Nv}},\frac{\log R_N}{\sqrt{Nv}}\right)
  \ \Longrightarrow\
@@ -46,11 +48,33 @@ Assume the uniform bi-Lipschitz hypothesis of Appendix~A and $m_j\asymp j^{-s}$,
 for one standard Brownian motion $B$. Almost surely all polynomially shrinking meshes give equivalent reported laws, even though the exact positions recover the launch velocity at fixed $q_0$. For $m_j=\exp(-c j^\gamma)$ with $c,\gamma>0$, all reported laws are equivalent exactly when $\gamma\le1/2$.
 \end{corollary}
 \begin{proof}
-Bounded increments imply $|P_j|=(b_j/b_0)\exp(S_{j+1}-X_0)\asymp \exp(S_j)$ uniformly in $j$. Bi-Lipschitz bounds give $R_N\asymp\sum_{j=1}^N m_j\exp(-S_j)$. The log sum differs from $-\min_{0\le j\le N} S_j$ by $O(\log(N+1))$ for polynomial meshes. Apply the functional central limit theorem jointly with \eqref{eq:walk}. The law of the iterated logarithm gives arbitrarily large negative excursions of order $\sqrt{j\log\log j}$ and an eventual absolute bound of that order. Thus the radius diverges for all polynomial meshes and for $\gamma\le1/2$, and is finite for $\gamma>1/2$. Apply Theorem~\ref{thm:precision}. At finite positive radius only sufficiently distant projected values are perfectly separable.
+Bounded increments imply $|P_j|=(b_j/b_0)\exp(S_{j+1}-X_0)\asymp \exp(S_j)$ uniformly in $j$. Bi-Lipschitz bounds give $R_N\asymp\sum_{j=1}^N m_j\exp(-S_j)$. The log sum differs from $-\min_{0\le j\le N} S_j$ by $O(\log(N+1))$ for polynomial meshes. Apply the functional central limit theorem jointly with \eqref{eq:walk}. The series test admits a short independent proof.
+Write $Y_n=S_n$ or $-S_n$. For every $b>0$ and $\gamma>1/2$,
+Hoeffding's bound gives
+$\Pr(Y_n\ge b n^\gamma)\le\exp(-C_b n^{2\gamma-1})$.
+Borel--Cantelli with $b=c/2$ therefore gives
+$\sum_n\exp(Y_n-cn^\gamma)<\infty$ almost surely.
+
+For the other direction, the event that $Y_n\le a\sqrt n+C$
+eventually for some finite $C$ is a tail event. If it had probability
+one, $Z_n=\exp(tY_n/\sqrt n)$ would eventually be bounded by
+$\exp(t(a+1))$ almost surely for each fixed $t>0$.
+The second moments of $Z_n$ are uniformly bounded by Hoeffding's
+lemma. Hence $\limsup\mathbb E Z_n\le\exp(t(a+1))$.
+But $e^u\ge1+u+u^2/4$ for $|u|\le1$ by squaring
+$e^{u/2}\ge1+u/2$. Boundedness and independence give
+$\mathbb E Z_n\ge(1+vt^2/(4n))^n$ for large $n$.
+Choosing $t$ large gives a contradiction. Kolmogorov's zero-one
+law now excludes the upper bound. Intersect over positive integer
+$a$ and both signs. This gives divergence for all polynomial meshes
+and for $\gamma\le1/2$, as well as divergent exact exposure.
+In the convergent case it suffices to intersect over a sequence of
+exponents decreasing to $1/2$ at unit coefficient and compare tails.
+Apply Theorem~\ref{thm:precision}. At finite positive radius only sufficiently distant projected values are perfectly separable.
 \end{proof}
 
 \subsection{Three controls with two distinct endpoints}
-The supplement develops three changes to the experiment, then combines them in Theorem~\ref{thm:joint}. First, a missing frame and a frame read with any independent full-density error give the same null-event classification under the hypotheses of Theorem~\ref{thm:precision-erase}. A bounded cell behaves differently. Its total effect depends on the widths weighted by the inverse drift products. For $r_n=(n/(n+1))^p$, $p\le1/2$, a mesh of order $n^{-s}$ eliminates all perfect pair separation at $s\le 1+p$ under the stated uniform bounds.
+The appendices develop three changes to the experiment, then combines them in Theorem~\ref{thm:joint}. First, a missing frame and a frame read with any independent full-density error give the same null-event classification under the hypotheses of Theorem~\ref{thm:precision-erase}. A bounded cell behaves differently. Its total effect depends on the widths weighted by the inverse drift products. For $r_n=(n/(n+1))^p$, $p\le1/2$, a mesh of order $n^{-s}$ eliminates all perfect pair separation at $s\le 1+p$ under the stated uniform bounds.
 
 Second, in two dimensions let each drift ratio matrix have eigenvalues $1,\rho$ with $0<\rho<1$ and turn by signed angles of magnitude $|\omega|/\sqrt n$. Let the relative signs of successive turns be independent with mean $\lambda$. The effective information exponent is
 \[
@@ -88,9 +112,11 @@ In mass-weighted coordinates project onto the unit particle vector $(\sqrt{m_i})
 This isolates a translation mode even with nonlinear internal interactions. A comparison for unknown \emph{internal} velocities in an interacting molecule would require a separate argument.
 
 \subsection{Interpretation and verification}
-A file intended for inference must specify which step was saved, the split times, the force convention, the coordinate representation and any losses in storage. The results assume ideal random numbers, exact arithmetic in the dynamics and known dynamics shared by the competing launches. Unknown schedules, wrapping, constraints, projected contacts and uncertain forces are separate inverse problems. The global Lipschitz conditions for bounded cells need proof for the intended force field. They exclude important singular interactions. No change of integrator is recommended on the basis of launch information alone.
+A record must specify the saved step, split times, force convention, coordinates and storage losses. The results assume ideal random numbers, exact arithmetic in the dynamics and known dynamics shared by the competing launches. Unknown schedules, wrapping, constraints, projected contacts and uncertain forces are separate inverse problems. The global Lipschitz conditions for bounded cells need proof for the intended force field. They exclude important singular interactions. No change of integrator is recommended on the basis of launch information alone.
 
-The Lean 4.28.0 proofs cover the exact classification, finite and full-record minimax tests, two-frame population identification for invertible $D_0$, scalar forced law, critical window, three small-noise regimes, empirical exponent law and two-scale survival limit. They derive the Brownian switching law and prove the joint law in Theorem~\ref{thm:response} under its invariance principle. The \href{https://hexagonmath.org/2612.06164}{companion paper (Hexagon 2612.06164)} and its supplement develop the switching law and compare two eight-step schedules. For Theorem~\ref{thm:advantage}, Lean derives the free kinetic solution and restart from Brownian increments and checks both directions of the experiment comparison with unknown starting position. It also proves Theorem~\ref{thm:precision-erase} on finite erasures, gives finite-width separation tests, and handles matrix drifts in Theorem~\ref{thm:matrix-visibility}. Open formal steps include storage cells, coupled motion and parts of the appendices. We make no claim of priority or external peer review.
+The Lean 4.28.0 proofs cover exact classification and minimax tests, two-frame population identification for invertible $D_0$, the scalar forced law, critical window, noise regimes and exponent laws. From Brownian increments they derive the free kinetic solution, restart and comparisons of Theorem~\ref{thm:advantage}. The \href{https://hexagonmath.org/2612.06164}{companion paper} develops the switching law. The joint limits in Theorem~\ref{thm:response} and Corollary~\ref{cor:extrema} take the functional clock limit as input. The physical log-sum bounds hold at all sufficiently large horizons.
+
+Lean covers finite erasures, mixed rounding and uniform errors, the scalar radius endpoint, matrix visibility, rotation and sign persistence. In Theorem~\ref{thm:joint} it gives the inverse bounds and normalized kick limit at finite weighted width, with one corrected-level decoder for Gaussian kicks and $p\le1$. The irregular decoder assumes a local scaling limit and one suitable test. The common boost and parts of Appendices~C and D remain on paper. We make no claim of priority or external peer review.
 
 \topic{A direct proof of convergence in law.}
 For Theorem~\ref{thm:response} the Lean argument avoids coupling. For a closed set of joint observations, take the closure $K_m$ of all interpolated paths producing such observations at any index $n\ge m$. The sets $K_m$ decrease. A path in their intersection is a locally uniform limit of qualifying paths along indices tending to infinity. At almost every Brownian path the deterministic estimates yield convergence of the observations along every such sequence. Thus the limiting observation belongs to the closed set there. Portmanteau bounds the upper limiting probability by $\Prob(B\in K_m)$ for each $m$. Letting $m\to\infty$ gives the claim by continuity from above. Measurability follows from countably many height evaluations, distances to a dense family in $L^1$ and the individual probes.
@@ -98,14 +124,64 @@ For Theorem~\ref{thm:response} the Lean argument avoids coupling. For a closed s
 \topic{Authorship and data.}
 Michael J Reale (Graviterra) directed the research. ChatGPT Astra and collaborating AI agents developed arguments, formalizations, numerical checks, literature comparisons and text. No experimental data were collected.
 
+\clearpage
 \topic{How the record law is checked.}
 The formal proof builds the measured trajectory from two independent Gaussian innovations per step. The score is reconstructed from the positions. Under launch $d$ its zero-launch version has mean $J_n d$ and variance $J_n$. The likelihood relative to launch zero is the exponential of $d$ times this statistic minus $d^2J_n/2$. This identity gives both the Fisher integral and the optimal two-launch test without a covariance inversion.
 
 If the prefix informations are bounded, the finite likelihood bound on page~\pageref{page:bounded} passes to compact sets by taking decreasing cylinders, then to Borel sets by regularity. The finite likelihoods are conditional expectations of the full likelihood. Their almost sure convergence at unit launch yields the limit score by taking logarithms. Characteristic functions identify its Gaussian law. For unbounded information the formal proof instead constructs a single decoder along a subsequence chosen without the launch.
 
+
+\topic{Why opposite extrema matter.}
+The same walk appears with opposite signs because exact information
+sums squared exposures, while saving rounded observations transports
+each cell width back through an inverse product. A positive excursion
+can make a launch easy to distinguish with exact positions. A negative
+excursion can allow a single late cell to hide a large change in the
+initial level. The estimates in Corollary~\ref{cor:extrema} apply to
+the same realized schedule and all the mesh exponents there. A typical
+schedule can exhibit both effects.
+
+\topic{How to read the appendices.}
+The following entries locate proofs and individual estimates.
+The last two groups concern selected steps. For the precise scope
+of each statement see the
+\href{https://github.com/graviterra/mathematics/blob/main/preprints/split-langevin/2026-12-22/revision-2/claims.md}{coverage table}.
+File suffixes in this table follow \texttt{RingRotorSplit}.
+\begin{center}\small
+\setlength{\tabcolsep}{5pt}
+\renewcommand{\arraystretch}{1.15}
+\begin{tabular}{@{}lll@{}}
+\toprule
+Argument & File suffix & Declaration\\
+\midrule
+Two unknowns & \texttt{Missing} & \texttt{classification}\\
+Mixed storage & \texttt{WidthReporting} & \texttt{reporting}\\
+Extrema bounds & \texttt{WidthPhysical} & \texttt{physical}\\
+Extrema limit & \texttt{WidthPhysicalJoint} & \texttt{physical\_joint}\\
+\midrule
+Reported laws & \texttt{StorageCriteria} & \texttt{comparison}\\
+Overlap & \texttt{StorageOverlap} & \texttt{singular\_iff}\\
+Divergent width & \texttt{StorageUnlimited} & \texttt{unlimited}\\
+Polynomial mesh & \texttt{StorageThreshold} & \texttt{polynomial}\\
+Lost frames & \texttt{StorageErase} & \texttt{erasures}\\
+Readout errors & \texttt{StorageErrors} & \texttt{errors}\\
+\midrule
+Matrix decoder & \texttt{MatrixDecode} & \texttt{universal\_decoder}\\
+Resolvent & \texttt{MatrixGram} & \texttt{resolvent\_limit}\\
+Rotating split & \texttt{MatrixRotate} & \texttt{rotating}\\
+Random signs & \texttt{MatrixPersistence} & \texttt{persistence}\\
+\midrule
+Smoothing series & \texttt{Power} & \texttt{smoothed\_phase}\\
+\midrule
+Reported kicks & \texttt{MatrixPhysical} & \texttt{physical}\\
+Gaussian level & \texttt{MatrixOutput} & \texttt{gaussian}\\
+Joint series & \texttt{PowerJoint} & \texttt{joint\_criterion}\\
+\bottomrule
+\end{tabular}
+\end{center}
 \clearpage
 \topic{Guide to the formal statements.}
-Each file name starts with \texttt{RingRotor}. The namespace prefix is \texttt{TetraStereo.Engine.RingSaddle}. The \href{https://github.com/graviterra/stereolib/blob/f6a54da6ef7bab9ec7d5de13d5feb521e5344d13/TetraStereo/Engine/RingRotorSplitEvidenceAudit.lean}{joint audit} checks dependencies of every local theorem, including private and generated declarations. For the unknown launch see \texttt{Missing.OU.classification} in \texttt{SplitMissing}.
+Each file name starts with \texttt{RingRotor}. The namespace prefix is \texttt{TetraStereo.Engine.RingSaddle}. The \href{https://github.com/graviterra/stereolib/blob/f77e77694a5b773914ce160b3ce188de58433b71/TetraStereo/Engine/RingRotorSplitPublicationAudit.lean}{joint audit} checks dependencies of every local theorem, including private and generated declarations. For the unknown launch see \texttt{Missing.OU.classification} in \texttt{SplitMissing}.
 \begin{center}\small
 \setlength{\tabcolsep}{4pt}
 \renewcommand{\arraystretch}{1.06}

@@ -17,7 +17,8 @@ almost surely, including the two deterministic extremes. Write
  p=\omega^2\frac{1+\rho\lambda}{1-\rho\lambda},\qquad
  u=B_0^{-1}(q_0+A_0w_0).
 \]
-Use $D_n=\alpha I$, $\Sigma_n=\sigma I$ as there. Choose either
+Keep the fixed total drift, so $B_n^{-1}=(I+R_n)/h$, and take
+$D_n=\alpha I$, $\Sigma_n=\sigma I$. Choose either
 standard Gaussian kicks $\xi_n$ or independent components in fixed
 laboratory coordinates with the law $X+s_nG$ of
 Section~\ref{sec:kick-smoothing}. In the latter case use the same
@@ -98,10 +99,10 @@ extra argument. Weighted means can fail here. We first construct a
 decoder stable under errors that may depend on the entire noise sequence.
 
 \begin{lemma}\label{lem:joint-robust}
-Let $d_n>0$ be deterministic and suppose $d_n,s_n\to0$ and
-$\sum_n\psi_{s_n}(d_n)=\infty$, with $\psi$ as in
-Section~\ref{sec:kick-smoothing}. For independent errors
-$\zeta_n=X_n+s_nG_n$ from that section there is a Borel rule which,
+Let $d_n\ne0$ be deterministic, possibly signed, and suppose
+$d_n,s_n\to0$ and $\sum_n\psi_{s_n}(d_n)=\infty$.
+For independent errors $\zeta_n=X_n+s_nG_n$ of
+Section~\ref{sec:kick-smoothing} there is a Borel rule which,
 on one event of noise probability one, recovers $t$ from
 \[
  y_n=\zeta_n+d_n(t+e_n)
@@ -110,72 +111,72 @@ for every real $t$ and every sequence $e_n\to0$.
 \end{lemma}
 
 \begin{proof}
-Put $h_n=d_n+s_n$ and $a_n=d_n/h_n$. The weights
-$w_n=a_n^2 h_n^\kappa$ have divergent sum. Pass to a deterministic
-subsequence along which $a_n\to a_\infty\in[0,1]$ and the sum still
-diverges. Indeed, bisect $[0,1]$ successively, retaining a nested
-interval of divergent weight each time, and choose successive finite
-blocks of weight at least one in the retained intervals. Reindex
-these observations. Let $D_N=\sum_{n\le N} w_n$ and use horizons
-$N_k$ with $D_{N_k}\ge k^2$.
-
-For a smooth compactly supported test $B$ observe
+We widen the scale just enough to linearize all bounded shifts.
+Put $r_n=|d_n|+s_n$, $v_n=\psi_{s_n}(d_n)$ and
 \[
- U_N(B)=D_N^{-1}\sum_{n\le N}a_n
- \left[B(y_n/h_n)-\mathbb E B(\zeta_n/h_n)\right].
+ L_n=\sqrt{1+\min\Big\{\sum_{j<n}v_j,\frac1{r_n}\Big\}},
+ \qquad h_n=L_nr_n,\qquad a_n=d_n/h_n.
 \]
-By the scaling argument in Lemma~\ref{lem:kick-hellinger}, the
-measures $h_n^{-\kappa}\mathcal L(\zeta_n/h_n)$ converge on continuous
-compactly supported tests to the two-sided power density there
-convolved with the centered Gaussian of standard deviation
-$1-a_\infty$. Denote the limit by $\nu$. In particular for any fixed
-$M>0$ we have $\Pr\{|\zeta_n|\le Mh_n\}=O_M(h_n^\kappa)$.
-
-First take $e_n=0$ and fixed $t$. Dividing the expectation of each
-summand by $w_n$ gives the integral of
-$[B(z+a_nt)-B(z)]/a_n$ against the scaled measure. These test functions
-converge uniformly on a common compact support. Hence
-$\mathbb E U_N(B)\to b_B(t)$ where
+Then $L_n\to\infty$ while $h_n^2\le r_n^2+r_n\to0$, so
+$a_n,s_n/h_n\to0$. The weights
+$w_n=a_n^2 h_n^\kappa=v_n L_n^{\kappa-2}$
+satisfy
 \[
- b_B(t)=
- \begin{cases}
- \displaystyle\int\frac{B(z+a_\infty t)-B(z)}{a_\infty}\,d\nu(z)
-    & a_\infty>0,\\[5pt]
- \displaystyle t\int B'(z)\,d\nu(z) & a_\infty=0.
- \end{cases}
+ w_n\ge\frac{v_n}{1+\sum_{j<n}v_j}
+ \ge\log\frac{1+\sum_{j\le n}v_j}{1+\sum_{j<n}v_j}.
 \]
-The variance of $U_N(B)$ is $O_{B,t}(1/D_N)$ by independence and
-the compact-support mass bound. Along $N_k$, Chebyshev's inequality
-and Borel--Cantelli give this limit almost surely for all rational $t$
-and a countable family of smooth tests dense in the $C^1$ norm
-among tests supported on $[-m,m]$, for each positive integer $m$.
-The same variance estimate shows that
-\[
- D_{N_k}^{-1}\sum_{n\le N_k} a_n^2
- \mathbf 1_{\{|\zeta_n|\le Mh_n\}}
-\]
-is almost surely bounded for every positive integer $M$, since the
-means are bounded and $a_n\le1$.
+In particular $D_N=\sum_{n\le N}w_n\to\infty$.
 
-On this event, fix any $t$ and $e_n\to0$. For any nearby rational $t'$
-the difference of the unnormalized summands at $t+e_n$ and $t'$ is
-bounded by
+Write $Z_n=\zeta_n/h_n$. By the scaling argument of
+Lemma~\ref{lem:kick-hellinger}, for every continuous compactly
+supported $F$,
 \[
- \|B'\|_\infty a_n^2(|t-t'|+|e_n|)
- \mathbf 1_{\{|\zeta_n|\le Mh_n\}}
+ h_n^{-\kappa}\mathbb E F(Z_n)\longrightarrow
+ \int F(z)w_0(z)\,dz ,
 \]
-with a fixed sufficiently large $M$ for all nearby $t'$.
-The finitely many initial terms vanish after normalization.
-Taking a tail on which $|e_n|$ is arbitrarily small and then sending
-$t'$ to $t$ proves the same limit for every such perturbation.
+where $w_0$ is the unsmoothed two-sided power density there.
+Choose one smooth compactly supported test $B$ with
+$c=\int B'(z)w_0(z)\,dz\ne0$. If $\kappa\ne1$, any nonzero
+nonnegative smooth bump supported inside $(1,2)$ works by
+integration by parts. If $\kappa=1$, take $B(0)\ne0$ and use
+the jump at zero. Take a nonnegative continuous compactly
+supported $K$ large enough that, for $|u|\le1$,
+\[
+ |B'(z)|\le K(z),\qquad
+ |B(z+u)-B(z)-uB'(z)|\le u^2K(z).
+\]
+This follows from Taylor's theorem on the unit enlargement
+of the support.
 
-The continuous map $t\mapsto (b_B(t))_B$ is injective.
-For $a_\infty>0$ equality at different levels would force $\nu$ to
-have a nonzero period. For $a_\infty=0$ it would force its distributional
-derivative to vanish. Both were excluded in Lemma~\ref{lem:kick-hellinger}.
-The inverse on each compact interval's image is continuous, giving a
-Borel inverse on the union. Use zero for missing or inadmissible
-limits. This constructs the stated rule.
+Consider the three sums
+\[
+ \sum_{n\le N}a_n[B(Z_n)-\mathbb E B(Z_n)],\qquad
+ \sum_{n\le N}a_n^2 B'(Z_n),\qquad
+ \sum_{n\le N}a_n^2 K(Z_n).
+\]
+Each has variance $O(D_N)$ by independence, the scaling limit
+applied to the squared tests and $|a_n|\le1$. After division by
+$D_N$ their expectations tend to $0,c,\int K w_0$,
+respectively, by weighted averaging. Take deterministic horizons
+$N_k$ with $D_{N_k}\ge k^2$. Chebyshev's inequality and
+Borel--Cantelli give the three limits almost surely along these
+horizons.
+
+On this one event, fix any $t$ and any $e_n\to0$. Taylor's
+formula with $u=a_n(t+e_n)$ gives
+\[
+ a_n[B(y_n/h_n)-B(Z_n)]
+   = t a_n^2 B'(Z_n) + o(1)\,a_n^2 K(Z_n).
+\]
+Indeed the coefficient in absolute value is bounded eventually by
+$|e_n|+|a_n|(t+e_n)^2$. Splitting off a finite prefix and using
+the third limit shows that the summed remainder is $o(D_{N_k})$.
+Thus the Borel rule
+\[
+ \lim_{k\to\infty}\frac{1}{cD_{N_k}}\sum_{n\le N_k}
+ a_n\big[B(y_n/h_n)-\mathbb E B(Z_n)\big]
+\]
+returns $t$, assigning zero where the finite limit fails to exist.
 \end{proof}
 
 \subsection{Proof of the joint threshold}
@@ -221,23 +222,24 @@ inverse grows only polynomially. For $n\ge j\ge1$ we claim
  \|L_j\|\asymp \|z_j\|^{-1},\qquad
  \|P_nP_j^{-1}\|\le C\|z_n\|/\|z_j\|.
 \end{equation}
-Indeed $\|P_j\|\asymp\|z_j\|$ and
-$\|P_j^{-1}\|=\|P_j\|/\rho^j$ by the planar determinant formula.
-In the notation of the rotating-axis proof,
-$\|\ell_n-\ell_j\|\le C\rho^j/\|z_j\|^2$ by summing the increment
-bound from $j$ onwards, since successive norm ratios tend to one.
-Also $\ell_jP_j^{-1}=z_j^\top/\|z_j\|^2$. Thus
-$\|\ell_nP_j^{-1}\|\le C/\|z_j\|$, also in the limit $n\to\infty$.
-The reverse bound for $L_j$ follows from $|L_jz_j|=1$.
-For the component perpendicular to $z_n$, the area formula gives
+For $v\in\mathbb R^2$ set
+$\phi_n(v)=\|P_nv\|/\|z_n\|$ and $\beta_n=\rho^n/\|z_n\|^2$.
+The ratio $\beta_{n+1}/\beta_n$ tends to $\rho<1$, so
+$\sum_{n\ge j}\beta_n\le C\beta_j$ uniformly in $j$, including the
+finitely many initial indices. The exact height formula gives
+$\|r_n(v)\|/\|z_n\|=\beta_n|\det(a,v)|\le \phi_n(v)$.
+Apply $R_{n+1}$ to the decomposition
+$P_nv=\ell_n(v)z_n+r_n(v)$.
+Since $|\ell_n(v)|\le \phi_n(v)$, $\|R_{n+1}\|=1$ and
+$\|z_{n+1}\|\ge\rho\|z_n\|$, we obtain
 \[
- \|r_n(P_j^{-1}v)\|\le
- \rho^{n-j}\|z_j\|\|v\|/\|z_n\|.
+ \phi_{n+1}(v)\le \phi_n(v)+\rho^{-1}\beta_n|\det(a,v)|.
 \]
-This is $O(\|z_n\|\|v\|/\|z_j\|)$ since the exponential dominates
-$(1+n-j)^p$. Here $r_n(\cdot)$ denotes the perpendicular remainder
-from the rotating-axis proof, distinct from the recorded position.
-This proves \eqref{eq:joint-inverse}.
+Summing gives $\phi_n(v)\le(1+C/\rho)\phi_j(v)$ for $n\ge j$.
+This also bounds $|\ell(v)|$ by passage to the limit in the
+slope inequality. Taking $v=P_j^{-1}x$ proves both upper bounds
+in \eqref{eq:joint-inverse}. Finally $|L_jz_j|=1$ gives
+the reverse bound.
 
 \paragraph{Cells and overlap.}
 A positive-width cell contributes an open interval $L_jF_j(Q_j(r))$,
@@ -258,12 +260,10 @@ of reports, by varying uniform-error centers slightly and keeping
 grid centers fixed. The common suffix kernel then gives overlap for the
 infinite records. Such a finite overlap exists whenever $\Delta<R_*$.
 
-For $H=\infty$ the middle-half argument in
-Theorem~\ref{thm:precision} again gives equivalence. In fact the
-symmetric interval available about a realized contribution at a
-middle-half point has radius at least $c m_j\|L_j\|$. Conditional on
-the preceding positions and reports, the probability of a middle-half
-point is bounded below uniformly at positive widths. For grids use a
+For $H=\infty$ use Theorem~\ref{thm:precision}'s middle-half argument.
+A middle-half point permits shifts of at least $c m_j\|L_j\|$ in
+both directions. Given past positions and reports, this event has
+uniformly positive probability whenever $m_j>0$. For grids use a
 fixed large box translated by the conditional location, offset far
 enough from the coordinate axes in noise coordinates. On this box the
 noise densities have a common positive lower bound. For the altered
@@ -292,8 +292,15 @@ For $n\ge1$, subtracting the true update gives
 Indeed $w_n=B_{n-1}^{-1}q_n+(g_{n-1}+f_n)(q_n)-\theta_{n-1}$.
 Use this identity in
 $\Sigma_n\xi_n=B_n^{-1}(q_{n+1}-q_n)-(D_n+R_n)w_n$
-and expand both $\theta_{n-1}$ terms. The local remainder is uniform
-because $g_{n-1}+f_n$ is uniformly Lipschitz by the formula for $F_n$.
+and expand both $\theta_{n-1}$ terms. Write $W_j(x)=B_{j-1}^{-1}x+g_{j-1}(x)+f_j(x)$.
+Then $R_jW_j=F_j-B_j^{-1}$, so $W_j$ has a uniform Lipschitz
+constant, as $\|R_j^{-1}\|\le1/\rho$ and
+$\|B_j^{-1}\|\le2/h$. The local part of the $j$th kick is
+$\sigma^{-1}(B_j^{-1}y-F_j(x)-\alpha W_j(x))$ at successive
+positions $x,y$. Thus its change is bounded by
+$C(m_j+m_{j+1})$. After division by the signed pivot defined below,
+the local errors are absolutely summable since
+$\|z_{j+1}\|\le\|z_j\|\le\|z_{j-1}\|$.
 
 Take a component $i_n$ of maximal magnitude in $T_na$, resolving ties
 deterministically, and put $d_n=|(T_na)_{i_n}|\asymp n^{-p/2}$,
@@ -314,25 +321,19 @@ a constant divided by that divergent sum. Use the subsequence
 argument of Section~\ref{sec:precision}. The weighted averages of the
 vanishing errors tend to zero. For $1<p\le p_*$ we necessarily have
 the altered kick law with $s_n\to0$ and
-$\sum_n\psi_{s_n}(d_n)=\infty$. Retain a deterministic subsequence
-with constant sign $\eta_n$ and divergent sum. Apply
-Lemma~\ref{lem:joint-robust} to recover that sign times $t$.
-This step allows the residuals and the target to depend on the noise.
+$\sum_n\psi_{s_n}(d_n)=\infty$. Apply Lemma~\ref{lem:joint-robust} with the signed coefficients
+$\eta_n d_n$ to recover $t$. This step allows the residuals and the target to depend on the noise.
 
-Finally, the correction $t-\ell u$ has common compact support for all
-launches by the finite-prefix density and uniform tail argument of
-Theorem~\ref{thm:precision}. Its translates exclude either direction of
-domination for $\Delta>0$. If any width is positive, its first
-positive-width open interval absorbs the vanishing tail, so the
-observable $t$ belongs eventually to
+As in Theorem~\ref{thm:precision}, positive prefix densities and
+uniform tails give $t-\ell u$ a common compact support. Its translates
+exclude domination either way for $\Delta>0$. The first positive-width
+open interval, if present, absorbs the tail. Thus $t$ eventually lies in
 \[
  \ell u+\sum_{j\le n}\big(L_jF_j(Q_j(r_j))-L_jF_j(r_j)\big).
 \]
-The endpoints are measurable by taking infima and suprema on
-countable dense subsets of the cells. Two such memberships on a
-common record require $\Delta<R_*$ by openness. Thus at and above
-the positive radius the laws are singular. With all widths zero this
-follows directly from exact recovery. Equal projected levels give
-equivalence by the exact classification and the common observation
-channel. The power-law statement now follows by the series test.
+Countable dense subsets give measurable endpoints. Openness forces
+$\Delta<R_*$ for shared reports, proving singularity at and above
+a positive radius. Zero widths throughout give exact recovery. Equal
+levels preserve equivalence through the common channel. The series
+test yields the stated powers.
 \end{proof}

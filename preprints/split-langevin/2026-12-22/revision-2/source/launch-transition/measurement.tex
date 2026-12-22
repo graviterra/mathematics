@@ -90,8 +90,12 @@ In dimension one put
 R=\sum_{j:\delta_j>0}\frac{\sup_r\operatorname{osc}_{Q_j(r)}G_j}{|P_j|},
 \]
 where oscillation is the supremum minus the infimum.
-If $R>0$ then $D=(-R,R)$ since each cell image is an open interval.
-Equality $|\Delta|=R$ is on the singular side. If $R=0$ then $D=\{0\}$.
+A positive-width cell has an open interval as its image. The union
+of its difference intervals over reports is centered at zero, with
+radius given by the corresponding summand. Taking finite sums and
+then their increasing union gives $D=(-R,R)$ for $R>0$.
+In the visible regime even $|\Delta|=R$ gives singularity for
+$0<R<\infty$. If $R=0$ then $D=\{0\}$.
 For example, with constant full step $h$, equal half drifts and
 $A_n(x)=B_n(x)=-h\omega^2x/2$, one has
 $R=2|1-h^2\omega^2/4|\sum_j\delta_j$ when $|h\omega|\ne2$.
