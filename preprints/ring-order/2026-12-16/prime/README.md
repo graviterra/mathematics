@@ -1,5 +1,7 @@
 # When eight sites suffice on a prime ring
 
+[**Later result**](../../2026-12-21/) · The universal upper bound has improved from eighteen to twelve. The original result and its archive remain available below.
+
 [**Download the 350-module proof**](reproduction.zip) · [Lean results](../lean/TetraStereo/Combinatorics/FourLawPResults.lean) · [31-site certificate](../lean/TetraStereo/Combinatorics/FourLawPExample.lean) · [Reproduction guide](REPLAY.md)
 
 **Every prime length admits measurement order 18. At length 31, a particular word with 15 marked sites is identifiable at order eight, even though combining the two independent reconstruction guarantees requires a budget of 18.** Lean verifies both statements at the same length. This comparison separates the cost of a proof strategy from the information needed for one reference word.

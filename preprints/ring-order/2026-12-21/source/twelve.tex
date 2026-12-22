@@ -1,0 +1,360 @@
+\section{Twelve offsets suffice}\label{sec:ring-twelve}
+
+\begin{theorem}[Universal reconstruction]\label{thm:ring-twelve}
+For every prime \(p\), two binary words on \(\mathbb F_p\) have identical
+twelve-offset parity counts if and only if one is obtained from the other by
+an affine permutation and possibly a global exchange of the two colours.
+\end{theorem}
+
+The difficulty is that each reading sums over the choice of step. We first
+choose a single multiplier that aligns all pair counts. The same choice will
+align a particular part of the triple data. To see why this part suffices,
+we shall use two first discrepancies in midpoint moments to force a
+difference at the sum of two live odd frequencies. It is the sum that
+our multiplier aligns.
+
+By Lemma~\ref{lem:moment}, equality of the counts lets us choose the marked
+sets \(X,Y\subseteq\mathbb F_p\) of the two words with
+\(k=|X|=|Y|\le p/2\). If \(p=2\) or \(k=0\), the size alone gives the
+conclusion. Henceforth \(0<2k<p\). We use the following consequence of
+the same lemma throughout. Every affine-invariant polynomial of degree at
+most twelve in the site indicators takes equal values on \(X,Y\).
+Complex coefficients are allowed by linearity.
+
+\subsection{One multiplier for the pair and triple data}
+
+Put \(G=\mathbb F_p^\times\), \(N=p-1\), and choose a generator \(g\) of \(G\).
+Fix a primitive complex \(N\)-th root \(\zeta\). For \(s\in\mathbb Z/N\mathbb Z\)
+write \(\chi_s(g^h)=\zeta^{sh}\). Thus \(\chi_s(-1)=(-1)^s\). For
+\(Z\subseteq\mathbb F_p\) and \(d\in G\), put
+\[
+ \begin{aligned}
+ A_Z(d)&=\sum_{b\in\mathbb F_p}1_Z(b)1_Z(b+d),\\
+ T_Z(d,l)&=\sum_{b\in\mathbb F_p}1_Z(b)1_Z(b+d)1_Z(b+ld)
+       \qquad(l\in\mathbb F_p).
+ \end{aligned}
+\]
+All Fourier transforms in this section sum over \(d\in G\) with weight
+\(\chi_s(d)\), without conjugation or normalisation. Thus, for example,
+\(\widehat T_Z(s,l)=\sum_{d\in G}\chi_s(d)T_Z(d,l)\).
+Call \(s\) \emph{live} if at least one \(\widehat T_X(s,l)\) is nonzero.
+The case \(l=0\) includes the pair count. We will see that \(Y\) has
+exactly the same live frequencies.
+
+\begin{lemma}[Registration]\label{lem:ring-registration}
+There is a \(u\in G\) such that
+\[
+ A_{uX}(d)=A_Y(d)\quad(d\in G)
+ \quad\text{and}\quad
+ \widehat T_{uX}(t+r,l)=\widehat T_Y(t+r,l)
+\]
+for every \(l\in\mathbb F_p\) and every two live odd frequencies \(t,r\),
+including \(t=r\).
+\end{lemma}
+
+\begin{proof}
+\emph{Products of coefficients.}
+Assign a pair coefficient cost two and a triple coefficient cost three,
+their respective degree bounds in the site indicators. Translation fixes
+each coefficient. Replacing \(Z\) by \(uZ\) multiplies a coefficient of
+frequency \(s\) by \(\chi_s(u)\), by the substitution \(d\mapsto ud\).
+Consequently, a product of coefficients with total frequency zero and
+total cost at most twelve takes the same value on \(X\) and \(Y\).
+This applies to conjugates as well, since conjugation negates the frequency.
+
+In particular each coefficient has equal absolute value for the two
+sets. This proves the support assertion above. For a product \(P\) of
+cost at most six with \(P(X)\ne0\), the ratio \(P(Y)/P(X)\) has modulus one
+and depends only on its total frequency \(s\). Indeed if \(Q\) is another
+such product of frequency \(s\), compare \(P\overline Q\) on the two sets.
+Write \(R(s)\) for this ratio wherever such a product exists. The empty
+product gives \(R(0)=1\), and \(R(-s)=R(s)^{-1}\).
+If \(a,b,a+b\) admit such products of costs \(c_a,c_b,c_{a+b}\)
+respectively, we have the rule
+\begin{equation}\label{eq:ring-cost}
+ c_a+c_b+c_{a+b}\le12\quad\Longrightarrow\quad R(a+b)=R(a)R(b).
+\end{equation}
+Indeed, multiply the two input products by the conjugate of the output
+product. The degree bound here applies even when a factor is repeated.
+
+We also need a consequence of the integral counts. If a particular
+coefficient is nonzero at \(s\), it is nonzero at \(vs\) for every unit
+\(v\) modulo \(N\). The automorphism \(\zeta\mapsto\zeta^v\) of the
+cyclotomic field carries the first coefficient to the second.
+
+\medskip
+\noindent\emph{Simultaneous choice of phase.}
+Consider all frequencies \(s\) having the property
+\begin{equation}\label{eq:ring-powers}
+ R(js)\text{ is defined and }R(js)=R(s)^j\quad\text{for all }j\ge0.
+\end{equation}
+There is a single \(u\in G\) with \(\chi_s(u)=R(s)\) for every such \(s\).
+To prove this, put \(q_s=\operatorname{ord}(s)\) in the additive
+frequency group. Then \(R(s)^{q_s}=1\). Since \(\chi_s(g)\) has order
+\(q_s\), the condition on \(u=g^h\) is one congruence
+\(h\equiv h_s\pmod{q_s}\). For two such frequencies \(s,t\), the
+intersection of their generated subgroups has order
+\(q=\gcd(q_s,q_t)\). On a generator \(b\) of that intersection,
+\eqref{eq:ring-powers} gives
+\(\chi_b(g^{h_s})=R(b)=\chi_b(g^{h_t})\), so \(h_s\equiv h_t\pmod q\).
+The Chinese remainder theorem gives the required common \(h\).
+Fix this \(u\) and write
+\[
+ \rho(s)=R(s)/\chi_s(u).
+\]
+Rule~\eqref{eq:ring-cost} still holds for \(\rho\). Whenever we prove
+\eqref{eq:ring-powers} with \(\rho\) in place of \(R\), it also holds
+for \(R\), and hence \(\rho(s)=1\).
+
+\medskip
+\noindent\emph{Pair coefficients.}
+Suppose \(\widehat A_X(s)\ne0\). Every even integer \(j\) is the sum
+modulo \(N\) of two units. For each prime divisor of \(N\), choose the
+first summand different from \(0,j\) modulo that prime and use the Chinese
+remainder theorem. At the prime two the forbidden residues coincide.
+By cyclotomic conjugation, \(js\) therefore admits a product of two
+nonzero pair coefficients, of cost four. For odd \(j\) use \(j-1\) and one
+more pair coefficient, at cost six. In the recursion from \((j-1)s\) to
+\(js\), the costs in~\eqref{eq:ring-cost} sum to at most \(4+2+6=12\).
+Induction gives~\eqref{eq:ring-powers} at \(s\). Thus \(\rho(s)=1\)
+at every nonzero pair coefficient. The vanishing coefficients agree
+automatically, so Fourier inversion gives \(A_{uX}=A_Y\).
+
+\medskip
+\noindent\emph{An odd frequency and its translates.}
+It remains to consider a sum \(s=t+r\) of live odd frequencies. We may
+suppose that \(s\) is itself live, since otherwise all the requested
+coefficients are zero on both sets. Write
+\(N=2^\alpha m\) with \(m\) odd. For every \(j\ge0\), \(t+jms\) is a
+unit multiple of \(t\) modulo \(N\). In fact \(t\) is odd and \(s\) is
+even, so one may choose the unit congruent to
+\((t+jms)t^{-1}\) modulo \(2^\alpha\) and to \(1\) modulo \(m\).
+Consequently \(t+jms\) is live. The difference of this frequency and
+\(t\) represents \(jms\) at cost six. By~\eqref{eq:ring-cost}, with
+costs \(3,6,3\),
+\[
+ \begin{aligned}
+ \rho(t+(j+1)ms)&=\rho(t+jms)\rho(ms),\\
+ \rho(jms)&=\rho(t+jms)/\rho(t).
+ \end{aligned}
+\]
+This proves~\eqref{eq:ring-powers} for \(ms\), so \(\rho(jms)=1\)
+for all \(j\).
+
+Put \(L=m+1\) and \(b=Ls\). The representation \(b=(t+ms)+r\)
+gives
+\[
+ \rho(b)=\rho(t+ms)\rho(r)=\rho(t)\rho(r)=\rho(s).
+\]
+Moreover \(2m+1\) is a unit modulo \(N\), so \((2m+1)s\) is live.
+Using the representation of \(2ms\) just obtained, we have
+\[
+ \begin{aligned}
+ \rho((2m+1)s)&=\rho(2ms)\rho(s)=\rho(s),\\
+ \rho(2b)&=\rho((2m+1)s)\rho(s)=\rho(b)^2 .
+ \end{aligned}
+\]
+The two lines use costs \(6,3,3\) and \(3,3,6\), respectively.
+
+\medskip
+\noindent\emph{Extending the two identities to all multiples of \(b\).}
+Suppose \(n\ge3\). Take \(\delta=2\) if \(n\equiv2\pmod3\) and
+\(\delta=1\) otherwise. Put \(j=n-\delta\). We claim there are units
+\(v,w\) modulo \(N\) with
+\[
+ v+w\equiv jL\pmod N,\qquad \gcd(v+\delta L,N)=1 .
+\]
+Indeed, at each prime dividing \(N\) we must avoid the three residues
+\(0,jL,-\delta L\) for \(v\), with \(w=jL-v\). Modulo two they all
+coincide because \(L\) is even. If three divides \(N\), then \(L\equiv1\)
+modulo three. For \(\delta=2\) we have \(j\equiv0\), and for
+\(\delta=1\) we have \(j\equiv0\) or \(2\), so at most two residues
+are excluded. Larger primes pose no restriction. This proves the claim
+by the Chinese remainder theorem.
+
+The three frequencies \(vs,ws,(v+\delta L)s\) are live by conjugation.
+Each multiplication below uses two live frequencies and a sum or
+difference represented at cost at most six. We obtain
+\[
+ \begin{aligned}
+ \rho(nb)
+ &=\rho((v+\delta L)s)\rho(ws)\\
+ &=\rho(\delta b)\rho(vs)\rho(ws)\\
+ &=\rho(\delta b)\rho(jb).
+ \end{aligned}
+\]
+In particular the first line supplies a representation of \(nb\).
+Induction now gives~\eqref{eq:ring-powers} at \(b\). It follows that
+\(\rho(s)=\rho(b)=1\), which proves the required equalities of triple
+coefficients. The multiplier was fixed before choosing \(t,r\), so it
+works for all of them at once.
+\end{proof}
+
+\subsection{The triple moments supplied by registration}
+
+Replace \(X\) by \(uX\) from Lemma~\ref{lem:ring-registration}.
+We may translate the two sets independently to make
+\(\sum_{x\in X}x=\sum_{y\in Y}y=0\) in \(\mathbb F_p\), since \(k\)
+is invertible. These translations leave the registered data unchanged.
+For \(Z=X,Y\) and nonnegative \(n\) define moments in \(\mathbb F_p\) by
+\[
+ \begin{aligned}
+ (B_Z(n),C_Z(n),D_Z(n))
+ &=\sum_{a,b\in Z}(a-b)^n\bigl(1,a+b,(a+b)^2\bigr),\\
+ (H_Z(n),J_Z(n))
+ &=\sum_{a,b,c\in Z}(a-b)^n\bigl(a+b-2c,(a+b-2c)^2\bigr).
+ \end{aligned}
+\]
+All tuples are ordered, repetitions are allowed, and zeroth powers are one.
+Since \(A_X=A_Y\) and the zero displacements both have count \(k\),
+\(B_X=B_Y=:B\).
+
+\begin{lemma}\label{lem:ring-triples}
+Suppose \(i,j\) are positive even integers and for each \(h\in\{i,j\}\)
+at least one of \(H_X(h),H_Y(h)\) is nonzero. Then
+\(J_X(i+j)=J_Y(i+j)\).
+\end{lemma}
+
+\begin{proof}
+An integral relation \(\sum_{d\in G}a_d\chi_s(d)=0\) implies
+\(\sum_{d\in G}a_d d^s=0\) in \(\mathbb F_p\), with \(s\) represented
+by a nonnegative integer. Indeed the polynomial
+\(\sum_{h=0}^{N-1}a_{g^h}z^{hs}\) vanishes at \(\zeta\), so is divisible
+in \(\mathbb Z[z]\) by the monic cyclotomic polynomial \(\Phi_N\).
+Its reduction therefore vanishes at \(g\), which has order \(N\) in
+\(\mathbb F_p^\times\). This argument also applies to differences of
+integral counts. Only this direction of implication is used.
+
+For \(n>0\), terms with \(a=b\) vanish. In the others put
+\(d=a-b\), \(l=(c-b)/d\), so \(a+b-2c=(1-2l)d\). Thus
+\[
+ \begin{aligned}
+ H_Z(n)&=\sum_{l\in\mathbb F_p}(1-2l)
+                  \sum_{d\in G}d^{n+1}T_Z(d,l),\\
+ J_Z(n)&=\sum_{l\in\mathbb F_p}(1-2l)^2
+                  \sum_{d\in G}d^{n+2}T_Z(d,l).
+ \end{aligned}
+\]
+If the frequency \(h+1\) were absent, every inner sum for \(H_Z(h)\)
+would vanish for both sets by the integral relation just proved.
+Consequently \(i+1,j+1\) are live odd frequencies. Registration gives
+equal complex triple coefficients at \(i+j+2\) for every \(l\).
+Reducing their differences proves the assertion for \(J\).
+\end{proof}
+
+\subsection{The first disagreement forces a visible difference}
+
+Write \(S_Z(n)=\sum_{z\in Z}z^n\). Centering and expansion give
+\begin{equation}\label{eq:ring-centred}
+ \begin{aligned}
+ B(2)&=2kS_Z(2),\\
+ H_Z(n)&=k C_Z(n),\\
+ J_Z(n)&=k D_Z(n)+4 B(n)S_Z(2).
+ \end{aligned}
+\end{equation}
+Thus \(S_X(2)=S_Y(2)\), and equality of the two \(J\)'s at an index
+is equivalent to equality of the two \(D\)'s there.
+
+\begin{lemma}\label{lem:ring-first}
+If \(X\ne Y\) and \(X\ne -Y\), let \(i,j\) be the first nonzero
+indices of \(C_X+C_Y\) and \(C_X-C_Y\), respectively. Both exist and
+are even with \(2\le i,j<k\). Moreover
+\[
+ k^2\bigl(D_X(i+j)-D_Y(i+j)\bigr)
+ =\binom{i+j}{i}
+ \bigl(C_X(i)+C_Y(i)\bigr)\bigl(C_X(j)-C_Y(j)\bigr)\ne0 .
+\]
+\end{lemma}
+
+\begin{proof}
+First observe that \(B_Z\) and the values \(C_Z(n)\) for \(0\le n<k\)
+determine \(Z\) itself. Indeed
+\[
+ \begin{aligned}
+ B_Z(n+1)+C_Z(n)
+ &=2\sum_{a,b\in Z} a(a-b)^n\\
+ &=2\sum_{h=0}^n\binom nh(-1)^{n-h}S_Z(h+1)S_Z(n-h).
+ \end{aligned}
+\]
+The term \(h=n\) is \(2kS_Z(n+1)\). Starting with \(S_Z(0)=k\)
+gives all power sums through order \(k\). Newton's identities determine
+the coefficients of \(\prod_{z\in Z}(x-z)\), since \(1,\ldots,k\) are
+invertible. Now \(B_{-Y}=B_Y\) and \(C_{-Y}=-C_Y\), by negating and
+interchanging the two entries. Comparing \(X\) with \(-Y\) and \(Y\)
+in turn proves existence of \(i,j<k\). The constant term of each \(C\)
+vanishes by centering, and odd indices vanish by interchanging \(a,b\).
+
+For sequences over \(\mathbb F_p\) write
+\[
+ (f*g)(n)=\sum_{h=0}^n\binom nh f(h)g(n-h).
+\]
+This convolution is commutative. We claim that
+\begin{equation}\label{eq:ring-polar}
+ B*(D_X-D_Y)=(C_X+C_Y)*(C_X-C_Y).
+\end{equation}
+To verify it, for a fixed \(Z\) expand
+\[
+ \sum_{a,b,c,d\in Z}
+       \bigl((a-b)+(c-d)\bigr)^n
+       \bigl((a+b)-(c+d)\bigr)^2 .
+\]
+The binomial theorem gives \(2(B_Z*D_Z-C_Z*C_Z)(n)\).
+Interchanging \(b,d\) leaves the first factor unchanged and changes
+the second to \(\bigl((a-b)-(c-d)\bigr)^2\). The resulting sum depends
+only on the two ordered differences, whose counts are common to \(X,Y\).
+Subtracting and dividing by two gives~\eqref{eq:ring-polar}.
+
+On the right side all indices below \(i+j\) vanish. At \(i+j\) only
+the term \(h=i\) survives. Its binomial coefficient is nonzero because
+\(i+j<2k<p\). On the left, \(B(0)=k^2\ne0\), so successive comparison
+of the coefficients forces \(D_X(n)=D_Y(n)\) for every \(n<i+j\).
+The equation at \(i+j\) is precisely the asserted formula.
+\end{proof}
+
+\begin{proof}[Proof of Theorem~\ref{thm:ring-twelve}]
+In the registered, centred coordinates suppose \(X\ne Y\) and \(X\ne -Y\).
+At each index \(i,j\) from Lemma~\ref{lem:ring-first}, at least one
+of the two \(C\)'s is nonzero. By~\eqref{eq:ring-centred} the same
+holds for the two \(H\)'s. Lemma~\ref{lem:ring-triples} now gives
+equality of the \(J\)'s at \(i+j\), and hence equality of the \(D\)'s,
+contradicting Lemma~\ref{lem:ring-first}. Therefore \(X=Y\) or
+\(X=-Y\). Undoing centering, the common choice of scale and the colour
+choices gives the claimed equivalence of words. Conversely an affine
+permutation reindexes the starts and steps, and exchanging colours
+preserves each product of twelve spins.
+\end{proof}
+
+\begingroup\small\raggedright\paragraph{Correspondence with the formal proof.}
+The final statements are \texttt{parity\_twelve} in
+\texttt{FourLawSZTwelve.lean} and \texttt{moving\_twelve} in
+\texttt{FourLawSZBounds.lean}. All files cited here are in
+\texttt{TetraStereo/Combinatorics}. The exposition uses marked counts
+directly. The formal proof converts spin channels by
+\texttt{pairs\_eq}, \texttt{marks\_eq} and \texttt{marks\_zero} in
+\texttt{FourLawSZMarks.lean}. The product comparisons correspond to
+\texttt{mixed\_closed} in \texttt{FourLawSZMixed.lean}, conjugation to
+\texttt{Rational.unit} in \texttt{FourLawFRational.lean}, and the pair
+powers to \texttt{Wave.all} in \texttt{FourLawFWave.lean}.
+
+The formal registration theorem \texttt{register} in
+\texttt{FourLawSZRegister.lean} uses \texttt{common\_shift},
+\texttt{dyadic}, \texttt{advance} and \texttt{bridge} in
+\texttt{FourLawSZFourfold.lean}, together with \texttt{pair\_start},
+\texttt{cross\_start} and \texttt{solve} in \texttt{FourLawSZPhase.lean}.
+Here the common congruences include the pair powers from the outset.
+This also covers the case of empty odd support, which Lean treats
+separately by \texttt{mirror\_twelve} in \texttt{FourLawYMirror.lean}.
+
+The reduction and ordered-triple identities are \texttt{descend} and
+\texttt{descend\_eq} in \texttt{FourLawSZReduce.lean} and
+\texttt{H\_orbit}, \texttt{J\_orbit} in \texttt{FourLawSZShiftOrbit.lean}.
+The first disagreement uses \texttt{eq\_of\_C} in
+\texttt{FourLawSZShiftNewton.lean}, \texttt{Aligned.firstC} in
+\texttt{FourLawSZShiftGap.lean}, and \texttt{polarization},
+\texttt{scalar} and \texttt{first} in \texttt{FourLawSZShiftScalar.lean}.
+The final contradiction is \texttt{triple\_witness} and
+\texttt{by\_triples\_uncentered} in \texttt{FourLawSZShiftTriples.lean},
+combined with \texttt{detected} and \texttt{compared} in
+\texttt{FourLawSZTwelve.lean}.
+
+\par\endgroup

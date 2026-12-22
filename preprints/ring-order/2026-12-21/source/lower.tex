@@ -1,0 +1,86 @@
+\section{Five marks that four offsets cannot distinguish}\label{sec:lower}
+
+\begin{theorem}\label{thm:lower}
+For every prime \(p\equiv1\pmod5\) there are two inequivalent
+five-element sets with identical four-offset tables and different
+six-offset tables. In particular \(W(p)\ge6\) for infinitely many primes.
+\end{theorem}
+
+\begin{proof}
+The least possible \(p\) is eleven. Take \(t\) to be the negative of
+a primitive fifth root of unity in \(\mathbb F_p\), so that
+\(\Phi(t)=t^4-t^3+t^2-t+1=0\). Put
+\[
+ b=t^3-t^2+t,\qquad c=t^3+t,\qquad d=t^2-t+1,\qquad
+ X=\{0,1,t,b,c\},\quad Y=\{0,1,t,b,d\}.
+\]
+Each set has five distinct elements. One short way to verify this is to
+multiply the differences by the inverses in the following table,
+reducing \(t^4\) to \(t^3-t^2+t-1\). Each entry in a row is the inverse
+of the first label minus the corresponding column label.
+\[
+\begin{array}{c|ccccc}
+ &1&t&b&c&d\\ \hline
+0&-1&t^3-t^2+t-1&t^3+t-1&t-1&t^3-1\\
+1&&t^3+t&t&t^3-t^2+t&t^2+1\\
+t&&&-t^3+t^2+1&t^2&-2t^3+t^2-t+2\\
+b&&&&t^3&-t^2-t-1
+\end{array}
+\]
+No comparison of \(c\) with \(d\) is needed.
+
+Delete one point from each set in all five ways. The card
+\(\{0,1,t,b\}\) is common. The remaining cards match under the
+following affine maps, with images in the indicated order.
+\[
+\begin{array}{ccc}
+ \text{ordered input}&\text{map on }x&\text{ordered output}\\ \hline
+ (0,1,t,c)&1+(t-1)x&(1,t,d,0)\\
+ (0,1,b,c)&b-bx&(b,0,d,1)\\
+ (0,t,b,c)&t+(t^2-t)x&(t,b,d,0)\\
+ (1,t,b,c)&t^3+1-dx&(b,d,t,1)
+\end{array}
+\]
+Each equality follows by the same reduction modulo \(\Phi\).
+For a four-set \(S\), every contributing map in \(N_X(S)\) lands
+on exactly one card. Composing with the displayed bijections proves
+\(N_X(S)=N_Y(S)\). Lemma~\ref{lem:moment} gives equality at order four.
+
+For a five-set \(Z\) write
+\[
+ M_j(Z)=\sum_{z\in Z}\left(5z-\sum_{a\in Z}a\right)^j .
+\]
+Under a map of slope \(u\) this moment is multiplied by \(u^j\).
+Put \(g_0=t^3-t^2\), so \(g_0^2-g_0-1=0\). Expanding and reducing gives
+\[
+\begin{array}{c|rr}
+ &M_2&M_4\\ \hline
+ X&20g_0-10&-500g_0-50\\
+ Y&-30g_0-10&850g_0+400
+\end{array}
+\]
+and hence
+\[
+ \bigl(M_2(X)^2M_4(Y)-M_2(Y)^2M_4(X)\bigr)(11-7g_0)=-2^4\,5^7.
+\]
+This is nonzero in the field. The first factor would vanish for
+affinely equivalent sets. Colour exchange changes the weight since
+\(p>10\). At six offsets the five-set itself can be tested by
+Lemma~\ref{lem:moment}, so the tables must differ.
+
+Finally, given a finite list of primes congruent to one modulo five, let
+\(A\) be five times their product. Any prime divisor of
+\(1+A+A^2+A^3+A^4\) is new and different from five. The order of
+\(A\) modulo that divisor is five, proving infinitude.
+\end{proof}
+
+At \(p=11\) choose \(t=2\). Then \(X=\{0,1,2,6,10\}\) and
+\(Y=\{0,1,2,3,6\}\). The reading at \((0,1,2,3,5,6)\) equals
+\(68\) for \(X\) and \(52\) for \(Y\), out of \(110\) frames.
+The exact counts are checked by \texttt{PrimeEvidence.eleven\_counts}. Every minority set at this prime has at most five marks, so \(W(11)=6\).
+
+The Lean proof uses the same maps to match proper subsets in the
+vanishing fifth finite differences of polynomials of degree at most four in \texttt{FourLawYCards.lean}. The obstruction
+and the infinite family are in \texttt{FourLawYMoments.lean} and
+\texttt{FourLawYPrime.lean}. The statement \texttt{PrimeRing.five\_marks}
+uses the original nonzero-step tables.

@@ -92,6 +92,14 @@ The names below are relative to `TetraStereo.Combinatorics.UniversalStereo.MolMi
 
 ## How many sites determine a ring?
 
+[**Twelve offsets at every prime**](../preprints/ring-order/2026-12-21/) · [Verification scope](../preprints/ring-order/2026-12-21/COVERAGE.md) · [Kernel replay](../preprints/ring-order/2026-12-21/REPLAY.md)
+
+- [`PrimeRing.reconstruction` and `PrimeRing.five_marks`](../preprints/ring-order/2026-12-16/lean/TetraStereo/Combinatorics/FourLawPublication.lean) Twelve-offset nonzero-step parity tables classify prime rings. Four offsets fail on five-mark sets for every prime congruent to one modulo five.
+- [`PrimeRing.distinct`](../preprints/ring-order/2026-12-16/lean/TetraStereo/Combinatorics/FourLawPublication.lean) One calibration and two distinct-site levels suffice. [Incidence lemma](../preprints/ring-order/2026-12-16/lean/TetraStereo/Combinatorics/FourLawIncidence.lean)
+- [`TopDegree.parity_iff_top`](../preprints/ring-order/2026-12-16/lean/TetraStereo/Combinatorics/FourLawTop.lean) On a fixed strict minority layer a single size of marked-set counts determines the parity table.
+- [`Panels.iff_scans`](../preprints/ring-order/2026-12-16/lean/TetraStereo/Combinatorics/FourLawPanels.lean) Three families of pair and triple correlations suffice on a nonempty strict minority layer at an odd prime.
+- [Eight and ten offsets](../preprints/ring-order/2026-12-16/lean/TetraStereo/Combinatorics/FourLawExtension.lean) and [mixed odd support](../preprints/ring-order/2026-12-16/lean/TetraStereo/Combinatorics/FourLawPrimitiveTen.lean) give conditional results. The implication from a primitive pair alone uses the written proof of `ResidueCover`.
+
 [Measurement model and paper](../preprints/ring-order/2026-12-16/) · Names here belong to `TetraStereo.Four`. The [Fourier supplement](../preprints/ring-order/2026-12-16/fourier/) discharges both reconstruction hypotheses.
 
 [**Direction selection and the onset of growth**](../preprints/ring-order/2026-12-16/direction/) · [Proof replay](../preprints/ring-order/2026-12-16/direction/REPLAY.md) · [Finite enclosures](../preprints/ring-order/2026-12-16/direction/TURN.md)

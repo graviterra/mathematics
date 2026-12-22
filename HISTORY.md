@@ -1,5 +1,9 @@
 # Edition history
 
+## 21 December 2026 · Twelve offsets determine a binary ring of prime length
+
+The [research manuscript](preprints/ring-order/2026-12-21/) proves the universal upper bound twelve and gives a family requiring at least six at every prime congruent to one modulo five. The [proof archive](preprints/ring-order/2026-12-21/REPLAY.md) adds 122 independently replayed modules to the 490-module direction release. The unrestricted six-offset question remains open.
+
 ## 21 December 2026 · Two Lean proofs registered with Palomar
 
 Palomar registered the proof of [Averkov’s Conjecture 8](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-21-000095&version=1) (Theorem 1, revision [1e3d5de](https://github.com/graviterra/mathematics/tree/1e3d5de91f8c9ad3b7393b23494b5417d36efd74)) and the proof of the [quantum measurement separation](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-21-000096&version=1) (Theorem 1 and Corollaries 2 and 3, revision [0a58a8f](https://github.com/graviterra/mathematics/tree/0a58a8fe4c5b323e89e8b58174f6295062b5ec58)).

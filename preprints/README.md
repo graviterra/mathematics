@@ -5,7 +5,7 @@
 | Subject | Start with |
 |---|---|
 | [Lattices and zero sums](#lattices-and-zero-sums) | [Averkov’s volume bound](averkov/2026-12-20/) · [Prime cutoff](zakharov/threshold-2026-12-16/) · [Vertex bounds](zakharov/endpoint-2026-12-16/) · [Empty simplices](empty-simplices/2026-12-15/) |
-| [Reconstruction](#reconstruction) | [Reversible moves](reversible-reconstruction/2026-12-18/) · [Binary rings](ring-order/2026-12-16/) · [Prime periods](ring-witnesses/2026-12-16/) |
+| [Reconstruction](#reconstruction) | [Reversible moves](reversible-reconstruction/2026-12-18/) · [Prime rings](ring-order/2026-12-21/) · [Binary rings](ring-order/2026-12-16/) · [Prime periods](ring-witnesses/2026-12-16/) |
 | [Probability](#probability) | [Gaussian filtrations](gaussian-flags/) · [Exact independence](gaussian-flags/rational-approximation/) |
 | [Spin and resonance](#spin-and-resonance) | [Two rounds versus three](quantum-rounds/2026-12-19/) · [Pauli measurements](clar-readout/2026-12-18/) · [Spin symmetry](spin-return/2026-12-18-v2/) · [Benzene](resonance/2026-12-17/) |
 | [Ring geometry and motion](#ring-geometry-and-motion) | [Symmetry and hydroquinone](ring-branching/2026-12-19/) · [Spatial lifts](four-marks/2026-12-16/) · [Four-cycle](ring-readings/2026-12-16/) · [Motion and measurement](#motion-and-measurement) |
@@ -106,6 +106,12 @@ Two different systems can agree on every walk tested separately. Count how many 
 
 [Why the bound improves](reversible-reconstruction/2026-12-16/#53-a-group-constraint-beyond-the-polynomial-optimum) · [Ring diagram](reversible-reconstruction/2026-12-16/block.svg) · [Degree-three construction](reversible-reconstruction/2026-12-16/#91-reconstruction-using-rings-of-degree-at-most-three) · [Lean corollary](reversible-reconstruction/2026-12-16/lean/TetraStereo/Combinatorics/UniversalMolPortDoubling.lean#L27)
 
+### Twelve offsets determine a binary ring of prime length · 21 December 2026
+
+[**Research draft**](ring-order/2026-12-21/) · [PDF](ring-order/2026-12-21/prime-rings.pdf) · [Lean replay](ring-order/2026-12-21/REPLAY.md)
+
+Twelve offsets suffice at every prime. Four fail at infinitely many primes. For prime lengths above twenty, a single two-site reading and the tables on distinct ten- and twelve-site sets suffice. The universal six-site bound remains open.
+
 ### How many sites determine a ring? · 16 December 2026
 
 [Three related studies](ring-order/2026-12-16/) connect [four-site recovery](ring-order/2026-12-16/four-site-recovery/), [unbounded order](ring-order/2026-12-16/ring-measurement-hierarchy/) and an [exact polynomial law](ring-order/2026-12-16/ring-order-law.pdf). [Lean theorem](ring-order/2026-12-16/lean/TetraStereo/Combinatorics/FourLawPolynomial.lean#L69) · [Archive](ring-order/2026-12-16/reproduction.zip) · [Checksums](../verification/records/ring-order.sha256)
@@ -118,7 +124,7 @@ The [quadratic test](ring-order/2026-12-16/rooted/), [table-only decoder](ring-o
 
 The [selector supplement](ring-order/2026-12-16/selector/) characterizes selector failure at every length. At safe primes p ≥ 7, exactly 6p + 2 labeled words have that obstruction. Six sites per reading suffice even for those words. [Phase criterion](ring-order/2026-12-16/lean/TetraStereo/Combinatorics/FourLawQBoundary.lean#L20) · [Centered symmetry](ring-order/2026-12-16/lean/TetraStereo/Combinatorics/FourLawQDilation.lean#L51) · [Exact count](ring-order/2026-12-16/lean/TetraStereo/Combinatorics/FourLawQCensus.lean#L27) · [392-module archive](ring-order/2026-12-16/selector/reproduction.zip)
 
-The [prime supplement](ring-order/2026-12-16/prime/) proves the 18-site bound for all primes, classifies the exact rational channel threshold and gives a word-dependent eight-site criterion. [31-site example](ring-order/2026-12-16/lean/TetraStereo/Combinatorics/FourLawPExample.lean) · [350-module archive](ring-order/2026-12-16/prime/reproduction.zip)
+The [prime supplement](ring-order/2026-12-16/prime/) proves the earlier 18-site bound for all primes, classifies the exact rational channel threshold and gives a word-dependent eight-site criterion. [31-site example](ring-order/2026-12-16/lean/TetraStereo/Combinatorics/FourLawPExample.lean) · [350-module archive](ring-order/2026-12-16/prime/reproduction.zip)
 
 At length 31, [twelve sites suffice for every word and six for the certified example](ring-order/2026-12-16/lean/TetraStereo/Combinatorics/FourLawQResults.lean#L16).
 

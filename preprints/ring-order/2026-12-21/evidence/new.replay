@@ -1,0 +1,10 @@
+Aggregate MemoryMax 5368709120, MemorySwapMax 0
+replaying TetraStereo.Combinatorics.FourLawSixGrid
+replaying TetraStereo.Combinatorics.FourLawPrimitiveTen
+replaying TetraStereo.Combinatorics.FourLawExtension
+replaying TetraStereo.Combinatorics.FourLawDistinct
+replaying TetraStereo.Combinatorics.FourLawIncidence
+replaying TetraStereo.Combinatorics.FourLawTop
+replaying TetraStereo.Combinatorics.FourLawPanels
+replaying TetraStereo.Combinatorics.FourLawSZResults
+exit 0

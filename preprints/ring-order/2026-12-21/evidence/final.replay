@@ -1,0 +1,4 @@
+Aggregate MemoryMax 5368709120, MemorySwapMax 0
+replaying TetraStereo.Combinatorics.FourLawPublication
+replaying TetraStereo.Combinatorics.FourLawPrimeEvidence
+exit 0

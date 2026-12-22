@@ -1,8 +1,10 @@
 # How many sites determine a binary ring?
 
+[**Twelve offsets suffice at every prime**](../2026-12-21/) · [Manuscript](../2026-12-21/prime-rings.pdf) · [612-module proof](../2026-12-21/reproduction.zip) · [Lean statements](lean/TetraStereo/Combinatorics/FourLawPublication.lean)
+
 [**When decay turns into growth**](direction/) · [490-module archive](direction/reproduction.zip) · [Lean proof](lean/TetraStereo/Combinatorics/FourLawXResults.lean) · [29-site calculation](direction/TURN.md)
 
-**The universal six-site question for prime rings** asks whether the full table of six-offset parity counts determines every binary ring of prime length up to the allowed changes of coordinates and colors. [Eleven sites](four-site-recovery/ELEVEN.md) force the bound to be at least six. The [general prime bound](prime/) is 18. The new proof gives six for rings with enough symmetry about a center and for a family built from multiplicative cosets. The unrestricted question remains open.
+**The universal six-site question for prime rings** asks whether the full table of six-offset parity counts determines every binary ring of prime length up to the allowed changes of coordinates and colors. [Eleven sites](four-site-recovery/ELEVEN.md) force the bound to be at least six. The [general prime bound](../2026-12-21/) is 12. The direction study gives six for rings with enough symmetry about a center and for a family built from multiplicative cosets. The unrestricted question remains open.
 
 [**When a six-site measurement forces a ring**](return/) · [471-module archive](return/reproduction.zip) · [Lean classification](lean/TetraStereo/Combinatorics/FourLawWResults.lean) · [Exact examples](return/EXAMPLES.md)
 

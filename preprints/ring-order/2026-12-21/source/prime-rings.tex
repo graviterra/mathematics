@@ -1,0 +1,154 @@
+\documentclass[11pt,letterpaper]{article}
+\usepackage[margin=1in,headheight=14pt,headsep=17pt]{geometry}
+\usepackage{amsmath,amssymb,amsthm,booktabs,xcolor,hyperref}
+\definecolor{ink}{HTML}{14314A}
+\definecolor{sea}{HTML}{006F68}
+\definecolor{slate}{HTML}{45586B}
+\hypersetup{colorlinks=true,linkcolor=sea,citecolor=sea,urlcolor=sea,
+ pdftitle={Twelve offsets determine a binary ring of prime length},
+ pdfauthor={Graviterra research draft}}
+\makeatletter
+\def\@oddhead{\normalfont\small\sffamily\color{slate}GRAVITERRA\quad / \quad MATHEMATICS\hfill PRIME RINGS \quad / \quad DRAFT\qquad \thepage}
+\let\@evenhead\@oddhead
+\def\@oddfoot{}\def\@evenfoot{}
+\makeatother
+\setlength{\emergencystretch}{2em}
+\setlength{\parskip}{2.5pt}
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{corollary}[theorem]{Corollary}
+\newtheorem{proposition}[theorem]{Proposition}
+\theoremstyle{definition}
+\newtheorem{conjecture}[theorem]{Conjecture}
+\allowdisplaybreaks[2]
+\title{\sffamily\bfseries\color{ink}Twelve offsets determine a binary ring\\ of prime length}
+\author{Graviterra Mathematics}
+\date{Research draft \quad 21 December 2026}
+\begin{document}
+\maketitle
+\begin{abstract}
+A reading of a binary ring counts how often an odd number of marked sites
+occurs along a prescribed list of offsets, summed over all starting points
+and all nonzero steps. We prove that the full table of twelve-offset
+readings determines every word of prime length up to affine permutation
+and exchange of colours. Four offsets fail at every prime congruent to
+one modulo five. The proof aligns the pair counts and just the triple
+frequencies that can detect a first disagreement of two midpoint
+sequences. Ten offsets suffice when a primitive Fourier coefficient of the
+pair counts on steps modulo sign is nonzero. The last part of this
+conditional result is a written proof.
+We also obtain a six-offset theorem for symmetric words
+using two Fourier coefficients of their coset lists. For primes greater than twenty, distinct ten- and twelve-element sets
+of offsets together with a two-site calibration suffice. The principal
+results have Lean 4 proofs. Whether six offsets always suffice is open.
+\end{abstract}
+
+\section{The question}
+
+A step around a prime ring can follow any nonzero displacement. If the
+starting point and the step are both forgotten, what information about
+the ring survives? For a prime \(p\), write \(X\subseteq\mathbb F_p\) for
+the marked sites. For an even integer \(r\ge2\) the data are the integers
+\[
+ Q_X(L)=\#\{(b,d)\in\mathbb F_p\times\mathbb F_p^\times:
+                \textstyle\sum_{i=1}^r 1_X(b+dt_i)\text{ is odd}\},
+ \qquad L=(0,t_2,\ldots,t_r).
+\]
+Repetitions count with multiplicity. A translation of all offsets merely
+reindexes the starts, so we may also use lists with arbitrary first entry.
+The order \(r\) counts positions per list. An experiment at that order
+supplies the whole table. We work with exact counts.
+
+Write \(X\sim Y\) if \(Y=a+uX\) or \(Y=\mathbb F_p\setminus(a+uX)\)
+for some \(u\ne0\). These transformations preserve every reading.
+Let \(W(p)\) be the least positive even order for which the table
+separates the classes. Appending two identical offsets preserves parity.
+Thus the sufficient even orders form an upper interval. Theorems
+\ref{thm:ring-twelve} and \ref{thm:lower} give
+\[
+ \boxed{\qquad 6\ \le\ \sup_{p\ {\rm prime}} W(p)\ \le\ 12.\qquad}
+\]
+The lower bound holds for infinitely many individual primes. The key
+to the upper bound is to avoid recovering the entire table of triple
+counts at a fixed step. If two centred words differ even up to reflection,
+the first discrepancies in their midpoint moments force a discrepancy
+at the sum of two specific frequencies. The twelve-offset table compares
+the products needed at such sums.
+
+
+\paragraph{Relation to reconstruction from decks.}
+In reconstruction under a group action one counts the copies of small
+subsets up to that action \cite{rs}. Our marked-set formulation below
+counts maps, so each distinct image of a test set is counted with the
+order of its stabilizer. The factor is fixed by the test. For cyclic
+translations Pebody proved a six-deck bound \cite{pebody}. The action
+here includes every nonzero scalar and sums over that scalar.
+Reconstructing a word from its translation deck alone leaves this
+additional averaging to be addressed. The use of two successive group
+actions has a precedent in the work of Pebody, Radcliffe and Scott on
+finite planar sets \cite{plane}. In fact the normal subgroup bound of Radcliffe and Scott
+\cite[Theorem 4]{rs} gives eighteen directly. Use translations as the
+normal subgroup, with the three-deck theorem at prime order
+\cite[Theorem 3]{zn}, and the cyclic multiplier quotient, with the
+six-deck theorem for multisets \cite[Theorem 1]{plane}.
+All actions here are finite. Our earlier ring supplement \cite{ring}
+formalizes the eighteen-offset bound. Its selector supplement also
+gives twelve for primes congruent to three modulo four.
+The present argument combines a comparison on the multiplicative group
+with a moment identity in the prime field.
+
+\section{From parity to marked subsets}\label{sec:moment}
+Write \(k=|X|\) after choosing a minority colour. Put
+\(\epsilon_X=2\,1_X-1\). For \(S\subseteq\mathbb F_p\) define
+\[
+ N_X(S)=\#\{(b,d)\in\mathbb F_p\times\mathbb F_p^\times:b+dS\subseteq X\}.
+\]
+The empty set has count \(p(p-1)\). Distinct frames producing the same
+image are counted separately.
+
+\begin{lemma}\label{lem:moment}
+Equality of two order-\(r\) tables fixes the same minority size for both
+words. For odd \(p\), fix minority representatives with \(|X|=|Y|=k\). Then the following are
+equivalent.
+\begin{enumerate}
+\item The order-\(r\) parity tables agree.
+\item The numbers \(N_X(S)\) and \(N_Y(S)\) agree for \(|S|\le r\).
+\item These numbers agree for \(|S|=\min(k,r)\).
+\end{enumerate}
+In particular every affine-invariant polynomial of degree at most \(r\)
+in the site indicators takes equal values on the two marked sets.
+\end{lemma}
+\begin{proof}
+The two-site reading at \(0,1\) counts ordered pairs in opposite colours,
+hence equals \(2k(p-k)\). At \(p=2\) the size already determines the class.
+For odd \(p\) put \(s=2k-p\ne0\).
+At order \(r\) the sum of the products of the spins over the frames is
+\(p(p-1)-2Q_X(L)\). Summing over the last offset multiplies the shorter
+spin sum by \(s\), since \(d\ne0\). Repeating this operation recovers
+all lower spin sums. Expanding \(1_X=(1+\epsilon_X)/2\) gives the marked
+counts. Conversely expanding the spin products in indicators gives the
+parity table, since repeated indicators have the same product as one copy.
+
+For \(|T|<k\), counting a frame and one additional marked point gives
+\[
+ (k-|T|)N_X(T)=\sum_{a\notin T}N_X(T\cup\{a\}).
+\]
+This determines the lower levels from the largest relevant one. Counts
+above \(k\) vanish. Finally average the given polynomial over all frames.
+Each monomial contributes a marked count divided by \(p(p-1)\). Invariance
+makes this average its original value, also for complex coefficients.
+\end{proof}
+
+If \(k\le r\), a copy of \(X\) in \(Y\) already gives equivalence.
+The contraction in the lemma is formalized as
+\texttt{TopDegree.parity\_iff\_top}. For any positive
+modulus on a fixed strict minority layer, Lean compares all-step parity tables with marked-set counts over unit steps.
+
+\input{twelve}
+\input{smaller}
+\input{conditional}
+\input{mixed}
+\input{cyclic}
+\input{lower}
+\input{conclusion}
+\end{document}

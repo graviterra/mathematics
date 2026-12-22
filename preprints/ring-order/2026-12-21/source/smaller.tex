@@ -1,0 +1,107 @@
+\section{Two smaller descriptions of the data}\label{sec:smaller}
+
+\subsection{Products after summing over starts}
+The proof has a consequence for a different recording protocol. For
+a list \(L\) write
+\(C_X(d,L)=\sum_b\prod_{i\in L}\epsilon_X(b+di)\), with the product
+over occurrences. Choose the minority representatives \(X,Y\) with \(|X|=|Y|=k\). A record for several
+lists consists of the single integer
+\[
+ \sum_{d\in G}\prod_{\nu=1}^a C_X(d,L_\nu).
+\]
+The factors have independent starts and share the same step. A separate
+rescaling of each list is allowed.
+
+\begin{theorem}\label{thm:panels}
+For an odd prime and a fixed minority size it suffices to compare the
+following three families.
+\begin{enumerate}
+\item Up to six lists of length at most two.
+\item Up to four lists of length at most three.
+\item Up to three lists of length at most two together with up to two
+lists of length at most three.
+\end{enumerate}
+Equality of these records is equivalent to equality of the twelve-offset
+parity tables.
+\end{theorem}
+\begin{proof}
+Each record is affine-invariant of degree at most twelve, so
+Lemma~\ref{lem:moment} gives one direction. Conversely, the records allow
+marked indicators in place of spins by expansion. They compare all
+zero-total-frequency products of the three listed forms. Indeed, for a
+coefficient product expand the Fourier sums over steps \(d_\nu\),
+then set \(d_\nu=d e_\nu\) and average over \(d\in G\). The character
+weights on \(d\) cancel. For each tuple of relative scales \(e_\nu\)
+the resulting sum over \(d\) is one of the records.
+
+In Lemma~\ref{lem:ring-registration} restrict the representatives defining
+\(R\) to products solely of at most three pairs or solely of at most two
+triples, including the empty product. Every comparison of two such
+representatives is available by the three families. Choose pair products
+throughout the recursion for a pair frequency and triple products
+throughout the argument starting from an odd frequency. The former
+uses at most six pair factors. The latter uses at most four triple
+factors. Their shared phase on intersections is supplied by the mixed
+family. Thus the same common multiplier works. The rest of the proof of
+Theorem~\ref{thm:ring-twelve} uses only the registered data and the size.
+The case \(k=0\) is immediate.
+\end{proof}
+
+This reduction describes which products suffice. It does not give a
+smaller number of queries to a device returning a single parity count
+per query. The corresponding Lean result is \texttt{Panels.iff\_scans}
+on a nonempty strict minority layer.
+
+\subsection{Forbidding repetitions in a reading}
+
+Repeated positions made the passage to lower orders immediate. There is
+also a way to descend when the recorded positions must all be different.
+
+\begin{theorem}\label{thm:distinct}
+Suppose \(p\) is odd, \(m\ge2\) is even and \(2m<p\).
+The reading at \((0,1)\) and the parity readings on all sets of \(m\)
+and \(m+2\) distinct offsets determine the full order-\((m+2)\) table
+with repetitions. In particular for \(p>20\) one may reconstruct the
+word using only the two-site calibration and the distinct sets of sizes
+ten and twelve.
+\end{theorem}
+
+\begin{proof}
+Orient the colours as in Lemma~\ref{lem:moment}. On subsets put
+\[
+ F_X(S)=\sum_{b\in\mathbb F_p,\,d\in G}\prod_{i\in S}\epsilon_X(b+di).
+\]
+The even levels in question are known, and \(s=2k-p\ne0\) is fixed.
+Each frame permutes the ring. Multiply its spin product by the sum
+of all its spins and use \(\epsilon_X^2=1\). After summing we get
+\begin{equation}\label{eq:spin}
+ s F_X(S)=\sum_{a\notin S}F_X(S\cup\{a\})+
+              \sum_{a\in S}F_X(S\setminus\{a\}).
+\end{equation}
+The levels \(m,m+2\) now determine level \(m+1\).
+
+For a real function \(f\) on \(t\)-subsets of an \(n\)-element set, its
+sums over all the \(t\)-faces of each \((t+1)\)-set determine \(f\)
+when \(2t<n\). This is a case of Gottlieb’s inclusion-matrix theorem \cite{gottlieb}. For a direct proof, suppose the sums vanish. The case \(t=0\)
+is immediate. For distinct \(a,b\) compare the equations obtained by
+adjoining \(a\) and \(b\) to the same \(t\)-set disjoint from both.
+On the remaining \(n-2\) points the function
+\(U\mapsto f(U\cup\{a\})-f(U\cup\{b\})\) has zero face sums.
+Induction applies because \(2(t-1)<n-2\). Thus exchanging a single
+point preserves \(f\). It is constant by successive exchanges, and a
+face sum gives \((t+1)f=0\).
+
+Apply this fact to the last sum in~\eqref{eq:spin}. Knowing two adjacent
+levels determines the next lower level, all the way to the empty set.
+Finally each repeated pair of offsets cancels from a spin product.
+This determines every requested reading. Theorem~\ref{thm:ring-twelve}
+gives the last assertion.
+\end{proof}
+
+\begingroup\small\raggedright The Lean statements \texttt{TopDegree.inject\_up},
+\texttt{Distinct.scanner} and \texttt{Distinct.twelve\_distinct}
+implement this descent. The formal scanner takes the entire two-site
+table. Its entry at two equal sites is zero and all other entries
+coincide by a change of step.
+
+\par\endgroup

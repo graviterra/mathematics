@@ -1,0 +1,74 @@
+\section{What remains at six offsets}
+
+\begin{conjecture}
+For every prime \(p\), the six-offset parity table determines every binary
+word up to affine permutations and global colour exchange.
+\end{conjecture}
+
+Lemma~\ref{lem:moment} isolates the unsolved case. One needs to rule out
+two distinct affine classes of \(k\)-sets with exactly the same counts
+of all six-sets where \(6<k<p/2\). This is an equivalence. There is no
+requirement to align every triple coefficient in a prescribed coordinate
+system. At six offsets one can compare a triple coefficient with a
+conjugate triple coefficient of the same frequency.
+The proof of Lemma~\ref{lem:ring-registration} also compares products
+of two such coefficients against other products of two. This can use
+twelve offsets. A proof at six could instead rule out the first
+disagreement in Lemma~\ref{lem:ring-first} by a different test.
+
+The accompanying formal library gives sufficient conditions at six.
+For example, \texttt{automatic\_six} assumes a strict minority, the two
+nonzero field moments \(B_X(2),B_X(4)\), and
+\(\widehat A_X(6)\ne0\). It also requires that every even
+\(8\le n\le 2k\) with \(\widehat A_X(n)=0\) have
+\(\widehat A_X(n+2)\ne0\) and \(\widehat A_X(n+4)\ne0\).
+Under these assumptions it excludes every inequivalent rival.
+The hypotheses are tests on the reference word. Their disjunction
+with other known sufficient conditions has not been shown to be exhaustive.
+
+\paragraph{Verification and scope.}
+The proof package uses Lean and mathlib 4.28.0. The entry point
+\texttt{TetraStereo.Combinatorics.FourLawPublication} imports the
+theorem proofs and checks their transitive axioms. In particular
+\texttt{PrimeRing.reconstruction} spells out the affine action, and
+\texttt{PrimeRing.distinct} uses one calibration and the sizes \(r-2,r\)
+with \(r=\min(12,\max(2,2\lfloor(p+1)/4\rfloor))\). This also covers
+small primes by the minority argument. The empty level adds no information.
+The proof archive records the build plan, source hashes and kernel replay.
+The three permitted axioms are propositional extensionality, classical
+choice and the quotient soundness principle.
+
+The eight- and ten-offset theorems with explicit support tests have
+formal proofs. The removal of the extra tests in
+Theorem~\ref{thm:ring-primitive-ten} is a written argument, separate
+from the verified universal bound. In Section~\ref{sec:ring-cyclic},
+Lean verifies the final binary polynomial step. The passage from symmetry
+to the cyclic three-deck and the phase argument there are written proofs.
+No experimental interpretation of
+the counts, robustness under noise or optimal query complexity is claimed.
+This research draft and its formalization used AI-assisted exploration,
+proof development and adversarial review. External peer review remains
+outstanding.
+
+\begin{thebibliography}{9}
+\bibitem{rs} A.~J. Radcliffe and A.~D. Scott.
+\href{https://ora.ox.ac.uk/objects/uuid:8555d213-8675-47bb-b0e1-b8de5977c903}{Reconstructing under group actions}.
+\emph{Graphs and Combinatorics} \textbf{22} (2006), 399--419.
+\bibitem{zn} A.~J. Radcliffe and A.~D. Scott.
+\href{https://people.maths.ox.ac.uk/scott/Papers/reconzn.pdf}{Reconstructing subsets of \(\mathbb Z_n\)}. Theorem 3.
+\bibitem{gottlieb} D.~H. Gottlieb.
+\href{https://doi.org/10.1090/S0002-9939-1966-0204305-9}{A certain class of incidence matrices}.
+\emph{Proceedings of the American Mathematical Society} \textbf{17} (1966), 1233--1237.
+\bibitem{pebody} L. Pebody.
+\href{https://doi.org/10.1017/S0963548303005807}{The reconstructibility of finite abelian groups}.
+\emph{Combinatorics, Probability and Computing} \textbf{13} (2004), 867--892.
+\bibitem{plane} L. Pebody, A.~J. Radcliffe and A.~D. Scott.
+\href{https://doi.org/10.1137/S0895480101391648}{Finite subsets of the plane are 18-reconstructible}.
+\emph{SIAM Journal on Discrete Mathematics} \textbf{16} (2003), 262--275.
+\bibitem{kk} T. Keleti and M.~N. Kolountzakis.
+\href{https://arxiv.org/abs/math/0603415}{On the determination of sets by their triple correlation in finite cyclic groups}.
+Preprint, 2006.
+\bibitem{ring} Graviterra Mathematics.
+\href{https://github.com/graviterra/mathematics/tree/main/preprints/ring-order/2026-12-16}{How many sites determine a binary ring?}
+Research manuscript and supplements, December 2026.
+\end{thebibliography}
