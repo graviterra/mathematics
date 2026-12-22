@@ -2,7 +2,7 @@
 
 [Named proofs and the original 146 declarations](THEOREMS.md) · [Family guides](../CONTENTS.md) · [Machine-readable register](manifest.json) · [Assertions at the four local entry points](endpoints.csv) · [How to check](../verification/)
 
-[**Mechanical refocusing · Theorem E5a, graph rank**](../preprints/mechanical-refocusing/2026-12-22/) · [Hexagon 2612.06111v1](https://hexagonmath.org/2612.06111v1) · [Palomar verification](https://github.com/PalomarRegistry/PalomarSubmission/actions/runs/51122275141) · [Independent statement](https://github.com/graviterra/mathematics/blob/6016201bbfcf3d09fe17473037be01ce8abfa77d/Challenge.lean#L25) · [Proof](https://github.com/graviterra/mathematics/blob/6016201bbfcf3d09fe17473037be01ce8abfa77d/TetraStereo/Rank.lean#L24)
+[**Mechanical refocusing · Theorem E5a, graph rank**](../preprints/mechanical-refocusing/2026-12-22/) · [Hexagon 2612.06111v1](https://hexagonmath.org/2612.06111v1) · [Palomar v1](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-22-000176&version=1) · [Independent statement](https://github.com/graviterra/mathematics/blob/6016201bbfcf3d09fe17473037be01ce8abfa77d/Challenge.lean#L25) · [Proof](https://github.com/graviterra/mathematics/blob/6016201bbfcf3d09fe17473037be01ce8abfa77d/TetraStereo/Rank.lean#L24)
 
 [**Averkov’s Conjecture 8**](../preprints/averkov/2026-12-20/) · [Hexagon 2612.05094](https://hexagonmath.org/2612.05094) · [Palomar v1](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-21-000095&version=1) · [Independent statement](https://github.com/graviterra/mathematics/blob/1e3d5de91f8c9ad3b7393b23494b5417d36efd74/Challenge.lean) · [Proof](https://github.com/graviterra/mathematics/blob/1e3d5de91f8c9ad3b7393b23494b5417d36efd74/TetraStereo/HollowLiteral.lean#L103)
 

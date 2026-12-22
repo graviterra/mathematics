@@ -2,7 +2,7 @@
 
 ## 22 December 2026 · Mechanical refocusing
 
-Hexagon published [Mechanical refocusing and the forces a ring can hide](https://hexagonmath.org/2612.06111v1). [Palomar verified the graph-rank assertion of Theorem E5a](https://github.com/PalomarRegistry/PalomarSubmission/actions/runs/51122275141). The [paper and proof guide](preprints/mechanical-refocusing/2026-12-22/) links to the published edition, the complete TeX upload and the Lean study.
+Hexagon published [Mechanical refocusing and the forces a ring can hide](https://hexagonmath.org/2612.06111v1). Palomar registered [the graph-rank assertion of Theorem E5a](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-22-000176&version=1). The [paper and proof guide](preprints/mechanical-refocusing/2026-12-22/) links to the exact Lean source and the preserved version.
 
 ## 22 December 2026 · Reconstruction proof projects and deposit files
 

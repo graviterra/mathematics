@@ -23,7 +23,7 @@ The original [Stereolib library](../preprints/library.csv) is pinned to revision
 
 ## Mechanical refocusing
 
-[Paper and proof guide](../preprints/mechanical-refocusing/2026-12-22/) · [Pinned Lean project](https://github.com/graviterra/mathematics/tree/6016201bbfcf3d09fe17473037be01ce8abfa77d) · [Verification run](https://github.com/PalomarRegistry/PalomarSubmission/actions/runs/51122275141)
+[Paper and proof guide](../preprints/mechanical-refocusing/2026-12-22/) · [PALOMAR-2026-12-22-000176 v1](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-22-000176&version=1) · [Verification run](https://github.com/PalomarRegistry/PalomarSubmission/actions/runs/51122275141) · [Preserved source](https://github.com/PalomarArchive/graviterra--mathematics--718fd175faf5/releases/tag/palomar%2FPALOMAR-2026-12-22-000176-v1%2F6016201bbfcf3d09fe17473037be01ce8abfa77d)
 
 The [full Lean 4.28.0 study](../preprints/mechanical-refocusing/2026-12-22/lean/) includes the cumulative replay record for 691 local modules. The [package checksums](records/mechanical-refocusing.sha256) cover the complete TeX upload and the Lean distribution.
 

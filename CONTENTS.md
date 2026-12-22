@@ -52,7 +52,7 @@ A family brings together arguments, examples and checks that address the same qu
 
 ### Reconstruction and ring geometry
 
-[**Which forces can a ring hide?**](preprints/mechanical-refocusing/2026-12-22/) · The [paper](https://hexagonmath.org/2612.06111v1) asks when two spring systems give the same reachable destinations for every launch budget. The [verified Lean proof](https://github.com/PalomarRegistry/PalomarSubmission/actions/runs/51122275141) covers the graph-rank step in Theorem E5a.
+[**Which forces can a ring hide?**](preprints/mechanical-refocusing/2026-12-22/) · The [paper](https://hexagonmath.org/2612.06111v1) asks when two spring systems give the same reachable destinations for every launch budget. The [registered Lean proof](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-22-000176&version=1) covers the graph-rank step in Theorem E5a.
 
 [**Can common return counts reconstruct every move?**](preprints/reversible-reconstruction/2026-12-18/reversible-reconstruction.pdf) · A seven-state example connects permutation actions to labelled rings. [General theorem](preprints/reversible-reconstruction/2026-12-16/#2-the-reconstruction-theorem) · [Ring construction](preprints/reversible-reconstruction/2026-12-16/#91-reconstruction-using-rings-of-degree-at-most-three) · [Verification guide](preprints/reversible-reconstruction/2026-12-16/verification.md)
 

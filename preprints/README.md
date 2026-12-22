@@ -98,9 +98,9 @@ For every odd prime <i>p</i>, all groups of at most <i>p</i> − 1 labels can pa
 
 ### Mechanical refocusing and the forces a ring can hide · 22 December 2026
 
-[Paper and proof guide](mechanical-refocusing/2026-12-22/) · [Hexagon 2612.06111v1](https://hexagonmath.org/2612.06111v1) · [PDF](https://hexagonmath.org/pdf/2612.06111v1) · [TeX with figures](mechanical-refocusing/2026-12-22/refocusing-hexagon.zip) · [Lean study](mechanical-refocusing/2026-12-22/refocusing-lean.zip) · [Graph rank verification](https://github.com/PalomarRegistry/PalomarSubmission/actions/runs/51122275141)
+[Paper and proof guide](mechanical-refocusing/2026-12-22/) · [Hexagon 2612.06111v1](https://hexagonmath.org/2612.06111v1) · [PDF](https://hexagonmath.org/pdf/2612.06111v1) · [TeX with figures](mechanical-refocusing/2026-12-22/refocusing-hexagon.zip) · [Lean study](mechanical-refocusing/2026-12-22/refocusing-lean.zip) · [Palomar v1 · graph rank](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-22-000176&version=1)
 
-For smoothed central springs with a symmetric linear background, the sharp derivative order is $4r+3$ when each reference pair has at most $r\ge 1$ active smoothing scales and the rival may have any finite number. The [Lean theorem](https://github.com/graviterra/mathematics/blob/6016201bbfcf3d09fe17473037be01ce8abfa77d/TetraStereo/Rank.lean#L24) checked by Palomar concerns the separate generic rank test on connected simple graphs.
+For smoothed central springs with a symmetric linear background, the sharp derivative order is $4r+3$ when each reference pair has at most $r\ge 1$ active smoothing scales and the rival may have any finite number. The [Lean theorem](https://github.com/graviterra/mathematics/blob/6016201bbfcf3d09fe17473037be01ce8abfa77d/TetraStereo/Rank.lean#L24) registered with Palomar concerns the separate generic rank test on connected simple graphs.
 
 ### Reconstruction under independent composition · 22 December 2026
 

@@ -16,7 +16,7 @@ Start with the [original family index](#find-a-result) for studies 001–020. Th
 
 ## Mechanical refocusing
 
-[Theorem E5a, pp. 48–50](https://hexagonmath.org/pdf/2612.06111v1#page=48) · [Pinned Lean project](https://github.com/graviterra/mathematics/tree/6016201bbfcf3d09fe17473037be01ce8abfa77d) · [Independent statement](https://github.com/graviterra/mathematics/blob/6016201bbfcf3d09fe17473037be01ce8abfa77d/Challenge.lean#L25) · [Verification](../verification/#mechanical-refocusing)
+[Theorem E5a, pp. 48–50](https://hexagonmath.org/pdf/2612.06111v1#page=48) · [PALOMAR-2026-12-22-000176 v1](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-22-000176&version=1) · [Independent statement](https://github.com/graviterra/mathematics/blob/6016201bbfcf3d09fe17473037be01ce8abfa77d/Challenge.lean#L25) · [Verification](../verification/#mechanical-refocusing)
 
 [`Graviterra.Refocusing.graph_power_rank`](https://github.com/graviterra/mathematics/blob/6016201bbfcf3d09fe17473037be01ce8abfa77d/TetraStereo/Rank.lean#L24) proves generic linear independence of the outer products of squared modal edge extensions on every finite connected simple graph with fixed positive masses. One polynomial in the edge weights works for every internal orthonormal eigenbasis. See the [paper and proof guide](../preprints/mechanical-refocusing/2026-12-22/) for the scope of the comparison.
 

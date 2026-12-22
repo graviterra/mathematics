@@ -26,7 +26,7 @@ Please cite both the collection and the specific work you used. GitHub’s **Cit
 
 ## Cite a particular result
 
-Michael Reale (Graviterra), [*Mechanical refocusing and the forces a ring can hide*](preprints/mechanical-refocusing/2026-12-22/), 22 December 2026, [Hexagon 2612.06111v1](https://hexagonmath.org/2612.06111v1). For the generic graph-rank assertion of Theorem E5a, pp. 48–50, cite [the pinned Lean project](https://github.com/graviterra/mathematics/tree/6016201bbfcf3d09fe17473037be01ce8abfa77d) and [`Graviterra.Refocusing.graph_power_rank`](https://github.com/graviterra/mathematics/blob/6016201bbfcf3d09fe17473037be01ce8abfa77d/TetraStereo/Rank.lean#L24).
+Michael Reale (Graviterra), [*Mechanical refocusing and the forces a ring can hide*](preprints/mechanical-refocusing/2026-12-22/), 22 December 2026, [Hexagon 2612.06111v1](https://hexagonmath.org/2612.06111v1). For the generic graph-rank assertion of Theorem E5a, pp. 48–50, cite [PALOMAR-2026-12-22-000176 v1](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-22-000176&version=1) and [`Graviterra.Refocusing.graph_power_rank`](https://github.com/graviterra/mathematics/blob/6016201bbfcf3d09fe17473037be01ce8abfa77d/TetraStereo/Rank.lean#L24).
 
 For [*Twelve offsets determine a binary ring of prime length*](preprints/ring-order/2026-12-21/), cite Michael J Reale and ChatGPT Astra, Graviterra, 21 December 2026, research draft. The [manuscript](preprints/ring-order/2026-12-21/prime-rings.pdf) identifies ChatGPT Astra as the AI coauthor.
 
