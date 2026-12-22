@@ -1,0 +1,92 @@
+version: v0.4
+project:
+  name: Finite families of subspaces from sums of tensor powers
+  description: Let S be a finite nonempty family of subspaces over any field. For any degree at least
+    the number of inclusion-maximal members of S, the tensor power of C lies in the sum of the tensor
+    powers of the members of S exactly when a member contains C. Two nonempty finite families have identical
+    sums at all positive degrees exactly when their maximal members coincide. The ambient vector space
+    can have arbitrary dimension.
+  authors:
+  - Michael J Reale
+  responsible_maintainers:
+  - Michael J Reale
+  license: Apache-2.0
+classification:
+  arxiv:
+  - math.RA
+  msc2020:
+  - 15A69
+sources:
+- title: Sharp reconstruction from tensor powers and projector moments
+  authors:
+  - Michael J Reale
+  contributors:
+  - name: ChatGPT Astra (AI)
+    role: AI collaborator credited on the Graviterra research edition
+  type: paper
+  id: https://github.com/graviterra/mathematics/blob/340eb06d84a75202bb7d98f8c9bbce17e10fc7d3/preprints/reconstruction/2026-12-22/tensors/article.pdf
+  location: Section 2, finite-family case of Theorem 1 and classification by maximal members
+  relationship: formalizes
+  note: Graviterra research edition of 22 December 2026. The formalization and manuscript are part of
+    the same project.
+related_formalizations:
+- id: https://github.com/graviterra/stereolib/blob/416ef296bbcfe1cd9a39bcbd6043dd874c7225f2/TetraStereo/Gaussian/TensorDetection.lean
+  relationship: adapts
+  note: Adapts TensorDetection using one explicit quotient presentation in both statements.
+status:
+  scope: Section 2, finite-family case of Theorem 1 and classification by maximal members
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms:
+  - propext
+  - Classical.choice
+  - Quot.sound
+  main_results:
+  - declaration: Graviterra.TensorDetection.finite_recovery
+    file: TetraStereo/Proof.lean
+    comparator_config: comparator.json
+    sorry_count: 0
+    axioms:
+    - propext
+    - Classical.choice
+    - Quot.sound
+    literature_dependencies: []
+  - declaration: Graviterra.TensorDetection.finite_classification
+    file: TetraStereo/Proof.lean
+    comparator_config: comparator.json
+    sorry_count: 0
+    axioms:
+    - propext
+    - Classical.choice
+    - Quot.sound
+    literature_dependencies: []
+automation:
+  methods:
+  - method: agent
+    models:
+    - ChatGPT Astra
+    framework: ChatGPT
+    tool_setup: Mathematical exploration, proof development, Lean formalization and manuscript preparation.
+    prompting_notes: Michael J Reale directed the reconstruction research at Graviterra.
+  - method: agent
+    models:
+    - GPT-6
+    framework: Codex
+    tool_setup: Lean port, independent statement, internal review and verification.
+    prompting_notes: Prepare the independent statement and checked proof for Palomar.
+  notes: The manuscript credits Michael J Reale, Ph.D. and ChatGPT Astra (AI). Human direction came
+    from Michael J Reale. AI agents developed the arguments, code and text.
+fidelity:
+  divergences: The proof constructs tensor powers as free modules on tuples modulo the multilinearity
+    relations. The empty family and the singleton family consisting of the zero subspace have the same
+    positive-degree record. The sharpness constructions, bounds against unrestricted competitors and
+    projector moment results are outside this comparison.
+review:
+  status: agent-reviewed
+  reviewers:
+  - OpenAI Codex agents
+  notes: A separate agent reviewed the source pair. Local Comparator matched the statements, checked
+    axiom use and accepted the exported solution with Lean, NanoDa and con-ron. No human peer review
+    or registry approval is asserted.
+repository:
+  role: substantive-development
