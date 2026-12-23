@@ -2,7 +2,7 @@
 
 **Michael J Reale, Ph.D. and ChatGPT Astra (AI)** · Graviterra · 23 December 2026
 
-[Source packages](SUBMISSIONS.md) · [670 compared declarations](palomar/README.md) · [Proof coverage](COVERAGE.md) · [Verification](VERIFICATION.md) · [Prior work](PRIOR-WORK.md)
+[Hexagon publications and sources](SUBMISSIONS.md) · [670 compared declarations](palomar/README.md) · [Proof coverage](COVERAGE.md) · [Verification](VERIFICATION.md) · [Prior work](PRIOR-WORK.md)
 
 Which generators can we recover from repeated observations? A tensor record retains individual directions. A maximum of additive scores can conceal one alternative behind several others. In the Gaussian model even the full family of specified observations may fail to distinguish two scalar actions.
 
@@ -10,12 +10,12 @@ Which generators can we recover from repeated observations? A tensor record reta
 
 | Paper | Result | Files |
 |---|---|---|
-| 1 · [**Scalar exchange in the seven-reading Gaussian geometry**](exchange/article.pdf) · 12 pages | An involution exchanges the shear with each ordinary multiplier outside a countable exceptional set while preserving the prescribed observations in all finite arities. | [TeX](exchange/source/article.tex) · [Lean](palomar/exchange.md) |
-| 2 · [**Prediction and fractional degree in Gaussian rank geometry**](prediction/article.pdf) · 14 pages | Two operators agree on all integer samples but have fractional prediction rates 5/12 and 1/2 in the same twelve-copy system. | [TeX](prediction/source/article.tex) · [Lean](palomar/prediction.md) |
-| 3 · [**One subspace detects a hidden rational function**](probe/article.pdf) · 5 pages | One additional subspace distinguishes rational functions of the shear up to multiplication by a constant for a fixed central action. | [TeX](probe/source/article.tex) · [Lean](palomar/probe.md) |
-| 4 · [**One more copy. How independent tests reveal hidden generators**](composition/article.pdf) · 34 pages | Repeated additive tests on separated alternatives give precisely the finite convex geometries. In the four-probe setting the sharp smooth threshold is 29, with three classes at equality. | [TeX](composition/source/article.tex) · [Lean](palomar/composition.md) |
-| 5 · [**Weighted paths, joint margins and integer delay**](delay/article.pdf) · 20 pages | The best joint margin is the reciprocal of the minimum weighted path total. One distribution on orders meets every expected prefix bound under the stated subset tests on any finite graph. | [TeX](delay/source/article.tex) · [Lean](palomar/delay.md) |
-| 6 · [**Sharp reconstruction from tensor powers and projector moments**](tensors/article.pdf) · 7 pages | Tensor powers recover the maximal subspaces in a nonempty finite family. For a law on m real orthogonal projectors, the order-m moment recovers the locations and weights. | [TeX](tensors/source/article.tex) · [Lean](palomar/tensors.md) |
+| 1 · [**Scalar exchange in the seven-reading Gaussian geometry**](exchange/article.pdf) · 12 pages | An involution exchanges the shear with each ordinary multiplier outside a countable exceptional set while preserving the prescribed observations in all finite arities. | [Hexagon](https://hexagonmath.org/2612.06666v1) · [TeX](exchange/source/article.tex) · [Lean](palomar/exchange.md) |
+| 2 · [**Prediction and fractional degree in Gaussian rank geometry**](prediction/article.pdf) · 14 pages | Two operators agree on all integer samples but have fractional prediction rates 5/12 and 1/2 in the same twelve-copy system. | [Hexagon](https://hexagonmath.org/2612.06667v1) · [TeX](prediction/source/article.tex) · [Lean](palomar/prediction.md) |
+| 3 · [**One subspace detects a hidden rational function**](probe/article.pdf) · 5 pages | One additional subspace distinguishes rational functions of the shear up to multiplication by a constant for a fixed central action. | [Hexagon](https://hexagonmath.org/2612.06668v1) · [TeX](probe/source/article.tex) · [Lean](palomar/probe.md) |
+| 4 · [**One more copy. How independent tests reveal hidden generators**](composition/article.pdf) · 34 pages | Repeated additive tests on separated alternatives give precisely the finite convex geometries. In the four-probe setting the sharp smooth threshold is 29, with three classes at equality. | [Hexagon](https://hexagonmath.org/2612.06669v1) · [TeX](composition/source/article.tex) · [Lean](palomar/composition.md) |
+| 5 · [**Weighted paths, joint margins and integer delay**](delay/article.pdf) · 20 pages | The best joint margin is the reciprocal of the minimum weighted path total. One distribution on orders meets every expected prefix bound under the stated subset tests on any finite graph. | [Hexagon](https://hexagonmath.org/2612.06670v1) · [TeX](delay/source/article.tex) · [Lean](palomar/delay.md) |
+| 6 · [**Sharp reconstruction from tensor powers and projector moments**](tensors/article.pdf) · 7 pages | Tensor powers recover the maximal subspaces in a nonempty finite family. For a law on m real orthogonal projectors, the order-m moment recovers the locations and weights. | [Hexagon](https://hexagonmath.org/2612.06671v1) · [TeX](tensors/source/article.tex) · [Lean](palomar/tensors.md) |
 
 ## How to read the series
 
