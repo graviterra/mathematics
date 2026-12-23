@@ -102,9 +102,9 @@ For every odd prime <i>p</i>, all groups of at most <i>p</i> − 1 labels can pa
 
 For smoothed central springs with a symmetric linear background, the sharp derivative order is $4r+3$ when each reference pair has at most $r\ge 1$ active smoothing scales and the rival may have any finite number. The [Lean theorem](https://github.com/graviterra/mathematics/blob/6016201bbfcf3d09fe17473037be01ce8abfa77d/TetraStereo/Rank.lean#L24) registered with Palomar concerns the separate generic rank test on connected simple graphs.
 
-### Reconstruction under independent composition · 22 December 2026
+### Reconstruction under independent composition · 23 December 2026
 
-[**Six research papers**](reconstruction/2026-12-22/) Three Gaussian papers study scalar exchange, fractional prediction and one extra subspace. Three finite papers study convex closures, weighted delays and tensor recovery. The [integer delay supplement](reconstruction/2026-12-22/DELAY.md) explains why a simultaneous integer split fails and how a distribution on orders handles forests.
+[**Six research papers**](reconstruction/2026-12-22/) Three Gaussian papers study scalar exchange, fractional prediction and one extra subspace. The finite papers treat convex closure, weighted delay and tensor recovery. See the [smooth threshold of 29](reconstruction/2026-12-22/SMOOTH.md), [simultaneous bounds on arbitrary graphs](reconstruction/2026-12-22/DELAY.md) and [670 compared declarations](reconstruction/2026-12-22/palomar/).
 
 ### Universal reconstruction of finite systems of reversible moves · 16 December 2026
 

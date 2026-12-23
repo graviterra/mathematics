@@ -1,45 +1,23 @@
-# Palomar projects and verification
+# Graviterra · Lean statements and proof projects
 
-**Michael J Reale, Ph.D. and ChatGPT Astra (AI)** · Graviterra · 22 December 2026
+**Michael J Reale, Ph.D. and ChatGPT Astra (AI)** · Graviterra · 23 December 2026
 
-[Series](../README.md) · [All 995 modules](../modules.csv) · [Pinned Stereolib source](https://github.com/graviterra/stereolib/tree/416ef296bbcfe1cd9a39bcbd6043dd874c7225f2/TetraStereo) · [Palomar submission guide](https://palomar-registry.org/how-to-submit) · [Mechanical requirements](https://github.com/PalomarRegistry/PalomarPolicy/blob/main/CONTRIBUTING.md)
+[Six manuscripts](../README.md) · [Theorem index](../target-index.csv) · [Projects](../projects.csv) · [Source revisions](commits.csv) · [Receipts](../records/kernel-checks.md) · [Proof repository](https://github.com/graviterra/reconstruction-proofs/tree/654c1c689c39da5369dfa3bb295b27db235e8499)
 
-Six standalone Lean 4.37.1 projects cover **eight theorem statements**. Local Comparator matched each independent statement to its proof and accepted the axiom check and all three kernel reports from Lean, NanoDa and con-ron. These checks apply to the statements listed below. No Palomar submission, registration or external review is recorded.
+The proof repository contains 79 projects with 670 distinct compared declarations. The files in its [catalogue](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/CATALOGUE.md) are pinned to the exact audited revision. Project names and paths in the CSV indexes are relative to that checkout.
 
-| Paper | Checked result | Statements | Pinned files |
-|---:|---|---:|---|
-| 1 | [Projected rank estimate and equality case](exchange.md) | 1 | [Project](https://github.com/graviterra/mathematics/tree/fa910acc8b7fe69b9bc1b9d01f357b4e6d05b554) · [Statement](https://github.com/graviterra/mathematics/blob/fa910acc8b7fe69b9bc1b9d01f357b4e6d05b554/Challenge.lean) · [Proof](https://github.com/graviterra/mathematics/blob/fa910acc8b7fe69b9bc1b9d01f357b4e6d05b554/TetraStereo/Proof.lean) · [Report](https://github.com/graviterra/mathematics/blob/fa910acc8b7fe69b9bc1b9d01f357b4e6d05b554/verification/report.json) |
-| 2 | [Sharp convex band and calibration at 12/5](prediction.md) | 1 | [Project](https://github.com/graviterra/mathematics/tree/b08cfb343ef678737d0dae3be927ccf8454b0598) · [Statement](https://github.com/graviterra/mathematics/blob/b08cfb343ef678737d0dae3be927ccf8454b0598/Challenge.lean) · [Proof](https://github.com/graviterra/mathematics/blob/b08cfb343ef678737d0dae3be927ccf8454b0598/TetraStereo/Proof.lean) · [Report](https://github.com/graviterra/mathematics/blob/b08cfb343ef678737d0dae3be927ccf8454b0598/verification/report.json) |
-| 3 | [Graph images modulo constants](probe.md) | 1 | [Project](https://github.com/graviterra/mathematics/tree/0d26e67c32f6212040c60870f96f7b9da27db3d1) · [Statement](https://github.com/graviterra/mathematics/blob/0d26e67c32f6212040c60870f96f7b9da27db3d1/Challenge.lean) · [Proof](https://github.com/graviterra/mathematics/blob/0d26e67c32f6212040c60870f96f7b9da27db3d1/TetraStereo/Proof.lean) · [Report](https://github.com/graviterra/mathematics/blob/0d26e67c32f6212040c60870f96f7b9da27db3d1/verification/report.json) |
-| 4 | [Anti-exchange, least generators and score realization](composition.md) | 2 | [Project](https://github.com/graviterra/mathematics/tree/96a404ede3e435c7c9283b697e684f84f252959a) · [Statement](https://github.com/graviterra/mathematics/blob/96a404ede3e435c7c9283b697e684f84f252959a/Challenge.lean) · [Proof](https://github.com/graviterra/mathematics/blob/96a404ede3e435c7c9283b697e684f84f252959a/TetraStereo/Proof.lean) · [Report](https://github.com/graviterra/mathematics/blob/96a404ede3e435c7c9283b697e684f84f252959a/verification/report.json) |
-| 5 | [Optimal margin, ordered word and integer target bound](delay.md) | 1 | [Project](https://github.com/graviterra/mathematics/tree/0f6ecbfe7dde8c6d9e5418bddc6a0913eb4c493d) · [Statement](https://github.com/graviterra/mathematics/blob/0f6ecbfe7dde8c6d9e5418bddc6a0913eb4c493d/Challenge.lean) · [Proof](https://github.com/graviterra/mathematics/blob/0f6ecbfe7dde8c6d9e5418bddc6a0913eb4c493d/TetraStereo/Proof.lean) · [Report](https://github.com/graviterra/mathematics/blob/0f6ecbfe7dde8c6d9e5418bddc6a0913eb4c493d/verification/report.json) |
-| 6 | [Tensor recovery and classification for finite families](tensors.md) | 2 | [Project](https://github.com/graviterra/mathematics/tree/65bde71894fac248a973b0425136eba18bdd3d41) · [Statement](https://github.com/graviterra/mathematics/blob/65bde71894fac248a973b0425136eba18bdd3d41/Challenge.lean) · [Proof](https://github.com/graviterra/mathematics/blob/65bde71894fac248a973b0425136eba18bdd3d41/TetraStereo/Proof.lean) · [Report](https://github.com/graviterra/mathematics/blob/65bde71894fac248a973b0425136eba18bdd3d41/verification/report.json) |
+| Paper | Projects | Compared declarations | Proof guide |
+|---|---:|---:|---|
+| 1 · [Scalar exchange](../exchange/article.pdf) | 2 | 9 | [Proofs](exchange.md) · [File digests](exchange.sha256) |
+| 2 · [Fractional prediction](../prediction/article.pdf) | 2 | 6 | [Proofs](prediction.md) · [File digests](prediction.sha256) |
+| 3 · [One subspace](../probe/article.pdf) | 1 | 1 | [Proofs](probe.md) · [File digests](probe.sha256) |
+| 4 · [Independent composition](../composition/article.pdf) | 65 | 530 | [Proofs](composition.md) · [File digests](composition.sha256) |
+| 5 · [Weighted paths](../delay/article.pdf) | 8 | 71 | [Proofs](delay.md) · [File digests](delay.sha256) |
+| 6 · [Tensor powers](../tensors/article.pdf) | 1 | 53 | [Proofs](tensors.md) · [File digests](tensors.sha256) |
+| **Total** | **79** | **670** | [All statements](../target-index.csv) |
 
-## How to use the projects
+## Verification scope
 
-Use the [full commit list](commits.csv) to identify each revision of the [Mathematics repository](https://github.com/graviterra/mathematics). The project link opens the standalone revision with the Lake files at its root. Each one contains its own Challenge, Solution, comparator.json, formalization.yaml, source checksums and verification record. The intentional holes occur only in the statement file. The proof modules have none. Each project lists the same three permitted axioms, propext, Classical.choice and Quot.sound.
+Every named declaration passed the local sandboxed Comparator with Lean’s kernel, NanoDa and con-ron. Separate replay covered 1,712 supporting module instances and 79 Solution roots. Projects can share modules. Each digest list covers the statements, compared proof files, configuration, metadata and verification records relative to the proof repository. The per-project manifests cover the complete dependencies within each project.
 
-The public byline credits both collaborators. The structured metadata identifies the human author and responsible maintainer, names the AI collaborator and describes automation. Submission requires the responsible contributor’s authorization and proof of repository access under the linked registry instructions.
-
-## Earlier source inventories
-
-The following 21 declarations reflect the earlier Lean 4.28.0 research plan. The eight verified statements combine or specialize some of that work and include other results from the same papers. The counts cannot be subtracted to measure progress. Each dossier distinguishes the new comparison from the original inventory. The source checksums in this table refer to the earlier files in Mathematics, which match the pinned Stereolib sources.
-
-| Dossier | Proposed targets | Local source union | Lines | Manifest |
-|---|---:|---:|---:|---|
-| [Convex geometry and least generators](composition.md) | 2 | 4 | 446 | [SHA-256](composition.sha256) |
-| [Tensor powers and laws](tensors.md) | 4 | 20 | 1,644 | [SHA-256](tensors.sha256) |
-| [Weighted paths, delay and the gap alternative](delay.md) | 8 | 54 | 5,672 | [SHA-256](delay.sha256) |
-| [Exchange and maximal distance](exchange.md) | 2 | 84 | 10,654 | [SHA-256](exchange.sha256) |
-| [One probe and error radius](probe.md) | 3 | 153 | 17,469 | [SHA-256](probe.sha256) |
-| [Degree law and twelve copies](prediction.md) | 2 | 250 | 26,983 | [SHA-256](prediction.sha256) |
-
-The 21 targets use 364 distinct local modules. Counts overlap. The line counts above cover whole dependency sets. Palomar applies its source length restriction to individual files. The selected targets do not exhaust the results linked from the manuscripts. In particular the new simultaneous split obstruction and the star and forest results in the delay paper are written proofs.
-
-## Checking a dossier
-
-From the root of the Mathematics checkout run the following command for the first dossier. The five other manifest files work the same way.
-
-~~~sh
-sha256sum --check --quiet preprints/reconstruction/2026-12-22/palomar/composition.sha256
-~~~
+Use the [exact checkout](https://github.com/graviterra/reconstruction-proofs/tree/654c1c689c39da5369dfa3bb295b27db235e8499) to check the source digests. The [verification guide](../VERIFICATION.md) describes the local receipt scope. Registration and external review are separate from the local comparisons. The companion [integer-delay equality](https://hexagonmath.org/2612.06621v1) has its own [formalization](https://github.com/graviterra/mathematics/tree/95ee6f9ea5f17c69b340275c7c0a0652d7a280b3).

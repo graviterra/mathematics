@@ -1,5 +1,9 @@
 # Edition history
 
+## 23 December 2026 · Reconstruction revisions
+
+The [six revised papers](preprints/reconstruction/2026-12-22/) add the [smooth classification](preprints/reconstruction/2026-12-22/SMOOTH.md) and the [simultaneous order theorem on all finite graphs](preprints/reconstruction/2026-12-22/DELAY.md). The [proof index](preprints/reconstruction/2026-12-22/palomar/) links 670 comparison statements in 79 Lean projects. The [unrestricted integer-delay equality](https://hexagonmath.org/2612.06621v1) appeared separately. [Edition checksums](verification/records/reconstruction.sha256)
+
 ## 22 December 2026 · Mechanical refocusing
 
 Hexagon published [Mechanical refocusing and the forces a ring can hide](https://hexagonmath.org/2612.06111v1). Palomar registered [the graph-rank assertion of Theorem E5a](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-22-000176&version=1). The [paper and proof guide](preprints/mechanical-refocusing/2026-12-22/) links to the exact Lean source and the preserved version.

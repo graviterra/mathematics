@@ -1,0 +1,14 @@
+# Graviterra · Relation to prior work
+
+Michael J Reale, Ph.D. and ChatGPT Astra (AI) · Graviterra · 23 December 2026
+
+This guide records comparisons relevant to the claims. It gives no guarantee of historical priority.
+
+1. **Scalar exchange.** [Halperin on transcendental elements](https://doi.org/10.4153/CJM-1962-003-5) supplies classical background on continuous rings. [Matrix semi-invariants](https://arxiv.org/abs/1508.00690) and [Sylvester rank functions](https://arxiv.org/abs/2002.12522) give related rank tools. The claim here concerns an involution preserving the specified observable relations and intertwining the specified operators across all finite arities.
+2. **Prediction.** The measure representation uses established [integrated distribution theory](https://arxiv.org/abs/1801.00977). The specific questions are the rank optimization, its realization in the stated system, and the gap between integer data and fractional prediction rates.
+3. **One observation.** [Subspace codes](https://arxiv.org/abs/cs/0703061) and [rank-metric lifting](https://arxiv.org/abs/0711.0708) precede the graph-distance construction. The paper constructs a single probe for the rational-function action and states exactly which scalar ambiguity remains.
+4. **Composition.** [Richter and Rogers](https://arxiv.org/abs/1502.01941) develop the order embedding for convex geometries. [Kempner and Levit](https://arxiv.org/abs/1607.02785) discuss unique generation and anti-exchange. The quantitative questions concern restricted probe words, panel sizes, transient implications, onset and equality configurations. Compare [lattice Helly bounds](https://doi.org/10.4230/LIPIcs.SoCG.2023.8) and [Reznik’s simplex quantization formula](https://arxiv.org/abs/1008.3597) for parity and rounding. The fixed-grid covering radius alone is an earlier result.
+5. **Weighted paths.** [Graph reachability](https://arxiv.org/abs/cs/0205042) counts reachable pairs. Here distinct increasing paths contribute individually with multiplicative weights. The [separate integer-delay paper](https://hexagonmath.org/2612.06621v1) gives the unrestricted integer equality. Paper 5 cites it and proves the margin theorem and the simultaneous expected bounds under the stated local exclusions.
+6. **Tensor records.** [Generalized principal component analysis](https://arxiv.org/abs/1202.4002) uses products of linear forms for unions of subspaces. [Bendory, Dekel and Feuer](https://arxiv.org/abs/1412.3284) use a product vanishing on finite support for spherical recovery. [Grouped samples](https://arxiv.org/abs/1502.06644) also retain a common hidden draw. Here the comparison classes, independent tensor slots, projector identities, single-order bounds and sharpness constructions matter.
+
+The six articles contain the detailed statements and citations. The [formal coverage guide](COVERAGE.md) distinguishes proofs, explicit hypotheses and open problems.

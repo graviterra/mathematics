@@ -2,7 +2,7 @@
 
 **Graviterra** · Independent composition
 
-[Paper](../pdf/one-more-copy.pdf) · [Classification](THEOREM.md) · [Measurements](MEASUREMENTS.md) · [Decoder](DECODER.md) · [Maximum premise](CEILING.md) · [Rank tradeoff](FRONTIER.md) · [Formal scope](lean/README.md)
+[Paper](../../composition/article.pdf) · [Classification](THEOREM.md) · [Measurements](MEASUREMENTS.md) · [Decoder](DECODER.md) · [Maximum premise](CEILING.md) · [Rank tradeoff](FRONTIER.md) · [Formal scope](lean/README.md)
 
 **[Prior work and candidate contributions](PRIORITY.md)** · [Illustrated summary](../pdf/convex-geometry-priority.pdf)
 

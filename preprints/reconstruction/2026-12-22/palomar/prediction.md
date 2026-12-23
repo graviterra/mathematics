@@ -1,36 +1,23 @@
-# Prediction and fractional degree in Gaussian rank geometry
+# Graviterra · Prediction and fractional degree in Gaussian rank geometry
 
-**Michael J Reale, Ph.D. and ChatGPT Astra (AI)** · Graviterra · 22 December 2026
+**Michael J Reale, Ph.D. and ChatGPT Astra (AI)** · Graviterra · 23 December 2026
 
-[Collection](../README.md) · [Manuscript](../prediction/article.pdf) · [Registration overview](README.md) · [Source checksums](prediction.sha256)
+[Paper 2](../prediction/article.pdf) · [Coverage](../COVERAGE.md) · [Series](README.md) · [Source digests](prediction.sha256)
 
-## Verified Lean 4.37.1 project
+This paper has 6 compared declarations in 2 projects. Each declaration below links directly to its proof source. The independent statement files specify the complete hypotheses.
 
-[b08cfb343ef678737d0dae3be927ccf8454b0598](https://github.com/graviterra/mathematics/tree/b08cfb343ef678737d0dae3be927ccf8454b0598)
+## Fractional degree and intrinsic readout optimization on complete rank diagrams
 
-[Statement](https://github.com/graviterra/mathematics/blob/b08cfb343ef678737d0dae3be927ccf8454b0598/Challenge.lean) · [Proof](https://github.com/graviterra/mathematics/blob/b08cfb343ef678737d0dae3be927ccf8454b0598/TetraStereo/Proof.lean) · [Metadata](https://github.com/graviterra/mathematics/blob/b08cfb343ef678737d0dae3be927ccf8454b0598/formalization.yaml) · [Comparison](https://github.com/graviterra/mathematics/blob/b08cfb343ef678737d0dae3be927ccf8454b0598/verification/report.json) · [Source archive](https://github.com/graviterra/mathematics/archive/b08cfb343ef678737d0dae3be927ccf8454b0598.zip)
+[02-cutoff](https://github.com/graviterra/reconstruction-proofs/tree/654c1c689c39da5369dfa3bb295b27db235e8499/02-cutoff) · [Statements](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/02-cutoff/Challenge.lean) · [Provenance](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/02-cutoff/formalization.yaml) · [Comparator](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/02-cutoff/verification/report.json) · [Kernel replay](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/02-cutoff/verification/checker.log)
 
-**Sections 10–11, the sharp band and the analytic consequences of the two-share formula**
+- [`Graviterra.General.Reach.degree_law`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/02-cutoff/TetraStereo/Gaussian/AbstractUniversal.lean)
+- [`Graviterra.General.Reach.Signal.readout_optimization`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/02-cutoff/TetraStereo/Gaussian/AbstractSignal.lean)
+- [`Graviterra.General.Reach.matrix_rules`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/02-cutoff/TetraStereo/Gaussian/RationalExperiments.lean)
+- [`Graviterra.General.Reach.matrix_experiment`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/02-cutoff/TetraStereo/Gaussian/RationalExperiments.lean)
+- [`Graviterra.General.Reach.matrix_bound`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/02-cutoff/TetraStereo/Gaussian/RationalExperiments.lean)
 
-Consider a convex, nondecreasing, 1-Lipschitz real function that vanishes through one and takes the values max(5n/6 − 2, 0) at positive integers n. The possible parameters a for which its zeros are precisely the x satisfying ax ≤ 1 form the interval [5/12, 1/2]. We determine every feasible value at each real argument. The widest gap between the envelopes is 1/5, attained only at 12/5. An explicit family of sums of two positive parts attains every point of this band. For this family the reading at 12/5 recovers a.
+## Operational prediction and exact uncertainty within one Gaussian orbit
 
-* `Graviterra.Prediction.sharp_band`
+[02-prediction](https://github.com/graviterra/reconstruction-proofs/tree/654c1c689c39da5369dfa3bb295b27db235e8499/02-prediction) · [Statements](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/02-prediction/Challenge.lean) · [Provenance](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/02-prediction/formalization.yaml) · [Comparator](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/02-prediction/verification/report.json) · [Kernel replay](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/02-prediction/verification/checker.log)
 
-The comparison concerns real convex functions. The operator realization of these functions, their prediction interpretation and the Gaussian conjugacies lie outside this statement. The formula recovering a from one sample is asserted for the explicit family.
-
-Local Comparator accepted the independent statement comparison, axiom check and all three kernel checks. This record contains no Palomar registration.
-
-## Earlier Lean 4.28.0 research targets
-
-Specify admissible operators and the shared diagram. Register uniqueness of the marked law separately from the two concrete measures. The full-space extension stays outside this claim.
-
-The following list records the earlier research plan. Its declarations can differ in formulation and scope from the checked statements above.
-
-| Existing declaration | Exact source | Local dependency count including target |
-|---|---|---:|
-| `Graviterra.Gaussian.Seven.marked` | [ScalarSevenLaw, line 64](../research/gaussian-intrinsic/formal/TetraStereo/Gaussian/ScalarSevenLaw.lean#L64) · [Stereolib](https://github.com/graviterra/stereolib/blob/416ef296bbcfe1cd9a39bcbd6043dd874c7225f2/TetraStereo/Gaussian/ScalarSevenLaw.lean#L64) | 218 |
-| `Graviterra.Gaussian.Cycle.Twelve.real_separation` | [ScalarRealTwelve, line 67](../research/gaussian-intrinsic/formal/TetraStereo/Gaussian/ScalarRealTwelve.lean#L67) · [Stereolib](https://github.com/graviterra/stereolib/blob/416ef296bbcfe1cd9a39bcbd6043dd874c7225f2/TetraStereo/Gaussian/ScalarRealTwelve.lean#L67) | 186 |
-
-## Source inventory
-
-The union of local dependencies contains **250 modules** and 26,983 lines on Lean 4.28.0, counted once each. The [checksums](prediction.sha256) use repository-root paths. Some dependencies serve several papers. The index covers the selected statements, so additional examples and lemmas may be outside this list.
+- [`Graviterra.Reconstruction.OperationalData.gaussian_extended`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/02-prediction/TetraStereo/Gaussian/Extended.lean)

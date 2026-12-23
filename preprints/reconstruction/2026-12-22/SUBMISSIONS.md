@@ -1,26 +1,20 @@
-# Publication files
+# Graviterra · Article sources and publication records
 
-**Michael J Reale, Ph.D. and ChatGPT Astra (AI)** · Graviterra · 22 December 2026
+**Michael J Reale, Ph.D. and ChatGPT Astra (AI)** · Graviterra · 23 December 2026
 
-[Paper summaries](README.md) · [Hexagon](HEXAGON.md) · [Palomar](palomar/README.md) · [Commit list](palomar/commits.csv) · [Verification](VERIFICATION.md)
+[Series](README.md) · [Contributor and source formats](HEXAGON.md) · [Proofs](palomar/README.md) · [File hashes](../../../verification/records/reconstruction.sha256)
 
-Each title opens the PDF built from that row’s Hexagon ZIP. The title and abstract text files are ready for the submission form. The proof project opens at the exact Git commit checked locally. The scope link states which part of the paper it proves.
+Each row is a single work in two credit formats. The research ZIP reproduces the joint-credit PDF. The Hexagon ZIP reproduces the separate-credit preview. The manuscript URLs are independent of any repository-assigned publication identifier.
 
-| Paper | Preview | Hexagon files | Palomar files |
-|---:|---|---|---|
-| 1 | [Scalar exchange in the seven-reading Gaussian geometry](exchange/hexagon-preview.pdf) | [Source ZIP](exchange/hexagon.zip) · [Title](exchange/title.txt) · [Abstract](exchange/abstract.txt) | [Project](https://github.com/graviterra/mathematics/tree/fa910acc8b7fe69b9bc1b9d01f357b4e6d05b554) · [Scope](palomar/exchange.md) |
-| 2 | [Prediction and fractional degree in Gaussian rank geometry](prediction/hexagon-preview.pdf) | [Source ZIP](prediction/hexagon.zip) · [Title](prediction/title.txt) · [Abstract](prediction/abstract.txt) | [Project](https://github.com/graviterra/mathematics/tree/b08cfb343ef678737d0dae3be927ccf8454b0598) · [Scope](palomar/prediction.md) |
-| 3 | [One subspace detects a hidden rational function](probe/hexagon-preview.pdf) | [Source ZIP](probe/hexagon.zip) · [Title](probe/title.txt) · [Abstract](probe/abstract.txt) | [Project](https://github.com/graviterra/mathematics/tree/0d26e67c32f6212040c60870f96f7b9da27db3d1) · [Scope](palomar/probe.md) |
-| 4 | [One more copy. How independent tests reveal hidden generators](composition/hexagon-preview.pdf) | [Source ZIP](composition/hexagon.zip) · [Title](composition/title.txt) · [Abstract](composition/abstract.txt) | [Project](https://github.com/graviterra/mathematics/tree/96a404ede3e435c7c9283b697e684f84f252959a) · [Scope](palomar/composition.md) |
-| 5 | [Weighted paths, joint margins and integer delay](delay/hexagon-preview.pdf) | [Source ZIP](delay/hexagon.zip) · [Title](delay/title.txt) · [Abstract](delay/abstract.txt) | [Project](https://github.com/graviterra/mathematics/tree/0f6ecbfe7dde8c6d9e5418bddc6a0913eb4c493d) · [Scope](palomar/delay.md) |
-| 6 | [Sharp reconstruction from tensor powers and projector moments](tensors/hexagon-preview.pdf) | [Source ZIP](tensors/hexagon.zip) · [Title](tensors/title.txt) · [Abstract](tensors/abstract.txt) | [Project](https://github.com/graviterra/mathematics/tree/65bde71894fac248a973b0425136eba18bdd3d41) · [Scope](palomar/tensors.md) |
+| Paper | Research edition | Hexagon format | Metadata |
+|---|---|---|---|
+| 1 · Scalar exchange | [PDF](exchange/article.pdf) · [ZIP](exchange/research.zip) | [Preview](exchange/hexagon-preview.pdf) · [Source ZIP](exchange/hexagon.zip) | [Title](exchange/title.txt) · [Abstract](exchange/abstract.txt) |
+| 2 · Fractional prediction | [PDF](prediction/article.pdf) · [ZIP](prediction/research.zip) | [Preview](prediction/hexagon-preview.pdf) · [Source ZIP](prediction/hexagon.zip) | [Title](prediction/title.txt) · [Abstract](prediction/abstract.txt) |
+| 3 · One subspace | [PDF](probe/article.pdf) · [ZIP](probe/research.zip) | [Preview](probe/hexagon-preview.pdf) · [Source ZIP](probe/hexagon.zip) | [Title](probe/title.txt) · [Abstract](probe/abstract.txt) |
+| 4 · Independent composition | [PDF](composition/article.pdf) · [ZIP](composition/research.zip) | [Preview](composition/hexagon-preview.pdf) · [Source ZIP](composition/hexagon.zip) | [Title](composition/title.txt) · [Abstract](composition/abstract.txt) |
+| 5 · Weighted paths | [PDF](delay/article.pdf) · [ZIP](delay/research.zip) | [Preview](delay/hexagon-preview.pdf) · [Source ZIP](delay/hexagon.zip) | [Title](delay/title.txt) · [Abstract](delay/abstract.txt) |
+| 6 · Tensor powers | [PDF](tensors/article.pdf) · [ZIP](tensors/research.zip) | [Preview](tensors/hexagon-preview.pdf) · [Source ZIP](tensors/hexagon.zip) | [Title](tensors/title.txt) · [Abstract](tensors/abstract.txt) |
 
-## Contributor record
+## Related publication
 
-The [research editions](README.md) credit Michael J Reale, Ph.D. and ChatGPT Astra (AI) at Graviterra. The Hexagon editions name Michael J Reale as the human contributor and credit ChatGPT Astra for AI collaboration. Michael directed the research. AI assistance included mathematical exploration, proof development, Lean formalization, verification and manuscript preparation. Paper 4 has a separate form abstract based on its introductory summary.
-
-The [Hexagon rules](https://hexagonmath.org/about) require a human contributor, ORCID identification and a license choice. Only the individual source ZIP belongs in the TeX upload. The preview, registry files and research edition are separate. The proof projects retain the Apache-2.0 license of the formal sources. The paper license is a separate choice.
-
-## Deposit status
-
-GitHub hosts all six manuscripts and proof projects. This edition records local verification. It records no Hexagon deposit, Palomar registration or personal attestation. The recommended opening pair is Paper 1 for Gaussian exchange and Paper 5 for the graph problem. New Hexagon accounts have a limit of one deposit per UTC day under the linked rules.
+[The exact integer delay under pairwise exclusions](https://hexagonmath.org/2612.06621v1) is a separate article cited in Paper 5. Its [eight formal results](https://github.com/graviterra/mathematics/tree/95ee6f9ea5f17c69b340275c7c0a0652d7a280b3) are outside the 670 current targets.

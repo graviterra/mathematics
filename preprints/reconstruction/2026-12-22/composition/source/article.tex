@@ -48,11 +48,11 @@
 {\sffamily\bfseries\fontsize{35}{38}\selectfont One more copy\par}
 {\sffamily\color{teal}\fontsize{17}{21}\selectfont How independent tests reveal hidden generators\par}
 {\sffamily\small Michael J Reale, Ph.D. \quad and \quad ChatGPT Astra (AI)\par}
-{\sffamily\small Graviterra \qquad 22 December 2026\par}
+{\sffamily\small Graviterra \qquad 23 December 2026\par}
 \vspace{3pt}
 Each alternative stays fixed across copies. Add its scores on the chosen tests, one per copy, then report the maximum over the family.
 
-If adding a candidate never changes that maximum, call it \emph{hidden}. At unlimited depth the hidden alternatives form a convex geometry. Its extreme points are exactly the alternatives one must retain. How badly can a finite experiment mislead us about those generators?
+If adding a candidate never changes that maximum, call it \emph{hidden}. With distinct profiles, unlimited tests define a convex geometry. Its extreme points are exactly the alternatives one must retain. How badly can a finite experiment mislead us about those generators?
 
 \result{\lead{Two sharp bounds} For a basis of $k$ profiles in $d$ dimensions, $kd$ selected maxima always certify the list among competitors of size at most $k$. One spare slot can prevent finite determination. A permanent rule needs at most $d$ rivals, while a temporary one can need exactly $2^d-2$ at every sufficiently late budget for $d\ge4$.}
 
@@ -228,7 +228,7 @@ Let $A$ again be the entire irredundant basis of size $k$. Allow $m\ge k+1$ comp
 \]
 Its vertices are exactly $A$. A strict win on a word persists on nearby positive directions, which expose that vertex uniquely on $P$. Conversely a vertex has a full-dimensional cone of exposing directions and thus wins a positive integral word.
 
-\result{\lead{Exact test for any panel} Both conditions are necessary and sufficient.
+\result{\lead{Exact test for any panel} A panel determines all future maxima, equivalently the reduced basis, exactly when both conditions hold.
 \par 1.\enspace Each facet of $P$ has an outward normal in the panel.
 \par 2.\enspace For each $a\in A$ and each $s$-set $J$ of coordinates, some measured word won strictly by $a$ among $A$ uses every coordinate of $J$.}
 
@@ -611,7 +611,7 @@ The forms exclude each contact from the other rays. A nonzero integral point of 
 \subhead{From an empty hull back to a rule}
 Conversely choose integral gain forms negative at their own contacts and positive at every other nonzero member, by strict separation after normalization. Add a positive multiple of total cost to each gain to obtain $h_v$ vanishing at its own contact. A weak win of positive cost for the original gains satisfies all $h_v>0$.
 
-Given any such integral solution $x=x_0$, choose $p_j\in D$ of the same parity as $x_j$ and set $x_{j+1}=(x_j+p_j)/2$. Strictness and integrality persist. Distance to the hull at least halves. The orbit is bounded and discrete, so it reaches the hull, where only $q$ is strict. Reversing the steps,
+For any signed lattice point $x=x_0$ with all $h_v(x)>0$, choose $p_j\in D$ of the same parity as $x_j$ and set $x_{j+1}=(x_j+p_j)/2$. Strictness and integrality persist. Distance to the hull at least halves. The orbit is bounded and discrete, so it reaches the hull, where only $q$ is strict. Reversing the steps,
 \[
  \boxed{\displaystyle x=q+\sum_{j=0}^{s-1}2^j(q-p_j).}
 \]
@@ -689,7 +689,7 @@ These form a lattice basis on the slice $u=v$. Indeed $b=R_1-R_4$, $a=R_3-b$, $c
 Subtraction recovers $E$ and all $t_j$, preserving the lattice exactly.
 
 \subhead{Ordering every coordinate at once}
-On the fixed list all four $R_i$ are positive and take their maxima at $p_{30}$, with values $11,7,3,9$. The fifth row ranges from 1 to 27. Also $R_4\ge2$ everywhere, and $R_4\le8$ wherever positive tails are allowed. Thus the winner dominates every contact coordinatewise. No contact ties its total by injectivity. The winning total is 30 on the slice and $30+27+9k=9d+12$ otherwise.
+On the fixed list all four $R_i$ are positive and take their maxima at $p_{30}$, with values $11,7,3,9$. The fifth row has minimum 14 and maximum 27 on these 34 points. Also $R_4\ge2$ everywhere, and $R_4\le8$ wherever positive tails are allowed. Thus the winner dominates every contact coordinatewise. No contact ties its total by injectivity. The winning total is 30 on the slice and $30+27+9k=9d+12$ otherwise.
 
 Add any nonnegative integer combination of $R_1,R_2,R_3$ to row four on the slice or row five otherwise. This preserves all properties and gives all claimed offsets. The descent identity on page 24 implies that every future winning word contains at least the counts of the first winner in every coordinate. This proves the eventual maximum theorem.\fin
 
@@ -707,7 +707,7 @@ Add any nonnegative integer combination of $R_1,R_2,R_3$ to row four on the slic
 \end{center}
 \result{The four-probe table in the archive has a strict blocker on all 40,919 old count vectors. Of the 5,456 vectors of cost 30, one gives the root a strict win, scoring 4,261 against 4,220. A separate kernel replay verifies a four-dimensional construction for the whole stated sequence of offsets.}
 
-\captiontext{If the four primitive directions at the top form a lattice basis, a separate finite classification proves that 29 is the earliest possible budget and gives three inequivalent examples there. The numerical exclusions in the supplement cover only stated classes of top vertices.}
+\captiontext{Under the hypotheses of Section 23, assume exactly four edges meet the top and their primitive directions form a lattice basis. Appendix A proves the sharp lower bound 29 and classifies the three equality cases.}
 \turn
 \topic{27 \quad ALL RANKS AT ONCE}{The exact cost of another first win}
 \result{\lead{Rank tradeoff} For $d\ge4$, $N\ge9d+20$ and $1\le r\le d$, the maximum premise size given that the first winning counts at $T=N+1$ have rank at least $r$ is
@@ -769,10 +769,10 @@ In the constructions for $J$, keep the selected strict wins and one strict block
 For any fixed family the strict winners only accumulate as the budget increases. Even if every prefix has a unique least generator, uniqueness at one budget cannot certify that the generator is final. The opening example shows the issue with just one missing label.
 
 \subhead{Why the original subspace problem is simpler}
-For a subspace $A$, a linear functional can pass when it is nonzero on $A$. A product passes on $A^{\otimes n}$ precisely when every factor passes on $A$. For finitely many subspaces $A_1,\ldots,A_m$ and a candidate $C$ contained in none, choose for each $i$ a functional $f_i$ vanishing on $A_i$ but nonzero on $C$. Their tensor product annihilates $\sum_i A_i^{\otimes m}$ and is nonzero on $C^{\otimes m}$. Thus finite families recover their maximal members. Real scores also allow a common average of several rivals to dominate a candidate.
+For a subspace $A$, a linear functional can pass when it is nonzero on $A$. A product passes on $A^{\otimes n}$ precisely when every factor passes on $A$. For finitely many subspaces $A_1,\ldots,A_m$ and a candidate $C$ contained in none, choose for each $i$ a functional $f_i$ vanishing on $A_i$ but nonzero on $C$. Their tensor product annihilates $\sum_i A_i^{\otimes m}$ and is nonzero on $C^{\otimes m}$. Thus nonempty finite families recover their maximal members. The empty family and $\{0\}$ agree in every positive degree. Real scores also allow a common average of several rivals to dominate a candidate.
 
 \subhead{Verification and scope}
-The Lean export checks classification, least generators, a product of closures, transpose duality, the parity and rank bounds, conditional descent and the fourteen-rival construction. The measurement formulas, higher-dimensional constructions, limits and margin proof are written arguments. The exclusions on page 21 use exact finite searches. The full list of intermediate maxima and equality of $J$ and $H$ at all budgets remain open here. ChatGPT Astra assisted with mathematical exploration, formalization and writing. No priority claim is made.
+The 39 core Lean projects cover 426 statements through Appendix A. The companion projects include the full simple-top alternative in the original count coordinates and the quotient and height proofs. All use Lean 4.37.1. The remaining intermediate maxima and equality of $J$ and $H$ at every budget are open. ChatGPT Astra assisted with mathematics, formalization and writing. We make no priority claim.
 
 \subhead{References}
 {\fontsize{10.3}{12.9}\selectfont
@@ -780,4 +780,106 @@ The Lean export checks classification, least generators, a product of closures, 
 [2]\enspace Y. Kempner and V. E. Levit. \href{https://arxiv.org/abs/1607.02785}{Violator spaces vs closure spaces}. Unique generation and anti-exchange, Theorem 3.6 and the preceding discussion.\par
 [3]\enspace G. Ambrus, M. Balko, N. Frankl, A. Jung and M. Naszódi. \href{https://doi.org/10.4230/LIPIcs.SoCG.2023.8}{On Helly Numbers of Exponential Lattices}. Section 1 presents the characterization of discrete Helly numbers by empty polytopes due to Hoffman and Doignon.\par
 [4]\enspace Y. A. Reznik. \href{https://arxiv.org/abs/1008.3597}{Quantization of Discrete Probability Distributions}. Proposition 2, equation (19), gives the fixed-denominator covering formula in $\ell_1$ units.\par}
+\turn
+\topic{A \quad THE SMOOTH CASE}{Why only three tables survive}
+\result{Take $d=4$ under all hypotheses of Section 23. Suppose exactly four edges meet $q$, and their primitive directions form a lattice basis. Then $N\ge29$. At equality the top costs 30. Up to origin-fixing unimodular maps preserving total cost, exactly three contact sets occur.}
+
+Use the four primitive directions pointing toward $q$ as coordinate vectors. The tangent cone puts every member of $D$ coordinatewise below $q$. Lattice emptiness forces the other edge endpoints to be $q-e_i$. None is zero, since $q$ is interior to the contact cone by Appendix B. The unique cost maximum at $q$ gives positive integral costs on these axes.
+
+For distinct contacts $u,v$, every exposing form of Section 23 is positive on $u+v$. Thus descent gives $u+v\ge q$ coordinatewise. For each $u$ and coordinate $i$, parity coverage supplies another contact $v$ with $v_i<q_i$. Hence $u_i>0$. Applying this to the four edge neighbors gives $q_i\ge2$. Since each $q-e_i$ costs at most $N$, we have $\sum_i q_i\le N+1$.
+
+\subhead{An integer certificate for each discarded branch}
+Sort $q$. With $N\le29$ there are 973 possible tops. Branch on one contact of each missing parity in the positive box below $q$. For a nonnegative integer combination $z$ using at least two distinct contact rays, all exposing forms are positive. Dividing by the coordinate gcd preserves this property. Descent forces
+\[
+ z_i\ge\gcd(z_1,z_2,z_3,z_4)\,q_i\qquad(1\le i\le4).
+\]
+One failure eliminates a branch. The proof trees in \texttt{04-smooth} check coverage of the boxes and the exclusions by kernel reduction. The only surviving top is $(3,7,9,11)$. Its edge neighbors have coordinate sum 29, so all cost coefficients equal one.
+
+\subhead{The complete list}
+Besides the four edge neighbors, every table contains the following eight contacts.
+\[
+\begin{array}{rrrr}
+(2,6,7,9)&(2,5,6,7)&(3,6,8,9)&(1,4,5,6)\\
+(2,4,5,6)&(3,7,8,10)&(2,5,6,8)&(3,6,8,10)
+\end{array}
+\]
+Choose the last two contacts from a single row.
+\[
+\begin{array}{ccc}
+\text{I}&(2,6,8,9)&(2,7,9,10)\\
+\text{II}&(2,6,8,9)&(2,5,7,8)\\
+\text{III}&(2,4,6,7)&(2,5,7,8)
+\end{array}
+\]
+The certificates verify the hull, exposures and strict priority through cost 30 for each row. An equivalence permutes the primitive edge directions. The distinct sorted entries of $q$ fix that permutation. Row III gives the example on page 27. The classification concerns contact sets. The minimum for unrestricted tops remains open.\fin
+\turn
+\topic{B \quad QUOTIENT GEOMETRY}{Complementary contacts control volume}
+Return to the hypotheses of Section 23 in dimension $d$. Write $K=\operatorname{cone}(V)$ and $c$ for cost. The top $q$ is interior to $K$. Indeed a nonzero functional nonnegative on $V$ and nonpositive at $q$ would have to be nonpositive on each sum of two distinct contacts, by descent. It would vanish on every contact and, by the same identity, at $q$. Parity coverage implies that $D$ spans, a contradiction.
+
+The segment from zero to $q$ contains no other lattice point, since a proper multiple of $q$ with coefficient in $(0,1)$ would satisfy every exposing form strictly at smaller cost. Thus $q$ is primitive. Use lattice coordinates with $q$ as the first basis vector. Project along $q$ by $\pi$, normalizing volume so the projected lattice has covolume one. Put
+\[
+ B=\pi\bigl(K\cap(q-K)\bigr).
+\]
+\result{\lead{Quotient theorem} The only nonzero lattice points of $B$ are the projections of contacts $v$ with $q-v\in V$. All lie on the boundary. In particular $\operatorname{vol}(B)\le 2^{d-1}$.}
+
+Lift a nonzero lattice projection to $x$ with $x,q-x\in K$. An integral representative $y=x+\lambda q$ can be chosen with $0\le c(y)<c(q)$ by translating along $q$. If $\lambda>0$, all exposing forms are positive at $y$, impossible by descent. If $\lambda<0$, they are positive at $q-y$, whose cost is at most $c(q)$. Equality forces $q-y=q$, contrary to the projection. Thus $x=y$.
+
+Both integral summands $x,q-x$ are cheaper than $q$. A sum on distinct rays satisfies all exposing forms strictly, so each summand must lie on a single contact ray. The contacts are primitive by hull emptiness. A multiplicity above one would allow a single contact to be subtracted from $q$, leaving a cheaper mixed sum. Hence the two summands are complementary contacts.
+
+Normalize $h_v(q)=1$ for every exposing form. If $v+w=q$, the difference $h_w-h_v$ descends to the quotient and attains its maximum one on $B$ at $\pi(v)$. The converse inclusion follows by taking $x=v$. The body is centrally symmetric and convex. Minkowski's theorem gives the volume bound.
+
+\subhead{A strict determinant obstruction}
+Suppose $q=\sum_{i=1}^d t_i v_i$ with all $t_i>0$ and independent contacts $v_i$, and put $\Delta=|\det(v_1,\ldots,v_d)|$. The projected box $\pi(\sum_i[0,t_i]v_i)$ contains no nonzero lattice point. Otherwise the two complementary contacts would use all $d$ rays between them, impossible for $d\ge3$ by extremality.
+
+The projections of the relative interiors of its lower faces are disjoint, since translating along $q$ increases all coefficients together. Each projected face has volume $\Delta\prod_i t_i$ by expanding the determinant with $q$ in the omitted column. The compact projected box admits a small dilation still avoiding nonzero lattice points. Therefore
+\[
+ \boxed{\displaystyle d\,\Delta\prod_i t_i<2^{d-1}.}
+\]
+\turn
+\topic{C \quad SIMPLE TOPS}{How the edge index enters}
+In dimension four call the top simple when exactly four edges meet $q$ and their displacements are linearly independent. Assume the top is simple. Use their primitive directions pointing toward $q$ as axes. In these coordinates the lattice is a superlattice $\Lambda$ of $\mathbb Z^4$. The index $p=|\Lambda/\mathbb Z^4|$ equals the absolute determinant of the edge matrix in the original lattice by the lattice index formula. Write $|x|=\sum_i x_i$, $S=|q|$ and $m=S-1$.
+
+Every digit lies below $q$ coordinatewise. The four anchors $a_i=q-e_i$ are contacts. Parity in the argument of Appendix A still applies after replacing the $i$th coordinate functional by its primitive integral multiple on $\Lambda$. Thus all contacts have positive coordinates and $q_i>1$. As all cost coefficients are positive integers, $m\le N$.
+
+The columns $a_i$ have absolute determinant $pm$ in the original lattice by the rank-one determinant formula. Put $t=q/m$. Then $\sum_i t_i a_i=q$, so Appendix B gives
+\[
+ p\prod_i q_i < 2m^3.
+\]
+Since $\prod_i q_i>S-3$ by expanding about one, and $(S-1)^3/(S-3)$ increases for $S>4$, every such top through budget 29 satisfies $p\le1806$.
+
+\subhead{A sharper restriction on integral heights}
+Let $H$ consist of the classes of $\Lambda/\mathbb Z^4$ with integral coordinate sum. Put $h=|H|$ and $e=\sum_i\lfloor 2t_i\rfloor$. We claim
+\[
+ H\ \text{is cyclic},\qquad e\in\{0,1\},\qquad 2h+1\le(1+e)m .
+\]
+If the sum group is $(1/b)\mathbb Z$, then $p=bh$ by counting the fibers of the sum modulo one. In particular $p<m$ when every height is integral.
+
+Use representatives in $[0,1)^4$. Every nonzero class and its inverse have coordinate sums exceeding one by emptiness of the simplex of deficits $0,e_1,\ldots,e_4$. Indeed a further digit inside the simplex could not be a vertex. For an integral height both sums must equal two and every coordinate must be positive. Hence each coordinate embeds $H$ into the circle, with image the $h$ equally spaced fractions.
+
+For $A z=|z|q-z$ and nonzero $z\in[0,1)^4$ with $Az\in\Lambda$, primitivity excludes one nonzero coordinate. Descent gives $Az\ge q$. Applying this also to the reflection in the support gives
+\[
+ 1+1/m\le |z|\le |\supp z|-1-1/m.
+\]
+Take a nonzero $\alpha\in H$, $j=\lfloor2t+\alpha\rfloor$ coordinatewise and $z=2t+\alpha-j$. Then $Az=(4-|j|)q+j-\alpha\in\Lambda$ and $|z|=4+2/m-|j|$. Only $|j|=2,3$ are possible. The latter forces $j\ge\alpha$, impossible with four positive coordinates. Summing over $H$ gives $\sum_i\lfloor2ht_i\rfloor=2(h-1)+e$ by summing over the equally spaced fractions.
+
+Now $q_i<m$ and at most one coordinate reaches $m/2$, so $e\le1$. The fractional part of $2ht$ has sum $2+2h/m-e>0$ and image under $A$ in $\Lambda$. Its reflected bound gives the claim.\fin
+\turn
+\topic{D \quad THE FIRST NONSMOOTH INDICES}{Two parity classes suffice}
+\result{\lead{Finite exclusion} Under the full geometric hypotheses of Section 23, a simple top with $N\le29$ and $p\le6$ must have $p=1$. Thus Appendix A lists every configuration in this range.}
+
+Suppose $2\le p\le6$. The quotient group must be cyclic. The only other possibility is a group of order four with three nonzero elements of order two. A nonzero half vector needs at least three nonzero coordinates by simplex emptiness. Two distinct such vectors sum modulo one to a vector of support at most two.
+
+Scale the lattice by $p$. It is $p\mathbb Z^4+\mathbb Za$ for a generator $a$. For all $0<k<p$ the least residues of $ka$ have sum greater than $p$. Enumerating four residues and identifying unit multiples and permutations gives 30 representatives. Each has a unit entry equal to one. Let $Q=pq$ and $M=|Q|-p$. Require $Q_i>p$ and $|Q|\le30p$. For each residue row of $Q$ start with the smallest coordinates exceeding $p$ and add multiples of $p$ within the budget. Sort coordinates with equal $a_i$. The 140 starting rows give 1,135,036 tops.
+
+\subhead{Two necessary tests}
+Let $w$ be the original cost coefficients in edge coordinates. They are positive integers, with $w\cdot a=0\bmod p$. If $|a|$ is nonzero modulo $p$, some $w_j\ge2$. Pricing an anchor $Q-p e_i$ with $i\ne j$ forces $|Q|+\min_i Q_i\le30p$.
+
+Put $W(y)=|y|Q-My$. This map sends the scaled anchors to $pM e_i$. Every nonzero scaled lattice point $y$ with $0\le W_i(y)<pM$ must dominate $Q$. Indeed a single nonzero entry would make $y$ a proper fraction of a primitive anchor. At least two give a mixed sum and descent applies. The price test eliminates 300,292 tops. Explicit obstructing points eliminate a further 833,716.
+
+\subhead{The remaining 1,028 tops}
+Write $g=Q-v$ for a contact deficit. In every free parity class enumerate the deficits with $0\le g_i\le Q_i-p$, since adding any distinct anchor deficit gives a sum at most $Q$. Move the chosen unit entry to position two. In $L=p\Lambda$ use the basis $a,p e_1,p e_3,p e_4$. Let $f$ assign to each class of $L/2L$ its unique deficit. The fixed deficits are $0,Q,p e_i$. Reject any proposed contact in the cone of the anchors.
+
+For any lattice point $y$ mixing at least two distinct anchors, or the proposed contact with an anchor, descent requires $y-Q\ge0$. Choose the digit $u$ of parity $y$. The strict point $(y+u)/2$ dominates $Q$, so $y-Q\ge Q-u=f([y-Q])$. Clear denominators to check the rational coefficients of each such witness. This eliminates a whole parity class in 1,023 cases. In each of the other five, every choice in one class eliminates every choice in another. No full table remains.\fin
+
+\captiontext{The Lean theorem \texttt{simple\_alternative} starts with the count vectors and their exposed edges. It gives either a table of Appendix A at $N=29$, or $7\le p\le1806$. The audit counts above describe the enumeration. An independent arithmetic check reverses the initial tests and finds the same residual list. The second branch asserts no existence. Nonsimple tops remain open.}
 \end{document}

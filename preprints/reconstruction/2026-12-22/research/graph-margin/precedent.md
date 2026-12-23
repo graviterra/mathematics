@@ -6,7 +6,7 @@
 
 Circulate *Sharp margins and integer delay under pairwise exclusions* for expert review first. The main theorem converts an optimization over all finite real gain tables into an attained minimum over vertex orders. It permits a different length limit on every pair and no lower bound on losses. The two-way loss exchange is the proof to emphasize. The order formula and its proof stand independently of the open question about strict wins with arbitrary positive entries.
 
-A separate earlier paper, *One more copy*, already addresses reconstruction and the emergence of generators. Its 30-page source and PDF remain in the workspace at `output/replication-reconstruction/paper/article.tex` and `output/pdf/one-more-copy.pdf`. The present paper concerns the later weighted-graph problem. It is self-contained.
+See [One more copy](../../composition/article.pdf) for reconstruction and the emergence of generators. The [weighted-graph paper](../../delay/article.pdf) is self-contained. This assessment predates the [general integer-delay theorem](https://hexagonmath.org/2612.06621v1).
 
 ## What to claim in the graph paper
 

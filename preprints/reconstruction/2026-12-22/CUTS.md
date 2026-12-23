@@ -1,14 +1,14 @@
 # A cut test for integer delay with unequal gains
 
-**Michael J Reale, Ph.D. and ChatGPT Astra (AI)** · Graviterra · 22 December 2026
+**Michael J Reale, Ph.D. and ChatGPT Astra (AI)** · Graviterra · 23 December 2026
 
-[Paper 5](delay/article.pdf) · [General question](DELAY.md) · [Earlier proof sources](palomar/delay.md)
+[Paper 5](delay/article.pdf) · [Integer delay](DELAY.md) · [Proof sources](palomar/delay.md)
 
-This supplement gives a written proof. It lies outside the eight statements checked in the new Lean projects. The universal equality $M=P$ remains open.
+The [cut calculations](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/05-forest/Challenge.lean) describe necessary conditions on a hypothetical minimal counterexample. The [general subset theorem](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/05-subsets/Challenge.lean) now proves the prefix bound on all finite graphs. The separate [integer-delay paper](https://hexagonmath.org/2612.06621v1) proves the unrestricted equality $M=P$.
 
 A cut can turn a cyclic instance into two forest problems even when losses run in both directions across the cut. The key is to compare the demand passed to the second part with the gains needed to pay its losses from the first part. We can also average several cuts when no single one pays every demand.
 
-## The prefix form of the conjecture
+## The prefix assertion
 
 Use the legality conditions of Paper 5. Let $V$ be the vertex set, $q_{ij}$ the nonnegative integer edge weights, $r_i$ the nonnegative integer thresholds and $b_i=1+r_i$. Fix a word strictly beating the thresholds. A hit of $i$ is a position positive on row $i$. Write $N_i$ for the number of its hits. For an order $f$, write
 
@@ -28,7 +28,7 @@ These functions are monotone and $b_i\le F_i(U)\le t_i\le N_i$.
 
 **Prefix assertion.** There is a distribution on orders with $\mathbb E x_i(f;b)\le t_i$ for every $i$.
 
-Universally, this assertion is equivalent to the unrestricted delay conjecture. One direction follows by summing against nonnegative prices and using the dichotomy of Paper 5. Conversely, assume its universal priced bound. Keep just the first $t_i$ hits on each row. Losses can only decrease, so this shorter word is legal and still beats all thresholds. Apply the priced bound to this word for every nonnegative integer price vector. If $t$ lay outside the convex hull of the order vectors plus the nonnegative orthant, strict separation would give a nonnegative price vector charging every order strictly more than $t$. As there are finitely many orders we can approximate the prices by nonnegative rationals and clear denominators, a contradiction. This argument uses the priced assertion on the shorter word.
+Universally, this assertion is equivalent to the unrestricted delay equality. One direction follows by summing against nonnegative prices and using the dichotomy of Paper 5. Conversely, assume its universal priced bound. Keep just the first $t_i$ hits on each row. Losses can only decrease, so this shorter word is legal and still beats all thresholds. Apply the priced bound to this word for every nonnegative integer price vector. If $t$ lay outside the convex hull of the order vectors plus the nonnegative orthant, strict separation would give a nonnegative price vector charging every order strictly more than $t$. As there are finitely many orders we can approximate the prices by nonnegative rationals and clear denominators, a contradiction. This argument uses the priced assertion on the shorter word.
 
 ## Cutting the graph
 
@@ -104,4 +104,4 @@ Start at $u=h$, rejecting if it exceeds the budget. Increment any violating coor
 
 For example, take the path $i,j,k$ with unit edges and zero thresholds. In row order $i,j,k$ use two copies of $(1,-9/20,0)$, one of $(-1,1,0)$, three of $(0,2/5,0)$ and one of $(0,-11/10,1)$. Every pair restriction holds. A high $j$ hit cancels the $i$ hit, an $i$ hit cancels a low $j$ hit and a $k$ hit cancels either $j$ hit. Totals are $(1,1/5,1)$ and $t=(2,4,1)$. For $S=\{i\}$ the first cut test gives $H_j=1<d_j=2$. The stronger test works with $h_j=2$ because the three low gains sum to $6/5>11/10$.
 
-The remaining problem is whether a minimal counterexample to the prefix assertion can satisfy all the strict price inequalities and escape the stronger tests. The results here impose restrictions on such a counterexample. They supply neither a universal proof nor a counterexample.
+Theorem 18 of [Paper 5](delay/article.pdf) excludes any such counterexample. The examples here distinguish what the individual cut certificates can prove.

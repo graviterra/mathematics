@@ -1,0 +1,9 @@
+Graviterra · Appendix D · Independent reconciliation of certificate data
+Sieve.lean SHA-256 8131f4edc84525e6169cc04d2fc7e6877c2683e9410d8cafddb4dc77fcbc1475
+Reconstructed first/data.json SHA-256 383f09cbeb2af91d69aab09721969dd19bf2c3f977270f25bf9c609677123840
+index_audit.log SHA-256 71671e18d57195ac8fb81cf04be8590ab68bc98f58fe6bcb00197543edadbeb0
+PASS. 12 sieve projects and 140 packed case files match 04-joined.
+PASS. 1,135,036 entries, 300,292 price rejections and 833,716 valid obstructing points.
+PASS. 1,028 distinct labels agree in 04-census, 04-residual, the packed cases and the audit.
+PASS. Both parity slots match 04-residual and 04-counts on every audit label.
+The independent audit and the Lean certificates agree on 1,023 solo and 5 paired.

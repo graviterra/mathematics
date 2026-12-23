@@ -31,9 +31,9 @@ The standalone comparison uses [`comparator-refocusing.json`](https://github.com
 
 ## Independent composition
 
-[Edition checksums](records/reconstruction.sha256) · [Proof and source inventory](../preprints/reconstruction/2026-12-22/VERIFICATION.md) · [Palomar preparation](../preprints/reconstruction/2026-12-22/palomar/)
+[Edition checksums](records/reconstruction.sha256) · [Proof and source inventory](../preprints/reconstruction/2026-12-22/VERIFICATION.md) · [Comparison records](../preprints/reconstruction/2026-12-22/palomar/)
 
-Six [independent projects](../preprints/reconstruction/2026-12-22/palomar/) passed local Comparator checks for eight statements on Lean 4.37.1. The earlier collection compares 833 local modules against archived replay records. An additional 162 modules remain outside that set. The paper on integer delay separates the new forest proof from earlier machine-checked bounds.
+The [79 projects](https://github.com/graviterra/reconstruction-proofs/tree/654c1c689c39da5369dfa3bb295b27db235e8499) passed local Comparator checks for [670 targets](../preprints/reconstruction/2026-12-22/target-index.csv) with Lean 4.37.1, NanoDa and con-ron. The [receipts](../preprints/reconstruction/2026-12-22/records/kernel-checks.md) distinguish 27 new projects from 52 revalidated projects. The earlier development archive contains 995 distinct modules, including 833 with recorded Lean 4.28.0 replay.
 
 ## Reversible moves
 

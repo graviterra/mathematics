@@ -45,7 +45,7 @@
 \begin{document}
 \thispagestyle{plain}
 \begin{center}
-{\sffamily\color{sea}\small GRAVITERRA \qquad MATHEMATICS \qquad 22 DECEMBER 2026\par}
+{\sffamily\color{sea}\small GRAVITERRA \qquad MATHEMATICS \qquad 23 DECEMBER 2026\par}
 \vspace{15pt}
 {\color{ink}\LARGE\bfseries Scalar exchange in the seven-reading\\[4pt] Gaussian geometry\par}
 \vspace{12pt}
@@ -427,8 +427,9 @@ satisfies
 \begin{equation}\label{eq:budget}
                 \sum_{c\in F}|R(M_c)-R(U)|\le\beta .
 \end{equation}
-The bound also holds if any fixed ordinary multiplier graphs are added
-as parameters in $P$. The constant one is sharp.
+The same bound holds for $P$ in the closed diagram obtained by
+adjoining any fixed ordinary multiplier graphs to $\cD$.
+The constant one is sharp.
 \end{theorem}
 
 \begin{proof}
@@ -567,9 +568,9 @@ pointwise as a system of labels.
 \section{Implementing the symmetry on vectors}\label{sec:lift}
 
 \begin{lemma}\label{lem:lift}
-Suppose an isomorphism $\tau$ between two closed subdiagrams of $\cH$
-preserves arities, ranks, rational linear equations and the finite
-linear constructions. There is $g\in\GL_{\Q}(W)$ such that
+Fix the arithmetic predicates of $\cH$. Suppose an isomorphism $\tau$
+between two closed subdiagrams preserves finite arities, ranks,
+addition, rational scalar graphs and the finite linear constructions. There is $g\in\GL_{\Q}(W)$ such that
 $g^{[n]}P=\tau P$ for every source label $P$ of arity $n$.
 \end{lemma}
 
@@ -817,6 +818,12 @@ for operators with arithmetic graph. \modu{ScalarLocalApplied} and
 \modu{ScalarLocalSelected} relate the exceptional set to local fields.
 \end{itemize}
 
+For the specified quotient, calibrated ranks and frame selectors,
+\modu{LeastExchange} proves uniqueness of the least closed diagram
+in every finite arity. The two Lean 4.37.1 projects compare nine
+statements, including the ordinary-parameter bound and the lift.
+All local modules passed separate kernel replay.
+
 The result concerns rational symmetries of the specified diagram.
 It supplies no involution preserving the entire original arithmetic
 algebra. In fact such an involution cannot exchange a central and a
@@ -852,4 +859,3 @@ Sylvester rank functions for amenable normal extensions.
 \href{https://arxiv.org/abs/2002.12522}{arXiv:2002.12522}.
 \end{thebibliography}
 \end{document}
-

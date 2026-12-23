@@ -1,37 +1,862 @@
-# One more copy. How independent tests reveal hidden generators
+# Graviterra · One more copy. How independent tests reveal hidden generators
 
-**Michael J Reale, Ph.D. and ChatGPT Astra (AI)** · Graviterra · 22 December 2026
+**Michael J Reale, Ph.D. and ChatGPT Astra (AI)** · Graviterra · 23 December 2026
 
-[Collection](../README.md) · [Manuscript](../composition/article.pdf) · [Registration overview](README.md) · [Source checksums](composition.sha256)
+[Paper 4](../composition/article.pdf) · [Coverage](../COVERAGE.md) · [Series](README.md) · [Source digests](composition.sha256)
 
-## Verified Lean 4.37.1 project
+This paper has 530 compared declarations in 65 projects. Each declaration below links directly to its proof source. The independent statement files specify the complete hypotheses.
 
-[96a404ede3e435c7c9283b697e684f84f252959a](https://github.com/graviterra/mathematics/tree/96a404ede3e435c7c9283b697e684f84f252959a)
+## Simple top edges in the original lattice
 
-[Statement](https://github.com/graviterra/mathematics/blob/96a404ede3e435c7c9283b697e684f84f252959a/Challenge.lean) · [Proof](https://github.com/graviterra/mathematics/blob/96a404ede3e435c7c9283b697e684f84f252959a/TetraStereo/Proof.lean) · [Metadata](https://github.com/graviterra/mathematics/blob/96a404ede3e435c7c9283b697e684f84f252959a/formalization.yaml) · [Comparison](https://github.com/graviterra/mathematics/blob/96a404ede3e435c7c9283b697e684f84f252959a/verification/report.json) · [Source archive](https://github.com/graviterra/mathematics/archive/96a404ede3e435c7c9283b697e684f84f252959a.zip)
+[04-adapter](https://github.com/graviterra/reconstruction-proofs/tree/654c1c689c39da5369dfa3bb295b27db235e8499/04-adapter) · [Statements](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-adapter/Challenge.lean) · [Provenance](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-adapter/formalization.yaml) · [Comparator](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-adapter/verification/report.json) · [Kernel replay](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-adapter/verification/checker.log)
 
-**Classification and least generators, page 2**
+- [`Graviterra.Adapter.support_of_edges`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-adapter/TetraStereo/Incident.lean)
+- [`Graviterra.Adapter.adapt_edges`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-adapter/TetraStereo/Adapter.lean)
 
-For a closure operator on finite subsets, anti-exchange is equivalent to the existence of a least generator for each closed set. For a finite ground set on which the empty set is closed, anti-exchange is also equivalent to realization by a separated integral score table. Each word repeats tests while keeping the candidate fixed. The same table recovers the closure both on one-letter tests and on all finite words.
+## Classification for real additive tests and the opening examples
 
-* `Replication.antiExchange_iff_leastBases`
-* `Replication.independent_iff_antiExchange`
+[04-additive](https://github.com/graviterra/reconstruction-proofs/tree/654c1c689c39da5369dfa3bb295b27db235e8499/04-additive) · [Statements](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-additive/Challenge.lean) · [Provenance](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-additive/formalization.yaml) · [Comparator](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-additive/verification/report.json) · [Kernel replay](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-additive/verification/checker.log)
 
-The first statement uses finite subsets and permits an infinite ground type. The realization statement adds a finite ground type and an empty closed set. Additive scores are exponentiated with base two, preserving comparisons and changing addition into multiplication. These equivalences do not include the finite-budget estimates in the paper.
+- [`Replication.additive_exp`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-additive/TetraStereo/Additive.lean)
+- [`Replication.additive_antiExchange`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-additive/TetraStereo/Additive.lean)
+- [`Replication.additive_missing_empty`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-additive/TetraStereo/Additive.lean)
+- [`Replication.additive_classification`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-additive/TetraStereo/Additive.lean)
+- [`Replication.seen_iff_hull`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-additive/TetraStereo/Additive.lean)
+- [`Replication.winner_iff_extreme`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-additive/TetraStereo/Additive.lean)
+- [`Replication.reconstruction`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-additive/TetraStereo/Additive.lean)
+- [`Replication.winning_generator`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-additive/TetraStereo/Additive.lean)
+- [`Graviterra.Opening.opening_witnesses`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-additive/TetraStereo/Opening.lean)
+- [`Graviterra.Opening.opening_hidden`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-additive/TetraStereo/Opening.lean)
+- [`Graviterra.Opening.generators`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-additive/TetraStereo/Opening.lean)
+- [`Graviterra.Opening.forced_three_five`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-additive/TetraStereo/Opening.lean)
 
-Local Comparator accepted the independent statement comparison, axiom check and all three kernel checks. This record contains no Palomar registration.
+## Independent biased blocks in a band of affordable supports
 
-## Earlier Lean 4.28.0 research targets
+[04-biased](https://github.com/graviterra/reconstruction-proofs/tree/654c1c689c39da5369dfa3bb295b27db235e8499/04-biased) · [Statements](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-biased/Challenge.lean) · [Provenance](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-biased/formalization.yaml) · [Comparator](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-biased/verification/report.json) · [Kernel replay](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-biased/verification/checker.log)
 
-State finiteness, closure axioms, empty closure of the empty set and the score model before comparing the anti-exchange and representation properties. Keep quantitative claims separate from this target.
+- [`Graviterra.Uniform.Biased.miss_iff`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-biased/TetraStereo/Biased.lean)
+- [`Graviterra.Uniform.Biased.singles_iff`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-biased/TetraStereo/Biased.lean)
+- [`Graviterra.Uniform.Biased.miss_ratio`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-biased/TetraStereo/Biased.lean)
+- [`Graviterra.Uniform.Biased.single_ratio`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-biased/TetraStereo/Biased.lean)
+- [`Graviterra.Uniform.Biased.singleton_probability`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-biased/TetraStereo/Biased.lean)
+- [`Graviterra.Uniform.Biased.exclusion`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-biased/TetraStereo/Biased.lean)
+- [`Graviterra.Uniform.Biased.no_single`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-biased/TetraStereo/Biased.lean)
+- [`Graviterra.Uniform.Biased.binomial`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-biased/TetraStereo/Biased.lean)
+- [`Graviterra.Uniform.Biased.cost`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-biased/TetraStereo/Biased.lean)
+- [`Graviterra.Uniform.Biased.escape`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-biased/TetraStereo/Biased.lean)
+- [`Graviterra.Uniform.Biased.power`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-biased/TetraStereo/Biased.lean)
+- [`Graviterra.Uniform.Biased.power_exp`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-biased/TetraStereo/Biased.lean)
+- [`Graviterra.Uniform.Biased.loss_bound`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-biased/TetraStereo/Biased.lean)
+- [`Graviterra.Uniform.Biased.explicit`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-biased/TetraStereo/Biased.lean)
+- [`Graviterra.Uniform.Biased.retain`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-biased/TetraStereo/Biased.lean)
+- [`Graviterra.Uniform.Biased.lower`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-biased/TetraStereo/Biased.lean)
+- [`Graviterra.Uniform.Biased.full_band`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-biased/TetraStereo/Biased.lean)
 
-The following list records the earlier research plan. Its declarations can differ in formulation and scope from the checked statements above.
+## Sharp maximum and two-sided panel bounds with spare capacity
 
-| Existing declaration | Exact source | Local dependency count including target |
-|---|---|---:|
-| `Replication.independent_iff_antiExchange` | [Realize, line 103](../research/replication-reconstruction/lean/TetraStereo/Replication/Realize.lean#L103) · [Stereolib](https://github.com/graviterra/stereolib/blob/416ef296bbcfe1cd9a39bcbd6043dd874c7225f2/TetraStereo/Replication/Realize.lean#L103) | 4 |
-| `Replication.antiExchange_iff_leastBases` | [Basis, line 106](../research/replication-reconstruction/lean/TetraStereo/Replication/Basis.lean#L106) · [Stereolib](https://github.com/graviterra/stereolib/blob/416ef296bbcfe1cd9a39bcbd6043dd874c7225f2/TetraStereo/Replication/Basis.lean#L106) | 1 |
+[04-bounds](https://github.com/graviterra/reconstruction-proofs/tree/654c1c689c39da5369dfa3bb295b27db235e8499/04-bounds) · [Statements](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-bounds/Challenge.lean) · [Provenance](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-bounds/formalization.yaml) · [Comparator](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-bounds/verification/report.json) · [Kernel replay](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-bounds/verification/checker.log)
 
-## Source inventory
+- [`Graviterra.LinearBound.real_bound`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-bounds/TetraStereo/Polytope.lean)
+- [`Graviterra.Facets.Polar.polar_vertices`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-bounds/TetraStereo/Polar.lean)
+- [`Graviterra.Facets.Polar.panel_hull`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-bounds/TetraStereo/Needed.lean)
+- [`Graviterra.Facets.Polar.needed_below`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-bounds/TetraStereo/Needed.lean)
+- [`Graviterra.Facets.Polar.enclose`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-bounds/TetraStereo/Enclose.lean)
+- [`Graviterra.Facets.bounds`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-bounds/TetraStereo/Spectrum.lean)
+- [`Graviterra.Facets.facet_interval`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-bounds/TetraStereo/Spectrum.lean)
+- [`Graviterra.Facets.panel_interval`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-bounds/TetraStereo/Spectrum.lean)
+- [`Graviterra.Facets.dual_bound`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-bounds/TetraStereo/Inclusion.lean)
+- [`Graviterra.Facets.mandatory`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-bounds/TetraStereo/Inclusion.lean)
+- [`Graviterra.Facets.attain`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-bounds/TetraStereo/SpareMoment.lean)
+- [`Graviterra.Facets.attain_integral`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-bounds/TetraStereo/Whole.lean)
+- [`Graviterra.Facets.integral_max`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-bounds/TetraStereo/Maximum.lean)
+- [`Graviterra.Facets.spare_maximum`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-bounds/TetraStereo/Maximum.lean)
+- [`Graviterra.Facets.hundred_profiles`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-bounds/TetraStereo/Maximum.lean)
+- [`Graviterra.Facets.spare_plane`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-bounds/TetraStereo/Maximum.lean)
 
-The union of local dependencies contains **4 modules** and 446 lines on Lean 4.28.0, counted once each. The [checksums](composition.sha256) use repository-root paths. Some dependencies serve several papers. The index covers the selected statements, so additional examples and lemmas may be outside this list.
+## The least determining budget and decoding from any full clique
+
+[04-budgets](https://github.com/graviterra/reconstruction-proofs/tree/654c1c689c39da5369dfa3bb295b27db235e8499/04-budgets) · [Statements](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-budgets/Challenge.lean) · [Provenance](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-budgets/formalization.yaml) · [Comparator](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-budgets/verification/report.json) · [Kernel replay](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-budgets/verification/checker.log)
+
+- [`Graviterra.Budgets.full_iff`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-budgets/TetraStereo/BudgetRank.lean)
+- [`Graviterra.Budgets.rank_necessary`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-budgets/TetraStereo/BudgetRank.lean)
+- [`Graviterra.Budgets.eventual_ready`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-budgets/TetraStereo/BudgetRank.lean)
+- [`Graviterra.Budgets.joint_equality`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-budgets/TetraStereo/Clique.lean)
+- [`Graviterra.Budgets.has_clique`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-budgets/TetraStereo/Clique.lean)
+- [`Graviterra.Budgets.clique_assignment`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-budgets/TetraStereo/Clique.lean)
+- [`Graviterra.Budgets.decode_any`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-budgets/TetraStereo/Clique.lean)
+- [`Graviterra.Budgets.doubled_suffices`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-budgets/TetraStereo/Clique.lean)
+- [`Graviterra.Budgets.least_budgets`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-budgets/TetraStereo/Clique.lean)
+- [`Graviterra.Budgets.primitive_minimum`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-budgets/TetraStereo/Spare.lean)
+- [`Graviterra.Budgets.prices_finite`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-budgets/TetraStereo/Spare.lean)
+- [`Graviterra.Budgets.spare_at`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-budgets/TetraStereo/Spare.lean)
+- [`Graviterra.Budgets.spare_budget`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-budgets/TetraStereo/Spare.lean)
+
+## The sharp first-win tradeoff and the parity ceiling
+
+[04-ceiling](https://github.com/graviterra/reconstruction-proofs/tree/654c1c689c39da5369dfa3bb295b27db235e8499/04-ceiling) · [Statements](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-ceiling/Challenge.lean) · [Provenance](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-ceiling/formalization.yaml) · [Comparator](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-ceiling/verification/report.json) · [Kernel replay](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-ceiling/verification/checker.log)
+
+- [`Graviterra.Extension.one_more`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-ceiling/TetraStereo/Extension.lean)
+- [`Graviterra.Extension.raise_many`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-ceiling/TetraStereo/Extension.lean)
+- [`Graviterra.Extension.four_starts`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-ceiling/TetraStereo/Extension.lean)
+- [`Graviterra.Extension.realize`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-ceiling/TetraStereo/Extension.lean)
+- [`Graviterra.Extension.all_ranks`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-ceiling/TetraStereo/Extension.lean)
+- [`Graviterra.Extension.seed_four`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-ceiling/TetraStereo/SeedFour.lean)
+- [`Graviterra.Extension.fourteen_offsets`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-ceiling/TetraStereo/SeedFour.lean)
+- [`Graviterra.Extension.seed_two`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-ceiling/TetraStereo/SeedTwo.lean)
+- [`Graviterra.Extension.rank_two`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-ceiling/TetraStereo/RankTwo.lean)
+- [`Graviterra.Extension.rank_three`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-ceiling/TetraStereo/RankThree.lean)
+- [`Graviterra.Ceiling.dyadic`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-ceiling/TetraStereo/Dyadic.lean)
+- [`Graviterra.Ceiling.configurations`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-ceiling/TetraStereo/Combined.lean)
+- [`Graviterra.Ceiling.maximal_offsets`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-ceiling/TetraStereo/Maximal.lean)
+- [`Graviterra.Ceiling.eventual`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-ceiling/TetraStereo/Maximal.lean)
+- [`Graviterra.Ceiling.ceiling_upper`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-ceiling/TetraStereo/Combined.lean)
+- [`Graviterra.Ceiling.sharp_rank`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-ceiling/TetraStereo/Proof.lean)
+
+## Anchor mixtures and costs imply the cell tests
+
+[04-cell](https://github.com/graviterra/reconstruction-proofs/tree/654c1c689c39da5369dfa3bb295b27db235e8499/04-cell) · [Statements](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-cell/Challenge.lean) · [Provenance](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-cell/formalization.yaml) · [Comparator](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-cell/verification/report.json) · [Kernel replay](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-cell/verification/checker.log)
+
+- [`Graviterra.Sieve.total_bound`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-cell/TetraStereo/PriceCell.lean)
+- [`Graviterra.Sieve.price_bound`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-cell/TetraStereo/PriceCell.lean)
+- [`Graviterra.Sieve.mixed_or_anchor`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-cell/TetraStereo/PriceCell.lean)
+- [`Graviterra.Sieve.cell`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-cell/TetraStereo/PriceCell.lean)
+- [`Graviterra.Sieve.possible`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-cell/TetraStereo/PriceCell.lean)
+
+## Counting the enumeration and price rejections at edge indices two through six
+
+[04-census](https://github.com/graviterra/reconstruction-proofs/tree/654c1c689c39da5369dfa3bb295b27db235e8499/04-census) · [Statements](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-census/Challenge.lean) · [Provenance](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-census/formalization.yaml) · [Comparator](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-census/verification/report.json) · [Kernel replay](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-census/verification/checker.log)
+
+- [`Graviterra.Sieve.interval_count`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-census/TetraStereo/Interval.lean)
+- [`Graviterra.Sieve.layer_census`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-census/TetraStereo/Total.lean)
+
+## Disjoint pair sums and optimal point certificates
+
+[04-certificate](https://github.com/graviterra/reconstruction-proofs/tree/654c1c689c39da5369dfa3bb295b27db235e8499/04-certificate) · [Statements](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-certificate/Challenge.lean) · [Provenance](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-certificate/formalization.yaml) · [Comparator](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-certificate/verification/report.json) · [Kernel replay](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-certificate/verification/checker.log)
+
+- [`Graviterra.PairSums.pairing`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-certificate/TetraStereo/Pairing.lean)
+- [`Graviterra.PairSums.compressed`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-certificate/TetraStereo/Pairing.lean)
+- [`Graviterra.Lift.positiveSpan`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-certificate/TetraStereo/Lift.lean)
+- [`Graviterra.Lift.exposing`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-certificate/TetraStereo/Lift.lean)
+- [`Graviterra.Lift.select`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-certificate/TetraStereo/Lift.lean)
+- [`Graviterra.Lift.projected`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-certificate/TetraStereo/Lift.lean)
+- [`Graviterra.Lift.counts`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-certificate/TetraStereo/Lift.lean)
+- [`Graviterra.Lift.lower`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-certificate/TetraStereo/Lift.lean)
+- [`Graviterra.Lift.unpaired`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-certificate/TetraStereo/Lift.lean)
+- [`Graviterra.Lift.positiveLift`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-certificate/TetraStereo/Lift.lean)
+- [`Graviterra.Lift.independent`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-certificate/TetraStereo/Lift.lean)
+- [`Graviterra.Lift.certificates`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-certificate/TetraStereo/Lift.lean)
+- [`Graviterra.Lift.oneProbe`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-certificate/TetraStereo/Lift.lean)
+- [`Graviterra.Lift.coordinates`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-certificate/TetraStereo/Lift.lean)
+- [`Graviterra.Lift.verify`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-certificate/TetraStereo/Lift.lean)
+
+## Independent composition, decoding panels and first wins
+
+[04-composition](https://github.com/graviterra/reconstruction-proofs/tree/654c1c689c39da5369dfa3bb295b27db235e8499/04-composition) · [Statements](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-composition/Challenge.lean) · [Provenance](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-composition/formalization.yaml) · [Comparator](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-composition/verification/report.json) · [Kernel replay](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-composition/verification/checker.log)
+
+- [`Replication.antiExchange_iff_leastBases`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-composition/TetraStereo/Classification.lean)
+- [`Replication.independent_iff_antiExchange`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-composition/TetraStereo/Classification.lean)
+- [`Graviterra.Panels.forced_iff`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-composition/TetraStereo/Panels.lean)
+- [`Graviterra.Panels.positive_certificate`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-composition/TetraStereo/Panels.lean)
+- [`Graviterra.Panels.doubled`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-composition/TetraStereo/Panels.lean)
+- [`Graviterra.Panels.rank_budget`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-composition/TetraStereo/Proof.lean)
+- [`Graviterra.Panels.fourteen_rivals`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-composition/TetraStereo/Proof.lean)
+- [`Graviterra.Capacity.capacity`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-composition/TetraStereo/Capacity.lean)
+- [`Graviterra.Capacity.no_ties_lower`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-composition/TetraStereo/Capacity.lean)
+- [`Graviterra.Capacity.spare_iff`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-composition/TetraStereo/Capacity.lean)
+- [`Graviterra.Capacity.spare_root_two`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-composition/TetraStereo/Capacity.lean)
+- [`Graviterra.Capacity.tangent`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-composition/TetraStereo/Capacity.lean)
+- [`Graviterra.Capacity.needed`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-composition/TetraStereo/Capacity.lean)
+- [`Graviterra.Double.cutoff`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-composition/TetraStereo/Sharp.lean)
+- [`Graviterra.Double.common`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-composition/TetraStereo/Sharp.lean)
+- [`Graviterra.Double.extra`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-composition/TetraStereo/Sharp.lean)
+- [`Graviterra.Double.sign_winner`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-composition/TetraStereo/Sharp.lean)
+
+## The three smooth tables and the determinant gap for fourteen contacts
+
+[04-conclusion](https://github.com/graviterra/reconstruction-proofs/tree/654c1c689c39da5369dfa3bb295b27db235e8499/04-conclusion) · [Statements](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-conclusion/Challenge.lean) · [Provenance](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-conclusion/formalization.yaml) · [Comparator](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-conclusion/verification/report.json) · [Kernel replay](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-conclusion/verification/checker.log)
+
+- [`Graviterra.Adapter.no_origin`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-conclusion/TetraStereo/NoOrigin.lean)
+- [`Graviterra.Adapter.simple_gap`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-conclusion/TetraStereo/Conclusion.lean)
+- [`Graviterra.Adapter.simple_alternative`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-conclusion/TetraStereo/Conclusion.lean)
+
+## Counting the ordered smooth tops and the parity certificates
+
+[04-counts](https://github.com/graviterra/reconstruction-proofs/tree/654c1c689c39da5369dfa3bb295b27db235e8499/04-counts) · [Statements](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-counts/Challenge.lean) · [Provenance](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-counts/formalization.yaml) · [Comparator](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-counts/verification/report.json) · [Kernel replay](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-counts/verification/checker.log)
+
+- [`Graviterra.Simple.slot_tally`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-counts/TetraStereo/Tally.lean)
+- [`Graviterra.Smooth.box_tally`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-counts/TetraStereo/Tally.lean)
+
+## Cyclic counts and their inverse thresholds
+
+[04-cyclic](https://github.com/graviterra/reconstruction-proofs/tree/654c1c689c39da5369dfa3bb295b27db235e8499/04-cyclic) · [Statements](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-cyclic/Challenge.lean) · [Provenance](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-cyclic/formalization.yaml) · [Comparator](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-cyclic/verification/report.json) · [Kernel replay](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-cyclic/verification/checker.log)
+
+- [`Graviterra.Cyclic.even`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-cyclic/TetraStereo/Cyclic.lean)
+- [`Graviterra.Cyclic.odd`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-cyclic/TetraStereo/Cyclic.lean)
+- [`Graviterra.Cyclic.scaled_even`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-cyclic/TetraStereo/Cyclic.lean)
+- [`Graviterra.Cyclic.endpoint`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-cyclic/TetraStereo/Cyclic.lean)
+- [`Graviterra.Cyclic.simplex`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-cyclic/TetraStereo/Cyclic.lean)
+- [`Graviterra.Cyclic.count_mono`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-cyclic/TetraStereo/Cyclic.lean)
+- [`Graviterra.Cyclic.count_growth`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-cyclic/TetraStereo/Cyclic.lean)
+- [`Graviterra.Cyclic.count_lower`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-cyclic/TetraStereo/Cyclic.lean)
+- [`Graviterra.Cyclic.threshold_one`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-cyclic/TetraStereo/Cyclic.lean)
+- [`Graviterra.Cyclic.specified`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-cyclic/TetraStereo/Cyclic.lean)
+- [`Graviterra.Cyclic.inverse`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-cyclic/TetraStereo/Cyclic.lean)
+- [`Graviterra.Cyclic.threshold_iff`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-cyclic/TetraStereo/Cyclic.lean)
+- [`Graviterra.Cyclic.growth`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-cyclic/TetraStereo/Cyclic.lean)
+- [`Graviterra.Cyclic.mono`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-cyclic/TetraStereo/Cyclic.lean)
+- [`Graviterra.Cyclic.subadd`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-cyclic/TetraStereo/Cyclic.lean)
+- [`Graviterra.Cyclic.upper`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-cyclic/TetraStereo/Cyclic.lean)
+- [`Graviterra.Cyclic.saturation`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-cyclic/TetraStereo/Cyclic.lean)
+- [`Graviterra.Cyclic.search_bound`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-cyclic/TetraStereo/Cyclic.lean)
+- [`Graviterra.Cyclic.planar_count`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-cyclic/TetraStereo/Cyclic.lean)
+- [`Graviterra.Cyclic.planar`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-cyclic/TetraStereo/Cyclic.lean)
+- [`Graviterra.Cyclic.planar_inputs`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-cyclic/TetraStereo/Cyclic.lean)
+- [`Graviterra.Cyclic.spatial_count`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-cyclic/TetraStereo/Cyclic.lean)
+- [`Graviterra.Cyclic.spatial`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-cyclic/TetraStereo/Cyclic.lean)
+- [`Graviterra.Cyclic.middle_inputs`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-cyclic/TetraStereo/Cyclic.lean)
+- [`Graviterra.Cyclic.four_count`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-cyclic/TetraStereo/Cyclic.lean)
+- [`Graviterra.Cyclic.four_inverse`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-cyclic/TetraStereo/Cyclic.lean)
+- [`Graviterra.Cyclic.four_root`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-cyclic/TetraStereo/Cyclic.lean)
+- [`Graviterra.Cyclic.four_inputs`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-cyclic/TetraStereo/Cyclic.lean)
+- [`Graviterra.Cyclic.hundred`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-cyclic/TetraStereo/Cyclic.lean)
+- [`Graviterra.Cyclic.sandwich`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-cyclic/TetraStereo/Cyclic.lean)
+- [`Graviterra.Cyclic.polynomial`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-cyclic/TetraStereo/Cyclic.lean)
+- [`Graviterra.Cyclic.threshold_order`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-cyclic/TetraStereo/Cyclic.lean)
+- [`Graviterra.Cyclic.spare_order`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-cyclic/TetraStereo/Cyclic.lean)
+- [`Graviterra.Cyclic.spare_small`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-cyclic/TetraStereo/Cyclic.lean)
+
+## A finite decoder for numerical profiles
+
+[04-decoder](https://github.com/graviterra/reconstruction-proofs/tree/654c1c689c39da5369dfa3bb295b27db235e8499/04-decoder) · [Statements](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-decoder/Challenge.lean) · [Provenance](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-decoder/formalization.yaml) · [Comparator](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-decoder/verification/report.json) · [Kernel replay](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-decoder/verification/checker.log)
+
+- [`Graviterra.Decoder.prefix_words`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-decoder/TetraStereo/Decoder.lean)
+- [`Graviterra.Decoder.prefix_axes`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-decoder/TetraStereo/Decoder.lean)
+- [`Graviterra.Decoder.vertex_unique`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-decoder/TetraStereo/Decoder.lean)
+- [`Graviterra.Decoder.finite_vertices`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-decoder/TetraStereo/Decoder.lean)
+- [`Graviterra.Decoder.vertex_test`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-decoder/TetraStereo/Decoder.lean)
+- [`Graviterra.Decoder.vertex_bound`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-decoder/TetraStereo/Decoder.lean)
+- [`Graviterra.Decoder.vertex_extension`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-decoder/TetraStereo/Decoder.lean)
+- [`Graviterra.Decoder.exposes`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-decoder/TetraStereo/Decoder.lean)
+- [`Graviterra.Decoder.pool_safe`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-decoder/TetraStereo/Decoder.lean)
+- [`Graviterra.Decoder.avoid_vertex`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-decoder/TetraStereo/Decoder.lean)
+- [`Graviterra.Decoder.realization`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-decoder/TetraStereo/Decoder.lean)
+- [`Graviterra.Decoder.avoids`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-decoder/TetraStereo/Decoder.lean)
+- [`Graviterra.Decoder.forced_iff`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-decoder/TetraStereo/Decoder.lean)
+- [`Graviterra.Decoder.forced_basis`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-decoder/TetraStereo/Decoder.lean)
+- [`Graviterra.Decoder.determines_iff`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-decoder/TetraStereo/Decoder.lean)
+- [`Graviterra.Decoder.decode`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-decoder/TetraStereo/Decoder.lean)
+- [`Graviterra.Decoder.common_envelope`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-decoder/TetraStereo/Decoder.lean)
+- [`Graviterra.Decoder.unrestricted`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-decoder/TetraStereo/Decoder.lean)
+- [`Graviterra.Decoder.unrestricted_pool`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-decoder/TetraStereo/Decoder.lean)
+- [`Graviterra.Decoder.decoder`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-decoder/TetraStereo/Decoder.lean)
+
+## The first drop and recovery with four probes
+
+[04-drop](https://github.com/graviterra/reconstruction-proofs/tree/654c1c689c39da5369dfa3bb295b27db235e8499/04-drop) · [Statements](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-drop/Challenge.lean) · [Provenance](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-drop/formalization.yaml) · [Comparator](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-drop/verification/report.json) · [Kernel replay](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-drop/verification/checker.log)
+
+- [`Graviterra.Four.four_upper`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-drop/TetraStereo/Dip.lean)
+- [`Graviterra.Four.witnessed`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-drop/TetraStereo/Bounds.lean)
+- [`Graviterra.Four.first_drop`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-drop/TetraStereo/Bounds.lean)
+- [`Graviterra.Four.at5`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-drop/TetraStereo/Check5.lean)
+- [`Graviterra.Four.recovery`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-drop/TetraStereo/Extended.lean)
+
+## Simultaneous next wins, normalized frequencies and affine rank
+
+[04-early](https://github.com/graviterra/reconstruction-proofs/tree/654c1c689c39da5369dfa3bb295b27db235e8499/04-early) · [Statements](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-early/Challenge.lean) · [Provenance](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-early/formalization.yaml) · [Comparator](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-early/verification/report.json) · [Kernel replay](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-early/verification/checker.log)
+
+- [`Graviterra.Uniform.simultaneous_extension`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-early/TetraStereo/AllWins.lean)
+- [`Graviterra.Uniform.maximum_attained`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-early/TetraStereo/AllWins.lean)
+- [`Graviterra.Uniform.simultaneous_natural`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-early/TetraStereo/AllWins.lean)
+- [`Graviterra.Uniform.single_probe_permanent`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-early/TetraStereo/AllWins.lean)
+- [`Graviterra.Uniform.single_probe_exact`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-early/TetraStereo/AllWins.lean)
+- [`Graviterra.Uniform.mass_rank`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-early/TetraStereo/Affine.lean)
+- [`Graviterra.Uniform.winning_layer`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-early/TetraStereo/Affine.lean)
+- [`Graviterra.Uniform.affine_penalty`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-early/TetraStereo/Affine.lean)
+- [`Graviterra.Uniform.frequency_normalized`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-early/TetraStereo/Frequency.lean)
+- [`Graviterra.Uniform.frequency_score`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-early/TetraStereo/Frequency.lean)
+- [`Graviterra.Uniform.normalize_iff`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-early/TetraStereo/Frequency.lean)
+- [`Graviterra.Uniform.frequency_hull`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-early/TetraStereo/Frequency.lean)
+- [`Graviterra.Uniform.frequency_maximum`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-early/TetraStereo/Frequency.lean)
+
+## Exact four-probe extrema at budgets eight through eleven
+
+[04-exact](https://github.com/graviterra/reconstruction-proofs/tree/654c1c689c39da5369dfa3bb295b27db235e8499/04-exact) · [Statements](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-exact/Challenge.lean) · [Provenance](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-exact/formalization.yaml) · [Comparator](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-exact/verification/report.json) · [Kernel replay](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-exact/verification/checker.log)
+
+- [`Graviterra.Four.upper_eight`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-exact/TetraStereo/Final.lean)
+- [`Graviterra.Four.at_eight`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-exact/TetraStereo/Final.lean)
+- [`Graviterra.Four.upper_nine`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-exact/TetraStereo/Final.lean)
+- [`Graviterra.Four.at_nine`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-exact/TetraStereo/Final.lean)
+- [`Graviterra.Four.upper_ten`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-exact/TetraStereo/Final.lean)
+- [`Graviterra.Four.at_ten`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-exact/TetraStereo/Final.lean)
+- [`Graviterra.Four.upper_eleven`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-exact/TetraStereo/Final.lean)
+- [`Graviterra.Four.at_eleven`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-exact/TetraStereo/Final.lean)
+- [`Graviterra.Four.all_four`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-exact/TetraStereo/Final.lean)
+
+## Sharp margins, permanent premises and the cost of certifying a point
+
+[04-extrema](https://github.com/graviterra/reconstruction-proofs/tree/654c1c689c39da5369dfa3bb295b27db235e8499/04-extrema) · [Statements](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-extrema/Challenge.lean) · [Provenance](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-extrema/formalization.yaml) · [Comparator](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-extrema/verification/report.json) · [Kernel replay](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-extrema/verification/checker.log)
+
+- [`Graviterra.MissedWin.attained`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-extrema/TetraStereo/Proof.lean)
+- [`Graviterra.MissedWin.width_attained`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-extrema/TetraStereo/Proof.lean)
+- [`Graviterra.MissedWin.sharp`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-extrema/TetraStereo/Proof.lean)
+- [`Graviterra.MissedWin.center`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-extrema/TetraStereo/Proof.lean)
+- [`Graviterra.MissedWin.exactDesign`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-extrema/TetraStereo/Proof.lean)
+- [`Graviterra.MissedWin.saturation`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-extrema/TetraStereo/Proof.lean)
+- [`Graviterra.MissedWin.permanent`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-extrema/TetraStereo/Proof.lean)
+- [`Graviterra.MissedWin.permanentBound`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-extrema/TetraStereo/Proof.lean)
+- [`Graviterra.MissedWin.permanentSupport`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-extrema/TetraStereo/Proof.lean)
+- [`Graviterra.MissedWin.permanentTight`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-extrema/TetraStereo/Proof.lean)
+- [`Graviterra.PrefixPanel.ordinary`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-extrema/TetraStereo/Proof.lean)
+- [`Graviterra.PrefixPanel.realizes`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-extrema/TetraStereo/Proof.lean)
+- [`Graviterra.PrefixPanel.prefixSharp`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-extrema/TetraStereo/Proof.lean)
+
+## One spare profile, the downward hull and the exact facet cost
+
+[04-facets](https://github.com/graviterra/reconstruction-proofs/tree/654c1c689c39da5369dfa3bb295b27db235e8499/04-facets) · [Statements](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-facets/Challenge.lean) · [Provenance](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-facets/formalization.yaml) · [Comparator](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-facets/verification/report.json) · [Kernel replay](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-facets/verification/checker.log)
+
+- [`Graviterra.Facets.remove_strict`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-facets/TetraStereo/Proof.lean)
+- [`Graviterra.Facets.upper`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-facets/TetraStereo/Proof.lean)
+- [`Graviterra.Facets.lower`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-facets/TetraStereo/Proof.lean)
+- [`Graviterra.Facets.sharp`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-facets/TetraStereo/Proof.lean)
+- [`Graviterra.Facets.reduce`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-facets/TetraStereo/Facets.lean)
+- [`Graviterra.Facets.indexed`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-facets/TetraStereo/Facets.lean)
+- [`Graviterra.Facets.finite_facets`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-facets/TetraStereo/Facets.lean)
+- [`Graviterra.Facets.facet_cost`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-facets/TetraStereo/Facets.lean)
+- [`Graviterra.Facets.all_facets`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-facets/TetraStereo/Facets.lean)
+- [`Graviterra.Facets.downward`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-facets/TetraStereo/Hull.lean)
+- [`Graviterra.Facets.vertices_subset`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-facets/TetraStereo/Hull.lean)
+- [`Graviterra.Facets.vertices`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-facets/TetraStereo/Hull.lean)
+- [`Graviterra.Facets.extend_face`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-facets/TetraStereo/Radial.lean)
+- [`Graviterra.Facets.facets_iff`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-facets/TetraStereo/Radial.lean)
+- [`Graviterra.Facets.spare_facets`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-facets/TetraStereo/Radial.lean)
+- [`Graviterra.Facets.cuts_finite`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-facets/TetraStereo/Radial.lean)
+- [`Graviterra.Facets.panel_iff_normals`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-facets/TetraStereo/Radial.lean)
+- [`Graviterra.Facets.exact_price`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-facets/TetraStereo/Radial.lean)
+- [`Graviterra.Facets.expose_vertex`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-facets/TetraStereo/Radial.lean)
+
+## The determinant gap for simple tops through budget 29
+
+[04-geometric](https://github.com/graviterra/reconstruction-proofs/tree/654c1c689c39da5369dfa3bb295b27db235e8499/04-geometric) · [Statements](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-geometric/Challenge.lean) · [Provenance](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-geometric/formalization.yaml) · [Comparator](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-geometric/verification/report.json) · [Kernel replay](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-geometric/verification/checker.log)
+
+- [`Graviterra.Pivot.index_one`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-geometric/TetraStereo/Geometric.lean)
+- [`Graviterra.Pivot.edge_gap`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-geometric/TetraStereo/Geometric.lean)
+
+## Integer grid counts and future winning words
+
+[04-grids](https://github.com/graviterra/reconstruction-proofs/tree/654c1c689c39da5369dfa3bb295b27db235e8499/04-grids) · [Statements](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-grids/Challenge.lean) · [Provenance](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-grids/formalization.yaml) · [Comparator](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-grids/verification/report.json) · [Kernel replay](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-grids/verification/checker.log)
+
+- [`Graviterra.Grids.future`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-grids/TetraStereo/Grids.lean)
+- [`Graviterra.Grids.sizes`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-grids/TetraStereo/Grids.lean)
+- [`Graviterra.Grids.examples`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-grids/TetraStereo/Grids.lean)
+- [`Graviterra.Grids.fifth`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-grids/TetraStereo/Grids.lean)
+- [`Graviterra.Grids.every_win`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-grids/TetraStereo/Grids.lean)
+
+## Integral heights in the quotient geometry of a simple top
+
+[04-height](https://github.com/graviterra/reconstruction-proofs/tree/654c1c689c39da5369dfa3bb295b27db235e8499/04-height) · [Statements](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-height/Challenge.lean) · [Provenance](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-height/formalization.yaml) · [Comparator](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-height/verification/report.json) · [Kernel replay](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-height/verification/checker.log)
+
+- [`Graviterra.Height.balance`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-height/TetraStereo/Height.lean)
+- [`Graviterra.Height.coordinate_injective`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-height/TetraStereo/Height.lean)
+- [`Graviterra.Height.uniform`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-height/TetraStereo/Height.lean)
+- [`Graviterra.Height.cyclic`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-height/TetraStereo/Height.lean)
+- [`Graviterra.Height.anchor_bounds`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-height/TetraStereo/Height.lean)
+- [`Graviterra.Height.carries_two`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-height/TetraStereo/Height.lean)
+- [`Graviterra.Height.carry_identity`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-height/TetraStereo/Height.lean)
+- [`Graviterra.Height.height_bound`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-height/TetraStereo/Height.lean)
+- [`Graviterra.Height.strict_bound`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-height/TetraStereo/Height.lean)
+- [`Graviterra.Height.small_bound`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-height/TetraStereo/Height.lean)
+- [`Graviterra.Height.index_formula`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-height/TetraStereo/Height.lean)
+- [`Graviterra.Height.integral_index`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-height/TetraStereo/Height.lean)
+- [`Graviterra.Height.index_cap`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-height/TetraStereo/Height.lean)
+- [`Graviterra.Height.descend`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-height/TetraStereo/Geometry.lean)
+- [`Graviterra.Height.simplex`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-height/TetraStereo/Geometry.lean)
+- [`Graviterra.Height.top_large`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-height/TetraStereo/Geometry.lean)
+- [`Graviterra.Height.frame`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-height/TetraStereo/Geometry.lean)
+- [`Graviterra.Height.simple_bound`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-height/TetraStereo/Geometry.lean)
+- [`Graviterra.Height.cost_bound`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-height/TetraStereo/Geometry.lean)
+- [`Graviterra.Height.simple_index`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-height/TetraStereo/Geometry.lean)
+
+## The simple-top index in arbitrary integral coordinates
+
+[04-index](https://github.com/graviterra/reconstruction-proofs/tree/654c1c689c39da5369dfa3bb295b27db235e8499/04-index) · [Statements](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-index/Challenge.lean) · [Provenance](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-index/formalization.yaml) · [Comparator](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-index/verification/report.json) · [Kernel replay](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-index/verification/checker.log)
+
+- [`Graviterra.EdgeIndex.card_cosets`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-index/TetraStereo/ResidueIndex.lean)
+- [`Graviterra.EdgeIndex.class_iff`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-index/TetraStereo/ResidueIndex.lean)
+- [`Graviterra.EdgeIndex.residue_equiv`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-index/TetraStereo/ResidueIndex.lean)
+- [`Graviterra.EdgeIndex.residue_card`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-index/TetraStereo/ResidueIndex.lean)
+- [`Graviterra.EdgeIndex.simple_determinant`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-index/TetraStereo/Bridge.lean)
+- [`Graviterra.EdgeIndex.simple_cap`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-index/TetraStereo/Bridge.lean)
+- [`Graviterra.EdgeIndex.top_first`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-index/TetraStereo/Normalize.lean)
+- [`Graviterra.EdgeIndex.index_obstruction`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-index/TetraStereo/Normalize.lean)
+- [`Graviterra.EdgeIndex.index_bound`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-index/TetraStereo/Normalize.lean)
+
+## Interior and real polar width of the first-win body
+
+[04-interior](https://github.com/graviterra/reconstruction-proofs/tree/654c1c689c39da5369dfa3bb295b27db235e8499/04-interior) · [Statements](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-interior/Challenge.lean) · [Provenance](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-interior/formalization.yaml) · [Comparator](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-interior/verification/report.json) · [Kernel replay](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-interior/verification/checker.log)
+
+- [`Graviterra.FirstWin.support_order`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-interior/TetraStereo/DualInterior.lean)
+- [`Graviterra.FirstWin.contacts_many`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-interior/TetraStereo/DualInterior.lean)
+- [`Graviterra.FirstWin.dual_digits`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-interior/TetraStereo/DualInterior.lean)
+- [`Graviterra.FirstWin.lattice_vanish`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-interior/TetraStereo/DualInterior.lean)
+- [`Graviterra.FirstWin.dual_positive`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-interior/TetraStereo/DualInterior.lean)
+- [`Graviterra.FirstWin.span_contacts`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-interior/TetraStereo/ConeInterior.lean)
+- [`Graviterra.FirstWin.cone_interior`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-interior/TetraStereo/ConeInterior.lean)
+- [`Graviterra.FirstWin.cone_interior_of_span`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-interior/TetraStereo/ConeInterior.lean)
+- [`Graviterra.FirstWin.grid_contacts`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-interior/TetraStereo/GridSpan.lean)
+- [`Graviterra.FirstWin.interior_body_subset_slab`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-interior/TetraStereo/BodyInterior.lean)
+- [`Graviterra.FirstWin.body_boundary`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-interior/TetraStereo/BodyInterior.lean)
+- [`Graviterra.FirstWin.compact_lifts`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-interior/TetraStereo/BodyCompact.lean)
+- [`Graviterra.FirstWin.first_win_body`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-interior/TetraStereo/FirstBody.lean)
+- [`Graviterra.FirstWin.polar_test`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-interior/TetraStereo/RealWidth.lean)
+- [`Graviterra.FirstWin.real_width`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-interior/TetraStereo/RealWidth.lean)
+- [`Graviterra.FirstWin.polar_compact`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-interior/TetraStereo/PolarRange.lean)
+- [`Graviterra.FirstWin.polar_interval`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-interior/TetraStereo/PolarRange.lean)
+- [`Graviterra.FirstWin.polar_by_contacts`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-interior/TetraStereo/PolarRange.lean)
+- [`Graviterra.FirstWin.width_interval`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-interior/TetraStereo/PolarRange.lean)
+
+## Excluding simple tops of indices two through six in canonical coordinates
+
+[04-joined](https://github.com/graviterra/reconstruction-proofs/tree/654c1c689c39da5369dfa3bb295b27db235e8499/04-joined) · [Statements](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-joined/Challenge.lean) · [Provenance](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-joined/formalization.yaml) · [Comparator](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-joined/verification/report.json) · [Kernel replay](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-joined/verification/checker.log)
+
+- [`Graviterra.Join.weighted_exclusion`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-joined/TetraStereo/Joined.lean)
+
+## Uniform asymptotics of minimal finite premises
+
+[04-limits](https://github.com/graviterra/reconstruction-proofs/tree/654c1c689c39da5369dfa3bb295b27db235e8499/04-limits) · [Statements](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-limits/Challenge.lean) · [Provenance](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-limits/formalization.yaml) · [Comparator](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-limits/verification/report.json) · [Kernel replay](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-limits/verification/checker.log)
+
+- [`Graviterra.Uniform.budget`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-limits/TetraStereo/Uniform.lean)
+- [`Graviterra.Uniform.basic`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-limits/TetraStereo/Uniform.lean)
+- [`Graviterra.Uniform.le_H`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-limits/TetraStereo/Uniform.lean)
+- [`Graviterra.Uniform.le_J`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-limits/TetraStereo/Uniform.lean)
+- [`Graviterra.Uniform.upper`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-limits/TetraStereo/Uniform.lean)
+- [`Graviterra.Uniform.certify`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-limits/TetraStereo/Uniform.lean)
+- [`Graviterra.Uniform.early`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-limits/TetraStereo/Uniform.lean)
+- [`Graviterra.Uniform.separate`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-limits/TetraStereo/Uniform.lean)
+- [`Graviterra.Uniform.hullBound`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-limits/TetraStereo/Uniform.lean)
+- [`Graviterra.Uniform.thin_of_premise`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-limits/TetraStereo/Uniform.lean)
+- [`Graviterra.Uniform.characterization`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-limits/TetraStereo/Uniform.lean)
+- [`Graviterra.Uniform.cube`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-limits/TetraStereo/Cube.lean)
+- [`Graviterra.Uniform.commonMixed`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-limits/TetraStereo/Band.lean)
+- [`Graviterra.Uniform.common`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-limits/TetraStereo/Band.lean)
+- [`Graviterra.Uniform.blocks`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-limits/TetraStereo/Band.lean)
+- [`Graviterra.Uniform.top`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-limits/TetraStereo/Band.lean)
+- [`Graviterra.Uniform.one`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-limits/TetraStereo/Band.lean)
+- [`Graviterra.Uniform.two_lower`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-limits/TetraStereo/Band.lean)
+- [`Graviterra.Uniform.two`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-limits/TetraStereo/Band.lean)
+- [`Graviterra.Uniform.random_band`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-limits/TetraStereo/Random.lean)
+- [`Graviterra.Uniform.uniform`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-limits/TetraStereo/Limit.lean)
+- [`Graviterra.Uniform.exponential`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-limits/TetraStereo/Limit.lean)
+- [`Graviterra.Uniform.transition`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-limits/TetraStereo/Profile.lean)
+- [`Graviterra.Uniform.below_half`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-limits/TetraStereo/Profile.lean)
+- [`Graviterra.Uniform.fixed`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-limits/TetraStereo/Profile.lean)
+
+## Sharp spare-capacity minima with nonnegative integer profiles
+
+[04-minimum](https://github.com/graviterra/reconstruction-proofs/tree/654c1c689c39da5369dfa3bb295b27db235e8499/04-minimum) · [Statements](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-minimum/Challenge.lean) · [Provenance](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-minimum/formalization.yaml) · [Comparator](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-minimum/verification/report.json) · [Kernel replay](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-minimum/verification/checker.log)
+
+- [`Graviterra.Sweep.sweep`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-minimum/TetraStereo/Sweep.lean)
+- [`Graviterra.Sweep.transform`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-minimum/TetraStereo/Transform.lean)
+- [`Graviterra.Sweep.slopes`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-minimum/TetraStereo/Slope.lean)
+- [`Graviterra.Sweep.count_slice`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-minimum/TetraStereo/CountSlice.lean)
+- [`Graviterra.Sweep.region_words`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-minimum/TetraStereo/Row.lean)
+- [`Graviterra.Facets.improve`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-minimum/TetraStereo/Attainment.lean)
+- [`Graviterra.Facets.attainment`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-minimum/TetraStereo/Attainment.lean)
+- [`Graviterra.Sweep.trim`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-minimum/TetraStereo/Trim.lean)
+- [`Graviterra.Facets.transfer`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-minimum/TetraStereo/Transfer.lean)
+- [`Graviterra.Facets.whole_basis`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-minimum/TetraStereo/IntegralAttainment.lean)
+- [`Graviterra.Facets.transfer_whole`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-minimum/TetraStereo/IntegralAttainment.lean)
+- [`Graviterra.Facets.fill_gaps`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-minimum/TetraStereo/Gap.lean)
+- [`Graviterra.Facets.spare_minimum`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-minimum/TetraStereo/Gap.lean)
+- [`Graviterra.Facets.integer_panel`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-minimum/TetraStereo/Gap.lean)
+- [`Graviterra.Facets.integer_minimum`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-minimum/TetraStereo/Gap.lean)
+
+## Natural score tables and permanent domination
+
+[04-natural](https://github.com/graviterra/reconstruction-proofs/tree/654c1c689c39da5369dfa3bb295b27db235e8499/04-natural) · [Statements](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-natural/Challenge.lean) · [Provenance](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-natural/formalization.yaml) · [Comparator](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-natural/verification/report.json) · [Kernel replay](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-natural/verification/checker.log)
+
+- [`Graviterra.Scores.natural`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-natural/TetraStereo/Natural.lean)
+- [`Graviterra.Scores.realize`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-natural/TetraStereo/Natural.lean)
+- [`Graviterra.Scores.permanent`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-natural/TetraStereo/Natural.lean)
+- [`Graviterra.Scores.domination`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-natural/TetraStereo/Natural.lean)
+- [`Graviterra.Scores.stabilize`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-natural/TetraStereo/Natural.lean)
+
+## Smooth four-probe tops in the original count lattice
+
+[04-normalization](https://github.com/graviterra/reconstruction-proofs/tree/654c1c689c39da5369dfa3bb295b27db235e8499/04-normalization) · [Statements](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-normalization/Challenge.lean) · [Provenance](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-normalization/formalization.yaml) · [Comparator](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-normalization/verification/report.json) · [Kernel replay](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-normalization/verification/checker.log)
+
+- [`Graviterra.Normal.pair_floor`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-normalization/TetraStereo/Signed.lean)
+- [`Graviterra.Normal.positive_contacts`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-normalization/TetraStereo/Signed.lean)
+- [`Graviterra.Normal.primitive_anchors`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-normalization/TetraStereo/Signed.lean)
+- [`Graviterra.Normal.normalize`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-normalization/TetraStereo/Normalize.lean)
+- [`Graviterra.Normal.support_of_edges`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-normalization/TetraStereo/Exposed.lean)
+- [`Graviterra.Normal.smooth_iff`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-normalization/TetraStereo/Orthant.lean)
+- [`Graviterra.Normal.smooth_classification`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-normalization/TetraStereo/Original.lean)
+- [`Graviterra.Normal.all_rows`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-normalization/TetraStereo/Original.lean)
+
+## Four-probe attainment at 29 and all budgets from 38
+
+[04-onset](https://github.com/graviterra/reconstruction-proofs/tree/654c1c689c39da5369dfa3bb295b27db235e8499/04-onset) · [Statements](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-onset/Challenge.lean) · [Provenance](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-onset/formalization.yaml) · [Comparator](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-onset/verification/report.json) · [Kernel replay](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-onset/verification/checker.log)
+
+- [`Graviterra.Onset.third_table`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-onset/TetraStereo/Onset.lean)
+- [`Graviterra.Onset.offset_spectrum`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-onset/TetraStereo/Onset.lean)
+- [`Graviterra.Onset.explicit_exit`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-onset/TetraStereo/Onset.lean)
+- [`Graviterra.Onset.shifted_floor`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-onset/TetraStereo/Onset.lean)
+- [`Graviterra.Onset.upper_four`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-onset/TetraStereo/Onset.lean)
+- [`Graviterra.Onset.four_onset`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-onset/TetraStereo/Onset.lean)
+
+## Sharp minimum measurement counts in every dimension
+
+[04-optimal](https://github.com/graviterra/reconstruction-proofs/tree/654c1c689c39da5369dfa3bb295b27db235e8499/04-optimal) · [Statements](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-optimal/Challenge.lean) · [Provenance](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-optimal/formalization.yaml) · [Comparator](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-optimal/verification/report.json) · [Kernel replay](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-optimal/verification/checker.log)
+
+- [`Graviterra.Ties.triangle_rank`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-optimal/TetraStereo/TriangleRank.lean)
+- [`Graviterra.Ties.triangle_extra`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-optimal/TetraStereo/TriangleRank.lean)
+- [`Graviterra.Ties.triangular`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-optimal/TetraStereo/Signs.lean)
+- [`Graviterra.Ties.binomial_split`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-optimal/TetraStereo/Signs.lean)
+- [`Graviterra.Ties.split_count`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-optimal/TetraStereo/Partition.lean)
+- [`Graviterra.Ties.fiber_count`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-optimal/TetraStereo/Partition.lean)
+- [`Graviterra.Ties.vertex_full`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-optimal/TetraStereo/Anti.lean)
+- [`Graviterra.Ties.anti_vertex`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-optimal/TetraStereo/Anti.lean)
+- [`Graviterra.Ties.positive_weights`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-optimal/TetraStereo/Anti.lean)
+- [`Graviterra.Ties.anti_positive`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-optimal/TetraStereo/Anti.lean)
+- [`Graviterra.Ties.sparse_rank_coefficients`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-optimal/TetraStereo/Optimal.lean)
+- [`Graviterra.Ties.sparse_coefficients`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-optimal/TetraStereo/Optimal.lean)
+- [`Graviterra.Ties.word_bound`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-optimal/TetraStereo/Optimal.lean)
+- [`Graviterra.Ties.exact_minima`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-optimal/TetraStereo/Optimal.lean)
+
+## The geometric criterion for parity extremizers
+
+[04-parity](https://github.com/graviterra/reconstruction-proofs/tree/654c1c689c39da5369dfa3bb295b27db235e8499/04-parity) · [Statements](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-parity/Challenge.lean) · [Provenance](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-parity/formalization.yaml) · [Comparator](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-parity/verification/report.json) · [Kernel replay](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-parity/verification/checker.log)
+
+- [`Graviterra.Criterion.noEarlier`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-parity/TetraStereo/Reverse.lean)
+- [`Graviterra.Criterion.reverse`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-parity/TetraStereo/Reverse.lean)
+- [`Graviterra.Criterion.hull_iff`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-parity/TetraStereo/Primal.lean)
+- [`Graviterra.Criterion.primal_iff`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-parity/TetraStereo/Primal.lean)
+- [`Graviterra.Criterion.forward`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-parity/TetraStereo/Proof.lean)
+- [`Graviterra.Criterion.characterization`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-parity/TetraStereo/Primal.lean)
+- [`Graviterra.Criterion.deadline`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-parity/TetraStereo/Primal.lean)
+- [`Graviterra.Criterion.next_cost`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-parity/TetraStereo/Primal.lean)
+- [`Graviterra.Frontier.premise_iff`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-parity/TetraStereo/Extremal.lean)
+- [`Graviterra.Frontier.strict_exit`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-parity/TetraStereo/Extremal.lean)
+- [`Graviterra.Frontier.upper_limit`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-parity/TetraStereo/Extremal.lean)
+- [`Graviterra.Frontier.H_iff`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-parity/TetraStereo/Extremal.lean)
+- [`Graviterra.Frontier.J_iff`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-parity/TetraStereo/Extremal.lean)
+- [`Graviterra.Frontier.every_rank_one`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-parity/TetraStereo/Numbers.lean)
+- [`Graviterra.Frontier.all_offsets`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-parity/TetraStereo/Numbers.lean)
+- [`Graviterra.Frontier.all_four`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-parity/TetraStereo/Numbers.lean)
+- [`Graviterra.Frontier.three_lower`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-parity/TetraStereo/Numbers.lean)
+- [`Graviterra.Frontier.two`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-parity/TetraStereo/Numbers.lean)
+
+## Planar forcing and determination extrema
+
+[04-planar](https://github.com/graviterra/reconstruction-proofs/tree/654c1c689c39da5369dfa3bb295b27db235e8499/04-planar) · [Statements](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-planar/Challenge.lean) · [Provenance](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-planar/formalization.yaml) · [Comparator](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-planar/verification/report.json) · [Kernel replay](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-planar/verification/checker.log)
+
+- [`Graviterra.Ties.planar_bound`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-planar/TetraStereo/Planar.lean)
+- [`Graviterra.Ties.planar_examples`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-planar/TetraStereo/Planar.lean)
+- [`Graviterra.Ties.planar_minima`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-planar/TetraStereo/Planar.lean)
+
+## Positive lengths for finite determining panels
+
+[04-positive](https://github.com/graviterra/reconstruction-proofs/tree/654c1c689c39da5369dfa3bb295b27db235e8499/04-positive) · [Statements](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-positive/Challenge.lean) · [Provenance](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-positive/formalization.yaml) · [Comparator](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-positive/verification/report.json) · [Kernel replay](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-positive/verification/checker.log)
+
+- [`Graviterra.Panel.replace_empty`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-positive/TetraStereo/Proof.lean)
+- [`Graviterra.Panel.transfer`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-positive/TetraStereo/Proof.lean)
+- [`Graviterra.Panel.ordinary_panels`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-positive/TetraStereo/Proof.lean)
+- [`Graviterra.Panel.forcing_panels`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-positive/TetraStereo/Proof.lean)
+- [`Graviterra.Panel.spare_panels`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-positive/TetraStereo/Proof.lean)
+
+## Quotient lattice contacts and the strict determinant obstruction
+
+[04-quotient](https://github.com/graviterra/reconstruction-proofs/tree/654c1c689c39da5369dfa3bb295b27db235e8499/04-quotient) · [Statements](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-quotient/Challenge.lean) · [Provenance](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-quotient/formalization.yaml) · [Comparator](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-quotient/verification/report.json) · [Kernel replay](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-quotient/verification/checker.log)
+
+- [`Graviterra.FirstWin.parity_descent`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-quotient/TetraStereo/Lift.lean)
+- [`Graviterra.FirstWin.cheap`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-quotient/TetraStereo/Lift.lean)
+- [`Graviterra.FirstWin.strict_min`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-quotient/TetraStereo/Contacts.lean)
+- [`Graviterra.FirstWin.lift_contacts`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-quotient/TetraStereo/Contacts.lean)
+- [`Graviterra.FirstWin.quotient_points`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-quotient/TetraStereo/Contacts.lean)
+- [`Graviterra.FirstWin.primitive_top`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-quotient/TetraStereo/Width.lean)
+- [`Graviterra.FirstWin.width`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-quotient/TetraStereo/Width.lean)
+- [`Graviterra.FirstWin.boundary`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-quotient/TetraStereo/Measure.lean)
+- [`Graviterra.FirstWin.volume_slab`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-quotient/TetraStereo/Measure.lean)
+- [`Graviterra.FirstWin.volume_body`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-quotient/TetraStereo/Measure.lean)
+- [`Graviterra.FirstWin.compact_packing`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-quotient/TetraStereo/Measure.lean)
+- [`Graviterra.FirstWin.pole_projection`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-quotient/TetraStereo/Faces.lean)
+- [`Graviterra.FirstWin.volume_zone`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-quotient/TetraStereo/Faces.lean)
+- [`Graviterra.FirstWin.zone_avoids`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-quotient/TetraStereo/Determinant.lean)
+- [`Graviterra.FirstWin.determinant_bound`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-quotient/TetraStereo/Determinant.lean)
+- [`Graviterra.FirstWin.simple_bound`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-quotient/TetraStereo/Index.lean)
+
+## The exact extremum with an affine first-layer constraint
+
+[04-rankprice](https://github.com/graviterra/reconstruction-proofs/tree/654c1c689c39da5369dfa3bb295b27db235e8499/04-rankprice) · [Statements](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-rankprice/Challenge.lean) · [Provenance](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-rankprice/formalization.yaml) · [Comparator](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-rankprice/verification/report.json) · [Kernel replay](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-rankprice/verification/checker.log)
+
+- [`Graviterra.RankPrice.upper_bound`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-rankprice/TetraStereo/RankPrice.lean)
+- [`Graviterra.RankPrice.attained`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-rankprice/TetraStereo/RankPrice.lean)
+- [`Graviterra.RankPrice.affine_optimum`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-rankprice/TetraStereo/RankPrice.lean)
+- [`Graviterra.RankPrice.six_probe_affine`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-rankprice/TetraStereo/RankPrice.lean)
+
+## Constructing efficient measurement panels in every dimension
+
+[04-realization](https://github.com/graviterra/reconstruction-proofs/tree/654c1c689c39da5369dfa3bb295b27db235e8499/04-realization) · [Statements](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-realization/Challenge.lean) · [Provenance](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-realization/formalization.yaml) · [Comparator](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-realization/verification/report.json) · [Kernel replay](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-realization/verification/checker.log)
+
+- [`Graviterra.Cyclic.even_count`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-realization/TetraStereo/Roots.lean)
+- [`Graviterra.Cyclic.alternating_count`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-realization/TetraStereo/Roots.lean)
+- [`Graviterra.Cyclic.patterns`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-realization/TetraStereo/Roots.lean)
+- [`Graviterra.Sign.signs`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-realization/TetraStereo/Sign.lean)
+- [`Graviterra.Sign.margin`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-realization/TetraStereo/Sign.lean)
+- [`Graviterra.Sign.polynomial`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-realization/TetraStereo/Sign.lean)
+- [`Graviterra.Ties.moment_realization`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-realization/TetraStereo/Moment.lean)
+- [`Graviterra.Ties.signed_selection`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-realization/TetraStereo/Actual.lean)
+- [`Graviterra.Ties.vertex_realization`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-realization/TetraStereo/Actual.lean)
+- [`Graviterra.Ties.panels_exist`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-realization/TetraStereo/Actual.lean)
+- [`Graviterra.Ties.cyclic_minima`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-realization/TetraStereo/Actual.lean)
+
+## Two-parity obstructions at simple four-dimensional tops
+
+[04-residual](https://github.com/graviterra/reconstruction-proofs/tree/654c1c689c39da5369dfa3bb295b27db235e8499/04-residual) · [Statements](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-residual/Challenge.lean) · [Provenance](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-residual/formalization.yaml) · [Comparator](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-residual/verification/report.json) · [Kernel replay](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-residual/verification/checker.log)
+
+- [`Graviterra.Simple.residual_exclusion`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-residual/TetraStereo/Residual.lean)
+- [`Graviterra.Simple.contacts_exclusion`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-residual/TetraStereo/Bridge.lean)
+
+## Small cyclic lattice representatives and budget layers
+
+[04-residues](https://github.com/graviterra/reconstruction-proofs/tree/654c1c689c39da5369dfa3bb295b27db235e8499/04-residues) · [Statements](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-residues/Challenge.lean) · [Provenance](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-residues/formalization.yaml) · [Comparator](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-residues/verification/report.json) · [Kernel replay](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-residues/verification/checker.log)
+
+- [`Graviterra.Residues.cover`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-residues/TetraStereo/Classes.lean)
+- [`Graviterra.Residues.catalogue`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-residues/TetraStereo/Classes.lean)
+- [`Graviterra.Residues.all_shifts`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-residues/TetraStereo/Classes.lean)
+- [`Graviterra.Residues.canonical_layers`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-residues/TetraStereo/Layers.lean)
+
+## Rigidity of the first wins at even budgets
+
+[04-rigidity](https://github.com/graviterra/reconstruction-proofs/tree/654c1c689c39da5369dfa3bb295b27db235e8499/04-rigidity) · [Statements](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-rigidity/Challenge.lean) · [Provenance](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-rigidity/formalization.yaml) · [Comparator](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-rigidity/verification/report.json) · [Kernel replay](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-rigidity/verification/checker.log)
+
+- [`Graviterra.Rigidity.rigid`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-rigidity/TetraStereo/Rigidity.lean)
+- [`Graviterra.Rigidity.expose`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-rigidity/TetraStereo/Expose.lean)
+- [`Graviterra.Rigidity.strict_rows`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-rigidity/TetraStereo/Expose.lean)
+- [`Graviterra.Rigidity.count`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-rigidity/TetraStereo/Physical.lean)
+- [`Graviterra.Rigidity.rank`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-rigidity/TetraStereo/Physical.lean)
+- [`Graviterra.Rigidity.physical_rigid`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-rigidity/TetraStereo/Physical.lean)
+- [`Graviterra.Rigidity.sharp`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-rigidity/TetraStereo/Physical.lean)
+
+## The exact four-probe maximum at seven copies
+
+[04-seven](https://github.com/graviterra/reconstruction-proofs/tree/654c1c689c39da5369dfa3bb295b27db235e8499/04-seven) · [Statements](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-seven/Challenge.lean) · [Provenance](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-seven/formalization.yaml) · [Comparator](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-seven/verification/report.json) · [Kernel replay](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-seven/verification/checker.log)
+
+- [`Graviterra.Four.at_seven`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-seven/TetraStereo/Seven.lean)
+
+## Two six-profile lists attain the factor of two
+
+[04-sharpbudget](https://github.com/graviterra/reconstruction-proofs/tree/654c1c689c39da5369dfa3bb295b27db235e8499/04-sharpbudget) · [Statements](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-sharpbudget/Challenge.lean) · [Provenance](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-sharpbudget/formalization.yaml) · [Comparator](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-sharpbudget/verification/report.json) · [Kernel replay](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-sharpbudget/verification/checker.log)
+
+- [`Graviterra.Double.maxima`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-sharpbudget/TetraStereo/Six.lean)
+- [`Graviterra.Double.six_ready`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-sharpbudget/TetraStereo/Ratio.lean)
+- [`Graviterra.Double.agreement`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-sharpbudget/TetraStereo/Ratio.lean)
+- [`Graviterra.Double.disagreement`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-sharpbudget/TetraStereo/Ratio.lean)
+- [`Graviterra.Double.exact_ratio`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-sharpbudget/TetraStereo/Ratio.lean)
+
+## Anchor cell reduction for simple four-dimensional tops, part 1 of 12
+
+[04-sieve00](https://github.com/graviterra/reconstruction-proofs/tree/654c1c689c39da5369dfa3bb295b27db235e8499/04-sieve00) · [Statements](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-sieve00/Challenge.lean) · [Provenance](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-sieve00/formalization.yaml) · [Comparator](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-sieve00/verification/report.json) · [Kernel replay](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-sieve00/verification/checker.log)
+
+- [`Graviterra.Sieve.sieve00`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-sieve00/TetraStereo/All0.lean)
+
+## Anchor cell reduction for simple four-dimensional tops, part 2 of 12
+
+[04-sieve01](https://github.com/graviterra/reconstruction-proofs/tree/654c1c689c39da5369dfa3bb295b27db235e8499/04-sieve01) · [Statements](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-sieve01/Challenge.lean) · [Provenance](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-sieve01/formalization.yaml) · [Comparator](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-sieve01/verification/report.json) · [Kernel replay](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-sieve01/verification/checker.log)
+
+- [`Graviterra.Sieve.sieve01`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-sieve01/TetraStereo/All1.lean)
+
+## Anchor cell reduction for simple four-dimensional tops, part 3 of 12
+
+[04-sieve02](https://github.com/graviterra/reconstruction-proofs/tree/654c1c689c39da5369dfa3bb295b27db235e8499/04-sieve02) · [Statements](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-sieve02/Challenge.lean) · [Provenance](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-sieve02/formalization.yaml) · [Comparator](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-sieve02/verification/report.json) · [Kernel replay](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-sieve02/verification/checker.log)
+
+- [`Graviterra.Sieve.sieve02`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-sieve02/TetraStereo/All2.lean)
+
+## Anchor cell reduction for simple four-dimensional tops, part 4 of 12
+
+[04-sieve03](https://github.com/graviterra/reconstruction-proofs/tree/654c1c689c39da5369dfa3bb295b27db235e8499/04-sieve03) · [Statements](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-sieve03/Challenge.lean) · [Provenance](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-sieve03/formalization.yaml) · [Comparator](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-sieve03/verification/report.json) · [Kernel replay](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-sieve03/verification/checker.log)
+
+- [`Graviterra.Sieve.sieve03`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-sieve03/TetraStereo/All3.lean)
+
+## Anchor cell reduction for simple four-dimensional tops, part 5 of 12
+
+[04-sieve04](https://github.com/graviterra/reconstruction-proofs/tree/654c1c689c39da5369dfa3bb295b27db235e8499/04-sieve04) · [Statements](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-sieve04/Challenge.lean) · [Provenance](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-sieve04/formalization.yaml) · [Comparator](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-sieve04/verification/report.json) · [Kernel replay](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-sieve04/verification/checker.log)
+
+- [`Graviterra.Sieve.sieve04`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-sieve04/TetraStereo/All4.lean)
+
+## Anchor cell reduction for simple four-dimensional tops, part 6 of 12
+
+[04-sieve05](https://github.com/graviterra/reconstruction-proofs/tree/654c1c689c39da5369dfa3bb295b27db235e8499/04-sieve05) · [Statements](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-sieve05/Challenge.lean) · [Provenance](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-sieve05/formalization.yaml) · [Comparator](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-sieve05/verification/report.json) · [Kernel replay](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-sieve05/verification/checker.log)
+
+- [`Graviterra.Sieve.sieve05`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-sieve05/TetraStereo/All5.lean)
+
+## Anchor cell reduction for simple four-dimensional tops, part 7 of 12
+
+[04-sieve06](https://github.com/graviterra/reconstruction-proofs/tree/654c1c689c39da5369dfa3bb295b27db235e8499/04-sieve06) · [Statements](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-sieve06/Challenge.lean) · [Provenance](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-sieve06/formalization.yaml) · [Comparator](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-sieve06/verification/report.json) · [Kernel replay](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-sieve06/verification/checker.log)
+
+- [`Graviterra.Sieve.sieve06`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-sieve06/TetraStereo/All6.lean)
+
+## Anchor cell reduction for simple four-dimensional tops, part 8 of 12
+
+[04-sieve07](https://github.com/graviterra/reconstruction-proofs/tree/654c1c689c39da5369dfa3bb295b27db235e8499/04-sieve07) · [Statements](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-sieve07/Challenge.lean) · [Provenance](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-sieve07/formalization.yaml) · [Comparator](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-sieve07/verification/report.json) · [Kernel replay](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-sieve07/verification/checker.log)
+
+- [`Graviterra.Sieve.sieve07`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-sieve07/TetraStereo/All7.lean)
+
+## Anchor cell reduction for simple four-dimensional tops, part 9 of 12
+
+[04-sieve08](https://github.com/graviterra/reconstruction-proofs/tree/654c1c689c39da5369dfa3bb295b27db235e8499/04-sieve08) · [Statements](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-sieve08/Challenge.lean) · [Provenance](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-sieve08/formalization.yaml) · [Comparator](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-sieve08/verification/report.json) · [Kernel replay](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-sieve08/verification/checker.log)
+
+- [`Graviterra.Sieve.sieve08`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-sieve08/TetraStereo/All8.lean)
+
+## Anchor cell reduction for simple four-dimensional tops, part 10 of 12
+
+[04-sieve09](https://github.com/graviterra/reconstruction-proofs/tree/654c1c689c39da5369dfa3bb295b27db235e8499/04-sieve09) · [Statements](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-sieve09/Challenge.lean) · [Provenance](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-sieve09/formalization.yaml) · [Comparator](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-sieve09/verification/report.json) · [Kernel replay](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-sieve09/verification/checker.log)
+
+- [`Graviterra.Sieve.sieve09`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-sieve09/TetraStereo/All9.lean)
+
+## Anchor cell reduction for simple four-dimensional tops, part 11 of 12
+
+[04-sieve10](https://github.com/graviterra/reconstruction-proofs/tree/654c1c689c39da5369dfa3bb295b27db235e8499/04-sieve10) · [Statements](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-sieve10/Challenge.lean) · [Provenance](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-sieve10/formalization.yaml) · [Comparator](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-sieve10/verification/report.json) · [Kernel replay](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-sieve10/verification/checker.log)
+
+- [`Graviterra.Sieve.sieve10`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-sieve10/TetraStereo/All10.lean)
+
+## Anchor cell reduction for simple four-dimensional tops, part 12 of 12
+
+[04-sieve11](https://github.com/graviterra/reconstruction-proofs/tree/654c1c689c39da5369dfa3bb295b27db235e8499/04-sieve11) · [Statements](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-sieve11/Challenge.lean) · [Provenance](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-sieve11/formalization.yaml) · [Comparator](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-sieve11/verification/report.json) · [Kernel replay](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-sieve11/verification/checker.log)
+
+- [`Graviterra.Sieve.sieve11`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-sieve11/TetraStereo/All11.lean)
+
+## The exact four-probe maximum at six copies
+
+[04-six](https://github.com/graviterra/reconstruction-proofs/tree/654c1c689c39da5369dfa3bb295b27db235e8499/04-six) · [Statements](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-six/Challenge.lean) · [Provenance](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-six/formalization.yaml) · [Comparator](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-six/verification/report.json) · [Kernel replay](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-six/verification/checker.log)
+
+- [`Graviterra.Four.at_six`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-six/TetraStereo/Six.lean)
+
+## Spare capacity for lists no larger than the dimension
+
+[04-small](https://github.com/graviterra/reconstruction-proofs/tree/654c1c689c39da5369dfa3bb295b27db235e8499/04-small) · [Statements](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-small/Challenge.lean) · [Provenance](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-small/formalization.yaml) · [Comparator](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-small/verification/report.json) · [Kernel replay](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-small/verification/checker.log)
+
+- [`Graviterra.Facets.basic_cost`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-small/TetraStereo/Minimum.lean)
+- [`Graviterra.Facets.sharp_example`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-small/TetraStereo/Minimum.lean)
+- [`Graviterra.Facets.spare_minima`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-small/TetraStereo/Minimum.lean)
+
+## Small-index superlattices of the empty four-dimensional simplex
+
+[04-small-index](https://github.com/graviterra/reconstruction-proofs/tree/654c1c689c39da5369dfa3bb295b27db235e8499/04-small-index) · [Statements](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-small-index/Challenge.lean) · [Provenance](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-small-index/formalization.yaml) · [Comparator](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-small-index/verification/report.json) · [Kernel replay](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-small-index/verification/checker.log)
+
+- [`Graviterra.SmallIndex.quotient_card`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-small-index/TetraStereo/Cyclic.lean)
+- [`Graviterra.SmallIndex.no_two_exponent`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-small-index/TetraStereo/Cyclic.lean)
+- [`Graviterra.SmallIndex.cyclic`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-small-index/TetraStereo/Cyclic.lean)
+- [`Graviterra.SmallIndex.generator`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-small-index/TetraStereo/Cyclic.lean)
+- [`Graviterra.SmallIndex.rows`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-small-index/TetraStereo/Cyclic.lean)
+
+## A sharp four-probe threshold and classification for smooth tops
+
+[04-smooth](https://github.com/graviterra/reconstruction-proofs/tree/654c1c689c39da5369dfa3bb295b27db235e8499/04-smooth) · [Statements](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-smooth/Challenge.lean) · [Provenance](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-smooth/formalization.yaml) · [Comparator](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-smooth/verification/report.json) · [Kernel replay](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-smooth/verification/checker.log)
+
+- [`Graviterra.Models.parity_slots`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-smooth/TetraStereo/SmoothFrame.lean)
+- [`Graviterra.Models.cover`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-smooth/TetraStereo/SmoothFrame.lean)
+- [`Graviterra.Models.costs`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-smooth/TetraStereo/SmoothFrame.lean)
+- [`Graviterra.Models.empty_hull`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-smooth/TetraStereo/SmoothHull.lean)
+- [`Graviterra.Models.primitive`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-smooth/TetraStereo/SmoothScores.lean)
+- [`Graviterra.Models.exposure`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-smooth/TetraStereo/SmoothScores.lean)
+- [`Graviterra.Models.minimum`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-smooth/TetraStereo/SmoothScores.lean)
+- [`Graviterra.Models.realize`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-smooth/TetraStereo/SmoothScores.lean)
+- [`Graviterra.Models.orthant`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-smooth/TetraStereo/SmoothCone.lean)
+- [`Graviterra.Models.rays`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-smooth/TetraStereo/SmoothCone.lean)
+- [`Graviterra.Models.at_top`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-smooth/TetraStereo/SmoothCone.lean)
+- [`Graviterra.Models.basis_expansion`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-smooth/TetraStereo/SmoothCone.lean)
+- [`Graviterra.Models.rigidity`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-smooth/TetraStereo/SmoothRigid.lean)
+- [`Graviterra.Models.inequivalent`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-smooth/TetraStereo/SmoothRigid.lean)
+- [`Graviterra.Models.geometric`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-smooth/TetraStereo/SmoothGeom.lean)
+- [`Graviterra.Smooth.lower`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-smooth/TetraStereo/Result.lean)
+- [`Graviterra.Smooth.identify`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-smooth/TetraStereo/Result.lean)
+- [`Graviterra.Smooth.frame`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-smooth/TetraStereo/Result.lean)
+- [`Graviterra.Smooth.sharp`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-smooth/TetraStereo/Result.lean)
+
+## Three independent wins and strict integer priorities at every prefix
+
+[04-strict](https://github.com/graviterra/reconstruction-proofs/tree/654c1c689c39da5369dfa3bb295b27db235e8499/04-strict) · [Statements](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-strict/Challenge.lean) · [Provenance](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-strict/formalization.yaml) · [Comparator](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-strict/verification/report.json) · [Kernel replay](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-strict/verification/checker.log)
+
+- [`Graviterra.Scores.refine_order`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-strict/TetraStereo/Proof.lean)
+- [`Graviterra.Scores.strict_anti`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-strict/TetraStereo/Proof.lean)
+- [`Graviterra.Scores.all_prefixes`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-strict/TetraStereo/Proof.lean)
+- [`Graviterra.Tables.three_marks`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-strict/TetraStereo/Proof.lean)
+
+## Integer certificates for first-winning words
+
+[04-tables](https://github.com/graviterra/reconstruction-proofs/tree/654c1c689c39da5369dfa3bb295b27db235e8499/04-tables) · [Statements](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-tables/Challenge.lean) · [Provenance](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-tables/formalization.yaml) · [Comparator](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-tables/verification/report.json) · [Kernel replay](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-tables/verification/checker.log)
+
+- [`Graviterra.Tables.fourteen_verified`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-tables/TetraStereo/Examples.lean)
+- [`Graviterra.Tables.thirteen_verified`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-tables/TetraStereo/Examples.lean)
+- [`Graviterra.Tables.fiftyEight_verified`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-tables/TetraStereo/Examples.lean)
+- [`Graviterra.Tables.fiftyNine_verified`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-tables/TetraStereo/Examples.lean)
+- [`Graviterra.Tables.sixtyTwo_verified`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-tables/TetraStereo/Examples.lean)
+- [`Graviterra.Tables.rankFour_verified`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-tables/TetraStereo/Examples.lean)
+- [`Graviterra.Tables.fiftyThree_verified`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-tables/TetraStereo/Examples.lean)
+- [`Graviterra.Tables.earlier_verified`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-tables/TetraStereo/Examples.lean)
+- [`Graviterra.Tables.fortyThree_verified`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-tables/TetraStereo/Examples.lean)
+- [`Graviterra.Tables.budget1_verified`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-tables/TetraStereo/Examples.lean)
+- [`Graviterra.Tables.budget2_verified`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-tables/TetraStereo/Examples.lean)
+- [`Graviterra.Tables.budget3_verified`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-tables/TetraStereo/Examples.lean)
+- [`Graviterra.Tables.budget4_verified`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-tables/TetraStereo/Examples.lean)
+- [`Graviterra.Tables.budget5_verified`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-tables/TetraStereo/Examples.lean)
+- [`Graviterra.Tables.budget6_verified`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-tables/TetraStereo/Examples.lean)
+- [`Graviterra.Tables.budget8_verified`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-tables/TetraStereo/Examples.lean)
+- [`Graviterra.Tables.budget9_verified`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-tables/TetraStereo/Examples.lean)
+- [`Graviterra.Tables.budget10_verified`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-tables/TetraStereo/Examples.lean)
+- [`Graviterra.Tables.budget11_verified`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-tables/TetraStereo/Examples.lean)
+
+## A direct lattice proof for three probes
+
+[04-three](https://github.com/graviterra/reconstruction-proofs/tree/654c1c689c39da5369dfa3bb295b27db235e8499/04-three) · [Statements](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-three/Challenge.lean) · [Provenance](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-three/formalization.yaml) · [Comparator](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-three/verification/report.json) · [Kernel replay](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-three/verification/checker.log)
+
+- [`Graviterra.Circuit.covariance`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-three/TetraStereo/Covariance.lean)
+- [`Graviterra.Frontier.contact_empty`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-three/TetraStereo/EmptyContacts.lean)
+- [`Graviterra.Frontier.sector_circuit`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-three/TetraStereo/Circuit.lean)
+- [`Graviterra.Frontier.six_placed`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-three/TetraStereo/Arrange.lean)
+- [`Graviterra.Frontier.sectors`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-three/TetraStereo/Sectors.lean)
+- [`Graviterra.Frontier.contact_law`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-three/TetraStereo/Three.lean)
+- [`Graviterra.Frontier.no_six`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-three/TetraStereo/Three.lean)
+- [`Graviterra.Frontier.direct_bound`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-three/TetraStereo/Three.lean)
+- [`Graviterra.Frontier.three_exact`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-three/TetraStereo/Three.lean)
+- [`Graviterra.Frontier.three_constant`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-three/TetraStereo/Three.lean)
+
+## Exact savings from ties in measurements of finite profile lists
+
+[04-ties](https://github.com/graviterra/reconstruction-proofs/tree/654c1c689c39da5369dfa3bb295b27db235e8499/04-ties) · [Statements](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-ties/Challenge.lean) · [Provenance](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-ties/formalization.yaml) · [Comparator](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-ties/verification/report.json) · [Kernel replay](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-ties/verification/checker.log)
+
+- [`Graviterra.Ties.measurement_counts`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-ties/TetraStereo/TieResults.lean)
+
+## Stabilization by changes of integral cost
+
+[04-transport](https://github.com/graviterra/reconstruction-proofs/tree/654c1c689c39da5369dfa3bb295b27db235e8499/04-transport) · [Statements](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-transport/Challenge.lean) · [Provenance](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-transport/formalization.yaml) · [Comparator](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-transport/verification/report.json) · [Kernel replay](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-transport/verification/checker.log)
+
+- [`Graviterra.Cost.first`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-transport/TetraStereo/First.lean)
+- [`Graviterra.Cost.transport`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-transport/TetraStereo/Transport.lean)
+- [`Graviterra.Cost.stabilization`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-transport/TetraStereo/Stability.lean)
+- [`Graviterra.Cost.realize`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-transport/TetraStereo/Cost.lean)
+- [`Graviterra.Cost.move`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-transport/TetraStereo/Move.lean)
+
+## The vertex formulation for optimal measurements
+
+[04-vertices](https://github.com/graviterra/reconstruction-proofs/tree/654c1c689c39da5369dfa3bb295b27db235e8499/04-vertices) · [Statements](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-vertices/Challenge.lean) · [Provenance](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-vertices/formalization.yaml) · [Comparator](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-vertices/verification/report.json) · [Kernel replay](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-vertices/verification/checker.log)
+
+- [`Graviterra.Ties.rank_iff`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-vertices/TetraStereo/Vertices.lean)
+- [`Graviterra.Ties.forcing_vertices`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-vertices/TetraStereo/Vertices.lean)
+- [`Graviterra.Ties.recovery_vertices`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-vertices/TetraStereo/Vertices.lean)
+- [`Graviterra.Ties.envelope_bounds`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-vertices/TetraStereo/Vertices.lean)
+- [`Graviterra.Ties.tighten`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-vertices/TetraStereo/Vertices.lean)
+- [`Graviterra.Ties.envelope_reduction`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-vertices/TetraStereo/Vertices.lean)
+- [`Graviterra.Ties.base_bound`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-vertices/TetraStereo/Vertices.lean)
+- [`Graviterra.Ties.base_examples`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-vertices/TetraStereo/Vertices.lean)
+- [`Graviterra.Ties.small_minima`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-vertices/TetraStereo/Vertices.lean)
+- [`Graviterra.Ties.cyclic_reduction`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-vertices/TetraStereo/Vertices.lean)
+
+## The three-probe obstruction in two lattice planes
+
+[04-width](https://github.com/graviterra/reconstruction-proofs/tree/654c1c689c39da5369dfa3bb295b27db235e8499/04-width) · [Statements](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-width/Challenge.lean) · [Provenance](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-width/formalization.yaml) · [Comparator](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-width/verification/report.json) · [Kernel replay](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-width/verification/checker.log)
+
+- [`Graviterra.Frontier.no_width`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-width/TetraStereo/Width.lean)
+- [`Graviterra.Frontier.vertices`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-width/TetraStereo/Width.lean)
+- [`Graviterra.Frontier.three_upper`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-width/TetraStereo/Width.lean)

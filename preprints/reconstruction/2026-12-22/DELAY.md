@@ -1,12 +1,12 @@
 # Integer delay under unequal gains
 
-**Michael J Reale, Ph.D. and ChatGPT Astra (AI)** · Graviterra · 22 December 2026
+**Michael J Reale, Ph.D. and ChatGPT Astra (AI)** · Graviterra · 23 December 2026
 
 [Series](README.md) · [Paper 5](delay/article.pdf) · [Formal targets](palomar/delay.md) · [Gap theorem](research/delay-dichotomy/amplification.md)
 
-**The universal equality remains open.** Paper 5 gives an exact finite criterion for a specified graph, a strong bound on all forests and an obstruction to a proposed proof on general graphs. The obstruction concerns the proof certificate. The example still satisfies the conjectured inequality.
+**The unrestricted equality $M=P$ is proved.** The separate paper [Integer delay](https://hexagonmath.org/2612.06621v1) and its [Lean proof](https://github.com/graviterra/mathematics/tree/95ee6f9ea5f17c69b340275c7c0a0652d7a280b3) settle the minimum length question. Paper 5 gives a simultaneous bound for each particular winning word, even when pair exclusions are tested only on subsets of the positions in that word.
 
-The [cut supplement](CUTS.md) gives a necessary condition on every cut simultaneously in a smallest counterexample to an equivalent priced problem. It also treats a cyclic instance that defeats the integer split certificate. These are written arguments outside the current Lean comparison.
+The [cut supplement](CUTS.md) gives a necessary condition on all cuts at once in a hypothetical smallest counterexample to a priced formulation. It also treats a cyclic instance that defeats the integer split certificate. See the [formal coverage](COVERAGE.md).
 
 ## The question
 
@@ -18,13 +18,17 @@ $$
 
 The ordered table realizes $P$. Its optimum real margin is $1/P$, which is also the best possible over all legal tables. A strictly positive integer-word score may be arbitrarily small, so the margin bound alone does not give $M\ge P$.
 
-If every score must be **at least an integer $t$**, the answer for all graphs is exactly $tP$. Normalize a word of positive length $n$ to obtain $t/n\le 1/P$. Repeat the ordered word $t$ times for equality, using the empty word at zero. The [formal result](research/graph-margin/TetraStereo/Replication/GraphExtrema.lean) and [pentagon with delay 28](research/graph-margin/TetraStereo/Replication/GraphPentagon.lean) are included in Section 11. Strict positivity without a fixed target is the remaining question.
+If every score must be **at least a nonnegative integer $t$**, the answer for all graphs is exactly $tP$. Normalize a word of positive length $n$ to obtain $t/n\le 1/P$. Repeat the ordered word $t$ times for equality, using the empty word at zero. The [formal result](research/graph-margin/TetraStereo/Replication/GraphExtrema.lean) and [pentagon with delay 28](research/graph-margin/TetraStereo/Replication/GraphPentagon.lean) are included in Section 11.
 
 ## What is proved
 
+**Theorem 18 in Paper 5** applies to any finite graph. Suppose that gains are at most one, each position is positive on at most one row, and each total strictly exceeds its nonnegative integer threshold. Test each pair on subsets of the given positions of size at most $q_{ij}+1$. No position can be reused in a test. For each row sort its positive gains in descending order and take the shortest prefix exceeding its threshold plus losses from positions hitting neighbors. One distribution on orders bounds every expected count by the corresponding prefix length. It need not realize prescribed edge probabilities. See the [subset theorem](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/05-subsets/Challenge.lean).
+
+### Earlier steps in the argument
+
 * The [formal margin theorem](research/quantitative-extensions/graph.md) also gives $M=P$ when positive gains within each row are constant. Prior unrestricted cases include bipartite support, weighted triangles, a [six-vertex example](research/unrestricted-delay/counting.md) with $P=44$, [arbitrarily weighted odd cycles and complete graphs with one heavier edge](research/delay-dichotomy/README.md).
 * The [dichotomy](research/delay-dichotomy/amplification.md) shows that even one strict counterexample forces unbounded additive gaps under a one-vertex enlargement with varying weights. It also makes the universal assertion equivalent to the version with prices and demands.
-* **Theorem 17 in Paper 5** proves the stronger version on forests. Give row $i$ a nonnegative integer threshold $r_i$, replace the initial one by $1+r_i$ and let $N_i$ count the positions positive on that row. Every legal word beating all thresholds admits a single distribution on orders with $\mathbb E x_i(f)\le N_i$ simultaneously for all $i$. Thus for each nonnegative price vector there is an order costing at most the word’s hit cost. The order may depend on the prices. The ordinary forest equality was known from the bipartite result. The simultaneous statement is the advance.
+* **Theorem 17 in Paper 5** proves the stronger version on forests. Give row $i$ a nonnegative integer threshold $r_i$, replace the initial one by $1+r_i$ and let $N_i$ count the positions positive on that row. Every legal word beating all thresholds admits a single distribution on orders with $\mathbb E x_i(f)\le N_i$ simultaneously for all $i$. Thus for each nonnegative price vector there is an order costing at most the word’s hit cost. The order may depend on the prices. The ordinary forest equality was known from the bipartite result. Theorem 18 extends this simultaneous conclusion beyond forests.
 * **Theorem 15** gives an exact test on a star. Put $b_i=1+r_i$ and $c_i=(N_i-b_i)/q_i$ for each leaf of the center $C$. For budgets $N\ge b$ an order distribution as above exists exactly when
 $$
 \int_0^{N_C} \frac{du}{b_C+\sum_{i:\,c_i<u}q_i b_i}\ge1.
@@ -61,4 +65,4 @@ The prefix inequality still guarantees nonemptiness, and the same closed-graph a
 
 On a bipartite graph one common uniform variable $U$ realizes the nested laws by taking a left-to-right arrow exactly when $U<p_{ij}$ for its left endpoint $i$. This resolves acyclicity. It leaves a correlation problem. A three-edge path directed successively right, left and right with three marginal probabilities $3/4$ occurs for $1/4<U<3/4$, with probability $1/2$ exceeding $(3/4)^3$. This example concerns the sampling rule alone. It supplies no counterexample to the graph inequality. On an odd cycle, nested incident events need not even admit joint sampling, as seen when all probabilities are one half.
 
-The split obstruction, star criterion, forest theorem and cycle discussion are written arguments. The [Lean target index](palomar/delay.md) lists the earlier formal results separately.
+The [Lean target index](palomar/delay.md) links the split obstruction, star criterion, forest result, cycle examples and general subset theorem to their comparison statements.

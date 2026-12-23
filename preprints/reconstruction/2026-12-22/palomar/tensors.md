@@ -1,39 +1,65 @@
-# Sharp reconstruction from tensor powers and projector moments
+# Graviterra · Sharp reconstruction from tensor powers and projector moments
 
-**Michael J Reale, Ph.D. and ChatGPT Astra (AI)** · Graviterra · 22 December 2026
+**Michael J Reale, Ph.D. and ChatGPT Astra (AI)** · Graviterra · 23 December 2026
 
-[Collection](../README.md) · [Manuscript](../tensors/article.pdf) · [Registration overview](README.md) · [Source checksums](tensors.sha256)
+[Paper 6](../tensors/article.pdf) · [Coverage](../COVERAGE.md) · [Series](README.md) · [Source digests](tensors.sha256)
 
-## Verified Lean 4.37.1 project
+This paper has 53 compared declarations in 1 project. Each declaration below links directly to its proof source. The independent statement files specify the complete hypotheses.
 
-[65bde71894fac248a973b0425136eba18bdd3d41](https://github.com/graviterra/mathematics/tree/65bde71894fac248a973b0425136eba18bdd3d41)
+## Sharp reconstruction from tensor powers and projector moments
 
-[Statement](https://github.com/graviterra/mathematics/blob/65bde71894fac248a973b0425136eba18bdd3d41/Challenge.lean) · [Proof](https://github.com/graviterra/mathematics/blob/65bde71894fac248a973b0425136eba18bdd3d41/TetraStereo/Proof.lean) · [Metadata](https://github.com/graviterra/mathematics/blob/65bde71894fac248a973b0425136eba18bdd3d41/formalization.yaml) · [Comparison](https://github.com/graviterra/mathematics/blob/65bde71894fac248a973b0425136eba18bdd3d41/verification/report.json) · [Source archive](https://github.com/graviterra/mathematics/archive/65bde71894fac248a973b0425136eba18bdd3d41.zip)
+[06-tensors](https://github.com/graviterra/reconstruction-proofs/tree/654c1c689c39da5369dfa3bb295b27db235e8499/06-tensors) · [Statements](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/06-tensors/Challenge.lean) · [Provenance](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/06-tensors/formalization.yaml) · [Comparator](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/06-tensors/verification/report.json) · [Kernel replay](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/06-tensors/verification/checker.log)
 
-**Section 2, finite-family case of Theorem 1 and classification by maximal members**
-
-Let S be a finite nonempty family of subspaces over any field. For any degree at least the number of inclusion-maximal members of S, the tensor power of C lies in the sum of the tensor powers of the members of S exactly when a member contains C. Two nonempty finite families have identical sums at all positive degrees exactly when their maximal members coincide. The ambient vector space can have arbitrary dimension.
-
-* `Graviterra.TensorDetection.finite_recovery`
-* `Graviterra.TensorDetection.finite_classification`
-
-The proof constructs tensor powers as free modules on tuples modulo the multilinearity relations. The empty family and the singleton family consisting of the zero subspace have the same positive-degree record. The sharpness constructions, bounds against unrestricted competitors and projector moment results are outside this comparison.
-
-Local Comparator accepted the independent statement comparison, axiom check and all three kernel checks. This record contains no Palomar registration.
-
-## Earlier Lean 4.28.0 research targets
-
-Separate the field-independent subspace order theorem from the real projector statement. State support bounds, finite index hypotheses and the convention distinguishing an empty family from a singleton zero subspace.
-
-The following list records the earlier research plan. Its declarations can differ in formulation and scope from the checked statements above.
-
-| Existing declaration | Exact source | Local dependency count including target |
-|---|---|---:|
-| `Graviterra.TensorDetection.finite_classification` | [TensorDetection, line 80](../research/gaussian-intrinsic/formal/TetraStereo/Gaussian/TensorDetection.lean#L80) · [Stereolib](https://github.com/graviterra/stereolib/blob/416ef296bbcfe1cd9a39bcbd6043dd874c7225f2/TetraStereo/Gaussian/TensorDetection.lean#L80) | 5 |
-| `Graviterra.TensorDetection.two_families` | [TensorDetectionTwoFamilies, line 57](../research/gaussian-intrinsic/formal/TetraStereo/Gaussian/TensorDetectionTwoFamilies.lean#L57) · [Stereolib](https://github.com/graviterra/stereolib/blob/416ef296bbcfe1cd9a39bcbd6043dd874c7225f2/TetraStereo/Gaussian/TensorDetectionTwoFamilies.lean#L57) | 7 |
-| `Graviterra.TensorDetection.Law.Projection.operator_recovery` | [TensorDetectionOperator, line 84](../research/gaussian-intrinsic/formal/TetraStereo/Gaussian/TensorDetectionOperator.lean#L84) · [Stereolib](https://github.com/graviterra/stereolib/blob/416ef296bbcfe1cd9a39bcbd6043dd874c7225f2/TetraStereo/Gaussian/TensorDetectionOperator.lean#L84) | 10 |
-| `Graviterra.TensorDetection.Law.Projection.prescribed` | [TensorDetectionLawSharp, line 21](../research/gaussian-intrinsic/formal/TetraStereo/Gaussian/TensorDetectionLawSharp.lean#L21) · [Stereolib](https://github.com/graviterra/stereolib/blob/416ef296bbcfe1cd9a39bcbd6043dd874c7225f2/TetraStereo/Gaussian/TensorDetectionLawSharp.lean#L21) | 11 |
-
-## Source inventory
-
-The union of local dependencies contains **20 modules** and 1,644 lines on Lean 4.28.0, counted once each. The [checksums](tensors.sha256) use repository-root paths. Some dependencies serve several papers. The index covers the selected statements, so additional examples and lemmas may be outside this list.
+- [`Graviterra.TensorDetection.empty_eq_zero`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/06-tensors/TetraStereo/Proof.lean)
+- [`Graviterra.TensorDetection.adjunction`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/06-tensors/TetraStereo/Proof.lean)
+- [`Graviterra.TensorDetection.recover`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/06-tensors/TetraStereo/Proof.lean)
+- [`Graviterra.TensorDetection.degree_le`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/06-tensors/TetraStereo/Proof.lean)
+- [`Graviterra.TensorDetection.degree_eq`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/06-tensors/TetraStereo/Proof.lean)
+- [`Graviterra.TensorDetection.decode_grades`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/06-tensors/TetraStereo/Proof.lean)
+- [`Graviterra.TensorDetection.closure_record`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/06-tensors/TetraStereo/Proof.lean)
+- [`Graviterra.TensorDetection.finite_recovery`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/06-tensors/TetraStereo/Proof.lean)
+- [`Graviterra.TensorDetection.finite_classification`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/06-tensors/TetraStereo/Proof.lean)
+- [`Graviterra.TensorDetection.two_families`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/06-tensors/TetraStereo/Proof.lean)
+- [`Graviterra.TensorDetection.fresh`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/06-tensors/TetraStereo/Paper.lean)
+- [`Graviterra.TensorDetection.closure`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/06-tensors/TetraStereo/Paper.lean)
+- [`Graviterra.TensorDetection.greatest`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/06-tensors/TetraStereo/Paper.lean)
+- [`Graviterra.TensorDetection.unrestricted`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/06-tensors/TetraStereo/Paper.lean)
+- [`Graviterra.TensorDetection.finiteFamilyCriterion`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/06-tensors/TetraStereo/Paper.lean)
+- [`Graviterra.TensorDetection.Law.Projection.recover`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/06-tensors/TetraStereo/Proof.lean)
+- [`Graviterra.TensorDetection.Law.Projection.lower`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/06-tensors/TetraStereo/Proof.lean)
+- [`Graviterra.TensorDetection.Law.Projection.prescribed`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/06-tensors/TetraStereo/Proof.lean)
+- [`Graviterra.TensorDetection.Law.Projection.residue_ne`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/06-tensors/TetraStereo/Paper.lean)
+- [`Graviterra.TensorDetection.Law.Projection.residue_vanishes`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/06-tensors/TetraStereo/Paper.lean)
+- [`Graviterra.TensorDetection.Law.Projection.four_slopes`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/06-tensors/TetraStereo/Paper.lean)
+- [`Graviterra.TensorDetection.Law.Projection.finiteLawCriterion`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/06-tensors/TetraStereo/Paper.lean)
+- [`Graviterra.TensorDetection.Law.Projection.allMoments`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/06-tensors/TetraStereo/Paper.lean)
+- [`Graviterra.TensorDetection.Law.Projection.matrixRange`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/06-tensors/TetraStereo/Paper.lean)
+- [`Graviterra.TensorDetection.Law.Projection.sharpOrder`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/06-tensors/TetraStereo/Paper.lean)
+- [`Graviterra.TensorDetection.Law.Projection.scalarLaw`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/06-tensors/TetraStereo/Paper.lean)
+- [`Graviterra.TensorDetection.Law.Projection.flagLaw`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/06-tensors/TetraStereo/Paper.lean)
+- [`Graviterra.TensorDetection.Law.Projection.observation`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/06-tensors/TetraStereo/Proof.lean)
+- [`Graviterra.TensorDetection.Law.Projection.response_sq`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/06-tensors/TetraStereo/Proof.lean)
+- [`Graviterra.TensorDetection.Law.Projection.response_bounds`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/06-tensors/TetraStereo/Proof.lean)
+- [`Graviterra.TensorDetection.Law.Projection.massFormula`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/06-tensors/TetraStereo/Proof.lean)
+- [`Graviterra.TensorDetection.Law.Projection.mismatch`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/06-tensors/TetraStereo/Proof.lean)
+- [`Graviterra.TensorDetection.Law.Projection.sphere`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/06-tensors/TetraStereo/Paper.lean)
+- [`Graviterra.TensorDetection.Law.Projection.sphere_unit`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/06-tensors/TetraStereo/Paper.lean)
+- [`Graviterra.TensorDetection.Law.Projection.nestedWeights`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/06-tensors/TetraStereo/Paper.lean)
+- [`Graviterra.TensorDetection.Law.Projection.residue_sign`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/06-tensors/TetraStereo/Paper.lean)
+- [`Graviterra.TensorDetection.sharpMulti`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/06-tensors/TetraStereo/Paper.lean)
+- [`Graviterra.TensorDetection.sharpLines`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/06-tensors/TetraStereo/Paper.lean)
+- [`Graviterra.TensorDetection.Law.Projection.lagrangeLaws`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/06-tensors/TetraStereo/Paper.lean)
+- [`Graviterra.TensorDetection.Law.Projection.bit_bounds`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/06-tensors/TetraStereo/Binary.lean)
+- [`Graviterra.TensorDetection.Law.Projection.response_measurable`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/06-tensors/TetraStereo/Binary.lean)
+- [`Graviterra.TensorDetection.Law.Projection.independent_trials`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/06-tensors/TetraStereo/Binary.lean)
+- [`Graviterra.TensorDetection.Law.Projection.conditional_mass`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/06-tensors/TetraStereo/Binary.lean)
+- [`Graviterra.TensorDetection.Law.Projection.mixture_mass`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/06-tensors/TetraStereo/Binary.lean)
+- [`Graviterra.TensorDetection.Law.Projection.success_iff`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/06-tensors/TetraStereo/Binary.lean)
+- [`Graviterra.TensorDetection.Law.Projection.recover_trials`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/06-tensors/TetraStereo/Binary.lean)
+- [`Graviterra.TensorDetection.Law.Projection.nested`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/06-tensors/TetraStereo/Binary.lean)
+- [`Graviterra.TensorDetection.Law.Projection.eigen_error`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/06-tensors/TetraStereo/Eigen.lean)
+- [`Graviterra.TensorDetection.Law.Projection.eigen_test`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/06-tensors/TetraStereo/Eigen.lean)
+- [`Graviterra.TensorDetection.Law.Projection.independent_mismatch`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/06-tensors/TetraStereo/Eigen.lean)
+- [`Graviterra.TensorDetection.Law.Projection.uniform_mismatch`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/06-tensors/TetraStereo/Eigen.lean)
+- [`Graviterra.TensorDetection.Law.Projection.average_mismatch`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/06-tensors/TetraStereo/Complements.lean)
+- [`Graviterra.TensorDetection.finite_plane`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/06-tensors/TetraStereo/Complements.lean)

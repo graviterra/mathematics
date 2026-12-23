@@ -1,6 +1,6 @@
 # Graviterra research archive
 
-**Michael J Reale, Ph.D. and ChatGPT Astra (AI)** · 22 December 2026
+**Michael J Reale, Ph.D. and ChatGPT Astra (AI)** · 23 December 2026
 
 [Six manuscripts](../README.md) · [Detailed verification](../VERIFICATION.md) · [Source inventory](../modules.csv)
 
@@ -15,7 +15,7 @@ These notes preserve the development of the arguments. A statement that work is 
 | [Gaussian explainer](gaussian-explainer/index.html) | [Boolean histories](gaussian-explainer/boolean-history.md), [finite controlled operations](gaussian-explainer/history-first/README.md) and six supporting Lean modules | Background to 1 |
 | [Gaussian noise](gaussian-noise/README.md) | Earlier experiments, tail bounds and projector calculations | Background to 2, 6 |
 
-The [Gaussian checkpoint](gaussian-intrinsic/CHECKPOINT.md) distinguishes the twelve-copy example from the interval construction on the original space. The latter has compilation evidence without a completed joint replay. The isometric triangle of representatives, further converse arguments and several matrix and polarity extensions remain research branches.
+The [Gaussian checkpoint](gaussian-intrinsic/CHECKPOINT.md) records an earlier stage of the twelve-copy and original-space arguments. See the [revised Gaussian scope](../GAUSSIAN.md) and [coverage map](../COVERAGE.md) for the current comparison statements.
 
 ## Independent composition and finite measurements
 
@@ -28,9 +28,9 @@ The [Gaussian checkpoint](gaussian-intrinsic/CHECKPOINT.md) distinguishes the tw
 | [Unrestricted delay](unrestricted-delay/README.md) | Two counting arguments, weighted triangles, the six-vertex example and a finite decision criterion | 5 |
 | [Delay dichotomy](delay-dichotomy/README.md) | Odd cycles, a heavier clique edge, price encoding and amplification | 5 |
 
-The [focused graph draft](graph-margin/README.md) adds a [precedent review](graph-margin/precedent.md) and the [integral target](graph-margin/TetraStereo/Replication/GraphExtrema.lean) and [pentagon](graph-margin/TetraStereo/Replication/GraphPentagon.lean) proofs. Its 56-module manifest adds two distinct modules to the other archives. See also the separate [earlier Gaussian snapshots](../antecedents/README.md).
+The [focused graph study](graph-margin/README.md) adds a [precedent review](graph-margin/precedent.md) and the [integral target](graph-margin/TetraStereo/Replication/GraphExtrema.lean) and [pentagon](graph-margin/TetraStereo/Replication/GraphPentagon.lean) proofs. Its 56-module manifest adds two distinct modules to the other archives. See also the separate [earlier Gaussian snapshots](../antecedents/README.md).
 
-For the subsequent forest result and the obstruction to simultaneous integer splits see the [delay supplement](../DELAY.md). The original [priority review](pdf/convex-geometry-priority.pdf) and [earlier composition manuscript](pdf/one-more-copy.pdf) are historical. The [edition manuscript](../composition/article.pdf) supplies the current byline and source package.
+The [delay supplement](../DELAY.md) distinguishes the integer split obstruction from the all-graph distribution theorem. The [priority review](pdf/convex-geometry-priority.pdf) supplies background for the [current composition paper](../composition/article.pdf) and its [classification](../SMOOTH.md).
 
 ## Reading the files
 

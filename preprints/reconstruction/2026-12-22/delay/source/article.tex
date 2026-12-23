@@ -30,27 +30,11 @@
 \title{\vspace{-2.3em}\bfseries Weighted paths, joint margins and integer delay}
 \author{Michael J Reale, Ph.D. \quad and \quad ChatGPT Astra\,{\small (AI)}\\[4pt]
 {\normalsize Graviterra}}
-\date{December 22, 2026}
+\date{December 23, 2026}
 \begin{document}
 \maketitle
 \begin{abstract}
-An experiment adds the gains of selected probes against a fixed set of rivals.
-Each probe can beat at most one rival, and every pair has its own budget
-through which no word of probes beats both.
-We optimize over all real score tables subject to these conditions.
-The largest simultaneous margin of a probability distribution on probes
-is the reciprocal of the minimum total weight of increasing paths over
-all vertex orders. The same path minimum gives the shortest winning
-word when positive gains are constant within each row. The proof turns
-two-sided losses into disjoint pairs by a determinant-one argument,
-then orients the pairs without increasing total cost.
-
-For arbitrary gains we obtain exact integer delays on weighted odd cycles
-and cliques with one heavier edge. For forests we prove a simultaneous
-expected order bound with arbitrary thresholds. On stars we give an
-exact integral criterion and show that an integer split can fail. On general graphs the path formula
-is either always exact or has unbounded additive error for fixed
-numbers of rivals and probes.
+For additive scores with weighted pairwise exclusions, we relate the largest joint margin to the total weight of increasing paths in a vertex order. The optimal margin is the reciprocal of the minimum path total. We also prove a simultaneous bound for a given winning word on any finite graph. Each position has gain at most one and can be positive on at most one row. For each pair of rows we need only test subsets of the available positions up to the prescribed size. If all row totals exceed their nonnegative integer thresholds, a single distribution on orders bounds every expected count by the shortest positive prefix covering that row's threshold and its losses to neighbors. We give a sharp criterion for stars and an example where an integer split fails.
 \end{abstract}
 
 \section{From pairwise restrictions to a joint win}
@@ -137,7 +121,10 @@ On a complete graph with all weights $q_0\ge1$ except one of weight
 $q_0+z$, the extra cost over the uniform clique is $z$.
 In each of these cases $M=P$. Sections~\ref{sec:criterion}
 and~\ref{sec:dichotomy} give a test on a fixed graph and an amplification
-theorem for the universal question.
+theorem. The companion paper \cite{delay} proves $M=P$ in general.
+Here Section~\ref{sec:all} extends its counting argument to a fixed
+supply of positions. One distribution then controls all expected row
+counts, even on graphs with cycles.
 
 \paragraph{Earlier methods.}
 Wigderson and Yehudayoff \cite[p.~35]{WY} use the recurrence for
@@ -618,9 +605,9 @@ Although the integer multiplicities in a balance carry no prescribed
 bound, the criterion requires only finitely many rational convex hull
 tests. When $P=1$ the single vertex already gives $M=1$.
 
-\section{Amplification and the universal question}\label{sec:dichotomy}
+\section{Amplification of priced violations}\label{sec:dichotomy}
 
-Give each vertex an integer price $c_i\ge0$ and threshold $r_i\ge0$.
+Give each vertex a nonnegative integer price $c_i$ and a nonnegative integer threshold $r_i$.
 For any word with $(gw)_i>r_i$ on all rows let
 $N_i=\sum_{j:\,g_{ij}>0}w_j$. The price of its positive positions is
 $S=\sum_i c_i N_i$. For an order $f$ define the counts with demands
@@ -702,18 +689,15 @@ the enlarged table violates (iii) with zero thresholds. The first
 construction applies.
 \end{proof}
 
-The theorem leaves the universal equality open. It implies that a
-uniform additive estimate, however poor its dependence on the two
-finite sizes, would already prove equality. Conversely a violation of
-the priced assertion would suffice to refute equality, even if the
-original graph satisfies the ordinary delay formula. The amplification
-varies edge weights while keeping the enlarged vertex and probe sets
-fixed.
+The unrestricted equality $M=P$ was established in \cite{delay}.
+Thus all three assertions hold. The reduction is useful here because
+the two extensions preserve tests on subsets of a given word, as
+we will need in Section~\ref{sec:all}.
 
 \subsection*{The limitation of counting charges}
 
-Even a feasible array in Lemma~\ref{charges} need not come from a
-winning word. To see the obstruction, take a triangle on vertices $2,3,4$
+The lower bounds in Lemma~\ref{charges} can underestimate the
+length of every winning word. To see the obstruction, take a triangle on vertices $2,3,4$
 and join $0,1,5$ to the pairs $(2,3),(2,4),(3,4)$, respectively. Give
 all nine edges weight two. This graph is the $3$-sun. The array
 \[
@@ -736,8 +720,9 @@ bound for arbitrary tables uses further constraints on the numbers
 of positive positions needed to cover losses from specified neighbors.
 We invoke the companion Lean theorem
 \lean{DelaySun.unrestricted} in module \lean{DelayExact} for this
-lower bound. The array alone would give a spurious candidate for
-$M<P$.
+lower bound. Thus no word wins in 42 positions, and 44 suffice.
+With extra positions the displayed inequalities may still hold,
+since they bound the hit counts only from below.
 
 \clearpage
 \section{A winning word without a simultaneous integer split}
@@ -753,7 +738,7 @@ $d_{ij}$, zero on the diagonal, with $X_i=1+\sum_j d_{ij}\le N_i$ and
 \end{equation}
 The denominator counts the input at a vertex after excluding the
 charge from the opposite vertex. The companion theorem
-\lean{split\_order\_weighted} in \lean{SplitOrder} proves that such a split
+\lean{split\_budget} in \lean{SplitOrder} proves that such a split
 suffices for every nonnegative integer price vector. The following
 example rules out extracting this certificate from every winning word.
 
@@ -814,7 +799,7 @@ every star. The key is to charge the leaves successively and to use one
 random number for all their positions in the order.
 
 Let $C$ be the center, let $i$ run over the leaves, and write
-$q_i=q_{Ci}>0$. Fix positive integer demands $b_j=1+r_j$ and budgets
+$q_i=q_{Ci}>0$. Fix positive integer demands $b_j=1+r_j$ and integer budgets
 $N_j\ge b_j$ for all vertices. Use $x_j(f)$ from Theorem~\ref{gap}
 and put
 \[
@@ -1063,7 +1048,7 @@ $\mathbb E x_i\le F_i(\mathcal N_i)$ by~\eqref{fixed-credit}.
 Averaging against any nonnegative prices proves the last assertion.
 \end{proof}
 
-\paragraph{What can be retained on cycles?}
+\paragraph{Prescribed marginal laws on cycles.}
 Tighten the response boxes to
 $q_{ij}p'_{ij}\le\lfloor D^\sigma_{ji}/A^\sigma_{ij}\rfloor$.
 Nonemptiness follows from~\eqref{prefix-all}, and the fixed point
@@ -1085,9 +1070,102 @@ independence of the two sides of a conditioned edge, which a common
 threshold need not provide.
 
 \clearpage
+\section{One distribution on an arbitrary graph}\label{sec:all}
+
+We can dispense with both the forest hypothesis and tests that reuse
+positions. Regard the occurrences of the winning word as distinct.
+Call the given finite set $X$ of positions \emph{admissible} if gains
+are at most one, each position is positive on at most one row, and
+for every $i\ne k$ no subset of $X$ of size at most $q_{ik}+1$ is
+positive on both rows. For a word of multiplicities $w$, the tested
+subsets correspond exactly to the subwords $0\le u\le w$.
+
+\begin{theorem}[Simultaneous prefix bound]\label{allgraphs}
+Let the graph be arbitrary and $X$ admissible. Suppose that each
+row total strictly exceeds its nonnegative integer threshold $r_i$.
+Write $M_i=F_i(\mathcal N_i)$, using the positions of $X$ before
+any deletions. There is one probability law on orders such that
+\[
+  \mathbb E\,x_i(f)\le M_i\le N_i\qquad(i\in I).
+\]
+For each nonnegative integer price vector $c$, some order of positive
+probability under this law satisfies
+$\sum_i c_i x_i(f)\le \sum_i c_i M_i$.
+\end{theorem}
+
+\begin{proof}
+\emph{Step 1. Available positions.}
+We first justify applying the order bound of \cite[Sections 2--5]{delay}
+with only the subset tests. In its notation the induction hypothesis
+on active rows $S$ with demands $D_i\ge1$ is
+\[
+   g_i(Y)<g_i(X)\quad(Y\subseteq X,\ |Y|<D_i,\ i\in S),
+\]
+where $g_i(Y)$ denotes a row sum. The conclusion is that an order
+exists with $\sum_{i\in S}D_i p_i\le |X|$, where $p_i$ counts
+weighted increasing paths starting at $i$, including the singleton.
+Here is the check of the weaker hypothesis in that proof.
+
+Normalization divides each active row by its $D_i$th largest gain and
+caps it at one. This preserves every subset test. Reduction deletes
+positions. The source argument tests a hit of one row against a set of
+distinct hits of a different row. Replacing the set by a prefix uses
+distinct positions in the same list. In the transfer argument the
+witness comes from a row outside the chosen pair. In the two-row
+estimate the full and unpaid hits on either side are disjoint.
+Appending an unused hit or exchanging two hits always gives a subset
+of those lists. Each test therefore lies in the available set, with
+the same size bound. The restoration step reduces the set of positions
+and changes the demands. It requires no new tests. This proves the
+same induction under admissibility. With unit demands it bounds the
+ordinary path minimum by the length of every admissible strict win.
+
+\emph{Step 2. Independent prices.}
+The two extensions in Theorem~\ref{gap} now give
+$\min_f\sum_i c_i x_i(f)\le\sum_i c_iN_i$.
+Indeed, in a counterexample first adjoin the threshold vertex with
+one new position. Then apply the price construction at zero thresholds,
+taking $K$ larger than both the resulting length plus one and the
+priced bill plus one. Give each new occurrence its own position.
+In either extension deleting the new positions from a test of two old
+rows preserves any strict wins. A win involving the new row needs
+more positions than the enlarged pair test allows, by the same count
+as before. The final admissible strict win would be shorter than
+every order, contradicting Step 1.
+
+\emph{Step 3. Exact prefix budgets.}
+Discard positions with no positive row. On a position belonging to $k$,
+erase the loss at each nonneighbor $i\ne k$. For an edge $ij$, any
+violating subset could first be restricted to positions belonging to
+$i$ or $j$ by deleting terms nonpositive on both. On these positions
+neither of the two scores changed. For a nonedge only singletons are
+tested. Admissibility therefore persists.
+
+Keep the $M_i$ largest hits of each row $i$. Their sum exceeds $r_i$
+plus all original losses from neighbors, so the union of the retained
+positions still wins above every threshold. It is admissible and has
+exactly $M_i$ hits at $i$. Apply Step 2 to this one trimmed instance
+for every choice of prices.
+
+\emph{Step 4. One law.}
+The set $\operatorname{conv}\{x(f)\}_f+\RR_{\ge0}^{I}$ is closed,
+since the convex hull is compact. If $M$ lay outside, strict separation
+would give a vector $c$ with $c\cdot M<\min_f c\cdot x(f)$.
+The orthant forces $c\ge0$. The strict inequalities are finite,
+so we may take rational nonnegative coordinates and clear denominators.
+This contradicts Step 3. A convex combination below $M$ gives the
+law. Averaging against each price vector gives the last assertion.
+\end{proof}
+
+The distribution need not realize the particular edge marginals
+used in the forest construction. An order chosen from its support
+may depend on prices. The result gives a simultaneous guarantee in
+expectation.
+
+\clearpage
 \section{Formal statements and scope}
 
-The Lean sources use \lean{TetraStereo/Replication}. Two further results
+The original modules use \lean{TetraStereo/Replication}. Two results
 clarify the units. For an integer target $t\ge0$, the least length giving
 at least $t$ on every row is $tP$, even with unequal gains. Indeed
 normalizing a nonempty word of length $n$ gives $t/n\le1/P$.
@@ -1120,19 +1198,26 @@ Theorem~\ref{gap} & \lean{SplitDichotomy} &
 \end{tabular}
 \end{center}
 
-The archived records include separate Lean 4.28.0 kernel replays.
-A replay checks declarations against their imports. The formal proof
-of Lemma~\ref{round} eliminates one mixed edge at a time.
-Proposition~\ref{nosplit}, Theorems~\ref{stars} and~\ref{forest} and the
-cycle argument are written proofs. Lemma~\ref{increment} uses
-\lean{DelayRace} and extends the zero-threshold \lean{DelayPrefix}.
+The table gives original development names. Eight Lean 4.37.1 projects
+compare 71 declarations with separate replay of their proof modules.
+They include the star, forest and split results. The subset version of the
+order and price bounds is in \lean{OnceRoom} and \lean{OncePrice}.
+Theorem~\ref{allgraphs} is \lean{general\_win} in \lean{General}.
+The unrestricted equality has a separate proof archive \cite{delay}.
 
 \paragraph{Contributions.}
 Michael J Reale directed the research. ChatGPT Astra, an AI system,
 contributed to the mathematical arguments, Lean formalization and
 preparation of the manuscript.
 
+\begingroup
+\small
 \begin{thebibliography}{9}
+\setlength{\itemsep}{1pt}
+
+\bibitem{delay} M.~J.~Reale, contributor.
+\href{https://hexagonmath.org/2612.06621v1}{The exact integer delay under
+pairwise exclusions}. Hexagon 2612.06621v1, 2026.
 
 \bibitem{HSY} S.~L. Hakimi, E.~F. Schmeichel and N.~E. Young.
 \href{https://www.cs.ucr.edu/~neal/publication/Hakimi97Orienting.pdf}
@@ -1154,4 +1239,5 @@ cancellation on pp.~3--4 of the linked manuscript.
 {Population recovery and partial identification}.
 \emph{Machine Learning} \textbf{102} (2016), 29--56.
 \end{thebibliography}
+\endgroup
 \end{document}

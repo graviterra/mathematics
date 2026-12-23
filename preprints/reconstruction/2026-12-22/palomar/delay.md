@@ -1,42 +1,118 @@
-# Weighted paths, joint margins and integer delay
+# Graviterra · Weighted paths, joint margins and integer delay
 
-**Michael J Reale, Ph.D. and ChatGPT Astra (AI)** · Graviterra · 22 December 2026
+**Michael J Reale, Ph.D. and ChatGPT Astra (AI)** · Graviterra · 23 December 2026
 
-[Collection](../README.md) · [Manuscript](../delay/article.pdf) · [Registration overview](README.md) · [Source checksums](delay.sha256)
+[Paper 5](../delay/article.pdf) · [Coverage](../COVERAGE.md) · [Series](README.md) · [Source digests](delay.sha256)
 
-## Verified Lean 4.37.1 project
+This paper has 71 compared declarations in 8 projects. Each declaration below links directly to its proof source. The independent statement files specify the complete hypotheses.
 
-[0f6ecbfe7dde8c6d9e5418bddc6a0913eb4c493d](https://github.com/graviterra/mathematics/tree/0f6ecbfe7dde8c6d9e5418bddc6a0913eb4c493d)
+## Supported activation charges and singleton cliques
 
-[Statement](https://github.com/graviterra/mathematics/blob/0f6ecbfe7dde8c6d9e5418bddc6a0913eb4c493d/Challenge.lean) · [Proof](https://github.com/graviterra/mathematics/blob/0f6ecbfe7dde8c6d9e5418bddc6a0913eb4c493d/TetraStereo/Proof.lean) · [Metadata](https://github.com/graviterra/mathematics/blob/0f6ecbfe7dde8c6d9e5418bddc6a0913eb4c493d/formalization.yaml) · [Comparison](https://github.com/graviterra/mathematics/blob/0f6ecbfe7dde8c6d9e5418bddc6a0913eb4c493d/verification/report.json) · [Source archive](https://github.com/graviterra/mathematics/archive/0f6ecbfe7dde8c6d9e5418bddc6a0913eb4c493d.zip)
+[05-charges](https://github.com/graviterra/reconstruction-proofs/tree/654c1c689c39da5369dfa3bb295b27db235e8499/05-charges) · [Statements](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/05-charges/Challenge.lean) · [Provenance](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/05-charges/formalization.yaml) · [Comparator](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/05-charges/verification/report.json) · [Kernel replay](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/05-charges/verification/checker.log)
 
-**Theorem 1, the ordered construction in Section 2 and the integer target bound in Section 11**
+- [`Replication.GraphMargin.activation_supported`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/05-charges/TetraStereo/NoCharge.lean)
+- [`Replication.GraphMargin.singleton_delay`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/05-charges/TetraStereo/NoCharge.lean)
 
-Fix a finite nonempty vertex set with symmetric nonnegative integer weights and zero diagonal. A probe has gains at most one and can be positive on at most one vertex. For each pair no word of length at most its weight plus one wins on both vertices. Let P be the minimum over vertex orders of the sum of weights of increasing paths, including singleton paths. The optimal simultaneous margin of a distribution on probes is exactly 1/P. The proof gives an attaining table and a dual bound for every competing table. Strict wins take at least P probes for row-constant positive gains. Without this restriction the lower bound is tP when every score must be at least a natural number t.
+## Five consecutive weights and a sharp delay of thirty-one
 
-* `Graviterra.Delay.graph_margin`
+[05-cycle](https://github.com/graviterra/reconstruction-proofs/tree/654c1c689c39da5369dfa3bb295b27db235e8499/05-cycle) · [Statements](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/05-cycle/Challenge.lean) · [Provenance](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/05-cycle/formalization.yaml) · [Comparator](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/05-cycle/verification/report.json) · [Kernel replay](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/05-cycle/verification/checker.log)
 
-The explicit ordered word gives unit score at every vertex. Repeating it t times gives the matching integral upper bound. The strict-positive lower bound for unequal gains on arbitrary graphs remains open. The forest theorem and the obstruction to integer splits are outside this comparison.
+- [`Graviterra.Delay.consecutive_cycle`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/05-cycle/TetraStereo/Proof.lean)
 
-Local Comparator accepted the independent statement comparison, axiom check and all three kernel checks. This record contains no Palomar registration.
+## Weighted paths, optimal joint margins and integer delays
 
-## Earlier Lean 4.28.0 research targets
+[05-delay](https://github.com/graviterra/reconstruction-proofs/tree/654c1c689c39da5369dfa3bb295b27db235e8499/05-delay) · [Statements](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/05-delay/Challenge.lean) · [Provenance](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/05-delay/formalization.yaml) · [Comparator](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/05-delay/verification/report.json) · [Kernel replay](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/05-delay/verification/checker.log)
 
-Include the upper cap on gains, fixed rivals, repeated tests, symmetric integer weights and the exact distinction between real frequencies and integer words. State the gap dichotomy as a disjunction.
+- [`Graviterra.Delay.graph_margin`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/05-delay/TetraStereo/Proof.lean)
+- [`Replication.GraphMargin.odd_cycle_delay`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/05-delay/TetraStereo/Replication/Bounds.lean)
+- [`Replication.GraphMargin.heavy_edge_delay`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/05-delay/TetraStereo/Replication/Bounds.lean)
+- [`Replication.GraphMargin.order_iff_priced`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/05-delay/TetraStereo/Replication/Bounds.lean)
+- [`Replication.GraphMargin.order_iff_bounded`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/05-delay/TetraStereo/Replication/Bounds.lean)
+- [`Replication.GraphMargin.gap_dichotomy`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/05-delay/TetraStereo/Replication/Bounds.lean)
+- [`Replication.GraphMargin.DelayCover.unrestricted_iff`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/05-delay/TetraStereo/Replication/Bounds.lean)
+- [`Graviterra.Delay.pentagon`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/05-delay/TetraStereo/Proof.lean)
 
-The following list records the earlier research plan. Its declarations can differ in formulation and scope from the checked statements above.
+## Weighted paths, sharp halfspace bounds and simultaneous order costs on forests
 
-| Existing declaration | Exact source | Local dependency count including target |
-|---|---|---:|
-| `Replication.GraphMargin.graph_margin` | [GraphMargin, line 22](../research/graph-margin/TetraStereo/Replication/GraphMargin.lean#L22) · [Stereolib](https://github.com/graviterra/stereolib/blob/416ef296bbcfe1cd9a39bcbd6043dd874c7225f2/TetraStereo/Replication/GraphMargin.lean#L22) | 20 |
-| `Replication.GraphMargin.graph_delay` | [GraphMargin, line 88](../research/graph-margin/TetraStereo/Replication/GraphMargin.lean#L88) · [Stereolib](https://github.com/graviterra/stereolib/blob/416ef296bbcfe1cd9a39bcbd6043dd874c7225f2/TetraStereo/Replication/GraphMargin.lean#L88) | 20 |
-| `Replication.GraphMargin.odd_cycle_delay` | [SplitExact, line 15](../research/delay-dichotomy/TetraStereo/Replication/SplitExact.lean#L15) · [Stereolib](https://github.com/graviterra/stereolib/blob/416ef296bbcfe1cd9a39bcbd6043dd874c7225f2/TetraStereo/Replication/SplitExact.lean#L15) | 23 |
-| `Replication.GraphMargin.heavy_edge_delay` | [SplitHeavy, line 17](../research/delay-dichotomy/TetraStereo/Replication/SplitHeavy.lean#L17) · [Stereolib](https://github.com/graviterra/stereolib/blob/416ef296bbcfe1cd9a39bcbd6043dd874c7225f2/TetraStereo/Replication/SplitHeavy.lean#L17) | 22 |
-| `Replication.GraphMargin.gap_dichotomy` | [SplitDichotomy, line 90](../research/delay-dichotomy/TetraStereo/Replication/SplitDichotomy.lean#L90) · [Stereolib](https://github.com/graviterra/stereolib/blob/416ef296bbcfe1cd9a39bcbd6043dd874c7225f2/TetraStereo/Replication/SplitDichotomy.lean#L90) | 12 |
-| `Replication.GraphMargin.DelayCover.unrestricted_iff` | [DelayTrade, line 58](../research/graph-margin/TetraStereo/Replication/DelayTrade.lean#L58) · [Stereolib](https://github.com/graviterra/stereolib/blob/416ef296bbcfe1cd9a39bcbd6043dd874c7225f2/TetraStereo/Replication/DelayTrade.lean#L58) | 17 |
-| `Replication.GraphMargin.graph_extrema` | [GraphExtrema, line 60](../research/graph-margin/TetraStereo/Replication/GraphExtrema.lean#L60) · [Stereolib](https://github.com/graviterra/stereolib/blob/416ef296bbcfe1cd9a39bcbd6043dd874c7225f2/TetraStereo/Replication/GraphExtrema.lean#L60) | 21 |
-| `Replication.GraphMargin.Pentagon.example_value` | [GraphPentagon, line 57](../research/graph-margin/TetraStereo/Replication/GraphPentagon.lean#L57) · [Stereolib](https://github.com/graviterra/stereolib/blob/416ef296bbcfe1cd9a39bcbd6043dd874c7225f2/TetraStereo/Replication/GraphPentagon.lean#L57) | 23 |
+[05-forest](https://github.com/graviterra/reconstruction-proofs/tree/654c1c689c39da5369dfa3bb295b27db235e8499/05-forest) · [Statements](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/05-forest/Challenge.lean) · [Provenance](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/05-forest/formalization.yaml) · [Comparator](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/05-forest/verification/report.json) · [Kernel replay](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/05-forest/verification/checker.log)
 
-## Source inventory
+- [`Graviterra.Delay.no_split`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/05-forest/TetraStereo/Obstruction.lean)
+- [`Graviterra.Delay.threshold_prefix`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/05-forest/TetraStereo/Threshold.lean)
+- [`Graviterra.Delay.cut_clip`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/05-forest/TetraStereo/Threshold.lean)
+- [`Graviterra.Delay.leaf_increment`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/05-forest/TetraStereo/Star.lean)
+- [`Graviterra.Delay.star_win`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/05-forest/TetraStereo/Star.lean)
+- [`Graviterra.Delay.star_criterion`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/05-forest/TetraStereo/Star.lean)
+- [`Graviterra.Delay.residual_star`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/05-forest/TetraStereo/Star.lean)
+- [`Graviterra.Delay.response_box`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/05-forest/TetraStereo/Credit.lean)
+- [`Graviterra.Delay.fixed_credit`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/05-forest/TetraStereo/Credit.lean)
+- [`Graviterra.Delay.nested_order`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/05-forest/TetraStereo/Credit.lean)
+- [`Graviterra.Delay.exists_credit`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/05-forest/TetraStereo/CreditExists.lean)
+- [`Graviterra.Delay.tree_product`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/05-forest/TetraStereo/Coupling.lean)
+- [`Graviterra.Delay.tree_law`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/05-forest/TetraStereo/Coupling.lean)
+- [`Graviterra.Delay.threshold_law`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/05-forest/TetraStereo/ThresholdLaw.lean)
+- [`Graviterra.Delay.nested_costs`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/05-forest/TetraStereo/Forest.lean)
+- [`Graviterra.Delay.forest_budget`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/05-forest/TetraStereo/TreeBound.lean)
+- [`Graviterra.Delay.forest_win`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/05-forest/TetraStereo/TreeBound.lean)
+- [`Graviterra.Delay.two_stars`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/05-forest/TetraStereo/Cuts.lean)
+- [`Graviterra.Delay.cut_order`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/05-forest/TetraStereo/Cuts.lean)
+- [`Graviterra.Delay.cut_separator`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/05-forest/TetraStereo/Cuts.lean)
+- [`Graviterra.Delay.least_prefix`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/05-forest/TetraStereo/Cuts.lean)
+- [`Graviterra.Delay.forest_cut`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/05-forest/TetraStereo/ForestCut.lean)
+- [`Graviterra.Delay.triangle_thirteen`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/05-forest/TetraStereo/DelayExamples.lean)
+- [`Graviterra.Delay.common_threshold`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/05-forest/TetraStereo/DelayExamples.lean)
+- [`Graviterra.Delay.halfspace_bound`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/05-forest/TetraStereo/Halfspaces.lean)
+- [`Graviterra.Delay.halfspace_sharp`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/05-forest/TetraStereo/Halfspaces.lean)
+- [`Graviterra.Delay.sun_gap`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/05-forest/TetraStereo/SunGap.lean)
+- [`Graviterra.Delay.bipartite_threshold`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/05-forest/TetraStereo/Bipartite.lean)
+- [`Graviterra.Delay.bipartite_exact`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/05-forest/TetraStereo/Cost.lean)
+- [`Graviterra.Delay.Prefix.budget_exists`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/05-forest/TetraStereo/Prefix.lean)
+- [`Graviterra.Delay.Prefix.trim_hits`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/05-forest/TetraStereo/Prefix.lean)
+- [`Graviterra.Delay.Prefix.assertion_iff`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/05-forest/TetraStereo/Prefix.lean)
+- [`Graviterra.Delay.Prefix.universal_iff`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/05-forest/TetraStereo/Prefix.lean)
+- [`Graviterra.Delay.Prefix.assembled`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/05-forest/TetraStereo/Joined.lean)
+- [`Graviterra.Delay.Prefix.cut_law`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/05-forest/TetraStereo/Blocks.lean)
+- [`Graviterra.Delay.Prefix.Law.average`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/05-forest/TetraStereo/CutComplete.lean)
+- [`Graviterra.Delay.Prefix.minimal_cuts`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/05-forest/TetraStereo/CutComplete.lean)
+- [`Graviterra.Delay.Prefix.rounded_test`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/05-forest/TetraStereo/Rounded.lean)
+- [`Graviterra.Delay.Prefix.successful_cut_rounded`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/05-forest/TetraStereo/Rounded.lean)
+- [`Graviterra.Delay.Prefix.prune`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/05-forest/TetraStereo/Prune.lean)
+- [`Graviterra.Delay.Prefix.mixed_edge`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/05-forest/TetraStereo/CutExamples.lean)
+- [`Graviterra.Delay.Prefix.rounded_path`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/05-forest/TetraStereo/CutExamples.lean)
+- [`Graviterra.Delay.Prefix.cyclic`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/05-forest/TetraStereo/Cyclic.lean)
+- [`Graviterra.Delay.Prefix.independent_rounding`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/05-forest/TetraStereo/RandomOrders.lean)
+- [`Graviterra.Delay.Prefix.tops_exist`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/05-forest/TetraStereo/TopChain.lean)
+- [`Graviterra.Delay.Prefix.prefix_search`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/05-forest/TetraStereo/PrefixSearch.lean)
+- [`Graviterra.Delay.Prefix.full_prefix_passes`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/05-forest/TetraStereo/PrefixSearch.lean)
 
-The union of local dependencies contains **54 modules** and 5,672 lines on Lean 4.28.0, counted once each. The [checksums](delay.sha256) use repository-root paths. Some dependencies serve several papers. The index covers the selected statements, so additional examples and lemmas may be outside this list.
+## Simultaneous neighbor-prefix bounds on arbitrary finite graphs
+
+[05-simultaneous](https://github.com/graviterra/reconstruction-proofs/tree/654c1c689c39da5369dfa3bb295b27db235e8499/05-simultaneous) · [Statements](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/05-simultaneous/Challenge.lean) · [Provenance](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/05-simultaneous/formalization.yaml) · [Comparator](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/05-simultaneous/verification/report.json) · [Kernel replay](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/05-simultaneous/verification/checker.log)
+
+- [`Graviterra.Delay.Prefix.all_graphs`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/05-simultaneous/TetraStereo/Simultaneous.lean)
+- [`Graviterra.Delay.Prefix.all_hits`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/05-simultaneous/TetraStereo/Simultaneous.lean)
+- [`Graviterra.Delay.Prefix.simultaneous`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/05-simultaneous/TetraStereo/Simultaneous.lean)
+- [`Graviterra.Delay.Prefix.arbitrary_word`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/05-simultaneous/TetraStereo/Simultaneous.lean)
+- [`Graviterra.Delay.Prefix.priced_neighbors`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/05-simultaneous/TetraStereo/Simultaneous.lean)
+
+## Rounding a simultaneous integer split to a priced path order
+
+[05-split](https://github.com/graviterra/reconstruction-proofs/tree/654c1c689c39da5369dfa3bb295b27db235e8499/05-split) · [Statements](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/05-split/Challenge.lean) · [Provenance](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/05-split/formalization.yaml) · [Comparator](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/05-split/verification/report.json) · [Kernel replay](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/05-split/verification/checker.log)
+
+- [`Replication.GraphMargin.split_order_weighted`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/05-split/TetraStereo/SplitOrder.lean)
+- [`Replication.GraphMargin.split_order`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/05-split/TetraStereo/SplitOrder.lean)
+- [`Replication.GraphMargin.split_budget`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/05-split/TetraStereo/SplitOrder.lean)
+
+## Order bounds under finite multiplicities and the simultaneous prefix law from subset tests
+
+[05-subsets](https://github.com/graviterra/reconstruction-proofs/tree/654c1c689c39da5369dfa3bb295b27db235e8499/05-subsets) · [Statements](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/05-subsets/Challenge.lean) · [Provenance](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/05-subsets/formalization.yaml) · [Comparator](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/05-subsets/verification/report.json) · [Kernel replay](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/05-subsets/verification/checker.log)
+
+- [`Replication.GraphMargin.limited_order_lower`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/05-subsets/TetraStereo/OnceRoom.lean)
+- [`Replication.GraphMargin.limited_priced_lower`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/05-subsets/TetraStereo/OncePrice.lean)
+- [`Graviterra.Delay.Prefix.general_win`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/05-subsets/TetraStereo/General.lean)
+- [`Graviterra.Delay.Prefix.limited_expected`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/05-subsets/TetraStereo/General.lean)
+
+## The forest theorem for words with multiplicity
+
+[05-words](https://github.com/graviterra/reconstruction-proofs/tree/654c1c689c39da5369dfa3bb295b27db235e8499/05-words) · [Statements](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/05-words/Challenge.lean) · [Provenance](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/05-words/formalization.yaml) · [Comparator](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/05-words/verification/report.json) · [Kernel replay](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/05-words/verification/checker.log)
+
+- [`Graviterra.Delay.forest_word`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/05-words/TetraStereo/Repeat.lean)

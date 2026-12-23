@@ -1,6 +1,6 @@
 # What can two readings tell us about a third?
 
-[**Scalar exchange, prediction and one additional observation**](../reconstruction/2026-12-22/) The three Gaussian papers in the 22 December collection follow the seven-reading construction. [Proof guide](../reconstruction/2026-12-22/research/gaussian-intrinsic/INDEX.md) · [Scope and remaining questions](../reconstruction/2026-12-22/research/gaussian-intrinsic/CHECKPOINT.md)
+[**Scalar exchange, prediction and one additional observation**](../reconstruction/2026-12-22/) The three Gaussian papers revised on 23 December follow the seven-reading construction. [Formal scope](../reconstruction/2026-12-22/GAUSSIAN.md) · [Proof guide](../reconstruction/2026-12-22/COVERAGE.md)
 
 **Graviterra · Research with ChatGPT Astra · 16–20 December 2026**
 

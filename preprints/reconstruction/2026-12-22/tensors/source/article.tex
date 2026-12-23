@@ -35,7 +35,7 @@
 \renewcommand{\baselinestretch}{1.06}
 \begin{document}
 \thispagestyle{empty}
-{\sffamily\small\bfseries\color{teal}GRAVITERRA\hfill 22 DECEMBER 2026}\par
+{\sffamily\small\bfseries\color{teal}GRAVITERRA\hfill 23 DECEMBER 2026}\par
 \smallskip\hrule\bigskip
 {\sffamily\bfseries\fontsize{20.74}{25}\selectfont\color{ink}
 Sharp reconstruction from tensor powers\\and projector moments\par}
@@ -45,15 +45,12 @@ Sharp reconstruction from tensor powers\\and projector moments\par}
 \bigskip
 
 \tagline{Abstract}
-An orthogonal projector drawn once and used in several independent
-trials gives two reconstruction problems. The range of its expected
-tensor power recovers the maximal subspaces in a finite support.
-The operator itself recovers the entire probability law, including
-weights on nested subspaces and at zero. The first threshold counts
-maximal subspaces, the second counts all atoms. Both bounds are sharp. We give elementary proofs,
-an explicit pair of indistinguishable laws on any prescribed set of
-$2m$ planar slopes through order $m-1$, and a guide to the
-corresponding Lean formalization.
+An orthogonal projector drawn once is used in independent trials.
+For finite supports with at most $h$ maximal subspaces each, the range of
+the order-$h$ moment determines those subspaces. For an $m$-atom law,
+the order-$m$ operator recovers all locations and weights, even against
+unrestricted rivals. Both bounds are sharp. On any $2m$ prescribed
+planar slopes we construct two laws agreeing through order $m-1$.
 
 \topic{One experiment, two records}
 Let $V$ be a vector space over a field $k$. For a family $\A$ of
@@ -88,7 +85,7 @@ The bounds assume exact data. Order measures uses per shared draw.
 Record & Comparison class & Sufficient order\\
 \midrule
 Tensor subspace & At most $h$ maximal members each & $h$\\
-Tensor subspace & Arbitrary rival, target dimensions $\le d$ & $\max(h,d,d+h-2)$\\
+Tensor subspace & Arbitrary rival, $d=\max_i\dim A_i>0$ & $\max(h,d,d+h-2)$\\
 Moment operator & Arbitrary rival, target at most $m$ atoms & $m$\\
 \bottomrule
 \end{tabular}
@@ -384,17 +381,15 @@ uses a bound on the competing mixture size. We offer a comparison
 of exact records and a formalization, without a priority claim.
 
 \tagline{Lean evidence}
-The 25 modules use the prefix\par
-\Dref{TetraStereo.Gaussian.TensorDetection}. The \Dref{tensor} manifest and log record independent kernel replay. In the base
-module, \Dref{grades} at index $j$ has degree $j+1$.
-\Dref{recover}, \Dref{degree\_eq} and \Dref{finite\_classification}
-give the subspace statements. Suffix \Dref{TwoFamilies} proves
-the field-independent lower bound. Suffix \Dref{Range} gives
-\Dref{two\_recoveries} and \Dref{Optimal} gives the exact operator
-threshold. In \Dref{LawSharp}, \Dref{prescribed} uses linear
-dependence and positivity to balance the supports. The explicit
-Lagrange weights, unrestricted comparison in Section 3 and
-consequences in Section 6 are manuscript arguments.
+The Lean 4.37.1 project compares 53 statements and replays its
+supporting modules. The grade with index $j$ has degree $j+1$.
+\Dref{finite\_classification} and \Dref{two\_families} cover finite
+families over every field. \Dref{unrestricted} treats arbitrary rivals.
+\Dref{lagrangeLaws} gives the weights on prescribed slopes.
+\Dref{finite\_plane} checks the finite-field example.
+\Dref{recover\_trials} and \Dref{average\_mismatch} cover
+conditionally independent trials with a shared draw. These comparisons concern
+exact data and retain the stated dimension and support assumptions.
 
 {\small\tagline{Authorship}
 Michael J Reale directed the research. ChatGPT Astra is an AI system
