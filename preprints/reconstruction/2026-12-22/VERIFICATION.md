@@ -10,6 +10,14 @@ The [pinned Lean 4.37.1 proof collection](https://github.com/graviterra/reconstr
 
 All targets passed the local sandboxed Comparator with Lean’s kernel, NanoDa and con-ron. The permitted axioms are propositional extensionality, choice and quotient soundness. Independent replays cover 1,712 supporting module instances and 79 Solution roots. A module used in several projects contributes several instances. The [receipts](records/kernel-checks.md) distinguish 27 new projects with 107 targets from 52 projects with 563 targets whose existing evidence was revalidated. The checks used retained caches. Registry acceptance and expert review are separate decisions.
 
+## Hosted preflight
+
+All 79 projects passed the full Palomar workflow on the [audited source commit](https://github.com/graviterra/reconstruction-proofs/tree/654c1c689c39da5369dfa3bb295b27db235e8499) on 23 December 2026. Lean, con-ron in verified mode and NanoDa accepted all 670 selected declarations. The [four exact upper bounds](https://github.com/graviterra/reconstruction-proofs/actions/runs/51403270206) and the [combined classification](https://github.com/graviterra/reconstruction-proofs/actions/runs/51403051982) are included. The only warnings concern the preferred review size of 24 Challenge files.
+
+The [public index](https://github.com/graviterra/reconstruction-proofs/blob/5d124762ab5d0fd86b5855e889ee4d3f555c8a95/hosted-checks.csv) gives the workflow link and SHA-256 digest for each report. The [evidence ZIP](records/hosted-preflight.zip) contains the original GitHub artifacts, report JSON, declaration lists and checksums. Extract it and run `sha256sum --check SHA256SUMS` in the extracted folder. The preflight is a mechanical check. Palomar reviews and registers each candidate separately.
+
+## Additional checks and related work
+
 The [smooth classification](SMOOTH.md) has an additional [independent numerical audit](independent-audit/README.md). The published [integer-delay equality](https://hexagonmath.org/2612.06621v1) has its own eight targets, outside the 670 here. See the [comparison of graph results](DELAY.md).
 
 ## Checking the files
