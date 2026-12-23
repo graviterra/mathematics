@@ -40,4 +40,27 @@ For a finite tail sum $H$ the loss has an explicit size, valid for every first s
 This falls strictly below the squared distance for the exact terminal velocity alone. Thus visibility is necessary even when $a=c$.
 \end{proof}
 
+\topic{A fixed grid and a cluster of times.}
+For known $q_0$ even the infinite exact position sequence at
+$t,2t,\ldots$ is strictly less informative than the first phase.
+Write $z=\sqrt{t/(t-2c)}$. The grid information above is $z-1$, and
+\[
+ I_{\rm phase}-(z-1)=\frac{(cz-1)^2}{2c}>0.
+\]
+Indeed $cz>1$ is equivalent to $t<2c/(1-c^2)=\sinh t$.
+The same Gaussian comparison therefore orders all three experiments
+strictly, with the single numerical position first and the grid last.
+
+All the conclusions of Theorem~\ref{thm:advantage}
+hold with the exact future replaced by positions alone at times
+$t+u_n$ for any deterministic sequence of nonnegative offsets
+containing arbitrarily small positive values. For each $k\ge1$
+select the first offset in $(0,1/k)$. Continuity gives $Q_t$
+as a limit and the right difference quotients then give $V_t$.
+These limits define a common measurable rule, with a fixed default
+on failure. Errors $o(u_n)$ along the selected observations also
+permit recovery. In the exact case the recovered state simulates
+the future, and the path supplies the samples by evaluation.
+At zero delay the same rule recovers both launch coordinates.
+
 At $t=1$ with known position, the information values are $4.328$ for one numerical position and $3.132$ for the entire delayed exact phase. For velocities one equilibrium standard deviation $1/\sqrt2$ apart the respective optimal errors are $0.231$ and $0.266$. This is excess information introduced by discretization. It provides no evidence of increased simulation fidelity.

@@ -285,99 +285,120 @@ both proved without the lower estimate.
 
 \newpage
 \subsection{Finite-sample accuracy}
+% through the end (lines 287--383). Keep the preceding page break.
+% Keep \bibitem{BBS}, \label{lem:kick-hellinger}, and \label{eq:kick-model}.
+\subsection{Finite-sample accuracy}
 
-We give a second construction to control finite-sample errors.
+The following procedure works for any finite number of rows, even
+when they fail to span the parameter space. The error is measured
+first in the design-dependent energy $E_N$, then in absolute distance
+for a scalar parameter.
+
 \paragraph{A finite test.}
-We give the details since pairwise singularity alone would not construct
-the claimed decoder. We use bounded comparisons of square-root densities
-as in the testing approach to estimation of Baraud, Birgé and Sart
-\cite[Sect.~6]{BBS}.
-For a finite set of independent observations let $p_j,q_j,r_j$ denote
-the densities under two candidates and the truth. Put
+Use bounded comparisons of square-root densities as in the testing
+approach of Baraud, Birgé and Sart \cite[Sect.~6]{BBS}.
+Let $p_j,q_j,r_j$ be the densities of observation $j$ under
+candidates $x,y$ and truth $u$, respectively. Put
 \[
- D=\tfrac12\sum_j\int(\sqrt{p_j}-\sqrt{q_j})^2,\qquad
- A=\tfrac12\sum_j\int(\sqrt{p_j}-\sqrt{r_j})^2 .
+ D=\tfrac12\sum_j\int(\sqrt{q_j}-\sqrt{p_j})^2,\qquad
+ A=\tfrac12\sum_j\int(\sqrt{r_j}-\sqrt{p_j})^2 .
 \]
-Use the statistic $T=\sum_j T_j(Y_j)$ with
-$T_j=(\sqrt{q_j}-\sqrt{p_j})/(\sqrt{q_j}+\sqrt{p_j})$,
-taking a fixed finite positive density version at exceptional points.
-Select $q$ above the midpoint of the expectations under $p$ and $q$ and
-$p$ below, breaking ties in a fixed order. Direct multiplication gives
-$\mathop{\rm E}_q T-\mathop{\rm E}_p T=2D$. Also
+Choose finite Borel versions of the densities. Set $0/0=0$ in the test. Write
 \[
- \sum_j\int T_j^2p_j\le2D,\qquad
- \sum_j\int T_j^2r_j\le4D+4A,\qquad
- |\mathop{\rm E}_r T-\mathop{\rm E}_p T|
- \le \sqrt{2A(12D+8A)} .
+ T_{xy}=\frac1{32}\sum_j
+ \frac{\sqrt{q_j(Y_j)}-\sqrt{p_j(Y_j)}}
+      {\sqrt{q_j(Y_j)}+\sqrt{p_j(Y_j)}} .
 \]
-The second estimate uses $r_j\le2p_j+2(\sqrt{r_j}-\sqrt{p_j})^2$ and
-$|T_j|\le1$. The third follows by factoring $r_j-p_j$ and applying
-Cauchy--Schwarz. If $A\le D/1000$ and $D>0$, the true expectation lies
-at least $D/2$ below the threshold. The variance is at most $5D$ and
-each centered summand is bounded in absolute value by two. Bernstein's
-inequality bounds the probability of selecting $q$ by $\exp(-D/50)$.
-The reversed bound holds when the truth is close to $q$ instead.
+For $a,b,z\ge0$ and $v=(b-a)/(b+a)$, we have
+\[
+ e^{v/32}z^2\le z^2+\frac{b^2-a^2}{128}
+                +\frac{(z-a)^2}{2}-\frac{(b-a)^2}{512}.
+\]
+Indeed $va^2\le(b^2-a^2)/4-(b-a)^2/4$.
+Expanding $vz^2$ about $a$ and using $|va|\le|b-a|$ gives
+\[
+ vz^2\le (b^2-a^2)/4-(b-a)^2/8+9(z-a)^2.
+\]
+Now use $(vz)^2\le 2(b-a)^2+2(z-a)^2$ and
+$e^w\le1+w+w^2$ for $|w|\le1$. Substitute the square roots of
+$p_j,q_j,r_j$ for $a,b,z$, integrate and use independence to obtain
+\[
+ \Pr_u\{T_{xy}\ge0\}\le \mathop{\rm E}_u e^{T_{xy}}
+ \le e^{A-D/256}.
+\]
+This bound allows the truth to differ from either candidate.
 
-\paragraph{Finite nets with controlled numbers of competitors.}
-The spans of the rows in successive infinite tails eventually stabilize
-at a space $U$. All directions in $U^\perp$ belong to $K$. Ignore the
-finite initial segment before stabilization. If $U$ is zero the constant
-decoder suffices. Otherwise choose a finite block spanning $U$ and solve
-on a basis of its rows to obtain an anchor
-$Z=P_U\theta+W$, where $P_U$ denotes orthogonal projection and the error
-$W$ is independent of all subsequent observations. In those observations
-subtract $b_j^\top Z$. Their new parameter in $U$ is
-$u=P_U\theta-Z=-W$, independent of the subsequent noise.
-Reindex this remaining sequence from one and use $E_N$ for its partial
-sums. Removing finitely many terms leaves $K$ unchanged. For all
-sufficiently large $N$ the first $N$ remaining rows span $U$.
+\paragraph{Finite nets.}
+Fix $m>0$. In the closed radius-$m$ ball take a maximal net
+$\mathcal N$ with $E_N(x-y)>1$ for distinct members. Compactness and
+continuity ensure finiteness. Every point is within energy one of a
+member. For each center $x$ in the ball and $R\ge1$, at most
+$[3(128R)^{1/\kappa}]^d$ members $y$ have $E_N(x-y)\le R$.
+Indeed, the translates by these $y$ of
+\[
+ S=\{z:\|z\|<m,\ E_N(z)<1/16\}
+\]
+are disjoint by the energy inequality of the preceding subsection.
+Every point $w$ of such a translate satisfies $\|w-x\|<3m$ and
+$E_N(w-x)<8R$. Thus the translates lie in
+$x+3(128R)^{1/\kappa} S$ by scaling. Comparing volumes proves the
+bound since $S$ is bounded and contains a neighborhood of zero.
 
 \newpage
-Fix an integer $m\ge1$. In the closed radius-$m$ ball of $U$ take a
-deterministic maximal net of points separated by $E_N(x-y)>1$.
-Compactness and continuity ensure finiteness, and every point of the ball
-has a net point within energy one. The number of net points within
-energy $R\ge1$ of any point is at most $C_d(R+1)^{d/\kappa}$, with the
-constant also allowed to depend on $\kappa$. Indeed translates of
-$\{v\in U:E_N(v)\le1/16\}$ around these points are disjoint and contained
-in a translate of $\{v\in U:E_N(v)\le4(R+1)\}$. The smaller set has
-positive finite volume because the rows span $U$. Dilating it by
-$[64(R+1)]^{1/\kappa}$ covers the larger set by the scaling bounds.
-Volume comparison proves the claim.
-
-Test each pair of net points. For each point take the largest energy
-distance to a point defeating it, assigning zero if none does.
-Let $\widehat u$ minimize that number with deterministic ties. For each
-$u$ in the ball fix a net point $x$ with $E_N(u-x)\le1$.
-By Lemma~\ref{lem:kick-hellinger} and bounded rows the test against any
-other point $y$ has $A\le C_m$ and $D\ge c_m E_N(y-x)$.
-Consequently the probability that some $y$ with $E_N(y-x)>R$ defeats
-$x$ is at most $C_m'\exp(-c_m' R)$ for $R$ large enough, uniformly in
-$N$ and $u$. This follows by summing the exponential test bound over
-integer energy shells using the polynomial count. Outside that event
-$\widehat u$ lies within energy $R$ of $x$, since every more distant
-point lost to $x$. In particular,
+\paragraph{Exponential accuracy.}
+For candidates and truth in the ball, Lemma~\ref{lem:kick-hellinger}
+and the row bound give $D\ge 512c E_N(x-y)$ and
+$A\le C E_N(x-u)$ with $c,C>0$ independent of the number of rows.
+Minimize over $x\in\mathcal N$ the score
+\[
+ W_x=\sum_{y\in\mathcal N}\exp\{c E_N(x-y)+T_{xy}\}.
+\]
+With deterministic ties the minimizer $\widehat u$ is Borel.
+Antisymmetry of $T$ gives
+$\exp\{cE_N(x-\widehat u)\}\le\max(W_x,W_{\widehat u})=W_x$.
+For a member $x$ with $E_N(x-u)\le1$,
+\[
+ \mathop{\rm E}_u W_x
+ \le e^C\sum_{y\in\mathcal N}e^{-cE_N(x-y)}\le C_m .
+\]
+The last bound follows by summing over integer energy shells using
+the volume estimate. Since
+$E_N(\widehat u-u)\le4(E_N(x-\widehat u)+1)$, Markov's inequality gives
 \begin{equation}\label{eq:kick-net}
- \Pr_u\{ E_N(\widehat u-u)>4(R+1)\}
-       \le C_m'\exp(-c_m'R).
+ \Pr_u\{E_N(\widehat u-u)>4(R+1)\}\le C_m e^{-cR}.
 \end{equation}
 
 \paragraph{Finite precision of estimation.}
-In the scalar model \eqref{eq:kick-model} with $K=\{0\}$, define
-$\rho_N>0$ by $E_N(\rho_N)=1$ using all $N$ rows for sufficiently large
-$N$. This solution is unique and tends to zero. On any fixed interval
-$[-m,m]$ with $m\ge1$ the minimax expected absolute error is comparable to
-$\rho_N$. For the upper bound use the net estimator directly on this
-interval without anchoring. Since $E_N(t\rho_N)\ge t^\kappa$ for
-$t\ge1$, integrating \eqref{eq:kick-net} gives the upper bound.
-For the lower bound compare $0$ with $\epsilon\rho_N$ for small fixed
-$\epsilon>0$. The squared Hellinger distance of the product laws is at
-most the sum of the marginal deficits, bounded by $C_m\epsilon^\kappa$.
-Cauchy--Schwarz bounds total variation by the square root of twice this
-quantity, hence by $1/2$ for sufficiently small $\epsilon$. The optimal
-equal-prior error is therefore at least $1/4$. Choosing the nearer
-parameter from any estimator gives a test that can err only if its
-absolute error is at least $\epsilon\rho_N/2$, proving the lower bound.
-For unsmoothed kicks this yields
-$\rho_N=(\sum_{j\le N}|b_j|^\kappa)^{-1/\kappa}$.
-For this unsmoothed power schedule at $p=1/\kappa$ the error decreases only as $(\log N)^{-1/\kappa}$.
+In the scalar model \eqref{eq:kick-model} with $K=\{0\}$,
+define $\rho_N>0$ by $E_N(\rho_N)=1$ for sufficiently large $N$.
+Continuity, strict growth above positive energy and divergence at
+each fixed positive argument give existence, uniqueness and
+$\rho_N\to0$. On every fixed interval $[-m,m]$, $m\ge1$, the
+minimax expected absolute error is comparable to $\rho_N$.
+
+Integrating \eqref{eq:kick-net} gives the upper bound since
+$E_N(t\rho_N)\ge t^\kappa$ for $t\ge1$.
+There is also a direct scalar proof. For $\rho_N\le1$
+take the grid of multiples of $\rho_N$ from
+$\lfloor-m/\rho_N\rfloor\rho_N$ through $\lfloor m/\rho_N\rfloor\rho_N$.
+Minimize $\sum_y |x-y|e^{T_{xy}}$ over grid points $x$.
+The distance of the minimizer to a grid point within $\rho_N$ of
+truth is at most the score there, again by antisymmetry.
+Its expectation is bounded by
+$\rho_N\sum_{j\in\mathbf Z}|j|\exp(C-c|j|^\kappa)$,
+using the density comparison on $[-m-1,m+1]$.
+
+For the lower bound let $P,Q$ be the product laws at zero and
+$\epsilon\rho_N$ with $\epsilon\in(0,1)$ fixed and small.
+Their squared Hellinger distance is at most the sum of the marginal
+deficits, bounded by $C\epsilon^\kappa$ by scaling.
+For any event $F$, squaring $\sqrt{dQ}=\sqrt{dP}+(\sqrt{dQ}-\sqrt{dP})$
+with respect to a common reference measure gives
+$Q(F)\le2P(F)+4C\epsilon^\kappa$. Choose $\epsilon$ so the last
+term is at most $1/4$. For any Borel estimator take $F$ to be the
+event that it is at least $\epsilon\rho_N/2$.
+Then either $P(F)$ or $Q(F^c)$ is at least $1/4$, giving risk at
+least $\epsilon\rho_N/8$ at one of the two parameters.
+For unsmoothed kicks $\rho_N=(\sum_{j\le N}|b_j|^\kappa)^{-1/\kappa}$.
+At $|b_j|\asymp j^{-1/\kappa}$ the error therefore decreases only
+as $(\log N)^{-1/\kappa}$.

@@ -123,6 +123,15 @@ by $k>1$ starting at the halfway point, integrating
 \eqref{eq:micro-profile} gives information ratios
 $(1+k^2)/2$ on a rise and $2k^2/(1+k^2)$ on a fall.
 
+\paragraph{What the joint limit records.}
+The root count has the discrete topology. List the rescaled roots in
+increasing order with their signs, padding the list by $(0,0)$.
+Use the product topology on the list and include both integrals
+in \eqref{eq:micro-count}. All these coordinates converge jointly
+with the height and marginal curves and the fixed probes of the
+companion paper \cite{launch}. The count records any extra roots
+that could evade detection at the end of a list.
+
 \subsection{The two local costs}
 
 \begin{proof}[Proof of Theorem~\ref{thm:micro-switch}]
@@ -338,6 +347,24 @@ vanishing contribution from the complement.
 
 \subsection{What carries the information at a switch?}
 
+\paragraph{From pathwise estimates to marked laws.}
+For a continuous response the event of at least $j$ distinct half
+levels below a cutoff in the closed observation window is Borel.
+Use increasing $j$-tuples in the window. Strict order and the cutoff
+give an open set of tuples, a countable union of compact sets.
+The level equations are closed in the tuple and response together.
+Projection over each compact set preserves closedness. The infimum
+of the last coordinates therefore gives a measurable rank, with
+an out-of-window value for absence. Derivatives at these ranks are
+measurable by difference quotients. On exceptional infinite lists we
+assign count zero. For the limiting list one can sample the Brownian
+path itself at the clock nodes and apply the same deterministic
+convergence. This gives a measurable version without choosing
+random isolating intervals. The pathwise estimates apply along every
+convergent sequence of interpolated clocks at almost every Brownian
+limit. The closed-set argument in \cite{launch} therefore applies also
+to the enlarged observation.
+
 For finite records the two orientations have sharply different
 spectral signatures. At a root $s_\circ$ draw an eigenvalue with the
 information weights $\pi$ of Lemma~\ref{lem:micro-speed} and put
@@ -366,7 +393,7 @@ Write
 \]
 This experiment describes repeated evaluations with common random
 numbers. Replacing the noise draws at each evaluation changes the
-joint law. For an infinite record use the continuously differentiable
+joint law. For an infinite record use the continuous
 version constructed in the proof.
 
 \begin{theorem}[Crossings of the true velocity]\label{thm:micro-score}
@@ -408,13 +435,57 @@ noises have cross covariance $\lambda_j+uw$ in direction $j$. Thus
 The first identity uses the decomposition of
 $(\lambda+uw)/((\lambda+u^2)(\lambda+w^2))$ into the two reciprocal
 denominators with weights $u/(u+w)$ and $w/(u+w)$.
-For $N=\infty$ use the mean-square limit of the estimates.
-Indeed, at a fixed amplitude the scores
-$\sqrt{\mathcal J_N}Z_N$ at nested lengths $N\le M$ have covariance
-$\mathcal J_N$. Multiplying the larger inverse covariance by the
-cross covariance of the two records simply restricts its mean
-derivative to the prefix. Bounded information gives the asserted
-limit and \eqref{eq:micro-cov} passes to it.
+For $N=\infty$ use the mean-square limit on the original noise
+stream. Write $S_N(s)=\sqrt{\mathcal J_N(s)}Z_N(s)$. At fixed $s$,
+for $N\le M$ the covariance of $S_N$ and $S_M$ equals
+$\mathcal J_N$. Indeed, multiplying the larger inverse covariance
+by the cross covariance of the two records restricts its mean
+derivative to the prefix. Thus
+\[
+ \mathbb E[(S_\infty(s)-S_N(s))^2\mid\text{clock}]
+ =\mathcal J_\infty(s)-\mathcal J_N(s).
+\]
+First use $M$ in place of infinity to see that the scores are Cauchy,
+then let $M$ tend to infinity. Every finite linear combination
+converges in mean square, so its Gaussian law passes to the limit.
+This gives \eqref{eq:micro-cov} also at infinite length.
+
+\topic{A common continuous version.}
+Write $Z=Z_N$ for fixed clock and $N$, allowing $N=\infty$.
+The arithmetic--geometric mean inequality in \eqref{eq:micro-cov} gives
+\[
+ \mathbb E[(Z(t)-Z(s))^2\mid\text{clock}]
+ \le \frac{2(\sqrt u-\sqrt w)^2}{u+w}\le (t-s)^2.
+\]
+For $s\le t$ use $1-e^{-(t-s)/2}\le(t-s)/2$.
+This bound gives more than continuity. For any ordered finite
+list in $[l,r]$, the sum of squared successive increments divided
+by their respective time gaps has conditional expectation at most
+$r-l$. By Cauchy--Schwarz this sum bounds every quotient
+$|Z(t)-Z(s)|^2/|t-s|$ on the list, for $s\ne t$. Exhaust the
+rational points by finite lists and take increasing maxima of
+the quotients. Their supremum still has conditional expectation
+at most $r-l$. On one conull event over the intervals $[-m,m]$,
+$m=1,2,\ldots$, the rational values therefore extend to a locally
+$1/2$-H\"older path. The mean-square bound identifies its values at
+each fixed time with the original variables almost surely.
+Rational evaluations make the path measurable. The same estimate
+on any translated compact interval gives tightness there, uniformly
+in the clock and record length.
+
+\topic{Recovering the fit from data.}
+For each $s$ in a fixed countable dense set choose a deterministic
+subsequence along which the centered prefix scores converge almost
+surely, using the mean-square limit. On input data, divide the
+uncentered prefix statistic by $\mathcal J_\infty(s)$ and take its
+limit on that subsequence. Under launch $u_0$ the uncentered statistic
+equals $\mathcal J_N(s)u_0+S_N(s)$. Thus on one event of probability
+one for all these $s$ and every launch, the limit is
+$u_0+Z_\infty(s)/\sqrt{\mathcal J_\infty(s)}$. The continuous extension
+is measurable since restriction to the dense set is a Borel injection
+between standard Borel spaces. Use a fixed default off its image or
+when a required scalar limit fails. This constructs the estimated
+velocity curve without using the unknown launch.
 
 Work in the clock coupling of Theorem~\ref{thm:micro-switch}.
 Use one anchor in each interval, for example the midpoint between
@@ -448,6 +519,30 @@ The two correlations with the endpoints are at least $A_x-p-u$
 and $B_x-q-u$, and the endpoint correlation is at most $p+q+u$.
 Expanding the square and using $2A_xB_x\le1$ gives the bound.
 
+The same estimate can be upgraded to a uniform one. Let $R(s)$
+be the error after subtracting the weighted anchors from $Z_N(s)$
+and put $B=3(p+q)+5u$. On every $[a',b']\subseteq[l,r]$,
+\[
+ \mathbb E\!\left[\sup_{a'\le s\le b'}|R(s)|^2
+       \,\middle|\,\text{clock}\right]
+ \le B+4(b'-a')\sqrt B .
+\]
+To see this, write $d=t-s>0$. Put $h=F_N(t)-F_N(s)$. Twice the covariance deficit is
+\[
+ \frac{2(1-e^{-h})(1-e^{-(d-h)})}{1+e^{-d}}\le d^2/2
+\]
+by $1-e^{-y}\le y$ for $y\ge0$ and $0\le h\le d$.
+This bounds both the mean-square score increment and the squared
+Euclidean increment of the model weight vector. The anchors have
+unit variance. Cauchy--Schwarz therefore gives
+$\mathbb E[(R(t)-R(s))^2\mid\text{clock}]\le4d^2$, and hence
+$\mathbb E[|R(t)^2-R(s)^2|\mid\text{clock}]\le4d\sqrt B$.
+On a fine grid the maximum squared error is at most the initial
+squared error plus the sum of these absolute increments.
+Continuity and Fatou's lemma finish the proof. In particular the
+error tends to zero uniformly in mean square on windows whose
+lengths grow more slowly than $1/\sqrt B$.
+
 Choose $l=s_*-\eta L/2$ and $r=s_*+\eta L/2$ after shrinking $\eta$. The endpoint
 errors approach their respective interval anchors in mean square
 by the preceding argument. Since $s_j-s_*=o(1)$, the bound gives
@@ -463,33 +558,55 @@ expected number of zeros on any compact interval $[l,r]$ is
 \end{equation}
 This is the Gaussian crossing formula in arc-length form
 (see Edelman and Kostlan \cite{EK}). We give the argument here.
-The smooth covariance \eqref{eq:micro-cov} gives a continuously
-differentiable version even at infinite length. Indeed the mean-square
-derivative exists by differentiating the covariance. It has increment
-second moments $O(|t-s|^2)$ on compacts, so has a continuous version,
-whose integral restores the process by mean-square differentiation.
-Almost surely every zero is simple. A double zero would put a mesh
-value within $\epsilon h$ of zero for all sufficiently small spacings
-$h$, by continuity of the derivative. The union bound and bounded
-unit normal density give probability $O(\epsilon)$ on a fixed
-interval. Let $\epsilon$ decrease to zero.
-Thus sign changes on dyadic refinements increase to the zero count
-almost surely. Two unit Gaussian readings of correlation $r_0$
-have sign disagreement probability $\arccos(r_0)/\pi$ by planar
-rotational symmetry. Expanding \eqref{eq:micro-cov} at $t=s$ gives
-$1-\tfrac12 D_N(s)(1-D_N(s))(t-s)^2+o((t-s)^2)$ uniformly on
-compacts. The Riemann sums give \eqref{eq:micro-rice}.
+\topic{One spectrum for all amplitudes.}
+There is a recursive construction that links \eqref{eq:micro-cov}
+to the score computed from the record. Suppose a tail has information
+$X(e)=u^\top(\Lambda+eI)^{-1}u$ with positive diagonal $\Lambda$.
+Start with the empty tail. Prepending ratio $r$ and damping $\alpha$
+gives the matrix and the mean derivative
+\[
+ H=\operatorname{diag}(0,\Lambda)+(1,u)(1,u)^\top,
+ \qquad g=(r+\alpha,\alpha u),
+\]
+where the displayed vectors are columns. The tail quadratic form
+controls every coordinate except the first, which the added square
+then controls. Thus $H$ is positive definite. For $X=X(e)$,
+\[
+ (H+eI)^{-1}g=
+ \frac{(r+\alpha+rX,\;(\alpha e-r)(\Lambda+eI)^{-1}u)}
+      {1+e+eX}.
+\]
+Taking the inner product with $g$ gives the information recursion.
+Diagonalizing $H$ once gives the new spectrum and load at every $e$.
+The same two-amplitude covariance follows by multiplying the two
+innovation score recursions on a common bath. Their joint Gaussian
+projections thus agree with those of the spectral scores. Continuity
+identifies the laws on continuous paths, which suffices to transfer
+the zero count.
 
-\topic{A finite-record proof without a simplicity assumption.}
-For finite $N$, write $Z_N(s)=\langle v(s),w\rangle$ with $w$
-a single standard Gaussian vector and $\|v(s)\|=1$. Its covariance
-with $Z_N(0)$ is strictly positive by \eqref{eq:micro-cov}.
-On a compact interval the minimum of $Z_N$ therefore increases
-strictly when $w$ moves in direction $v(0)$. The event of a zero
-minimum has disjoint translates along this line. Gaussian translations
-in finite dimensions preserve null sets, so the event is null.
-Apply the same argument to the maximum and take all rational
-intervals. Almost surely every neighborhood of every interior zero
+\topic{Excluding one-sided zeros.}
+One normal coordinate suffices at all record lengths. Put $e=e^{-2s}$
+and let $X$ be the tail information at that variance after the
+first step. The coefficient of $\eta_0$ in the normalized score is
+\[
+ h(s)=\frac{\sqrt e\,(r_0+\alpha+r_0X)}
+             {(1+e+eX)\sqrt{\mathcal J_N(s)}}>0 .
+\]
+For finite records this is the first component of the inverse
+covariance applied to the mean derivative, multiplied by $\sqrt e$
+and normalized. For the infinite record take, at each rational $s$,
+a subsequence along which the finite scores converge almost surely.
+Their coefficients converge by convergence of the tail information.
+On the common conull set, two samples differing only in $\eta_0$
+therefore have score difference $h(s)$ times the difference of
+those coordinates. Continuity extends this identity to every $s$.
+
+On a compact interval the minimum and maximum both increase
+strictly with $\eta_0$ among these samples. Conditional on the other
+coordinates, each can equal zero for at most one value of $\eta_0$.
+Fubini's theorem and the atomless normal law exclude both events
+simultaneously on every compact interval with rational endpoints.
+Thus almost surely every neighborhood of every interior zero
 contains both signs.
 
 On any fixed sequence of uniform meshes with spacing tending to
@@ -499,10 +616,16 @@ of any finite selection of interior zeros, every sufficiently fine
 mesh detects at least one change per neighborhood. Thus the counts
 converge even if the meshes are not nested. Fatou's lemma and the
 pathwise lower bound by the mesh counts give equality of the limiting
-mean and the expected zero count. The single-edge angle formula
-above gives \eqref{eq:micro-rice} and proves finiteness in the process.
+mean and the expected zero count. For two unit Gaussian readings with correlation
+$R$ the sign disagreement probability is $\arccos(R)/\pi$
+by planar rotational symmetry. In the covariance deficit formula above,
+on each compact interval $h/d$ tends uniformly to $D_N(s)$ as
+$d\downarrow0$. Thus $\sqrt{2(1-R)}/d$ tends uniformly to
+$\sqrt{D_N(s)(1-D_N(s))}$. Replacing the chord by its angle
+preserves the limit since $\sin x/x\to1$. The mesh sums give
+\eqref{eq:micro-rice}, including finiteness, without differentiating
+the random paths.
 
-\newpage
 \topic{When the endpoint signs suffice.}
 Here is a finite bound for a single switch. Keep $p,q,u$ from
 the rotation estimate and suppose the slope differs from its model
@@ -525,6 +648,12 @@ The exponential bounds in the switch proof show that
 \eqref{eq:micro-rice} over $[aL,bL]$ converges in the coupling to
 $K/2$. Each local profile contributes
 $\pi^{-1}\int_{\mathbb R}(2\cosh x)^{-1}\,dx=1/2$.
+On a closed interval away from turns the steady estimates give
+$L\sqrt{D_N(1-D_N)}\to0$ uniformly. For finite records this proves
+joint convergence of the conditional expected count and the marked
+response roots, with no uniform integrability assumption on clock
+averages. This argument does not interchange the limit and an
+expectation over clocks.
 The number of adjacent anchor disagreements is a lower bound on
 the zero count and its conditional expectation has the same limit.
 Their nonnegative difference therefore vanishes in conditional
@@ -547,7 +676,6 @@ All conditional convergence statements transfer to joint convergence
 by bounded convergence in the clock coupling.
 \end{proof}
 
-\newpage
 \subsection{A finite lower bound on crossing probability}
 \label{sec:finite-crossing}
 Fix a finite nonempty schedule. Choose two log inverse amplitudes $s<t$

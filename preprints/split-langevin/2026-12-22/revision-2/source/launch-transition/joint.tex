@@ -44,11 +44,18 @@ width. Define
  F_j(x)=(B_j^{-1}+R_jB_{j-1}^{-1})x+R_j(g_{j-1}+f_j)(x).
 \]
 Assume these maps are onto and uniformly bi-Lipschitz.
-This holds for zero forces since
-$R_j^{-1}B_j^{-1}+B_{j-1}^{-1}$ is symmetric positive definite with
-eigenvalues uniformly bounded above and away from zero. It persists
-under perturbations with sufficiently small uniform Lipschitz constant
-by the contraction argument in Section~\ref{sec:precision}.
+A sharp sufficient condition uniform over schedules is
+\[
+ \sup_{j\ge1}\operatorname{Lip}(g_{j-1}+f_j)<(3+\rho)/h .
+\]
+Indeed, after multiplication by $R_j^{-1}$ the linear part becomes
+$(R_j^{-1}+2I+R_{j-1})/h$, taking $R_0=I$. Its eigenvalues lie in
+$[(3+\rho)/h,(3+1/\rho)/h]$. Applying its inverse gives a contraction
+for each target. The strict gap bounds the inverse Lipschitz constants
+uniformly. For sharpness take $\omega=\pi/2$, so the first turn swaps
+the axes. The direction contracted by $R_1$ is fixed by $R_2$.
+Setting $g_1(x)+f_2(x)=-(3+\rho)x/h$ then makes $F_2$ vanish on
+that entire line. The bound concerns invertibility of these maps.
 
 Use the nonzero linear functional $\ell$ constructed in the proof of
 Theorem~\ref{thm:rotating}, normalized there by $\ell(a)=1$.

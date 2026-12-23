@@ -67,7 +67,7 @@ Cite the named authors, individual title, 22 December 2026 edition and the theor
 
 ## Standalone Lean 4.37.1 proofs
 
-[Palomar · switching](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-22-000174&version=1) · [Palomar · prediction](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-22-000175&version=1) · [Palomar · exact launch](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-22-000198&version=1) · [Palomar · two scales](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-22-000199&version=1)
+[Palomar · switching](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-22-000174&version=1) · [Palomar · prediction](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-22-000175&version=1) · [Palomar · exact launch](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-22-000198&version=1) · [Palomar · two scales](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-22-000199&version=1) · [Palomar · inverse readings](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-23-000014&version=1)
 
 Each linked project contains a statement built from Mathlib definitions, a separate proof, a comparison configuration and a verification report. The challenge file leaves the designated proof blank by design. Comparator matched each statement against its proved version, checked the permitted axioms and accepted the exported declarations under Lean, NanoDa and con-ron. The report in each row records the local check. The two workflow links lead to the public preflight in this repository and the separate verification run launched by Palomar. A successful run verifies the specified formal statement. Editorial review and permanent registration are separate steps.
 
