@@ -4,7 +4,7 @@
 
 [Paper 3](../probe/article.pdf) · [Coverage](../COVERAGE.md) · [Series](README.md) · [Source digests](probe.sha256)
 
-This paper has 1 compared declarations in 1 project. Each declaration below links directly to its proof source. The independent statement files specify the complete hypotheses.
+The single comparison theorem covers the Gaussian quotient for every [nonprincipal ultrafilter on the natural numbers](../GAUSSIAN.md#which-ultrafilters-give-the-quotient). Its independent statement gives the full hypotheses and the link below leads to the proof.
 
 ## A single half-rank probe on the Gaussian quotient
 

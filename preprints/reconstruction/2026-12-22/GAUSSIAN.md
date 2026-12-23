@@ -4,6 +4,12 @@ Michael J Reale, Ph.D. and ChatGPT Astra (AI) · 23 December 2026
 
 [Series](README.md) · [Formal claims](palomar/README.md) · [Kernel records](records/kernel-checks.md)
 
+## Which ultrafilters give the quotient?
+
+The Gaussian quotient uses any nonprincipal ultrafilter on the natural numbers. [Paper 1](exchange/source/article.tex#L79) calls it free, [Paper 2](prediction/source/article.tex#L398) calls it cofinal, and [Paper 3](probe/source/article.tex#L113) requires it to contain every tail of the positive integers. The [Lean statement](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/03-probe/Challenge.lean#L348) writes this last condition as `(u : Filter ℕ) ≤ atTop`. Lean indexes depth *N* by *N* − 1.
+
+To see the equivalence, a nonprincipal ultrafilter contains no finite set, so it contains the complement of every finite initial segment. These complements are the tails. Conversely, an ultrafilter concentrated at a single index cannot contain the tail beginning at the next index.
+
 ## Paper 1 · Scalar exchange
 
 The 01-exchange project adds seven comparison targets. The first is in Graviterra.Dyadic. The others are in Graviterra.Reconstruction.ExchangeData.
