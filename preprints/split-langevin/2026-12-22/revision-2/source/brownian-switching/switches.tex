@@ -94,6 +94,42 @@ of range $c>0$ by $B$ write $A(c)$ for its running maximum.
 The active endpoint is upper when the slope of $A$ is one and
 lower when it is zero. Call a change of endpoint a switch.
 
+\paragraph{Construction and the iid case.}
+Here is the route used in the formal proof.
+On the rational time axis take walks with independent normal increments
+of variance $1/n!$ on the mesh $1/n!$. Record a nonnegative rational
+time once its reduced denominator is at most $n$, and put zero at all
+other coordinates. Each marginal is then either zero or already has its
+limiting law. Compact coordinate sets with summable error budgets give
+tightness on the countable product. In any weak subsequential limit,
+each rational increment has the required normal law and is independent
+of its rational past. Indeed these statements hold eventually on the
+grids and pass to the limit by bounded continuous tests.
+
+On a fixed compact interval the fourth moment bound gives probability
+$O((2\rho^4)^{-j})$ that some adjacent dyadic increment at mesh
+$2^{-j}$ exceeds $\rho^j$, with $\rho=9/10$. The same estimate
+controls the error of rounding down any fixed rational time.
+Borel--Cantelli and summing the geometric tails give a uniformly
+continuous rational path on every compact interval almost surely.
+Extend continuously, using the zero path on a measurable null
+exception. Approximation of all times from below preserves their
+order. Bounded continuous tests on finite past vectors therefore give
+independence of each future increment from the natural past.
+
+For centered bounded iid log ratios with variance $v>0$, compare
+the linearly interpolated $n$-step walk divided by $\sqrt{nv}$ on
+$[0,1]$ with the polygon through its values at steps
+$j\lfloor n/m\rfloor$, placed at times $j/m$.
+For fixed $m$ the block central limit theorem gives the Brownian
+polygon. The fourth moment maximal bound and a union bound over
+the blocks give $O(1/(m\eta^4))$ for the limiting upper probability
+of a uniform error exceeding $\eta>0$. Let $m$ increase and use
+continuity of the Brownian paths. Rescaling on each compact interval
+gives the stated clock convergence. In particular the same fair
+two-point walk converges to any such Brownian realization in law,
+proving uniqueness of the continuous path law.
+
 \begin{theorem}[Profiles at the switches]\label{thm:micro-switch}
 Fix $0<a<b<\infty$. The points $s/L\in[a,b]$ at which $D_N(s)=1/2$,
 marked by the direction of crossing, converge in law to the switches
@@ -474,9 +510,12 @@ on any translated compact interval gives tightness there, uniformly
 in the clock and record length.
 
 \topic{Recovering the fit from data.}
-For each $s$ in a fixed countable dense set choose a deterministic
-subsequence along which the centered prefix scores converge almost
-surely, using the mean-square limit. On input data, divide the
+For each $s$ in a fixed countable dense set choose at stage
+$m$ the first prefix longer than the preceding one for which
+$\mathcal J_\infty(s)-\mathcal J_n(s)\le 4^{-m}$. This choice is
+measurable in the clock. The mean-square identity, Chebyshev's
+inequality and Borel--Cantelli give almost sure convergence of the
+centered prefix scores. On input data, divide the
 uncentered prefix statistic by $\mathcal J_\infty(s)$ and take its
 limit on that subsequence. Under launch $u_0$ the uncentered statistic
 equals $\mathcal J_N(s)u_0+S_N(s)$. Thus on one event of probability
@@ -488,11 +527,11 @@ when a required scalar limit fails. This constructs the estimated
 velocity curve without using the unknown launch.
 
 Work in the clock coupling of Theorem~\ref{thm:micro-switch}.
-Use one anchor in each interval, for example the midpoint between
-successive scaled roots, including $a,b$ as outer boundaries.
-For $s<t$ in the interiors of distinct limiting intervals both
-$F_N(t)-F_N(s)$ and $t-s-F_N(t)+F_N(s)$ tend to infinity when
-$s/L,t/L$ have limits in those interiors. Indeed the intervening
+Use the endpoints $a,b$ as outer anchors and the midpoints
+between consecutive limiting switches as inner anchors.
+When there are no switches, use just $a$.
+For $s<t$ away from switches in distinct intervals both
+$F_N(t)-F_N(s)$ and $t-s-F_N(t)+F_N(s)$ tend to infinity when $s/L,t/L$ tend to levels in those intervals away from switches. Indeed the intervening
 path contains a positive length in each slope. Within a single
 interval one of these two differences tends to zero by the
 exponential bounds away from switches. Thus the anchor errors
@@ -543,15 +582,13 @@ Continuity and Fatou's lemma finish the proof. In particular the
 error tends to zero uniformly in mean square on windows whose
 lengths grow more slowly than $1/\sqrt B$.
 
-Choose $l=s_*-\eta L/2$ and $r=s_*+\eta L/2$ after shrinking $\eta$. The endpoint
-errors approach their respective interval anchors in mean square
-by the preceding argument. Since $s_j-s_*=o(1)$, the bound gives
-the joint finite-dimensional limit \eqref{eq:micro-rotation}.
-Tightness on compact offset intervals follows separately from the
-covariance lower bound $1/\cosh((t-s)/2)$, which gives a uniform
-$O(|t-s|^2)$ bound on second moments of increments.
+On a smaller interval $[lL,rL]$ about each turn the errors in
+the uniform bound decay exponentially. We will extend this estimate
+to the entire interval between successive fixed probes and recenter
+it at the actual half-response root. The extension uses the same
+angular integral as the zero count.
 
-It remains to rule out extra zeros. Conditional on the clock, the
+Conditional on the clock, the
 expected number of zeros on any compact interval $[l,r]$ is
 \begin{equation}\label{eq:micro-rice}
  \frac1\pi\int_l^r\sqrt{D_N(s)(1-D_N(s))}\,ds .
@@ -649,19 +686,88 @@ The exponential bounds in the switch proof show that
 $K/2$. Each local profile contributes
 $\pi^{-1}\int_{\mathbb R}(2\cosh x)^{-1}\,dx=1/2$.
 On a closed interval away from turns the steady estimates give
-$L\sqrt{D_N(1-D_N)}\to0$ uniformly. For finite records this proves
+$L\sqrt{D_N(1-D_N)}\to0$ uniformly. For either horizon this proves
 joint convergence of the conditional expected count and the marked
 response roots, with no uniform integrability assumption on clock
 averages. This argument does not interchange the limit and an
 expectation over clocks.
-The number of adjacent anchor disagreements is a lower bound on
-the zero count and its conditional expectation has the same limit.
-Their nonnegative difference therefore vanishes in conditional
-probability. For each opposite-sign pair, the limiting local curve
-has exactly one simple zero, giving the stated offset by uniform
-convergence in law on compacts followed by enlargement of the
-compact interval. Equal signs have no crossing with probability
-tending to one. Conditional on the limiting switches, adjacent
+
+\topic{A joint limit with actual crossing positions.}
+Write $J(I)$ for the integral in \eqref{eq:micro-rice} on an interval
+$I$. On every such interval the score satisfies
+\[
+ \mathbb E\!\left[\sup_{s,t\in I}|Z_N(t)-Z_N(s)|^2
+              \,\middle|\,\text{clock}\right]\le \pi^2 J(I)^2 .
+\]
+Indeed, the $L^2$ norm of a score increment is
+$2\sin(\theta/2)\le\theta$ where $\theta$ is its disagreement angle.
+On each regular grid the sum of the absolute increments dominates
+every pairwise difference on that grid, and the triangle inequality
+bounds its $L^2$ norm by the sum of the angles.
+These sums tend to $\pi J(I)$ by the preceding calculation.
+Continuity and Fatou's lemma give the bound.
+
+Both endpoints have standard normal scores and are almost surely
+nonzero. If $K=0$ take the empty list of cells. Since
+$J([aL,bL])\to0$, the probability of any zero tends to zero.
+Otherwise use one fixed scaled probe between successive limiting turns,
+with the two interval endpoints as outer probes. On the portions
+between a probe and the nearest end of a local interval $[lL,rL]$,
+$J$ tends to zero. Thus each local endpoint score can be replaced by
+the corresponding probe score in the uniform mean-square approximation.
+On the two added portions the weights tend uniformly to $(1,0)$
+or $(0,1)$, respectively, so the approximation extends over the
+entire cell. The bound on increments of the weight vector also
+permits replacing the model center $s_*$ by $s_j$, since
+$|s_j-s_*|=o(1)$. Summing the mean-square bounds over the finitely
+many cells gives joint control. In particular the approximations
+hold on every fixed compact interval of offsets for all large $L$.
+
+Here is a quantitative way to locate every zero at once. Let
+$U,V$ be the adjacent probe scores, $m>0$, and suppose both
+magnitudes exceed $m$. If the uniform error on the cell is less than
+$m(e^\epsilon-1)/(e^\epsilon+1)$, each zero has $UV<0$ and offset
+$x$ from $s_j$ satisfying $\bigl|x-\log|U/V|\bigr|<\epsilon$. Indeed
+$A_x|U|+B_x|V|\ge m$, whereas $|A_xU+B_xV|$ is below the error
+threshold. This forces cancellation and places
+$B_x|V|/(A_x|U|)$ strictly between $e^{-\epsilon}$ and
+$e^\epsilon$. The probe marginals are standard normal. First send
+$L$ to infinity and then $m$ to zero.
+
+The number of adjacent probe disagreements is a lower bound on the
+zero count and their conditional expectations have the same limit.
+The nonnegative integer difference therefore vanishes in conditional
+probability. Hence each retained cell has exactly one zero and there
+are no others, with probability tending to one. The same conclusion
+holds for moving probes tending to the fixed scaled probes and
+remaining in $[a,b]$. Their adjacent correlations tend to zero
+because each moving cell contains a fixed smaller cell straddling
+the turn, and the covariance formula bounds the larger interval's
+correlation by twice that of the smaller one. The two complementary
+energy increments are nondecreasing under enlargement. Each selected
+zero lies in both versions of its cell with probability tending to
+one, by the offset estimate and tightness of the log ratios.
+
+For a measurable convention on exceptional outcomes, store in each
+cell the whole translated curve with the compact-open topology, a
+retention indicator and the offset of the first interior zero for
+opposite probe signs, using zero for the absent offset.
+The infimum of the interior zeros with the right endpoint adjoined
+is Borel by testing for a zero in open subintervals. The joint law
+of this vector converges to the vector built from the same consecutive
+independent normals throughout. Indeed the curve approximation
+and the offset bounds hold simultaneously and the limiting map
+from probe values is continuous off the coordinate hyperplanes.
+
+The same convergence holds jointly with the errors at any finite
+list of fixed interior levels. Adjoin these levels to the probe
+vector before taking the Gaussian limit. Almost surely none is
+a turn. The limiting label of a level is the number of preceding
+turns, so a repeated level reuses exactly the same normal. Each
+anchor has its own successive label. The argument above now applies
+to the enlarged vector.
+
+Conditional on the limiting switches, adjacent
 sign disagreements are independent fair bits, since the first sign
 and all these bits determine the original independent signs.
 For a partition, concatenate the bits in order. An interval
@@ -672,8 +778,35 @@ Splitting each Poisson count now gives independent retained and
 discarded counts on all intervals, each at half intensity. The ratio of two
 independent standard normals is standard Cauchy, and the signs are
 independent of the magnitudes, giving the offset density.
-All conditional convergence statements transfer to joint convergence
-by bounded convergence in the clock coupling.
+
+For the observed list take the midpoint between each pair of
+successive rescaled response roots, with the same outer anchors.
+For each count $k\ge0$ choose a continuous test of the ordered
+response record, fixed-level scores, the $k$ translated curves, indicators and offsets,
+and an extra real coordinate. Require one common bound on the tests.
+Use the test indexed by the observed count, inserting a deterministic
+sequence $r_L\to r$ as the extra coordinate. On every sequence tracking
+a strict path the observed count eventually equals its limiting value,
+so convergence of the conditional expectations follows from the
+fixed-count result. These expectations are measurable up to completion
+by countable selection, since rational evaluations determine the
+continuous path law. The extended mapping theorem for the clock gives
+convergence in distribution of these conditional expectations.
+Clipping the identity to the common bound gives convergence of their
+means. This proves convergence of the entire list, with no count cutoff.
+
+For a reported crossing with offset $x$ in cell $j$, its rescaled
+location is $s_j/L+r_Lx$ with $r_L=1/L$. Multiply this coordinate
+by the retention indicator, assigning zero to absent entries.
+This is continuous in the recorded data and $r_L$, and at $r=0$
+it places each retained point at its limiting switch. Outside the
+failure event for the partition and zero count, this list is in
+bijection with the actual crossings. Indeed, the first interior zero
+in each retained cell is then the unique one there and all zeros
+are accounted for. Neither outer endpoint is a zero almost surely,
+by the standard normal marginal. Applying the same clock argument to
+the conditional failure probability shows that it tends to zero
+after averaging over the clock.
 \end{proof}
 
 \subsection{A finite lower bound on crossing probability}

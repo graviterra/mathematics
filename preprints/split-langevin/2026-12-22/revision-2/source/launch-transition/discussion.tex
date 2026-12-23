@@ -73,6 +73,24 @@ exponents decreasing to $1/2$ at unit coefficient and compare tails.
 Apply Theorem~\ref{thm:precision}. At finite positive radius only sufficiently distant projected values are perfectly separable.
 \end{proof}
 
+\topic{Exchanging the drift lengths.}
+Keep the order of the steps and exchange the drift lengths $a_j$ and $b_j$ at each step.
+Write $J_N^\vee$ and $m_s^\vee$ for the zero-displacement precision and
+surface magnetization on this exchanged schedule. With the step, inverse Lipschitz
+and polynomial mesh bounds of Corollary~\ref{cor:extrema}, every
+deterministic schedule with bounded log ratios satisfies
+\[
+ \left|\log R_N-\tfrac12\log J_N^\vee\right|
+ \le A+(s+\tfrac32)\log N
+\]
+for all sufficiently large $N$, uniformly over schedules with common bounds and a fixed mesh sequence.
+Indeed the exchange sends $S_j$ to $-S_j$. Relative to
+$-\min_{0\le j\le N}S_j$, the storage log has error at most
+$O(1)+(s+1)\log N$ by the preceding sum estimate, and half the
+exchanged precision log has error at most $O(1)+\tfrac12\log N$
+by \eqref{eq:walk}. Bounded increments control the omitted endpoints.
+The exchanged prefactor $r_0^\vee+\alpha$ stays bounded above and away from zero. Thus $\log(R_N m_s^\vee)/\sqrt N\to0$ pathwise.
+
 \subsection{Three controls with two distinct endpoints}
 The appendices develop three changes to the experiment, then combine them in Theorem~\ref{thm:joint}. First, a missing frame and a frame read with any independent full-density error give the same null-event classification under the hypotheses of Theorem~\ref{thm:precision-erase}. A bounded cell behaves differently. Its total effect depends on the widths weighted by the inverse drift products. For $r_n=(n/(n+1))^p$, $p\le1/2$, a mesh of order $n^{-s}$ eliminates all perfect pair separation at $s\le 1+p$ under the stated uniform bounds.
 
@@ -138,7 +156,7 @@ mode, also step by step in BAOAB. No force balance is required.
 \subsection{Interpretation and verification}
 Specify the saved step, split times, force convention, coordinates and storage losses. The dynamics use exact arithmetic and ideal randomness. Global Lipschitz assumptions exclude important singular forces. Launch information alone does not assess sampling accuracy.
 
-Lean 4.28.0 covers \href{https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-22-000198\&version=1}{the exact classification} and minimax tests, scalar and coupled force removal and \href{https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-22-000199\&version=1}{two-scale law}, free kinetic comparison and common boost in normalized units. The joint limits in Theorem~\ref{thm:response} and Corollary~\ref{cor:extrema} assume functional clock convergence. The \href{https://hexagonmath.org/2612.06164}{companion paper} develops the switching law.
+Lean 4.28.0 covers \href{https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-22-000198\&version=1}{the exact classification} and minimax tests, scalar and coupled force removal and \href{https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-22-000199\&version=1}{two-scale law}, free kinetic comparison and common boost in normalized units. The joint limits in Theorem~\ref{thm:response} and Corollary~\ref{cor:extrema} now follow in Lean from the stated bounded iid hypotheses and the corresponding conditions on the observation schedule. The \href{https://hexagonmath.org/2612.06164}{companion paper} develops the switching law.
 
 Lean covers the storage, erasure and matrix classifications, rotating-axis laws, the product-law test for positive densities, the global Hellinger estimate, vector recovery and both corrected-level decoders. It gives the finite-sample risk bounds and the joint threshold for reported laws, including divergent weighted widths. The bound $(3+\rho)/h$ guarantees invertibility for all schedules when the force Lipschitz constant lies strictly below it. We make no claim of priority or external peer review.
 
@@ -148,12 +166,21 @@ For Theorem~\ref{thm:response} the Lean argument avoids coupling. For a closed s
 \topic{Authorship and data.}
 Michael J Reale (Graviterra) directed the research. ChatGPT Astra and collaborating AI agents developed arguments, formalizations, numerical checks, literature comparisons and text. No experimental data were collected.
 
-\clearpage
 \topic{How the record law is checked.}
 The formal proof builds the measured trajectory from two independent Gaussian innovations per step. The score is reconstructed from the positions. Under launch $d$ its zero-launch version has mean $J_n d$ and variance $J_n$. The likelihood relative to launch zero is the exponential of $d$ times this statistic minus $d^2J_n/2$. This identity gives both the Fisher integral and the optimal two-launch test without a covariance inversion.
 
 If the prefix informations are bounded, the finite likelihood bound on page~\pageref{page:bounded} passes to compact sets by taking decreasing cylinders, then to Borel sets by regularity. The finite likelihoods are conditional expectations of the full likelihood. Their almost sure convergence at unit launch yields the limit score by taking logarithms. Characteristic functions identify its Gaussian law. For unbounded information the formal proof instead constructs a single decoder along a subsequence chosen without the launch.
 
+
+\topic{From the random walk to the response.}
+For bounded centered iid log ratios the functional limit used above
+can be proved within the same argument. On a fixed compact time interval,
+independent blocks and the scalar central limit theorem give convergence
+on each finite grid. A fourth-moment bound controls the oscillation
+between grid points. First pass to the limit on the grid, then refine it.
+Exhaustion by compact intervals gives the topology of locally uniform
+convergence. This step lets one use the same limiting path for the
+extrema, response and clock probes.
 
 \topic{Why opposite extrema matter.}
 The same walk appears with opposite signs because exact information
@@ -208,7 +235,7 @@ Joint series & \texttt{PowerJoint} & \texttt{joint\_criterion}\\
 \end{center}
 \clearpage
 \topic{Guide to the formal statements.}
-Each file name starts with \texttt{RingRotor}. The namespace prefix is \texttt{TetraStereo.Engine.RingSaddle}. The \href{https://github.com/graviterra/stereolib/blob/6ae0d4878a77296a8ce38b2d3bdd2b5b804403c4/TetraStereo/Engine/RingRotorSplitJointScoreAudit.lean}{joint audit} checks dependencies of every local theorem, including private and generated declarations. For the unknown launch see \texttt{Missing.OU.classification} in \texttt{SplitMissing}.
+Each file name starts with \texttt{RingRotor}. The namespace prefix is \texttt{TetraStereo.Engine.RingSaddle}. The \href{https://github.com/graviterra/stereolib/blob/dab666ec95b00dbdd55bcba25b12d653c40e3d36/TetraStereo/Engine/RingRotorSplitJointVelocityAudit.lean}{joint audit} checks dependencies of every local theorem, including private and generated declarations. For the unknown launch see \texttt{Missing.OU.classification} in \texttt{SplitMissing}.
 \begin{center}\small
 \setlength{\tabcolsep}{4pt}
 \renewcommand{\arraystretch}{1.06}
