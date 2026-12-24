@@ -5,7 +5,7 @@
 | Subject | Start with |
 |---|---|
 | [Lattices and zero sums](#lattices-and-zero-sums) | [Averkov’s volume bound](averkov/2026-12-20/) · [Prime cutoff](zakharov/threshold-2026-12-16/) · [Vertex bounds](zakharov/endpoint-2026-12-16/) · [Empty simplices](empty-simplices/2026-12-15/) |
-| [Reconstruction](#reconstruction) | [Mechanical refocusing](mechanical-refocusing/2026-12-22/) · [Independent composition](reconstruction/2026-12-22/) · [Reversible moves](reversible-reconstruction/2026-12-18/) · [Prime rings](ring-order/2026-12-21/) · [Binary rings](ring-order/2026-12-16/) · [Prime periods](ring-witnesses/2026-12-16/) |
+| [Reconstruction](#reconstruction) | [Exact integer delay](integer-delay/2026-12-23/) · [Mechanical refocusing](mechanical-refocusing/2026-12-22/) · [Independent composition](reconstruction/2026-12-22/) · [Reversible moves](reversible-reconstruction/2026-12-18/) · [Prime rings](ring-order/2026-12-21/) · [Binary rings](ring-order/2026-12-16/) · [Prime periods](ring-witnesses/2026-12-16/) |
 | [Probability](#probability) | [Split Langevin dynamics](split-langevin/2026-12-22/) · [Gaussian filtrations](gaussian-flags/) · [Exact independence](gaussian-flags/rational-approximation/) |
 | [Spin and resonance](#spin-and-resonance) | [Two rounds versus three](quantum-rounds/2026-12-19/) · [Pauli measurements](clar-readout/2026-12-18/) · [Spin symmetry](spin-return/2026-12-18-v2/) · [Benzene](resonance/2026-12-17/) |
 | [Ring geometry and motion](#ring-geometry-and-motion) | [Symmetry and hydroquinone](ring-branching/2026-12-19/) · [Spatial lifts](four-marks/2026-12-16/) · [Four-cycle](ring-readings/2026-12-16/) · [Motion and measurement](#motion-and-measurement) |
@@ -95,6 +95,12 @@ This standalone draft develops [family 001](../families/001/). Its 51-module Lea
 For every odd prime <i>p</i>, all groups of at most <i>p</i> − 1 labels can pass, even with arbitrary prime-power counting precision, while every global selection fails. Testing unions of up to <i>p</i> labels guarantees that every selection works. [Result and scope](hollow-selection/2026-12-15/) · [Replay](hollow-selection/2026-12-15/REPLAY.md) · [Download](hollow-selection/2026-12-15/reproduction.zip)
 
 ## Reconstruction
+
+### The exact integer delay under pairwise exclusions · 23 December 2026
+
+[Paper and proof guide](integer-delay/2026-12-23/) · [Hexagon 2612.06621v1](https://hexagonmath.org/2612.06621v1) · [Lean project](https://github.com/graviterra/mathematics/tree/95ee6f9ea5f17c69b340275c7c0a0652d7a280b3) · [Checksums](../verification/records/integer-delay.sha256)
+
+How many probes must a word contain to score positively on every row when all short words fail on each specified pair? The exact minimum is the least total weight of increasing paths over row orders. For three rows with every pair excluded through length three, the answer is 13. See [how the equality relates to Paper 5](reconstruction/2026-12-22/DELAY.md).
 
 ### Mechanical refocusing and the forces a ring can hide · 22 December 2026
 
