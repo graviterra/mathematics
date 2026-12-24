@@ -21,4 +21,4 @@ Use the [complete Hexagon source ZIP for Paper 4](composition/hexagon.zip). Hexa
 
 ## Related publication
 
-[The exact integer delay under pairwise exclusions](https://hexagonmath.org/2612.06621v1) is a separate article cited in Paper 5. Its [eight formal results](https://github.com/graviterra/mathematics/tree/95ee6f9ea5f17c69b340275c7c0a0652d7a280b3) are outside the 688 current targets.
+[The exact integer delay under pairwise exclusions](https://hexagonmath.org/2612.06621v1) is a separate article cited in Paper 5. Its [eight formal results](https://github.com/graviterra/mathematics/tree/95ee6f9ea5f17c69b340275c7c0a0652d7a280b3) are outside the 720 current targets.

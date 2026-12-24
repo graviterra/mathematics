@@ -1,8 +1,12 @@
 # Edition history
 
+## 24 December 2026 · Sharp two-probe bounds and the second lattice optimum
+
+The [new Paper 4 supplements](preprints/reconstruction/2026-12-22/palomar/composition.md#formal-supplements-of-24-december) give sharp bounds for testing and representing two-probe scores. They also reduce the search for all second minimizers in a class of open lattice cones to a finite set of reflections. Together with a direct statement of the four-probe rival maxima, these add 32 comparisons. The [series](preprints/reconstruction/2026-12-22/palomar/) now contains 720 comparisons in 79 projects. The published articles are unchanged.
+
 ## 24 December 2026 · Sharp increases and panel stability
 
-The [Paper 4 supplements](preprints/reconstruction/2026-12-22/palomar/composition.md#formal-supplements-of-24-december) bound how many labels can become indispensable when a test budget increases and how many extra queries a panel needs before it can fail at higher capacity. They also prove attainment of every feasible price in the budget formula. The nine revised projects add 17 comparison targets, bringing the [series](preprints/reconstruction/2026-12-22/palomar/) to 688 in 79 projects. The published articles are unchanged.
+The [Paper 4 supplements](preprints/reconstruction/2026-12-22/palomar/composition.md#formal-supplements-of-24-december) bound how many labels can become indispensable when a test budget increases and how many extra queries a panel needs before it can fail at higher capacity. They also prove attainment of every feasible price in the budget formula. The nine revisions added 17 comparison targets. This brought the series to 688 in 79 projects.
 
 ## 24 December 2026 · A common example for the determinant bounds
 

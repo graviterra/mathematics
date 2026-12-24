@@ -35,7 +35,7 @@ All names below belong to `Replication.GraphMargin`. The [comparison configurati
 | Section 7 | [`constant_delay_three`](https://github.com/graviterra/mathematics/blob/95ee6f9ea5f17c69b340275c7c0a0652d7a280b3/TetraStereo/Replication/Constant.lean#L90) | Three rows with common weight two give 13 |
 | Section 1 | [`empirical_delay`](https://github.com/graviterra/mathematics/blob/95ee6f9ea5f17c69b340275c7c0a0652d7a280b3/TetraStereo/Replication/Empirical.lean#L103) | Exact minimum positive sample size for a nonempty row family |
 
-The [related Paper 5](../../reconstruction/2026-12-22/DELAY.md) studies simultaneous bounds for individual words. The eight statements above are separate from the 688 comparison targets of the [six-paper series](../../reconstruction/2026-12-22/).
+The [related Paper 5](../../reconstruction/2026-12-22/DELAY.md) studies simultaneous bounds for individual words. The eight statements above are separate from the 720 comparison targets of the [six-paper series](../../reconstruction/2026-12-22/).
 
 ## Verify this edition
 
