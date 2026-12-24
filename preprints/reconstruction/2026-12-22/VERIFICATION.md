@@ -6,11 +6,13 @@
 
 ## Current formal statements
 
-The [pinned Lean 4.37.1 proof collection](https://github.com/graviterra/reconstruction-proofs/tree/654c1c689c39da5369dfa3bb295b27db235e8499) contains **79 projects with 670 different comparison targets**. The [six proof guides](palomar/README.md) identify each declaration, its independent statement, the corresponding proof and the reports. See the [coverage map](COVERAGE.md) for the hypotheses, auxiliary results and scope of the correspondence with the papers.
+The [initial Lean 4.37.1 proof collection](https://github.com/graviterra/reconstruction-proofs/tree/654c1c689c39da5369dfa3bb295b27db235e8499) contains **79 projects with 670 different comparison targets**. The [six proof guides](palomar/README.md) identify each declaration, its independent statement, the corresponding proof and the reports. See the [coverage map](COVERAGE.md) for the hypotheses, auxiliary results and scope of the correspondence with the papers.
 
-All targets passed the local sandboxed Comparator with Lean’s kernel, NanoDa and con-ron. The permitted axioms are propositional extensionality, choice and quotient soundness. Independent replays cover 1,712 supporting module instances and 79 Solution roots. A module used in several projects contributes several instances. The [receipts](records/kernel-checks.md) distinguish 27 new projects with 107 targets from 52 projects with 563 targets whose existing evidence was revalidated. The checks used retained caches. Registry acceptance and expert review are separate decisions.
+All targets passed the local sandboxed Comparator with Lean’s kernel, NanoDa and con-ron. The permitted axioms are propositional extensionality, choice and quotient soundness. Independent replays cover 1,712 supporting module instances and 79 Solution roots. A module used in several projects contributes several instances. The [receipts](records/kernel-checks.md) cover 27 new projects with 107 targets, 51 projects with 562 revalidated targets and one revised [Paper 2 target](palomar/prediction.md) with a fresh comparison and replay. The checks used retained caches. Registry acceptance and expert review are separate decisions.
 
 ## Hosted preflight
+
+The [revised Paper 2 preflight](https://github.com/graviterra/reconstruction-proofs/actions/runs/51490002338) uses [the corrected statement](https://github.com/graviterra/reconstruction-proofs/blob/d2729cc304ca1a771efee10ecec047e76c968549/02-prediction/Challenge.lean). Lean, con-ron and NanoDa accepted the revised theorem. Download the [official artifact](records/02-prediction-preflight.zip) for the full report. Its ZIP digest is `b8937a86998f1193c1bc2e9273ce33f72140455ef4e696b1a796eb28c5e25fbc` (SHA-256). The original run below predates this change.
 
 All 79 projects passed the full Palomar workflow on the [audited source commit](https://github.com/graviterra/reconstruction-proofs/tree/654c1c689c39da5369dfa3bb295b27db235e8499) on 23 December 2026. Lean, con-ron in verified mode and NanoDa accepted all 670 selected declarations. The [four exact upper bounds](https://github.com/graviterra/reconstruction-proofs/actions/runs/51403270206) and the [combined classification](https://github.com/graviterra/reconstruction-proofs/actions/runs/51403051982) are included. The only warnings concern the preferred review size of 24 Challenge files.
 
@@ -29,7 +31,7 @@ sha256sum --quiet --check verification/records/reconstruction.sha256
 python3 -B verification/check.py
 ~~~
 
-To check files in the proof repository, clone the pinned revision into a fresh directory. In the first command use the location of this mathematics checkout.
+To check the file lists, use a fresh clone. Five lists use the original commit. The Paper 2 list uses the updated commit, where the compared files in its other project, `02-cutoff`, are unchanged. In the first command use the location of this mathematics checkout.
 
 ~~~sh
 series=/path/to/mathematics/preprints/reconstruction/2026-12-22
@@ -37,10 +39,13 @@ git clone https://github.com/graviterra/reconstruction-proofs.git
 cd reconstruction-proofs
 git checkout --detach 654c1c689c39da5369dfa3bb295b27db235e8499
 sha256sum --quiet --check SHA256SUMS
-for list in "$series"/palomar/*.sha256
+for name in exchange probe composition delay tensors
 do
-    sha256sum --quiet --check "$list" || exit 1
+    sha256sum --quiet --check "$series/palomar/$name.sha256" || exit 1
 done
+git checkout --detach d2729cc304ca1a771efee10ecec047e76c968549
+sha256sum --quiet --check SHA256SUMS
+sha256sum --quiet --check "$series/palomar/prediction.sha256"
 ~~~
 
 These commands check file integrity. The [project guides](palomar/README.md) link to evidence for the mathematical checks. The [two credit formats](HEXAGON.md) each span 92 pages. Each paper includes its TeX, PDF and a self-contained source archive.

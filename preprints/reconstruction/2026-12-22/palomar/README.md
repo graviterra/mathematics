@@ -4,7 +4,7 @@
 
 [Six manuscripts](../README.md) · [Theorem index](../target-index.csv) · [Projects](../projects.csv) · [Source revisions](commits.csv) · [Receipts](../records/kernel-checks.md) · [Proof repository](https://github.com/graviterra/reconstruction-proofs/tree/654c1c689c39da5369dfa3bb295b27db235e8499)
 
-The proof repository contains 79 projects with 670 distinct compared declarations. The files in its [catalogue](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/CATALOGUE.md) are pinned to the exact audited revision. Project names and paths in the CSV indexes are relative to that checkout.
+The proof repository contains 79 projects with 670 distinct compared declarations. The files in its [catalogue](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/CATALOGUE.md) are pinned to the exact audited revision. Paths are relative to each project’s [listed revision](commits.csv). The revised [Paper 2 comparison](prediction.md) replaces the earlier statement of the prediction rate.
 
 | Paper | Projects | Compared declarations | Proof guide |
 |---|---:|---:|---|
@@ -20,4 +20,4 @@ The proof repository contains 79 projects with 670 distinct compared declaration
 
 Every named declaration passed the local sandboxed Comparator with Lean’s kernel, NanoDa and con-ron. Separate replay covered 1,712 supporting module instances and 79 Solution roots. Projects can share modules. Each digest list covers the statements, compared proof files, configuration, metadata and verification records relative to the proof repository. The per-project manifests cover the complete dependencies within each project.
 
-Use the [exact checkout](https://github.com/graviterra/reconstruction-proofs/tree/654c1c689c39da5369dfa3bb295b27db235e8499) to check the source digests. All 79 projects also passed the [hosted preflight](../VERIFICATION.md#hosted-preflight). The [evidence ZIP](../records/hosted-preflight.zip) includes every hosted report. Registration and external review are separate decisions. The companion [integer-delay equality](https://hexagonmath.org/2612.06621v1) has its own [formalization](https://github.com/graviterra/mathematics/tree/95ee6f9ea5f17c69b340275c7c0a0652d7a280b3).
+The [verification instructions](../VERIFICATION.md#checking-the-files) specify both revisions for checking the source digests. All 79 initial projects passed the [hosted preflight](../VERIFICATION.md#hosted-preflight). The [evidence ZIP](../records/hosted-preflight.zip) contains those initial reports. Registration and external review are separate decisions. The companion [integer-delay equality](https://hexagonmath.org/2612.06621v1) has its own [formalization](https://github.com/graviterra/mathematics/tree/95ee6f9ea5f17c69b340275c7c0a0652d7a280b3).

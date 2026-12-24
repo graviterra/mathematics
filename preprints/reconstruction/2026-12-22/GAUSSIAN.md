@@ -32,7 +32,9 @@ The manuscript explicitly leaves open whether the visible field B equals the rat
 
 In 02-cutoff, RationalExperiments adds matrix_rules, matrix_experiment and matrix_bound in Graviterra.General.Reach. The first derives the contrast and decreasing-intersection conditions from the rational matrix and literal limit rules. The second gives one coordinate experiment for every rational triple B, A, L. That experiment preserves the exact input subgroup and all marked responses simultaneously. The third transfers the quantitative score bound to those experiments. The complete ranked system, arithmetic matrix pullbacks and observed matrix images are hypotheses. Onset still requires an avoiding reference.
 
-The verified original-space construction is for bijective arithmetic preserving marks. The unrestricted abstract degree law allows nonbijective marks. No general mixture theorem for every additive system is claimed. The revised manuscript reflects the `gaussian_extended` comparison and the separate orbit-428 replay.
+The rate clause of `gaussian_extended` applies to every arithmetic mark preserving the observations. The proof identifies the admissible constants with those in `ScalarIteration.Controls` and proves that the infimum is attained. When the domain has zero excess, the admissibility of 1 forces the hit excess to be nonpositive. No division by zero is needed. The [Paper 2 guide](palomar/prediction.md) links the statement and its kernel checks.
+
+The original-space orbit construction uses bijective arithmetic marks preserving the observations. The unrestricted abstract degree law allows nonbijective marks. No general mixture theorem for every additive system is claimed. The revised manuscript reflects the `gaussian_extended` comparison and the separate orbit-428 replay.
 
 ## Paper 3 · One probe
 

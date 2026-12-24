@@ -33,7 +33,7 @@ The standalone comparison uses [`comparator-refocusing.json`](https://github.com
 
 [Edition checksums](records/reconstruction.sha256) · [Proof and source inventory](../preprints/reconstruction/2026-12-22/VERIFICATION.md) · [Comparison records](../preprints/reconstruction/2026-12-22/palomar/)
 
-The [79 projects](https://github.com/graviterra/reconstruction-proofs/tree/654c1c689c39da5369dfa3bb295b27db235e8499) passed local Comparator checks for [670 targets](../preprints/reconstruction/2026-12-22/target-index.csv) with Lean 4.37.1, NanoDa and con-ron. The [receipts](../preprints/reconstruction/2026-12-22/records/kernel-checks.md) distinguish 27 new projects from 52 revalidated projects. The earlier development archive contains 995 distinct modules, including 833 with recorded Lean 4.28.0 replay.
+The [79 projects](../preprints/reconstruction/2026-12-22/palomar/commits.csv) passed local Comparator checks for [670 targets](../preprints/reconstruction/2026-12-22/target-index.csv) with Lean 4.37.1, NanoDa and con-ron. The [receipts](../preprints/reconstruction/2026-12-22/records/kernel-checks.md) cover 27 new projects, 51 revalidated projects and [Paper 2’s revised comparison](../preprints/reconstruction/2026-12-22/palomar/prediction.md). The earlier development archive contains 995 distinct modules, including 833 with recorded Lean 4.28.0 replay.
 
 ## Reversible moves
 

@@ -12,7 +12,7 @@ The seven exchange targets identify the compatible residues and exterior tensor 
 
 ## 2 · Prediction and fractional degree in Gaussian rank geometry
 
-[Paper](prediction/article.pdf) · [Matrix experiments](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/02-cutoff/Challenge.lean) · [Prediction](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/02-prediction/Challenge.lean)
+[Paper](prediction/article.pdf) · [Matrix experiments](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/02-cutoff/Challenge.lean) · [Prediction](https://github.com/graviterra/reconstruction-proofs/blob/d2729cc304ca1a771efee10ecec047e76c968549/02-prediction/Challenge.lean)
 
 The cutoff project includes three comparisons for rational matrix rules, experiments and bounds. The same experiment preserves the input subgroup and the marked responses. A complete ranked system, arithmetic pullbacks and observed matrix images enter the statement. Onset uses an avoiding reference. The original-space construction uses bijective arithmetic preserving marks. The abstract degree law allows nonbijective marks.
 
