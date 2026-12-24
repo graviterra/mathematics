@@ -6,11 +6,25 @@
 
 ## Current formal statements
 
-The [current Lean 4.37.1 proof collection](palomar/commits.csv) contains **79 projects with 671 different comparison targets**. The [six proof guides](palomar/README.md) identify each declaration, its independent statement, the corresponding proof and the reports. See the [coverage map](COVERAGE.md) for the hypotheses, auxiliary results and scope of the correspondence with the papers.
+The [current Lean 4.37.1 proof collection](palomar/commits.csv) contains **79 projects with 688 different comparison targets**. The [six proof guides](palomar/README.md) identify each declaration, its independent statement, the corresponding proof and the reports. See the [coverage map](COVERAGE.md) for the hypotheses, auxiliary results and scope of the correspondence with the papers.
 
-All targets passed the local sandboxed Comparator with Lean’s kernel, NanoDa and con-ron. The permitted axioms are propositional extensionality, choice and quotient soundness. Independent replays cover 1,732 supporting module instances and 79 Solution roots. A module used in several projects contributes several instances. The [receipts](records/kernel-checks.md) cover 26 new projects with 91 targets and 51 projects with 562 revalidated targets. Two revised projects account for the other 18 comparisons, one in [Paper 2](palomar/prediction.md) and 17 in [Paper 4](palomar/composition.md#quotient-lattice-contacts-and-the-strict-determinant-obstruction). The checks used retained caches. Registry acceptance and expert review are separate decisions.
+All targets passed the local sandboxed Comparator with Lean’s kernel, NanoDa and con-ron. The permitted axioms are propositional extensionality, choice and quotient soundness. Independent replays cover 1,783 supporting module instances and 79 Solution roots. A module used in several projects contributes several instances. The [receipts](records/kernel-checks.md) cover 26 new projects with 91 targets and 42 projects with 401 revalidated targets. Eleven revised projects account for 196 comparisons. These include one in [Paper 2](palomar/prediction.md), 17 in the [quotient comparison](palomar/composition.md#quotient-lattice-contacts-and-the-strict-determinant-obstruction) and 178 across the [nine other revised Paper 4 projects](palomar/composition.md#formal-supplements-of-24-december). The checks used retained caches. Registry acceptance and expert review are separate decisions.
 
 ## Hosted preflight
+
+The nine Paper 4 revisions passed the full Palomar workflow. The [additive project](https://github.com/graviterra/reconstruction-proofs/tree/19fb24a74b72a445895a92bc0326f9a46cd83014/04-additive) uses the updated provenance for the budget supplement. The [other eight projects](https://github.com/graviterra/reconstruction-proofs/tree/4508c840f8f8f93bc218ba7a3b4a4445a78f3465) share one source revision. Lean, con-ron and NanoDa accepted all 178 selected declarations. Each link in the first column opens the workflow run. The ZIP files preserve the corresponding mechanical reports.
+
+| Project | Declarations | Report | ZIP SHA-256 |
+|---|---:|---|---|
+| [04-additive](https://github.com/graviterra/reconstruction-proofs/actions/runs/51649534270) | 23 | [ZIP](records/04-additive-preflight.zip) | `c558df3ae44f1c9b4fca5b2b43bd8e707aba53dc09624ae5f804551b9e0e96f3` |
+| [04-bounds](https://github.com/graviterra/reconstruction-proofs/actions/runs/51648776647) | 16 | [ZIP](records/04-bounds-preflight.zip) | `27ffc350f2d385c4d34005b08009e38cdbba164d64c555c945487bec99d9b3f4` |
+| [04-budgets](https://github.com/graviterra/reconstruction-proofs/actions/runs/51648782376) | 14 | [ZIP](records/04-budgets-preflight.zip) | `58fdb19f81bad4bcf534994e83c914a98a89f3b91b538c8ecc13ec4780dc9c9b` |
+| [04-ceiling](https://github.com/graviterra/reconstruction-proofs/actions/runs/51648787618) | 16 | [ZIP](records/04-ceiling-preflight.zip) | `04ab99af58306d248aaca4f498c1247cfa05ace4392cbcc7e179bc2acfb1f3d5` |
+| [04-certificate](https://github.com/graviterra/reconstruction-proofs/actions/runs/51648813807) | 15 | [ZIP](records/04-certificate-preflight.zip) | `aac8edb1cee90dd61108cae64cdb88a24e0d64f1df17adfb288ad6baef83df34` |
+| [04-composition](https://github.com/graviterra/reconstruction-proofs/actions/runs/51648798433) | 17 | [ZIP](records/04-composition-preflight.zip) | `57ebedbef31962ecaaf5556a40fc5f77d5dba85de3691ab5277d4969eb3957be` |
+| [04-cyclic](https://github.com/graviterra/reconstruction-proofs/actions/runs/51648771719) | 39 | [ZIP](records/04-cyclic-preflight.zip) | `8548f5ebf17d38bf4ae2a8a83e7a5651e03939a2ef21636b7db2cbade6f26283` |
+| [04-early](https://github.com/graviterra/reconstruction-proofs/actions/runs/51648808864) | 13 | [ZIP](records/04-early-preflight.zip) | `92004b4c91600ea43f90d8fc79695a4679d2585b1539888a3e9167f791991bc6` |
+| [04-limits](https://github.com/graviterra/reconstruction-proofs/actions/runs/51648803646) | 25 | [ZIP](records/04-limits-preflight.zip) | `99d00d748a195ad7dd0f6a6fb5d35b199d792b46d0cf9d54e37717fa30819da7` |
 
 The [Paper 4 quotient preflight](https://github.com/graviterra/reconstruction-proofs/actions/runs/51615261413) checked all 17 [selected declarations](https://github.com/graviterra/reconstruction-proofs/blob/89f7eba73bda358a18dc6c7e479c5d1e9e17cf16/04-quotient/Challenge.lean), including the new rank-four example. Lean, con-ron and NanoDa accepted all 17. The [official artifact](records/04-quotient-preflight.zip) has SHA-256 digest `7335c50468d2f1214ffdfd7d4009785dda254f15fdc6d4f1c70582e83a911ea7`.
 
@@ -22,7 +36,7 @@ The [public index](https://github.com/graviterra/reconstruction-proofs/blob/5d12
 
 ## Additional checks and related work
 
-The [smooth classification](SMOOTH.md) has an additional [independent numerical audit](independent-audit/README.md). The published [integer-delay equality](https://hexagonmath.org/2612.06621v1) has its own eight targets, outside the 671 here. See the [comparison of graph results](DELAY.md).
+The [smooth classification](SMOOTH.md) has an additional [independent numerical audit](independent-audit/README.md). The published [integer-delay equality](https://hexagonmath.org/2612.06621v1) has its own eight targets, outside the 688 here. See the [comparison of graph results](DELAY.md).
 
 ## Checking the files
 
@@ -33,7 +47,7 @@ sha256sum --quiet --check verification/records/reconstruction.sha256
 python3 -B verification/check.py
 ~~~
 
-To check the file lists, use a fresh clone. The [revision index](palomar/commits.csv) pins each project. Check the two revised projects at their respective commits and the other 77 at the original commit. In the first command use the location of this mathematics checkout.
+To check the file lists, use a fresh clone. The [revision index](palomar/commits.csv) pins each project. Check the eleven revised projects at their respective commits and the other 68 at the original commit. In the first command use the location of this mathematics checkout.
 
 ~~~sh
 series=/path/to/mathematics/preprints/reconstruction/2026-12-22
@@ -46,13 +60,19 @@ do
     sha256sum --quiet --check "$series/palomar/$name.sha256" || exit 1
 done
 grep -v '  02-prediction/' "$series/palomar/prediction.sha256" | sha256sum --quiet --check -
-grep -v '  04-quotient/' "$series/palomar/composition.sha256" | sha256sum --quiet --check -
+grep -Ev '  04-(quotient|additive|bounds|budgets|ceiling|certificate|composition|cyclic|early|limits)/' "$series/palomar/composition.sha256" | sha256sum --quiet --check -
 git checkout --detach d2729cc304ca1a771efee10ecec047e76c968549
 sha256sum --quiet --check SHA256SUMS
 grep '  02-prediction/' "$series/palomar/prediction.sha256" | sha256sum --quiet --check -
 git checkout --detach 89f7eba73bda358a18dc6c7e479c5d1e9e17cf16
 sha256sum --quiet --check SHA256SUMS
 grep '  04-quotient/' "$series/palomar/composition.sha256" | sha256sum --quiet --check -
+git checkout --detach 4508c840f8f8f93bc218ba7a3b4a4445a78f3465
+sha256sum --quiet --check SHA256SUMS
+grep -E '  04-(bounds|budgets|ceiling|certificate|composition|cyclic|early|limits)/' "$series/palomar/composition.sha256" | sha256sum --quiet --check -
+git checkout --detach 19fb24a74b72a445895a92bc0326f9a46cd83014
+sha256sum --quiet --check SHA256SUMS
+grep '  04-additive/' "$series/palomar/composition.sha256" | sha256sum --quiet --check -
 ~~~
 
 These commands check file integrity. The [project guides](palomar/README.md) link to evidence for the mathematical checks. The [two credit formats](HEXAGON.md) each span 92 pages. Each paper includes its TeX, PDF and a self-contained source archive.

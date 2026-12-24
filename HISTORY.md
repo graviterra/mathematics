@@ -1,8 +1,12 @@
 # Edition history
 
+## 24 December 2026 · Sharp increases and panel stability
+
+The [Paper 4 supplements](preprints/reconstruction/2026-12-22/palomar/composition.md#formal-supplements-of-24-december) bound how many labels can become indispensable when a test budget increases and how many extra queries a panel needs before it can fail at higher capacity. They also prove attainment of every feasible price in the budget formula. The nine revised projects add 17 comparison targets, bringing the [series](preprints/reconstruction/2026-12-22/palomar/) to 688 in 79 projects. The published articles are unchanged.
+
 ## 24 December 2026 · A common example for the determinant bounds
 
-The [Paper 4 proof guide](preprints/reconstruction/2026-12-22/palomar/composition.md#quotient-lattice-contacts-and-the-strict-determinant-obstruction) adds one comparison. It realizes both determinant estimates on the same four-dimensional lattice. The six-paper series now has 671 compared statements in 79 projects.
+The [Paper 4 proof guide](preprints/reconstruction/2026-12-22/palomar/composition.md#quotient-lattice-contacts-and-the-strict-determinant-obstruction) adds one comparison. It realizes both determinant estimates on the same four-dimensional lattice. This brought the six-paper series to 671 compared statements in 79 projects.
 
 ## 23 December 2026 · Reconstruction revisions
 
