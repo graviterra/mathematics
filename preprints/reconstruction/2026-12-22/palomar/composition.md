@@ -4,7 +4,7 @@
 
 [Paper 4](../composition/article.pdf) · [Coverage](../COVERAGE.md) · [Series](README.md) · [Source digests](composition.sha256)
 
-This paper has 530 compared declarations in 65 projects. Each declaration below links directly to its proof source. The independent statement files specify the complete hypotheses.
+This paper has 531 compared declarations in 65 projects. Each declaration below links directly to its proof source. The independent statement files specify the complete hypotheses.
 
 ## Simple top edges in the original lattice
 
@@ -566,24 +566,37 @@ This paper has 530 compared declarations in 65 projects. Each declaration below 
 
 ## Quotient lattice contacts and the strict determinant obstruction
 
-[04-quotient](https://github.com/graviterra/reconstruction-proofs/tree/654c1c689c39da5369dfa3bb295b27db235e8499/04-quotient) · [Statements](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-quotient/Challenge.lean) · [Provenance](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-quotient/formalization.yaml) · [Comparator](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-quotient/verification/report.json) · [Kernel replay](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-quotient/verification/checker.log)
+The theorem `rank_four_witness` proves that a single configuration meets every hypothesis of `determinant_bound` and `simple_bound` in ambient dimension four and quotient dimension three. In edge coordinates the top is $x=(3,7,9,11)$. In the new basis $D x=q=e_0$ with $\det D=1$. The matrix $A$ with columns $D(x-e_i)$ has determinant $-29$ and satisfies $A(x/29)=q$.
 
-- [`Graviterra.FirstWin.parity_descent`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-quotient/TetraStereo/Lift.lean)
-- [`Graviterra.FirstWin.cheap`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-quotient/TetraStereo/Lift.lean)
-- [`Graviterra.FirstWin.strict_min`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-quotient/TetraStereo/Contacts.lean)
-- [`Graviterra.FirstWin.lift_contacts`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-quotient/TetraStereo/Contacts.lean)
-- [`Graviterra.FirstWin.quotient_points`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-quotient/TetraStereo/Contacts.lean)
-- [`Graviterra.FirstWin.primitive_top`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-quotient/TetraStereo/Width.lean)
-- [`Graviterra.FirstWin.width`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-quotient/TetraStereo/Width.lean)
-- [`Graviterra.FirstWin.boundary`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-quotient/TetraStereo/Measure.lean)
-- [`Graviterra.FirstWin.volume_slab`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-quotient/TetraStereo/Measure.lean)
-- [`Graviterra.FirstWin.volume_body`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-quotient/TetraStereo/Measure.lean)
-- [`Graviterra.FirstWin.compact_packing`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-quotient/TetraStereo/Measure.lean)
-- [`Graviterra.FirstWin.pole_projection`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-quotient/TetraStereo/Faces.lean)
-- [`Graviterra.FirstWin.volume_zone`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-quotient/TetraStereo/Faces.lean)
-- [`Graviterra.FirstWin.zone_avoids`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-quotient/TetraStereo/Determinant.lean)
-- [`Graviterra.FirstWin.determinant_bound`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-quotient/TetraStereo/Determinant.lean)
-- [`Graviterra.FirstWin.simple_bound`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-quotient/TetraStereo/Index.lean)
+Each contact $v$ selects a linear form $h_v$ with $h_v(q)=1$. If the selection were linear in $v$, then $v\mapsto h_v(q)$ would be a linear functional taking value one on every contact. Write $a_i=x-e_i$ and take a fifth contact $w=(2,6,7,9)$. The identity
+
+$$
+29w=14a_0-6a_1+13a_2+3a_3
+$$
+
+still holds after applying $D$. Applying this hypothetical functional would give $29=14-6+13+3=24$. The configuration therefore admits normalized supporting forms, yet no linear map from the ambient space to its dual can supply them at all contacts.
+
+The [hosted preflight](https://github.com/graviterra/reconstruction-proofs/actions/runs/51615261413) passed for all 17 declarations below. The [official artifact](../records/04-quotient-preflight.zip) contains the mechanical report.
+
+[04-quotient](https://github.com/graviterra/reconstruction-proofs/tree/89f7eba73bda358a18dc6c7e479c5d1e9e17cf16/04-quotient) · [Statements](https://github.com/graviterra/reconstruction-proofs/blob/89f7eba73bda358a18dc6c7e479c5d1e9e17cf16/04-quotient/Challenge.lean) · [Provenance](https://github.com/graviterra/reconstruction-proofs/blob/89f7eba73bda358a18dc6c7e479c5d1e9e17cf16/04-quotient/formalization.yaml) · [Comparator](https://github.com/graviterra/reconstruction-proofs/blob/89f7eba73bda358a18dc6c7e479c5d1e9e17cf16/04-quotient/verification/report.json) · [Kernel replay](https://github.com/graviterra/reconstruction-proofs/blob/89f7eba73bda358a18dc6c7e479c5d1e9e17cf16/04-quotient/verification/checker.log)
+
+- [`Graviterra.FirstWin.parity_descent`](https://github.com/graviterra/reconstruction-proofs/blob/89f7eba73bda358a18dc6c7e479c5d1e9e17cf16/04-quotient/TetraStereo/Lift.lean)
+- [`Graviterra.FirstWin.cheap`](https://github.com/graviterra/reconstruction-proofs/blob/89f7eba73bda358a18dc6c7e479c5d1e9e17cf16/04-quotient/TetraStereo/Lift.lean)
+- [`Graviterra.FirstWin.strict_min`](https://github.com/graviterra/reconstruction-proofs/blob/89f7eba73bda358a18dc6c7e479c5d1e9e17cf16/04-quotient/TetraStereo/Contacts.lean)
+- [`Graviterra.FirstWin.lift_contacts`](https://github.com/graviterra/reconstruction-proofs/blob/89f7eba73bda358a18dc6c7e479c5d1e9e17cf16/04-quotient/TetraStereo/Contacts.lean)
+- [`Graviterra.FirstWin.quotient_points`](https://github.com/graviterra/reconstruction-proofs/blob/89f7eba73bda358a18dc6c7e479c5d1e9e17cf16/04-quotient/TetraStereo/Contacts.lean)
+- [`Graviterra.FirstWin.primitive_top`](https://github.com/graviterra/reconstruction-proofs/blob/89f7eba73bda358a18dc6c7e479c5d1e9e17cf16/04-quotient/TetraStereo/Width.lean)
+- [`Graviterra.FirstWin.width`](https://github.com/graviterra/reconstruction-proofs/blob/89f7eba73bda358a18dc6c7e479c5d1e9e17cf16/04-quotient/TetraStereo/Width.lean)
+- [`Graviterra.FirstWin.boundary`](https://github.com/graviterra/reconstruction-proofs/blob/89f7eba73bda358a18dc6c7e479c5d1e9e17cf16/04-quotient/TetraStereo/Measure.lean)
+- [`Graviterra.FirstWin.volume_slab`](https://github.com/graviterra/reconstruction-proofs/blob/89f7eba73bda358a18dc6c7e479c5d1e9e17cf16/04-quotient/TetraStereo/Measure.lean)
+- [`Graviterra.FirstWin.volume_body`](https://github.com/graviterra/reconstruction-proofs/blob/89f7eba73bda358a18dc6c7e479c5d1e9e17cf16/04-quotient/TetraStereo/Measure.lean)
+- [`Graviterra.FirstWin.compact_packing`](https://github.com/graviterra/reconstruction-proofs/blob/89f7eba73bda358a18dc6c7e479c5d1e9e17cf16/04-quotient/TetraStereo/Measure.lean)
+- [`Graviterra.FirstWin.pole_projection`](https://github.com/graviterra/reconstruction-proofs/blob/89f7eba73bda358a18dc6c7e479c5d1e9e17cf16/04-quotient/TetraStereo/Faces.lean)
+- [`Graviterra.FirstWin.volume_zone`](https://github.com/graviterra/reconstruction-proofs/blob/89f7eba73bda358a18dc6c7e479c5d1e9e17cf16/04-quotient/TetraStereo/Faces.lean)
+- [`Graviterra.FirstWin.zone_avoids`](https://github.com/graviterra/reconstruction-proofs/blob/89f7eba73bda358a18dc6c7e479c5d1e9e17cf16/04-quotient/TetraStereo/Determinant.lean)
+- [`Graviterra.FirstWin.determinant_bound`](https://github.com/graviterra/reconstruction-proofs/blob/89f7eba73bda358a18dc6c7e479c5d1e9e17cf16/04-quotient/TetraStereo/Determinant.lean)
+- [`Graviterra.FirstWin.simple_bound`](https://github.com/graviterra/reconstruction-proofs/blob/89f7eba73bda358a18dc6c7e479c5d1e9e17cf16/04-quotient/TetraStereo/Index.lean)
+- [`Graviterra.FirstWin.rank_four_witness`](https://github.com/graviterra/reconstruction-proofs/blob/89f7eba73bda358a18dc6c7e479c5d1e9e17cf16/04-quotient/TetraStereo/RankFour.lean)
 
 ## The exact extremum with an affine first-layer constraint
 

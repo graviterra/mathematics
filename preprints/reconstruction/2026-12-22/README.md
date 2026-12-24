@@ -2,7 +2,7 @@
 
 **Michael J Reale, Ph.D. and ChatGPT Astra (AI)** · Graviterra · 23 December 2026
 
-[Hexagon publications and sources](SUBMISSIONS.md) · [670 compared declarations](palomar/README.md) · [Proof coverage](COVERAGE.md) · [Verification](VERIFICATION.md) · [Prior work](PRIOR-WORK.md)
+[Hexagon publications and sources](SUBMISSIONS.md) · [671 compared declarations](palomar/README.md) · [Proof coverage](COVERAGE.md) · [Verification](VERIFICATION.md) · [Prior work](PRIOR-WORK.md)
 
 Which generators can we recover from repeated observations? A tensor record retains individual directions. A maximum of additive scores can conceal one alternative behind several others. In the Gaussian model even the full family of specified observations may fail to distinguish two scalar actions.
 
@@ -32,5 +32,7 @@ Which generators can we recover from repeated observations? A tensor record reta
 The six revised papers contain 92 pages. Each [Graviterra research edition](SUBMISSIONS.md) credits both collaborators. The [Hexagon source format](HEXAGON.md) names Michael J Reale as human contributor and credits ChatGPT Astra for AI assistance. The mathematics is the same. The folder name records the first release date. This edition replaces the earlier files at the same paths.
 
 The [revised Paper 2 proof](palomar/prediction.md) states and proves attainment of the least prediction constant for arithmetic marks preserving the observations. The published article and its six target names are unchanged.
+
+The [Paper 4 example](palomar/composition.md#quotient-lattice-contacts-and-the-strict-determinant-obstruction) satisfies every hypothesis of both determinant estimates on the same lattice. This additional statement brings the series to 671 comparisons across the same 79 projects.
 
 All 79 initial [Lean 4.37.1 projects](https://github.com/graviterra/reconstruction-proofs/tree/654c1c689c39da5369dfa3bb295b27db235e8499) passed local Comparator checks for 670 distinct statements with Lean, NanoDa and con-ron. All 79 also passed the [official Palomar preflight](VERIFICATION.md#hosted-preflight) on the first attempt. See the [local reports](records/kernel-checks.md) and [hosted evidence](records/hosted-preflight.zip). Review and registration are separate steps. [Development notes](research/README.md) and [earlier Gaussian studies](antecedents/README.md) give the history of the arguments.
