@@ -4,7 +4,7 @@
 
 [Paper 4](../composition/article.pdf) · [Coverage](../COVERAGE.md) · [Series](README.md) · [Source digests](composition.sha256)
 
-The paper and its formal supplements have 590 compared declarations in 65 projects. Each declaration below links directly to its proof source. The independent statement files specify the complete hypotheses.
+The paper and its formal supplements have 585 compared declarations in 65 projects. Each declaration below links directly to its proof source. The independent statement files specify the complete hypotheses.
 
 ## Formal supplement of 25 December
 
@@ -672,25 +672,20 @@ For one profile the minimum is $t+3$. More generally, the attainable sizes are e
 
 **Testing a given panel.** The direction of $(a,b)$ is $b/(a+b)$. A word is tight for a profile when that profile attains the observed maximum, including a tie. For each profile and every pair of directions, count its tight words outside those directions. The panel survives $t$ erasures exactly when every such count exceeds $t$. This test requires nonzero words and correct maxima on the panel. It does not require strict exposure. Different words in the same direction count as separate readings.
 
-The five original comparisons concern positive lengths on arbitrary finite nonempty probe sets. They allow one to replace the zero word while preserving panel size for list determination, forcing, and envelope determination with bounded competitor size.
+The [five supporting results](https://github.com/graviterra/reconstruction-proofs/blob/cab64d1f2c8454e7c9b91d42ac34f5130328e304/04-positive/TetraStereo/Proof.lean) on arbitrary finite nonempty probe sets allow one to replace the zero word while preserving panel size for list determination, forcing and envelope determination with bounded competitor size. Their proofs remain in the solution. The comparison now selects only the ten erasure results below.
 
-[04-positive](https://github.com/graviterra/reconstruction-proofs/tree/620a7b1897cf7f159fa45c89a885fb7781241024/04-positive) · [Guide](https://github.com/graviterra/reconstruction-proofs/blob/620a7b1897cf7f159fa45c89a885fb7781241024/04-positive/README.md) · [Statements](https://github.com/graviterra/reconstruction-proofs/blob/620a7b1897cf7f159fa45c89a885fb7781241024/04-positive/Challenge.lean) · [Provenance](https://github.com/graviterra/reconstruction-proofs/blob/620a7b1897cf7f159fa45c89a885fb7781241024/04-positive/formalization.yaml) · [Comparator](https://github.com/graviterra/reconstruction-proofs/blob/620a7b1897cf7f159fa45c89a885fb7781241024/04-positive/verification/report.json) · [Kernel replay](https://github.com/graviterra/reconstruction-proofs/blob/620a7b1897cf7f159fa45c89a885fb7781241024/04-positive/verification/checker.log)
+[04-positive](https://github.com/graviterra/reconstruction-proofs/tree/cab64d1f2c8454e7c9b91d42ac34f5130328e304/04-positive) · [Guide](https://github.com/graviterra/reconstruction-proofs/blob/cab64d1f2c8454e7c9b91d42ac34f5130328e304/04-positive/README.md) · [Statements](https://github.com/graviterra/reconstruction-proofs/blob/cab64d1f2c8454e7c9b91d42ac34f5130328e304/04-positive/Challenge.lean) · [Provenance](https://github.com/graviterra/reconstruction-proofs/blob/cab64d1f2c8454e7c9b91d42ac34f5130328e304/04-positive/formalization.yaml) · [Comparator](https://github.com/graviterra/reconstruction-proofs/blob/cab64d1f2c8454e7c9b91d42ac34f5130328e304/04-positive/verification/report.json) · [Kernel replay](https://github.com/graviterra/reconstruction-proofs/blob/cab64d1f2c8454e7c9b91d42ac34f5130328e304/04-positive/verification/checker.log)
 
-- [`Graviterra.Panel.exact_cost`](https://github.com/graviterra/reconstruction-proofs/blob/620a7b1897cf7f159fa45c89a885fb7781241024/04-positive/TetraStereo/Resilience.lean)
-- [`Graviterra.Panel.spectrum`](https://github.com/graviterra/reconstruction-proofs/blob/620a7b1897cf7f159fa45c89a885fb7781241024/04-positive/TetraStereo/Resilience.lean)
-- [`Graviterra.Panel.resilient_iff`](https://github.com/graviterra/reconstruction-proofs/blob/620a7b1897cf7f159fa45c89a885fb7781241024/04-positive/TetraStereo/Resilience.lean)
-- [`Graviterra.Panel.trim`](https://github.com/graviterra/reconstruction-proofs/blob/620a7b1897cf7f159fa45c89a885fb7781241024/04-positive/TetraStereo/Resilience.lean)
-- [`Graviterra.Panel.extend_once`](https://github.com/graviterra/reconstruction-proofs/blob/620a7b1897cf7f159fa45c89a885fb7781241024/04-positive/TetraStereo/Resilience.lean)
-- [`Graviterra.Panel.avoiding_family`](https://github.com/graviterra/reconstruction-proofs/blob/620a7b1897cf7f159fa45c89a885fb7781241024/04-positive/TetraStereo/Resilience.lean)
-- [`Graviterra.Panel.forces_iff`](https://github.com/graviterra/reconstruction-proofs/blob/620a7b1897cf7f159fa45c89a885fb7781241024/04-positive/TetraStereo/Resilience.lean)
-- [`Graviterra.Panel.minimum`](https://github.com/graviterra/reconstruction-proofs/blob/620a7b1897cf7f159fa45c89a885fb7781241024/04-positive/TetraStereo/Resilience.lean)
-- [`Graviterra.Panel.attainable`](https://github.com/graviterra/reconstruction-proofs/blob/620a7b1897cf7f159fa45c89a885fb7781241024/04-positive/TetraStereo/Resilience.lean)
-- [`Graviterra.Panel.singleton_minimum`](https://github.com/graviterra/reconstruction-proofs/blob/620a7b1897cf7f159fa45c89a885fb7781241024/04-positive/TetraStereo/Resilience.lean)
-- [`Graviterra.Panel.replace_empty`](https://github.com/graviterra/reconstruction-proofs/blob/620a7b1897cf7f159fa45c89a885fb7781241024/04-positive/TetraStereo/Proof.lean)
-- [`Graviterra.Panel.transfer`](https://github.com/graviterra/reconstruction-proofs/blob/620a7b1897cf7f159fa45c89a885fb7781241024/04-positive/TetraStereo/Proof.lean)
-- [`Graviterra.Panel.ordinary_panels`](https://github.com/graviterra/reconstruction-proofs/blob/620a7b1897cf7f159fa45c89a885fb7781241024/04-positive/TetraStereo/Proof.lean)
-- [`Graviterra.Panel.forcing_panels`](https://github.com/graviterra/reconstruction-proofs/blob/620a7b1897cf7f159fa45c89a885fb7781241024/04-positive/TetraStereo/Proof.lean)
-- [`Graviterra.Panel.spare_panels`](https://github.com/graviterra/reconstruction-proofs/blob/620a7b1897cf7f159fa45c89a885fb7781241024/04-positive/TetraStereo/Proof.lean)
+- [`Graviterra.Panel.exact_cost`](https://github.com/graviterra/reconstruction-proofs/blob/cab64d1f2c8454e7c9b91d42ac34f5130328e304/04-positive/TetraStereo/Resilience.lean)
+- [`Graviterra.Panel.spectrum`](https://github.com/graviterra/reconstruction-proofs/blob/cab64d1f2c8454e7c9b91d42ac34f5130328e304/04-positive/TetraStereo/Resilience.lean)
+- [`Graviterra.Panel.resilient_iff`](https://github.com/graviterra/reconstruction-proofs/blob/cab64d1f2c8454e7c9b91d42ac34f5130328e304/04-positive/TetraStereo/Resilience.lean)
+- [`Graviterra.Panel.trim`](https://github.com/graviterra/reconstruction-proofs/blob/cab64d1f2c8454e7c9b91d42ac34f5130328e304/04-positive/TetraStereo/Resilience.lean)
+- [`Graviterra.Panel.extend_once`](https://github.com/graviterra/reconstruction-proofs/blob/cab64d1f2c8454e7c9b91d42ac34f5130328e304/04-positive/TetraStereo/Resilience.lean)
+- [`Graviterra.Panel.avoiding_family`](https://github.com/graviterra/reconstruction-proofs/blob/cab64d1f2c8454e7c9b91d42ac34f5130328e304/04-positive/TetraStereo/Resilience.lean)
+- [`Graviterra.Panel.forces_iff`](https://github.com/graviterra/reconstruction-proofs/blob/cab64d1f2c8454e7c9b91d42ac34f5130328e304/04-positive/TetraStereo/Resilience.lean)
+- [`Graviterra.Panel.minimum`](https://github.com/graviterra/reconstruction-proofs/blob/cab64d1f2c8454e7c9b91d42ac34f5130328e304/04-positive/TetraStereo/Resilience.lean)
+- [`Graviterra.Panel.attainable`](https://github.com/graviterra/reconstruction-proofs/blob/cab64d1f2c8454e7c9b91d42ac34f5130328e304/04-positive/TetraStereo/Resilience.lean)
+- [`Graviterra.Panel.singleton_minimum`](https://github.com/graviterra/reconstruction-proofs/blob/cab64d1f2c8454e7c9b91d42ac34f5130328e304/04-positive/TetraStereo/Resilience.lean)
 
 ## Quotient lattice contacts and the strict determinant obstruction
 

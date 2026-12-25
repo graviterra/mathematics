@@ -59,7 +59,7 @@ $$
 
 The [direct three-probe proof](palomar/composition.md#a-direct-lattice-proof-for-three-probes) gives $J(3,N)=H(3,N)=\min(N+2,5)$ at every positive budget. The [alternative proof](palomar/composition.md#the-three-probe-obstruction-in-two-lattice-planes) assumes a lattice-width theorem. Both that theorem and the general upper bound theorem for polytopes remain external. For four probes the unrestricted earliest budget for fourteen rivals, the remaining intermediate maxima and equality of $J$ and $H$ at every positive budget remain open.
 
-**25 December supplement to §§5–8.** Suppose each of $k$ two-probe profiles strictly wins at some positive length. If $m$ is the minimum number of readings that force every matching finite list to contain all the profiles, the [least size allowing any $t$ erasures](palomar/composition.md#the-exact-cost-of-erasures-in-two-probe-reconstruction) is $m+kt$. The ten new comparisons concern losses of exact readings. The five original comparisons on positive lengths remain in the same project.
+**25 December supplement to §§5–8.** Suppose each of $k$ two-probe profiles strictly wins at some positive length. If $m$ is the minimum number of readings that force every matching finite list to contain all the profiles, the [least size allowing any $t$ erasures](palomar/composition.md#the-exact-cost-of-erasures-in-two-probe-reconstruction) is $m+kt$. The solution retains the [five lemmas on positive lengths](https://github.com/graviterra/reconstruction-proofs/blob/cab64d1f2c8454e7c9b91d42ac34f5130328e304/04-positive/TetraStereo/Proof.lean) as supporting proofs. The current comparison covers the ten erasure results.
 
 ## 5 · Weighted paths, joint margins and integer delay
 

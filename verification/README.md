@@ -5,7 +5,7 @@
 | Area | Reproduction guides |
 |---|---|
 | Lattice and finite geometry | [Averkov](#averkovs-conjecture-8) · [Zakharov](#zakharovs-conjecture-in-dimension-five) · [Empty simplices](#empty-lattice-simplices) |
-| Reconstruction | [Exact integer delay](#exact-integer-delay) · [Mechanical refocusing](#mechanical-refocusing) · [Independent composition](#independent-composition) · [Reversible moves](#reversible-moves) · [Binary rings](#binary-rings) · [Arithmetic](#check-the-arithmetic-in-family-020) |
+| Reconstruction | [Closure rigidity](#closure-rigidity) · [Exact integer delay](#exact-integer-delay) · [Mechanical refocusing](#mechanical-refocusing) · [Independent composition](#independent-composition) · [Reversible moves](#reversible-moves) · [Binary rings](#binary-rings) · [Arithmetic](#check-the-arithmetic-in-family-020) |
 | Probability and physics | [Split Langevin](#split-langevin-dynamics) · [Gaussian filtrations](#gaussian-filtrations) · [Spin and resonance](#spin-and-resonance) |
 | Geometry | [Rings](#ring-geometry) · [Constraints](#constraints-and-uncertainty) · [Rounded distances](#check-a-molecular-shape-after-rounding) · [Families 012–019](#study-packages) |
 
@@ -20,6 +20,10 @@ python3 -B verification/check.py
 The checker verifies [file digests](SHA256SUMS), the paper and question indexes, [theorem names and links](../formalizations/THEOREMS.md) against the [register](../formalizations/manifest.json), local declaration lines and both listening files. It independently enumerates 256 projected words and counts the matches of the four-note stencils. For the original library it reads 87 package references. Match a downloaded ZIP to [the original checksums](records/stereolib-packages.sha256). For families 012–019 it checks the versioned paths in each guide against the [register](../formalizations/manifest.json) and totals the recorded assertion counts. The offline checker downloads nothing and does not verify remote files.
 
 The original [Stereolib library](../preprints/library.csv) is pinned to revision `9419aa0`. Two 14 December development archives supply the local geometry extracts. The [studies in families 012–019](../preprints/) use a [second Stereolib revision](https://github.com/graviterra/stereolib/commit/a03da418a67a4122d98554c581d9f0e74ff4c3f0). The [manuscript archive](../manuscript/) includes the drafts and verification data. All [106 study packages](packages/) are available offline and covered by the edition manifest. Use the package checksums to verify each ZIP. Where the register describes remote sources it still refers to the historical pinned revision.
+
+## Closure rigidity
+
+[When does one observation determine every future experiment?](../preprints/closure-rigidity/2026-12-25/) has [93 selected statements](https://github.com/graviterra/reconstruction-proofs/blob/541e1c7eca979b990518a84dc590edb0098a7cb5/closure-rigidity/THEOREMS.md) in a standalone Lean 4.37.1 project. The [evidence directory](https://github.com/graviterra/reconstruction-proofs/tree/541e1c7eca979b990518a84dc590edb0098a7cb5/closure-rigidity/verification) records sandboxed local acceptance by Lean, Nanoda and Con-Ron and a separate replay of 29 local modules and Solution. The six-paper series below has its own inventory.
 
 ## Exact integer delay
 
@@ -39,7 +43,7 @@ The standalone comparison uses [`comparator-refocusing.json`](https://github.com
 
 [Edition checksums](records/reconstruction.sha256) · [Proof and source inventory](../preprints/reconstruction/2026-12-22/VERIFICATION.md) · [Comparison records](../preprints/reconstruction/2026-12-22/palomar/)
 
-The [79 projects](../preprints/reconstruction/2026-12-22/palomar/commits.csv) passed local Comparator checks for [739 targets](../preprints/reconstruction/2026-12-22/target-index.csv) with Lean 4.37.1, NanoDa and con-ron. The [receipts](../preprints/reconstruction/2026-12-22/records/kernel-checks.md) cover 26 new projects, 33 revalidated projects and 20 revised projects across [Paper 2](../preprints/reconstruction/2026-12-22/palomar/prediction.md), [Paper 4](../preprints/reconstruction/2026-12-22/palomar/composition.md#the-exact-cost-of-erasures-in-two-probe-reconstruction) and [Paper 5](../preprints/reconstruction/2026-12-22/palomar/delay.md). The earlier development archive contains 995 distinct modules, including 833 with recorded Lean 4.28.0 replay.
+The [79 projects](../preprints/reconstruction/2026-12-22/palomar/commits.csv) passed local Comparator checks for [734 targets](../preprints/reconstruction/2026-12-22/target-index.csv) with Lean 4.37.1, NanoDa and con-ron. The [receipts](../preprints/reconstruction/2026-12-22/records/kernel-checks.md) cover 26 new projects, 33 revalidated projects and 20 revised projects across [Paper 2](../preprints/reconstruction/2026-12-22/palomar/prediction.md), [Paper 4](../preprints/reconstruction/2026-12-22/palomar/composition.md#the-exact-cost-of-erasures-in-two-probe-reconstruction) and [Paper 5](../preprints/reconstruction/2026-12-22/palomar/delay.md). The earlier development archive contains 995 distinct modules, including 833 with recorded Lean 4.28.0 replay.
 
 ## Reversible moves
 

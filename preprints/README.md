@@ -5,7 +5,7 @@
 | Subject | Start with |
 |---|---|
 | [Lattices and zero sums](#lattices-and-zero-sums) | [Averkov’s volume bound](averkov/2026-12-20/) · [Prime cutoff](zakharov/threshold-2026-12-16/) · [Vertex bounds](zakharov/endpoint-2026-12-16/) · [Empty simplices](empty-simplices/2026-12-15/) |
-| [Reconstruction](#reconstruction) | [Exact integer delay](integer-delay/2026-12-23/) · [Mechanical refocusing](mechanical-refocusing/2026-12-22/) · [Independent composition](reconstruction/2026-12-22/) · [Reversible moves](reversible-reconstruction/2026-12-18/) · [Prime rings](ring-order/2026-12-21/) · [Binary rings](ring-order/2026-12-16/) · [Prime periods](ring-witnesses/2026-12-16/) |
+| [Reconstruction](#reconstruction) | [Closure rigidity](closure-rigidity/2026-12-25/) · [Exact integer delay](integer-delay/2026-12-23/) · [Mechanical refocusing](mechanical-refocusing/2026-12-22/) · [Independent composition](reconstruction/2026-12-22/) · [Reversible moves](reversible-reconstruction/2026-12-18/) · [Prime rings](ring-order/2026-12-21/) · [Binary rings](ring-order/2026-12-16/) · [Prime periods](ring-witnesses/2026-12-16/) |
 | [Probability](#probability) | [Split Langevin dynamics](split-langevin/2026-12-22/) · [Gaussian filtrations](gaussian-flags/) · [Exact independence](gaussian-flags/rational-approximation/) |
 | [Spin and resonance](#spin-and-resonance) | [Two rounds versus three](quantum-rounds/2026-12-19/) · [Pauli measurements](clar-readout/2026-12-18/) · [Spin symmetry](spin-return/2026-12-18-v2/) · [Benzene](resonance/2026-12-17/) |
 | [Ring geometry and motion](#ring-geometry-and-motion) | [Symmetry and hydroquinone](ring-branching/2026-12-19/) · [Spatial lifts](four-marks/2026-12-16/) · [Four-cycle](ring-readings/2026-12-16/) · [Motion and measurement](#motion-and-measurement) |
@@ -96,6 +96,10 @@ For every odd prime <i>p</i>, all groups of at most <i>p</i> − 1 labels can pa
 
 ## Reconstruction
 
+### When does one observation determine every future experiment? · 25 December 2026
+
+If all additive realizations of one observation agree through two copies, then every finite budget is determined, even for Pareto rankings. Fixing strict individual orders can still allow any sufficiently late first win. [Paper](closure-rigidity/2026-12-25/article.pdf) · [Proofs and scope](closure-rigidity/2026-12-25/) · [Prior work](closure-rigidity/2026-12-25/PRIORITY.md)
+
 ### The exact integer delay under pairwise exclusions · 23 December 2026
 
 [Paper and proof guide](integer-delay/2026-12-23/) · [Hexagon 2612.06621v1](https://hexagonmath.org/2612.06621v1) · [Palomar v1](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-24-000173&version=1) · [Lean project](https://github.com/graviterra/mathematics/tree/95ee6f9ea5f17c69b340275c7c0a0652d7a280b3) · [Checksums](../verification/records/integer-delay.sha256)
@@ -110,7 +114,7 @@ For smoothed central springs with a symmetric linear background, the sharp deriv
 
 ### Reconstruction under independent composition · 23 December 2026
 
-[**Six research papers**](reconstruction/2026-12-22/) Three Gaussian papers study scalar exchange, fractional prediction and one extra subspace. The finite papers treat convex closure, weighted delay and tensor recovery. See the [smooth threshold of 29](reconstruction/2026-12-22/SMOOTH.md), [simultaneous bounds on arbitrary graphs](reconstruction/2026-12-22/DELAY.md) and [739 compared declarations](reconstruction/2026-12-22/palomar/).
+[**Six research papers**](reconstruction/2026-12-22/) Three Gaussian papers study scalar exchange, fractional prediction and one extra subspace. The finite papers treat convex closure, weighted delay and tensor recovery. See the [smooth threshold of 29](reconstruction/2026-12-22/SMOOTH.md), [simultaneous bounds on arbitrary graphs](reconstruction/2026-12-22/DELAY.md) and [734 compared declarations](reconstruction/2026-12-22/palomar/).
 
 ### Universal reconstruction of finite systems of reversible moves · 16 December 2026
 
