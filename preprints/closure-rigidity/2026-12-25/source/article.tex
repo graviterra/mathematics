@@ -1,0 +1,351 @@
+\documentclass[12pt,a4paper]{article}
+\usepackage[paperwidth=210mm,paperheight=297mm,left=64bp,right=64bp,top=65bp,bottom=64bp]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,booktabs,xcolor}
+\definecolor{ink}{HTML}{142B3A}
+\definecolor{teal}{HTML}{04675F}
+\definecolor{rust}{HTML}{A14321}
+\definecolor{muted}{HTML}{455D6A}
+\usepackage[colorlinks=true,urlcolor=teal,linkcolor=teal,bookmarks=false]{hyperref}
+\hypersetup{pdftitle={When does one observation determine every future experiment?},pdfauthor={Michael J Reale and ChatGPT Astra (AI)},pdfsubject={Graviterra research on closure under independent composition}}
+\makeatletter
+\def\ps@grav{\def\@oddhead{\color{teal}\sffamily\small\bfseries GRAVITERRA\hfill
+\color{muted}\normalfont\sffamily\small Closure under independent composition}\let\@evenhead\@oddhead
+\def\@oddfoot{\color{muted}\sffamily\small M. J. Reale and ChatGPT Astra (AI)\hfill
+25 December 2026\quad\textcolor{teal}{\bfseries\thepage}}\let\@evenfoot\@oddfoot}
+\makeatother
+\pagestyle{grav}
+\setlength{\parskip}{5.8pt plus 1pt minus 1pt}
+\setlength{\parindent}{0pt}
+\setlength{\emergencystretch}{1.6em}
+\linespread{1.065}
+\raggedbottom
+\newcommand{\lead}[1]{\textcolor{teal}{\sffamily\bfseries #1}\enspace}
+\newcommand{\subh}[1]{\par\medskip{\color{ink}\large\sffamily\bfseries #1}\par}
+\newcommand{\topic}[2]{\newpage{\color{rust}\small\sffamily\bfseries #1}\par
+{\raggedright\color{ink}\sffamily\bfseries\fontsize{21}{24}\selectfont #2\par}\smallskip}
+\newcommand{\proof}{\textit{Proof.}\enspace}
+\newcommand{\done}{\unskip\nobreak\hfill\(\square\)}
+\newcommand{\N}{\mathbb{N}}
+\newcommand{\R}{\mathbb{R}}
+\newcommand{\Ca}{\mathcal C}
+\newcommand{\cov}{\mathsf{Cov}}
+\newcommand{\ok}{\mathsf{Comp}}
+\newcommand{\Cl}{\operatorname{cl}}
+\newcommand{\stamp}[1]{\par\vfill{\color{teal}\hrule}\vspace{3pt}{\small\color{muted}\sffamily Lean\quad #1}\par}
+\newcommand{\src}[2]{\href{#1}{#2}}
+\begin{document}
+\color{ink}
+{\sffamily\small\bfseries\color{rust} RESEARCH ARTICLE \quad / \quad DISCRETE MATHEMATICS}\par
+{\raggedright\sffamily\bfseries\fontsize{26}{29}\selectfont
+When does one observation determine every future experiment?\par}
+\medskip
+{\sffamily\large Michael J Reale, Ph.D. and ChatGPT Astra (AI)}\par
+{\sffamily\color{muted}Graviterra \quad $\cdot$ \quad 25 December 2026}\par
+\medskip
+\lead{Abstract.} On a finite label set, a collection of tests reveals which labels can be added to any set without changing its observed maxima. Suppose we know this closure exactly, but have lost the scores and even the list of tests. We characterize when every realization produces the same closure at every finite budget. Agreement of all real additive realizations at budget two is equivalent to agreement at every budget for all word rankings that respect Pareto comparisons. The criterion uses pairs of sets avoiding a given target and applies on infinite ground sets.
+
+On finite sets we separate forced eventual release from release by a uniform deadline. With strict individual rankings fixed, the possible finite first wins of a hidden target form an integer tail beginning at a covering number, or there is no finite win. More precisely, on any irredundant cover we can prescribe a primitive frequency vector as the sole winning direction through any finite budget at least its total count. We give score-gap lower bounds and prove why the horizon cannot be removed.
+
+\subh{An experiment with three labels}
+The columns below are probes. A word takes a nonnegative integer number of copies of each column and adds their scores. A target wins when it strictly beats all its rivals.
+\begin{center}
+\begin{tabular}{@{}lrrl@{}}
+\toprule
+& $p$ & $q$ & \\[-1pt]
+\midrule
+Rival $x$ & $0$ & $N$ & $N\ge 2$\\
+Target $i$ & $1$ & $1$ & \\
+Rival $y$ & $1$ & $0$ & \\
+\bottomrule
+\end{tabular}
+\end{center}
+With $u$ copies of $p$ and $v$ of $q$, winning requires $v>0$ and $u>(N-1)v$. The first win costs $N+1$. Every value of $N$ gives the same one-probe observation. More surprisingly, \emph{every} finite integer realization of this observation eventually lets $i$ win, even if it uses different probes. We will prove this from the closure alone.
+
+\stamp{LateRelease.lean \quad $\cdot$ \quad Permanent.lean \quad $\cdot$ \quad Full declaration map in the companion repository}
+
+\topic{01 \quad MODEL}{What the observation retains}
+Let $V$ be a set of labels and $D$ a nonempty set of probes. For each nonempty finite word $w$ on $D$, let $\preceq_w$ be a total preorder on $V$. Write $a\prec_w b$ when $b$ strictly outranks $a$. A budget is a positive integer. Define
+\[
+ C_n(A)=\{i\in V:\ \forall w,\ 1\le |w|\le n\ \Longrightarrow\
+                 \exists a\in A,\ i\preceq_w a\}.
+\]
+Thus $i\notin C_n(A)$ precisely when some allowed word beats every member of $A$ with target $i$. We call this a win. The rival covering the target can depend on the word. Composing the two covering comparisons on the same word proves idempotence. Extensivity and monotonicity follow directly. Each $C_n$ fixes the empty set, and $C_{n+1}(A)\subseteq C_n(A)$.
+
+\lead{Pareto assumption.} If $a\preceq_d b$ on all letters of $w$, require $a\preceq_w b$. If one comparison is strict as well, require $a\prec_w b$. The order of the letters may matter. We do not require associativity or a score representation.
+
+\lead{Additive case.} Give each label a row $s_a:D\to\R$. Add the scores of the letters, retaining the same label throughout. On a finite alphabet write a word as its counts $w\in\N^D$, with $\N=\{0,1,\ldots\}$ and $|w|=\sum_d w_d$. Then $a\preceq_w b$ means $s_a\cdot w\le s_b\cdot w$. Integer scores here are nonnegative. We also consider lexicographically ordered pairs of nonnegative integers.
+
+\subh{A test stated entirely in terms of closure}
+Fix a closure $C$ on $V$ with $C(\varnothing)=\varnothing$. A realization has $C_1=C$. Call $X$ \emph{avoiding} for $i$ if $i\notin C(X)$, and put
+\[
+ H_i(X)=C(X\cup\{i\}).
+\]
+Write $\cov_n(i,A)$ if $n$ avoiding sets $X_1,\ldots,X_n$ cover $A$. Write $\ok_n(i,A)$ if such sets can be chosen with $A\subseteq H_i(X_p)$ for every $p$. Repetitions are allowed. Closing any $X_p$ preserves avoidance and $H_i(X_p)$.
+
+\lead{Pair test.} For every $i,A$, require $\cov_2(i,A)\Rightarrow\ok_2(i,A)$. Equivalently test $A=X\cup Y$ for pairs of avoiding sets. The two compatible sets may replace both original sets.
+
+\stamp{Sections.lean \quad $\cdot$ \quad WordOrder.lean \quad $\cdot$ \quad WordBridge.lean}
+
+\topic{02 \quad MAIN THEOREM}{Agreement at two copies suffices}
+\lead{Theorem 1.} For any such closure $C$, the following conditions are equivalent.
+\begin{enumerate}
+\setlength\itemsep{2pt}
+\item All real additive realizations of $C$ agree on $C_2$.
+\item $C$ passes the pair test.
+\item All Pareto realizations of $C$ agree on $C_n$ at every positive budget $n$.
+\end{enumerate}
+When they hold, $i\notin C_n(A)$ exactly when $\cov_n(i,A)$ holds. The alphabets may differ. For finite $V$ one may instead test finite nonnegative integer realizations in condition 1. The hypothesis compares \emph{all} realizations. It cannot be inferred from $C_1=C_2$ in a single experiment.
+
+\subh{Step 1. Bounds in every realization}
+For each Pareto realization and $n\ge1$,
+\[
+ \ok_n(i,A) \ \Longrightarrow\ i\notin C_n(A)\
+ \Longrightarrow\ \cov_n(i,A).                                      \tag{1}
+\]
+For the second implication take a winning word. Each letter $d$ gives an avoiding set $X_d=\{a:a\prec_d i\}$, since this same letter beats the whole set. Every rival belongs to at least one such set by weak unanimity. Repeat a letter to pad the cover to size $n$.
+
+For the first implication, each avoiding $X_p$ admits a probe $d_p$ beating it. Every $a\in A$ belongs to $C(X_p\cup\{i\})$. On $d_p$ this gives $a\preceq_{d_p} i$ by transitivity. At some $p$ we have $a\in X_p$, so that comparison is strict. The Pareto assumption makes the word of these $n$ probes win.
+
+\subh{Step 2. Pair replacement works at any budget}
+Start with a cover $X^0_1,\ldots,X^0_n$. Among avoiding covers $X$ with $X^0_p\subseteq H_i(X_p)$ choose one maximizing the number of true entries in the finite matrix
+\[
+ R_{pq}=[X^0_q\subseteq H_i(X_p)].
+\]
+The diagonal holds. If an entry fails, apply the pair test to $X_p\cup X_q$. The two replacements still cover that union. Each new $H_i$ contains both old $H_i$ sets by idempotence. We lose no entry and gain $R_{pq}$, a contradiction. All entries therefore hold and the cover is compatible. Only the matrix needs to be finite. By (1) this proves $2\Rightarrow3$.
+
+\stamp{PairTest.lean \quad $\cdot$ \quad \texttt{amplify} \quad $\cdot$ \quad \texttt{universal\_pair} \quad $\cdot$ \quad \texttt{two\_copies}}
+
+\topic{03 \quad EXTREMAL REALIZATIONS}{What can happen and what must happen}
+\lead{Theorem 2.} At any positive budget $n$, $\cov_n(i,A)$ is equivalent to a win in \emph{some} realization. The condition $\ok_n(i,A)$ is equivalent to a win in \emph{every} realization. These statements hold for real additive or Pareto realizations and, for finite $V$, finite integer realizations.
+
+\proof Take one probe for each closed set $Z$. Give score $0$ to members and $1$ to all other labels. For a second construction fix a target $i$ and horizon $T\ge1$. Use
+\[
+ t_a(Z)=
+ \begin{cases}
+ 0 & a\in Z,\\
+ 1 & a\in H_i(Z)\setminus Z,\\
+ T+1 & a\notin H_i(Z).
+ \end{cases}                                                       \tag{2}
+\]
+In both tables all lower level sets are closed. Thus if $j\in C(A)$ the score of $j$ cannot exceed every score on $A$ on a column. Otherwise the lower level set just below $j$ would contain $A$ and omit $j$. Conversely the column $Z=C(A)$ beats $A$ for every $j\notin C(A)$. Both tables realize $C$.
+
+The binary table wins whenever a cover exists. Close the covering sets and use those columns. The target scores one on every letter, and each rival loses at least once. This one table works simultaneously for all targets and budgets.
+
+For (2), consider a winning word of length at most $n\le T$. Its target scores at most $T$. Each chosen column must satisfy $A\subseteq H_i(Z)$, or a rival scores at least $T+1$. For each rival some letter strictly favors the target, hence contains the rival in $Z$ and omits $i$. Keep the letters omitting $i$ and repeat to obtain a compatible cover. For $A=\varnothing$ repeat $\varnothing$. Together with (1) this proves the assertion. Comparing the two tables at $n=T=2$ proves $1\Rightarrow2$ in Theorem 1. Additive rankings are Pareto, giving $3\Rightarrow1$.\done
+
+\subh{One table for every deadline}
+Give label $a$ on $Z$ the pair $([a\notin H_i(Z)],[a\notin Z])$ and sum in lexicographic order. The one-letter levels are unchanged. A single first-coordinate loss defeats the target regardless of length, so the same proof realizes the compatible-cover condition simultaneously at \emph{all} finite budgets for this target. The distinction from ordinary addition matters on page 6.
+
+\stamp{Envelopes.lean \quad $\cdot$ \quad Universality.lean \quad $\cdot$ \quad LexWords.lean}
+
+\topic{04 \quad FINITE CLOSURES}{What to check on a finite ground set}
+A \emph{copoint at $i$} is a maximal closed set omitting $i$. Every avoiding set in a finite closure extends to a copoint. This extension can only enlarge $H_i$. Thus covers and compatible covers may both be tested using copoints.
+
+\lead{Proposition 3.} For each $i$, list the inclusion-maximal unions of two copoints at $i$, allowing repetition. The pair test holds precisely when every listed union can be written as $X\cup Y$ for copoints at $i$ with $H_i(X)=H_i(Y)$. The same test then holds with any finite positive number of copoints.
+
+\proof Let $U$ be a maximal union of $n$ copoints. A compatible cover of $U$ can be extended to copoints $X_p$. Maximality makes their union exactly $U$. Each $H_i(X_p)$ contains $U$ and $i$ and hence equals $C(U\cup\{i\})$. Conversely, if the $H_i(X_p)$ are equal then each contains their union. Extend any coverable set to a maximal one to get a compatible cover. Apply the pair replacement argument on page 3.\done
+
+\subh{Why replacing the pair matters}
+On $\{0,1,2,3\}$ take the closure generated by the two rules
+\[
+ \{0\}\longrightarrow\{1,2\},\qquad \{1,2,3\}\longrightarrow\{0\}.
+\]
+At $0$ the copoints are $12,13,23$, where juxtaposition denotes a set. Adjoining $0$ to $12$ misses $3$, while adjoining it to either $13$ or $23$ generates the whole set. The cover $12,13$ therefore fails compatibility, yet $13,23$ covers the same union compatibly. Each other target has a unique copoint. This closure passes the pair test even though some original pairs have unequal enlarged sets.
+
+\subh{Convex geometries}
+A closure fixing $\varnothing$ satisfies \emph{anti-exchange} if distinct $i,j$ outside $C(A)$ cannot each be forced by adjoining the other to $A$. A finite such closure is a convex geometry. At any copoint $X$ of $i$ we have $H_i(X)=X\cup\{i\}$. Indeed, if it added another $j$, maximality would force $i$ from $X\cup\{j\}$ as well. This makes compatible covers of genuinely collective premises impossible.
+
+\lead{Corollary 4.} A finite convex geometry passes the pair test exactly when every $i\in C(A)$ belongs to $C(\{a\})$ for some $a\in A$. Then every Pareto realization has closure $C$ at all budgets.
+
+\proof A single witness covers on every word by Pareto. Otherwise choose a minimal collective premise. Two distinct one-element deletions cover it. No copoint enlarged by $i$ can contain it, proving failure.\done
+\stamp{PairTest.lean \quad $\cdot$ \quad ConvexBase.lean \quad $\cdot$ \quad Spectrum.lean}
+
+\topic{05 \quad THE INFINITE DEADLINE}{Arbitrarily late or hidden forever?}
+Here $V$ and $D$ are finite and scores are nonnegative integers. This section concerns a designated target $i$ and rival set $A$. The first winning cost is $\infty$ if there is no win. In the absence of any compatible cover, Theorem 2 gives realizations with no win through each prescribed deadline. A single realization surviving all deadlines requires another condition.
+
+\lead{Theorem 5.} Some realization hides $i$ against $A$ forever if and only if there is a nonempty $B\subseteq A$ such that, for every avoiding $X$,
+\[
+          B\subseteq H_i(X)\quad\Longrightarrow\quad B\cap X=\varnothing.
+                                                                    \tag{3}
+\]
+One realization works for all such obstructions at a fixed target.
+
+\proof Given $B$, use (2) with $T=|V|$. In each column, the sum of the scores over $B$ is at least $|B|$ times the target score. This is automatic if the target scores zero. Otherwise, if any rival of $B$ scores zero, (3) puts another outside $H_i(Z)$, worth $|V|+1$. If none scores zero all score at least one. Add the inequalities over a word. Some member of $B$ must match or beat $i$.
+
+Conversely take an inclusion-minimal permanently hiding subset $B$ in a fixed realization. The empty set cannot hide. If (3) fails, choose $X$ with $B\subseteq H_i(X)$ and $B\cap X\ne\varnothing$. An avoiding probe beats $X$ and is weakly favorable to the target against every member of $B$, as in (1). First use a word beating $B\setminus X$, which exists by minimality. Append enough copies of the probe to overcome all deficits on $B\cap X$. This contradicts hiding.\done
+
+\subh{Return to the two probes on page 1}
+For $N\ge2$ their closed sets are $\varnothing,\{x\},\{y\},\{i,y\},V$. They are obtained by intersecting column lower sets. The copoints at $i$ are $\{x\}$ and $\{y\}$, with enlarged sets $V$ and $\{i,y\}$. Both copoints are needed to cover $\{x,y\}$, so no compatible cover exists at any budget.
+
+Yet (3) fails for each nonempty $B\subseteq\{x,y\}$. Use $\{x\}$ when $x\in B$, and $\{y\}$ otherwise. Thus release is inevitable, and the displayed scores give the exact unbounded times $N+1$. The lexicographic realization on page 4 can hide this same target permanently. The score domain matters.
+
+\stamp{Permanent.lean \quad $\cdot$ \quad LateRelease.lean \quad $\cdot$ \quad \texttt{lex\_upper}}
+
+\topic{06 \quad FIXED INDIVIDUAL ORDERS}{The full spectrum of first wins}
+Now fix a finite nonempty alphabet and a strict total order of the finite labels at each probe. Let $C$ denote the one-probe closure of these rankings. Keep the orders exactly and vary the integer scores. Assume $i\notin A$ and $i\in C(A)$. For each probe write $L_d=\{a:a\prec_d i\}$.
+
+\lead{Theorem 6.} Let $r$ be the minimum number of sets $L_d$ covering $A$, with $r=\infty$ if none suffice. Then $r$ is also the minimum positive $n$ with $\cov_n(i,A)$. The possible first winning costs are precisely
+\[
+         \{\infty\}\ \cup\ \{N\in\N:N\ge r\}.
+\]
+Each finite time in this set can be realized while making all word rankings strict through an arbitrary prescribed finite horizon.
+
+\proof Each $L_d$ avoids $i$, and any avoiding set is contained in some $L_d$. Thus the two minima agree. A win needs such a cover by (1). For permanence, start with ranks $s$ and choose $K>\max s$. Keep entries below $i$, give $i$ score $K$, and replace entries above it by $(|V|+1)K+s_a(d)+1$. Each probe has a rival above $i$. Summing over letters, the rivals' combined score exceeds $|A|$ times the target score. Thus on each word some rival covers $i$, possibly a different one each time.
+
+If $r$ is finite then $r\ge2$. Choose a minimum cover $S$ and put one copy at each probe in $S$ with all $N-r$ extras at one of them. The resulting count vector is primitive, since a coordinate equals one. Theorem 7 below with budget $N$ gives the claimed first win and strictness.\done
+
+\subh{Prescribing more than the first time}
+A cover $S$ is \emph{irredundant} if removing any one probe destroys coverage. Fix such an irredundant $S$. Each $d\in S$ has a private rival beaten on $d$ and on no other probe in $S$. Let $x\in\N^D$ have support exactly $S$ and put $r_x=|x|$.
+
+\lead{Theorem 7.} For any $B\ge r_x$ and any finite $L$, one can preserve the given strict probe orders and make the rankings strict on all words through $L$, so that for every $w$ with $1\le |w|\le B$,
+\[
+ i\text{ beats }A\text{ on }w\quad\Longleftrightarrow\quad r_x w=|w|x.
+\]
+When $\gcd_d x_d=1$, the winning count vectors through $B$ are precisely the positive integer multiples of $x$ of cost at most $B$. In particular $x$ is the unique first winning count vector. Permutations of the same letters give the same scores.
+
+\stamp{Universality.lean \quad $\cdot$ \quad ExactTimes.lean \quad $\cdot$ \quad StrictRays.lean}
+
+\topic{07 \quad PROOF OF THEOREM 7}{Isolating a prescribed frequency}
+Set $r=r_x$, $M=B^2+1$, $P=rM$ and $Q=P+M$. On $d\in S$ put
+\[
+        G_d=\lfloor P/x_d\rfloor+1,\qquad
+        P<x_dG_d\le P+x_d.
+\]
+First use a coarse table $u$. The target scores $P$ throughout. Scores below and above it depend only on the original probe rankings.
+\begin{center}
+\begin{tabular}{@{}lrrr@{}}
+\toprule
+Probe & Below $i$ & Target $i$ & Above $i$\\
+\midrule
+$d\in S$ & $Q-G_d$ & $P$ & $Q$\\
+$d\notin S$ & $0$ & $P$ & $BP+1$\\
+\bottomrule
+\end{tabular}
+\end{center}
+The entries are nonnegative. On the support, $G_d>M$ and $G_d\le P+1$. Thus the target lies strictly between the two levels.
+
+\lead{Excluding outsiders.} Every probe has some rival above the target by $i\in C(A)$ and strictness. If a word uses any probe outside $S$, its high rival earns at least $BP+1$, exceeding the entire target score.
+
+\lead{Excluding incorrect proportions.} Let $w$ be supported in $S$ with $n=|w|\le B$. If $rw\ne nx$, equality of the two coordinate sums gives a $d$ with $rw_d<nx_d$. Its private rival scores $nQ-w_dG_d$. Since $w_dx_d\le B^2<M$,
+\[
+ x_dw_dG_d \le w_d(rM+x_d)
+             \le (nx_d-1)M+w_dx_d < nx_d M .
+\]
+That rival strictly beats the target score $nP$.
+
+\lead{Winning in the prescribed proportions.} If $rw=nx$, each rival loses on some support probe $d$. Its score is at most $nQ-w_dG_d$. Now
+$w_dG_d=nx_dG_d/r>nM$, so it strictly loses overall. For primitive $x$, Bézout's identity or divisibility by the gcd gives the positive integer multiplier.
+
+\lead{Restoring every order.} Multiply the coarse entries by $B\max s+1$, where $s$ is any nonnegative integer table of the original ranks, and add $s$ entrywise. A strict coarse comparison survives through $B$ and the exact probe rankings return. To separate all remaining ties through $\max(B,L)$, scale again and add a distinct priority per label, constant across its row. The scale exceeds the maximum possible priority contribution. Previously strict comparisons persist. Each losing word already had a strict blocker, so this last step preserves the equivalence.\done
+
+\stamp{ExactTimes.lean \quad $\cdot$ \quad \texttt{winning\_ray} \quad $\cdot$ \quad \texttt{strict\_primitive\_delay}}
+
+\topic{08 \quad A QUANTITATIVE OBSTRUCTION}{The cost of keeping other directions out}
+A table in Theorem 7 may depend on $B$. For at least two probes this dependence cannot be avoided. Integer margins give explicit constraints, including when we do not assume strict individual rankings.
+
+\lead{Theorem 8.} Let $x$ have positive cost $r$ and beat $A$ with integer margin $\rho\ge1$, so $(s_i-s_a)\cdot x\ge\rho$ for every $a\in A$. Define
+\[
+ H_d=\max_{a\in A}(s_a(d)-s_i(d))_+,\qquad
+ G_d=\max_{a\in A}(s_i(d)-s_a(d))_+ ,
+\]
+where $z_+=\max(z,0)$ and an empty maximum here is zero. Suppose every winning word through $B$ is proportional to $x$. Whenever $x_e>0$ for some $e\ne d$,
+\[
+ H_d\ \ge\ \rho\left\lfloor\frac{B-1}{r}\right\rfloor,\qquad
+ G_d\ \ge\ \rho\left\lfloor\frac{B+1}{r}\right\rfloor\quad\text{if }x_d>0 .
+\]
+In particular, for fixed $x$ with two or more positive coordinates, keeping its ray isolated through longer budgets forces both gaps on every support probe to grow at least linearly in $B$ in units of the margin.
+
+\proof Take $k=1+\lfloor H_d/\rho\rfloor$. Then $kx+\mathbf e_d$ still wins, since each margin is at least $k\rho-H_d>0$. The unchanged multiplier at $e$ and changed coordinate at $d$ exclude proportionality. Thus $kr+1>B$, which yields the first inequality.
+
+For $x_d>0$ instead choose $k=1+\lfloor G_d/\rho\rfloor$. The word $kx-\mathbf e_d$ has nonnegative entries and is nonempty by $x_e>0$. Every margin is at least $k\rho-G_d>0$. This gives $kr-1>B$ and the second inequality. For at least two probes there is always a choice of $e,d$ for the addition argument, producing a winning word off the ray at some finite cost.\done
+
+\subh{What is being varied}
+A finite first winning time is an integer. The finer object is the set of winning rational frequencies $w/|w|$. Theorem 7 prescribes one such point exactly among all frequencies of denominator at most $B$. Theorem 8 gives a limit on doing this with bounded numerical scores. It does not assert an optimal upper bound on the necessary score range. The constructions concern one target and one set of rivals at a time.
+
+\stamp{Leakage.lean \quad $\cdot$ \quad \texttt{isolation\_price} \quad $\cdot$ \quad \texttt{no\_global\_ray}}
+
+\topic{09 \quad APPLICATION}{How many strict tables recover ties?}
+Return to a finite nonempty set of labels and a finite nonempty alphabet with integer scores, now allowing ties. Fix $T\ge1$. A strict refinement preserves every strict comparison and breaks all ties on all words through $T$. A family of $q$ refinements \emph{recovers} the observation if
+\[
+ C_n(A)=\bigcup_{j=1}^q C^{(j)}_n(A)
+       \qquad(1\le n\le T,\ A\subseteq V).
+\]
+The union is pointwise. A single member must hide the given target against $A$ on every word through the budget. For an abstract recovery, each piece may instead be a decreasing sequence of convex geometries.
+
+For $1\le n\le T$ call $i$ active if $i\in C_n(V\setminus\{i\})$. Assume each active $i$ has a \emph{least premise} $P_i(n)$, a forcing set excluding $i$ contained in every such set. Join distinct $i,j$ by an edge if, at some common budget, both are active but $C_n(V\setminus\{i,j\})$ contains neither.
+
+\lead{Theorem 9.} The minimum number of strict additive refinements on the original probes, the minimum number of abstract pieces, and the chromatic number of this graph are equal.
+
+\proof Strictly ranked words give anti-exchange. Indeed, mutual forcing of two labels outside the closure would make them tie on a word beating the old set for either one. Thus any strict recovery is an abstract one. Color each ever-active label by a piece hiding it from the other labels at its last active budget. That piece also hides it earlier. If adjacent labels received the same color, at the witnessing budget this piece would violate anti-exchange on the set omitting both. Give any color to never-active labels.
+
+Conversely take one priority order per color. Give other colors higher priority. Within the chosen color favor shorter active lifetimes, counting zero for never-active labels. If $j\in P_i(n)$ then $i$ cannot be inferred when both are missing. Nor can $j$, since adding an inferred $j$ would force $i$ by activity and idempotence. Thus if $j$ shares the color of $i$, it is inactive at $n$ and has shorter lifetime. Every member of $P_i(n)$ therefore has priority over $i$ in its color's refinement.
+
+Scale scores and add distinct label priorities, constant across letters, as on page 8. On each word the witness from $P_i(n)$ still covers $i$. This recovers every inference, and preservation of strict wins excludes extra inferences.\done
+\stamp{Filtration.lean \quad $\cdot$ \quad Agreement.lean \quad $\cdot$ \quad Exact.lean}
+
+\topic{10 \quad A FAMILY RECOVERED FROM PAIRS}{When omissions reveal a graph}
+Suppose every label is active at budget one and has a least premise there. Ask only what happens to $i,j$ when both are removed. Join them if neither comes back. Write $N(i)$ for the neighbors of $i$ in this graph $G$.
+
+\lead{Corollary 10.} The graph has no isolated vertices. For every finite integer realization and $i\notin A$,
+\[
+ i\in C_n(A) \quad\Longleftrightarrow\quad
+ N(i)\subseteq A\ \text{ and }\ (n=1\ \text{or}\ |N(i)|=1).
+\]
+Every finite nonempty simple graph without isolated vertices arises. Its minimum number of probes is $|E(G)|$, and its minimum strict recovery cost through each positive finite horizon is $\chi(G)$.
+
+\proof The least premise of $i$ is exactly $N(i)$. Necessity of $j$ prevents either label from returning after removal of both, by the idempotence argument on page 10. Conversely if $j$ is unnecessary, the other labels already contain the least premise of $i$. The least premise cannot be empty.
+
+On an edge $ij$, some probe makes $i$ strictly beat everyone outside $\{i,j\}$. Since each endpoint is active, its top score must be shared by exactly $i,j$. This needs at least one distinct probe per edge. Two different incident edges provide two probes whose sum makes their common endpoint the unique winner. For a leaf, the sole neighbor instead covers it on every probe and hence on every sum. This proves the formula. All active labels still have least premises, and the conflict graph through every horizon is $G$, so Theorem 9 applies.
+
+For existence give one column per edge, with ones at the endpoints and zeros elsewhere. Omitting a neighbor leaves an incident column uncovered. Including all neighbors suffices, proving exact realization.\done
+
+\subh{Two different reconstruction questions}
+Theorem 1 asks whether the observed closure uniquely determines its entire future. Theorem 9 asks for the cost of reconstructing a particular tied history using strict tables. Here the same pair data answer both questions. The neighborhood operation is known in network coding [10]. Its static probe cost also follows from the representation results in [2]. The evolution after the first budget and the simultaneous refinement cost are the additional conclusions.
+
+\stamp{Decode.lean \quad $\cdot$ \quad Incidence.lean \quad $\cdot$ \quad Network.lean}
+
+\topic{11 \quad CONTEXT}{Relation to earlier results}
+\lead{One observation.} Our earlier paper [1, \S\S16, 19, 27, 29] studied the first winning layer and constructions with strict observations. Its quantitative examples vary the underlying data. Here we fix a closure and quantify over its realizations, or fix every individual ranking before varying the scores. For a finite nonempty rival set the ordinary cover number is also the coloring number of the hypergraph of minimal forcing premises on the rivals (possibly infinite cost), as discussed in the accompanying research notes to [1]. We claim no priority for that cover formulation.
+
+\lead{Static representation.} Weak-order representations and their minimum sizes appear in [2]. The order representation and the exponential embedding of convex geometries in [3] already explain the permanent branch of Theorem 6. The classical copoint graph [4] relates copoints with different attached points. Our test replaces a pair at a single target. The labels themselves are vertices in Theorem 9.
+
+\lead{Ordinal information.} Robust ordinal regression [5] distinguishes possible and necessary comparisons among compatible additive value functions. Our observable is the whole closure. A different witness may cover the target on each word, and alphabets may vary. The proof of Theorem 5 is related to B\"orgers' dominance condition as treated in [6]. Regard rivals as states. For each avoiding $X$ give its action positive payoff on $X$, zero on $H_i(X)\setminus X$ and negative payoff elsewhere. Failure of (3) for every nonempty subset of the rival states says that on each subset some action weakly dominates zero and improves somewhere. The ordinal elimination principle is established prior work.
+
+\lead{Frequencies.} A normalized word is a mixed strategy. A strict win is a region of strict expected-score comparisons, related to [7]. Set cover already controls the support of dominating mixtures in [8]. The proof of [9, Lemma 8] confines a best-response region near a uniform distribution on a selected subset. Theorem 7 requires the given strict rankings even off the selected support and prescribes arbitrary primitive counts on any irredundant cover. It isolates those proportions exactly at bounded denominator. Theorem 8 quantifies why the horizon matters.
+
+\lead{Priority.} The closest results we located do not settle the pair equivalence or the fixed-order isolation statement in these formulations. Our search cannot certify priority. The actual comparisons, including related formulations searched, are recorded with the source.
+
+\stamp{Graviterra \quad $\cdot$ \quad Source, priority notes and formal proof index accompany this edition.}
+
+\topic{12 \quad SOURCES}{References and formal evidence}
+\small
+[1] M. J. Reale, with AI assistance from ChatGPT Astra. \src{https://hexagonmath.org/pdf/2612.06669v1}{One more copy. How independent tests reveal hidden generators}. Hexagon 2612.06669v1, 2026.
+
+[2] H. Hamze Bajgiran and F. Echenique. \src{https://arxiv.org/pdf/2202.05339}{A mathematical theory of classifiers. Representations and applications}. arXiv:2202.05339, Proposition 6.
+
+[3] M. Richter and L. G. Rogers. \src{https://arxiv.org/pdf/1502.01941}{Embedding convex geometries and a bound on convex dimension}. arXiv:1502.01941, Theorems 2 and 3.
+
+[4] J. E. Beagley and W. Morris. \src{https://math.gmu.edu/~wmorris/copointsJon514.pdf}{Chromatic numbers of copoint graphs of convex geometries}. Discrete Mathematics, 2014.
+
+[5] S. Greco, V. Mousseau and R. S\l{}owi\'nski. \src{https://doi.org/10.1016/j.ejor.2007.08.013}{Ordinal regression revisited. Multiple criteria ranking using a set of additive value functions}. European Journal of Operational Research 191 (2008), 416--436.
+
+[6] B. Gafarov and B. Salcedo. \src{https://brunosalcedo.com/docs/ordinal.pdf}{Ordinal dominance and risk aversion}. 2014 version, Definition 1 and Proposition 3.
+
+[7] N. S. Lambert and Y. Shoham. \src{https://ai.stanford.edu/~nlambert/papers/Lambert_Shoham_(EC_2009).pdf}{Eliciting truthful answers to multiple-choice questions}. ACM EC 2009, Theorem 4.1.
+
+[8] V. Conitzer and T. Sandholm. \src{https://www.cs.cmu.edu/~conitzer/dominanceEC05.pdf}{Complexity of (iterated) dominance}. ACM EC 2005, Theorem 3.
+
+[9] B. Peng, W. Shen, P. Tang and S. Zuo. \src{https://cdn.aaai.org/ojs/4047/4047-13-7106-1-10-20190704.pdf}{Learning optimal strategies to commit to}. AAAI 2019, Lemma 8.
+
+[10] M. Gadouleau. \src{https://arxiv.org/pdf/1209.6558}{Closure solvability for network coding and secret sharing}. arXiv:1209.6558v3, Definition 2.
+
+\normalsize
+\subh{Formal scope}
+The \src{https://github.com/graviterra/reconstruction-proofs/tree/541e1c7eca979b990518a84dc590edb0098a7cb5/closure-rigidity}{Lean companion} supplies the mathematical statements and proofs. Theorem numbers map to declarations in its guide. The release uses Lean 4.37.1 and Mathlib v4.37.1. Local sandboxed Comparator accepted all 93 selected declarations with Lean, Nanoda and Con-Ron. A separate Lean checker replayed all 29 project modules and the solution entry point. Dependencies were cached. The statement-only challenge is separate from the solution.
+
+The kernel checks the formal mathematics. Translation into prose, historical attribution and judgments of novelty require human review. This edition is a research preprint. Its GitHub release is independent of the registration status of [1].
+
+\stamp{Graviterra \quad $\cdot$ \quad Michael J Reale, Ph.D. and ChatGPT Astra (AI)}
+
+\end{document}
