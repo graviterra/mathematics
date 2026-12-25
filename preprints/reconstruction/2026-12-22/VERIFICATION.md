@@ -12,6 +12,12 @@ All targets passed the local sandboxed Comparator with Lean’s kernel, NanoDa a
 
 ## Hosted preflight
 
+The [revised score guide and metadata](https://github.com/graviterra/reconstruction-proofs/tree/b38a29f749d68b5e79d07d9095aeb99fd3d9d257/04-natural) passed the full Palomar workflow without warnings. Lean, con-ron and NanoDa accepted all [19 existing declarations](palomar/composition.md#sharp-stabilization-and-integer-realization-for-two-probes). The earlier report remains in the group of five Paper 4 projects below. Both runs cover the same Lean sources.
+
+| Project | Declarations | Report | ZIP SHA-256 |
+|---|---:|---|---|
+| [04-natural](https://github.com/graviterra/reconstruction-proofs/actions/runs/51732542050) | 19 | [ZIP](records/04-natural-b38a29f-preflight.zip) | `fedf0b19d171e99f99d64b3d576ad450a3facdca2104c42edaef63577c8557d0` |
+
 The [15 projects with updated guides and metadata](https://github.com/graviterra/reconstruction-proofs/tree/cec4e87497e91de4b9fe760a2c8f3594cc303e47) passed the full Palomar workflow. Lean, con-ron and NanoDa accepted 92 declarations in [Paper 4](palomar/composition.md) and 56 in [Paper 5](palomar/delay.md). These 148 declarations were already in the series. The Lean sources and local verification records are unchanged.
 
 The only warnings repeat two [earlier advisories](records/hosted-preflight.zip). The Challenge files for `04-tables` and `05-forest` exceed the preferred review size of 32 KiB or 300 lines. The project links open the individual runs. Each ZIP preserves the corresponding mechanical report.
@@ -86,7 +92,9 @@ sha256sum --quiet --check verification/records/reconstruction.sha256
 python3 -B verification/check.py
 ~~~
 
-To check the file lists, use a fresh clone. The [revision index](palomar/commits.csv) pins each project. The original commit supplies 48 projects. Six later commits supply the 16 projects with revised Lean files. One further commit updates the guides and metadata for the other 15 projects while preserving their original Lean sources and local receipts. In the first command use the location of this mathematics checkout.
+To check the file lists, use a fresh clone. The [revision index](palomar/commits.csv) assigns the 79 projects to eleven commits. The original commit supplies 41 projects. Two commits supply the revised guides for six [Paper 4 geometry projects](SMOOTH.md) and [Paper 6](palomar/tensors.md). These seven projects retain their original Lean files and local reports for 78 and 53 declarations respectively. The initial hosted reports refer to the original guides.
+
+Six later commits supply 15 projects with revised Lean files. One further commit supplies 15 projects with updated guides and metadata. The final commit supplies `04-natural` with its revised guide and metadata. Its Lean files and local reports are identical to those in the earlier group of five Paper 4 projects. In the first command use the location of this mathematics checkout.
 
 ~~~sh
 series=/path/to/mathematics/preprints/reconstruction/2026-12-22
@@ -94,13 +102,19 @@ git clone https://github.com/graviterra/reconstruction-proofs.git
 cd reconstruction-proofs
 git checkout --detach 654c1c689c39da5369dfa3bb295b27db235e8499
 sha256sum --quiet --check SHA256SUMS
-for name in exchange probe tensors
+for name in exchange probe
 do
     sha256sum --quiet --check "$series/palomar/$name.sha256" || exit 1
 done
 grep -v '  02-prediction/' "$series/palomar/prediction.sha256" | sha256sum --quiet --check -
-grep -Ev '  04-(quotient|additive|bounds|budgets|ceiling|certificate|composition|cyclic|early|limits|facets|grids|minimum|natural|onset|parity|planar|realization|sharpbudget|six|small|strict|tables|three|transport|vertices|width)/' "$series/palomar/composition.sha256" | sha256sum --quiet --check -
+grep -Ev '  04-(conclusion|height|index|interior|normalization|smooth|quotient|additive|bounds|budgets|ceiling|certificate|composition|cyclic|early|limits|facets|grids|minimum|natural|onset|parity|planar|realization|sharpbudget|six|small|strict|tables|three|transport|vertices|width)/' "$series/palomar/composition.sha256" | sha256sum --quiet --check -
 grep -Ev '  05-(delay|forest|words)/' "$series/palomar/delay.sha256" | sha256sum --quiet --check -
+git checkout --detach 015aaebdc57478b79c8e5fda6f5f7f562225ec31
+sha256sum --quiet --check SHA256SUMS
+grep -E '  04-(conclusion|height|index|interior|normalization|smooth)/' "$series/palomar/composition.sha256" | sha256sum --quiet --check -
+git checkout --detach 0855642ea3c657bfd597324107e8320f09daa8c9
+sha256sum --quiet --check SHA256SUMS
+sha256sum --quiet --check "$series/palomar/tensors.sha256"
 git checkout --detach d2729cc304ca1a771efee10ecec047e76c968549
 sha256sum --quiet --check SHA256SUMS
 grep '  02-prediction/' "$series/palomar/prediction.sha256" | sha256sum --quiet --check -
@@ -115,7 +129,7 @@ sha256sum --quiet --check SHA256SUMS
 grep '  04-additive/' "$series/palomar/composition.sha256" | sha256sum --quiet --check -
 git checkout --detach 03968853b825fec266201037565d682025ca0ca7
 sha256sum --quiet --check SHA256SUMS
-grep -E '  04-(facets|grids|minimum|natural|onset)/' "$series/palomar/composition.sha256" | sha256sum --quiet --check -
+grep -E '  04-(facets|grids|minimum|onset)/' "$series/palomar/composition.sha256" | sha256sum --quiet --check -
 git checkout --detach a35cb2cdc598f8cfdb7e5fad11dae9438172dd0f
 sha256sum --quiet --check SHA256SUMS
 grep -E '  04-(composition|early)/' "$series/palomar/composition.sha256" | sha256sum --quiet --check -
@@ -123,6 +137,9 @@ git checkout --detach cec4e87497e91de4b9fe760a2c8f3594cc303e47
 sha256sum --quiet --check SHA256SUMS
 grep -E '  04-(parity|planar|realization|sharpbudget|six|small|strict|tables|three|transport|vertices|width)/' "$series/palomar/composition.sha256" | sha256sum --quiet --check -
 grep -E '  05-(delay|forest|words)/' "$series/palomar/delay.sha256" | sha256sum --quiet --check -
+git checkout --detach b38a29f749d68b5e79d07d9095aeb99fd3d9d257
+sha256sum --quiet --check SHA256SUMS
+grep '  04-natural/' "$series/palomar/composition.sha256" | sha256sum --quiet --check -
 ~~~
 
 These commands check file integrity. The [project guides](palomar/README.md) link to evidence for the mathematical checks. The [two credit formats](HEXAGON.md) each span 92 pages. Each paper includes its TeX, PDF and a self-contained source archive.

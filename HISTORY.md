@@ -1,5 +1,11 @@
 # Edition history
 
+## 24 December 2026 · When a finite test decides permanent blockage
+
+The revised [Paper 4 guide](preprints/reconstruction/2026-12-22/palomar/composition.md#sharp-stabilization-and-integer-realization-for-two-probes) explains how integer scores preserve strict wins, when a weighted average of rivals blocks a candidate forever and how far to test a bounded two-probe table. All 19 comparisons were already in the collection. The article, Lean files and local verification records are unchanged.
+
+The [revision index](preprints/reconstruction/2026-12-22/palomar/commits.csv) also now links to the 23 December guides for six [Paper 4 geometry projects](preprints/reconstruction/2026-12-22/SMOOTH.md) and [Paper 6](preprints/reconstruction/2026-12-22/palomar/tensors.md). These earlier guide revisions retain the same 131 comparisons and their original verification records.
+
 ## 24 December 2026 · Measurement panels and weighted forests
 
 Fifteen revised proof guides explain the hypotheses of 148 existing comparisons. [Paper 4](preprints/reconstruction/2026-12-22/palomar/composition.md#constructing-efficient-measurement-panels-in-dimensions-at-least-two) separates the construction of small measurement panels from the proof of optimality. [Paper 5](preprints/reconstruction/2026-12-22/palomar/delay.md#the-forest-theorem-for-words-with-multiplicity) specifies how the pair tests handle repeated probes. The articles, Lean sources and local verification records are unchanged.
