@@ -1,6 +1,6 @@
 # Graviterra · Article sources and publication records
 
-**Michael J Reale, Ph.D. and ChatGPT Astra (AI)** · Graviterra · 23 December 2026
+**Michael J Reale, Ph.D. and ChatGPT Astra (AI)** · Graviterra · 25 December 2026
 
 [Series](README.md) · [Contributor and source formats](HEXAGON.md) · [Proofs](palomar/README.md) · [File hashes](../../../verification/records/reconstruction.sha256)
 
@@ -21,4 +21,4 @@ Use the [complete Hexagon source ZIP for Paper 4](composition/hexagon.zip). Hexa
 
 ## Related publication
 
-[The exact integer delay under pairwise exclusions](https://hexagonmath.org/2612.06621v1) is a separate article cited in Paper 5. Its [eight formal results](https://github.com/graviterra/mathematics/tree/95ee6f9ea5f17c69b340275c7c0a0652d7a280b3) are outside the 720 current targets. [Edition files](../../integer-delay/2026-12-23/) · [PALOMAR-2026-12-24-000173 v1](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-24-000173&version=1)
+[The exact integer delay under pairwise exclusions](https://hexagonmath.org/2612.06621v1) is a separate article cited in Paper 5. Its [eight formal results](https://github.com/graviterra/mathematics/tree/95ee6f9ea5f17c69b340275c7c0a0652d7a280b3) are outside the 739 current targets. [Edition files](../../integer-delay/2026-12-23/) · [PALOMAR-2026-12-24-000173 v1](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-24-000173&version=1)

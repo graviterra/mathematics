@@ -1,23 +1,68 @@
 # Graviterra · Weighted paths, joint margins and integer delay
 
-**Michael J Reale, Ph.D. and ChatGPT Astra (AI)** · Graviterra · 24 December 2026
+**Michael J Reale, Ph.D. and ChatGPT Astra (AI)** · Graviterra · 25 December 2026
 
 [Paper 5](../delay/article.pdf) · [Coverage](../COVERAGE.md) · [Series](README.md) · [Source digests](delay.sha256)
 
-This paper has 71 compared declarations in 8 projects. Each declaration below links directly to its proof source. The independent statement files specify the complete hypotheses.
+The paper and its formal supplements have 80 compared declarations in 8 projects. Each declaration below links directly to its proof source. The independent statement files specify the complete hypotheses.
 
-## Supported activation charges and singleton cliques
+<a name="supported-activation-charges-and-singleton-cliques"></a>
 
-[05-charges](https://github.com/graviterra/reconstruction-proofs/tree/654c1c689c39da5369dfa3bb295b27db235e8499/05-charges) · [Statements](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/05-charges/Challenge.lean) · [Provenance](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/05-charges/formalization.yaml) · [Comparator](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/05-charges/verification/report.json) · [Kernel replay](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/05-charges/verification/checker.log)
+## Deterministic path orders for simultaneous hit capacities
 
-- [`Replication.GraphMargin.activation_supported`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/05-charges/TetraStereo/NoCharge.lean)
-- [`Replication.GraphMargin.singleton_delay`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/05-charges/TetraStereo/NoCharge.lean)
+**Seven supplementary results.** Take a finite graph with symmetric nonnegative integer weights $q_{ij}$ and zero diagonal. A real gain table has entries at most one and at most one positive row per probe. On each distinct pair $i,j$, no multiset of at most $q_{ij}+1$ probes may give both rows positive totals. Repetitions are unrestricted. A word wins when every row total is strictly positive. Its hit count $H_i$ counts copies of probes with positive gain at row $i$. A capacity vector $N$ is feasible if some such table and winning word have $H_i\le N_i$ for all $i$.
 
-## Five consecutive weights and a sharp delay of thirty-one
+Give vertices distinct ranks $f$ and orient every positive edge from earlier to later. The weighted path counts satisfy $p_i(f)=1+\sum_{j:f(j)<f(i)}q_{ij}p_j(f)$. For weights zero or one, $N$ is feasible exactly when **one order** satisfies $p_i(f)\le N_i$ for every row. The coordinatewise minimal feasible vectors are exactly these path vectors. For arbitrary weights, two path vectors are comparable coordinatewise only when equal. They are equal if and only if the orders agree on every positive edge.
 
-[05-cycle](https://github.com/graviterra/reconstruction-proofs/tree/654c1c689c39da5369dfa3bb295b27db235e8499/05-cycle) · [Statements](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/05-cycle/Challenge.lean) · [Provenance](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/05-cycle/formalization.yaml) · [Comparator](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/05-cycle/verification/report.json) · [Kernel replay](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/05-cycle/verification/checker.log)
+For larger weights let $a_i(f)$ count paths after replacing each positive weight by one. Every winning word admits one order and nonnegative integer charges $e_{ij}$, zero on nonedges, with
 
-- [`Graviterra.Delay.consecutive_cycle`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/05-cycle/TetraStereo/Proof.lean)
+$$
+a_i(f)+\sum_j e_{ij}\le H_i,\qquad
+e_{ij}+e_{ji}=(q_{ij}-1)a_i(f)\quad\text{on each positive edge }i\to j.
+$$
+
+For every nonnegative integer price vector $c$, the same order satisfies
+
+$$
+\sum_i c_i a_i(f)+\sum_{i\to j}\min(c_i,c_j)(q_{ij}-1)a_i(f)\le\sum_i c_i H_i.
+$$
+
+These are necessary weighted bounds. On a single edge of weight $2t-1$ for $t\ge2$, capacities $(t,t+1)$ are feasible and minimize the total. Every order nevertheless requires weighted count $2t$ at the later vertex. Thus the unit-weight criterion cannot extend unchanged to weighted graphs.
+
+The two original comparisons cover supported charges in Lemma 6 and the singleton case of Theorem 11.
+
+[05-charges](https://github.com/graviterra/reconstruction-proofs/tree/620a7b1897cf7f159fa45c89a885fb7781241024/05-charges) · [Guide](https://github.com/graviterra/reconstruction-proofs/blob/620a7b1897cf7f159fa45c89a885fb7781241024/05-charges/README.md) · [Statements](https://github.com/graviterra/reconstruction-proofs/blob/620a7b1897cf7f159fa45c89a885fb7781241024/05-charges/Challenge.lean) · [Provenance](https://github.com/graviterra/reconstruction-proofs/blob/620a7b1897cf7f159fa45c89a885fb7781241024/05-charges/formalization.yaml) · [Comparator](https://github.com/graviterra/reconstruction-proofs/blob/620a7b1897cf7f159fa45c89a885fb7781241024/05-charges/verification/report.json) · [Kernel replay](https://github.com/graviterra/reconstruction-proofs/blob/620a7b1897cf7f159fa45c89a885fb7781241024/05-charges/verification/checker.log)
+
+- [`Replication.GraphMargin.activation_order`](https://github.com/graviterra/reconstruction-proofs/blob/620a7b1897cf7f159fa45c89a885fb7781241024/05-charges/TetraStereo/HitOrder.lean)
+- [`Replication.GraphMargin.support_all_prices`](https://github.com/graviterra/reconstruction-proofs/blob/620a7b1897cf7f159fa45c89a885fb7781241024/05-charges/TetraStereo/HitOrder.lean)
+- [`Replication.GraphMargin.unit_hit_iff`](https://github.com/graviterra/reconstruction-proofs/blob/620a7b1897cf7f159fa45c89a885fb7781241024/05-charges/TetraStereo/HitOrder.lean)
+- [`Replication.GraphMargin.paths_antichain`](https://github.com/graviterra/reconstruction-proofs/blob/620a7b1897cf7f159fa45c89a885fb7781241024/05-charges/TetraStereo/HitOrder.lean)
+- [`Replication.GraphMargin.paths_orientation_iff`](https://github.com/graviterra/reconstruction-proofs/blob/620a7b1897cf7f159fa45c89a885fb7781241024/05-charges/TetraStereo/HitOrder.lean)
+- [`Replication.GraphMargin.unit_minimal_hits`](https://github.com/graviterra/reconstruction-proofs/blob/620a7b1897cf7f159fa45c89a885fb7781241024/05-charges/TetraStereo/HitOrder.lean)
+- [`Replication.GraphMargin.weighted_hit_gap`](https://github.com/graviterra/reconstruction-proofs/blob/620a7b1897cf7f159fa45c89a885fb7781241024/05-charges/TetraStereo/HitOrder.lean)
+- [`Replication.GraphMargin.activation_supported`](https://github.com/graviterra/reconstruction-proofs/blob/620a7b1897cf7f159fa45c89a885fb7781241024/05-charges/TetraStereo/NoCharge.lean)
+- [`Replication.GraphMargin.singleton_delay`](https://github.com/graviterra/reconstruction-proofs/blob/620a7b1897cf7f159fa45c89a885fb7781241024/05-charges/TetraStereo/NoCharge.lean)
+
+<a name="five-consecutive-weights-and-a-sharp-delay-of-thirty-one"></a>
+
+## Extremal weight placements and unbounded delay ratios on odd cycles
+
+**Two supplementary results.** Delay is the shortest winning word over all finite legal gain tables, using the unrestricted multiset tests above. For $N=2n+3$ with $n\ge0$, give the cycle edges positive integer weights $a_0\le\cdots\le a_{N-1}$ in any cyclic order. Write $L=N+\sum_i a_i$. Corollary 9 gives $L$ plus the smallest product of adjacent weights for a fixed placement. Over all placements the exact extrema are
+
+$$
+d_{\min}=L+a_0a_1,\qquad
+d_{\max}=L+\min_{0\le r\le n}a_r a_{N-2-r}.
+$$
+
+Sorted order attains the minimum. Alternating the largest and smallest remaining entries, starting with the largest, attains the maximum. On a pentagon, two copies of $m$ and three of $m^2$ give delays $5+2m+4m^2$ and $5+2m+3m^2+m^3$ respectively. Their ratio grows without bound as $m$ grows. The multiset stays fixed within each comparison.
+
+The original comparison gives delay 31 for the weights $2,3,4,5,6$ in that order, with winning multiplicities $(1,3,14,1,12)$.
+
+[05-cycle](https://github.com/graviterra/reconstruction-proofs/tree/620a7b1897cf7f159fa45c89a885fb7781241024/05-cycle) · [Guide](https://github.com/graviterra/reconstruction-proofs/blob/620a7b1897cf7f159fa45c89a885fb7781241024/05-cycle/README.md) · [Statements](https://github.com/graviterra/reconstruction-proofs/blob/620a7b1897cf7f159fa45c89a885fb7781241024/05-cycle/Challenge.lean) · [Provenance](https://github.com/graviterra/reconstruction-proofs/blob/620a7b1897cf7f159fa45c89a885fb7781241024/05-cycle/formalization.yaml) · [Comparator](https://github.com/graviterra/reconstruction-proofs/blob/620a7b1897cf7f159fa45c89a885fb7781241024/05-cycle/verification/report.json) · [Kernel replay](https://github.com/graviterra/reconstruction-proofs/blob/620a7b1897cf7f159fa45c89a885fb7781241024/05-cycle/verification/checker.log)
+
+- [`Graviterra.Delay.odd_cycle_rearrangement`](https://github.com/graviterra/reconstruction-proofs/blob/620a7b1897cf7f159fa45c89a885fb7781241024/05-cycle/TetraStereo/Proof.lean)
+- [`Graviterra.Delay.unbounded_pentagon_ratio`](https://github.com/graviterra/reconstruction-proofs/blob/620a7b1897cf7f159fa45c89a885fb7781241024/05-cycle/TetraStereo/Proof.lean)
+- [`Graviterra.Delay.consecutive_cycle`](https://github.com/graviterra/reconstruction-proofs/blob/620a7b1897cf7f159fa45c89a885fb7781241024/05-cycle/TetraStereo/Proof.lean)
 
 ## Weighted paths, optimal joint margins and integer delays
 
@@ -112,14 +157,32 @@ Let $N_i$ count the positive hits on row $i$. Let $M_i$ be the fewest of those h
 
 ## Order bounds under finite multiplicities and the simultaneous prefix law from subset tests
 
-[05-subsets](https://github.com/graviterra/reconstruction-proofs/tree/654c1c689c39da5369dfa3bb295b27db235e8499/05-subsets) · [Statements](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/05-subsets/Challenge.lean) · [Provenance](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/05-subsets/formalization.yaml) · [Comparator](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/05-subsets/verification/report.json) · [Kernel replay](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/05-subsets/verification/checker.log)
+The [forest bound in §10, Theorem 17](../delay/source/article.tex#L950-L963) is the precursor. The four comparisons here concern [§11, Theorem 18](../delay/source/article.tex#L1073-L1094) of the [published paper](https://hexagonmath.org/2612.06670v1) and its first two proof steps, for **every finite graph**.
 
-- [`Replication.GraphMargin.limited_order_lower`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/05-subsets/TetraStereo/OnceRoom.lean)
-- [`Replication.GraphMargin.limited_priced_lower`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/05-subsets/TetraStereo/OncePrice.lean)
-- [`Graviterra.Delay.Prefix.general_win`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/05-subsets/TetraStereo/General.lean)
-- [`Graviterra.Delay.Prefix.limited_expected`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/05-subsets/TetraStereo/General.lean)
+Take symmetric nonnegative integer weights $q_{ik}$ with zero diagonal. Real gains $g_{ij}$ are at most one, with at most one positive row per letter. For distinct rows $i,k$, test each integer subword $0\le v\le w$ of length at most $q_{ik}+1$, including when $q_{ik}=0$. At least one of the two totals $S_i(v)=\sum_j g_{ij}v_j$ and $S_k(v)$ must be nonpositive. Expanding each letter into its available copies turns these tests into subset tests.
+
+For nonnegative integer thresholds $r_i$ and distinct ranks $f(i)$, set
+
+$$
+X_i(f,r)=1+r_i+\sum_{k:f(k)<f(i)}q_{ik}X_k(f,r),\qquad
+H_i=\sum_{j:g_{ij}>0} w_j.
+$$
+
+* [Step 1](../delay/source/article.tex#L1097-L1121), `limited_order_lower`. If $S_i(w)>0$ for every row, some order satisfies $\sum_i X_i(f,0)\le\sum_j w_j$. The right side includes letters with no positive gains.
+* [Step 2](../delay/source/article.tex#L1123-L1134), `limited_priced_lower`. If $S_i(w)>r_i$ for every row, then for every nonnegative integer price vector $c$ some order satisfies $\sum_i c_i X_i(f,r)\le\sum_i c_i H_i$. The order may depend on $c$.
+
+For the simultaneous bound, let $M_i$ be the smallest number of positions positive on row $i$ whose total there strictly exceeds $r_i$ plus the losses on positions positive on its neighbors. Under the Step 2 hypotheses, one probability law satisfies $\mathbb E X_i(f,r)\le M_i\le H_i$ for every row. For expanded positions, `general_win` also supplies an order of positive probability for each price vector with cost at most $\sum_i c_i M_i$. For repeated letters, `limited_expected` gives the law and $1+r_i\le M_i\le H_i$.
+
+[05-subsets](https://github.com/graviterra/reconstruction-proofs/tree/620a7b1897cf7f159fa45c89a885fb7781241024/05-subsets) · [Guide](https://github.com/graviterra/reconstruction-proofs/blob/620a7b1897cf7f159fa45c89a885fb7781241024/05-subsets/README.md) · [Statements](https://github.com/graviterra/reconstruction-proofs/blob/620a7b1897cf7f159fa45c89a885fb7781241024/05-subsets/Challenge.lean) · [Provenance](https://github.com/graviterra/reconstruction-proofs/blob/620a7b1897cf7f159fa45c89a885fb7781241024/05-subsets/formalization.yaml) · [Comparator](https://github.com/graviterra/reconstruction-proofs/blob/620a7b1897cf7f159fa45c89a885fb7781241024/05-subsets/verification/report.json) · [Kernel replay](https://github.com/graviterra/reconstruction-proofs/blob/620a7b1897cf7f159fa45c89a885fb7781241024/05-subsets/verification/checker.log)
+
+- [`Replication.GraphMargin.limited_order_lower`](https://github.com/graviterra/reconstruction-proofs/blob/620a7b1897cf7f159fa45c89a885fb7781241024/05-subsets/TetraStereo/OnceRoom.lean)
+- [`Replication.GraphMargin.limited_priced_lower`](https://github.com/graviterra/reconstruction-proofs/blob/620a7b1897cf7f159fa45c89a885fb7781241024/05-subsets/TetraStereo/OncePrice.lean)
+- [`Graviterra.Delay.Prefix.general_win`](https://github.com/graviterra/reconstruction-proofs/blob/620a7b1897cf7f159fa45c89a885fb7781241024/05-subsets/TetraStereo/General.lean)
+- [`Graviterra.Delay.Prefix.limited_expected`](https://github.com/graviterra/reconstruction-proofs/blob/620a7b1897cf7f159fa45c89a885fb7781241024/05-subsets/TetraStereo/General.lean)
 
 ## The forest theorem for words with multiplicity
+
+This supporting project retains its one comparison in the index. The [subset theorem](#order-bounds-under-finite-multiplicities-and-the-simultaneous-prefix-law-from-subset-tests) covers the broader graph result.
 
 [05-words](https://github.com/graviterra/reconstruction-proofs/tree/cec4e87497e91de4b9fe760a2c8f3594cc303e47/05-words) · [Guide](https://github.com/graviterra/reconstruction-proofs/blob/cec4e87497e91de4b9fe760a2c8f3594cc303e47/05-words/README.md) · [Statements](https://github.com/graviterra/reconstruction-proofs/blob/cec4e87497e91de4b9fe760a2c8f3594cc303e47/05-words/Challenge.lean) · [Provenance](https://github.com/graviterra/reconstruction-proofs/blob/cec4e87497e91de4b9fe760a2c8f3594cc303e47/05-words/formalization.yaml) · [Comparator](https://github.com/graviterra/reconstruction-proofs/blob/cec4e87497e91de4b9fe760a2c8f3594cc303e47/05-words/verification/report.json) · [Kernel replay](https://github.com/graviterra/reconstruction-proofs/blob/cec4e87497e91de4b9fe760a2c8f3594cc303e47/05-words/verification/checker.log)
 

@@ -1,6 +1,6 @@
 # Integer delay under unequal gains
 
-**Michael J Reale, Ph.D. and ChatGPT Astra (AI)** · Graviterra · 23 December 2026
+**Michael J Reale, Ph.D. and ChatGPT Astra (AI)** · Graviterra · 25 December 2026
 
 [Series](README.md) · [Paper 5](delay/article.pdf) · [Formal targets](palomar/delay.md) · [Gap theorem](research/delay-dichotomy/amplification.md)
 
@@ -22,7 +22,9 @@ If every score must be **at least a nonnegative integer $t$**, the answer for al
 
 ## What is proved
 
-**Theorem 18 in Paper 5** applies to any finite graph. Suppose that gains are at most one, each position is positive on at most one row, and each total strictly exceeds its nonnegative integer threshold. Test each pair on subsets of the given positions of size at most $q_{ij}+1$. No position can be reused in a test. For each row sort its positive gains in descending order and take the shortest prefix exceeding its threshold plus losses from positions hitting neighbors. One distribution on orders bounds every expected count by the corresponding prefix length. It need not realize prescribed edge probabilities. See the [subset theorem](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/05-subsets/Challenge.lean).
+**Theorem 18 in Paper 5** applies to any finite graph. Suppose that gains are at most one, each position is positive on at most one row, and each total strictly exceeds its nonnegative integer threshold. Test each pair on subsets of the given positions of size at most $q_{ij}+1$. No position can be reused in a test. For each row sort its positive gains in descending order and take the shortest prefix exceeding its threshold plus losses from positions hitting neighbors. One distribution on orders bounds every expected count by the corresponding prefix length. It need not realize prescribed edge probabilities. See the [subset theorem](https://github.com/graviterra/reconstruction-proofs/blob/620a7b1897cf7f159fa45c89a885fb7781241024/05-subsets/Challenge.lean).
+
+The [four comparisons for Theorem 18](palomar/delay.md#order-bounds-under-finite-multiplicities-and-the-simultaneous-prefix-law-from-subset-tests) also state the deterministic bounds from Steps 1 and 2. With zero thresholds, some order has total path count at most the word length. For general nonnegative integer thresholds and each nonnegative integer price vector, some order has priced loaded count at most the priced hit count.
 
 ### Earlier steps in the argument
 

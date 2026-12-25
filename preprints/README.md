@@ -110,7 +110,7 @@ For smoothed central springs with a symmetric linear background, the sharp deriv
 
 ### Reconstruction under independent composition · 23 December 2026
 
-[**Six research papers**](reconstruction/2026-12-22/) Three Gaussian papers study scalar exchange, fractional prediction and one extra subspace. The finite papers treat convex closure, weighted delay and tensor recovery. See the [smooth threshold of 29](reconstruction/2026-12-22/SMOOTH.md), [simultaneous bounds on arbitrary graphs](reconstruction/2026-12-22/DELAY.md) and [720 compared declarations](reconstruction/2026-12-22/palomar/).
+[**Six research papers**](reconstruction/2026-12-22/) Three Gaussian papers study scalar exchange, fractional prediction and one extra subspace. The finite papers treat convex closure, weighted delay and tensor recovery. See the [smooth threshold of 29](reconstruction/2026-12-22/SMOOTH.md), [simultaneous bounds on arbitrary graphs](reconstruction/2026-12-22/DELAY.md) and [739 compared declarations](reconstruction/2026-12-22/palomar/).
 
 ### Universal reconstruction of finite systems of reversible moves · 16 December 2026
 

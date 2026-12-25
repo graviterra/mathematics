@@ -1,10 +1,10 @@
 # A cut test for integer delay with unequal gains
 
-**Michael J Reale, Ph.D. and ChatGPT Astra (AI)** · Graviterra · 23 December 2026
+**Michael J Reale, Ph.D. and ChatGPT Astra (AI)** · Graviterra · 25 December 2026
 
 [Paper 5](delay/article.pdf) · [Integer delay](DELAY.md) · [Proof sources](palomar/delay.md)
 
-The [cut calculations](https://github.com/graviterra/reconstruction-proofs/blob/cec4e87497e91de4b9fe760a2c8f3594cc303e47/05-forest/Challenge.lean) describe necessary conditions on a hypothetical minimal counterexample. The [general subset theorem](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/05-subsets/Challenge.lean) now proves the prefix bound on all finite graphs. The separate [integer-delay paper](https://hexagonmath.org/2612.06621v1) proves the unrestricted equality $M=P$.
+The [cut calculations](https://github.com/graviterra/reconstruction-proofs/blob/cec4e87497e91de4b9fe760a2c8f3594cc303e47/05-forest/Challenge.lean) describe necessary conditions on a hypothetical minimal counterexample. The [general subset theorem](https://github.com/graviterra/reconstruction-proofs/blob/620a7b1897cf7f159fa45c89a885fb7781241024/05-subsets/Challenge.lean) now proves the prefix bound on all finite graphs. The separate [integer-delay paper](https://hexagonmath.org/2612.06621v1) proves the unrestricted equality $M=P$.
 
 A cut can turn a cyclic instance into two forest problems even when losses run in both directions across the cut. The key is to compare the demand passed to the second part with the gains needed to pay its losses from the first part. We can also average several cuts when no single one pays every demand.
 

@@ -39,7 +39,7 @@ The standalone comparison uses [`comparator-refocusing.json`](https://github.com
 
 [Edition checksums](records/reconstruction.sha256) · [Proof and source inventory](../preprints/reconstruction/2026-12-22/VERIFICATION.md) · [Comparison records](../preprints/reconstruction/2026-12-22/palomar/)
 
-The [79 projects](../preprints/reconstruction/2026-12-22/palomar/commits.csv) passed local Comparator checks for [720 targets](../preprints/reconstruction/2026-12-22/target-index.csv) with Lean 4.37.1, NanoDa and con-ron. The [receipts](../preprints/reconstruction/2026-12-22/records/kernel-checks.md) cover 26 new projects, 37 revalidated projects and 16 revised projects across [Paper 2](../preprints/reconstruction/2026-12-22/palomar/prediction.md) and [Paper 4](../preprints/reconstruction/2026-12-22/palomar/composition.md#formal-supplements-of-24-december). The earlier development archive contains 995 distinct modules, including 833 with recorded Lean 4.28.0 replay.
+The [79 projects](../preprints/reconstruction/2026-12-22/palomar/commits.csv) passed local Comparator checks for [739 targets](../preprints/reconstruction/2026-12-22/target-index.csv) with Lean 4.37.1, NanoDa and con-ron. The [receipts](../preprints/reconstruction/2026-12-22/records/kernel-checks.md) cover 26 new projects, 33 revalidated projects and 20 revised projects across [Paper 2](../preprints/reconstruction/2026-12-22/palomar/prediction.md), [Paper 4](../preprints/reconstruction/2026-12-22/palomar/composition.md#the-exact-cost-of-erasures-in-two-probe-reconstruction) and [Paper 5](../preprints/reconstruction/2026-12-22/palomar/delay.md). The earlier development archive contains 995 distinct modules, including 833 with recorded Lean 4.28.0 replay.
 
 ## Reversible moves
 

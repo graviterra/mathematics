@@ -1,5 +1,9 @@
 # Edition history
 
+## 25 December 2026 · Erasures, hit capacities and odd cycles
+
+Three mathematical supplements add 19 comparisons to the six-paper series. [Paper 4](preprints/reconstruction/2026-12-22/palomar/composition.md#the-exact-cost-of-erasures-in-two-probe-reconstruction) gains the exact cost of surviving lost readings. The supplements to Paper 5 characterize [unit-weight hit capacities](preprints/reconstruction/2026-12-22/palomar/delay.md#deterministic-path-orders-for-simultaneous-hit-capacities) and find the [extreme delays on odd cycles](preprints/reconstruction/2026-12-22/palomar/delay.md#extremal-weight-placements-and-unbounded-delay-ratios-on-odd-cycles). The [subset guide](preprints/reconstruction/2026-12-22/palomar/delay.md#order-bounds-under-finite-multiplicities-and-the-simultaneous-prefix-law-from-subset-tests) explains both order inequalities in the proof of Theorem 18. Its four declarations and all six published articles are unchanged.
+
 ## 25 December 2026 · Which words can win first?
 
 The [rigidity guide for Paper 4](preprints/reconstruction/2026-12-22/palomar/composition.md#rigidity-of-the-first-wins-at-even-budgets) identifies the two families of contacts and the comparisons that force exactly $k$ first wins at cost $2B+1$. The seven statements, their Lean proofs, the local reports and the article are unchanged.

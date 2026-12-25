@@ -4,7 +4,11 @@
 
 [Paper 4](../composition/article.pdf) · [Coverage](../COVERAGE.md) · [Series](README.md) · [Source digests](composition.sha256)
 
-The paper and its formal supplements have 580 compared declarations in 65 projects. Each declaration below links directly to its proof source. The independent statement files specify the complete hypotheses.
+The paper and its formal supplements have 590 compared declarations in 65 projects. Each declaration below links directly to its proof source. The independent statement files specify the complete hypotheses.
+
+## Formal supplement of 25 December
+
+For $k$ strictly exposed two-probe profiles, the [erasure theorem](#the-exact-cost-of-erasures-in-two-probe-reconstruction) gives the exact price of losing readings. If $m$ words suffice optimally to force every profile, $m+kt$ are necessary and sufficient to survive the loss of any $t$ readings.
 
 ## Formal supplements of 24 December
 
@@ -652,15 +656,41 @@ Take $k\ge 1$ real profiles on two probes, each winning strictly at some nonnega
 - [`Graviterra.Ties.planar_examples`](https://github.com/graviterra/reconstruction-proofs/blob/cec4e87497e91de4b9fe760a2c8f3594cc303e47/04-planar/TetraStereo/Planar.lean)
 - [`Graviterra.Ties.planar_minima`](https://github.com/graviterra/reconstruction-proofs/blob/cec4e87497e91de4b9fe760a2c8f3594cc303e47/04-planar/TetraStereo/Planar.lean)
 
-## Positive lengths for finite determining panels
+<a name="positive-lengths-for-finite-determining-panels"></a>
 
-[04-positive](https://github.com/graviterra/reconstruction-proofs/tree/654c1c689c39da5369dfa3bb295b27db235e8499/04-positive) · [Statements](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-positive/Challenge.lean) · [Provenance](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-positive/formalization.yaml) · [Comparator](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-positive/verification/report.json) · [Kernel replay](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-positive/verification/checker.log)
+## The exact cost of erasures in two-probe reconstruction
 
-- [`Graviterra.Panel.replace_empty`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-positive/TetraStereo/Proof.lean)
-- [`Graviterra.Panel.transfer`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-positive/TetraStereo/Proof.lean)
-- [`Graviterra.Panel.ordinary_panels`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-positive/TetraStereo/Proof.lean)
-- [`Graviterra.Panel.forcing_panels`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-positive/TetraStereo/Proof.lean)
-- [`Graviterra.Panel.spare_panels`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-positive/TetraStereo/Proof.lean)
+**A supplement to §§5–8.** Each measurement records the largest dot product of a finite nonempty family of real profiles with a word of two nonnegative integer counts. A panel is a finite set of words. It forces the profiles if every finite list with the same maxima on the panel contains each original profile. Extra entries are allowed. The ten new comparisons concern erasures of entire readings. All surviving readings are exact.
+
+Suppose each of the $k$ profiles wins strictly at some nonzero word. Let $m$ be the minimum forcing size with no losses. A panel of nonzero words that still forces the family after any $t$ or fewer erasures has minimum size
+
+$$
+m+kt,\qquad m\le 3k.
+$$
+
+For one profile the minimum is $t+3$. More generally, the attainable sizes are exactly $q+kt$ for attainable ordinary forcing sizes $q$. The ordinary panel may contain the zero word. There is no cap on word length.
+
+**Testing a given panel.** The direction of $(a,b)$ is $b/(a+b)$. A word is tight for a profile when that profile attains the observed maximum, including a tie. For each profile and every pair of directions, count its tight words outside those directions. The panel survives $t$ erasures exactly when every such count exceeds $t$. This test requires nonzero words and correct maxima on the panel. It does not require strict exposure. Different words in the same direction count as separate readings.
+
+The five original comparisons concern positive lengths on arbitrary finite nonempty probe sets. They allow one to replace the zero word while preserving panel size for list determination, forcing, and envelope determination with bounded competitor size.
+
+[04-positive](https://github.com/graviterra/reconstruction-proofs/tree/620a7b1897cf7f159fa45c89a885fb7781241024/04-positive) · [Guide](https://github.com/graviterra/reconstruction-proofs/blob/620a7b1897cf7f159fa45c89a885fb7781241024/04-positive/README.md) · [Statements](https://github.com/graviterra/reconstruction-proofs/blob/620a7b1897cf7f159fa45c89a885fb7781241024/04-positive/Challenge.lean) · [Provenance](https://github.com/graviterra/reconstruction-proofs/blob/620a7b1897cf7f159fa45c89a885fb7781241024/04-positive/formalization.yaml) · [Comparator](https://github.com/graviterra/reconstruction-proofs/blob/620a7b1897cf7f159fa45c89a885fb7781241024/04-positive/verification/report.json) · [Kernel replay](https://github.com/graviterra/reconstruction-proofs/blob/620a7b1897cf7f159fa45c89a885fb7781241024/04-positive/verification/checker.log)
+
+- [`Graviterra.Panel.exact_cost`](https://github.com/graviterra/reconstruction-proofs/blob/620a7b1897cf7f159fa45c89a885fb7781241024/04-positive/TetraStereo/Resilience.lean)
+- [`Graviterra.Panel.spectrum`](https://github.com/graviterra/reconstruction-proofs/blob/620a7b1897cf7f159fa45c89a885fb7781241024/04-positive/TetraStereo/Resilience.lean)
+- [`Graviterra.Panel.resilient_iff`](https://github.com/graviterra/reconstruction-proofs/blob/620a7b1897cf7f159fa45c89a885fb7781241024/04-positive/TetraStereo/Resilience.lean)
+- [`Graviterra.Panel.trim`](https://github.com/graviterra/reconstruction-proofs/blob/620a7b1897cf7f159fa45c89a885fb7781241024/04-positive/TetraStereo/Resilience.lean)
+- [`Graviterra.Panel.extend_once`](https://github.com/graviterra/reconstruction-proofs/blob/620a7b1897cf7f159fa45c89a885fb7781241024/04-positive/TetraStereo/Resilience.lean)
+- [`Graviterra.Panel.avoiding_family`](https://github.com/graviterra/reconstruction-proofs/blob/620a7b1897cf7f159fa45c89a885fb7781241024/04-positive/TetraStereo/Resilience.lean)
+- [`Graviterra.Panel.forces_iff`](https://github.com/graviterra/reconstruction-proofs/blob/620a7b1897cf7f159fa45c89a885fb7781241024/04-positive/TetraStereo/Resilience.lean)
+- [`Graviterra.Panel.minimum`](https://github.com/graviterra/reconstruction-proofs/blob/620a7b1897cf7f159fa45c89a885fb7781241024/04-positive/TetraStereo/Resilience.lean)
+- [`Graviterra.Panel.attainable`](https://github.com/graviterra/reconstruction-proofs/blob/620a7b1897cf7f159fa45c89a885fb7781241024/04-positive/TetraStereo/Resilience.lean)
+- [`Graviterra.Panel.singleton_minimum`](https://github.com/graviterra/reconstruction-proofs/blob/620a7b1897cf7f159fa45c89a885fb7781241024/04-positive/TetraStereo/Resilience.lean)
+- [`Graviterra.Panel.replace_empty`](https://github.com/graviterra/reconstruction-proofs/blob/620a7b1897cf7f159fa45c89a885fb7781241024/04-positive/TetraStereo/Proof.lean)
+- [`Graviterra.Panel.transfer`](https://github.com/graviterra/reconstruction-proofs/blob/620a7b1897cf7f159fa45c89a885fb7781241024/04-positive/TetraStereo/Proof.lean)
+- [`Graviterra.Panel.ordinary_panels`](https://github.com/graviterra/reconstruction-proofs/blob/620a7b1897cf7f159fa45c89a885fb7781241024/04-positive/TetraStereo/Proof.lean)
+- [`Graviterra.Panel.forcing_panels`](https://github.com/graviterra/reconstruction-proofs/blob/620a7b1897cf7f159fa45c89a885fb7781241024/04-positive/TetraStereo/Proof.lean)
+- [`Graviterra.Panel.spare_panels`](https://github.com/graviterra/reconstruction-proofs/blob/620a7b1897cf7f159fa45c89a885fb7781241024/04-positive/TetraStereo/Proof.lean)
 
 ## Quotient lattice contacts and the strict determinant obstruction
 
