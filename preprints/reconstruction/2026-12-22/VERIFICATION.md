@@ -12,6 +12,28 @@ All targets passed the local sandboxed Comparator with Lean’s kernel, NanoDa a
 
 ## Hosted preflight
 
+The [15 projects with updated guides and metadata](https://github.com/graviterra/reconstruction-proofs/tree/cec4e87497e91de4b9fe760a2c8f3594cc303e47) passed the full Palomar workflow. Lean, con-ron and NanoDa accepted 92 declarations in [Paper 4](palomar/composition.md) and 56 in [Paper 5](palomar/delay.md). These 148 declarations were already in the series. The Lean sources and local verification records are unchanged.
+
+The only warnings repeat two [earlier advisories](records/hosted-preflight.zip). The Challenge files for `04-tables` and `05-forest` exceed the preferred review size of 32 KiB or 300 lines. The project links open the individual runs. Each ZIP preserves the corresponding mechanical report.
+
+| Project | Declarations | Report | ZIP SHA-256 |
+|---|---:|---|---|
+| [04-parity](https://github.com/graviterra/reconstruction-proofs/actions/runs/51727869463) | 18 | [ZIP](records/04-parity-cec4e87-preflight.zip) | `6562aef9f68de623814a86bc9302e930d12f490cba77292cee2b6c458ba64b9c` |
+| [04-planar](https://github.com/graviterra/reconstruction-proofs/actions/runs/51727874650) | 3 | [ZIP](records/04-planar-cec4e87-preflight.zip) | `04182d2908f2e148b43f574cdd953ac9b33b3a78580b61880f599a145ef9e2dd` |
+| [04-realization](https://github.com/graviterra/reconstruction-proofs/actions/runs/51727879718) | 11 | [ZIP](records/04-realization-cec4e87-preflight.zip) | `5d047d8bad4d07075df7bda4345624931b89b597d056d6fd16a735802e9491cf` |
+| [04-sharpbudget](https://github.com/graviterra/reconstruction-proofs/actions/runs/51727885489) | 5 | [ZIP](records/04-sharpbudget-cec4e87-preflight.zip) | `346fb1867d3daefc28159f1fde1435434ba0d656cf1df83837c4c7a602116427` |
+| [04-six](https://github.com/graviterra/reconstruction-proofs/actions/runs/51727890659) | 1 | [ZIP](records/04-six-cec4e87-preflight.zip) | `c235a8b42f89e49057f78aeb1bcdef2ad450a55afbe7aac923ebe3c3c3944035` |
+| [04-small](https://github.com/graviterra/reconstruction-proofs/actions/runs/51727896153) | 3 | [ZIP](records/04-small-cec4e87-preflight.zip) | `752144cd8b54ded5438f882f7034fb9b2a2ca864ef455270925dc4fc20577333` |
+| [04-strict](https://github.com/graviterra/reconstruction-proofs/actions/runs/51727901125) | 4 | [ZIP](records/04-strict-cec4e87-preflight.zip) | `a6e7e6039f62d6cc037758fa7df0f94813c2990a41fd130169eb149a2c41b183` |
+| [04-tables](https://github.com/graviterra/reconstruction-proofs/actions/runs/51727906031) | 19 | [ZIP](records/04-tables-cec4e87-preflight.zip) | `9271c6a066c292dccbba5a3dd733bb25ce795c1933edc0094d6df0b410ef40f0` |
+| [04-three](https://github.com/graviterra/reconstruction-proofs/actions/runs/51727911147) | 10 | [ZIP](records/04-three-cec4e87-preflight.zip) | `a08a74c2981bcfb04f77b91fc445ca4ed9351c1d455ee73caec428e5285553a9` |
+| [04-transport](https://github.com/graviterra/reconstruction-proofs/actions/runs/51727916110) | 5 | [ZIP](records/04-transport-cec4e87-preflight.zip) | `f249d5e01be8d1b7f028319c0d3b8ed53919a032b8590e0211642be4e0f5a6d4` |
+| [04-vertices](https://github.com/graviterra/reconstruction-proofs/actions/runs/51727921007) | 10 | [ZIP](records/04-vertices-cec4e87-preflight.zip) | `0dc900eece3cc0b450daf6cefacdea3195315edfdb453a80602f74d667c58d28` |
+| [04-width](https://github.com/graviterra/reconstruction-proofs/actions/runs/51727925560) | 3 | [ZIP](records/04-width-cec4e87-preflight.zip) | `ad5a23aa80a1703c981972d70552eafde819f657d65553a478767adefa40a0ed` |
+| [05-delay](https://github.com/graviterra/reconstruction-proofs/actions/runs/51727930059) | 8 | [ZIP](records/05-delay-cec4e87-preflight.zip) | `85d91900f31b186cdae1e371c87f4fd94aa895a5a1f8bdf796af5bdd568d6772` |
+| [05-forest](https://github.com/graviterra/reconstruction-proofs/actions/runs/51727935040) | 47 | [ZIP](records/05-forest-cec4e87-preflight.zip) | `7fe4ddd8c38cd7491d624d61a396400df125bdc95279f0ab00d0141a77156179` |
+| [05-words](https://github.com/graviterra/reconstruction-proofs/actions/runs/51727940088) | 1 | [ZIP](records/05-words-cec4e87-preflight.zip) | `07be48a519f6b8357b9e0c5bb6b76f9c23f024bb7577f5ad824f6e1f4de35c7d` |
+
 The [two revised Paper 4 projects](https://github.com/graviterra/reconstruction-proofs/tree/a35cb2cdc598f8cfdb7e5fad11dae9438172dd0f) clarify [ties in the doubling example](palomar/composition.md#independent-composition-decoding-panels-and-first-wins) and the [private wins required by `Exits`](palomar/composition.md#simultaneous-next-wins-normalized-frequencies-and-affine-rank). The changes to the Lean files affect only comments. Lean, con-ron and NanoDa accepted all 30 declarations in the full Palomar workflow. Both reports are free of warnings.
 
 | Project | Declarations | Report | ZIP SHA-256 |
@@ -64,7 +86,7 @@ sha256sum --quiet --check verification/records/reconstruction.sha256
 python3 -B verification/check.py
 ~~~
 
-To check the file lists, use a fresh clone. The [revision index](palomar/commits.csv) pins each project. Check the sixteen revised projects at their respective commits and the other 63 at the original commit. In the first command use the location of this mathematics checkout.
+To check the file lists, use a fresh clone. The [revision index](palomar/commits.csv) pins each project. The original commit supplies 48 projects. Six later commits supply the 16 projects with revised Lean files. One further commit updates the guides and metadata for the other 15 projects while preserving their original Lean sources and local receipts. In the first command use the location of this mathematics checkout.
 
 ~~~sh
 series=/path/to/mathematics/preprints/reconstruction/2026-12-22
@@ -72,12 +94,13 @@ git clone https://github.com/graviterra/reconstruction-proofs.git
 cd reconstruction-proofs
 git checkout --detach 654c1c689c39da5369dfa3bb295b27db235e8499
 sha256sum --quiet --check SHA256SUMS
-for name in exchange probe delay tensors
+for name in exchange probe tensors
 do
     sha256sum --quiet --check "$series/palomar/$name.sha256" || exit 1
 done
 grep -v '  02-prediction/' "$series/palomar/prediction.sha256" | sha256sum --quiet --check -
-grep -Ev '  04-(quotient|additive|bounds|budgets|ceiling|certificate|composition|cyclic|early|limits|facets|grids|minimum|natural|onset)/' "$series/palomar/composition.sha256" | sha256sum --quiet --check -
+grep -Ev '  04-(quotient|additive|bounds|budgets|ceiling|certificate|composition|cyclic|early|limits|facets|grids|minimum|natural|onset|parity|planar|realization|sharpbudget|six|small|strict|tables|three|transport|vertices|width)/' "$series/palomar/composition.sha256" | sha256sum --quiet --check -
+grep -Ev '  05-(delay|forest|words)/' "$series/palomar/delay.sha256" | sha256sum --quiet --check -
 git checkout --detach d2729cc304ca1a771efee10ecec047e76c968549
 sha256sum --quiet --check SHA256SUMS
 grep '  02-prediction/' "$series/palomar/prediction.sha256" | sha256sum --quiet --check -
@@ -96,6 +119,10 @@ grep -E '  04-(facets|grids|minimum|natural|onset)/' "$series/palomar/compositio
 git checkout --detach a35cb2cdc598f8cfdb7e5fad11dae9438172dd0f
 sha256sum --quiet --check SHA256SUMS
 grep -E '  04-(composition|early)/' "$series/palomar/composition.sha256" | sha256sum --quiet --check -
+git checkout --detach cec4e87497e91de4b9fe760a2c8f3594cc303e47
+sha256sum --quiet --check SHA256SUMS
+grep -E '  04-(parity|planar|realization|sharpbudget|six|small|strict|tables|three|transport|vertices|width)/' "$series/palomar/composition.sha256" | sha256sum --quiet --check -
+grep -E '  05-(delay|forest|words)/' "$series/palomar/delay.sha256" | sha256sum --quiet --check -
 ~~~
 
 These commands check file integrity. The [project guides](palomar/README.md) link to evidence for the mathematical checks. The [two credit formats](HEXAGON.md) each span 92 pages. Each paper includes its TeX, PDF and a self-contained source archive.

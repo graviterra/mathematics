@@ -303,7 +303,7 @@ For each integer $n\ge 12$ the example uses two lists of six profiles in four di
 
 **Which victories must occur together?** A rival blocks a strict root win by tying or beating the root. A minimal premise blocks every word of cost $1$ through $N$, and deleting any rival permits a strict root win on some such word. The largest possible number of rivals on $d$ probes is $H(d,N)$.
 
-For $J(d,N)$, Lean’s `Exits` requires each rival to beat the root strictly on a word of cost $1$ through $N$ where the root strictly beats every other rival. The root must also beat all rivals strictly on some word of cost $N+1$. Section 10 allows a rival’s outright victory and its deletion witness to be different words. The requirements can differ for a fixed table. The [strictification argument](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-parity/TetraStereo/Extremal.lean#L38-L60) preserves the number of rivals while allowing their scores to change. Raise every rival’s scores by a sufficiently small positive amount. On each deletion witness, the deleted rival now beats the root even if they previously tied. The root’s strict wins over the other rivals there and over all rivals at the chosen next word persist because only finitely many strict inequalities need to be preserved.
+For $J(d,N)$, Lean’s `Exits` requires each rival to beat the root strictly on a word of cost $1$ through $N$ where the root strictly beats every other rival. The root must also beat all rivals strictly on some word of cost $N+1$. Section 10 allows a rival’s outright victory and its deletion witness to be different words. The requirements can differ for a fixed table. The [strictification argument](https://github.com/graviterra/reconstruction-proofs/blob/cec4e87497e91de4b9fe760a2c8f3594cc303e47/04-parity/TetraStereo/Extremal.lean#L38-L60) preserves the number of rivals while allowing their scores to change. Raise every rival’s scores by a sufficiently small positive amount. On each deletion witness, the deleted rival now beats the root even if they previously tied. The root’s strict wins over the other rivals there and over all rivals at the chosen next word persist because only finitely many strict inequalities need to be preserved.
 
 When $1\le N<d$, one table of nonnegative integer scores attains $J(d,N)=H(d,N)$ and gives the root a strict win on every word using $N+1$ distinct probes once each.
 
@@ -600,34 +600,40 @@ When $1\le N<d$, one table of nonnegative integer scores attains $J(d,N)=H(d,N)$
 
 ## The geometric criterion for parity extremizers
 
-[04-parity](https://github.com/graviterra/reconstruction-proofs/tree/654c1c689c39da5369dfa3bb295b27db235e8499/04-parity) · [Statements](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-parity/Challenge.lean) · [Provenance](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-parity/formalization.yaml) · [Comparator](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-parity/verification/report.json) · [Kernel replay](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-parity/verification/checker.log)
+[04-parity](https://github.com/graviterra/reconstruction-proofs/tree/cec4e87497e91de4b9fe760a2c8f3594cc303e47/04-parity) · [Guide](https://github.com/graviterra/reconstruction-proofs/blob/cec4e87497e91de4b9fe760a2c8f3594cc303e47/04-parity/README.md) · [Statements](https://github.com/graviterra/reconstruction-proofs/blob/cec4e87497e91de4b9fe760a2c8f3594cc303e47/04-parity/Challenge.lean) · [Provenance](https://github.com/graviterra/reconstruction-proofs/blob/cec4e87497e91de4b9fe760a2c8f3594cc303e47/04-parity/formalization.yaml) · [Comparator](https://github.com/graviterra/reconstruction-proofs/blob/cec4e87497e91de4b9fe760a2c8f3594cc303e47/04-parity/verification/report.json) · [Kernel replay](https://github.com/graviterra/reconstruction-proofs/blob/cec4e87497e91de4b9fe760a2c8f3594cc303e47/04-parity/verification/checker.log)
 
-- [`Graviterra.Criterion.noEarlier`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-parity/TetraStereo/Reverse.lean)
-- [`Graviterra.Criterion.reverse`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-parity/TetraStereo/Reverse.lean)
-- [`Graviterra.Criterion.hull_iff`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-parity/TetraStereo/Primal.lean)
-- [`Graviterra.Criterion.primal_iff`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-parity/TetraStereo/Primal.lean)
-- [`Graviterra.Criterion.forward`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-parity/TetraStereo/Proof.lean)
-- [`Graviterra.Criterion.characterization`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-parity/TetraStereo/Primal.lean)
-- [`Graviterra.Criterion.deadline`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-parity/TetraStereo/Primal.lean)
-- [`Graviterra.Criterion.next_cost`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-parity/TetraStereo/Primal.lean)
-- [`Graviterra.Frontier.premise_iff`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-parity/TetraStereo/Extremal.lean)
-- [`Graviterra.Frontier.strict_exit`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-parity/TetraStereo/Extremal.lean)
-- [`Graviterra.Frontier.upper_limit`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-parity/TetraStereo/Extremal.lean)
-- [`Graviterra.Frontier.H_iff`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-parity/TetraStereo/Extremal.lean)
-- [`Graviterra.Frontier.J_iff`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-parity/TetraStereo/Extremal.lean)
-- [`Graviterra.Frontier.every_rank_one`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-parity/TetraStereo/Numbers.lean)
-- [`Graviterra.Frontier.all_offsets`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-parity/TetraStereo/Numbers.lean)
-- [`Graviterra.Frontier.all_four`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-parity/TetraStereo/Numbers.lean)
-- [`Graviterra.Frontier.three_lower`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-parity/TetraStereo/Numbers.lean)
-- [`Graviterra.Frontier.two`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-parity/TetraStereo/Numbers.lean)
+For the [two rival counts](#simultaneous-next-wins-normalized-frequencies-and-affine-rank), $J(d,N)\le H(d,N)\le 2^d-2$ when $d\ge 2$. Equality for $H$ has a geometric test. Take $2^d-2$ nonnegative integer contacts of costs $1$ through $N$ and one later count $q$ of cost $T>N$. Together with zero, they must represent every parity class once and have no further lattice points in their convex hull. After dividing each nonzero vector by its cost, each contact must lie outside the convex hull of the others and the normalized $q$.
+
+Requiring $T=N+1$ characterizes equality for $J$. Requiring $T\le R$ instead characterizes the existence of a minimal premise of this size with a strict root win by deadline $R$. The construction may change the scores. For $d\ge4$ the two counts reach the bound for every $N\ge9d+20$.
+
+- [`Graviterra.Criterion.noEarlier`](https://github.com/graviterra/reconstruction-proofs/blob/cec4e87497e91de4b9fe760a2c8f3594cc303e47/04-parity/TetraStereo/Reverse.lean)
+- [`Graviterra.Criterion.reverse`](https://github.com/graviterra/reconstruction-proofs/blob/cec4e87497e91de4b9fe760a2c8f3594cc303e47/04-parity/TetraStereo/Reverse.lean)
+- [`Graviterra.Criterion.hull_iff`](https://github.com/graviterra/reconstruction-proofs/blob/cec4e87497e91de4b9fe760a2c8f3594cc303e47/04-parity/TetraStereo/Primal.lean)
+- [`Graviterra.Criterion.primal_iff`](https://github.com/graviterra/reconstruction-proofs/blob/cec4e87497e91de4b9fe760a2c8f3594cc303e47/04-parity/TetraStereo/Primal.lean)
+- [`Graviterra.Criterion.forward`](https://github.com/graviterra/reconstruction-proofs/blob/cec4e87497e91de4b9fe760a2c8f3594cc303e47/04-parity/TetraStereo/Proof.lean)
+- [`Graviterra.Criterion.characterization`](https://github.com/graviterra/reconstruction-proofs/blob/cec4e87497e91de4b9fe760a2c8f3594cc303e47/04-parity/TetraStereo/Primal.lean)
+- [`Graviterra.Criterion.deadline`](https://github.com/graviterra/reconstruction-proofs/blob/cec4e87497e91de4b9fe760a2c8f3594cc303e47/04-parity/TetraStereo/Primal.lean)
+- [`Graviterra.Criterion.next_cost`](https://github.com/graviterra/reconstruction-proofs/blob/cec4e87497e91de4b9fe760a2c8f3594cc303e47/04-parity/TetraStereo/Primal.lean)
+- [`Graviterra.Frontier.premise_iff`](https://github.com/graviterra/reconstruction-proofs/blob/cec4e87497e91de4b9fe760a2c8f3594cc303e47/04-parity/TetraStereo/Extremal.lean)
+- [`Graviterra.Frontier.strict_exit`](https://github.com/graviterra/reconstruction-proofs/blob/cec4e87497e91de4b9fe760a2c8f3594cc303e47/04-parity/TetraStereo/Extremal.lean)
+- [`Graviterra.Frontier.upper_limit`](https://github.com/graviterra/reconstruction-proofs/blob/cec4e87497e91de4b9fe760a2c8f3594cc303e47/04-parity/TetraStereo/Extremal.lean)
+- [`Graviterra.Frontier.H_iff`](https://github.com/graviterra/reconstruction-proofs/blob/cec4e87497e91de4b9fe760a2c8f3594cc303e47/04-parity/TetraStereo/Extremal.lean)
+- [`Graviterra.Frontier.J_iff`](https://github.com/graviterra/reconstruction-proofs/blob/cec4e87497e91de4b9fe760a2c8f3594cc303e47/04-parity/TetraStereo/Extremal.lean)
+- [`Graviterra.Frontier.every_rank_one`](https://github.com/graviterra/reconstruction-proofs/blob/cec4e87497e91de4b9fe760a2c8f3594cc303e47/04-parity/TetraStereo/Numbers.lean)
+- [`Graviterra.Frontier.all_offsets`](https://github.com/graviterra/reconstruction-proofs/blob/cec4e87497e91de4b9fe760a2c8f3594cc303e47/04-parity/TetraStereo/Numbers.lean)
+- [`Graviterra.Frontier.all_four`](https://github.com/graviterra/reconstruction-proofs/blob/cec4e87497e91de4b9fe760a2c8f3594cc303e47/04-parity/TetraStereo/Numbers.lean)
+- [`Graviterra.Frontier.three_lower`](https://github.com/graviterra/reconstruction-proofs/blob/cec4e87497e91de4b9fe760a2c8f3594cc303e47/04-parity/TetraStereo/Numbers.lean)
+- [`Graviterra.Frontier.two`](https://github.com/graviterra/reconstruction-proofs/blob/cec4e87497e91de4b9fe760a2c8f3594cc303e47/04-parity/TetraStereo/Numbers.lean)
 
 ## Planar forcing and determination extrema
 
-[04-planar](https://github.com/graviterra/reconstruction-proofs/tree/654c1c689c39da5369dfa3bb295b27db235e8499/04-planar) · [Statements](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-planar/Challenge.lean) · [Provenance](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-planar/formalization.yaml) · [Comparator](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-planar/verification/report.json) · [Kernel replay](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-planar/verification/checker.log)
+[04-planar](https://github.com/graviterra/reconstruction-proofs/tree/cec4e87497e91de4b9fe760a2c8f3594cc303e47/04-planar) · [Guide](https://github.com/graviterra/reconstruction-proofs/blob/cec4e87497e91de4b9fe760a2c8f3594cc303e47/04-planar/README.md) · [Statements](https://github.com/graviterra/reconstruction-proofs/blob/cec4e87497e91de4b9fe760a2c8f3594cc303e47/04-planar/Challenge.lean) · [Provenance](https://github.com/graviterra/reconstruction-proofs/blob/cec4e87497e91de4b9fe760a2c8f3594cc303e47/04-planar/formalization.yaml) · [Comparator](https://github.com/graviterra/reconstruction-proofs/blob/cec4e87497e91de4b9fe760a2c8f3594cc303e47/04-planar/verification/report.json) · [Kernel replay](https://github.com/graviterra/reconstruction-proofs/blob/cec4e87497e91de4b9fe760a2c8f3594cc303e47/04-planar/verification/checker.log)
 
-- [`Graviterra.Ties.planar_bound`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-planar/TetraStereo/Planar.lean)
-- [`Graviterra.Ties.planar_examples`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-planar/TetraStereo/Planar.lean)
-- [`Graviterra.Ties.planar_minima`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-planar/TetraStereo/Planar.lean)
+Take $k\ge 1$ real profiles on two probes, each winning strictly at some nonnegative integer count pair. Each measurement reports the largest dot product. Over all such families, the least number of measurements forcing every matching finite list to contain all $k$ profiles is $2k+1$. With competitors limited to $k$ profiles, $2k$ measurements suffice to recover the list up to permutation, and this is sharp.
+
+- [`Graviterra.Ties.planar_bound`](https://github.com/graviterra/reconstruction-proofs/blob/cec4e87497e91de4b9fe760a2c8f3594cc303e47/04-planar/TetraStereo/Planar.lean)
+- [`Graviterra.Ties.planar_examples`](https://github.com/graviterra/reconstruction-proofs/blob/cec4e87497e91de4b9fe760a2c8f3594cc303e47/04-planar/TetraStereo/Planar.lean)
+- [`Graviterra.Ties.planar_minima`](https://github.com/graviterra/reconstruction-proofs/blob/cec4e87497e91de4b9fe760a2c8f3594cc303e47/04-planar/TetraStereo/Planar.lean)
 
 ## Positive lengths for finite determining panels
 
@@ -682,21 +688,27 @@ The [hosted preflight](https://github.com/graviterra/reconstruction-proofs/actio
 - [`Graviterra.RankPrice.affine_optimum`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-rankprice/TetraStereo/RankPrice.lean)
 - [`Graviterra.RankPrice.six_probe_affine`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-rankprice/TetraStereo/RankPrice.lean)
 
-## Constructing efficient measurement panels in every dimension
+<a name="constructing-efficient-measurement-panels-in-every-dimension"></a>
 
-[04-realization](https://github.com/graviterra/reconstruction-proofs/tree/654c1c689c39da5369dfa3bb295b27db235e8499/04-realization) · [Statements](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-realization/Challenge.lean) · [Provenance](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-realization/formalization.yaml) · [Comparator](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-realization/verification/report.json) · [Kernel replay](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-realization/verification/checker.log)
+## Constructing efficient measurement panels in dimensions at least two
 
-- [`Graviterra.Cyclic.even_count`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-realization/TetraStereo/Roots.lean)
-- [`Graviterra.Cyclic.alternating_count`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-realization/TetraStereo/Roots.lean)
-- [`Graviterra.Cyclic.patterns`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-realization/TetraStereo/Roots.lean)
-- [`Graviterra.Sign.signs`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-realization/TetraStereo/Sign.lean)
-- [`Graviterra.Sign.margin`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-realization/TetraStereo/Sign.lean)
-- [`Graviterra.Sign.polynomial`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-realization/TetraStereo/Sign.lean)
-- [`Graviterra.Ties.moment_realization`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-realization/TetraStereo/Moment.lean)
-- [`Graviterra.Ties.signed_selection`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-realization/TetraStereo/Actual.lean)
-- [`Graviterra.Ties.vertex_realization`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-realization/TetraStereo/Actual.lean)
-- [`Graviterra.Ties.panels_exist`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-realization/TetraStereo/Actual.lean)
-- [`Graviterra.Ties.cyclic_minima`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-realization/TetraStereo/Actual.lean)
+[04-realization](https://github.com/graviterra/reconstruction-proofs/tree/cec4e87497e91de4b9fe760a2c8f3594cc303e47/04-realization) · [Guide](https://github.com/graviterra/reconstruction-proofs/blob/cec4e87497e91de4b9fe760a2c8f3594cc303e47/04-realization/README.md) · [Statements](https://github.com/graviterra/reconstruction-proofs/blob/cec4e87497e91de4b9fe760a2c8f3594cc303e47/04-realization/Challenge.lean) · [Provenance](https://github.com/graviterra/reconstruction-proofs/blob/cec4e87497e91de4b9fe760a2c8f3594cc303e47/04-realization/formalization.yaml) · [Comparator](https://github.com/graviterra/reconstruction-proofs/blob/cec4e87497e91de4b9fe760a2c8f3594cc303e47/04-realization/verification/report.json) · [Kernel replay](https://github.com/graviterra/reconstruction-proofs/blob/cec4e87497e91de4b9fe760a2c8f3594cc303e47/04-realization/verification/checker.log)
+
+Let $d\ge 2$ and $k\ge 1$. Write $t=p_d(k)$ for the [threshold in §7](../COVERAGE.md#4--one-more-copy-how-independent-tests-reveal-hidden-generators). One family of $k$ real profiles, each strictly best on some nonnegative integer word, admits two panels. At most $k+t$ measurements force every matching finite list to contain the profiles. At most $\min(kd,k+t)$ measurements recover the whole list among competitors of size at most $k$. The panels may differ.
+
+The construction is unconditional. The minima theorem in this project assumes that any $v\ge 2$ vertices cut out by $p$ measured halfspaces with real bounds satisfy $v+1\le F_d(p)$. The [separate polynomial proof](#sharp-minimum-measurement-counts-in-every-dimension) establishes that inequality and both minima.
+
+- [`Graviterra.Cyclic.even_count`](https://github.com/graviterra/reconstruction-proofs/blob/cec4e87497e91de4b9fe760a2c8f3594cc303e47/04-realization/TetraStereo/Roots.lean)
+- [`Graviterra.Cyclic.alternating_count`](https://github.com/graviterra/reconstruction-proofs/blob/cec4e87497e91de4b9fe760a2c8f3594cc303e47/04-realization/TetraStereo/Roots.lean)
+- [`Graviterra.Cyclic.patterns`](https://github.com/graviterra/reconstruction-proofs/blob/cec4e87497e91de4b9fe760a2c8f3594cc303e47/04-realization/TetraStereo/Roots.lean)
+- [`Graviterra.Sign.signs`](https://github.com/graviterra/reconstruction-proofs/blob/cec4e87497e91de4b9fe760a2c8f3594cc303e47/04-realization/TetraStereo/Sign.lean)
+- [`Graviterra.Sign.margin`](https://github.com/graviterra/reconstruction-proofs/blob/cec4e87497e91de4b9fe760a2c8f3594cc303e47/04-realization/TetraStereo/Sign.lean)
+- [`Graviterra.Sign.polynomial`](https://github.com/graviterra/reconstruction-proofs/blob/cec4e87497e91de4b9fe760a2c8f3594cc303e47/04-realization/TetraStereo/Sign.lean)
+- [`Graviterra.Ties.moment_realization`](https://github.com/graviterra/reconstruction-proofs/blob/cec4e87497e91de4b9fe760a2c8f3594cc303e47/04-realization/TetraStereo/Moment.lean)
+- [`Graviterra.Ties.signed_selection`](https://github.com/graviterra/reconstruction-proofs/blob/cec4e87497e91de4b9fe760a2c8f3594cc303e47/04-realization/TetraStereo/Actual.lean)
+- [`Graviterra.Ties.vertex_realization`](https://github.com/graviterra/reconstruction-proofs/blob/cec4e87497e91de4b9fe760a2c8f3594cc303e47/04-realization/TetraStereo/Actual.lean)
+- [`Graviterra.Ties.panels_exist`](https://github.com/graviterra/reconstruction-proofs/blob/cec4e87497e91de4b9fe760a2c8f3594cc303e47/04-realization/TetraStereo/Actual.lean)
+- [`Graviterra.Ties.cyclic_minima`](https://github.com/graviterra/reconstruction-proofs/blob/cec4e87497e91de4b9fe760a2c8f3594cc303e47/04-realization/TetraStereo/Actual.lean)
 
 ## Two-parity obstructions at simple four-dimensional tops
 
@@ -734,13 +746,15 @@ The [hosted preflight](https://github.com/graviterra/reconstruction-proofs/actio
 
 ## Two six-profile lists attain the factor of two
 
-[04-sharpbudget](https://github.com/graviterra/reconstruction-proofs/tree/654c1c689c39da5369dfa3bb295b27db235e8499/04-sharpbudget) · [Statements](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-sharpbudget/Challenge.lean) · [Provenance](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-sharpbudget/formalization.yaml) · [Comparator](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-sharpbudget/verification/report.json) · [Kernel replay](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-sharpbudget/verification/checker.log)
+[04-sharpbudget](https://github.com/graviterra/reconstruction-proofs/tree/cec4e87497e91de4b9fe760a2c8f3594cc303e47/04-sharpbudget) · [Guide](https://github.com/graviterra/reconstruction-proofs/blob/cec4e87497e91de4b9fe760a2c8f3594cc303e47/04-sharpbudget/README.md) · [Statements](https://github.com/graviterra/reconstruction-proofs/blob/cec4e87497e91de4b9fe760a2c8f3594cc303e47/04-sharpbudget/Challenge.lean) · [Provenance](https://github.com/graviterra/reconstruction-proofs/blob/cec4e87497e91de4b9fe760a2c8f3594cc303e47/04-sharpbudget/formalization.yaml) · [Comparator](https://github.com/graviterra/reconstruction-proofs/blob/cec4e87497e91de4b9fe760a2c8f3594cc303e47/04-sharpbudget/verification/report.json) · [Kernel replay](https://github.com/graviterra/reconstruction-proofs/blob/cec4e87497e91de4b9fe760a2c8f3594cc303e47/04-sharpbudget/verification/checker.log)
 
-- [`Graviterra.Double.maxima`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-sharpbudget/TetraStereo/Six.lean)
-- [`Graviterra.Double.six_ready`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-sharpbudget/TetraStereo/Ratio.lean)
-- [`Graviterra.Double.agreement`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-sharpbudget/TetraStereo/Ratio.lean)
-- [`Graviterra.Double.disagreement`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-sharpbudget/TetraStereo/Ratio.lean)
-- [`Graviterra.Double.exact_ratio`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-sharpbudget/TetraStereo/Ratio.lean)
+For every integer $n\ge12$, budget $n$ is the first at which each [six-profile list](#independent-composition-decoding-panels-and-first-wins) meets both conditions. Each profile wins strictly somewhere and its maximizing words span all four dimensions. Ties contribute to the span. Against all lists of at most six real profiles, the least budget determining either list is exactly $2n$.
+
+- [`Graviterra.Double.maxima`](https://github.com/graviterra/reconstruction-proofs/blob/cec4e87497e91de4b9fe760a2c8f3594cc303e47/04-sharpbudget/TetraStereo/Six.lean)
+- [`Graviterra.Double.six_ready`](https://github.com/graviterra/reconstruction-proofs/blob/cec4e87497e91de4b9fe760a2c8f3594cc303e47/04-sharpbudget/TetraStereo/Ratio.lean)
+- [`Graviterra.Double.agreement`](https://github.com/graviterra/reconstruction-proofs/blob/cec4e87497e91de4b9fe760a2c8f3594cc303e47/04-sharpbudget/TetraStereo/Ratio.lean)
+- [`Graviterra.Double.disagreement`](https://github.com/graviterra/reconstruction-proofs/blob/cec4e87497e91de4b9fe760a2c8f3594cc303e47/04-sharpbudget/TetraStereo/Ratio.lean)
+- [`Graviterra.Double.exact_ratio`](https://github.com/graviterra/reconstruction-proofs/blob/cec4e87497e91de4b9fe760a2c8f3594cc303e47/04-sharpbudget/TetraStereo/Ratio.lean)
 
 ## Anchor cell reduction for simple four-dimensional tops, part 1 of 12
 
@@ -816,17 +830,21 @@ The [hosted preflight](https://github.com/graviterra/reconstruction-proofs/actio
 
 ## The exact four-probe maximum at six copies
 
-[04-six](https://github.com/graviterra/reconstruction-proofs/tree/654c1c689c39da5369dfa3bb295b27db235e8499/04-six) · [Statements](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-six/Challenge.lean) · [Provenance](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-six/formalization.yaml) · [Comparator](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-six/verification/report.json) · [Kernel replay](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-six/verification/checker.log)
+[04-six](https://github.com/graviterra/reconstruction-proofs/tree/cec4e87497e91de4b9fe760a2c8f3594cc303e47/04-six) · [Guide](https://github.com/graviterra/reconstruction-proofs/blob/cec4e87497e91de4b9fe760a2c8f3594cc303e47/04-six/README.md) · [Statements](https://github.com/graviterra/reconstruction-proofs/blob/cec4e87497e91de4b9fe760a2c8f3594cc303e47/04-six/Challenge.lean) · [Provenance](https://github.com/graviterra/reconstruction-proofs/blob/cec4e87497e91de4b9fe760a2c8f3594cc303e47/04-six/formalization.yaml) · [Comparator](https://github.com/graviterra/reconstruction-proofs/blob/cec4e87497e91de4b9fe760a2c8f3594cc303e47/04-six/verification/report.json) · [Kernel replay](https://github.com/graviterra/reconstruction-proofs/blob/cec4e87497e91de4b9fe760a2c8f3594cc303e47/04-six/verification/checker.log)
 
-- [`Graviterra.Four.at_six`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-six/TetraStereo/Six.lean)
+At budget six on four probes, $J(4,6)=H(4,6)=12$. Twelve rivals can block the root through cost six while each has a private strict win and the root wins strictly at cost seven. Even a minimal premise allowing private ties has at most twelve rivals.
+
+- [`Graviterra.Four.at_six`](https://github.com/graviterra/reconstruction-proofs/blob/cec4e87497e91de4b9fe760a2c8f3594cc303e47/04-six/TetraStereo/Six.lean)
 
 ## Spare capacity for lists no larger than the dimension
 
-[04-small](https://github.com/graviterra/reconstruction-proofs/tree/654c1c689c39da5369dfa3bb295b27db235e8499/04-small) · [Statements](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-small/Challenge.lean) · [Provenance](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-small/formalization.yaml) · [Comparator](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-small/verification/report.json) · [Kernel replay](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-small/verification/checker.log)
+[04-small](https://github.com/graviterra/reconstruction-proofs/tree/cec4e87497e91de4b9fe760a2c8f3594cc303e47/04-small) · [Guide](https://github.com/graviterra/reconstruction-proofs/blob/cec4e87497e91de4b9fe760a2c8f3594cc303e47/04-small/README.md) · [Statements](https://github.com/graviterra/reconstruction-proofs/blob/cec4e87497e91de4b9fe760a2c8f3594cc303e47/04-small/Challenge.lean) · [Provenance](https://github.com/graviterra/reconstruction-proofs/blob/cec4e87497e91de4b9fe760a2c8f3594cc303e47/04-small/formalization.yaml) · [Comparator](https://github.com/graviterra/reconstruction-proofs/blob/cec4e87497e91de4b9fe760a2c8f3594cc303e47/04-small/verification/report.json) · [Kernel replay](https://github.com/graviterra/reconstruction-proofs/blob/cec4e87497e91de4b9fe760a2c8f3594cc303e47/04-small/verification/checker.log)
 
-- [`Graviterra.Facets.basic_cost`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-small/TetraStereo/Minimum.lean)
-- [`Graviterra.Facets.sharp_example`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-small/TetraStereo/Minimum.lean)
-- [`Graviterra.Facets.spare_minima`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-small/TetraStereo/Minimum.lean)
+For $1\le k\le d$, $d\ge2$ and a competitor limit $m>k$, suppose each real profile wins strictly on a word positive in every coordinate. Among such families, the smallest panel determining all future maxima has $k+d$ words for $k=1$ and $k+d+1$ for $k\ge2$. The proof uses coordinate examples and requires no cyclic vertex bound.
+
+- [`Graviterra.Facets.basic_cost`](https://github.com/graviterra/reconstruction-proofs/blob/cec4e87497e91de4b9fe760a2c8f3594cc303e47/04-small/TetraStereo/Minimum.lean)
+- [`Graviterra.Facets.sharp_example`](https://github.com/graviterra/reconstruction-proofs/blob/cec4e87497e91de4b9fe760a2c8f3594cc303e47/04-small/TetraStereo/Minimum.lean)
+- [`Graviterra.Facets.spare_minima`](https://github.com/graviterra/reconstruction-proofs/blob/cec4e87497e91de4b9fe760a2c8f3594cc303e47/04-small/TetraStereo/Minimum.lean)
 
 ## Small-index superlattices of the empty four-dimensional simplex
 
@@ -864,51 +882,57 @@ The [hosted preflight](https://github.com/graviterra/reconstruction-proofs/actio
 
 ## Three independent wins and strict integer priorities at every prefix
 
-[04-strict](https://github.com/graviterra/reconstruction-proofs/tree/654c1c689c39da5369dfa3bb295b27db235e8499/04-strict) · [Statements](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-strict/Challenge.lean) · [Provenance](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-strict/formalization.yaml) · [Comparator](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-strict/verification/report.json) · [Kernel replay](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-strict/verification/checker.log)
+[04-strict](https://github.com/graviterra/reconstruction-proofs/tree/cec4e87497e91de4b9fe760a2c8f3594cc303e47/04-strict) · [Guide](https://github.com/graviterra/reconstruction-proofs/blob/cec4e87497e91de4b9fe760a2c8f3594cc303e47/04-strict/README.md) · [Statements](https://github.com/graviterra/reconstruction-proofs/blob/cec4e87497e91de4b9fe760a2c8f3594cc303e47/04-strict/Challenge.lean) · [Provenance](https://github.com/graviterra/reconstruction-proofs/blob/cec4e87497e91de4b9fe760a2c8f3594cc303e47/04-strict/formalization.yaml) · [Comparator](https://github.com/graviterra/reconstruction-proofs/blob/cec4e87497e91de4b9fe760a2c8f3594cc303e47/04-strict/verification/report.json) · [Kernel replay](https://github.com/graviterra/reconstruction-proofs/blob/cec4e87497e91de4b9fe760a2c8f3594cc303e47/04-strict/verification/checker.log)
 
-- [`Graviterra.Scores.refine_order`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-strict/TetraStereo/Proof.lean)
-- [`Graviterra.Scores.strict_anti`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-strict/TetraStereo/Proof.lean)
-- [`Graviterra.Scores.all_prefixes`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-strict/TetraStereo/Proof.lean)
-- [`Graviterra.Tables.three_marks`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-strict/TetraStereo/Proof.lean)
+For nonnegative integer scores, refinement separates all labels on nonempty words through a chosen budget and preserves strict comparisons there. For a real minimal premise with a strict root win at $N+1$, a different construction produces nonnegative integer scores with strict private wins, a strict blocker on every affordable word and all original strict root wins at $N+1$. The blocker may change. Separation holds through $N+1$ and closure is the identity from $N+1$ onward.
+
+- [`Graviterra.Scores.refine_order`](https://github.com/graviterra/reconstruction-proofs/blob/cec4e87497e91de4b9fe760a2c8f3594cc303e47/04-strict/TetraStereo/Proof.lean)
+- [`Graviterra.Scores.strict_anti`](https://github.com/graviterra/reconstruction-proofs/blob/cec4e87497e91de4b9fe760a2c8f3594cc303e47/04-strict/TetraStereo/Proof.lean)
+- [`Graviterra.Scores.all_prefixes`](https://github.com/graviterra/reconstruction-proofs/blob/cec4e87497e91de4b9fe760a2c8f3594cc303e47/04-strict/TetraStereo/Proof.lean)
+- [`Graviterra.Tables.three_marks`](https://github.com/graviterra/reconstruction-proofs/blob/cec4e87497e91de4b9fe760a2c8f3594cc303e47/04-strict/TetraStereo/Proof.lean)
 
 ## Integer certificates for first-winning words
 
-[04-tables](https://github.com/graviterra/reconstruction-proofs/tree/654c1c689c39da5369dfa3bb295b27db235e8499/04-tables) · [Statements](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-tables/Challenge.lean) · [Provenance](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-tables/formalization.yaml) · [Comparator](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-tables/verification/report.json) · [Kernel replay](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-tables/verification/checker.log)
+[04-tables](https://github.com/graviterra/reconstruction-proofs/tree/cec4e87497e91de4b9fe760a2c8f3594cc303e47/04-tables) · [Guide](https://github.com/graviterra/reconstruction-proofs/blob/cec4e87497e91de4b9fe760a2c8f3594cc303e47/04-tables/README.md) · [Statements](https://github.com/graviterra/reconstruction-proofs/blob/cec4e87497e91de4b9fe760a2c8f3594cc303e47/04-tables/Challenge.lean) · [Provenance](https://github.com/graviterra/reconstruction-proofs/blob/cec4e87497e91de4b9fe760a2c8f3594cc303e47/04-tables/formalization.yaml) · [Comparator](https://github.com/graviterra/reconstruction-proofs/blob/cec4e87497e91de4b9fe760a2c8f3594cc303e47/04-tables/verification/report.json) · [Kernel replay](https://github.com/graviterra/reconstruction-proofs/blob/cec4e87497e91de4b9fe760a2c8f3594cc303e47/04-tables/verification/checker.log)
 
-- [`Graviterra.Tables.fourteen_verified`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-tables/TetraStereo/Examples.lean)
-- [`Graviterra.Tables.thirteen_verified`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-tables/TetraStereo/Examples.lean)
-- [`Graviterra.Tables.fiftyEight_verified`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-tables/TetraStereo/Examples.lean)
-- [`Graviterra.Tables.fiftyNine_verified`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-tables/TetraStereo/Examples.lean)
-- [`Graviterra.Tables.sixtyTwo_verified`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-tables/TetraStereo/Examples.lean)
-- [`Graviterra.Tables.rankFour_verified`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-tables/TetraStereo/Examples.lean)
-- [`Graviterra.Tables.fiftyThree_verified`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-tables/TetraStereo/Examples.lean)
-- [`Graviterra.Tables.earlier_verified`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-tables/TetraStereo/Examples.lean)
-- [`Graviterra.Tables.fortyThree_verified`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-tables/TetraStereo/Examples.lean)
-- [`Graviterra.Tables.budget1_verified`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-tables/TetraStereo/Examples.lean)
-- [`Graviterra.Tables.budget2_verified`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-tables/TetraStereo/Examples.lean)
-- [`Graviterra.Tables.budget3_verified`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-tables/TetraStereo/Examples.lean)
-- [`Graviterra.Tables.budget4_verified`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-tables/TetraStereo/Examples.lean)
-- [`Graviterra.Tables.budget5_verified`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-tables/TetraStereo/Examples.lean)
-- [`Graviterra.Tables.budget6_verified`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-tables/TetraStereo/Examples.lean)
-- [`Graviterra.Tables.budget8_verified`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-tables/TetraStereo/Examples.lean)
-- [`Graviterra.Tables.budget9_verified`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-tables/TetraStereo/Examples.lean)
-- [`Graviterra.Tables.budget10_verified`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-tables/TetraStereo/Examples.lean)
-- [`Graviterra.Tables.budget11_verified`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-tables/TetraStereo/Examples.lean)
+The 19 integer tables cover four probes at budgets 1 through 11 and 29, plus seven examples on six probes. For the four-probe examples the last two counts must vanish. In each table the proof checks a private strict win for each rival. The marked words are exactly the strict root wins through cost $N+1$, all at that cost. On every other permitted word in this range some rival strictly beats the root.
+
+- [`Graviterra.Tables.fourteen_verified`](https://github.com/graviterra/reconstruction-proofs/blob/cec4e87497e91de4b9fe760a2c8f3594cc303e47/04-tables/TetraStereo/Examples.lean)
+- [`Graviterra.Tables.thirteen_verified`](https://github.com/graviterra/reconstruction-proofs/blob/cec4e87497e91de4b9fe760a2c8f3594cc303e47/04-tables/TetraStereo/Examples.lean)
+- [`Graviterra.Tables.fiftyEight_verified`](https://github.com/graviterra/reconstruction-proofs/blob/cec4e87497e91de4b9fe760a2c8f3594cc303e47/04-tables/TetraStereo/Examples.lean)
+- [`Graviterra.Tables.fiftyNine_verified`](https://github.com/graviterra/reconstruction-proofs/blob/cec4e87497e91de4b9fe760a2c8f3594cc303e47/04-tables/TetraStereo/Examples.lean)
+- [`Graviterra.Tables.sixtyTwo_verified`](https://github.com/graviterra/reconstruction-proofs/blob/cec4e87497e91de4b9fe760a2c8f3594cc303e47/04-tables/TetraStereo/Examples.lean)
+- [`Graviterra.Tables.rankFour_verified`](https://github.com/graviterra/reconstruction-proofs/blob/cec4e87497e91de4b9fe760a2c8f3594cc303e47/04-tables/TetraStereo/Examples.lean)
+- [`Graviterra.Tables.fiftyThree_verified`](https://github.com/graviterra/reconstruction-proofs/blob/cec4e87497e91de4b9fe760a2c8f3594cc303e47/04-tables/TetraStereo/Examples.lean)
+- [`Graviterra.Tables.earlier_verified`](https://github.com/graviterra/reconstruction-proofs/blob/cec4e87497e91de4b9fe760a2c8f3594cc303e47/04-tables/TetraStereo/Examples.lean)
+- [`Graviterra.Tables.fortyThree_verified`](https://github.com/graviterra/reconstruction-proofs/blob/cec4e87497e91de4b9fe760a2c8f3594cc303e47/04-tables/TetraStereo/Examples.lean)
+- [`Graviterra.Tables.budget1_verified`](https://github.com/graviterra/reconstruction-proofs/blob/cec4e87497e91de4b9fe760a2c8f3594cc303e47/04-tables/TetraStereo/Examples.lean)
+- [`Graviterra.Tables.budget2_verified`](https://github.com/graviterra/reconstruction-proofs/blob/cec4e87497e91de4b9fe760a2c8f3594cc303e47/04-tables/TetraStereo/Examples.lean)
+- [`Graviterra.Tables.budget3_verified`](https://github.com/graviterra/reconstruction-proofs/blob/cec4e87497e91de4b9fe760a2c8f3594cc303e47/04-tables/TetraStereo/Examples.lean)
+- [`Graviterra.Tables.budget4_verified`](https://github.com/graviterra/reconstruction-proofs/blob/cec4e87497e91de4b9fe760a2c8f3594cc303e47/04-tables/TetraStereo/Examples.lean)
+- [`Graviterra.Tables.budget5_verified`](https://github.com/graviterra/reconstruction-proofs/blob/cec4e87497e91de4b9fe760a2c8f3594cc303e47/04-tables/TetraStereo/Examples.lean)
+- [`Graviterra.Tables.budget6_verified`](https://github.com/graviterra/reconstruction-proofs/blob/cec4e87497e91de4b9fe760a2c8f3594cc303e47/04-tables/TetraStereo/Examples.lean)
+- [`Graviterra.Tables.budget8_verified`](https://github.com/graviterra/reconstruction-proofs/blob/cec4e87497e91de4b9fe760a2c8f3594cc303e47/04-tables/TetraStereo/Examples.lean)
+- [`Graviterra.Tables.budget9_verified`](https://github.com/graviterra/reconstruction-proofs/blob/cec4e87497e91de4b9fe760a2c8f3594cc303e47/04-tables/TetraStereo/Examples.lean)
+- [`Graviterra.Tables.budget10_verified`](https://github.com/graviterra/reconstruction-proofs/blob/cec4e87497e91de4b9fe760a2c8f3594cc303e47/04-tables/TetraStereo/Examples.lean)
+- [`Graviterra.Tables.budget11_verified`](https://github.com/graviterra/reconstruction-proofs/blob/cec4e87497e91de4b9fe760a2c8f3594cc303e47/04-tables/TetraStereo/Examples.lean)
 
 ## A direct lattice proof for three probes
 
-[04-three](https://github.com/graviterra/reconstruction-proofs/tree/654c1c689c39da5369dfa3bb295b27db235e8499/04-three) · [Statements](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-three/Challenge.lean) · [Provenance](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-three/formalization.yaml) · [Comparator](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-three/verification/report.json) · [Kernel replay](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-three/verification/checker.log)
+[04-three](https://github.com/graviterra/reconstruction-proofs/tree/cec4e87497e91de4b9fe760a2c8f3594cc303e47/04-three) · [Guide](https://github.com/graviterra/reconstruction-proofs/blob/cec4e87497e91de4b9fe760a2c8f3594cc303e47/04-three/README.md) · [Statements](https://github.com/graviterra/reconstruction-proofs/blob/cec4e87497e91de4b9fe760a2c8f3594cc303e47/04-three/Challenge.lean) · [Provenance](https://github.com/graviterra/reconstruction-proofs/blob/cec4e87497e91de4b9fe760a2c8f3594cc303e47/04-three/formalization.yaml) · [Comparator](https://github.com/graviterra/reconstruction-proofs/blob/cec4e87497e91de4b9fe760a2c8f3594cc303e47/04-three/verification/report.json) · [Kernel replay](https://github.com/graviterra/reconstruction-proofs/blob/cec4e87497e91de4b9fe760a2c8f3594cc303e47/04-three/verification/checker.log)
 
-- [`Graviterra.Circuit.covariance`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-three/TetraStereo/Covariance.lean)
-- [`Graviterra.Frontier.contact_empty`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-three/TetraStereo/EmptyContacts.lean)
-- [`Graviterra.Frontier.sector_circuit`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-three/TetraStereo/Circuit.lean)
-- [`Graviterra.Frontier.six_placed`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-three/TetraStereo/Arrange.lean)
-- [`Graviterra.Frontier.sectors`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-three/TetraStereo/Sectors.lean)
-- [`Graviterra.Frontier.contact_law`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-three/TetraStereo/Three.lean)
-- [`Graviterra.Frontier.no_six`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-three/TetraStereo/Three.lean)
-- [`Graviterra.Frontier.direct_bound`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-three/TetraStereo/Three.lean)
-- [`Graviterra.Frontier.three_exact`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-three/TetraStereo/Three.lean)
-- [`Graviterra.Frontier.three_constant`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-three/TetraStereo/Three.lean)
+For every positive budget $N$, $J(3,N)=H(3,N)=\min(N+2,5)$. The upper bound $H(3,N)\le5$ holds also at zero. This proof excludes a six-contact parity configuration directly, without assuming the lattice-width result used in the [alternative argument](#the-three-probe-obstruction-in-two-lattice-planes).
+
+- [`Graviterra.Circuit.covariance`](https://github.com/graviterra/reconstruction-proofs/blob/cec4e87497e91de4b9fe760a2c8f3594cc303e47/04-three/TetraStereo/Covariance.lean)
+- [`Graviterra.Frontier.contact_empty`](https://github.com/graviterra/reconstruction-proofs/blob/cec4e87497e91de4b9fe760a2c8f3594cc303e47/04-three/TetraStereo/EmptyContacts.lean)
+- [`Graviterra.Frontier.sector_circuit`](https://github.com/graviterra/reconstruction-proofs/blob/cec4e87497e91de4b9fe760a2c8f3594cc303e47/04-three/TetraStereo/Circuit.lean)
+- [`Graviterra.Frontier.six_placed`](https://github.com/graviterra/reconstruction-proofs/blob/cec4e87497e91de4b9fe760a2c8f3594cc303e47/04-three/TetraStereo/Arrange.lean)
+- [`Graviterra.Frontier.sectors`](https://github.com/graviterra/reconstruction-proofs/blob/cec4e87497e91de4b9fe760a2c8f3594cc303e47/04-three/TetraStereo/Sectors.lean)
+- [`Graviterra.Frontier.contact_law`](https://github.com/graviterra/reconstruction-proofs/blob/cec4e87497e91de4b9fe760a2c8f3594cc303e47/04-three/TetraStereo/Three.lean)
+- [`Graviterra.Frontier.no_six`](https://github.com/graviterra/reconstruction-proofs/blob/cec4e87497e91de4b9fe760a2c8f3594cc303e47/04-three/TetraStereo/Three.lean)
+- [`Graviterra.Frontier.direct_bound`](https://github.com/graviterra/reconstruction-proofs/blob/cec4e87497e91de4b9fe760a2c8f3594cc303e47/04-three/TetraStereo/Three.lean)
+- [`Graviterra.Frontier.three_exact`](https://github.com/graviterra/reconstruction-proofs/blob/cec4e87497e91de4b9fe760a2c8f3594cc303e47/04-three/TetraStereo/Three.lean)
+- [`Graviterra.Frontier.three_constant`](https://github.com/graviterra/reconstruction-proofs/blob/cec4e87497e91de4b9fe760a2c8f3594cc303e47/04-three/TetraStereo/Three.lean)
 
 ## Exact savings from ties in measurements of finite profile lists
 
@@ -918,33 +942,41 @@ The [hosted preflight](https://github.com/graviterra/reconstruction-proofs/actio
 
 ## Stabilization by changes of integral cost
 
-[04-transport](https://github.com/graviterra/reconstruction-proofs/tree/654c1c689c39da5369dfa3bb295b27db235e8499/04-transport) · [Statements](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-transport/Challenge.lean) · [Provenance](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-transport/formalization.yaml) · [Comparator](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-transport/verification/report.json) · [Kernel replay](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-transport/verification/checker.log)
+[04-transport](https://github.com/graviterra/reconstruction-proofs/tree/cec4e87497e91de4b9fe760a2c8f3594cc303e47/04-transport) · [Guide](https://github.com/graviterra/reconstruction-proofs/blob/cec4e87497e91de4b9fe760a2c8f3594cc303e47/04-transport/README.md) · [Statements](https://github.com/graviterra/reconstruction-proofs/blob/cec4e87497e91de4b9fe760a2c8f3594cc303e47/04-transport/Challenge.lean) · [Provenance](https://github.com/graviterra/reconstruction-proofs/blob/cec4e87497e91de4b9fe760a2c8f3594cc303e47/04-transport/formalization.yaml) · [Comparator](https://github.com/graviterra/reconstruction-proofs/blob/cec4e87497e91de4b9fe760a2c8f3594cc303e47/04-transport/verification/report.json) · [Kernel replay](https://github.com/graviterra/reconstruction-proofs/blob/cec4e87497e91de4b9fe760a2c8f3594cc303e47/04-transport/verification/checker.log)
 
-- [`Graviterra.Cost.first`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-transport/TetraStereo/First.lean)
-- [`Graviterra.Cost.transport`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-transport/TetraStereo/Transport.lean)
-- [`Graviterra.Cost.stabilization`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-transport/TetraStereo/Stability.lean)
-- [`Graviterra.Cost.realize`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-transport/TetraStereo/Cost.lean)
-- [`Graviterra.Cost.move`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-transport/TetraStereo/Move.lean)
+Fix $d\ge3$. For all sufficiently large $N$, both $H(d,N)$ and $J(d,N)$ equal the maximum of $H(d,M)$ over positive budgets $M$. The proof uses an integral change of coordinates to move one primitive winning word to a prescribed large cost. The [three-probe proof](#a-direct-lattice-proof-for-three-probes) and the [parity criterion](#the-geometric-criterion-for-parity-extremizers) give the eventual values.
+
+- [`Graviterra.Cost.first`](https://github.com/graviterra/reconstruction-proofs/blob/cec4e87497e91de4b9fe760a2c8f3594cc303e47/04-transport/TetraStereo/First.lean)
+- [`Graviterra.Cost.transport`](https://github.com/graviterra/reconstruction-proofs/blob/cec4e87497e91de4b9fe760a2c8f3594cc303e47/04-transport/TetraStereo/Transport.lean)
+- [`Graviterra.Cost.stabilization`](https://github.com/graviterra/reconstruction-proofs/blob/cec4e87497e91de4b9fe760a2c8f3594cc303e47/04-transport/TetraStereo/Stability.lean)
+- [`Graviterra.Cost.realize`](https://github.com/graviterra/reconstruction-proofs/blob/cec4e87497e91de4b9fe760a2c8f3594cc303e47/04-transport/TetraStereo/Cost.lean)
+- [`Graviterra.Cost.move`](https://github.com/graviterra/reconstruction-proofs/blob/cec4e87497e91de4b9fe760a2c8f3594cc303e47/04-transport/TetraStereo/Move.lean)
 
 ## The vertex formulation for optimal measurements
 
-[04-vertices](https://github.com/graviterra/reconstruction-proofs/tree/654c1c689c39da5369dfa3bb295b27db235e8499/04-vertices) · [Statements](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-vertices/Challenge.lean) · [Provenance](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-vertices/formalization.yaml) · [Comparator](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-vertices/verification/report.json) · [Kernel replay](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-vertices/verification/checker.log)
+[04-vertices](https://github.com/graviterra/reconstruction-proofs/tree/cec4e87497e91de4b9fe760a2c8f3594cc303e47/04-vertices) · [Guide](https://github.com/graviterra/reconstruction-proofs/blob/cec4e87497e91de4b9fe760a2c8f3594cc303e47/04-vertices/README.md) · [Statements](https://github.com/graviterra/reconstruction-proofs/blob/cec4e87497e91de4b9fe760a2c8f3594cc303e47/04-vertices/Challenge.lean) · [Provenance](https://github.com/graviterra/reconstruction-proofs/blob/cec4e87497e91de4b9fe760a2c8f3594cc303e47/04-vertices/formalization.yaml) · [Comparator](https://github.com/graviterra/reconstruction-proofs/blob/cec4e87497e91de4b9fe760a2c8f3594cc303e47/04-vertices/verification/report.json) · [Kernel replay](https://github.com/graviterra/reconstruction-proofs/blob/cec4e87497e91de4b9fe760a2c8f3594cc303e47/04-vertices/verification/checker.log)
 
-- [`Graviterra.Ties.rank_iff`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-vertices/TetraStereo/Vertices.lean)
-- [`Graviterra.Ties.forcing_vertices`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-vertices/TetraStereo/Vertices.lean)
-- [`Graviterra.Ties.recovery_vertices`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-vertices/TetraStereo/Vertices.lean)
-- [`Graviterra.Ties.envelope_bounds`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-vertices/TetraStereo/Vertices.lean)
-- [`Graviterra.Ties.tighten`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-vertices/TetraStereo/Vertices.lean)
-- [`Graviterra.Ties.envelope_reduction`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-vertices/TetraStereo/Vertices.lean)
-- [`Graviterra.Ties.base_bound`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-vertices/TetraStereo/Vertices.lean)
-- [`Graviterra.Ties.base_examples`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-vertices/TetraStereo/Vertices.lean)
-- [`Graviterra.Ties.small_minima`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-vertices/TetraStereo/Vertices.lean)
-- [`Graviterra.Ties.cyclic_reduction`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-vertices/TetraStereo/Vertices.lean)
+Fix $k\ge1$ profiles in dimension $d\ge2$, each winning strictly on some nonnegative integer word. Let $v(S)$ be the fewest measurements that make every profile in $S$ a vertex of the intersection of the measured halfspaces. Forcing all profiles against arbitrary finite lists costs $k+v(\text{all})$. Recovery among lists of size at most $k$ costs the minimum of $v(S)+|S|+(k-|S|)d$ over subsets $S$.
+
+The minima over families for $k\le d$ are unconditional here. For $k>d$ the reduction assumes a bound on vertex counts and a matching realization. See the [construction](#constructing-efficient-measurement-panels-in-dimensions-at-least-two) and the [proof of the vertex bound](#sharp-minimum-measurement-counts-in-every-dimension).
+
+- [`Graviterra.Ties.rank_iff`](https://github.com/graviterra/reconstruction-proofs/blob/cec4e87497e91de4b9fe760a2c8f3594cc303e47/04-vertices/TetraStereo/Vertices.lean)
+- [`Graviterra.Ties.forcing_vertices`](https://github.com/graviterra/reconstruction-proofs/blob/cec4e87497e91de4b9fe760a2c8f3594cc303e47/04-vertices/TetraStereo/Vertices.lean)
+- [`Graviterra.Ties.recovery_vertices`](https://github.com/graviterra/reconstruction-proofs/blob/cec4e87497e91de4b9fe760a2c8f3594cc303e47/04-vertices/TetraStereo/Vertices.lean)
+- [`Graviterra.Ties.envelope_bounds`](https://github.com/graviterra/reconstruction-proofs/blob/cec4e87497e91de4b9fe760a2c8f3594cc303e47/04-vertices/TetraStereo/Vertices.lean)
+- [`Graviterra.Ties.tighten`](https://github.com/graviterra/reconstruction-proofs/blob/cec4e87497e91de4b9fe760a2c8f3594cc303e47/04-vertices/TetraStereo/Vertices.lean)
+- [`Graviterra.Ties.envelope_reduction`](https://github.com/graviterra/reconstruction-proofs/blob/cec4e87497e91de4b9fe760a2c8f3594cc303e47/04-vertices/TetraStereo/Vertices.lean)
+- [`Graviterra.Ties.base_bound`](https://github.com/graviterra/reconstruction-proofs/blob/cec4e87497e91de4b9fe760a2c8f3594cc303e47/04-vertices/TetraStereo/Vertices.lean)
+- [`Graviterra.Ties.base_examples`](https://github.com/graviterra/reconstruction-proofs/blob/cec4e87497e91de4b9fe760a2c8f3594cc303e47/04-vertices/TetraStereo/Vertices.lean)
+- [`Graviterra.Ties.small_minima`](https://github.com/graviterra/reconstruction-proofs/blob/cec4e87497e91de4b9fe760a2c8f3594cc303e47/04-vertices/TetraStereo/Vertices.lean)
+- [`Graviterra.Ties.cyclic_reduction`](https://github.com/graviterra/reconstruction-proofs/blob/cec4e87497e91de4b9fe760a2c8f3594cc303e47/04-vertices/TetraStereo/Vertices.lean)
 
 ## The three-probe obstruction in two lattice planes
 
-[04-width](https://github.com/graviterra/reconstruction-proofs/tree/654c1c689c39da5369dfa3bb295b27db235e8499/04-width) · [Statements](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-width/Challenge.lean) · [Provenance](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-width/formalization.yaml) · [Comparator](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-width/verification/report.json) · [Kernel replay](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-width/verification/checker.log)
+[04-width](https://github.com/graviterra/reconstruction-proofs/tree/cec4e87497e91de4b9fe760a2c8f3594cc303e47/04-width) · [Guide](https://github.com/graviterra/reconstruction-proofs/blob/cec4e87497e91de4b9fe760a2c8f3594cc303e47/04-width/README.md) · [Statements](https://github.com/graviterra/reconstruction-proofs/blob/cec4e87497e91de4b9fe760a2c8f3594cc303e47/04-width/Challenge.lean) · [Provenance](https://github.com/graviterra/reconstruction-proofs/blob/cec4e87497e91de4b9fe760a2c8f3594cc303e47/04-width/formalization.yaml) · [Comparator](https://github.com/graviterra/reconstruction-proofs/blob/cec4e87497e91de4b9fe760a2c8f3594cc303e47/04-width/verification/report.json) · [Kernel replay](https://github.com/graviterra/reconstruction-proofs/blob/cec4e87497e91de4b9fe760a2c8f3594cc303e47/04-width/verification/checker.log)
 
-- [`Graviterra.Frontier.no_width`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-width/TetraStereo/Width.lean)
-- [`Graviterra.Frontier.vertices`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-width/TetraStereo/Width.lean)
-- [`Graviterra.Frontier.three_upper`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-width/TetraStereo/Width.lean)
+Every point of a [parity configuration](#the-geometric-criterion-for-parity-extremizers) is exposed. In dimension three, a configuration with six contacts cannot lie on two consecutive lattice planes. Those two conclusions are unconditional. Deducing $H(3,N)\le5$ by this route assumes the width theorem for exposed finite sets in the nonnegative integer lattice containing zero and no further lattice points in their hull. The [direct proof](#a-direct-lattice-proof-for-three-probes) avoids this hypothesis.
+
+- [`Graviterra.Frontier.no_width`](https://github.com/graviterra/reconstruction-proofs/blob/cec4e87497e91de4b9fe760a2c8f3594cc303e47/04-width/TetraStereo/Width.lean)
+- [`Graviterra.Frontier.vertices`](https://github.com/graviterra/reconstruction-proofs/blob/cec4e87497e91de4b9fe760a2c8f3594cc303e47/04-width/TetraStereo/Width.lean)
+- [`Graviterra.Frontier.three_upper`](https://github.com/graviterra/reconstruction-proofs/blob/cec4e87497e91de4b9fe760a2c8f3594cc303e47/04-width/TetraStereo/Width.lean)

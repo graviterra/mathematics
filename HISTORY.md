@@ -1,5 +1,9 @@
 # Edition history
 
+## 24 December 2026 · Measurement panels and weighted forests
+
+Fifteen revised proof guides explain the hypotheses of 148 existing comparisons. [Paper 4](preprints/reconstruction/2026-12-22/palomar/composition.md#constructing-efficient-measurement-panels-in-dimensions-at-least-two) separates the construction of small measurement panels from the proof of optimality. [Paper 5](preprints/reconstruction/2026-12-22/palomar/delay.md#the-forest-theorem-for-words-with-multiplicity) specifies how the pair tests handle repeated probes. The articles, Lean sources and local verification records are unchanged.
+
 ## 24 December 2026 · Strict wins in Paper 4
 
 The revised guides explain when a [tie counts toward the spanning condition](preprints/reconstruction/2026-12-22/palomar/composition.md#independent-composition-decoding-panels-and-first-wins) and how [one word can certify a rival’s private win](preprints/reconstruction/2026-12-22/palomar/composition.md#simultaneous-next-wins-normalized-frequencies-and-affine-rank). The changes to the Lean files affect only comments. The 30 comparisons in these two projects belong to the existing 720. The published articles are unchanged.
