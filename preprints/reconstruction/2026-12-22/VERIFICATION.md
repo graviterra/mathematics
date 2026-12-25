@@ -8,9 +8,16 @@
 
 The [current Lean 4.37.1 proof collection](palomar/commits.csv) contains **79 projects with 720 different comparison targets**. The [six proof guides](palomar/README.md) identify each declaration, its independent statement, the corresponding proof and the reports. See the [coverage map](COVERAGE.md) for the hypotheses, auxiliary results and scope of the correspondence with the papers.
 
-All targets passed the local sandboxed Comparator with Lean’s kernel, NanoDa and con-ron. The permitted axioms are propositional extensionality, choice and quotient soundness. Independent replays cover 1,786 supporting module instances and 79 Solution roots. A module used in several projects contributes several instances. The [receipts](records/kernel-checks.md) cover 26 new projects with 91 targets and 37 projects with 351 revalidated targets. Sixteen revised projects account for 278 comparisons. These include one in [Paper 2](palomar/prediction.md), 17 in the [quotient comparison](palomar/composition.md#quotient-lattice-contacts-and-the-strict-determinant-obstruction) plus 178 and 82 in two further groups of [Paper 4 revisions](palomar/composition.md#formal-supplements-of-24-december). The checks used retained caches. Registry acceptance and expert review are separate decisions.
+All targets passed the local sandboxed Comparator with Lean’s kernel, NanoDa and con-ron. The permitted axioms are propositional extensionality, choice and quotient soundness. Independent replays cover 1,786 supporting module instances and 79 Solution roots. A module used in several projects contributes several instances. The [receipts](records/kernel-checks.md) cover 26 new projects with 91 targets and 37 projects with 351 revalidated targets. Sixteen revised projects account for 278 comparisons. These include one in [Paper 2](palomar/prediction.md), 17 in the [quotient comparison](palomar/composition.md#quotient-lattice-contacts-and-the-strict-determinant-obstruction) and 260 in the other [Paper 4 revisions](palomar/composition.md#formal-supplements-of-24-december). The 260 include the 30 statements rechecked after the comments on strict wins were revised. The checks used retained caches. Registry acceptance and expert review are separate decisions.
 
 ## Hosted preflight
+
+The [two revised Paper 4 projects](https://github.com/graviterra/reconstruction-proofs/tree/a35cb2cdc598f8cfdb7e5fad11dae9438172dd0f) clarify [ties in the doubling example](palomar/composition.md#independent-composition-decoding-panels-and-first-wins) and the [private wins required by `Exits`](palomar/composition.md#simultaneous-next-wins-normalized-frequencies-and-affine-rank). The changes to the Lean files affect only comments. Lean, con-ron and NanoDa accepted all 30 declarations in the full Palomar workflow. Both reports are free of warnings.
+
+| Project | Declarations | Report | ZIP SHA-256 |
+|---|---:|---|---|
+| [04-composition](https://github.com/graviterra/reconstruction-proofs/actions/runs/51726827709) | 17 | [ZIP](records/04-composition-a35cb2c-preflight.zip) | `fad79eb607beeb3d0d10afd6b1ca09dc620807db61d66c1698fa1d913cfcbfe5` |
+| [04-early](https://github.com/graviterra/reconstruction-proofs/actions/runs/51726833310) | 13 | [ZIP](records/04-early-a35cb2c-preflight.zip) | `307a51ad1c95e494e205a0ff69a2f4d31c67f0f56e06128275e3dd604f898f34` |
 
 The [five Paper 4 projects](https://github.com/graviterra/reconstruction-proofs/tree/03968853b825fec266201037565d682025ca0ca7) on determining panels, two-probe scores, four-probe maxima and lattice costs passed the full Palomar workflow. Lean, con-ron and NanoDa accepted their 82 selected declarations. The five reports contain no warnings. Of the 32 additional comparisons, 31 concern the two supplements on scores and lattice optimization. The other states the rival-count bounds and attainment together. The links lead to the individual workflow runs and the ZIP files preserve the mechanical reports.
 
@@ -22,7 +29,7 @@ The [five Paper 4 projects](https://github.com/graviterra/reconstruction-proofs/
 | [04-natural](https://github.com/graviterra/reconstruction-proofs/actions/runs/51680028974) | 19 | [ZIP](records/04-natural-preflight.zip) | `81771a232cef839089e91d4b0c927b1423d57772a68319c0ba474f3aeb01bcb5` |
 | [04-onset](https://github.com/graviterra/reconstruction-proofs/actions/runs/51680033282) | 7 | [ZIP](records/04-onset-preflight.zip) | `b2197f007b909f4bc50e15f905890dc90abce799bc5ee3c592ef7a0ba6d5f149` |
 
-Nine other Paper 4 revisions passed the full Palomar workflow. The [additive project](https://github.com/graviterra/reconstruction-proofs/tree/19fb24a74b72a445895a92bc0326f9a46cd83014/04-additive) uses the updated provenance for the budget supplement. The [other eight projects](https://github.com/graviterra/reconstruction-proofs/tree/4508c840f8f8f93bc218ba7a3b4a4445a78f3465) share one source revision. Lean, con-ron and NanoDa accepted all 178 selected declarations.
+The earlier group of nine Paper 4 revisions passed the full Palomar workflow. The table retains the original reports for `04-composition` and `04-early` from that group. The [additive project](https://github.com/graviterra/reconstruction-proofs/tree/19fb24a74b72a445895a92bc0326f9a46cd83014/04-additive) uses the updated provenance for the budget supplement. The [other eight projects](https://github.com/graviterra/reconstruction-proofs/tree/4508c840f8f8f93bc218ba7a3b4a4445a78f3465) share one source revision. Lean, con-ron and NanoDa accepted all 178 selected declarations.
 
 | Project | Declarations | Report | ZIP SHA-256 |
 |---|---:|---|---|
@@ -79,13 +86,16 @@ sha256sum --quiet --check SHA256SUMS
 grep '  04-quotient/' "$series/palomar/composition.sha256" | sha256sum --quiet --check -
 git checkout --detach 4508c840f8f8f93bc218ba7a3b4a4445a78f3465
 sha256sum --quiet --check SHA256SUMS
-grep -E '  04-(bounds|budgets|ceiling|certificate|composition|cyclic|early|limits)/' "$series/palomar/composition.sha256" | sha256sum --quiet --check -
+grep -E '  04-(bounds|budgets|ceiling|certificate|cyclic|limits)/' "$series/palomar/composition.sha256" | sha256sum --quiet --check -
 git checkout --detach 19fb24a74b72a445895a92bc0326f9a46cd83014
 sha256sum --quiet --check SHA256SUMS
 grep '  04-additive/' "$series/palomar/composition.sha256" | sha256sum --quiet --check -
 git checkout --detach 03968853b825fec266201037565d682025ca0ca7
 sha256sum --quiet --check SHA256SUMS
 grep -E '  04-(facets|grids|minimum|natural|onset)/' "$series/palomar/composition.sha256" | sha256sum --quiet --check -
+git checkout --detach a35cb2cdc598f8cfdb7e5fad11dae9438172dd0f
+sha256sum --quiet --check SHA256SUMS
+grep -E '  04-(composition|early)/' "$series/palomar/composition.sha256" | sha256sum --quiet --check -
 ~~~
 
 These commands check file integrity. The [project guides](palomar/README.md) link to evidence for the mathematical checks. The [two credit formats](HEXAGON.md) each span 92 pages. Each paper includes its TeX, PDF and a self-contained source archive.

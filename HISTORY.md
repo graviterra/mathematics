@@ -1,5 +1,9 @@
 # Edition history
 
+## 24 December 2026 · Strict wins in Paper 4
+
+The revised guides explain when a [tie counts toward the spanning condition](preprints/reconstruction/2026-12-22/palomar/composition.md#independent-composition-decoding-panels-and-first-wins) and how [one word can certify a rival’s private win](preprints/reconstruction/2026-12-22/palomar/composition.md#simultaneous-next-wins-normalized-frequencies-and-affine-rank). The changes to the Lean files affect only comments. The 30 comparisons in these two projects belong to the existing 720. The published articles are unchanged.
+
 ## 24 December 2026 · Sharp two-probe bounds and the second lattice optimum
 
 The [new Paper 4 supplements](preprints/reconstruction/2026-12-22/palomar/composition.md#formal-supplements-of-24-december) give sharp bounds for testing and representing two-probe scores. They also reduce the search for all second minimizers in a class of open lattice cones to a finite set of reflections. Together with a direct statement of the four-probe rival maxima, these add 32 comparisons. The [series](preprints/reconstruction/2026-12-22/palomar/) now contains 720 comparisons in 79 projects. The published articles are unchanged.

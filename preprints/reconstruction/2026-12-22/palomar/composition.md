@@ -179,25 +179,29 @@ These results extend the [published article](https://hexagonmath.org/2612.06669v
 
 ## Independent composition, decoding panels and first wins
 
-[04-composition](https://github.com/graviterra/reconstruction-proofs/tree/4508c840f8f8f93bc218ba7a3b4a4445a78f3465/04-composition) · [Guide](https://github.com/graviterra/reconstruction-proofs/blob/4508c840f8f8f93bc218ba7a3b4a4445a78f3465/04-composition/README.md) · [Statements](https://github.com/graviterra/reconstruction-proofs/blob/4508c840f8f8f93bc218ba7a3b4a4445a78f3465/04-composition/Challenge.lean) · [Provenance](https://github.com/graviterra/reconstruction-proofs/blob/4508c840f8f8f93bc218ba7a3b4a4445a78f3465/04-composition/formalization.yaml) · [Comparator](https://github.com/graviterra/reconstruction-proofs/blob/4508c840f8f8f93bc218ba7a3b4a4445a78f3465/04-composition/verification/report.json) · [Kernel replay](https://github.com/graviterra/reconstruction-proofs/blob/4508c840f8f8f93bc218ba7a3b4a4445a78f3465/04-composition/verification/checker.log)
+[04-composition](https://github.com/graviterra/reconstruction-proofs/tree/a35cb2cdc598f8cfdb7e5fad11dae9438172dd0f/04-composition) · [Guide](https://github.com/graviterra/reconstruction-proofs/blob/a35cb2cdc598f8cfdb7e5fad11dae9438172dd0f/04-composition/README.md) · [Statements](https://github.com/graviterra/reconstruction-proofs/blob/a35cb2cdc598f8cfdb7e5fad11dae9438172dd0f/04-composition/Challenge.lean) · [Provenance](https://github.com/graviterra/reconstruction-proofs/blob/a35cb2cdc598f8cfdb7e5fad11dae9438172dd0f/04-composition/formalization.yaml) · [Comparator](https://github.com/graviterra/reconstruction-proofs/blob/a35cb2cdc598f8cfdb7e5fad11dae9438172dd0f/04-composition/verification/report.json) · [Kernel replay](https://github.com/graviterra/reconstruction-proofs/blob/a35cb2cdc598f8cfdb7e5fad11dae9438172dd0f/04-composition/verification/checker.log)
 
-- [`Replication.antiExchange_iff_leastBases`](https://github.com/graviterra/reconstruction-proofs/blob/4508c840f8f8f93bc218ba7a3b4a4445a78f3465/04-composition/TetraStereo/Classification.lean)
-- [`Replication.independent_iff_antiExchange`](https://github.com/graviterra/reconstruction-proofs/blob/4508c840f8f8f93bc218ba7a3b4a4445a78f3465/04-composition/TetraStereo/Classification.lean)
-- [`Graviterra.Panels.forced_iff`](https://github.com/graviterra/reconstruction-proofs/blob/4508c840f8f8f93bc218ba7a3b4a4445a78f3465/04-composition/TetraStereo/Panels.lean)
-- [`Graviterra.Panels.positive_certificate`](https://github.com/graviterra/reconstruction-proofs/blob/4508c840f8f8f93bc218ba7a3b4a4445a78f3465/04-composition/TetraStereo/Panels.lean)
-- [`Graviterra.Panels.doubled`](https://github.com/graviterra/reconstruction-proofs/blob/4508c840f8f8f93bc218ba7a3b4a4445a78f3465/04-composition/TetraStereo/Panels.lean)
-- [`Graviterra.Panels.rank_budget`](https://github.com/graviterra/reconstruction-proofs/blob/4508c840f8f8f93bc218ba7a3b4a4445a78f3465/04-composition/TetraStereo/Proof.lean)
-- [`Graviterra.Panels.fourteen_rivals`](https://github.com/graviterra/reconstruction-proofs/blob/4508c840f8f8f93bc218ba7a3b4a4445a78f3465/04-composition/TetraStereo/Proof.lean)
-- [`Graviterra.Capacity.capacity`](https://github.com/graviterra/reconstruction-proofs/blob/4508c840f8f8f93bc218ba7a3b4a4445a78f3465/04-composition/TetraStereo/Capacity.lean)
-- [`Graviterra.Capacity.no_ties_lower`](https://github.com/graviterra/reconstruction-proofs/blob/4508c840f8f8f93bc218ba7a3b4a4445a78f3465/04-composition/TetraStereo/Capacity.lean)
-- [`Graviterra.Capacity.spare_iff`](https://github.com/graviterra/reconstruction-proofs/blob/4508c840f8f8f93bc218ba7a3b4a4445a78f3465/04-composition/TetraStereo/Capacity.lean)
-- [`Graviterra.Capacity.spare_root_two`](https://github.com/graviterra/reconstruction-proofs/blob/4508c840f8f8f93bc218ba7a3b4a4445a78f3465/04-composition/TetraStereo/Capacity.lean)
-- [`Graviterra.Capacity.tangent`](https://github.com/graviterra/reconstruction-proofs/blob/4508c840f8f8f93bc218ba7a3b4a4445a78f3465/04-composition/TetraStereo/Capacity.lean)
-- [`Graviterra.Capacity.needed`](https://github.com/graviterra/reconstruction-proofs/blob/4508c840f8f8f93bc218ba7a3b4a4445a78f3465/04-composition/TetraStereo/Capacity.lean)
-- [`Graviterra.Double.cutoff`](https://github.com/graviterra/reconstruction-proofs/blob/4508c840f8f8f93bc218ba7a3b4a4445a78f3465/04-composition/TetraStereo/Sharp.lean)
-- [`Graviterra.Double.common`](https://github.com/graviterra/reconstruction-proofs/blob/4508c840f8f8f93bc218ba7a3b4a4445a78f3465/04-composition/TetraStereo/Sharp.lean)
-- [`Graviterra.Double.extra`](https://github.com/graviterra/reconstruction-proofs/blob/4508c840f8f8f93bc218ba7a3b4a4445a78f3465/04-composition/TetraStereo/Sharp.lean)
-- [`Graviterra.Double.sign_winner`](https://github.com/graviterra/reconstruction-proofs/blob/4508c840f8f8f93bc218ba7a3b4a4445a78f3465/04-composition/TetraStereo/Sharp.lean)
+**When does a tie count?** In §9 a word is a vector of nonnegative integer counts. Its cost is their sum. A profile’s score is its dot product with the word. The doubling theorem uses the first budget at which every profile meets two conditions. It must win strictly at least once. The words on which it attains the maximum, including ties, must span the space. Both tests use words of positive cost within the budget.
+
+For each integer $n\ge 12$ the example uses two lists of six profiles in four dimensions. In each list the two extra profiles tie for the maximum at $(0,0,0,1)$. They score zero and the four common profiles score $-2$. Each extra profile first wins strictly at cost $n$. By then the spanning condition holds for every profile in both lists. The two lists give the same maximum on every word of cost below $2n$. At $(1,1,0,2n-2)$ their maxima are $2$ and $0$.
+
+- [`Replication.antiExchange_iff_leastBases`](https://github.com/graviterra/reconstruction-proofs/blob/a35cb2cdc598f8cfdb7e5fad11dae9438172dd0f/04-composition/TetraStereo/Classification.lean)
+- [`Replication.independent_iff_antiExchange`](https://github.com/graviterra/reconstruction-proofs/blob/a35cb2cdc598f8cfdb7e5fad11dae9438172dd0f/04-composition/TetraStereo/Classification.lean)
+- [`Graviterra.Panels.forced_iff`](https://github.com/graviterra/reconstruction-proofs/blob/a35cb2cdc598f8cfdb7e5fad11dae9438172dd0f/04-composition/TetraStereo/Panels.lean)
+- [`Graviterra.Panels.positive_certificate`](https://github.com/graviterra/reconstruction-proofs/blob/a35cb2cdc598f8cfdb7e5fad11dae9438172dd0f/04-composition/TetraStereo/Panels.lean)
+- [`Graviterra.Panels.doubled`](https://github.com/graviterra/reconstruction-proofs/blob/a35cb2cdc598f8cfdb7e5fad11dae9438172dd0f/04-composition/TetraStereo/Panels.lean)
+- [`Graviterra.Panels.rank_budget`](https://github.com/graviterra/reconstruction-proofs/blob/a35cb2cdc598f8cfdb7e5fad11dae9438172dd0f/04-composition/TetraStereo/Proof.lean)
+- [`Graviterra.Panels.fourteen_rivals`](https://github.com/graviterra/reconstruction-proofs/blob/a35cb2cdc598f8cfdb7e5fad11dae9438172dd0f/04-composition/TetraStereo/Proof.lean)
+- [`Graviterra.Capacity.capacity`](https://github.com/graviterra/reconstruction-proofs/blob/a35cb2cdc598f8cfdb7e5fad11dae9438172dd0f/04-composition/TetraStereo/Capacity.lean)
+- [`Graviterra.Capacity.no_ties_lower`](https://github.com/graviterra/reconstruction-proofs/blob/a35cb2cdc598f8cfdb7e5fad11dae9438172dd0f/04-composition/TetraStereo/Capacity.lean)
+- [`Graviterra.Capacity.spare_iff`](https://github.com/graviterra/reconstruction-proofs/blob/a35cb2cdc598f8cfdb7e5fad11dae9438172dd0f/04-composition/TetraStereo/Capacity.lean)
+- [`Graviterra.Capacity.spare_root_two`](https://github.com/graviterra/reconstruction-proofs/blob/a35cb2cdc598f8cfdb7e5fad11dae9438172dd0f/04-composition/TetraStereo/Capacity.lean)
+- [`Graviterra.Capacity.tangent`](https://github.com/graviterra/reconstruction-proofs/blob/a35cb2cdc598f8cfdb7e5fad11dae9438172dd0f/04-composition/TetraStereo/Capacity.lean)
+- [`Graviterra.Capacity.needed`](https://github.com/graviterra/reconstruction-proofs/blob/a35cb2cdc598f8cfdb7e5fad11dae9438172dd0f/04-composition/TetraStereo/Capacity.lean)
+- [`Graviterra.Double.cutoff`](https://github.com/graviterra/reconstruction-proofs/blob/a35cb2cdc598f8cfdb7e5fad11dae9438172dd0f/04-composition/TetraStereo/Sharp.lean)
+- [`Graviterra.Double.common`](https://github.com/graviterra/reconstruction-proofs/blob/a35cb2cdc598f8cfdb7e5fad11dae9438172dd0f/04-composition/TetraStereo/Sharp.lean)
+- [`Graviterra.Double.extra`](https://github.com/graviterra/reconstruction-proofs/blob/a35cb2cdc598f8cfdb7e5fad11dae9438172dd0f/04-composition/TetraStereo/Sharp.lean)
+- [`Graviterra.Double.sign_winner`](https://github.com/graviterra/reconstruction-proofs/blob/a35cb2cdc598f8cfdb7e5fad11dae9438172dd0f/04-composition/TetraStereo/Sharp.lean)
 
 ## The three smooth tables and the determinant gap for fourteen contacts
 
@@ -295,21 +299,27 @@ These results extend the [published article](https://hexagonmath.org/2612.06669v
 
 ## Simultaneous next wins, normalized frequencies and affine rank
 
-[04-early](https://github.com/graviterra/reconstruction-proofs/tree/4508c840f8f8f93bc218ba7a3b4a4445a78f3465/04-early) · [Guide](https://github.com/graviterra/reconstruction-proofs/blob/4508c840f8f8f93bc218ba7a3b4a4445a78f3465/04-early/README.md) · [Statements](https://github.com/graviterra/reconstruction-proofs/blob/4508c840f8f8f93bc218ba7a3b4a4445a78f3465/04-early/Challenge.lean) · [Provenance](https://github.com/graviterra/reconstruction-proofs/blob/4508c840f8f8f93bc218ba7a3b4a4445a78f3465/04-early/formalization.yaml) · [Comparator](https://github.com/graviterra/reconstruction-proofs/blob/4508c840f8f8f93bc218ba7a3b4a4445a78f3465/04-early/verification/report.json) · [Kernel replay](https://github.com/graviterra/reconstruction-proofs/blob/4508c840f8f8f93bc218ba7a3b4a4445a78f3465/04-early/verification/checker.log)
+[04-early](https://github.com/graviterra/reconstruction-proofs/tree/a35cb2cdc598f8cfdb7e5fad11dae9438172dd0f/04-early) · [Guide](https://github.com/graviterra/reconstruction-proofs/blob/a35cb2cdc598f8cfdb7e5fad11dae9438172dd0f/04-early/README.md) · [Statements](https://github.com/graviterra/reconstruction-proofs/blob/a35cb2cdc598f8cfdb7e5fad11dae9438172dd0f/04-early/Challenge.lean) · [Provenance](https://github.com/graviterra/reconstruction-proofs/blob/a35cb2cdc598f8cfdb7e5fad11dae9438172dd0f/04-early/formalization.yaml) · [Comparator](https://github.com/graviterra/reconstruction-proofs/blob/a35cb2cdc598f8cfdb7e5fad11dae9438172dd0f/04-early/verification/report.json) · [Kernel replay](https://github.com/graviterra/reconstruction-proofs/blob/a35cb2cdc598f8cfdb7e5fad11dae9438172dd0f/04-early/verification/checker.log)
 
-- [`Graviterra.Uniform.simultaneous_extension`](https://github.com/graviterra/reconstruction-proofs/blob/4508c840f8f8f93bc218ba7a3b4a4445a78f3465/04-early/TetraStereo/AllWins.lean)
-- [`Graviterra.Uniform.maximum_attained`](https://github.com/graviterra/reconstruction-proofs/blob/4508c840f8f8f93bc218ba7a3b4a4445a78f3465/04-early/TetraStereo/AllWins.lean)
-- [`Graviterra.Uniform.simultaneous_natural`](https://github.com/graviterra/reconstruction-proofs/blob/4508c840f8f8f93bc218ba7a3b4a4445a78f3465/04-early/TetraStereo/AllWins.lean)
-- [`Graviterra.Uniform.single_probe_permanent`](https://github.com/graviterra/reconstruction-proofs/blob/4508c840f8f8f93bc218ba7a3b4a4445a78f3465/04-early/TetraStereo/AllWins.lean)
-- [`Graviterra.Uniform.single_probe_exact`](https://github.com/graviterra/reconstruction-proofs/blob/4508c840f8f8f93bc218ba7a3b4a4445a78f3465/04-early/TetraStereo/AllWins.lean)
-- [`Graviterra.Uniform.mass_rank`](https://github.com/graviterra/reconstruction-proofs/blob/4508c840f8f8f93bc218ba7a3b4a4445a78f3465/04-early/TetraStereo/Affine.lean)
-- [`Graviterra.Uniform.winning_layer`](https://github.com/graviterra/reconstruction-proofs/blob/4508c840f8f8f93bc218ba7a3b4a4445a78f3465/04-early/TetraStereo/Affine.lean)
-- [`Graviterra.Uniform.affine_penalty`](https://github.com/graviterra/reconstruction-proofs/blob/4508c840f8f8f93bc218ba7a3b4a4445a78f3465/04-early/TetraStereo/Affine.lean)
-- [`Graviterra.Uniform.frequency_normalized`](https://github.com/graviterra/reconstruction-proofs/blob/4508c840f8f8f93bc218ba7a3b4a4445a78f3465/04-early/TetraStereo/Frequency.lean)
-- [`Graviterra.Uniform.frequency_score`](https://github.com/graviterra/reconstruction-proofs/blob/4508c840f8f8f93bc218ba7a3b4a4445a78f3465/04-early/TetraStereo/Frequency.lean)
-- [`Graviterra.Uniform.normalize_iff`](https://github.com/graviterra/reconstruction-proofs/blob/4508c840f8f8f93bc218ba7a3b4a4445a78f3465/04-early/TetraStereo/Frequency.lean)
-- [`Graviterra.Uniform.frequency_hull`](https://github.com/graviterra/reconstruction-proofs/blob/4508c840f8f8f93bc218ba7a3b4a4445a78f3465/04-early/TetraStereo/Frequency.lean)
-- [`Graviterra.Uniform.frequency_maximum`](https://github.com/graviterra/reconstruction-proofs/blob/4508c840f8f8f93bc218ba7a3b4a4445a78f3465/04-early/TetraStereo/Frequency.lean)
+**Which victories must occur together?** A rival blocks a strict root win by tying or beating the root. A minimal premise blocks every word of cost $1$ through $N$, and deleting any rival permits a strict root win on some such word. The largest possible number of rivals on $d$ probes is $H(d,N)$.
+
+For $J(d,N)$, Lean’s `Exits` requires each rival to beat the root strictly on a word of cost $1$ through $N$ where the root strictly beats every other rival. The root must also beat all rivals strictly on some word of cost $N+1$. Section 10 allows a rival’s outright victory and its deletion witness to be different words. The requirements can differ for a fixed table. The [strictification argument](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-parity/TetraStereo/Extremal.lean#L38-L60) preserves the number of rivals while allowing their scores to change. Raise every rival’s scores by a sufficiently small positive amount. On each deletion witness, the deleted rival now beats the root even if they previously tied. The root’s strict wins over the other rivals there and over all rivals at the chosen next word persist because only finitely many strict inequalities need to be preserved.
+
+When $1\le N<d$, one table of nonnegative integer scores attains $J(d,N)=H(d,N)$ and gives the root a strict win on every word using $N+1$ distinct probes once each.
+
+- [`Graviterra.Uniform.simultaneous_extension`](https://github.com/graviterra/reconstruction-proofs/blob/a35cb2cdc598f8cfdb7e5fad11dae9438172dd0f/04-early/TetraStereo/AllWins.lean)
+- [`Graviterra.Uniform.maximum_attained`](https://github.com/graviterra/reconstruction-proofs/blob/a35cb2cdc598f8cfdb7e5fad11dae9438172dd0f/04-early/TetraStereo/AllWins.lean)
+- [`Graviterra.Uniform.simultaneous_natural`](https://github.com/graviterra/reconstruction-proofs/blob/a35cb2cdc598f8cfdb7e5fad11dae9438172dd0f/04-early/TetraStereo/AllWins.lean)
+- [`Graviterra.Uniform.single_probe_permanent`](https://github.com/graviterra/reconstruction-proofs/blob/a35cb2cdc598f8cfdb7e5fad11dae9438172dd0f/04-early/TetraStereo/AllWins.lean)
+- [`Graviterra.Uniform.single_probe_exact`](https://github.com/graviterra/reconstruction-proofs/blob/a35cb2cdc598f8cfdb7e5fad11dae9438172dd0f/04-early/TetraStereo/AllWins.lean)
+- [`Graviterra.Uniform.mass_rank`](https://github.com/graviterra/reconstruction-proofs/blob/a35cb2cdc598f8cfdb7e5fad11dae9438172dd0f/04-early/TetraStereo/Affine.lean)
+- [`Graviterra.Uniform.winning_layer`](https://github.com/graviterra/reconstruction-proofs/blob/a35cb2cdc598f8cfdb7e5fad11dae9438172dd0f/04-early/TetraStereo/Affine.lean)
+- [`Graviterra.Uniform.affine_penalty`](https://github.com/graviterra/reconstruction-proofs/blob/a35cb2cdc598f8cfdb7e5fad11dae9438172dd0f/04-early/TetraStereo/Affine.lean)
+- [`Graviterra.Uniform.frequency_normalized`](https://github.com/graviterra/reconstruction-proofs/blob/a35cb2cdc598f8cfdb7e5fad11dae9438172dd0f/04-early/TetraStereo/Frequency.lean)
+- [`Graviterra.Uniform.frequency_score`](https://github.com/graviterra/reconstruction-proofs/blob/a35cb2cdc598f8cfdb7e5fad11dae9438172dd0f/04-early/TetraStereo/Frequency.lean)
+- [`Graviterra.Uniform.normalize_iff`](https://github.com/graviterra/reconstruction-proofs/blob/a35cb2cdc598f8cfdb7e5fad11dae9438172dd0f/04-early/TetraStereo/Frequency.lean)
+- [`Graviterra.Uniform.frequency_hull`](https://github.com/graviterra/reconstruction-proofs/blob/a35cb2cdc598f8cfdb7e5fad11dae9438172dd0f/04-early/TetraStereo/Frequency.lean)
+- [`Graviterra.Uniform.frequency_maximum`](https://github.com/graviterra/reconstruction-proofs/blob/a35cb2cdc598f8cfdb7e5fad11dae9438172dd0f/04-early/TetraStereo/Frequency.lean)
 
 ## Exact four-probe extrema at budgets eight through eleven
 
