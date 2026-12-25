@@ -68,7 +68,7 @@ A family brings together arguments, examples and checks that address the same qu
 
 ### Split Langevin dynamics
 
-How much information about a launch velocity survives in a position record? The [main paper](preprints/split-langevin/2026-12-22/launch-transition.pdf) studies a change in recoverability at midpoint timing. The [companion](preprints/split-langevin/2026-12-22/brownian-switching.pdf) prices the cost of deciding when to stop. See the [Brownian construction and the eight-step example](preprints/split-langevin/2026-12-22/switch-proofs.pdf) and the [proof map](preprints/split-langevin/2026-12-22/claims.md).
+How much information about a launch velocity survives in a position record? The [phase transition paper](https://hexagonmath.org/2612.06161v2) studies the change in recoverability at midpoint timing. [Brownian switching](https://hexagonmath.org/2612.06164v2) quantifies the cost of deciding when to stop. See the [Brownian construction and eight-step example](preprints/split-langevin/2026-12-22/switch-proofs.pdf), the [revision 2 proof map](preprints/split-langevin/2026-12-22/revision-2/claims.md) and the [five Palomar registrations](preprints/split-langevin/2026-12-22/#standalone-lean-4371-proofs).
 
 ### Gaussian filtrations
 

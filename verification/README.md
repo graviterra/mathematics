@@ -73,7 +73,16 @@ The supplements on prime-ring recovery share a nested set of Lean sources. Each 
 
 ## Split Langevin dynamics
 
-[Two papers and proof supplement](../preprints/split-langevin/2026-12-22/) · [Reproduction guide](../preprints/split-langevin/2026-12-22/verification.md) · [Source archive](../preprints/split-langevin/2026-12-22/reproduction.zip) · [Checksums](records/split-langevin.sha256). Run `sha256sum --check verification/records/split-langevin.sha256` from the repository root, then follow the guide in a fresh extraction. The package includes the 243 replayed Lean files, the audit and numerical checks.
+| Published revision | Palomar registrations |
+|---|---|
+| [Statistical phase transition · 2612.06161v2](https://hexagonmath.org/2612.06161v2) | [Exact launch](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-22-000198&version=1) · [Two noise scales](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-22-000199&version=1) |
+| [Brownian switching · 2612.06164v2](https://hexagonmath.org/2612.06164v2) | [Switching](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-22-000174&version=1) · [Prediction](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-22-000175&version=1) · [Inverse readings](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-23-000014&version=1) |
+
+For each registration, the [proof table](../preprints/split-langevin/2026-12-22/#standalone-lean-4371-proofs) gives the pinned source, compared Lean declaration and verification runs. For the full set of numbered results, see the [revision 2 coverage table](../preprints/split-langevin/2026-12-22/revision-2/claims.md).
+
+To verify the [revision 2 PDFs, TeX and Lean archives](../preprints/split-langevin/2026-12-22/revision-2/), run `(cd preprints/split-langevin/2026-12-22/revision-2 && sha256sum --check SHA256SUMS)` from the repository root.
+
+For the [first edition](../preprints/split-langevin/2026-12-22/#first-edition), run `sha256sum --check verification/records/split-langevin.sha256` from the root and follow the [reproduction guide](../preprints/split-langevin/2026-12-22/verification.md). The [original archive](../preprints/split-langevin/2026-12-22/reproduction.zip) includes the 243 replayed Lean files, the audit and numerical checks.
 
 ## Gaussian filtrations
 

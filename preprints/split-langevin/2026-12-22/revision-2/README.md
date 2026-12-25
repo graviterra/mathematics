@@ -2,12 +2,14 @@
 
 **Michael J Reale, Ph.D. and ChatGPT Astra** · Graviterra · 22 December 2026
 
-| Manuscript | Revised PDF | TeX and figures | Hexagon record |
-|---|---|---|---|
-| A statistical phase transition in split Langevin molecular dynamics | [45 pages](launch-transition.pdf) | [Source](source/launch-transition/launch-transition.tex) · [ZIP](launch-transition.zip) | [2612.06161](https://hexagonmath.org/2612.06161) |
-| Brownian switching in split Langevin dynamics | [47 pages](brownian-switching.pdf) | [Source](source/brownian-switching/brownian-switching.tex) · [ZIP](brownian-switching.zip) | [2612.06164](https://hexagonmath.org/2612.06164) |
+Hexagon published version 2 of both papers on 23 December 2026. Each Palomar registration covers one Lean theorem.
 
-These are the authors’ second revisions on GitHub. Both Hexagon records showed version 1 when this edition was prepared. The [eight-page proof supplement](../switch-proofs.pdf) is unchanged. The [first edition](../) preserves the original texts, numerical examples and reproduction files.
+| Manuscript | Hexagon | PDF and sources | Palomar registrations |
+|---|---|---|---|
+| A statistical phase transition in split Langevin molecular dynamics | [2612.06161v2](https://hexagonmath.org/2612.06161v2) | [45 pages](launch-transition.pdf) · [TeX](source/launch-transition/launch-transition.tex) · [ZIP](launch-transition.zip) | [Exact launch](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-22-000198&version=1) · [Two noise scales](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-22-000199&version=1) |
+| Brownian switching in split Langevin dynamics | [2612.06164v2](https://hexagonmath.org/2612.06164v2) | [47 pages](brownian-switching.pdf) · [TeX](source/brownian-switching/brownian-switching.tex) · [ZIP](brownian-switching.zip) | [Switching](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-22-000174&version=1) · [Prediction](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-22-000175&version=1) · [Inverse readings](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-23-000014&version=1) |
+
+Use the ZIPs in this table to compile the papers locally. They include all the PDF figures. The [eight-page proof supplement](../switch-proofs.pdf) is unchanged. The [first edition](../#first-edition) preserves the original texts, numerical examples and reproduction files.
 
 ## What changed
 
@@ -19,7 +21,7 @@ These are the authors’ second revisions on GitHub. Both Hexagon records showed
 
 - [Coverage of all 37 numbered results](claims.md) identifies the hypotheses and precise scope of the proofs. The [proof guide](observations.md) explains the arguments and how to replay the proofs.
 - The [Lean 4.28.0 source archive](observation-lean.zip) includes 1,237 modules, a build plan, an audit of 9,168 theorem entries in 1,236 imports and a separate replay of all 1,237 modules. The [maintained source snapshot](https://github.com/graviterra/stereolib/blob/dab666ec95b00dbdd55bcba25b12d653c40e3d36/TetraStereo/Engine/RingRotorSplitJointVelocityAudit.lean) fixes the exact revision. The [preceding archive](joint-response-lean.zip) and its [guide](proofs.md) document the earlier 318-module stage.
-- The [standalone Lean 4.37.1 comparisons](../#standalone-lean-4371-proofs) cover five statements. Each has a separate permanent record. [Palomar · switching](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-22-000174&version=1) · [Palomar · prediction](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-22-000175&version=1) · [Palomar · exact launch](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-22-000198&version=1) · [Palomar · two scales](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-22-000199&version=1) · [Palomar · inverse readings](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-23-000014&version=1)
+- The [standalone Lean 4.37.1 proof table](../#standalone-lean-4371-proofs) links each registration to its declaration, source commit, comparison report and verification runs.
 - For the original synthetic examples and figure calculations, use the [numerical files](../numerics/) and [reproduction archive](../reproduction.zip). The figures in these two source ZIPs are unchanged.
 
 Verify the [checksums](SHA256SUMS) from this directory before generating new files. Each manuscript archive has its main TeX file at the root. Run the following in a fresh copy with Tectonic available.

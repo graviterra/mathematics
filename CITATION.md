@@ -50,7 +50,12 @@ For [Family 020](families/020/), give the numbered note and section, the reposit
 
 ### Split Langevin dynamics and Brownian switching
 
-For the [two preprints and proof supplement](preprints/split-langevin/2026-12-22/), cite Michael J Reale and ChatGPT Astra, the title of the individual work, Graviterra, 22 December 2026, and the relevant theorem or page. For Lean results include the declaration, Git revision and [source archive checksum](verification/records/split-langevin.sha256). The [coverage table](preprints/split-langevin/2026-12-22/claims.md) distinguishes written arguments from formal proofs.
+Cite the manuscript by its printed byline, Michael J Reale and ChatGPT Astra, with the version identifier and relevant theorem or page. Hexagon published both revisions on 23 December 2026.
+
+- *A statistical phase transition in split Langevin molecular dynamics*. Graviterra, [Hexagon 2612.06161v2](https://hexagonmath.org/2612.06161v2). [PDF](preprints/split-langevin/2026-12-22/revision-2/launch-transition.pdf)
+- *Brownian switching in split Langevin dynamics*. Graviterra, [Hexagon 2612.06164v2](https://hexagonmath.org/2612.06164v2). [PDF](preprints/split-langevin/2026-12-22/revision-2/brownian-switching.pdf)
+
+The [proof supplement](preprints/split-langevin/2026-12-22/switch-proofs.pdf) and [first edition](preprints/split-langevin/2026-12-22/#first-edition) are dated 22 December 2026. For a registered proof, include its [Palomar identifier, version and Lean declaration](preprints/split-langevin/2026-12-22/#standalone-lean-4371-proofs). For a replay, include the source commit and [archive checksum](preprints/split-langevin/2026-12-22/revision-2/SHA256SUMS). The [coverage table](preprints/split-langevin/2026-12-22/revision-2/claims.md) states the hypotheses for each result.
 
 ### Gaussian filtrations
 
