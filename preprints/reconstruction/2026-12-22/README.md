@@ -1,6 +1,6 @@
 # Reconstruction under independent composition
 
-**Michael J Reale, Ph.D. and ChatGPT Astra (AI)** · Graviterra · 24 December 2026
+**Michael J Reale, Ph.D. and ChatGPT Astra (AI)** · Graviterra · 25 December 2026
 
 [Hexagon publications and sources](SUBMISSIONS.md) · [720 compared declarations](palomar/README.md) · [Proof coverage](COVERAGE.md) · [Verification](VERIFICATION.md) · [Prior work](PRIOR-WORK.md)
 
@@ -40,5 +40,7 @@ The updated guides explain [which ties count in the doubling example](palomar/co
 The [15 project guides](VERIFICATION.md#hosted-preflight) explain the [panel minima in dimension at least two](palomar/composition.md#constructing-efficient-measurement-panels-in-dimensions-at-least-two), the [three-probe bound](palomar/composition.md#a-direct-lattice-proof-for-three-probes) and the two versions of [Theorem 17 on forests](palomar/delay.md#the-forest-theorem-for-words-with-multiplicity). Their 148 comparisons use the original Lean files and local reports.
 
 **How far must we test?** In a two-probe table with integer scores from zero to five, a candidate can first win at cost nine. The [score guide](palomar/composition.md#sharp-stabilization-and-integer-realization-for-two-probes) shows why nine always suffices and when a single weighted average of rivals rules out a win at any cost.
+
+**Which words win first?** Take $B=k=2$ in [Paper 4, §§17–18](palomar/composition.md#rigidity-of-the-first-wins-at-even-budgets). The five rivals prevent any win through cost four. Only $(2,1,2)$ and $(2,0,3)$ win at cost five. The guide explains which comparisons force exactly those two words, even when the scores change.
 
 All 79 initial [Lean 4.37.1 projects](https://github.com/graviterra/reconstruction-proofs/tree/654c1c689c39da5369dfa3bb295b27db235e8499) passed local Comparator checks for 670 distinct statements with Lean, NanoDa and con-ron. All 79 also passed the [official Palomar preflight](VERIFICATION.md#hosted-preflight) on the first attempt. See the [local reports](records/kernel-checks.md) and [hosted evidence](records/hosted-preflight.zip). Review and registration are separate steps. [Development notes](research/README.md) and [earlier Gaussian studies](antecedents/README.md) give the history of the arguments.

@@ -1,5 +1,9 @@
 # Edition history
 
+## 25 December 2026 · Which words can win first?
+
+The [rigidity guide for Paper 4](preprints/reconstruction/2026-12-22/palomar/composition.md#rigidity-of-the-first-wins-at-even-budgets) identifies the two families of contacts and the comparisons that force exactly $k$ first wins at cost $2B+1$. The seven statements, their Lean proofs, the local reports and the article are unchanged.
+
 ## 24 December 2026 · When a finite test decides permanent blockage
 
 The revised [Paper 4 guide](preprints/reconstruction/2026-12-22/palomar/composition.md#sharp-stabilization-and-integer-realization-for-two-probes) explains how integer scores preserve strict wins, when a weighted average of rivals blocks a candidate forever and how far to test a bounded two-probe table. All 19 comparisons were already in the collection. The article, Lean files and local verification records are unchanged.

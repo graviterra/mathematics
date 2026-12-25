@@ -1,6 +1,6 @@
 # Graviterra · One more copy. How independent tests reveal hidden generators
 
-**Michael J Reale, Ph.D. and ChatGPT Astra (AI)** · Graviterra · 24 December 2026
+**Michael J Reale, Ph.D. and ChatGPT Astra (AI)** · Graviterra · 25 December 2026
 
 [Paper 4](../composition/article.pdf) · [Coverage](../COVERAGE.md) · [Series](README.md) · [Source digests](composition.sha256)
 
@@ -745,15 +745,41 @@ The construction is unconditional. The minima theorem in this project assumes th
 
 ## Rigidity of the first wins at even budgets
 
-[04-rigidity](https://github.com/graviterra/reconstruction-proofs/tree/654c1c689c39da5369dfa3bb295b27db235e8499/04-rigidity) · [Statements](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-rigidity/Challenge.lean) · [Provenance](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-rigidity/formalization.yaml) · [Comparator](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-rigidity/verification/report.json) · [Kernel replay](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-rigidity/verification/checker.log)
+[04-rigidity](https://github.com/graviterra/reconstruction-proofs/tree/0a31b897e42214b401f16b8c2016bc6dfe491e4f/04-rigidity) · [Guide](https://github.com/graviterra/reconstruction-proofs/blob/0a31b897e42214b401f16b8c2016bc6dfe491e4f/04-rigidity/README.md) · [Statements](https://github.com/graviterra/reconstruction-proofs/blob/0a31b897e42214b401f16b8c2016bc6dfe491e4f/04-rigidity/Challenge.lean) · [Provenance](https://github.com/graviterra/reconstruction-proofs/blob/0a31b897e42214b401f16b8c2016bc6dfe491e4f/04-rigidity/formalization.yaml) · [Comparator](https://github.com/graviterra/reconstruction-proofs/blob/0a31b897e42214b401f16b8c2016bc6dfe491e4f/04-rigidity/verification/report.json) · [Kernel replay](https://github.com/graviterra/reconstruction-proofs/blob/0a31b897e42214b401f16b8c2016bc6dfe491e4f/04-rigidity/verification/checker.log)
 
-- [`Graviterra.Rigidity.rigid`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-rigidity/TetraStereo/Rigidity.lean)
-- [`Graviterra.Rigidity.expose`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-rigidity/TetraStereo/Expose.lean)
-- [`Graviterra.Rigidity.strict_rows`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-rigidity/TetraStereo/Expose.lean)
-- [`Graviterra.Rigidity.count`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-rigidity/TetraStereo/Physical.lean)
-- [`Graviterra.Rigidity.rank`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-rigidity/TetraStereo/Physical.lean)
-- [`Graviterra.Rigidity.physical_rigid`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-rigidity/TetraStereo/Physical.lean)
-- [`Graviterra.Rigidity.sharp`](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/04-rigidity/TetraStereo/Physical.lean)
+**The two contact families (§§17–18).** Write a signed point as $(h,z)\in\mathbb Z\times\mathbb Z^k$, with coordinates of $z$ indexed from $0$ to $k-1$. Its cost is $Bh+\sum_i z_i$. Each contact $A_a$ has its own rival $a$. Write $\mathbf 1_S$ for the indicator of a subset and $e_j$ for a unit vector.
+
+| Point | Signed coordinates | Indices |
+|---|---|---|
+| Cube contact | $(1,\mathbf 1_S)$ | Every subset $S$, including the empty set |
+| Second contact | $(2,2e_{\min S}-\mathbf 1_S)$ | Every subset $S$ with at least two elements |
+| Prescribed win $W_j$ | $(2,e_j)$ | Each index $j$ |
+
+In the second family the least index in $S$ has entry $+1$, the remaining indices in $S$ have entry $-1$ and all other entries are zero. A subset appearing in both families gives two different rivals.
+
+**Which signs force the answer?** For integers $B\ge k\ge1$, put $s_0=B-k$ and $s_i=1$ for $i>0$. The physical counts $P_B(h,z)=(h,z+hs)$ sum to the signed cost. For each rival $a$, take a real additive gain $g_a$ on the integer count lattice, equal to the candidate’s score minus that rival’s. Each gain must satisfy all three inequalities below.
+
+$$
+g_a(P_B(A_a))\le 0,\qquad
+g_a(P_B(A_b))>0\quad(b\ne a),\qquad
+g_a(P_B(W_j))>0\quad(\text{every }j).
+$$
+
+The middle condition ranges over every other contact in **both** families. A win requires all gains to be strictly positive. Among nonnegative integer counts of total at most $2B+1$, `physical_rigid` says a word wins exactly when it equals some $P_B(W_j)$. All these words cost $2B+1$. The theorem makes no claim at higher costs.
+
+The signed version `rigid` allows $k\ge0$, with $B>0$ and $B\ge k$. Impose the same signs directly at $A_a$, $A_b$ and $W_j$ for additive real gains on the signed lattice. For $h\ge0$ and $Bh+\sum_i z_i\le2B+1$, a point wins if and only if it equals some $W_j$. The coordinates of $z$ may be negative.
+
+**Realizing the signs.** For every $k\ge0$, `expose` and `strict_rows` construct integer additive gains. At its own contact each gain is zero in the first construction and strictly negative in the second. Both give strict positivity at every other contact and every prescribed win. The number of rivals is $2^{k+1}-(k+1)$ (`count`). The $k$ vectors $P_B(W_j)$ are linearly independent over the reals for every integer $B$ (`rank`).
+
+For $B\ge k\ge1$, `sharp` gives a single table of nonnegative integer scores with exactly these wins through $2B+1$. Each rival strictly beats the candidate at its own contact of cost between 1 and $2B$, where the candidate strictly beats every other rival. Deleting that rival therefore opens an earlier win.
+
+- [`Graviterra.Rigidity.rigid`](https://github.com/graviterra/reconstruction-proofs/blob/0a31b897e42214b401f16b8c2016bc6dfe491e4f/04-rigidity/TetraStereo/Rigidity.lean)
+- [`Graviterra.Rigidity.expose`](https://github.com/graviterra/reconstruction-proofs/blob/0a31b897e42214b401f16b8c2016bc6dfe491e4f/04-rigidity/TetraStereo/Expose.lean)
+- [`Graviterra.Rigidity.strict_rows`](https://github.com/graviterra/reconstruction-proofs/blob/0a31b897e42214b401f16b8c2016bc6dfe491e4f/04-rigidity/TetraStereo/Expose.lean)
+- [`Graviterra.Rigidity.count`](https://github.com/graviterra/reconstruction-proofs/blob/0a31b897e42214b401f16b8c2016bc6dfe491e4f/04-rigidity/TetraStereo/Physical.lean)
+- [`Graviterra.Rigidity.rank`](https://github.com/graviterra/reconstruction-proofs/blob/0a31b897e42214b401f16b8c2016bc6dfe491e4f/04-rigidity/TetraStereo/Physical.lean)
+- [`Graviterra.Rigidity.physical_rigid`](https://github.com/graviterra/reconstruction-proofs/blob/0a31b897e42214b401f16b8c2016bc6dfe491e4f/04-rigidity/TetraStereo/Physical.lean)
+- [`Graviterra.Rigidity.sharp`](https://github.com/graviterra/reconstruction-proofs/blob/0a31b897e42214b401f16b8c2016bc6dfe491e4f/04-rigidity/TetraStereo/Physical.lean)
 
 ## The exact four-probe maximum at seven copies
 
