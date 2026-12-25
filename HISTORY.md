@@ -30,6 +30,10 @@ The [Paper 4 supplements](preprints/reconstruction/2026-12-22/palomar/compositio
 
 The [Paper 4 proof guide](preprints/reconstruction/2026-12-22/palomar/composition.md#quotient-lattice-contacts-and-the-strict-determinant-obstruction) adds one comparison. It realizes both determinant estimates on the same four-dimensional lattice. This brought the six-paper series to 671 compared statements in 79 projects.
 
+## 24 December 2026 · Exact integer delay
+
+Palomar registered [eight Lean statements](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-24-000173&version=1) for [The exact integer delay under pairwise exclusions](https://hexagonmath.org/2612.06621v1), published by Hexagon on 23 December. The [paper and proof guide](preprints/integer-delay/2026-12-23/) links the published PDF, TeX upload, [verified commit](https://github.com/graviterra/mathematics/tree/95ee6f9ea5f17c69b340275c7c0a0652d7a280b3) and [preserved source](https://github.com/PalomarArchive/graviterra--mathematics--718fd175faf5/releases/tag/palomar%2FPALOMAR-2026-12-24-000173-v1%2F95ee6f9ea5f17c69b340275c7c0a0652d7a280b3). [Edition checksums](verification/records/integer-delay.sha256)
+
 ## 23 December 2026 · Reconstruction revisions
 
 The [six revised papers](preprints/reconstruction/2026-12-22/) add the [smooth classification](preprints/reconstruction/2026-12-22/SMOOTH.md) and the [simultaneous order theorem on all finite graphs](preprints/reconstruction/2026-12-22/DELAY.md). The [proof index](preprints/reconstruction/2026-12-22/palomar/) initially linked 670 comparison statements in 79 Lean projects. The [unrestricted integer-delay equality](https://hexagonmath.org/2612.06621v1) appeared separately. [Edition checksums](verification/records/reconstruction.sha256)

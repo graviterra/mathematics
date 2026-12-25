@@ -2,7 +2,7 @@
 
 **Michael J Reale, Ph.D. · Graviterra · 23 December 2026**
 
-[Hexagon 2612.06621v1](https://hexagonmath.org/2612.06621v1) · [Published PDF](integer-delay.pdf) · [TeX upload](delay-hexagon.zip) · [Lean sources](https://github.com/graviterra/mathematics/tree/95ee6f9ea5f17c69b340275c7c0a0652d7a280b3) · [Proof ZIP](palomar-integer-delay.zip) · [Checksums](../../../verification/records/integer-delay.sha256)
+[Hexagon 2612.06621v1](https://hexagonmath.org/2612.06621v1) · [Published PDF](integer-delay.pdf) · [TeX upload](delay-hexagon.zip) · [Palomar v1](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-24-000173&version=1) · [Lean sources](https://github.com/graviterra/mathematics/tree/95ee6f9ea5f17c69b340275c7c0a0652d7a280b3) · [Proof ZIP](palomar-integer-delay.zip) · [Checksums](../../../verification/records/integer-delay.sha256)
 
 ## How long must the first winning word be?
 
@@ -20,7 +20,9 @@ For example, with three rows and every weight equal to two, the counts are $1,3,
 
 ## Eight formal statements
 
-[Palomar verification run](https://github.com/PalomarRegistry/PalomarSubmission/actions/runs/51371943167)
+[PALOMAR-2026-12-24-000173 v1](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-24-000173&version=1) · [Public record](https://data.palomar-registry.org/entries/PALOMAR-2026-12-24-000173-v1.json) · [Verification run](https://github.com/PalomarRegistry/PalomarSubmission/actions/runs/51371943167) · [Preserved source](https://github.com/PalomarArchive/graviterra--mathematics--718fd175faf5/releases/tag/palomar%2FPALOMAR-2026-12-24-000173-v1%2F95ee6f9ea5f17c69b340275c7c0a0652d7a280b3)
+
+Palomar registered all eight statements on 24 December 2026. The [mechanical report](https://data.palomar-registry.org/evidence/PALOMAR-2026-12-24-000173-v1/27dbe977b397a7aa4b6a743a6657279e9489a29027ccfe9556bfee864237bc73/mechanical-report.json) records the verification. The [automated editorial review](https://data.palomar-registry.org/evidence/PALOMAR-2026-12-24-000173-v1/27dbe977b397a7aa4b6a743a6657279e9489a29027ccfe9556bfee864237bc73/review.json) reported no blocking issues, warnings or requested changes.
 
 All names below belong to `Replication.GraphMargin`. The [comparison configuration](https://github.com/graviterra/mathematics/blob/95ee6f9ea5f17c69b340275c7c0a0652d7a280b3/comparator-integer-delay.json) selects the [statements](https://github.com/graviterra/mathematics/blob/95ee6f9ea5f17c69b340275c7c0a0652d7a280b3/Challenge.lean) checked against the [solution](https://github.com/graviterra/mathematics/blob/95ee6f9ea5f17c69b340275c7c0a0652d7a280b3/Solution.lean) in Lean 4.37.1.
 
@@ -39,8 +41,8 @@ The [related Paper 5](../../reconstruction/2026-12-22/DELAY.md) studies simultan
 
 ## Verify this edition
 
-The [proof commit](https://github.com/graviterra/mathematics/tree/95ee6f9ea5f17c69b340275c7c0a0652d7a280b3) identifies the manuscript by the SHA-256 of `main.tex` in [formalization.yaml](https://github.com/graviterra/mathematics/blob/95ee6f9ea5f17c69b340275c7c0a0652d7a280b3/formalization.yaml). Both the [Hexagon source](https://hexagonmath.org/src/2612.06621v1) and the original TeX upload give `780900cbe2535f4161c71e969032e98f572cab786e92db67cd7c2d7ca1581c79`. The PDF here is the [stamped Hexagon edition](https://hexagonmath.org/pdf/2612.06621v1).
+The [registered proof commit](https://github.com/graviterra/mathematics/tree/95ee6f9ea5f17c69b340275c7c0a0652d7a280b3) identifies the manuscript by the SHA-256 of `main.tex` in [formalization.yaml](https://github.com/graviterra/mathematics/blob/95ee6f9ea5f17c69b340275c7c0a0652d7a280b3/formalization.yaml). Both the [Hexagon source](https://hexagonmath.org/src/2612.06621v1) and the original TeX upload give `780900cbe2535f4161c71e969032e98f572cab786e92db67cd7c2d7ca1581c79`. The PDF here is the [stamped Hexagon edition](https://hexagonmath.org/pdf/2612.06621v1).
 
-From the repository root, run `sha256sum -c verification/records/integer-delay.sha256` to check this directory. The [local comparison report](https://github.com/graviterra/mathematics/blob/95ee6f9ea5f17c69b340275c7c0a0652d7a280b3/verification/report.json) and [kernel replay log](https://github.com/graviterra/mathematics/blob/95ee6f9ea5f17c69b340275c7c0a0652d7a280b3/verification/checker.log) are included in the proof ZIP. These checks cover the formal statements. Human peer review is separate.
+From the repository root, run `sha256sum -c verification/records/integer-delay.sha256` to check this directory. The [local comparison report](https://github.com/graviterra/mathematics/blob/95ee6f9ea5f17c69b340275c7c0a0652d7a280b3/verification/report.json) and [kernel replay log](https://github.com/graviterra/mathematics/blob/95ee6f9ea5f17c69b340275c7c0a0652d7a280b3/verification/checker.log) are included in the proof ZIP. The formal checks and automated review do not constitute human peer review.
 
 Michael J Reale directed the research. The paper credits ChatGPT Astra and OpenAI Codex GPT-6 for assistance with the arguments, Lean proofs, literature checks and writing. [Paper under CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) · [Lean proof under Apache 2.0](https://github.com/graviterra/mathematics/blob/95ee6f9ea5f17c69b340275c7c0a0652d7a280b3/LICENSE)

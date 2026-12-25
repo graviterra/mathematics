@@ -26,6 +26,8 @@ Please cite both the collection and the specific work you used. GitHub’s **Cit
 
 ## Cite a particular result
 
+Michael J Reale (Graviterra), [*The exact integer delay under pairwise exclusions*](preprints/integer-delay/2026-12-23/), 23 December 2026, [Hexagon 2612.06621v1](https://hexagonmath.org/2612.06621v1). For Theorem 1 cite [PALOMAR-2026-12-24-000173 v1](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-24-000173&version=1) and [`Replication.GraphMargin.integerDelay_eq_pathMinimum`](https://github.com/graviterra/mathematics/blob/95ee6f9ea5f17c69b340275c7c0a0652d7a280b3/TetraStereo/Replication/DelayEquality.lean#L2049). The [statement map](preprints/integer-delay/2026-12-23/#eight-formal-statements) covers all eight registered results.
+
 Michael Reale (Graviterra), [*Mechanical refocusing and the forces a ring can hide*](preprints/mechanical-refocusing/2026-12-22/), 22 December 2026, [Hexagon 2612.06111v1](https://hexagonmath.org/2612.06111v1). For the generic graph-rank assertion of Theorem E5a, pp. 48–50, cite [PALOMAR-2026-12-22-000176 v1](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-22-000176&version=1) and [`Graviterra.Refocusing.graph_power_rank`](https://github.com/graviterra/mathematics/blob/6016201bbfcf3d09fe17473037be01ce8abfa77d/TetraStereo/Rank.lean#L24).
 
 For [*Twelve offsets determine a binary ring of prime length*](preprints/ring-order/2026-12-21/), cite Michael J Reale and ChatGPT Astra, Graviterra, 21 December 2026, research draft. The [manuscript](preprints/ring-order/2026-12-21/prime-rings.pdf) identifies ChatGPT Astra as the AI coauthor.

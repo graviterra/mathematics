@@ -61,7 +61,7 @@ The [direct three-probe proof](palomar/composition.md#a-direct-lattice-proof-for
 
 ## 5 · Weighted paths, joint margins and integer delay
 
-[Paper](delay/article.pdf) · [Forest and cut results](https://github.com/graviterra/reconstruction-proofs/blob/cec4e87497e91de4b9fe760a2c8f3594cc303e47/05-forest/Challenge.lean) · [General integer delay](https://github.com/graviterra/mathematics/blob/95ee6f9ea5f17c69b340275c7c0a0652d7a280b3/Challenge.lean)
+[Paper](delay/article.pdf) · [Forest and cut results](https://github.com/graviterra/reconstruction-proofs/blob/cec4e87497e91de4b9fe760a2c8f3594cc303e47/05-forest/Challenge.lean) · [General integer delay](https://github.com/graviterra/mathematics/blob/95ee6f9ea5f17c69b340275c7c0a0652d7a280b3/Challenge.lean) · [Separate edition](../../integer-delay/2026-12-23/) · [Palomar v1](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-24-000173&version=1)
 
 The eight projects contain 71 targets. The results through Theorem 17 include independent rounding, prefix equivalence, the minimal-counterexample cut argument, common prices, rounded demands and three concrete examples. The [split proof](https://github.com/graviterra/reconstruction-proofs/blob/654c1c689c39da5369dfa3bb295b27db235e8499/05-split/README.md) gives the weighted and unweighted order bounds and recovers the printed row-budget formula with both denominators. The separate equality project proves the unrestricted integer delay equals the path minimum. Its own eight targets are counted separately.
 

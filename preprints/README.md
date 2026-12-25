@@ -98,7 +98,7 @@ For every odd prime <i>p</i>, all groups of at most <i>p</i> − 1 labels can pa
 
 ### The exact integer delay under pairwise exclusions · 23 December 2026
 
-[Paper and proof guide](integer-delay/2026-12-23/) · [Hexagon 2612.06621v1](https://hexagonmath.org/2612.06621v1) · [Lean project](https://github.com/graviterra/mathematics/tree/95ee6f9ea5f17c69b340275c7c0a0652d7a280b3) · [Checksums](../verification/records/integer-delay.sha256)
+[Paper and proof guide](integer-delay/2026-12-23/) · [Hexagon 2612.06621v1](https://hexagonmath.org/2612.06621v1) · [Palomar v1](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-24-000173&version=1) · [Lean project](https://github.com/graviterra/mathematics/tree/95ee6f9ea5f17c69b340275c7c0a0652d7a280b3) · [Checksums](../verification/records/integer-delay.sha256)
 
 How many probes must a word contain to score positively on every row when all short words fail on each specified pair? The exact minimum is the least total weight of increasing paths over row orders. For three rows with every pair excluded through length three, the answer is 13. See [how the equality relates to Paper 5](reconstruction/2026-12-22/DELAY.md).
 

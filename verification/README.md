@@ -5,7 +5,7 @@
 | Area | Reproduction guides |
 |---|---|
 | Lattice and finite geometry | [Averkov](#averkovs-conjecture-8) · [Zakharov](#zakharovs-conjecture-in-dimension-five) · [Empty simplices](#empty-lattice-simplices) |
-| Reconstruction | [Mechanical refocusing](#mechanical-refocusing) · [Independent composition](#independent-composition) · [Reversible moves](#reversible-moves) · [Binary rings](#binary-rings) · [Arithmetic](#check-the-arithmetic-in-family-020) |
+| Reconstruction | [Exact integer delay](#exact-integer-delay) · [Mechanical refocusing](#mechanical-refocusing) · [Independent composition](#independent-composition) · [Reversible moves](#reversible-moves) · [Binary rings](#binary-rings) · [Arithmetic](#check-the-arithmetic-in-family-020) |
 | Probability and physics | [Split Langevin](#split-langevin-dynamics) · [Gaussian filtrations](#gaussian-filtrations) · [Spin and resonance](#spin-and-resonance) |
 | Geometry | [Rings](#ring-geometry) · [Constraints](#constraints-and-uncertainty) · [Rounded distances](#check-a-molecular-shape-after-rounding) · [Families 012–019](#study-packages) |
 
@@ -20,6 +20,12 @@ python3 -B verification/check.py
 The checker verifies [file digests](SHA256SUMS), the paper and question indexes, [theorem names and links](../formalizations/THEOREMS.md) against the [register](../formalizations/manifest.json), local declaration lines and both listening files. It independently enumerates 256 projected words and counts the matches of the four-note stencils. For the original library it reads 87 package references. Match a downloaded ZIP to [the original checksums](records/stereolib-packages.sha256). For families 012–019 it checks the versioned paths in each guide against the [register](../formalizations/manifest.json) and totals the recorded assertion counts. The offline checker downloads nothing and does not verify remote files.
 
 The original [Stereolib library](../preprints/library.csv) is pinned to revision `9419aa0`. Two 14 December development archives supply the local geometry extracts. The [studies in families 012–019](../preprints/) use a [second Stereolib revision](https://github.com/graviterra/stereolib/commit/a03da418a67a4122d98554c581d9f0e74ff4c3f0). The [manuscript archive](../manuscript/) includes the drafts and verification data. All [106 study packages](packages/) are available offline and covered by the edition manifest. Use the package checksums to verify each ZIP. Where the register describes remote sources it still refers to the historical pinned revision.
+
+## Exact integer delay
+
+[Paper and proofs](../preprints/integer-delay/2026-12-23/) · [Hexagon 2612.06621v1](https://hexagonmath.org/2612.06621v1) · [PALOMAR-2026-12-24-000173 v1](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-24-000173&version=1) · [Verification run](https://github.com/PalomarRegistry/PalomarSubmission/actions/runs/51371943167) · [Preserved source](https://github.com/PalomarArchive/graviterra--mathematics--718fd175faf5/releases/tag/palomar%2FPALOMAR-2026-12-24-000173-v1%2F95ee6f9ea5f17c69b340275c7c0a0652d7a280b3) · [Checksums](records/integer-delay.sha256)
+
+Palomar verified [eight declarations](https://github.com/graviterra/mathematics/blob/95ee6f9ea5f17c69b340275c7c0a0652d7a280b3/comparator-integer-delay.json) at [commit `95ee6f9`](https://github.com/graviterra/mathematics/tree/95ee6f9ea5f17c69b340275c7c0a0652d7a280b3) on Lean 4.37.1. The [proof ZIP](../preprints/integer-delay/2026-12-23/palomar-integer-delay.zip) contains the [comparison report](https://github.com/graviterra/mathematics/blob/95ee6f9ea5f17c69b340275c7c0a0652d7a280b3/verification/report.json) and [local replay log](https://github.com/graviterra/mathematics/blob/95ee6f9ea5f17c69b340275c7c0a0652d7a280b3/verification/checker.log). Run `sha256sum -c verification/records/integer-delay.sha256` from the repository root. Extract the proof ZIP into an empty directory to check its own `SHA256SUMS`.
 
 ## Mechanical refocusing
 

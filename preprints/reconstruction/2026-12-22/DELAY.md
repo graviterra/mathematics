@@ -4,7 +4,7 @@
 
 [Series](README.md) · [Paper 5](delay/article.pdf) · [Formal targets](palomar/delay.md) · [Gap theorem](research/delay-dichotomy/amplification.md)
 
-**The unrestricted equality $M=P$ is proved.** The separate paper [Integer delay](https://hexagonmath.org/2612.06621v1) and its [Lean proof](https://github.com/graviterra/mathematics/tree/95ee6f9ea5f17c69b340275c7c0a0652d7a280b3) settle the minimum length question. Paper 5 gives a simultaneous bound for each particular winning word, even when pair exclusions are tested only on subsets of the positions in that word.
+**The unrestricted equality $M=P$ is proved.** The separate paper [Integer delay](https://hexagonmath.org/2612.06621v1) and its [Lean proof](https://github.com/graviterra/mathematics/tree/95ee6f9ea5f17c69b340275c7c0a0652d7a280b3) settle the minimum length question. The [statement map](../../integer-delay/2026-12-23/#eight-formal-statements) links all [eight registered statements](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-24-000173&version=1) to their proofs. Paper 5 gives a simultaneous bound for each particular winning word, even when pair exclusions are tested only on subsets of the positions in that word.
 
 The [cut supplement](CUTS.md) gives a necessary condition on all cuts at once in a hypothetical smallest counterexample to a priced formulation. It also treats a cyclic instance that defeats the integer split certificate. See the [formal coverage](COVERAGE.md).
 

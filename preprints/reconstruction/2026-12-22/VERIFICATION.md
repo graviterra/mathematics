@@ -87,7 +87,7 @@ The [public index](https://github.com/graviterra/reconstruction-proofs/blob/5d12
 
 ## Additional checks and related work
 
-The [smooth classification](SMOOTH.md) has an additional [independent numerical audit](independent-audit/README.md). The published [integer-delay equality](https://hexagonmath.org/2612.06621v1) has its own eight targets, outside the 720 here. See the [comparison of graph results](DELAY.md).
+The [smooth classification](SMOOTH.md) has an additional [independent numerical audit](independent-audit/README.md). The published [integer-delay equality](https://hexagonmath.org/2612.06621v1) has its own eight targets, outside the 720 here. The [statement map](../../integer-delay/2026-12-23/#eight-formal-statements) gives the proof locations for the [registered results](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-24-000173&version=1). See the [comparison of graph results](DELAY.md).
 
 ## Checking the files
 
